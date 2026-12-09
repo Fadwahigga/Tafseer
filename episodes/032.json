@@ -1,0 +1,78 @@
+{
+  "id": 32,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:25",
+  "ayah_text_ar": "وَبَشِّرِ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أَنَّ لَهُمْ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۖ كُلَّمَا رُزِقُوا۟ مِنْهَا مِن ثَمَرَةٍ رِّزْقًا ۙ قَالُوا۟ هَـٰذَا ٱلَّذِى رُزِقْنَا مِن قَبْلُ ۖ وَأُتُوا۟ بِهِۦ مُتَشَـٰبِهًا ۖ وَلَهُمْ فِيهَآ أَزْوَٰجٌ مُّطَهَّرَةٌ ۖ وَهُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:25, retrieved 2026-12-09.",
+  "translation_en": "And give good tidings to those who believe and do righteous deeds that they will have gardens [in Paradise] beneath which rivers flow. Whenever they are provided with a provision of fruit therefrom, they will say, \"This is what we were provided with before.\" And it is given to them in likeness. And they will have therein purified spouses, and they will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بشارة المؤمنين | تفسير البقرة (25)",
+  "title_en": "Good news for the believers | Tafsir of Al-Baqarah (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:25",
+      "retrieved": "2026-12-09",
+      "excerpt": "يجمع بين الترغيب والترهيب, ليكون العبد راغبا راهبا ... فصدقوا إيمانهم بأعمالهم الصالحة ... لأن بها تصلح أحوال العبد, وأمور دينه ودنياه ... أنهار الماء, واللبن, والعسل, والخمر ... وليس لهم وقت خال من اللذة ... فهن مطهرات الأخلاق, مطهرات الخلق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:25",
+      "retrieved": "2026-12-09",
+      "excerpt": "After mentioning the torment that Allah has prepared for His miserable enemies who disbelieve in Him and in His Messengers, He mentions the condition of His happy, loyal friends ... underneath its trees and rooms ... They look like each other, but the taste is different ... safe from death and disruption of their bliss, for it never ends or ceases"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر جزاء الكافرين ذكر جزاء المؤمنين؛ فطريقة القرآن الجمع بين الترغيب والترهيب ليكون العبد راغباً راهباً.",
+      "en": "After the recompense of the disbelievers comes that of the believers; the Quran's way is to pair hope with fear so the servant is both hopeful and wary.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "آمنوا بقلوبهم وعملوا الصالحات بجوارحهم، فصدّقوا إيمانهم بأعمالهم؛ وسُميت صالحات لأن بها تصلح أحوال العبد في دينه ودنياه.",
+      "en": "They believed with their hearts and did good with their limbs, proving their faith by their deeds; such deeds are called righteous because they set right the servant's religion and worldly life.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جنات تجري من تحتها الأنهار: أنهار الماء واللبن والعسل والخمر، تجري تحت أشجارها وغرفها.",
+      "en": "Gardens beneath which rivers flow: rivers of water, milk, honey and wine, running beneath their trees and chambers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كلما رُزقوا ثمرة قالوا: هذا الذي رُزقنا من قبل؛ متشابهة في اللون والحسن، مختلفة في الطعم، فلا يخلو وقتهم من لذة.",
+      "en": "Whenever they are given a fruit they say: this is what we had before. The fruits look alike yet taste different, so no moment is without delight.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولهم فيها أزواج مطهّرة من كل عيب في الخلق والخُلق، وهم فيها خالدون في نعيم لا ينقطع.",
+      "en": "They will have spouses purified of every flaw in body and character, and they will abide there forever in bliss that never ends.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

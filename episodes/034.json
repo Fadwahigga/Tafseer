@@ -1,0 +1,70 @@
+{
+  "id": 34,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:27",
+  "ayah_text_ar": "ٱلَّذِينَ يَنقُضُونَ عَهْدَ ٱللَّهِ مِنۢ بَعْدِ مِيثَـٰقِهِۦ وَيَقْطَعُونَ مَآ أَمَرَ ٱللَّهُ بِهِۦٓ أَن يُوصَلَ وَيُفْسِدُونَ فِى ٱلْأَرْضِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:27, retrieved 2026-12-09.",
+  "translation_en": "Who break the covenant of Allāh after contracting it and sever that which Allāh has ordered to be joined and cause corruption on earth. It is those who are the losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نقض العهد | تفسير البقرة (27)",
+  "title_en": "Breaking the covenant | Tafsir of Al-Baqarah (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:27",
+      "retrieved": "2026-12-09",
+      "excerpt": "بل ينقضونها ويتركون أوامره ويرتكبون نواهيه ... فإن الله أمرنا أن نصل ما بيننا وبينه بالإيمان به والقيام بعبوديته، وما بيننا وبين رسوله بالإيمان به ومحبته وتعزيره والقيام بحقوقه، وما بيننا وبين الوالدين والأقارب والأصحاب ... فأما المؤمنون فوصلوا ما أمر الله به أن يوصل من هذه الحقوق، وقاموا بها أتم القيام، وأما الفاسقون، فقطعوها، ونبذوها وراء ظهورهم ... في الدنيا والآخرة، فحصر الخسارة فيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:26, 2:27",
+      "retrieved": "2026-12-09",
+      "excerpt": "The covenant that these deviant people broke is Allah's covenant with His creation, that is, to obey Him and avoid the sins that He prohibited ... is in reference to keeping the relations with the relatives, as Qatadah asserted ... this word refers to whoever decreased his own share of Allah's mercy by disobeying Him, just as the merchant loses in his trade by sustaining capital loss"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينقضون عهد الله: العهد الذي بينهم وبينه بالمواثيق، وهو طاعته واجتناب ما حرّم؛ فيتركون أوامره ويرتكبون نواهيه.",
+      "en": "They break Allah's covenant, the binding pledge between them and Him to obey Him and avoid what He forbade; they abandon His commands and commit what He prohibited.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويقطعون ما أمر الله به أن يوصل: أمرنا الله أن نصل ما بيننا وبينه بالإيمان، وما بيننا وبين رسوله، وما بيننا وبين الوالدين والأقارب وسائر الخلق.",
+      "en": "They sever what Allah ordered joined: He told us to keep the bond with Him through faith, with His Messenger, and with parents, relatives and all people by fulfilling their rights.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "المؤمنون وصلوا هذه الحقوق وقاموا بها، والفاسقون قطعوها ونبذوها وراء ظهورهم، وذلك هو الإفساد في الأرض.",
+      "en": "The believers keep these bonds and fulfil them; the defiant cut them and cast them behind their backs, and that is corruption on earth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك هم الخاسرون في الدنيا والآخرة؛ والخاسر من نقص حظه من رحمة الله بمعصيته، كما يخسر التاجر رأس ماله.",
+      "en": "Those are the losers in this world and the next; a loser is one who lessens his share of Allah's mercy by disobedience, as a merchant loses his capital.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 19,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:12",
+  "ayah_text_ar": "أَلَآ إِنَّهُمْ هُمُ ٱلْمُفْسِدُونَ وَلَـٰكِن لَّا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:12, retrieved 2026-12-09.",
+  "translation_en": "Unquestionably, it is they who are the corrupters, but they perceive [it] not.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هم المفسدون | تفسير البقرة (12)",
+  "title_en": "They are the corrupters | Tafsir of Al-Baqarah (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:12",
+      "retrieved": "2026-12-09",
+      "excerpt": "فإنه لا أعظم فسادا ممن كفر بآيات الله, وصد عن سبيل الله، وخادع الله وأولياءه, ووالى المحاربين لله ورسوله, وزعم مع ذلك أن هذا إصلاح ... لأنه يتضمن فساد ما على وجه الأرض من الحبوب والثمار والأشجار, والنبات, بما يحصل فيها من الآفات بسبب المعاصي ... ولأن الإصلاح في الأرض أن تعمر بطاعة الله والإيمان به, لهذا خلق الله الخلق, وأسكنهم في الأرض, وأدر لهم الأرزاق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:11, 2:12",
+      "retrieved": "2026-12-09",
+      "excerpt": "the hypocrites' behavior, and their claim that it is for peace, is itself mischief, although in their ignorance, they do not see it to be mischief"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قلب الله عليهم دعواهم: لا أعظم فساداً ممن كفر بآيات الله وصدّ عن سبيله ووالى المحاربين له ثم زعم أن هذا إصلاح.",
+      "en": "Allah turned their claim against them: no corruption is greater than denying His signs, blocking His path, allying with those who fight Him, and then calling it reform.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سلوكهم وزعمهم أنه إصلاح هو الفساد نفسه، ولكنهم لجهلهم لا يرونه فساداً.",
+      "en": "Their conduct and their claim that it is reform is itself the corruption, but in their ignorance they do not see it as such.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "المعاصي إفساد للأرض لأنها تفسد ما عليها من الزروع والثمار بما يحل بها من الآفات بسبب الذنوب.",
+      "en": "Sins corrupt the earth because they spoil its crops and fruits through the blights that sins bring down.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إصلاح الأرض أن تُعمر بطاعة الله والإيمان به؛ فلهذا خلق الله الخلق وأسكنهم فيها وأدرّ لهم الأرزاق.",
+      "en": "Reforming the earth means filling it with obedience to Allah and faith in Him; for this He created people, settled them on it, and poured out their provision.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

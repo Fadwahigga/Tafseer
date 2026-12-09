@@ -1,0 +1,76 @@
+{
+  "id": 41,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:34",
+  "ayah_text_ar": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ وَٱسْتَكْبَرَ وَكَانَ مِنَ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:34, retrieved 2026-12-09.",
+  "translation_en": "And [mention] when We said to the angels, \"Prostrate before Adam\"; so they prostrated, except for Iblees. He refused and was arrogant and became of the disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اسجدوا لآدم | تفسير البقرة (34)",
+  "title_en": "Prostrate to Adam | Tafsir of Al-Baqarah (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:34",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم أمرهم تعالى بالسجود لآدم; إكراما له وتعظيما; وعبودية لله تعالى ... فامتثلوا أمر الله; وبادروا كلهم بالسجود ... امتنع عن السجود; واستكبر عن أمر الله وعلى آدم ... وهذا الإباء منه والاستكبار; نتيجة الكفر الذي هو منطو عليه ... أن الله عرفهم فضل آدم بالعلم; وأنه أفضل صفة تكون في العبد ... أن الله أمرهم بالسجود لآدم; إكراما له; لما بان فضل علمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:34",
+      "retrieved": "2026-12-09",
+      "excerpt": "The obedience was for Allah and the prostration was before Adam ... Although Iblis was not an angel, he was trying - and pretending - to imitate the angels' behavior and deeds, and this is why he was also included in the command ... Iblis, the enemy of Allah, envied Adam because Allah honored Adam. He said, `I was created from fire, and he was created from clay.' Therefore, the first error ever committed was arrogance"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمر الله الملائكة بالسجود لآدم إكراماً له وتعظيماً، وعبودية لله؛ فالطاعة لله والسجود لآدم.",
+      "en": "Allah commanded the angels to prostrate to Adam in honor of him, and as an act of obedience to Allah; the obedience was to Allah and the prostration before Adam.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فامتثلوا وبادروا كلهم بالسجود إلا إبليس: امتنع واستكبر عن أمر الله وعلى آدم، وقال: أأسجد لمن خلقت طيناً؟",
+      "en": "They all complied and hastened to prostrate, except Iblis: he refused and was too proud for Allah's command and for Adam, saying, shall I prostrate to one You created from clay?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان إبليس من الجن، لكنه كان مع الملائكة يتشبه بهم فشمله الأمر؛ وكان إباؤه نتيجة الكفر الذي انطوى عليه.",
+      "en": "Iblis was of the jinn, but he was among the angels imitating them, so the command included him; his refusal came from the disbelief hidden within him.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: حسد إبليس آدم لما أكرمه الله، وقال: خُلقت من نار وخُلق من طين؛ فكان الكبر أول ذنب عُصي الله به.",
+      "en": "Qatadah said: Iblis envied Adam when Allah honored him, saying, I was created from fire and he from clay; so arrogance was the first sin ever committed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآيات فضيلة العلم: فبه عرّف الله الملائكة فضل آدم، وأمرهم بالسجود له لما بان فضل علمه.",
+      "en": "The verses show the excellence of knowledge: by it Allah showed the angels Adam's merit, and commanded them to prostrate to him once his knowledge was manifest.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

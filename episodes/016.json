@@ -1,0 +1,68 @@
+{
+  "id": 16,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:9",
+  "ayah_text_ar": "يُخَـٰدِعُونَ ٱللَّهَ وَٱلَّذِينَ ءَامَنُوا۟ وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:9, retrieved 2026-12-09.",
+  "translation_en": "They [think to] deceive Allāh and those who believe, but they deceive not except themselves and perceive [it] not.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يخادعون أنفسهم | تفسير البقرة (9)",
+  "title_en": "They only deceive themselves | Tafsir of Al-Baqarah (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "والمخادعة: أن يظهر المخادع لمن يخادعه شيئا, ويبطن خلافه لكي يتمكن من مقصوده ممن يخادع ... فعاد خداعهم على أنفسهم ... لأن الله تعالى لا يتضرر بخداعهم [شيئا] وعباده المؤمنون, لا يضرهم كيدهم شيئا ... وحصل لهم بذلك الخزي والفضيحة في الدنيا ... ثم في الآخرة لهم العذاب الأليم الموجع المفجع, بسبب كذبهم وكفرهم وفجورهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:8, 2:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "The hypocrites show belief outwardly while concealing disbelief. They think that by doing this, they will mislead Allah ... this is an indication of their total ignorance ... the hypocrites only deceive themselves by this behavior, although they are unaware of this fact"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المخادعة: أن يُظهر المخادع لمن يخادعه شيئاً ويبطن خلافه ليصل إلى مقصوده.",
+      "en": "Deception is to show someone one thing while hiding the opposite, in order to get what you want from them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يُظهر المنافقون الإيمان ويخفون الكفر، ويظنون أن ذلك يخفى على الله، وهذا من تمام جهلهم.",
+      "en": "The hypocrites show faith and conceal disbelief, imagining this misleads Allah, which only shows their complete ignorance.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "عاد خداعهم على أنفسهم؛ فالله لا يتضرر بخداعهم، والمؤمنون لا يضرهم كيدهم شيئاً.",
+      "en": "Their deception rebounds on themselves: Allah is not harmed by it, and their scheming does the believers no harm at all.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حصل لهم بذلك الخزي في الدنيا، ثم في الآخرة العذاب الأليم بسبب كذبهم وكفرهم، وهم من جهلهم لا يشعرون.",
+      "en": "They earned disgrace in this world and painful punishment in the next for their lying and disbelief, and in their ignorance they do not even perceive it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

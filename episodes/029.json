@@ -1,0 +1,70 @@
+{
+  "id": 29,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:22",
+  "ayah_text_ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًا وَٱلسَّمَآءَ بِنَآءً وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًا لَّكُمْ ۖ فَلَا تَجْعَلُوا۟ لِلَّهِ أَندَادًا وَأَنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:22, retrieved 2026-12-09.",
+  "translation_en": "[He] who made for you the earth a bed [spread out] and the sky a ceiling and sent down from the sky, rain and brought forth thereby fruits as provision for you. So do not attribute to Allāh equals while you know [that there is nothing similar to Him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا تجعلوا لله أنداداً | تفسير البقرة (22)",
+  "title_en": "Set up no rivals to Allah | Tafsir of Al-Baqarah (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:22",
+      "retrieved": "2026-12-09",
+      "excerpt": "فجعل لكم الأرض فراشا تستقرون عليها ... وجعل السماء بناء لمسكنكم ... المراد بالسماء هاهنا: السحاب، فأنزل منه تعالى ماء ... نظراء وأشباها من المخلوقين, فتعبدونهم كما تعبدون الله, وتحبونهم كما تحبون الله, وهم مثلكم, مخلوقون, مرزوقون مدبرون, لا يملكون مثقال ذرة في السماء ولا في الأرض ... فإذا كان كل أحد مقرا بأنه ليس له شريك في ذلك, فكذلك فليكن إقراره بأن [الله] لا شريك له في العبادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:21, 2:22",
+      "retrieved": "2026-12-09",
+      "excerpt": "He made the earth a resting place for them, just like the bed, stable with the firm mountains ... meaning, through the clouds, when they need the rain ... Hence, He alone deserves to be worshipped, and no one and nothing is to be associated with Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استدل على وجوب عبادته وحده بأنه ربكم الذي رباكم بالنعم: جعل الأرض فراشاً تستقرون عليها، والسماء بناءً لمسكنكم.",
+      "en": "The proof that He alone deserves worship is that He is your Lord who nurtured you with blessings: He made the earth a bed to settle on and the sky a roof over your dwelling.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنزل من السماء، أي السحاب، ماءً فأخرج به الحبوب والثمار رزقاً لكم، به تقتاتون وتعيشون.",
+      "en": "He sends down water from the sky, meaning the clouds, and brings out grains and fruits as provision by which you eat and live.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الأنداد: نظراء وأشباه من المخلوقين تُعبدون كما يُعبد الله وتُحبون كما يُحب الله، وهم مخلوقون مرزوقون لا يملكون مثقال ذرة.",
+      "en": "Rivals are peers and likenesses among creatures, worshipped as Allah is worshipped and loved as He is loved, though they are created, provided for, and own not an atom's weight.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنتم تعلمون أن الله لا شريك له في الخلق والرزق والتدبير؛ فكيف تعبدون معه غيره؟ ومن أقرّ بتوحيد الربوبية لزمه توحيد العبادة.",
+      "en": "You know Allah has no partner in creating, providing and governing, so how can you worship others with Him? Whoever admits He alone is Lord must admit He alone is worshipped.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,75 @@
+{
+  "id": 33,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:26",
+  "ayah_text_ar": "۞ إِنَّ ٱللَّهَ لَا يَسْتَحْىِۦٓ أَن يَضْرِبَ مَثَلًا مَّا بَعُوضَةً فَمَا فَوْقَهَا ۚ فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ فَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۖ وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ فَيَقُولُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًا ۘ يُضِلُّ بِهِۦ كَثِيرًا وَيَهْدِى بِهِۦ كَثِيرًا ۚ وَمَا يُضِلُّ بِهِۦٓ إِلَّا ٱلْفَـٰسِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:26, retrieved 2026-12-09.",
+  "translation_en": "Indeed, Allāh is not timid to present an example - that of a mosquito or what is smaller than it. And those who have believed know that it is the truth from their Lord. But as for those who disbelieve, they say, \"What did Allāh intend by this as an example?\" He misleads many thereby and guides many thereby. And He misleads not except the defiantly disobedient,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "مثل البعوضة | تفسير البقرة (26)",
+  "title_en": "The mosquito parable | Tafsir of Al-Baqarah (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:26",
+      "retrieved": "2026-12-09",
+      "excerpt": "لاشتمال الأمثال على الحكمة, وإيضاح الحق, والله لا يستحيي من الحق ... جوابا لمن أنكر ضرب الأمثال في الأشياء الحقيرة ... فيتفهمونها، ويتفكرون فيها ... فيعترضون ويتحيرون، فيزدادون كفرا إلى كفرهم ... الخارجين عن طاعة الله; المعاندين لرسل الله ... فاقتضت حكمته تعالى إضلالهم لعدم صلاحيتهم للهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:26, 2:27",
+      "retrieved": "2026-12-09",
+      "excerpt": "When Allah mentioned the flies and the spider in His Book, the people of misguidance said, `Why did Allah mention these things.' ... The mosquito lives as long as it needs food, but when it gets fat, it dies. This is also the example of people whom Allah mentioned in the Qur'an: when they acquire (and collect the delights of) the life of this world, Allah then takes them away."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يستحيي الله أن يضرب أي مثل كان، بعوضة فما فوقها، لأن الأمثال تشتمل على الحكمة وإيضاح الحق، والله لا يستحيي من الحق.",
+      "en": "Allah is not shy to give any example, a mosquito or larger, because parables carry wisdom and clarify the truth, and Allah is not shy of the truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "نزلت رداً على من أنكر ضرب الأمثال بالأشياء الحقيرة؛ قال قتادة: لما ذكر الله الذباب والعنكبوت قال أهل الضلالة: ما أراد الله بذكر هذا؟",
+      "en": "It answered those who objected to parables about small things. Qatadah said: when Allah mentioned the fly and the spider, the people of misguidance asked why He mentioned such things.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "المؤمنون يعلمون أنه الحق من ربهم فيتفهمونه ويزدادون إيماناً، والكافرون يعترضون ويتحيرون فيزدادون كفراً.",
+      "en": "The believers know it is the truth from their Lord, reflect on it and grow in faith; the disbelievers object and are confused and grow in disbelief.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما يضل به إلا الفاسقين: الخارجين عن طاعة الله المعاندين لرسله؛ فاقتضت حكمته إضلالهم لعدم صلاحيتهم للهدى.",
+      "en": "He misleads by it only the defiant: those who leave Allah's obedience and oppose His messengers. His wisdom lets them stray because they are unfit for guidance.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الربيع بن أنس: البعوضة تحيا ما احتاجت إلى الطعام، فإذا سمنت ماتت؛ وكذلك أقوام إذا امتلؤوا من الدنيا أخذهم الله.",
+      "en": "Al-Rabi ibn Anas said: the mosquito lives while it needs food and dies when it grows fat; so too some people, when they have their fill of this world, Allah takes them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

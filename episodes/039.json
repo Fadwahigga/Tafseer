@@ -1,0 +1,68 @@
+{
+  "id": 39,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:32",
+  "ayah_text_ar": "قَالُوا۟ سُبْحَـٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ ۖ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:32, retrieved 2026-12-09.",
+  "translation_en": "They said, \"Exalted are You; we have no knowledge except what You have taught us. Indeed, it is You who is the Knowing, the Wise.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا علم لنا إلا ما علمتنا | تفسير البقرة (32)",
+  "title_en": "No knowledge but what You taught | Tafsir of Al-Baqarah (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:32",
+      "retrieved": "2026-12-09",
+      "excerpt": "ننزهك من الاعتراض منا عليك, ومخالفة أمرك ... إياه, فضلا منك وجودا ... العليم الذي أحاط علما بكل شيء, فلا يغيب عنه ولا يعزب مثقال ذرة في السماوات والأرض ... فما خلق شيئا إلا لحكمة: ولا أمر بشيء إلا لحكمة، والحكمة: وضع الشيء في موضعه اللائق به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:31, 2:32, 2:33",
+      "retrieved": "2026-12-09",
+      "excerpt": "Here the angels are praising Allah's holiness, and perfection above every kind of deficiency, affirming that no creature could ever acquire any part of Allah's knowledge, except by His permission ... Most Wise about His creation, and He makes the wisest decisions, and He teaches and deprives whom He wills from knowledge"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا سبحانك: ننزهك عن الاعتراض عليك ومخالفة أمرك؛ لا علم لنا بوجه من الوجوه إلا ما علّمتنا فضلاً منك وجوداً.",
+      "en": "They said: Glory be to You. We declare You above any objection from us or defiance of Your command; we have no knowledge at all except what You taught us by Your grace.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هنا تنزّه الملائكة الله عن كل نقص، وتقرّ أن لا مخلوق ينال شيئاً من العلم إلا بإذنه وتعليمه.",
+      "en": "Here the angels declare Allah free of every deficiency and affirm that no creature gains any knowledge except by His permission and His teaching.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "العليم: الذي أحاط علمه بكل شيء، فلا يعزب عنه مثقال ذرة في السماوات والأرض.",
+      "en": "The Knowing: His knowledge encompasses everything, and not an atom's weight in the heavens or the earth escapes Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الحكيم: من له الحكمة التامة، فما خلق شيئاً ولا أمر بشيء إلا لحكمة؛ والحكمة وضع الشيء في موضعه اللائق به.",
+      "en": "The Wise: His wisdom is complete, so He created nothing and commanded nothing except for a wise purpose; wisdom is putting each thing in its proper place.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

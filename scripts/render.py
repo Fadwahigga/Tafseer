@@ -108,10 +108,21 @@ def slide_title(ep):
 
 
 def slide_ayah(ep):
+    """Ayah text plus translation, shrunk to the largest size that fits and vertically centred."""
     img, d = new_frame()
-    y = draw_ar(d, ep["ayah_text_ar"], 300, 96, GOLD, line_gap=1.7)
-    if ep.get("translation_en"):
-        y = draw_en(d, ep["translation_en"], y + 50, 44, WHITE)
+    tr = ep.get("translation_en")
+    top, bottom = 140, H - 210
+    for size in range(96, 47, -4):
+        tr_size = 44 if size >= 80 else 36
+        h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.7)
+        if tr:
+            h += 50 + len(textwrap.wrap(tr, width=64)) * int(tr_size * 1.4) + 20 + int(30 * 1.4)
+        if h <= bottom - top:
+            break
+    y = top + max(0, (bottom - top - h) // 2)
+    y = draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.7)
+    if tr:
+        y = draw_en(d, tr, y + 50, tr_size, WHITE)
         ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
         draw_en(d, ed, y + 20, 30, MUTED)
     draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 150, 38, MUTED)

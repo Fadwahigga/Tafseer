@@ -1,0 +1,68 @@
+{
+  "id": 38,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:31",
+  "ayah_text_ar": "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَـٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَـٰٓؤُلَآءِ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:31, retrieved 2026-12-09.",
+  "translation_en": "And He taught Adam the names - all of them. Then He showed them to the angels and said, \"Inform Me of the names of these, if you are truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وعلّم آدم الأسماء | تفسير البقرة (31)",
+  "title_en": "He taught Adam the names | Tafsir of Al-Baqarah (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:31",
+      "retrieved": "2026-12-09",
+      "excerpt": "أراد الله تعالى, أن يبين لهم من فضل آدم, ما يعرفون به فضله, وكمال حكمة الله وعلمه ... فعلمه الاسم والمسمى, أي: الألفاظ والمعاني, حتى المكبر من الأسماء كالقصعة، والمصغر كالقصيعة ... امتحانا لهم, هل يعرفونها أم لا؟ ... في قولكم وظنكم, أنكم أفضل من هذا الخليفة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:31, 2:32, 2:33",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah stated the virtue of Adam above the angels, because He taught Adam, rather than them, the names of everything ... the names that people use, such as human, animal, sky, earth, land, sea, horse, donkey, and so forth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أشار قول الملائكة إلى فضلهم على الخليفة، أراد الله أن يبين لهم من فضل آدم ما يعرفون به كمال حكمته وعلمه.",
+      "en": "Since the angels' words hinted that they were better than the successor, Allah chose to show them Adam's merit, and with it the perfection of His own wisdom and knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "علّمه أسماء الأشياء ومسمياتها، الألفاظ والمعاني، حتى المكبر من الأسماء كالقصعة والمصغر كالقصيعة.",
+      "en": "He taught him the names of things and the things themselves, words and meanings, down to a large bowl and a small one.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: هي الأسماء التي يتعارف بها الناس: إنسان، ودابة، وسماء، وأرض، وبر، وبحر، وفرس، وحمار، وأشباه ذلك.",
+      "en": "Ibn Abbas said: they are the names people use, such as human, animal, sky, earth, land, sea, horse, donkey, and the like.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم عرض المسميات على الملائكة امتحاناً لهم: أنبئوني بأسماء هؤلاء إن كنتم صادقين في ظنكم أنكم أفضل من هذا الخليفة.",
+      "en": "Then He showed the things to the angels as a test: tell Me their names if you are right in thinking you are better than this successor.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
