@@ -1,0 +1,62 @@
+{
+  "id": 521,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:28",
+  "ayah_text_ar": "يُرِيدُ ٱللَّهُ أَن يُخَفِّفَ عَنكُمْ ۚ وَخُلِقَ ٱلْإِنسَـٰنُ ضَعِيفًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:28, retrieved 2026-12-10.",
+  "translation_en": "And Allāh wants to lighten for you [your difficulties]; and mankind was created weak.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريد الله أن يخفف عنكم وخلق الإنسان ضعيفا | تفسير النساء (28)",
+  "title_en": "Allah wants to lighten your burden; man was created weak | Tafsir of An-Nisa (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "ثم مع حصول المشقة في بعض الشرائع أباح لكم ما تقتضيه حاجتكم، كالميتة والدم ونحوهما للمضطر، وكتزوج الأمة للحر بتلك الشروط السابقة ... وعلمه وحكمته بضعف الإنسان من جميع الوجوه، ضعف البنية، وضعف الإرادة، وضعف العزيمة، وضعف الإيمان، وضعف الصبر، فناسب ذلك أن يخفف الله عنه، ما يضعف عنه وما لا يطيقه إيمانه وصبره وقوته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:26, 4:27, 4:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is why Allah has allowed free men to marry slave girls under certain conditions, as Mujahid and others have stated. ... and this is why it is suitable in his case that the commands are made easy for him, because of his weakness and feebleness. ... (and man was created weak), \"Concerning women\". Waki` said, \"Man's mind leaves when women are involved.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يريد الله أن يخفف عنكم بسهولة ما أمركم به وما نهاكم عنه، ثم مع حصول المشقة في بعض الشرائع أباح لكم ما تقتضيه حاجتكم، كالميتة للمضطر، وكتزوج الأمة للحر بتلك الشروط السابقة.",
+      "en": "Allah wants to lighten your burden through the ease of what He commands and forbids; and where some rulings bring hardship, He allowed what your need requires, like carrion for the desperate, and a free man marrying a slave woman under the conditions just given.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك لرحمته التامة وإحسانه الشامل وعلمه بضعف الإنسان من جميع الوجوه: ضعف البنية، وضعف الإرادة، وضعف العزيمة، وضعف الإيمان، وضعف الصبر، فناسب أن يخفف الله عنه ما لا يطيقه.",
+      "en": "That is from His complete mercy, all-embracing kindness, and knowledge of man's weakness in every respect: weak in body, weak in will, weak in resolve, weak in faith, weak in patience; so it befits Allah to lighten for him what he cannot bear.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وخلق الإنسان ضعيفا: قال طاوس: ضعيفا في أمر النساء، وقال وكيع: يذهب عقل الرجل عند النساء.",
+      "en": "And man was created weak: Tawus said, weak in the matter of women, and Waki said, a man's mind leaves him where women are concerned.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

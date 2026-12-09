@@ -1,0 +1,63 @@
+{
+  "id": 508,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:15",
+  "ayah_text_ar": "وَٱلَّـٰتِى يَأْتِينَ ٱلْفَـٰحِشَةَ مِن نِّسَآئِكُمْ فَٱسْتَشْهِدُوا۟ عَلَيْهِنَّ أَرْبَعَةً مِّنكُمْ ۖ فَإِن شَهِدُوا۟ فَأَمْسِكُوهُنَّ فِى ٱلْبُيُوتِ حَتَّىٰ يَتَوَفَّىٰهُنَّ ٱلْمَوْتُ أَوْ يَجْعَلَ ٱللَّهُ لَهُنَّ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:15, retrieved 2026-12-10.",
+  "translation_en": "Those who commit immorality [i.e., unlawful sexual intercourse] of your women - bring against them four [witnesses] from among you. And if they testify, confine them [i.e., the guilty women] to houses until death takes them or Allāh ordains for them [another] way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واللاتي يأتين الفاحشة من نسائكم فاستشهدوا عليهن أربعة | تفسير النساء (15)",
+  "title_en": "Four witnesses, then confinement, until Allah opened a way | Tafsir of An-Nisa (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:15",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: الزنا، ووصفها بالفاحشة لشناعتها وقبحها. { فَاسْتَشْهِدُوا عَلَيْهِنَّ أَرْبَعَةً مِنْكُمْ } أي: من رجالكم المؤمنين العدول ... أي: احبسوهن عن الخروج الموجب للريبة. وأيضا فإن الحبس من جملة العقوبات ... فكان الأمر في أول الإسلام كذلك حتى جعل الله لهن سبيلا، وهو رجم المحصن وجلد غير المحصن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:15, 4:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "At the begining of Islam, the ruling was that if a woman commits adultery as stipulated by sufficient proof, she was confined to her home, without leave, until she died. ... `Some other way' mentioned here is the abrogation of this ruling that came later. ... (Take from me, take from me. Allah has made some other way for them: the (unmarried) gets a hundred lashes and banishment for one year, while the (married) gets a hundred lashes and stoning to death.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "النساء اللاتي يأتين الفاحشة، أي الزنا، ووصفها بالفاحشة لشناعتها وقبحها، فاستشهدوا عليهن أربعة من رجالكم المؤمنين العدول.",
+      "en": "Women who commit the indecency, meaning fornication, called indecency for its vileness and ugliness: bring against them four witnesses from your upright believing men.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن شهدوا فأمسكوهن في البيوت: احبسوهن عن الخروج الموجب للريبة، والحبس من جملة العقوبات، حتى يتوفاهن الموت، وهذا منتهى الحبس، أو يجعل الله لهن سبيلا، طريقا غير الحبس.",
+      "en": "If they testify, confine them to the houses: keep them from going out in ways that invite suspicion, confinement itself being a punishment, until death takes them, which is the end of the confinement, or Allah makes a way for them, a path other than confinement.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكان الأمر كذلك في أول الإسلام حتى جعل الله لهن سبيلا؛ قال النبي: خذوا عني، قد جعل الله لهن سبيلا: البكر بالبكر جلد مائة وتغريب عام، والثيب بالثيب جلد مائة والرجم.",
+      "en": "So it was at the start of Islam until Allah made a way for them. The Prophet said: take it from me, Allah has made a way for them: the unmarried with the unmarried, a hundred lashes and a year's banishment; the married with the married, a hundred lashes and stoning.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 513,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:20",
+  "ayah_text_ar": "وَإِنْ أَرَدتُّمُ ٱسْتِبْدَالَ زَوْجٍ مَّكَانَ زَوْجٍ وَءَاتَيْتُمْ إِحْدَىٰهُنَّ قِنطَارًا فَلَا تَأْخُذُوا۟ مِنْهُ شَيْـًٔا ۚ أَتَأْخُذُونَهُۥ بُهْتَـٰنًا وَإِثْمًا مُّبِينًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:20, retrieved 2026-12-10.",
+  "translation_en": "But if you want to replace one wife with another and you have given one of them a great amount [in gifts], do not take [back] from it anything. Would you take it in injustice and manifest sin?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن أردتم استبدال زوج مكان زوج وآتيتم إحداهن قنطارا | تفسير النساء (20)",
+  "title_en": "Do not take back the dowry when replacing a wife | Tafsir of An-Nisa (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ فَلَا تَأْخُذُوا مِنْهُ شَيْئًا } بل وفروه لهن ولا تمطلوا بهن ... وفي هذه الآية دلالة على عدم تحريم كثرة المهر، مع أن الأفضل واللائق الاقتداءُ بالنبي صلى الله عليه وسلم في تخفيف المهر ... فإن هذا لا يحل ولو تحيلتم عليه بأنواع الحيل، فإن إثمه واضح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:19, 4:20, 4:21, 4:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Ayah commands: When one of you wants to divorce a wife and marry another one, he must not take any portion of the dowry he gave to the first wife, even if it were a Qintar of money. ... He said, `O Allah! Forgive me...' He then went back and stood up on the Minbar saying, `I had prohibited you from paying more than four hundred Dirhams in a dowry for women. So, let everyone pay what he likes from his money.\"'"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "متى أردتم استبدال زوج مكان زوج، أي تطليق زوجة وتزوج أخرى، فلا حرج عليكم، ولكن إذا آتيتم إحداهن قنطارا، أي مالا كثيرا، فلا تأخذوا منه شيئا، بل وفروه لهن ولا تمطلوا بهن.",
+      "en": "When you want to replace one wife with another, divorcing one and marrying another, there is no blame on you; but if you gave one of them a qintar, a great sum, take nothing of it back. Pay it to them in full and do not delay them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية دلالة على عدم تحريم كثرة المهر، مع أن الأفضل الاقتداء بالنبي في تخفيفه؛ فقد نهى عمر عن المغالاة في الصداق، فذكرته امرأة بهذه الآية، فقال: اللهم غفرا، ورجع عن نهيه.",
+      "en": "The verse shows a large dowry is not forbidden, though it is better to follow the Prophet in keeping it light. Umar once forbade excessive dowries, and a woman reminded him of this verse; he said, O Allah, forgive me, and withdrew his prohibition.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أتأخذونه بهتانا وإثما مبينا: فإن هذا لا يحل ولو تحيلتم عليه بأنواع الحيل، فإن إثمه واضح.",
+      "en": "Would you take it by slander and open sin? This is not lawful, however many devices you contrive for it, for its sinfulness is plain.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

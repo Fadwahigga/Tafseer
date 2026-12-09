@@ -1,0 +1,68 @@
+{
+  "id": 500,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:7",
+  "ayah_text_ar": "لِّلرِّجَالِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ وَلِلنِّسَآءِ نَصِيبٌ مِّمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ ۚ نَصِيبًا مَّفْرُوضًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:7, retrieved 2026-12-10.",
+  "translation_en": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "للرجال نصيب وللنساء نصيب مما ترك الوالدان والأقربون | تفسير النساء (7)",
+  "title_en": "Men have a share, and women have a share | Tafsir of An-Nisa (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "فأراد الرب الرحيم الحكيم أن يشرع لعباده شرعًا، يستوي فيه رجالهم ونساؤهم، وأقوياؤهم وضعفاؤهم ... وقدم بين يدي ذلك أمرا مجملا لتتوطَّن على ذلك النفوس. فيأتي التفصيل بعد الإجمال، قد تشوفت له النفوس، وزالت الوحشة التي منشؤها العادات القبيحة ... فأزال ذلك بقوله: { مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ } فتبارك الله أحسن الحاكمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:10, 4:7, 4:8, 4:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "Sa`id bin Jubayr and Qatadah said, \"The idolators used to give adult men a share of inheritance and deprive women and children of it. ... Therefore, everyone is equal in Allah's decision to inherit, even though their shares vary according to the degree of their relationship to the deceased, whether being a relative, spouse, etc. ... `O Messenger of Allah! I have two daughters whose father died, and they do not own anything.' So Allah revealed;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كان العرب في الجاهلية لا يورثون الضعفاء كالنساء والصبيان، ويجعلون الميراث للرجال الأقوياء لأنهم بزعمهم أهل الحرب والقتال؛ فأراد الرب الرحيم أن يشرع لعباده شرعا يستوي فيه رجالهم ونساؤهم.",
+      "en": "The Arabs of the age of ignorance gave no inheritance to the weak, such as women and children, and kept it for strong men who, they claimed, were the people of war and battle. So the Merciful Lord willed to legislate for His servants a law in which men and women stand equal.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقدم بين يدي ذلك أمرا مجملا لتتوطن عليه النفوس، فيأتي التفصيل بعد الإجمال وقد تشوفت له النفوس وزالت الوحشة التي منشؤها العادات القبيحة.",
+      "en": "He first stated the matter in general terms so that souls would settle on it; then the detail comes after the summary, when hearts are ready for it and the unease born of ugly customs has faded.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالكل سواء في أصل الإرث وإن تفاوتت أنصباؤهم؛ وروي أن أم كجة جاءت النبي فقالت: يا رسول الله، لي ابنتان مات أبوهما وليس لهما شيء، فأنزل الله: للرجال نصيب مما ترك الوالدان والأقربون.",
+      "en": "All are equal in the basic right to inherit, though their shares differ. It is related that Umm Kujjah came to the Prophet and said: Messenger of Allah, I have two daughters whose father has died and they own nothing. So Allah revealed: men have a share of what parents and relatives leave.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نصيبا مفروضا: قد قدره العليم الحكيم، لا هو راجع إلى العرف والعادة؛ وأزال توهم أن النساء والولدان ليس لهم نصيب إلا من المال الكثير بقوله: مما قل منه أو كثر، فتبارك الله أحسن الحاكمين.",
+      "en": "An obligatory share: fixed by the All-Knowing, the Wise, not left to custom and habit. He removed the notion that women and children have a share only in large estates with His words, be it little or much. Blessed is Allah, the best of judges.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

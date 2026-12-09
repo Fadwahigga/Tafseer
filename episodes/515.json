@@ -1,0 +1,62 @@
+{
+  "id": 515,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:22",
+  "ayah_text_ar": "وَلَا تَنكِحُوا۟ مَا نَكَحَ ءَابَآؤُكُم مِّنَ ٱلنِّسَآءِ إِلَّا مَا قَدْ سَلَفَ ۚ إِنَّهُۥ كَانَ فَـٰحِشَةً وَمَقْتًا وَسَآءَ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:22, retrieved 2026-12-10.",
+  "translation_en": "And do not marry those [women] whom your fathers married, except what has already occurred. Indeed, it was an immorality and hateful [to Allāh] and was evil as a way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تنكحوا ما نكح آباؤكم من النساء | تفسير النساء (22)",
+  "title_en": "Do not marry women your fathers married | Tafsir of An-Nisa (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لا تتزوجوا من النساء ما تزوجهن آباؤكم أي: الأب وإن علا ... أي: بئس الطريق طريقا لمن سلكه لأن هذا من عوائد الجاهلية، التي جاء الإسلام بالتنزه عنها والبراءة منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:19, 4:20, 4:21, 4:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "A woman becomes ineligible for the son of her husband as soon as the marriage contract is conducted, and there is a consensus on this ruling. ... \"During the time of Jahiliyyah, the people used to prohibit what Allah prohibits (concerning marriage), except marrying the stepmother and taking two sisters as rival wives. ... It is a sin itself and causes the son to hate his father after he marries his wife."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تتزوجوا من النساء ما تزوجهن آباؤكم، الأب وإن علا، إكراما للآباء واحتراما لهم؛ وتحرم زوجة الأب على ابنه بمجرد العقد وإن لم يدخل بها، بالإجماع.",
+      "en": "Do not marry women whom your fathers married, the father and any ancestor above him, in honour and respect of fathers. A father's wife becomes forbidden to his son by the contract alone, even without consummation, by consensus.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: كان أهل الجاهلية يحرمون ما يحرم إلا امرأة الأب والجمع بين الأختين، فأنزل الله: ولا تنكحوا ما نكح آباؤكم من النساء، وأن تجمعوا بين الأختين.",
+      "en": "Ibn Abbas said: the people of ignorance held forbidden what is forbidden, except the father's wife and marrying two sisters at once, so Allah sent down: do not marry women your fathers married, and: nor two sisters together.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه كان فاحشة، أمرا قبيحا يعظم قبحه، ومقتا من الله لكم ومن الخلق، بل يمقت بسبب ذلك الابن أباه، وساء سبيلا، بئس الطريق لمن سلكه، لأنه من عوائد الجاهلية التي جاء الإسلام بالبراءة منها.",
+      "en": "It was an indecency, an ugly thing of magnified ugliness, and hateful to Allah and to people; it even makes a son hate his father; and an evil way, a wretched path for whoever takes it, being a custom of ignorance that Islam came to disown.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
