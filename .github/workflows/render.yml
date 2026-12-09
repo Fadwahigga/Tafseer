@@ -1,11 +1,16 @@
 name: Render and upload daily episode
 
-# Runs every day at 17:00 UTC (8 PM Riyadh) and can be started by hand.
+# Runs five times a day at 9 AM, 12 PM, 3 PM, 6 PM and 9 PM Riyadh time (UTC+3),
+# one episode per run, and can be started by hand.
 # Order: pick episode -> source check (gate) -> render -> save artifact -> upload to YouTube.
 # If the source check fails, nothing is rendered or uploaded.
 on:
   schedule:
-    - cron: "0 17 * * *"
+    - cron: "0 6 * * *"    # 9 AM Riyadh
+    - cron: "0 9 * * *"    # 12 PM Riyadh
+    - cron: "0 12 * * *"   # 3 PM Riyadh
+    - cron: "0 15 * * *"   # 6 PM Riyadh
+    - cron: "0 18 * * *"   # 9 PM Riyadh
   workflow_dispatch:
     inputs:
       episode:
