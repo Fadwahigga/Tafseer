@@ -1,0 +1,67 @@
+{
+  "id": 106,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:99",
+  "ayah_text_ar": "وَلَقَدْ أَنزَلْنَآ إِلَيْكَ ءَايَـٰتٍۭ بَيِّنَـٰتٍ ۖ وَمَا يَكْفُرُ بِهَآ إِلَّا ٱلْفَـٰسِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:99, retrieved 2026-12-09.",
+  "translation_en": "And We have certainly revealed to you verses [which are] clear proofs, and no one would deny them except the defiantly disobedient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آيات بينات | تفسير البقرة (99)",
+  "title_en": "Clear signs | Tafsir of Al-Baqarah (99)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:99/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:99",
+      "retrieved": "2026-12-09",
+      "excerpt": "تحصل بها الهداية لمن استهدى, وإقامة الحجة على من عاند ... لا يمتنع من قبولها إلا من فسق عن أمر الله, وخرج عن طاعة الله, واستكبر غاية التكبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:99/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:100, 2:101, 2:102, 2:103, 2:99",
+      "retrieved": "2026-12-09",
+      "excerpt": "We have sent to you, O Muhammad, clear signs that testify to your prophethood ... You recite and convey this Book to them day and night, although you are an Ummi (unlettered) who never read a book. Yet, you inform them of what they have (in their own Books)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أنزلنا إليك آيات بينات تحصل بها الهداية لمن استهدى، وإقامة الحجة على من عاند.",
+      "en": "We sent down to you clear signs by which guidance reaches whoever seeks it, and the proof is established against whoever is obstinate.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن جرير: أرسلنا إليك يا محمد علامات واضحة تشهد بنبوتك، وهي في كتاب الله الذي يذكر أسرار علم اليهود وما كتموه وأخبار أوائلهم.",
+      "en": "Ibn Jarir said: We sent you, Muhammad, clear signs testifying to your prophethood, in Allah's Book, which tells the secrets of the Jews' knowledge, what they hid, and their early history.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: تتلو عليهم هذا الكتاب ليلاً ونهاراً وأنت أمي لم تقرأ كتاباً قط، وتخبرهم بما في كتبهم؛ فذلك حجة عليهم لو كانوا يعلمون.",
+      "en": "Ibn Abbas said: you recite this Book to them day and night though you are unlettered and never read a book, and you tell them what is in their own Books; that is a proof against them, if they but knew.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يكفر بها إلا الفاسقون: فلا يمتنع من قبولها إلا من فسق عن أمر الله، وخرج عن طاعته، واستكبر غاية التكبر.",
+      "en": "None deny them but the defiantly disobedient: only one who has rebelled against Allah's command, left His obedience and reached the height of arrogance refuses them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

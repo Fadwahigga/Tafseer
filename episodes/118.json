@@ -1,0 +1,62 @@
+{
+  "id": 118,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:111",
+  "ayah_text_ar": "وَقَالُوا۟ لَن يَدْخُلَ ٱلْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَـٰرَىٰ ۗ تِلْكَ أَمَانِيُّهُمْ ۗ قُلْ هَاتُوا۟ بُرْهَـٰنَكُمْ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:111, retrieved 2026-12-09.",
+  "translation_en": "And they say, \"None will enter Paradise except one who is a Jew or a Christian.\" That is [merely] their wishful thinking. Say, \"Produce your proof, if you should be truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هاتوا برهانكم | تفسير البقرة (111)",
+  "title_en": "Produce your proof | Tafsir of Al-Baqarah (111)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:111/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:111",
+      "retrieved": "2026-12-09",
+      "excerpt": "ادَّعى كلٌّ من اليهود والنصارى أن الجنة خاصة بطائفته لا يدخلها غيرهم، تلك أوهامهم الفاسدة ... أحضروا دليلكم على صحة ما تدَّعون إن كنتم صادقين في دعواكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:111, 2:112, 2:113",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah refuted this false claim and informed them that they will be punished because of their sins ... These are wishes that they wished Allah would answer, without basis ... Bring the evidence that supports your statement"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ادعى كل من اليهود والنصارى أن الجنة خاصة بطائفته لا يدخلها غيرهم؛ تلك أوهامهم الفاسدة.",
+      "en": "The Jews and the Christians each claimed that Paradise belongs to their own group alone and no one else enters it; those are their corrupt illusions.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تلك أمانيهم: قال أبو العالية: أماني تمنوها على الله بغير حق.",
+      "en": "That is their wishful thinking: Abu al-Aliyah said, wishes they hoped Allah would grant, without any basis.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل هاتوا برهانكم: أحضروا دليلكم على صحة ما تدعون إن كنتم صادقين في دعواكم؛ قال قتادة: هاتوا بينة قولكم.",
+      "en": "Say, produce your proof: bring your evidence for what you claim, if you are truthful; Qatadah said, bring the evidence that supports your statement.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

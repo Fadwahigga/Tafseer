@@ -1,0 +1,68 @@
+{
+  "id": 126,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:119",
+  "ayah_text_ar": "إِنَّآ أَرْسَلْنَـٰكَ بِٱلْحَقِّ بَشِيرًا وَنَذِيرًا ۖ وَلَا تُسْـَٔلُ عَنْ أَصْحَـٰبِ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:119, retrieved 2026-12-09.",
+  "translation_en": "Indeed, We have sent you, [O Muḥammad], with the truth as a bringer of good tidings and a warner, and you will not be asked about the companions of Hellfire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بشيراً ونذيراً | تفسير البقرة (119)",
+  "title_en": "A bringer of good news and a warner | Tafsir of Al-Baqarah (119)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:119/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:119",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهي ترجع إلى ثلاثة أمور: الأول: في نفس إرساله, والثاني: في سيرته وهديه ودله، والثالث: في معرفة ما جاء به من القرآن والسنة ... فمن حكمته ورحمته بعباده, أن أرسل إليهم هذا الرسول العظيم, يأمرهم بعبادة الرحمن وحده لا شريك له, فبمجرد رسالته يعرف العاقل صدقه ... عرف أنها لا تكون إلا أخلاق الأنبياء الكاملين ... أي لمن أطاعك بالسعادة الدنيوية والأخروية ... أي: لست مسئولا عنهم, إنما عليك البلاغ, وعلينا الحساب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:119/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:119",
+      "retrieved": "2026-12-09",
+      "excerpt": "You are not harsh, nor hard, nor obnoxious in the bazaars. He does not reward the evil deed with an evil deed. Rather, he forgives and pardons ... We shall not ask you about the disbelief of those who rejected you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنا أرسلناك بالحق: آية جامعة للآيات الدالة على صدقه ﷺ، وهي ترجع إلى ثلاثة أمور: نفس إرساله، وسيرته وهديه، ومعرفة ما جاء به من القرآن والسنة.",
+      "en": "We sent you with the truth: a verse gathering the proofs of the Prophet's truthfulness, which come down to three: the fact of his being sent, his life and conduct, and knowledge of what he brought, the Quran and the Sunnah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن حكمته ورحمته بعباده أن أرسل إليهم هذا الرسول العظيم يأمرهم بعبادة الرحمن وحده، فبمجرد رسالته يعرف العاقل صدقه؛ ومن عرف سيرته عرف أنها لا تكون إلا أخلاق الأنبياء الكاملين.",
+      "en": "Of His wisdom and mercy He sent this great Messenger calling to worship of the Merciful alone, so a reasonable person knows his truth from the message itself; whoever knows his life knows such character belongs only to perfect prophets.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي التوراة وصفه: ليس بفظ ولا غليظ ولا صخاب في الأسواق، ولا يجزي بالسيئة السيئة ولكن يعفو ويصفح.",
+      "en": "The Torah describes him: not harsh, not hard, not loud in the markets; he does not repay evil with evil but forgives and pardons.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بشيراً لمن أطاعك بالسعادة الدنيوية والأخروية، ونذيراً لمن عصاك بالشقاوة والهلاك؛ ولا تُسأل عن أصحاب الجحيم: لست مسؤولاً عنهم، إنما عليك البلاغ وعلينا الحساب.",
+      "en": "A bringer of good news of happiness in both worlds to those who obey you, a warner of misery and ruin to those who disobey; you are not asked about the people of the Fire: you are not answerable for them, yours is to convey and Ours to reckon.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

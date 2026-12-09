@@ -1,0 +1,68 @@
+{
+  "id": 115,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:108",
+  "ayah_text_ar": "أَمْ تُرِيدُونَ أَن تَسْـَٔلُوا۟ رَسُولَكُمْ كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ ۗ وَمَن يَتَبَدَّلِ ٱلْكُفْرَ بِٱلْإِيمَـٰنِ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:108, retrieved 2026-12-09.",
+  "translation_en": "Or do you intend to ask your Messenger as Moses was asked before? And whoever exchanges faith for disbelief has certainly strayed from the soundness of the way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كما سئل موسى من قبل | تفسير البقرة (108)",
+  "title_en": "As Moses was asked before | Tafsir of Al-Baqarah (108)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:108/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:108",
+      "retrieved": "2026-12-09",
+      "excerpt": "أن تطلبوا من رسولكم محمد صلى الله عليه وسلم أشياء بقصد العناد والمكابرة، كما طُلِبَ مثل ذلك من موسى ... من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضَّلال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:108/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:108",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah criticized those who ask the Messenger of Allah ﷺ about a certain matter just for the purpose of being difficult, just as the Children of Israel asked Musa out of stubbornness, rejection and rebellion ... O Muhammad! Bring us a Book sent down from heaven and which we could read, and make some rivers flow for us, then we will follow you and believe in you ... Allah forbade the believers from asking the Prophet numerous questions about matters that did not occur yet ... those before you were only destroyed because of their excessive questioning and disputing with their Prophets"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم تريدون أن تطلبوا من رسولكم أشياء بقصد العناد والمكابرة، كما طُلب مثل ذلك من موسى؟",
+      "en": "Or do you want to demand things from your Messenger out of obstinacy and defiance, as the like was demanded of Moses?",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال رافع بن حريملة أو وهب بن زيد: يا محمد، ائتنا بكتاب تنزله علينا من السماء نقرؤه، وفجّر لنا أنهاراً نتبعك ونصدقك؛ فأنزل الله هذه الآية.",
+      "en": "Rafi ibn Huraymilah or Wahb ibn Zayd said: Muhammad, bring us a Book sent down from heaven that we can read, and make rivers flow for us, then we will follow and believe you; so Allah sent down this verse.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية نهي المؤمنين عن كثرة سؤال النبي ﷺ عما لم يقع؛ قال ﷺ: ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم واختلافهم على أنبيائهم.",
+      "en": "The verse also forbids the believers from pestering the Prophet with questions about what has not happened; he said: leave me as I leave you, for those before you perished through their many questions and their disputes with their prophets.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يتبدل الكفر بالإيمان: من يختر الكفر ويترك الإيمان فقد خرج عن صراط الله المستقيم إلى الجهل والضلال.",
+      "en": "Whoever exchanges faith for disbelief, choosing disbelief and leaving faith, has left Allah's straight path for ignorance and misguidance.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

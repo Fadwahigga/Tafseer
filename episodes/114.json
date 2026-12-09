@@ -1,0 +1,68 @@
+{
+  "id": 114,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:107",
+  "ayah_text_ar": "أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَمَا لَكُم مِّن دُونِ ٱللَّهِ مِن وَلِىٍّ وَلَا نَصِيرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:107, retrieved 2026-12-09.",
+  "translation_en": "Do you not know that to Allāh belongs the dominion of the heavens and the earth and [that] you have not besides Allāh any protector or any helper?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "له ملك السماوات والأرض | تفسير البقرة (107)",
+  "title_en": "His is the dominion | Tafsir of Al-Baqarah (107)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:107/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:107",
+      "retrieved": "2026-12-09",
+      "excerpt": "أنَّ الله تعالى هو المالك المتصرف في السموات والأرض؟ يفعل ما يشاء، ويحكم ما يريد، ويأمر عباده وينهاهم كيفما شاء، وعليهم الطاعة والقَبول ... وليعلم من عصى أن ليس لأحد من دون الله من وليٍّ يتولاهم، ولا نصير يمنعهم من عذاب الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:106, 2:107",
+      "retrieved": "2026-12-09",
+      "excerpt": "Do you not know, O Muhammad, that I alone own the heavens and the earth and that I decide whatever I will in them ... Allah thus proclaimed to the Jews that He owns the heavens and earth and also all authority in them ... Hence, perfect obedience is realized by adhering to His commands, following His Messengers, believing in what ever they convey, implementing their commands and avoiding what they prohibit"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم تعلم أن الله هو المالك المتصرف في السماوات والأرض؟ يفعل ما يشاء ويحكم ما يريد، ويأمر عباده وينهاهم كيفما شاء، وعليهم الطاعة والقبول.",
+      "en": "Do you not know that Allah alone owns and disposes of the heavens and the earth? He does what He wills, rules as He wishes, commands and forbids His servants as He pleases, and they must obey and accept.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي ذلك رد على اليهود الذين أنكروا النسخ: فمن ملك السماوات والأرض فله أن يأمر وينهى وينسخ ما يشاء ويثبت ما يشاء.",
+      "en": "This refutes the Jews who denied abrogation: He who owns the heavens and the earth may command, forbid, abrogate what He wills and keep what He wills.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما لكم من دون الله من ولي ولا نصير: فليعلم من عصى أن ليس لأحد من دون الله وليٌّ يتولاه ولا نصير يمنعه من عذاب الله.",
+      "en": "You have no protector or helper besides Allah: let the disobedient know that no one has, apart from Allah, a guardian to care for him or a helper to shield him from Allah's punishment.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فكمال الطاعة أن يلتزم العبد أوامر الله ويتبع رسله ويصدق ما جاؤوا به ويجتنب ما نهوا عنه.",
+      "en": "Perfect obedience is for the servant to hold to Allah's commands, follow His messengers, believe what they bring, and avoid what they forbid.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

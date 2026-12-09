@@ -1,0 +1,60 @@
+{
+  "id": 129,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:122",
+  "ayah_text_ar": "يَـٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَنِّى فَضَّلْتُكُمْ عَلَى ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:122, retrieved 2026-12-09.",
+  "translation_en": "O Children of Israel, remember My favor which I have bestowed upon you and that I preferred you over the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اذكروا نعمتي | تفسير البقرة (122)",
+  "title_en": "Remember My favor | Tafsir of Al-Baqarah (122)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:122/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:122",
+      "retrieved": "2026-12-09",
+      "excerpt": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فَضَّلتكم على عالَمي زمانكم بكثرة أنبيائكم، وما أُنزل عليهم من الكتب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:122/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:122, 2:123",
+      "retrieved": "2026-12-09",
+      "excerpt": "it is mentioned here to emphisize the importance of following the Ummi Prophet and Messenger, who is described for the People of the Scriptures in their Books by his characteristics, name, the good news about him and the description of his Ummah ... Allah warned them against concealing this information, which is among the favors that Allah granted them ... They should not envy their cousins, the Arabs, for what Allah has given them, the Final Messenger of Allah ﷺ being an Arab"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا ذرية يعقوب اذكروا نعمي الكثيرة عليكم، وأني فضلتكم على عالمي زمانكم بكثرة أنبيائكم وما أنزل عليهم من الكتب.",
+      "en": "Children of Jacob, remember My many favors upon you, and that I preferred you over the people of your time by your many prophets and the Books sent down to them.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وقد تقدم مثل هذه الآية في أول السورة، وأعيدت هنا لتأكيد أهمية اتباع النبي الأمي الموصوف في كتبهم بصفته واسمه والبشارة به ووصف أمته.",
+      "en": "A similar verse came at the start of the surah, and it is repeated here to stress the duty of following the unlettered Prophet, described in their Books by his traits, his name, the good news of him and the description of his nation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحذرهم الله من كتمان ذلك، وهو من النعم التي أنعم بها عليهم؛ فلا يحملنهم الحسد لأبناء عمهم العرب على مخالفة النبي ﷺ أو ترك اتباعه.",
+      "en": "Allah warned them against concealing this, which is itself among His favors to them; so let envy of their cousins the Arabs not drive them to oppose the Prophet or refuse to follow him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

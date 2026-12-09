@@ -1,0 +1,62 @@
+{
+  "id": 117,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:110",
+  "ayah_text_ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:110, retrieved 2026-12-09.",
+  "translation_en": "And establish prayer and give zakāh, and whatever good you put forward for yourselves - you will find it with Allāh. Indeed Allāh, of what you do, is Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما تقدموا لأنفسكم من خير | تفسير البقرة (110)",
+  "title_en": "Whatever good you send ahead | Tafsir of Al-Baqarah (110)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:110/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:110",
+      "retrieved": "2026-12-09",
+      "excerpt": "واشتغلوا -أيها المؤمنون- بأداء الصلاة على وجهها الصحيح، وإعطاء الزكاة المفروضة ... واعلموا أنَّ كل خير تقدمونه لأنفسكم تجدون ثوابه عند الله في الآخرة ... إنه تعالى بصير بكل أعمالكم، وسيجازيكم عليها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:110/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:109, 2:110",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah encouraged the believers to busy themselves in performing deeds that would bring them benefit and reward on the Day of Resurrection, such as prayer and paying Zakah ... He is never unaware of the deeds of any person, nor will these deeds be lost by Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واشتغلوا أيها المؤمنون بأداء الصلاة على وجهها الصحيح، وإعطاء الزكاة المفروضة.",
+      "en": "Busy yourselves, believers, with performing the prayer properly and giving the obligatory zakah.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واعلموا أن كل خير تقدمونه لأنفسكم تجدون ثوابه عند الله في الآخرة.",
+      "en": "And know that every good you send ahead for yourselves, you will find its reward with Allah in the Hereafter.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إن الله بما تعملون بصير: لا يغيب عنه عمل أحد ولا يضيع عنده، وسيجازي كلاً على عمله خيراً كان أو شراً.",
+      "en": "Allah sees what you do: no one's deed is hidden from Him or lost with Him, and He will repay each for his deeds, good or evil.",
+      "source_ids": [
+        "ibn_kathir",
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

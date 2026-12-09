@@ -1,0 +1,60 @@
+{
+  "id": 110,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:103",
+  "ayah_text_ar": "وَلَوْ أَنَّهُمْ ءَامَنُوا۟ وَٱتَّقَوْا۟ لَمَثُوبَةٌ مِّنْ عِندِ ٱللَّهِ خَيْرٌ ۖ لَّوْ كَانُوا۟ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:103, retrieved 2026-12-09.",
+  "translation_en": "And if they had believed and feared Allāh, then the reward from Allāh would have been [far] better, if they only knew.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لمثوبة من عند الله خير | تفسير البقرة (103)",
+  "title_en": "Allah's reward is better | Tafsir of Al-Baqarah (103)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:103/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:103",
+      "retrieved": "2026-12-09",
+      "excerpt": "ولو أن اليهود آمنوا وخافوا الله لأيقنوا أن ثواب الله خير لهم من السِّحر ومما اكتسبوه به ... لو كانوا يعلمون ما يحصل بالإيمان والتقوى من الثواب والجزاء علما حقيقيا لآمنوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:103/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:100, 2:101, 2:102, 2:103, 2:99",
+      "retrieved": "2026-12-09",
+      "excerpt": "Had they believed in Allah and His Messenger and avoided the prohibitions, then Allah's reward for these good deeds would have been better for them than what they chose and preferred for themselves ... The reward of Allah (in the Hereafter) is better for those who believe and do righteous good deeds, and this none shall attain except As-Sabirun"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو أن اليهود آمنوا وخافوا الله لأيقنوا أن ثواب الله خير لهم من السحر ومما اكتسبوه به.",
+      "en": "Had the Jews believed and feared Allah they would have known for certain that Allah's reward is better for them than magic and what they earned by it.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "لو آمنوا بالله ورسوله واجتنبوا المحرمات لكان ثواب الله على ذلك خيراً لهم مما اختاروه لأنفسهم؛ وثواب الله خير لمن آمن وعمل صالحاً ولا يلقاها إلا الصابرون.",
+      "en": "Had they believed in Allah and His Messenger and avoided what is forbidden, Allah's reward would have been better than what they chose; Allah's reward is better for those who believe and do good, and only the patient attain it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لو كانوا يعلمون: لو علموا ما يحصل بالإيمان والتقوى من الثواب والجزاء علماً حقيقياً لآمنوا.",
+      "en": "If they only knew: had they truly known the reward that faith and God-consciousness bring, they would have believed.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 122,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:115",
+  "ayah_text_ar": "وَلِلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا۟ فَثَمَّ وَجْهُ ٱللَّهِ ۚ إِنَّ ٱللَّهَ وَٰسِعٌ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:115, retrieved 2026-12-09.",
+  "translation_en": "And to Allāh belongs the east and the west. So wherever you [might] turn, there is the Face of Allāh. Indeed, Allāh is all-Encompassing and Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأينما تولوا فثم وجه الله | تفسير البقرة (115)",
+  "title_en": "Wherever you turn | Tafsir of Al-Baqarah (115)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:115/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:115",
+      "retrieved": "2026-12-09",
+      "excerpt": "خصهما بالذكر, لأنهما محل الآيات العظيمة, فهما مطالع الأنوار ومغاربها، فإذا كان مالكا لها, كان مالكا لكل الجهات ... إما أن يأمركم باستقبال الكعبة بعد أن كنتم مأمورين باستقبال بيت المقدس, أو تؤمرون بالصلاة في السفر على الراحلة ونحوها ... فيه إثبات الوجه لله تعالى, على الوجه اللائق به تعالى, وأن لله وجها لا تشبهه الوجوه ... فمن سعته وعلمه, وسع لكم الأمر, وقبل منكم المأمور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:115/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:115",
+      "retrieved": "2026-12-09",
+      "excerpt": "When the Messenger migrated to Al-Madinah, he faced Bayt Al-Maqdis for sixteen or seventeen months, and then Allah directed him to face Al-Ka`bah in prayer ... Ibn `Umar used to face whatever direction his animal was headed and proclaim that the Messenger of Allah ﷺ did the same ... It was also said that the Ayah was revealed about those who are unable to find the correct direction of the Qiblah in the dark or due to cloudy skies"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولله المشرق والمغرب: خصهما بالذكر لأنهما محل الآيات العظيمة، مطالع الأنوار ومغاربها؛ فإذا كان مالكاً لهما كان مالكاً لكل الجهات.",
+      "en": "To Allah belong the east and the west: they are singled out as the places of great signs, where lights rise and set; if He owns them, He owns every direction.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان النبي ﷺ بالمدينة يستقبل بيت المقدس ستة عشر أو سبعة عشر شهراً، ثم وجهه الله إلى الكعبة؛ فأينما تولوا بأمره، باستقبال الكعبة أو الصلاة في السفر على الراحلة، فثم وجه الله.",
+      "en": "In Madinah the Prophet faced Jerusalem for sixteen or seventeen months, then Allah turned him to the Kaaba; wherever you turn by His command, facing the Kaaba or praying on a mount while travelling, there is the Face of Allah.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان ابن عمر يصلي النافلة حيث توجهت به راحلته ويذكر أن النبي ﷺ فعله؛ وقيل: نزلت فيمن اجتهد في القبلة في ظلمة أو غيم فأخطأ.",
+      "en": "Ibn Umar would pray voluntary prayers in whatever direction his mount faced, relating that the Prophet did so; it is also said the verse concerns one who seeks the qiblah in darkness or cloud and errs.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيه إثبات الوجه لله تعالى على الوجه اللائق به، وأن لله وجهاً لا تشبهه الوجوه؛ إن الله واسع عليم: فمن سعته وعلمه وسّع لكم الأمر وقبل منكم المأمور.",
+      "en": "It affirms a Face for Allah in the manner befitting Him, a Face unlike any other; Allah is all-encompassing and knowing: by His vastness and knowledge He made the matter easy for you and accepted what you were commanded.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

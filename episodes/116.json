@@ -1,0 +1,69 @@
+{
+  "id": 116,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:109",
+  "ayah_text_ar": "وَدَّ كَثِيرٌ مِّنْ أَهْلِ ٱلْكِتَـٰبِ لَوْ يَرُدُّونَكُم مِّنۢ بَعْدِ إِيمَـٰنِكُمْ كُفَّارًا حَسَدًا مِّنْ عِندِ أَنفُسِهِم مِّنۢ بَعْدِ مَا تَبَيَّنَ لَهُمُ ٱلْحَقُّ ۖ فَٱعْفُوا۟ وَٱصْفَحُوا۟ حَتَّىٰ يَأْتِىَ ٱللَّهُ بِأَمْرِهِۦٓ ۗ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:109, retrieved 2026-12-09.",
+  "translation_en": "Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves [even] after the truth has become clear to them. So pardon and overlook until Allāh delivers His command. Indeed, Allāh is over all things competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاعفوا واصفحوا | تفسير البقرة (109)",
+  "title_en": "Pardon and overlook | Tafsir of Al-Baqarah (109)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:109/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:109",
+      "retrieved": "2026-12-09",
+      "excerpt": "بسبب الحقد الذي امتلأت به نفوسهم من بعد ما تبيَّن لهم صدق نبي الله ورسوله محمد صلى الله عليه وسلم فيما جاء به ... فتجاوزوا عمَّا كان منهم من إساءة وخطأ، واصفحوا عن جهلهم، حتى يأتي الله بحكمه فيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:109, 2:110",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah warned His believing servants against following the ways of the People of Book, who publicly and secretly harbor emnity and hatred for the believers ... After it became clear that Muhammad ﷺ is the Messenger of Allah whom they find written of in the Torah and the Injil. They denied him in disbelief and transgression because he was not one of them ... Allah also commanded His believing servants to forgive them and to be patient with them, until Allah delivers His aid and victory to them ... The Messenger of Allah ﷺ used to forgive them and was patient with them as Allah ordered him, until Allah allowed fighting them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تمنى كثير من أهل الكتاب أن يردوكم بعد إيمانكم كفاراً كما كنتم تعبدون الأصنام، بسبب الحقد الذي امتلأت به نفوسهم من بعد ما تبين لهم صدق النبي ﷺ.",
+      "en": "Many of the People of the Book wished to turn you back to disbelief after your faith, as when you worshipped idols, out of the resentment filling their souls after the Prophet's truth had become clear to them.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أبو العالية: من بعد ما تبين لهم أن محمداً رسول الله يجدونه مكتوباً عندهم في التوراة والإنجيل، فكفروا به حسداً وبغياً لأنه ليس منهم.",
+      "en": "Abu al-Aliyah said: after it became clear to them that Muhammad is Allah's Messenger whom they find written in the Torah and the Gospel, they rejected him in envy and transgression because he was not one of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاعفوا واصفحوا حتى يأتي الله بأمره: تجاوزوا عما كان منهم من إساءة، واصفحوا عن جهلهم، حتى يأتي الله بحكمه فيهم.",
+      "en": "So pardon and overlook until Allah brings His command: let their offences pass and overlook their ignorance, until Allah brings His judgment concerning them.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أسامة بن زيد: كان رسول الله ﷺ وأصحابه يعفون عن الكفار وأهل الكتاب ويصبرون عليهم كما أمرهم الله، حتى أذن الله في قتالهم.",
+      "en": "Usamah ibn Zayd said: the Messenger and his Companions used to forgive the disbelievers and the People of the Book and bear with them as Allah commanded, until Allah permitted fighting them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

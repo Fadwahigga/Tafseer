@@ -1,0 +1,68 @@
+{
+  "id": 120,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:113",
+  "ayah_text_ar": "وَقَالَتِ ٱلْيَهُودُ لَيْسَتِ ٱلنَّصَـٰرَىٰ عَلَىٰ شَىْءٍ وَقَالَتِ ٱلنَّصَـٰرَىٰ لَيْسَتِ ٱلْيَهُودُ عَلَىٰ شَىْءٍ وَهُمْ يَتْلُونَ ٱلْكِتَـٰبَ ۗ كَذَٰلِكَ قَالَ ٱلَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَٱللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ فِيمَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:113, retrieved 2026-12-09.",
+  "translation_en": "The Jews say, \"The Christians have nothing [true] to stand on,\" and the Christians say, \"The Jews have nothing to stand on,\" although they [both] recite the Scripture. Thus do those who know not [i.e., the polytheists] speak the same as their words. But Allāh will judge between them on the Day of Resurrection concerning that over which they used to differ.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليست النصارى على شيء | تفسير البقرة (113)",
+  "title_en": "Each denies the other | Tafsir of Al-Baqarah (113)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:113/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:113",
+      "retrieved": "2026-12-09",
+      "excerpt": "بلغ بأهل الكتاب الهوى والحسد, إلى أن بعضهم ضلل بعضا, وكفر بعضهم بعضا, كما فعل الأميون من مشركي العرب وغيرهم ... فإنه لا فوز ولا نجاة إلا لمن صدق جميع الأنبياء والمرسلين, وامتثل أوامر ربه, واجتنب نواهيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:113/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:111, 2:112, 2:113",
+      "retrieved": "2026-12-09",
+      "excerpt": "When a delegation of Christians from Najran came to the Messenger of Allah ﷺ , the Jewish rabbis came and began arguing with them before the Messenger of Allah ﷺ ... Allah made it clear that each party read the affirmation of what they claimed to reject in their Book ... Abu Ja`far bin Jarir chose the view that this Ayah is general ... On that Day, Allah will justly judge between them, for He is never unjust with anyone, even as little as the weight of an atom"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بلغ بأهل الكتاب الهوى والحسد إلى أن بعضهم ضلل بعضاً وكفر بعضهم بعضاً، كما فعل الأميون من مشركي العرب وغيرهم.",
+      "en": "Caprice and envy drove the People of the Book to declare one another misguided and disbelieving, as the unlettered Arab idolaters and others did.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: لما قدم وفد نصارى نجران على النبي ﷺ أتتهم أحبار اليهود فتنازعوا عنده، فقال كل فريق للآخر: لستم على شيء؛ فنزلت الآية.",
+      "en": "Ibn Abbas said: when the Christian delegation of Najran came to the Prophet, the Jewish rabbis came and argued with them before him, each side telling the other, you stand on nothing; and the verse was revealed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم يتلون الكتاب: فكل فريق يقرأ في كتابه تصديق ما جحده؛ كذلك قال الذين لا يعلمون مثل قولهم، واختار ابن جرير أن الآية عامة.",
+      "en": "Though they recite the Scripture: each party reads in its own Book the affirmation of what it denies; so said those who know not, and Ibn Jarir held that the verse is general.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالله يحكم بينهم يوم القيامة بحكمه العدل؛ فلا فوز ولا نجاة إلا لمن صدق جميع الأنبياء والمرسلين وامتثل أوامر ربه واجتنب نواهيه.",
+      "en": "Allah will judge between them on the Day of Resurrection with His just judgment; there is no success or salvation except for one who believes all the prophets and messengers, obeys his Lord's commands and avoids His prohibitions.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

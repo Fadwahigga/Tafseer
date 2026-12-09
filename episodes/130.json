@@ -1,0 +1,60 @@
+{
+  "id": 130,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:123",
+  "ayah_text_ar": "وَٱتَّقُوا۟ يَوْمًا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍ شَيْـًٔا وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنفَعُهَا شَفَـٰعَةٌ وَلَا هُمْ يُنصَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:123, retrieved 2026-12-09.",
+  "translation_en": "And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوماً لا تجزي نفس عن نفس | تفسير البقرة (123)",
+  "title_en": "A Day no soul avails another | Tafsir of Al-Baqarah (123)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:123/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:123",
+      "retrieved": "2026-12-09",
+      "excerpt": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئًا، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:123/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:122, 2:123",
+      "retrieved": "2026-12-09",
+      "excerpt": "We mentioned a similar Ayah at the beginning of this Surah ... it is mentioned here to emphisize the importance of following the Ummi Prophet and Messenger ... Envy should not incite them to oppose or deny the Prophet or refrain from following him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وخافوا أهوال يوم الحساب إذ لا تغني نفس عن نفس شيئاً، ولا يقبل الله منها فدية تنجيها من العذاب، ولا تنفعها وساطة، ولا أحد ينصرها.",
+      "en": "Fear the terrors of the Day of Reckoning, when no soul avails another at all, no ransom is accepted to save it from punishment, no intercession benefits it, and no one helps it.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وقد تقدم نظير هذه الآية في أول السورة؛ فذكّرهم بالنعمة ثم حذّرهم من ذلك اليوم، تأكيداً لأهمية اتباع النبي الأمي.",
+      "en": "Its counterpart came at the start of the surah; He reminds them of His favor and then warns them of that Day, to stress the duty of following the unlettered Prophet.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يحملنهم الحسد على معاندة النبي ﷺ أو تكذيبه أو ترك اتباعه، فلن ينفعهم في ذلك اليوم نسب ولا شفاعة.",
+      "en": "So let envy not drive them to oppose the Prophet, deny him or refuse to follow him, for on that Day neither lineage nor intercession will help them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

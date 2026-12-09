@@ -23,6 +23,7 @@ import os
 import re
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 
@@ -121,7 +122,12 @@ def fetch_ayah(surah, ayah):
     translation = strip_html(re.sub(r"<sup[^>]*>.*?</sup>", "", tr[0]["text"])) if tr else None
     sources = {}
     for sid, info in TAFSIRS.items():
-        d = get(f"/tafsirs/{info['api_id']}/by_ayah/{key}")["tafsir"]
+        try:
+            d = get(f"/tafsirs/{info['api_id']}/by_ayah/{key}")["tafsir"]
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            d = {}  # no entry for this ayah (e.g. al-Sa'di on 2:107); the fallback source covers it
         sources[sid] = dict(text=strip_html(d.get("text") or ""), verses=sorted(d.get("verses", {}).keys()))
     chosen = []
     for sid in PRIMARY:

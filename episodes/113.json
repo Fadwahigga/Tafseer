@@ -1,0 +1,68 @@
+{
+  "id": 113,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:106",
+  "ayah_text_ar": "۞ مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَآ ۗ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:106, retrieved 2026-12-09.",
+  "translation_en": "We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it. Do you not know that Allāh is over all things competent?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما ننسخ من آية | تفسير البقرة (106)",
+  "title_en": "Whatever verse We abrogate | Tafsir of Al-Baqarah (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:106",
+      "retrieved": "2026-12-09",
+      "excerpt": "النسخ: هو النقل، فحقيقة النسخ نقل المكلفين من حكم مشروع، إلى حكم آخر، أو إلى إسقاطه ... وكان اليهود ينكرون النسخ، ويزعمون أنه لا يجوز، وهو مذكور عندهم في التوراة، فإنكارهم له كفر وهوى محض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:106, 2:107",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Nasakh only occurs with commandments, prohibitions, permissions, and so forth. As for stories, they do not undergo Nasakh ... We bring forth a more beneficial ruling, that is also easier for you ... Naskh occurred in previous Books and Law. For instance, Allah allowed Adam to marry his daughters to his sons and then later forbade this practice ... Allah commanded Abraham to slaughter his son, then repealed that command before it was implemented ... He tests His servants and their obedience to His Messengers by the Naskh"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "النسخ هو النقل، فحقيقته نقل المكلفين من حكم مشروع إلى حكم آخر أو إلى إسقاطه؛ ولا يقع النسخ إلا في الأوامر والنواهي، أما الأخبار فلا تُنسخ.",
+      "en": "Naskh means transfer: moving those under obligation from one legislated ruling to another or to its removal; it occurs only in commands and prohibitions, never in narratives.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نأت بخير منها أو مثلها: قال ابن عباس: نأتي بحكم أنفع لكم وأيسر عليكم.",
+      "en": "We bring one better or like it: Ibn Abbas said, We bring a ruling more beneficial for you and easier on you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان اليهود ينكرون النسخ ويزعمون أنه لا يجوز، وهو مذكور عندهم في التوراة، فإنكارهم له كفر وهوى محض.",
+      "en": "The Jews denied abrogation and claimed it impossible, though it is recorded in their own Torah, so their denial is disbelief and pure caprice.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد وقع النسخ في الشرائع السابقة: أباح الله لآدم تزويج بناته من بنيه ثم حرّمه، وأمر إبراهيم بذبح ابنه ثم نسخه قبل الفعل؛ والله يبتلي عباده بالنسخ في طاعتهم لرسله.",
+      "en": "Abrogation occurred in earlier laws: Allah let Adam marry his daughters to his sons and later forbade it, and ordered Abraham to sacrifice his son then repealed it before it was done; Allah tests His servants' obedience through abrogation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 119,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:112",
+  "ayah_text_ar": "بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُۥ لِلَّهِ وَهُوَ مُحْسِنٌ فَلَهُۥٓ أَجْرُهُۥ عِندَ رَبِّهِۦ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:112, retrieved 2026-12-09.",
+  "translation_en": "Yes, [on the contrary], whoever submits his face [i.e., self] in Islām to Allāh while being a doer of good will have his reward with his Lord. And no fear will there be concerning them, nor will they grieve.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من أسلم وجهه لله وهو محسن | تفسير البقرة (112)",
+  "title_en": "Submitting to Allah while doing good | Tafsir of Al-Baqarah (112)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:112/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:112",
+      "retrieved": "2026-12-09",
+      "excerpt": "وإنما يدخل الجنَّة مَن أخلص لله وحده لا شريك له، وهو متبع للرسول محمد صلى الله عليه وسلم في كل أقواله وأعماله ... وهم لا يخافون فيما يستقبلونه من أمر الآخرة، ولا هم يحزنون على ما فاتهم من حظوظ الدنيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:111, 2:112, 2:113",
+      "retrieved": "2026-12-09",
+      "excerpt": "For there are two conditions for deeds to be accepted; the deed must be performed for Allah's sake alone and conform to the Shari`ah ... (Whoever performs a deed that does not conform with our matter (religion), then it will be rejected.) ... When the deed conforms to the Shari`ah outwardly, but the person did not perform it sincerely for Allah alone, the deed will also be rejected, as in the case of the hypocrites and those who do their deeds to show off"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس الأمر كما زعموا، وإنما يدخل الجنة من أخلص لله وحده لا شريك له وهو متبع للرسول ﷺ في كل أقواله وأعماله.",
+      "en": "It is not as they claimed; Paradise is entered by whoever is sincere to Allah alone, without partner, while following the Messenger in all his words and deeds.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالعمل الخالص الذي لا يوافق الشرع مردود، قال ﷺ: من عمل عملاً ليس عليه أمرنا فهو رد؛ والعمل الموافق للشرع بلا إخلاص مردود أيضاً كعمل المنافقين والمرائين.",
+      "en": "A sincere deed that does not conform to the law is rejected, as the Prophet said: whoever does a deed not in accordance with our matter, it is rejected; and a conforming deed without sincerity is rejected too, like the deeds of hypocrites and show-offs.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فله أجره عند ربه ولا خوف عليهم ولا هم يحزنون: لا يخافون فيما يستقبلونه من أمر الآخرة، ولا يحزنون على ما فاتهم من حظوظ الدنيا.",
+      "en": "He has his reward with his Lord, and no fear nor grief: they fear nothing of what awaits them in the Hereafter, and grieve not over what they missed of this world's shares.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,77 @@
+{
+  "id": 132,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:125",
+  "ayah_text_ar": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ مُصَلًّى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَـٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:125, retrieved 2026-12-09.",
+  "translation_en": "And [mention] when We made the House [i.e., the Kaʿbah] a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform ṭawāf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "البيت مثابة للناس وأمناً | تفسير البقرة (125)",
+  "title_en": "The House, a refuge and sanctuary | Tafsir of Al-Baqarah (125)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:125/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:125",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: مرجعا يثوبون إليه, لحصول منافعهم الدينية والدنيوية, يترددون إليه, ولا يقضون منه وطرا ... يأمن به كل أحد, حتى الوحش, وحتى الجمادات كالأشجار ... ويجد أحدهم قاتل أبيه في الحرم, فلا يهيجه ... ركعتا الطواف, يستحب أن تكونا خلف مقام إبراهيم, وعليه جمهور المفسرين ... وأمرناهما بتطهير بيت الله من الشرك, والكفر والمعاصي, ومن الرجس والنجاسات والأقذار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:125/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:125",
+      "retrieved": "2026-12-09",
+      "excerpt": "They do not remain in the House, they only visit it and return to their homes, and then visit it again ... Safe from enemies and armed conflict ... I wish you take the Maqam of Ibrahim a place for prayer ... All these texts indicate that the Maqam is the stone that Ibrahim was standing on while building the House ... The Messenger of Allah ﷺ performed Tawaf around the House seven times and then prayed two Rak`ahs behind the Maqam"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلنا البيت مثابة للناس: مرجعاً يثوبون إليه لحصول منافعهم الدينية والدنيوية، يترددون إليه ولا يقضون منه وطراً؛ قال ابن عباس: لا يقيمون فيه، يأتونه ثم يرجعون ثم يعودون.",
+      "en": "We made the House a place of return: a refuge people come back to for their religious and worldly benefits, visiting again and again, never having their fill; Ibn Abbas said they do not stay in it but visit, go home, and come again.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمناً: يأمن به كل أحد حتى الوحش وحتى الجمادات كالأشجار؛ وكانوا في الجاهلية على شركهم يجد أحدهم قاتل أبيه في الحرم فلا يهيجه.",
+      "en": "And a sanctuary: everyone is safe in it, even wild animals and even trees; in the age of ignorance, despite their idolatry, a man would meet his father's killer in the sanctuary and not touch him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واتخذوا من مقام إبراهيم مصلى: قال عمر: يا رسول الله لو اتخذنا من مقام إبراهيم مصلى، فنزلت؛ والمقام هو الحجر الذي قام عليه إبراهيم وهو يبني البيت.",
+      "en": "Take the standing place of Abraham as a place of prayer: Umar said, Messenger of Allah, if only we took Abraham's station as a place of prayer, and the verse came down; the station is the stone Abraham stood on while building the House.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وركعتا الطواف يستحب أن تكونا خلف مقام إبراهيم، وعليه جمهور المفسرين؛ طاف النبي ﷺ بالبيت سبعاً ثم صلى ركعتين خلف المقام.",
+      "en": "The two rakahs after tawaf are recommended behind Abraham's station, as most commentators hold; the Prophet circled the House seven times then prayed two rakahs behind the station.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعهدنا إلى إبراهيم وإسماعيل: أمرناهما بتطهير بيت الله من الشرك والكفر والمعاصي ومن الرجس والنجاسات، ليكون للطائفين والعاكفين والمصلين.",
+      "en": "We charged Abraham and Ishmael: We commanded them to purify Allah's House from shirk, disbelief and sins, and from filth and impurity, for those who circle it, stay in it and pray.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
