@@ -56,6 +56,8 @@ Three steps, no API key needed (the Quran Foundation v4 API is public):
 
 `drafts/` is ignored by git. Episode numbers continue from the highest existing file, so the schedule picks the new ones up in order.
 
+The full batch routine (where the series stands, reading the sources, writing, building, the review with slide measurement, the change-log entry and commit) is the `episode-batch` skill in `.claude/skills/episode-batch/SKILL.md`, with its helpers in `scripts/batch_tools.py`. In Claude Code, `/episode-batch` runs it and resumes from the last episode file.
+
 ## Run it
 - On GitHub: Actions, "Render daily episode", Run workflow. Download the artifact (MP4 + metadata text). If the YouTube secrets are set and `UPLOAD_TO_YOUTUBE` is "true", the run also uploads it. Otherwise upload by hand in YouTube Studio.
 - Locally: `pip install -r requirements.txt`, install ffmpeg, libraqm and Noto Naskh Arabic, then `python scripts/check_sources.py episodes/001.json` and `python scripts/render.py episodes/001.json out`.
