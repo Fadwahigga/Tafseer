@@ -13,6 +13,7 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 ## Layout
 - `episodes/NNN.json`: one file per episode (format below)
 - `scripts/check_sources.py`: the sourcing check
+- `scripts/make_episodes.py`: builds new episode files from the Quran Foundation API plus hand-written summary lines (see Adding episodes)
 - `scripts/render.py`: builds the 1920x1080 MP4 and the title/description text
 - `.github/workflows/render.yml`: five runs a day (9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
@@ -45,6 +46,16 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 ```
 If `translation_en` is used, also add `translation_edition` and `translation_translator`, and credit them.
 
+## Adding episodes
+
+Three steps, no API key needed (the Quran Foundation v4 API is public):
+
+1. `python scripts/make_episodes.py fetch SURAH FIRST LAST` writes `drafts/S_A.json` per ayah with the Uthmani text, the Saheeh International translation and two tafsirs: al-Sa'di (Arabic) and Ibn Kathir abridged (English), with al-Muyassar replacing either one that has no text for that ayah.
+2. Write `drafts/S_A.lines.json` by hand: a title hook in both languages and 3 to 5 line pairs, each naming its `source_ids` and quoting the exact passages it relies on (format in the script's `LINES_EXAMPLE`).
+3. `python scripts/make_episodes.py build SURAH FIRST LAST` checks every quote verbatim against the fetched text (diacritics and whitespace ignored), writes `episodes/NNN.json` with the verified quotes as the excerpts, and runs `check_sources.py`. A failed check deletes the file.
+
+`drafts/` is ignored by git. Episode numbers continue from the highest existing file, so the schedule picks the new ones up in order.
+
 ## Run it
 - On GitHub: Actions, "Render daily episode", Run workflow. Download the artifact (MP4 + metadata text). If the YouTube secrets are set and `UPLOAD_TO_YOUTUBE` is "true", the run also uploads it. Otherwise upload by hand in YouTube Studio.
 - Locally: `pip install -r requirements.txt`, install ffmpeg, libraqm and Noto Naskh Arabic, then `python scripts/check_sources.py episodes/001.json` and `python scripts/render.py episodes/001.json out`.
@@ -56,4 +67,4 @@ If `translation_en` is used, also add `translation_edition` and `translation_tra
 - Open items before going public: compare each `ayah_text_ar` to the official text, confirm Quran Foundation permits monetized YouTube use in writing, and decide on a translation edition if you want one.
 
 ## Not included
-Recitation audio comes from EveryAyah.com at render time; if that site is unreachable the render fails rather than producing a silent video. No automatic fetching of tafsir text: the episode files were written by hand from the pages cited in each source URL. If you later add the Quran Foundation API (needs credentials), fetch and compare text in a new script rather than copying from web pages. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
+Recitation audio comes from EveryAyah.com at render time; if that site is unreachable the render fails rather than producing a silent video. No automatic writing of summary lines: episodes 1 to 4 were written by hand from the pages cited in each source URL, and later ones with `scripts/make_episodes.py`, which fetches the texts from the API but still needs a person to write the lines. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.

@@ -1,0 +1,76 @@
+{
+  "id": 9,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:2",
+  "ayah_text_ar": "ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:2, retrieved 2026-12-09.",
+  "translation_en": "This is the Book about which there is no doubt, a guidance for those conscious of Allāh -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كتاب لا ريب فيه | تفسير البقرة (2)",
+  "title_en": "A Book without doubt | Tafsir of Al-Baqarah (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:2",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا الكتاب العظيم الذي هو الكتاب على الحقيقة ... من العلم العظيم, والحق المبين ... ولا شك بوجه من الوجوه ... لأنه في نفسه هدى لجميع الخلق ... فاهتدوا به, وانتفعوا غاية الانتفاع ... اتخاذ ما يقي سخط الله وعذابه, بامتثال أوامره, واجتناب النواهي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:2",
+      "retrieved": "2026-12-09",
+      "excerpt": "the Book, the Qur'an, is without a doubt revealed from Allah ... the Qur'an is itself a form of guidance, but the guidance in it is only granted to the righteous ... He said, \"I rolled up my sleeves and struggled.\" Ubayy said, \"That is Taqwa.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك الكتاب: أي هذا الكتاب العظيم الذي هو الكتاب على الحقيقة، المشتمل على العلم العظيم والحق المبين.",
+      "en": "This Book means this great Book, the Book in the true sense, containing vast knowledge and clear truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا ريب فيه: لا شك فيه بوجه من الوجوه، والمعنى أن القرآن منزّل من عند الله بلا شك.",
+      "en": "No doubt in it: no doubt in any way; the meaning is that the Quran is, without a doubt, revealed from Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هدى للمتقين: القرآن في نفسه هدى لجميع الخلق، لكن المتقين هم الذين اهتدوا به وانتفعوا غاية الانتفاع.",
+      "en": "Guidance for the God-conscious: the Quran is in itself guidance for all creation, but it is the God-conscious who are guided by it and benefit fully.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حقيقة التقوى: اتخاذ ما يقي سخط الله وعذابه، بامتثال أوامره واجتناب نواهيه.",
+      "en": "The essence of taqwa is taking what shields you from Allah's anger and punishment, by obeying His commands and avoiding His prohibitions.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سأل عمر أُبيّ بن كعب عن التقوى، فشبّهها بالمشي في طريق ذي شوك: تشمّر وتجتهد؛ قال أُبيّ: ذلك التقوى.",
+      "en": "Umar asked Ubayy ibn Ka'b about taqwa. Ubayy likened it to walking a thorny path: you roll up your sleeves and struggle. Ubayy said: that is taqwa.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

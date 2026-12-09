@@ -1,0 +1,68 @@
+{
+  "id": 7,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:7",
+  "ayah_text_ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 1:7, retrieved 2026-12-09.",
+  "translation_en": "The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "صراط المنعَم عليهم | تفسير الفاتحة (7)",
+  "title_en": "The path of the favored | Tafsir of Al-Fatihah (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/1:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 1:7",
+      "retrieved": "2026-12-09",
+      "excerpt": "من النبيين والصديقين والشهداء والصالحين ... الذين عرفوا الحق وتركوه ... الذين تركوا الحق على جهل وضلال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 1:7",
+      "retrieved": "2026-12-09",
+      "excerpt": "the Prophets, the Siddiqin (the truly faithful), the martyrs, and the righteous ... The path of the believers is knowledge of the truth and abiding by it ... Those who know, but avoid implementing the truth, deserve the anger, unlike those who are ignorant ... It is recommended to say Amin after finishing the recitation of Al-Fatihah. Amin means, \"O Allah! Accept our invocation.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "صراط الذين أنعمت عليهم: من النبيين والصديقين والشهداء والصالحين.",
+      "en": "The path of those You have favored: the prophets, the truthful, the martyrs and the righteous.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "المغضوب عليهم هم الذين عرفوا الحق وتركوه، والضالون هم الذين تركوا الحق على جهل وضلال.",
+      "en": "Those who earned anger are the ones who knew the truth and abandoned it; those astray are the ones who left the truth out of ignorance and error.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "طريق المؤمنين هو معرفة الحق والعمل به؛ فمن علم ولم يعمل استحق الغضب، بخلاف الجاهل.",
+      "en": "The believers' path is knowing the truth and acting on it. Whoever knows but does not act deserves anger, unlike the one who is ignorant.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يُستحب قول «آمين» بعد الفاتحة، ومعناها: اللهم استجب دعاءنا.",
+      "en": "It is recommended to say Amin after Al-Fatihah; it means: O Allah, accept our invocation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

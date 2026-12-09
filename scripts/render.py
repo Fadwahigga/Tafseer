@@ -112,7 +112,7 @@ def slide_ayah(ep):
     y = draw_ar(d, ep["ayah_text_ar"], 300, 96, GOLD, line_gap=1.7)
     if ep.get("translation_en"):
         y = draw_en(d, ep["translation_en"], y + 50, 44, WHITE)
-        ed = f"{ep.get('translation_edition', '')}, {ep.get('translation_translator', '')}"
+        ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
         draw_en(d, ed, y + 20, 30, MUTED)
     draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 150, 38, MUTED)
     return img
@@ -124,7 +124,7 @@ def slide_line(ep, line, idx, total, src_names):
     d.line([(400, y + 30), (W - 400, y + 30)], fill=GOLD, width=2)
     y = draw_en(d, line["en"], y + 80, 42, WHITE)
     names = " + ".join(src_names[s] for s in line["source_ids"])
-    draw_en(d, f"Source: {names}", H - 190, 32, GOLD)
+    draw_en(d, f"Source: {names}", H - 190, 32, GOLD, chars=90)
     draw_en(d, f"{idx} / {total}", H - 120, 30, MUTED)
     return img
 
@@ -201,7 +201,7 @@ def build_metadata(ep):
     body.append(ep.get("translation_note", ""))
     body.append("This is a condensed summary of the cited tafsirs, not a fatwa. Please read the full sources.")
     body.append("")
-    body.append("#Quran #Tafsir #AlFatihah")
+    body.append("#Quran #Tafsir #" + "".join(c for c in ep["surah_name_en"] if c.isalnum()))
     return "\n".join(body)
 
 

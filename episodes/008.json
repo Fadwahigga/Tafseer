@@ -1,0 +1,68 @@
+{
+  "id": 8,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:1",
+  "ayah_text_ar": " الٓمٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:1, retrieved 2026-12-09.",
+  "translation_en": "Alif, Lām, Meem.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحروف المقطّعة | تفسير البقرة (1)",
+  "title_en": "The disconnected letters | Tafsir of Al-Baqarah (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:1",
+      "retrieved": "2026-12-09",
+      "excerpt": "فيها إشارة إلى إعجاز القرآن; فقد وقع به تحدي المشركين، فعجزوا عن معارضته ... فدَلَّ عجز العرب عن الإتيان بمثله -مع أنهم أفصح الناس- على أن القرآن وحي من الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:1",
+      "retrieved": "2026-12-09",
+      "excerpt": "the servants are unable to produce something like the Qur'an, although it is comprised of the same letters with which they speak to each other ... The individual letters in the beginning of some Surahs are among those things whose knowledge Allah has kept only for Himself. This was reported from Abu Bakr, `Umar, `Uthman, `Ali and Ibn Mas`ud. ... There is no doubt that Allah did not reveal these letters for jest and play. ... Some ignorant people said that some of the Qur'an does not mean anything, (meaning, such as these letters) thus committing a major mistake"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الحروف المقطّعة في أوائل السور فيها إشارة إلى إعجاز القرآن؛ فقد تُحدّي به المشركون فعجزوا عن معارضته.",
+      "en": "The separate letters that open some surahs point to the miracle of the Quran: the idolaters were challenged with it and could not produce its like.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "القرآن مركّب من الحروف التي تتكون منها لغة العرب، فدلّ عجزهم عن الإتيان بمثله، وهم أفصح الناس، على أنه وحي من الله.",
+      "en": "The Quran is built from the very letters of the Arabic language, so the Arabs' inability to match it, though they were the most eloquent of people, shows it is revelation from Allah.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "علم هذه الحروف مما استأثر الله به، وقد نُقل ذلك عن أبي بكر وعمر وعثمان وعلي وابن مسعود.",
+      "en": "The knowledge of these letters is among what Allah has kept to Himself, as reported from Abu Bakr, Umar, Uthman, Ali and Ibn Mas'ud.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم يُنزل الله هذه الحروف عبثاً؛ فمن قال إن بعض القرآن لا معنى له فقد أخطأ خطأً كبيراً.",
+      "en": "Allah did not reveal these letters for jest or play; whoever claims that part of the Quran has no meaning has made a serious mistake.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

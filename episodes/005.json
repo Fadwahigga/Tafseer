@@ -1,0 +1,75 @@
+{
+  "id": 5,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:5",
+  "ayah_text_ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 1:5, retrieved 2026-12-09.",
+  "translation_en": "It is You we worship and You we ask for help.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إياك نعبد | تفسير الفاتحة (5)",
+  "title_en": "You alone we worship | Tafsir of Al-Fatihah (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/1:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 1:5",
+      "retrieved": "2026-12-09",
+      "excerpt": "نعبدك, ولا نعبد غيرك, ونستعين بك, ولا نستعين بغيرك ... اسم جامع لكل ما يحبه الله ويرضاه من الأعمال, والأقوال الظاهرة والباطنة ... هي الاعتماد على الله تعالى في جلب المنافع, ودفع المضار, مع الثقة به في تحصيل ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 1:5",
+      "retrieved": "2026-12-09",
+      "excerpt": "we worship You alone and none else, and rely on You alone and none else ... because the objective here is the worship, while Allah's help is the tool to implement this objective ... after the servant praised and thanked Allah, he stands before Him, addressing Him directly"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نخصّ الله وحده بالعبادة والاستعانة: نعبده ولا نعبد غيره، ونستعين به ولا نستعين بغيره.",
+      "en": "We single out Allah alone for worship and for seeking help: we worship Him and no one else, and we seek help from Him and no one else.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "العبادة اسم جامع لكل ما يحبه الله ويرضاه من الأعمال والأقوال، الظاهرة والباطنة.",
+      "en": "Worship is a name that gathers everything Allah loves and is pleased with, of deeds and words, outward and inward.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والاستعانة هي الاعتماد على الله في جلب المنافع ودفع المضار، مع الثقة به في تحصيل ذلك.",
+      "en": "Seeking help means relying on Allah to bring benefit and ward off harm, while trusting Him to bring that about.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قُدِّمت العبادة على الاستعانة لأن العبادة هي المقصود، وعون الله هو الوسيلة إلى تحقيقها.",
+      "en": "Worship is mentioned before seeking help because worship is the objective, and Allah's help is the means to achieve it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهنا ينتقل الخطاب إلى مناجاة الله مباشرة: فبعد أن حمد العبد ربه وأثنى عليه، وقف بين يديه يخاطبه.",
+      "en": "Here the speech turns to addressing Allah directly: after praising and thanking Him, the servant stands before Him and speaks to Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

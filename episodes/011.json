@@ -1,0 +1,69 @@
+{
+  "id": 11,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:4",
+  "ayah_text_ar": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:4, retrieved 2026-12-09.",
+  "translation_en": "And who believe in what has been revealed to you, [O Muḥammad], and what was revealed before you, and of the Hereafter they are certain [in faith].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الإيمان بكل ما أُنزل | تفسير البقرة (4)",
+  "title_en": "Faith in all revelation | Tafsir of Al-Baqarah (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:4",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهو القرآن والسنة ... فالمتقون يؤمنون بجميع ما جاء به الرسول, ولا يفرقون بين بعض ما أنزل إليه ... يشمل الإيمان بالكتب السابقة ... خصوصا التوراة والإنجيل والزبور ... اسم لما يكون بعد الموت ... هو العلم التام الذي ليس فيه أدنى شك, الموجب للعمل ... لأنه أعظم باعث على الرغبة والرهبة والعمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:4",
+      "retrieved": "2026-12-09",
+      "excerpt": "they do not distinguish between (believing) them, nor do they reject what they brought from their Lord ... that is the resurrection, the standing (on the Day of Resurrection), Paradise, the Fire, the reckoning and the the Scale that weighs the deeds (the Mizan)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أُنزل إليك: القرآن والسنة؛ فالمتقون يؤمنون بجميع ما جاء به الرسول، ولا يفرقون بين بعضه وبعض.",
+      "en": "What was revealed to you is the Quran and the Sunnah; the God-conscious believe in everything the Messenger brought and do not split it into parts.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أُنزل من قبلك: الإيمان بالكتب السابقة ورسلها، خصوصاً التوراة والإنجيل والزبور، فلا يفرقون بين أحد من الرسل.",
+      "en": "What was revealed before you means believing in the earlier Books and their messengers, especially the Torah, the Gospel and the Psalms, making no distinction between any of them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبالآخرة هم يوقنون: الآخرة اسم لما بعد الموت؛ البعث والوقوف والجنة والنار والحساب والميزان.",
+      "en": "Of the Hereafter they are certain: the Hereafter is what comes after death, the resurrection, the standing, Paradise, the Fire, the reckoning and the Scale.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واليقين هو العلم التام الذي ليس فيه أدنى شك، الموجب للعمل؛ والإيمان باليوم الآخر أعظم باعث على الرغبة والرهبة والعمل.",
+      "en": "Certainty is complete knowledge with not the slightest doubt, the kind that moves one to act; belief in the Last Day is the greatest motive for hope, fear and action.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
