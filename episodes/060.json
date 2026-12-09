@@ -1,0 +1,60 @@
+{
+  "id": 60,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:53",
+  "ayah_text_ar": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:53, retrieved 2026-12-09.",
+  "translation_en": "And [recall] when We gave Moses the Scripture and criterion that perhaps you would be guided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الكتاب والفرقان | تفسير البقرة (53)",
+  "title_en": "The Scripture and the Criterion | Tafsir of Al-Baqarah (53)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:53/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:53",
+      "retrieved": "2026-12-09",
+      "excerpt": "حين أعطينا موسى الكتاب الفارق بين الحق والباطل -وهو التوراة-; لكي تهتدوا من الضلالة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:51, 2:52, 2:53",
+      "retrieved": "2026-12-09",
+      "excerpt": "means, the Tawrah, ... that is that which differentiates between truth and falsehood, guidance and deviation ... (So that you may be guided aright), after escaping the sea, as another Ayah in Surat Al-A`raf clearly stated"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكروا نعمتنا عليكم حين أعطينا موسى الكتاب الفارق بين الحق والباطل، وهو التوراة، لكي تهتدوا من الضلالة.",
+      "en": "Remember Our favor when We gave Moses the Book that separates truth from falsehood, the Torah, so that you might be guided out of error.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "الكتاب هو التوراة، والفرقان ما يفرّق بين الحق والباطل والهدى والضلال.",
+      "en": "The Book is the Torah, and the Criterion is that which distinguishes truth from falsehood and guidance from error.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لعلكم تهتدون: أي بعد نجاتكم من البحر، كما قال: ولقد آتينا موسى الكتاب من بعد ما أهلكنا القرون الأولى بصائر للناس وهدى ورحمة.",
+      "en": "That you might be guided, after escaping the sea, as Allah says: We gave Moses the Scripture after destroying the earlier generations, as insight for people, a guidance and a mercy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

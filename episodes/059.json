@@ -1,0 +1,60 @@
+{
+  "id": 59,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:52",
+  "ayah_text_ar": "ثُمَّ عَفَوْنَا عَنكُم مِّنۢ بَعْدِ ذَٰلِكَ لَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:52, retrieved 2026-12-09.",
+  "translation_en": "Then We forgave you after that so perhaps you would be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم عفونا عنكم | تفسير البقرة (52)",
+  "title_en": "Then We pardoned you | Tafsir of Al-Baqarah (52)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:52/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:52",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثمَّ تجاوزنا عن هذه الفعلة المنكرة، وقَبِلْنَا توبتكم بعد عودة موسى ... رجاءَ أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:51, 2:52, 2:53",
+      "retrieved": "2026-12-09",
+      "excerpt": "Remember My favor on you when I forgave you for worshipping the calf.\" This happened after Musa went to the meeting place with his Lord at the end of that period which was forty days"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم تجاوزنا عن هذه الفعلة المنكرة، وقبلنا توبتكم بعد عودة موسى.",
+      "en": "Then We overlooked this abominable deed and accepted your repentance after Moses returned.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "رجاء أن تشكروا الله على نعمه وأفضاله، ولا تتمادوا في الكفر والطغيان.",
+      "en": "In the hope that you would thank Allah for His blessings and bounties, and not persist in disbelief and transgression.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "اذكروا نعمتي عليكم إذ عفوت عنكم عبادة العجل؛ وكان ذلك بعد ذهاب موسى لميقات ربه أربعين يوماً.",
+      "en": "Remember My favor when I forgave you the worship of the calf; this was after Moses went to his Lord's appointment for forty days.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

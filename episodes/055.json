@@ -1,0 +1,70 @@
+{
+  "id": 55,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:48",
+  "ayah_text_ar": "وَٱتَّقُوا۟ يَوْمًا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍ شَيْـًٔا وَلَا يُقْبَلُ مِنْهَا شَفَـٰعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنصَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:48, retrieved 2026-12-09.",
+  "translation_en": "And fear a Day when no soul will suffice for another soul at all, nor will intercession be accepted from it, nor will compensation be taken from it, nor will they be aided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم لا تجزي نفس عن نفس | تفسير البقرة (48)",
+  "title_en": "No soul avails another | Tafsir of Al-Baqarah (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:48",
+      "retrieved": "2026-12-09",
+      "excerpt": "ولو كانت من الأنفس الكريمة كالأنبياء والصالحين ... وإنما ينفع الإنسان عمله الذي قدمه ... شفاعة لأحد بدون إذن الله ورضاه عن المشفوع له ... أي: فداء ... أي: يدفع عنهم المكروه، فنفى الانتفاع من الخلق بوجه من الوجوه ... فهذا يوجب للعبد أن ينقطع قلبه من التعلق بالمخلوقين, لعلمه أنهم لا يملكون له مثقال ذرة من النفع, وأن يعلقه بالله الذي يجلب المنافع, ويدفع المضار, فيعبده وحده لا شريك له ويستعينه على عبادته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:48",
+      "retrieved": "2026-12-09",
+      "excerpt": "both the father and the son will not be of help to each other on that Day ... It will not be accepted of them, even if they paid the earth's fill of gold as ransom ... No type of help or cooperation will be available for them on that Day"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خوّفهم بيوم القيامة الذي لا تغني فيه نفس، ولو كانت من الأنبياء والصالحين، عن نفس ولو من أقرب العشيرة؛ وإنما ينفع الإنسان عمله.",
+      "en": "He warned them of the Day of Resurrection, when no soul, even a prophet or a righteous person, can avail another, even the closest kin; only a person's own deeds benefit him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يقبل منها شفاعة لأحد بدون إذن الله ورضاه عن المشفوع له؛ ولا يؤخذ منها عدل أي فداء، ولو ملء الأرض ذهباً.",
+      "en": "No intercession is accepted for anyone without Allah's permission and His pleasure with the one interceded for; no ransom is taken, even the earth's fill of gold.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا هم ينصرون: لا يدفع عنهم المكروه؛ فنفى الانتفاع من الخلق بوجه من الوجوه.",
+      "en": "Nor will they be helped: no one wards off harm from them; every form of benefit from created beings is denied.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهذا يوجب للعبد أن ينقطع قلبه من التعلق بالمخلوقين، وأن يعلّقه بالله الذي يجلب المنافع ويدفع المضار، فيعبده وحده ويستعينه.",
+      "en": "This should cut the servant's heart off from attachment to creatures and attach it to Allah, who brings benefit and repels harm, so he worships Him alone and seeks His help.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

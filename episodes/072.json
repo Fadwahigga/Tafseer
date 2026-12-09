@@ -1,0 +1,76 @@
+{
+  "id": 72,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:65",
+  "ayah_text_ar": "وَلَقَدْ عَلِمْتُمُ ٱلَّذِينَ ٱعْتَدَوْا۟ مِنكُمْ فِى ٱلسَّبْتِ فَقُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَـٰسِـِٔينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:65, retrieved 2026-12-09.",
+  "translation_en": "And you had already known about those who transgressed among you concerning the sabbath, and We said to them, \"Be apes, despised.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أصحاب السبت | تفسير البقرة (65)",
+  "title_en": "The Sabbath breakers | Tafsir of Al-Baqarah (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:65",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهم الذين ذكر الله قصتهم مبسوطة في سورة الأعراف ... فأوجب لهم هذا الذنب العظيم, أن غضب الله عليهم ... حقيرين ذليلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:65, 2:66",
+      "retrieved": "2026-12-09",
+      "excerpt": "This story is explained in detail in Surat Al-A`raf ... They began using deceitful means to avoid honoring the Sabbath by placing nets, ropes and artificial pools of water for the purpose of fishing before the Sabbath. When the fish came in abundance on Saturday as usual, they were caught in the ropes and nets for the rest of Saturday. During the night, the Jews collected the fish after the Sabbath ended ... This is why their punishment was compatible with their crime ... Those who violated the sanctity of the Sabbath were turned into monkeys, then they perished without offspring ... (Do not commit what the Jews committed, breaching what Allah has forbidden, by resorting to the lowest types of deceit.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد علمتم حال الذين اعتدوا منكم في السبت، وقصتهم مبسوطة في سورة الأعراف: القرية التي كانت حاضرة البحر إذ يعدون في السبت.",
+      "en": "You already know the state of those among you who transgressed on the Sabbath; their story is told at length in Surat al-A'raf: the town by the sea whose people broke the Sabbath.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "احتالوا على تحريم الصيد: نصبوا الشباك والحبال والحياض قبل السبت، فإذا جاء السمك يوم السبت وقع فيها، ثم جمعوه بعد انقضائه.",
+      "en": "They tricked their way around the ban on fishing: they set nets, ropes and pools before the Sabbath, the fish were caught in them on Saturday, and they gathered them once the Sabbath ended.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأوجب لهم هذا الذنب العظيم أن غضب الله عليهم وجعلهم قردة خاسئين: حقيرين ذليلين؛ وكانت عقوبتهم من جنس عملهم.",
+      "en": "This great sin brought Allah's anger upon them and He made them despised apes, contemptible and lowly; their punishment matched their crime.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: مُسخوا قردة ثم هلكوا ولم يكن لهم نسل؛ والقردة الموجودة اليوم ليست من ذريتهم.",
+      "en": "Ibn Abbas said: they were turned into apes, then perished without offspring; the apes that exist today are not their descendants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي ﷺ: لا ترتكبوا ما ارتكبت اليهود فتستحلوا محارم الله بأدنى الحيل.",
+      "en": "The Prophet said: do not commit what the Jews committed, making lawful what Allah forbade by the lowest of tricks.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

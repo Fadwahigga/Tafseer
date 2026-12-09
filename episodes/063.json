@@ -1,0 +1,61 @@
+{
+  "id": 63,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:56",
+  "ayah_text_ar": "ثُمَّ بَعَثْنَـٰكُم مِّنۢ بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:56, retrieved 2026-12-09.",
+  "translation_en": "Then We revived you after your death that perhaps you would be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم بعثناكم من بعد موتكم | تفسير البقرة (56)",
+  "title_en": "Revived after death | Tafsir of Al-Baqarah (56)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:56/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:56",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم أحييناكم مِن بعد موتكم بالصاعقة; لتشكروا نعمة الله عليكم ... فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:55, 2:56",
+      "retrieved": "2026-12-09",
+      "excerpt": "Death was their punishment, and they were resurrected after they died so they could finish out their lives ... This shows that the Children of Israel were required to fulfill the commandments after they were brought back to life ... although the Children of Israel witnessed these tremendous calamities and incidents, that did not mean that they were not responsible for fulfilling the commandments any more"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أحييناكم من بعد موتكم بالصاعقة لتشكروا نعمة الله عليكم.",
+      "en": "Then We revived you after your death by the thunderbolt, so that you would be grateful for Allah's favor.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فهذا الموت عقوبة لهم، ثم بعثهم الله لاستيفاء آجالهم؛ قال الربيع بن أنس: كان موتهم عقوبة، ثم بُعثوا ليستكملوا آجالهم.",
+      "en": "That death was a punishment, then Allah raised them to complete their life spans; al-Rabi ibn Anas said: death was their punishment, and they were revived to finish their terms.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا بعد إحيائهم مطالبين بالتكاليف؛ قال القرطبي: مشاهدتهم تلك الآيات لا تسقط عنهم الأوامر، بل هم مكلفون بها.",
+      "en": "After being revived they remained bound by the commandments; al-Qurtubi said witnessing those great signs did not free them from the commands, they were still responsible for them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

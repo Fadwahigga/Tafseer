@@ -1,0 +1,76 @@
+{
+  "id": 51,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:44",
+  "ayah_text_ar": "۞ أَتَأْمُرُونَ ٱلنَّاسَ بِٱلْبِرِّ وَتَنسَوْنَ أَنفُسَكُمْ وَأَنتُمْ تَتْلُونَ ٱلْكِتَـٰبَ ۚ أَفَلَا تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:44, retrieved 2026-12-09.",
+  "translation_en": "Do you order righteousness of the people and forget yourselves while you recite the Scripture? Then will you not reason?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أتأمرون الناس بالبر | تفسير البقرة (44)",
+  "title_en": "Do you command others to good | Tafsir of Al-Baqarah (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:44",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: بالإيمان والخير ... أي: تتركونها عن أمرها بذلك ... وذلك أن العقل يحث صاحبه أن يكون أول فاعل لما يأمر به, وأول تارك لما ينهى عنه، فمن أمر غيره بالخير ولم يفعله, أو نهاه عن الشر فلم يتركه, دل على عدم عقله وجهله ... على الإنسان واجبين: أمر غيره ونهيه, وأمر نفسه ونهيها، فترك أحدهما, لا يكون رخصة في ترك الآخر ... فإن النفوس مجبولة على عدم الانقياد لمن يخالف قوله فعله، فاقتداؤهم بالأفعال أبلغ من اقتدائهم بالأقوال المجردة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:44",
+      "retrieved": "2026-12-09",
+      "excerpt": "yet forget yourselves and do not heed what you call others to ... enjoining righteousness and performing righteousness are both required. Neither category is rendered not necessary by the practice of the other ... Did you not used to command us to do righteous acts and forbid us from committing evil ... Yes. I used to enjoin righteousness, but refrained from performing righteousness, and I used to forbid you to perform from evil while I myself did it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أتأمرون الناس بالبر، أي بالإيمان والخير، وتنسون أنفسكم فتتركونها، وأنتم تتلون الكتاب وتعلمون ما فيه؟",
+      "en": "Do you command people to righteousness, meaning faith and good, and forget yourselves, leaving yourselves out, while you recite the Scripture and know what it says?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "العقل يحثّ صاحبه أن يكون أول فاعل لما يأمر به وأول تارك لما ينهى عنه؛ فمن أمر بالخير ولم يفعله دلّ على عدم عقله.",
+      "en": "Reason urges a person to be the first to do what he commands and the first to leave what he forbids; whoever commands good and does not do it shows a lack of reason.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وليس في الآية أن من لم يعمل بما يأمر به يترك الأمر بالمعروف؛ فعلى الإنسان واجبان: أمر غيره وأمر نفسه، وترك أحدهما ليس رخصة في ترك الآخر.",
+      "en": "The verse does not mean that one who falls short should stop enjoining good; a person has two duties, to command others and to command himself, and neglecting one is no licence to neglect the other.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والنفوس مجبولة على عدم الانقياد لمن يخالف قوله فعله؛ فالاقتداء بالأفعال أبلغ من الاقتداء بالأقوال المجردة.",
+      "en": "People are made so as not to follow one whose actions contradict his words; example by deeds is more powerful than bare words.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال النبي ﷺ: يُؤتى بالرجل يوم القيامة فيُلقى في النار، فيقول له أهلها: ألم تكن تأمرنا بالمعروف وتنهانا عن المنكر؟ فيقول: كنت آمركم به ولا آتيه.",
+      "en": "The Prophet said: a man will be brought on the Day of Resurrection and thrown into the Fire, and its people will ask him: did you not command us to good and forbid us evil? He will say: I commanded it but did not do it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

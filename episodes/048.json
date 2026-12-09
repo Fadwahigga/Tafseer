@@ -1,0 +1,69 @@
+{
+  "id": 48,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:41",
+  "ayah_text_ar": "وَءَامِنُوا۟ بِمَآ أَنزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُونُوٓا۟ أَوَّلَ كَافِرٍۭ بِهِۦ ۖ وَلَا تَشْتَرُوا۟ بِـَٔايَـٰتِى ثَمَنًا قَلِيلًا وَإِيَّـٰىَ فَٱتَّقُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:41, retrieved 2026-12-09.",
+  "translation_en": "And believe in what I have sent down confirming that which is [already] with you, and be not the first to disbelieve in it. And do not exchange My signs for a small price, and fear [only] Me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آمنوا بما أنزلت | تفسير البقرة (41)",
+  "title_en": "Believe in what I sent down | Tafsir of Al-Baqarah (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:41",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: موافقا له لا مخالفا ولا مناقضا ... فأنتم أولى من آمن به وصدق به, لكونكم أهل الكتب والعلم ... فإن في الكتب التي بأيدكم, صفة هذا النبي الذي جاء بهذا القرآن والبشارة به ... ومن كذب ببعض ما أنزل إليه, فقد كذب بجميعه ... وصار عليهم إثمهم وإثم من اقتدى بهم من بعدهم ... وهو ما يحصل لهم من المناصب والمآكل, التي يتوهمون انقطاعها, إن آمنوا بالله ورسوله ... فهو دليل على ترحل التقوى من قلوبكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:40, 2:41",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Qur'an contains the Truth from Allah and affirms what was revealed beforehand in the Tawrah and the Injil ... they find the description of Muhammad ﷺ recorded in the Tawrah and the Injil"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "آمنوا بما أنزلت: القرآن الذي أنزله على رسوله محمد ﷺ، مصدقاً لما معكم، موافقاً لكتبكم لا مخالفاً لها؛ فأنتم أولى من آمن به لأنكم أهل الكتب والعلم.",
+      "en": "Believe in what I sent down: the Quran revealed to Muhammad, confirming what you have and agreeing with your scriptures, not contradicting them; you of all people should believe, being people of scripture and knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي كتبكم صفة هذا النبي والبشارة به؛ فإن لم تؤمنوا به كذّبتم ببعض ما أُنزل إليكم، ومن كذّب ببعضه فقد كذّب بجميعه.",
+      "en": "Your own Books carry this Prophet's description and the glad tidings of him; if you reject him you reject part of what was revealed to you, and whoever rejects part has rejected all of it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تكونوا أول كافر به: أبلغ من قوله لا تكفروا به؛ لأن من بادر إلى الكفر حمل إثمه وإثم من اقتدى به من بعده.",
+      "en": "Do not be the first to disbelieve in it is stronger than simply do not disbelieve, because whoever rushes first into denial carries his own sin and the sin of all who follow his lead.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تشتروا بآياتي ثمناً قليلاً: المناصب والمآكل التي يخشون انقطاعها إن آمنوا؛ فمن اختار الثمن القليل دلّ على رحيل التقوى من قلبه.",
+      "en": "Do not sell My signs for a small price, the positions and livelihoods they feared losing if they believed; choosing the small price shows that God-consciousness has left the heart.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

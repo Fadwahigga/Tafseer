@@ -1,0 +1,68 @@
+{
+  "id": 54,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:47",
+  "ayah_text_ar": "يَـٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَنِّى فَضَّلْتُكُمْ عَلَى ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:47, retrieved 2026-12-09.",
+  "translation_en": "O Children of Israel, remember My favor that I have bestowed upon you and that I preferred you over the worlds [i.e., peoples].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فضّلتكم على العالمين | تفسير البقرة (47)",
+  "title_en": "Preferred over the nations | Tafsir of Al-Baqarah (47)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/2:47/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 2:47",
+      "retrieved": "2026-12-09",
+      "excerpt": "يا ذرية يعقوب تذكَّروا نعمي الكثيرة عليكم، واشكروا لي عليها ... وتذكروا أني فَضَّلْتكم على عالَمي زمانكم بكثرة الأنبياء، والكتب المنزَّلة كالتوراة والإنجيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:47",
+      "retrieved": "2026-12-09",
+      "excerpt": "how He showed preference to them by sending them Messengers from among them and revealing Books to them, more so than any of the other previous nations ... The kingship, Messengers and Books that were granted to them, instead of granting such to the other kingdoms that existed during their time, for every period there is a nation ... this Ummah is better than theirs ... You (Muslims) are the seventieth nation, but you are the best and most honored of them according to Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا ذرية يعقوب تذكّروا نعمي الكثيرة عليكم واشكروا لي عليها.",
+      "en": "O descendants of Jacob, remember My many favors upon you and be grateful to Me for them.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وتذكروا أني فضّلتكم على عالَمي زمانكم بكثرة الأنبياء والكتب المنزلة كالتوراة والإنجيل.",
+      "en": "And remember that I preferred you over the peoples of your time, with many prophets and revealed Books such as the Torah and the Gospel.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أبو العالية: التفضيل بالملك والرسل والكتب على سائر الممالك في زمانهم؛ فلكل زمان أمة.",
+      "en": "Abu al-Aliyah said: the preference was in kingship, messengers and Books over the other kingdoms of their time, for every period has its nation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمة محمد ﷺ خير منهم، كما قال تعالى: كنتم خير أمة أخرجت للناس؛ وقال ﷺ: أنتم توفون سبعين أمة أنتم خيرها وأكرمها على الله.",
+      "en": "The nation of Muhammad is better than them, as Allah says: you are the best nation brought forth for mankind, and the Prophet said: you complete seventy nations, and you are the best and most honored of them before Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

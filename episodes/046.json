@@ -1,0 +1,68 @@
+{
+  "id": 46,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:39",
+  "ayah_text_ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَآ أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:39, retrieved 2026-12-09.",
+  "translation_en": "And those who disbelieve and deny Our signs - those will be companions of the Fire; they will abide therein eternally.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أصحاب النار | تفسير البقرة (39)",
+  "title_en": "Companions of the Fire | Tafsir of Al-Baqarah (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:39",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: الملازمون لها, ملازمة الصاحب لصاحبه, والغريم لغريمه ... لا يخرجون منها، ولا يفتر عنهم العذاب ولا هم ينصرون ... انقسام الخلق من الجن والإنس, إلى أهل السعادة, وأهل الشقاوة, وفيها صفات الفريقين والأعمال الموجبة لذلك ... وأن الجن كالإنس في الثواب والعقاب, كما أنهم مثلهم, في الأمر والنهي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:38, 2:39",
+      "retrieved": "2026-12-09",
+      "excerpt": "they will remain in Hell for eternity and will not find a way out of it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين كفروا وكذبوا بآياتنا: عكس من اتبع الهدى؛ فهم أصحاب النار الملازمون لها ملازمة الصاحب لصاحبه.",
+      "en": "Those who disbelieve and deny Our signs are the opposite of those who follow guidance; they are the companions of the Fire, bound to it as a companion is bound to his companion.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هم فيها خالدون: لا يخرجون منها ولا يفتر عنهم العذاب ولا هم ينصرون، ولا يجدون منها مخرجاً.",
+      "en": "They abide in it forever: they do not leave it, the punishment is not lightened for them, they are not helped, and they find no way out.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذه الآيات انقسام الخلق من الجن والإنس إلى أهل السعادة وأهل الشقاوة، وبيان صفات الفريقين والأعمال الموجبة لذلك.",
+      "en": "These verses divide creation, jinn and humans, into the people of happiness and the people of misery, and describe each group's traits and the deeds that lead there.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفيها أن الجن كالإنس في الثواب والعقاب، كما أنهم مثلهم في الأمر والنهي.",
+      "en": "They also show that the jinn are like humans in reward and punishment, just as they are like them in being commanded and forbidden.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,69 @@
+{
+  "id": 65,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:58",
+  "ayah_text_ar": "وَإِذْ قُلْنَا ٱدْخُلُوا۟ هَـٰذِهِ ٱلْقَرْيَةَ فَكُلُوا۟ مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًا وَقُولُوا۟ حِطَّةٌ نَّغْفِرْ لَكُمْ خَطَـٰيَـٰكُمْ ۚ وَسَنَزِيدُ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:58, retrieved 2026-12-09.",
+  "translation_en": "And [recall] when We said, \"Enter this city [i.e., Jerusalem] and eat from it wherever you will in [ease and] abundance, and enter the gate bowing humbly and say, 'Relieve us of our burdens [i.e., sins].' We will [then] forgive your sins for you, and We will increase the doers of good [in goodness and reward].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ادخلوا الباب سجداً | تفسير البقرة (58)",
+  "title_en": "Enter the gate humbly | Tafsir of Al-Baqarah (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:58",
+      "retrieved": "2026-12-09",
+      "excerpt": "فأمرهم بدخول قرية تكون لهم عزا ووطنا ومسكنا, ويحصل لهم فيها الرزق الرغد ... أي: خاضعين ذليلين ... أي أن يحط عنهم خطاياهم بسؤالهم إياه مغفرته ... بأعمالهم, أي: جزاء عاجل وآجلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:58, 2:59",
+      "retrieved": "2026-12-09",
+      "excerpt": "The correct opinion about the meaning of, `the holy land' mentioned here is that it was Bayt Al-Maqdis (Jerusalem) ... After the years of wandering ended forty years later, in the company of Yuwsha` (Joshua) bin Nun, Allah allowed the Children of Israel to conquer the holy land ... Ibn `Abbas commented, \"Seek Allah's forgiveness.\" Al-Hasan and Qatadah said that it means, \"Say, `Relieve us from our errors.\" ... upon achieving victory, the Children of Israel were commanded to submit to Allah in tongue and deed and, to admit to their sins and seek forgiveness for them, to be grateful to Allah for the blessings He gave them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذا من نعمته عليهم بعد معصيتهم: أمرهم بدخول قرية تكون لهم عزاً ووطناً ومسكناً، ويحصل لهم فيها الرزق الرغد.",
+      "en": "This too is His favor after their disobedience: He commanded them to enter a town that would be their honor, homeland and dwelling, with abundant provision in it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والقرية هي بيت المقدس على الصحيح؛ فُتحت لهم بعد التيه أربعين سنة مع يوشع بن نون.",
+      "en": "The town, on the correct view, is Jerusalem; it was opened to them after forty years of wandering, in the company of Joshua son of Nun.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأن يكون دخولهم خاضعين لله بالفعل: دخول الباب سجداً أي خاضعين ذليلين، وبالقول: حطة، أي أن يحط عنهم خطاياهم.",
+      "en": "Their entry was to be in submission to Allah, in deed by entering the gate bowing in humility, and in word by saying hittah, asking that their sins be lifted from them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نغفر لكم خطاياكم بسؤالكم المغفرة، وسنزيد المحسنين بأعمالهم جزاءً عاجلاً وآجلاً؛ فعند النصر يُؤمر بالخضوع والاستغفار والشكر.",
+      "en": "We forgive your sins when you ask forgiveness, and increase the doers of good in reward now and later; at the moment of victory one is commanded to humility, seeking forgiveness and gratitude.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

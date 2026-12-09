@@ -1,0 +1,68 @@
+{
+  "id": 69,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:62",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَـٰرَىٰ وَٱلصَّـٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَعَمِلَ صَـٰلِحًا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:62, retrieved 2026-12-09.",
+  "translation_en": "Indeed, those who believed and those who were Jews or Christians or Sabeans [before Prophet Muḥammad (ﷺ)] - those [among them] who believed in Allāh and the Last Day and did righteousness - will have their reward with their Lord, and no fear will there be concerning them, nor will they grieve.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من آمن بالله واليوم الآخر | تفسير البقرة (62)",
+  "title_en": "Whoever believed and did good | Tafsir of Al-Baqarah (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:62",
+      "retrieved": "2026-12-09",
+      "excerpt": "من آمن بالله واليوم الآخر, وصدقوا رسلهم, فإن لهم الأجر العظيم والأمن, ولا خوف عليهم ولا هم يحزنون ... فإن هذا إخبار عنهم قبل بعثة محمد صلى الله عليه وسلم ... ربما وقع في بعض النفوس أنهم كلهم يشملهم الذم، فأراد الباري تعالى أن يبين من لم يلحقه الذم منهم بوصفه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:62",
+      "retrieved": "2026-12-09",
+      "excerpt": "Before that, every person who followed the guidance of his own Prophet was on the correct path, following the correct guidance and was saved ... Allah does not accept any deed or work from anyone, unless it conforms to the Law of Muhammad that is, after Allah sent Muhammad"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا حكم بين الفرق الكتابية: من آمن منهم بالله واليوم الآخر وصدّق رسله فله الأجر العظيم والأمن، ولا خوف عليه ولا يحزن.",
+      "en": "This is a judgement among the communities of scripture: whoever among them believed in Allah and the Last Day and accepted their messengers has a great reward and security, with no fear and no grief.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والصحيح أن هذا إخبار عن أحوالهم قبل بعثة محمد ﷺ؛ فكل من اتبع هدى نبيه قبل ذلك كان على الحق ناجياً.",
+      "en": "The correct view is that this describes their state before the mission of Muhammad; everyone who followed the guidance of his own prophet before that was on the truth and saved.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: ثم أنزل الله: ومن يبتغ غير الإسلام ديناً فلن يقبل منه؛ فبعد بعثة محمد ﷺ لا يُقبل عمل إلا على شريعته.",
+      "en": "Ibn Abbas said that Allah then revealed: whoever seeks a religion other than Islam, it will not be accepted of him; so after Muhammad was sent, no deed is accepted except according to his law.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما ذكر بني إسرائيل وذمّهم، ربما توهم بعضهم أن الذم يشمل كل أحد، فبيّن الله من لم يلحقه الذم بوصفه، حكماً عاماً يشمل الطوائف كلها.",
+      "en": "Having mentioned and censured the Children of Israel, some might think the censure covered everyone, so Allah set out, as a general rule for all communities, who is exempt from it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

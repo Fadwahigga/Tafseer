@@ -1,0 +1,70 @@
+{
+  "id": 45,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:38",
+  "ayah_text_ar": "قُلْنَا ٱهْبِطُوا۟ مِنْهَا جَمِيعًا ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى فَمَن تَبِعَ هُدَاىَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:38, retrieved 2026-12-09.",
+  "translation_en": "We said, \"Go down from it, all of you. And when guidance comes to you from Me, whoever follows My guidance - there will be no fear concerning them, nor will they grieve.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن تبع هداي | تفسير البقرة (38)",
+  "title_en": "Whoever follows My guidance | Tafsir of Al-Baqarah (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:38",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: رسول وكتاب يهديكم لما يقربكم مني ... بأن آمن برسلي وكتبي, واهتدى بهم, وذلك بتصديق جميع أخبار الرسل والكتب, والامتثال للأمر والاجتناب للنهي ... أن المكروه إن كان قد مضى, أحدث الحزن, وإن كان منتظرا, أحدث الخوف، فنفاهما عمن اتبع هداه وإذا انتفيا, حصل ضدهما, وهو الأمن التام ... فمن اتبع هداه, حصل له الأمن والسعادة الدنيوية والأخروية والهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:38, 2:39",
+      "retrieved": "2026-12-09",
+      "excerpt": "Al-Huda, refers to the Prophets, Messengers, the clear signs and plain explanation ... (There shall be no fear on them) regarding the Hereafter, ... (nor shall they grieve) regarding the life of this world ... He will not be misguided in this life or miserable in the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كرر الإهباط ليرتب عليه: متى جاءكم مني هدى، أي رسول وكتاب يهديكم لما يقربكم مني ومن رضاي.",
+      "en": "The descent is repeated to attach a promise to it: whenever guidance comes to you from Me, a messenger and a Book that lead you to what brings you near Me and My pleasure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن تبع هداي: آمن برسلي وكتبي، فصدّق أخبارها وامتثل أمرها واجتنب نهيها.",
+      "en": "Whoever follows My guidance believes in My messengers and Books, accepting what they report, obeying their commands and avoiding what they forbid.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا خوف عليهم ولا هم يحزنون: المكروه إن مضى أحدث الحزن، وإن كان منتظراً أحدث الخوف؛ فنفاهما عمن اتبع هداه فحصل له الأمن التام.",
+      "en": "No fear and no grief: a harm already past brings grief, one still awaited brings fear; both are denied the one who follows His guidance, so he has complete security.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية الأخرى: فمن اتبع هداي فلا يضل ولا يشقى؛ فمن اتبع هداه حصل له الهدى والسعادة في الدنيا والآخرة.",
+      "en": "Another verse says: whoever follows My guidance will neither stray nor be miserable; so the follower of His guidance gains guidance and happiness in this world and the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

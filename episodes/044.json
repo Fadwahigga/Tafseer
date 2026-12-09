@@ -1,0 +1,69 @@
+{
+  "id": 44,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:37",
+  "ayah_text_ar": "فَتَلَقَّىٰٓ ءَادَمُ مِن رَّبِّهِۦ كَلِمَـٰتٍ فَتَابَ عَلَيْهِ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:37, retrieved 2026-12-09.",
+  "translation_en": "Then Adam received from his Lord [some] words, and He accepted his repentance. Indeed, it is He who is the Accepting of Repentance, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتلقى آدم كلمات | تفسير البقرة (37)",
+  "title_en": "Adam received words | Tafsir of Al-Baqarah (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:37",
+      "retrieved": "2026-12-09",
+      "excerpt": "تلقف وتلقن, وألهمه الله ... فاعترف بذنبه وسأل الله مغفرته ... وتوبته نوعان: توفيقه أولا, ثم قبوله للتوبة إذا اجتمعت شروطها ثانيا ... ومن رحمته بهم, أن وفقهم للتوبة, وعفا عنهم وصفح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:37",
+      "retrieved": "2026-12-09",
+      "excerpt": "(They said: \"Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your mercy, we shall certainly be of the losers.\") (7:23) ... Allah forgives whoever regrets his error and returns to Him in repentance"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تلقّى آدم من ربه كلمات ألهمه إياها، وهي: ربنا ظلمنا أنفسنا وإن لم تغفر لنا وترحمنا لنكونن من الخاسرين.",
+      "en": "Adam received words from his Lord, inspired to him: Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us we will surely be among the losers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاعترف بذنبه وسأل الله مغفرته، فتاب الله عليه ورحمه.",
+      "en": "He confessed his sin and asked Allah's forgiveness, so Allah accepted his repentance and had mercy on him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "توبة الله على العبد نوعان: توفيقه للتوبة أولاً، ثم قبولها إذا اجتمعت شروطها.",
+      "en": "Allah's turning to the servant is of two kinds: first granting him success to repent, then accepting the repentance once its conditions are met.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه هو التواب الرحيم: يغفر لكل من ندم على خطئه ورجع إليه تائباً؛ ومن رحمته أن وفق عباده للتوبة وعفا عنهم.",
+      "en": "He is the Accepting of repentance, the Merciful: He forgives whoever regrets his error and returns to Him, and part of His mercy is enabling His servants to repent and pardoning them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
