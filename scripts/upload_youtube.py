@@ -10,6 +10,7 @@ Other environment variables:
                        token with the youtube.force-ssl scope (upload alone is not enough).
   UPLOADED_FILE        the dedupe list, default state/uploaded.txt (the names workflow sets its own).
   YOUTUBE_TAGS         comma-separated tags, default "Quran,Tafsir".
+  YOUTUBE_CHANNEL_URL  channel link for the description footer, default the channel's handle URL.
   DRY_RUN              "1" to check everything and print the request without uploading
 
 Usage:
@@ -41,6 +42,7 @@ PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=s
 THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?uploadType=media&videoId="
 CAPTIONS_URL = "https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet"
 CAPTION_NAMES = {"ar": "العربية", "en": "English"}
+CHANNEL_URL = os.environ.get("YOUTUBE_CHANNEL_URL", "https://www.youtube.com/@TheLightMisbah").strip()
 UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/uploaded.txt")  # the names playlist keeps its own list
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
@@ -73,6 +75,31 @@ def read_metadata(path):
     while len(description.encode("utf-8")) > 4900:
         description = description[:-50]
     return title, description
+
+
+def previous_video_id(episode):
+    """Video id of the highest-numbered episode below this one in the uploaded list, or None."""
+    if not os.path.exists(UPLOADED_FILE):
+        return None
+    best = None
+    with open(UPLOADED_FILE) as f:
+        for line in f:
+            parts = line.split()
+            if len(parts) >= 2 and parts[0].isdigit() and int(parts[0]) < int(episode):
+                if best is None or int(parts[0]) > best[0]:
+                    best = (int(parts[0]), parts[1])
+    return best[1] if best else None
+
+
+def footer(episode, playlist):
+    """Bilingual links appended to every description: channel, playlist, previous episode."""
+    lines = [f"القناة | Channel: {CHANNEL_URL}"] if CHANNEL_URL else []
+    if playlist:
+        lines.append(f"قائمة التشغيل | Playlist: https://www.youtube.com/playlist?list={playlist}")
+    prev = previous_video_id(episode)
+    if prev:
+        lines.append(f"الحلقة السابقة | Previous episode: https://www.youtube.com/watch?v={prev}")
+    return "\n".join(lines)
 
 
 def access_token():
@@ -181,6 +208,12 @@ def main():
         return 0
 
     title, description = read_metadata(meta)
+    playlist = os.environ.get("YOUTUBE_PLAYLIST_ID", "").strip()
+    extra = footer(episode, playlist)
+    if extra:
+        description = (description + "\n\n" + extra).strip()
+        while len(description.encode("utf-8")) > 4900:  # the same cap read_metadata applies
+            description = description[:-50]
     body = {
         "snippet": {
             "title": title,
@@ -245,7 +278,6 @@ def main():
     for lang, path in caps:
         if add_caption(token, vid, lang, path):
             print(f"Captions added: {lang}")
-    playlist = os.environ.get("YOUTUBE_PLAYLIST_ID", "").strip()
     if playlist and add_to_playlist(token, playlist, vid):
         print(f"Added to playlist https://www.youtube.com/playlist?list={playlist}")
     return 0

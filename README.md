@@ -71,6 +71,8 @@ The full batch routine (where the series stands, reading the sources, writing, b
 ## Not included
 Beside the MP4 and the metadata file, `render.py` writes a 1280x720 thumbnail (`episode_NNN_thumb.jpg`: the Arabic hook, surah and ayah, the lamp mark) and two subtitle files timed to the slides (`episode_NNN.ar.srt`, `episode_NNN.en.srt`). `upload_youtube.py` applies them after a successful upload, each best-effort: a failure prints a warning and never fails the run, since the video is already uploaded and recorded. The thumbnail needs a phone-verified channel; captions need the youtube.force-ssl scope.
 
+`upload_youtube.py` also appends a bilingual footer to every description: the channel link (`YOUTUBE_CHANNEL_URL`, default the @TheLightMisbah URL), the playlist link when `YOUTUBE_PLAYLIST_ID` is set, and the previous episode's link read from the uploaded list.
+
 Recitation audio comes from EveryAyah.com at render time; if that site is unreachable the render fails rather than producing a silent video. No automatic writing of summary lines: episodes 1 to 4 were written by hand from the pages cited in each source URL, and later ones with `scripts/make_episodes.py`, which fetches the texts from the API but still needs a person to write the lines. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
 
 ## The 99 Names playlist
