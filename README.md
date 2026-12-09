@@ -1,6 +1,6 @@
 # Tafseer: daily Quran verses with sourced tafsir
 
-A daily short vertical video: the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, played on the ayah slide only), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
+A daily short vertical video: the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, starting on the ayah slide and repeating until the video ends), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
 
 ## Rules for every episode
 1. Explanations come only from named tafsir. Nothing in a summary line is the channel's own opinion.

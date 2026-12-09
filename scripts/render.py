@@ -3,7 +3,8 @@
 
 Needs: Pillow with libraqm (for Arabic shaping), ffmpeg with ffprobe, a Noto Naskh Arabic
 font, and network access to download the ayah recitation from EveryAyah.com.
-The recitation (Mishary Rashid Alafasy) plays on the ayah slide only; the other slides are silent.
+The recitation (Mishary Rashid Alafasy) starts on the ayah slide and repeats, with a one
+second pause between repeats, until the video ends; only the title slide is silent.
 
 Usage: python scripts/render.py episodes/001.json out/
 """
@@ -238,8 +239,12 @@ def main():
 
     mp4 = os.path.join(out_dir, f"episode_{name}.mp4")
     total_sec = sum(d for _, d in slides)
-    # Recitation starts when the ayah slide appears; silence is padded before and after it.
-    audio_filter = f"[1:a]adelay=delays={int(TITLE_SEC * 1000)}:all=1,apad=whole_dur={total_sec}[a]"
+    # Recitation starts when the ayah slide appears, then repeats (1 s pause between repeats)
+    # until the video ends, with a short fade so the last repeat does not cut off abruptly.
+    audio_filter = (
+        f"[1:a]apad=pad_dur=1,aloop=loop=-1:size=2147483647,adelay=delays={int(TITLE_SEC * 1000)}:all=1,"
+        f"atrim=end={total_sec},afade=t=out:st={total_sec - 1.5}:d=1.5[a]"
+    )
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list_path,
         "-i", audio, "-filter_complex", audio_filter, "-map", "0:v", "-map", "[a]",
