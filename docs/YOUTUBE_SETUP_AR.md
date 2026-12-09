@@ -22,7 +22,7 @@
 2. اختاري نوع المستخدم **Personal** إذا ظهر لك (هذا النوع لحسابك الشخصي فقط، وما ينتهي فيه الـ refresh token بعد 7 أيام، ولا يحتاج مراجعة تطبيق). إذا ما ظهر لك خيار Personal، اختاري **External**.
 3. اكتبي اسم التطبيق (مثلاً Tafseer uploader) وبريدك.
 4. إذا اخترتِ **External**: في **Audience** ضغطي **Publish app** عشان تصير الحالة **In production**. إذا تركتيها **Testing** فالـ refresh token ينتهي بعد 7 أيام وبيتوقف الرفع. (تطلع لك شاشة تحذير "Google hasn't verified this app" وقت الموافقة، تضغطين Advanced ثم Continue، لأن التطبيق حقك أنتِ.)
-5. في **Scopes** أضيفي الصلاحية: `https://www.googleapis.com/auth/youtube.upload`.
+5. في **Scopes** أضيفي الصلاحيتين: `https://www.googleapis.com/auth/youtube.upload` و`https://www.googleapis.com/auth/youtube.force-ssl` (الثانية لازمة لإضافة الفيديو إلى قائمة التشغيل).
 
 ## الخطوة 4: إنشاء OAuth client
 1. **APIs & Services** ثم **Credentials** ثم **Create credentials** ثم **OAuth client ID**.

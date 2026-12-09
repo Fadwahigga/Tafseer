@@ -5,8 +5,10 @@ Standard library only. Reads credentials from environment variables (GitHub secr
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
 Other environment variables:
-  YOUTUBE_PRIVACY   private (default if unset) | unlisted | public. The workflow sets it.
-  DRY_RUN           "1" to check everything and print the request without uploading
+  YOUTUBE_PRIVACY      private (default if unset) | unlisted | public. The workflow sets it.
+  YOUTUBE_PLAYLIST_ID  if set, the uploaded video is added to this playlist. Needs a refresh
+                       token with the youtube.force-ssl scope (upload alone is not enough).
+  DRY_RUN              "1" to check everything and print the request without uploading
 
 Usage:
   python scripts/upload_youtube.py out/episode_001.mp4 out/episode_001_metadata.txt 1
@@ -27,6 +29,7 @@ UPLOAD_URL = (
     "https://www.googleapis.com/upload/youtube/v3/videos"
     "?uploadType=resumable&part=snippet,status"
 )
+PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet"
 UPLOADED_FILE = "state/uploaded.txt"
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
@@ -80,6 +83,25 @@ def access_token():
              "the refresh token expired or was revoked: create a new one (see docs).")
 
 
+def add_to_playlist(token, playlist_id, vid):
+    """Append the video to the playlist. Returns True on success, prints a warning otherwise."""
+    body = {"snippet": {"playlistId": playlist_id,
+                        "resourceId": {"kind": "youtube#video", "videoId": vid}}}
+    req = urllib.request.Request(
+        PLAYLIST_ITEMS_URL, data=json.dumps(body).encode("utf-8"), method="POST",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60):
+            return True
+    except urllib.error.HTTPError as e:
+        # Not fatal: the video is already uploaded and recorded, failing here would make the
+        # next run upload it again. The warning shows in the Actions summary.
+        print(f"::warning::uploaded, but could not add to playlist {playlist_id} ({e.code}): "
+              f"{e.read().decode('utf-8', 'replace')[:300]}")
+        return False
+
+
 def main():
     if len(sys.argv) != 4:
         print(__doc__)
@@ -101,7 +123,7 @@ def main():
             "title": title,
             "description": description,
             "categoryId": CATEGORY_EDUCATION,
-            "tags": ["Quran", "Tafsir", "Shorts"],
+            "tags": ["Quran", "Tafsir"],
         },
         "status": {
             "privacyStatus": privacy,
@@ -153,6 +175,9 @@ def main():
     with open(UPLOADED_FILE, "a") as f:
         f.write(f"{episode} {vid} {privacy}\n")
     print(f"Uploaded: https://www.youtube.com/watch?v={vid} (privacy: {privacy})")
+    playlist = os.environ.get("YOUTUBE_PLAYLIST_ID", "").strip()
+    if playlist and add_to_playlist(token, playlist, vid):
+        print(f"Added to playlist https://www.youtube.com/playlist?list={playlist}")
     return 0
 
 

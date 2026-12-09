@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render one episode to a vertical MP4 (1080x1920) and a metadata text file.
+"""Render one episode to a landscape MP4 (1920x1080, a regular video, not a Short) and a metadata text file.
 
 Needs: Pillow with libraqm (for Arabic shaping), ffmpeg with ffprobe, a Noto Naskh Arabic
 font, and network access to download the ayah recitation from EveryAyah.com.
@@ -18,7 +18,7 @@ import urllib.request
 
 from PIL import Image, ImageDraw, ImageFont, features
 
-W, H = 1080, 1920
+W, H = 1920, 1080
 BG = (14, 38, 33)
 GOLD = (222, 190, 120)
 WHITE = (245, 242, 232)
@@ -72,7 +72,7 @@ def wrap_arabic(draw, text, fnt, max_w):
     return lines
 
 
-def draw_ar(draw, text, y, size, fill, max_w=W - 160, line_gap=1.55):
+def draw_ar(draw, text, y, size, fill, max_w=W - 320, line_gap=1.55):
     fnt = font(AR_FONT, size)
     for line in wrap_arabic(draw, text, fnt, max_w):
         w = draw.textlength(line, font=fnt, direction="rtl", language="ar")
@@ -81,7 +81,7 @@ def draw_ar(draw, text, y, size, fill, max_w=W - 160, line_gap=1.55):
     return y
 
 
-def draw_en(draw, text, y, size, fill, chars=34, line_gap=1.4):
+def draw_en(draw, text, y, size, fill, chars=64, line_gap=1.4):
     fnt = font(EN_FONT, size)
     for line in textwrap.wrap(text, width=chars):
         w = draw.textlength(line, font=fnt)
@@ -99,48 +99,48 @@ def new_frame():
 
 def slide_title(ep):
     img, d = new_frame()
-    y = draw_ar(d, f"سورة {ep['surah_name_ar']}", 520, 90, GOLD)
+    y = draw_ar(d, f"سورة {ep['surah_name_ar']}", 250, 100, GOLD)
     y = draw_en(d, f"Surah {ep['surah_name_en']}", y + 20, 54, WHITE)
-    y = draw_en(d, f"Ayah {ep['ayahs']}", y + 20, 48, MUTED)
-    draw_ar(d, "تفسير موثّق", y + 80, 64, WHITE)
-    draw_en(d, "Sourced tafsir", y + 200, 44, MUTED)
+    y = draw_en(d, f"Ayah {ep['ayahs']}", y + 10, 46, MUTED)
+    y = draw_ar(d, "تفسير موثّق", y + 70, 64, WHITE)
+    draw_en(d, "Sourced tafsir", y + 10, 42, MUTED)
     return img
 
 
 def slide_ayah(ep):
     img, d = new_frame()
-    y = draw_ar(d, ep["ayah_text_ar"], 560, 96, GOLD, line_gap=1.7)
+    y = draw_ar(d, ep["ayah_text_ar"], 300, 96, GOLD, line_gap=1.7)
     if ep.get("translation_en"):
-        y = draw_en(d, ep["translation_en"], y + 60, 46, WHITE)
+        y = draw_en(d, ep["translation_en"], y + 50, 44, WHITE)
         ed = f"{ep.get('translation_edition', '')}, {ep.get('translation_translator', '')}"
-        draw_en(d, ed, y + 30, 32, MUTED)
-    draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 260, 38, MUTED)
+        draw_en(d, ed, y + 20, 30, MUTED)
+    draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 150, 38, MUTED)
     return img
 
 
 def slide_line(ep, line, idx, total, src_names):
     img, d = new_frame()
-    y = draw_ar(d, line["ar"], 330, 66, WHITE)
-    d.line([(200, y + 40), (W - 200, y + 40)], fill=GOLD, width=2)
-    y = draw_en(d, line["en"], y + 100, 46, WHITE)
+    y = draw_ar(d, line["ar"], 170, 62, WHITE)
+    d.line([(400, y + 30), (W - 400, y + 30)], fill=GOLD, width=2)
+    y = draw_en(d, line["en"], y + 80, 42, WHITE)
     names = " + ".join(src_names[s] for s in line["source_ids"])
-    draw_en(d, f"Source: {names}", H - 400, 34, GOLD, chars=40)
-    draw_en(d, f"{idx} / {total}", H - 200, 32, MUTED)
+    draw_en(d, f"Source: {names}", H - 190, 32, GOLD)
+    draw_en(d, f"{idx} / {total}", H - 120, 30, MUTED)
     return img
 
 
 def slide_sources(ep):
     img, d = new_frame()
-    y = draw_ar(d, "المصادر", 300, 80, GOLD)
+    y = draw_ar(d, "المصادر", 110, 72, GOLD)
     for s in ep["sources"]:
-        y = draw_ar(d, s["name_ar"], y + 30, 56, WHITE)
-        y = draw_en(d, f"{s['name_en']} ({s['author']})", y, 36, MUTED, chars=40)
-    y += 60
-    y = draw_en(d, CREDIT_EN, y, 38, GOLD, chars=40)
-    y = draw_ar(d, CREDIT_AR, y + 10, 44, GOLD)
-    draw_en(d, RECITATION_CREDIT_EN, y + 20, 34, MUTED, chars=44)
+        y = draw_ar(d, s["name_ar"], y + 20, 50, WHITE)
+        y = draw_en(d, f"{s['name_en']} ({s['author']})", y, 34, MUTED)
+    y += 40
+    y = draw_en(d, CREDIT_EN, y, 36, GOLD)
+    y = draw_ar(d, CREDIT_AR, y + 6, 42, GOLD)
+    draw_en(d, RECITATION_CREDIT_EN, y + 14, 32, MUTED)
     draw_en(d, "Condensed summary. Read the full tafsir at the links in the description.",
-            H - 330, 32, MUTED, chars=44)
+            H - 130, 30, MUTED)
     return img
 
 
@@ -183,7 +183,7 @@ def fetch_recitation(ayahs, dest_dir):
 def build_metadata(ep):
     src_lines = [f"- {s['name_en']} ({s['author']}): {s['url']}" for s in ep["sources"]]
     body = [
-        ep["title_ar"] + " | " + ep["title_en"] + " #Shorts",
+        ep["title_ar"] + " | " + ep["title_en"],
         "",
         ep["ayah_text_ar"],
         f"{ep['surah_name_en']} {ep['ayahs']}",
@@ -201,7 +201,7 @@ def build_metadata(ep):
     body.append(ep.get("translation_note", ""))
     body.append("This is a condensed summary of the cited tafsirs, not a fatwa. Please read the full sources.")
     body.append("")
-    body.append("#Quran #Tafsir #AlFatihah #Shorts")
+    body.append("#Quran #Tafsir #AlFatihah")
     return "\n".join(body)
 
 
@@ -256,8 +256,6 @@ def main():
     with open(meta, "w", encoding="utf-8") as f:
         f.write(build_metadata(ep))
     print(f"Wrote {mp4} ({total_sec:.0f}s) and {meta}")
-    if total_sec > 180:
-        print("WARNING: longer than 3 minutes, YouTube Shorts limit")
     return 0
 
 

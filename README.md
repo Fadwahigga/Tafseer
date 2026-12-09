@@ -1,6 +1,6 @@
 # Tafseer: daily Quran verses with sourced tafsir
 
-A daily short vertical video: the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, starting on the ayah slide and repeating until the video ends), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
+A daily landscape video (1920x1080, a regular video, not a Short): the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, starting on the ayah slide and repeating until the video ends), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
 
 ## Rules for every episode
 1. Explanations come only from named tafsir. Nothing in a summary line is the channel's own opinion.
@@ -13,7 +13,7 @@ A daily short vertical video: the ayah text with its recitation (Mishary Rashid 
 ## Layout
 - `episodes/NNN.json`: one file per episode (format below)
 - `scripts/check_sources.py`: the sourcing check
-- `scripts/render.py`: builds the 1080x1920 MP4 and the title/description text
+- `scripts/render.py`: builds the 1920x1080 MP4 and the title/description text
 - `.github/workflows/render.yml`: daily 17:00 UTC (8 PM Riyadh) source check, render and YouTube upload, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
 - `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
