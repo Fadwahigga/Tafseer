@@ -9,7 +9,8 @@ Other environment variables:
   YOUTUBE_PLAYLIST_ID  if set, the uploaded video is added to this playlist. Needs a refresh
                        token with the youtube.force-ssl scope (upload alone is not enough).
   UPLOADED_FILE        the dedupe list, default state/uploaded.txt (the names workflow sets its own).
-  YOUTUBE_TAGS         comma-separated tags, default "Quran,Tafsir".
+  YOUTUBE_TAGS         comma-separated tags, default "Quran,Tafsir"; per-episode tags from
+                       <video stem>_tags.txt (written by render.py) are added to them.
   YOUTUBE_CHANNEL_URL  channel link for the description footer, default the channel's handle URL.
   DRY_RUN              "1" to check everything and print the request without uploading
 
@@ -148,6 +149,24 @@ def sidecars(video):
     return (thumb if os.path.exists(thumb) else None), caps
 
 
+def tags_for(video):
+    """YOUTUBE_TAGS plus the per-episode tags render.py wrote to <stem>_tags.txt, if any,
+    deduplicated and kept under YouTube's 500-character total."""
+    tags = [t.strip() for t in os.environ.get("YOUTUBE_TAGS", "Quran,Tafsir").split(",") if t.strip()]
+    stem = video[:-4] if video.lower().endswith(".mp4") else video
+    path = stem + "_tags.txt"
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            tags += [t.strip() for t in f.read().split(",") if t.strip()]
+    out, total = [], 0
+    for t in dict.fromkeys(tags):
+        if total + len(t) + 2 > 480:
+            break
+        out.append(t)
+        total += len(t) + 2
+    return out
+
+
 def set_thumbnail(token, vid, path):
     """Set the custom thumbnail. Best-effort: warns and returns False on any API error."""
     with open(path, "rb") as f:
@@ -219,7 +238,7 @@ def main():
             "title": title,
             "description": description,
             "categoryId": CATEGORY_EDUCATION,
-            "tags": [t.strip() for t in os.environ.get("YOUTUBE_TAGS", "Quran,Tafsir").split(",") if t.strip()],
+            "tags": tags_for(video),
         },
         "status": {
             "privacyStatus": privacy,

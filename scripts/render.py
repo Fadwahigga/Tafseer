@@ -305,6 +305,16 @@ def write_srt(path, cues):
     return n
 
 
+
+def episode_tags(ep):
+    """Search tags for one episode, in both languages; the uploader merges them with YOUTUBE_TAGS."""
+    en, ar, ref = ep["surah_name_en"], ep["surah_name_ar"], ep["ayahs"]
+    tags = ["Quran", "Tafsir", "القرآن", "تفسير", "Islam", f"Surah {en}", en, f"سورة {ar}", ar,
+            f"{en} {ref}", f"Quran {ref}", "Tafsir al-Sa'di", "تفسير السعدي", "Tafsir Ibn Kathir",
+            "تفسير ابن كثير", "Quran in English", "Quran explained"]
+    return list(dict.fromkeys(t for t in tags if t))
+
+
 def build_metadata(ep):
     src_lines = [f"- {s['name_en']} ({s['author']}): {s['url']}" for s in ep["sources"]]
     body = [
@@ -402,6 +412,8 @@ def main():
     # one subtitle file per language, timed to the slides.
     thumb = os.path.join(out_dir, f"episode_{name}_thumb.jpg")
     thumbnail(ep).save(thumb, "JPEG", quality=90)
+    with open(os.path.join(out_dir, f"episode_{name}_tags.txt"), "w", encoding="utf-8") as f:
+        f.write(", ".join(episode_tags(ep)))
     n_ar = write_srt(os.path.join(out_dir, f"episode_{name}.ar.srt"), cues_ar)
     n_en = write_srt(os.path.join(out_dir, f"episode_{name}.en.srt"), cues_en)
     print(f"Wrote {mp4} ({total_sec:.0f}s), {meta}, {thumb}, captions ar {n_ar} cues, en {n_en} cues")

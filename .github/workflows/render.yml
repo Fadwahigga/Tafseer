@@ -83,6 +83,7 @@ jobs:
             out/*.mp4
             out/*_metadata.txt
             out/*_thumb.jpg
+            out/*_tags.txt
             out/*.srt
           retention-days: 30
 
