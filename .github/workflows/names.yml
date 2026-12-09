@@ -116,10 +116,13 @@ jobs:
             "out/name_${{ steps.pick.outputs.num }}_metadata.txt" \
             "${{ steps.pick.outputs.n }}"
 
-      - name: Save state (uploaded list, and next name on scheduled runs)
+      - name: Save state (uploaded list, and next name on scheduled runs that upload)
         if: success() && steps.pick.outputs.done != 'true'
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          # The pointer moves only when a scheduled run actually uploads. With UPLOAD_TO_YOUTUBE
+          # "false" the crons would otherwise consume three names a day and the early names would
+          # never be uploaded once the flag is flipped.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
           fi
           git config user.name "github-actions"

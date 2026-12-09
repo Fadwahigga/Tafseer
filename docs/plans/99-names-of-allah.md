@@ -658,8 +658,11 @@ A copy of `render.yml` with these differences:
 - Artifact `name-N`, paths `out/name_*.mp4` and `out/name_*_metadata.txt`.
 - Upload: the same script with `out/name_NNN.mp4`,
   `out/name_NNN_metadata.txt`, `N`.
-- Save state: writes `state/names_next.txt` on scheduled runs, `git add state/`,
-  `git pull --rebase origin main`, `git push`. The checkout step gets
+- Save state: writes `state/names_next.txt` on scheduled runs **only while
+  `UPLOAD_TO_YOUTUBE` is `"true"`** (added 2026-12-09 after review: with the
+  schedule live and uploads off, the crons would otherwise consume three names
+  a day and the early names would never be uploaded once the flag is flipped),
+  `git add state/`, `git pull --rebase origin main`, `git push`. The checkout step gets
   `fetch-depth: 0` so the rebase always has the history it needs (the tafseer
   workflow keeps its shallow checkout; it does not rebase).
 
