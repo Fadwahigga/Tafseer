@@ -1,0 +1,70 @@
+{
+  "id": 245,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:238",
+  "ayah_text_ar": "حَـٰفِظُوا۟ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلْوُسْطَىٰ وَقُومُوا۟ لِلَّهِ قَـٰنِتِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:238, retrieved 2026-12-09.",
+  "translation_en": "Maintain with care the [obligatory] prayers and [in particular] the middle [i.e., ʿaṣr] prayer and stand before Allāh, devoutly obedient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حافظوا على الصلوات والصلاة الوسطى | تفسير البقرة (238)",
+  "title_en": "Guard the prayers and the middle prayer | Tafsir of Al-Baqarah (238)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:238/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:238",
+      "retrieved": "2026-12-09",
+      "excerpt": "والمحافظة عليها أداؤها بوقتها وشروطها وأركانها وخشوعها وجميع ما لها من واجب ومستحب، وبالمحافظة على الصلوات تحصل المحافظة على سائر العبادات ... وعلى الصلاة الوسطى، وهي العصر خصوصًا ... { وَقُومُوا لِلَّهِ قَانِتِينَ } أي: ذليلين خاشعين، ففيه الأمر بالقيام والقنوت والنهي عن الكلام، والأمر بالخشوع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:238/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:238, 2:239",
+      "retrieved": "2026-12-09",
+      "excerpt": "To offer the prayers at their fixed times. ... They (disbelievers) busied us from performing the Middle prayer, the `Asr prayer. ... Whoever misses the `Asr prayer will be like who has lost his family and money. ... On a cloudy day, perform the (`Asr) prayer early, for whoever misses the `Asr prayer, will have his (good) deeds annulled. ... One used to address his friend about various affairs during the prayer. Then when this Ayah was revealed: ... we were ordered to refrain from speaking."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المحافظة على الصلوات: أداؤها بوقتها وشروطها وأركانها وخشوعها؛ وبها تحصل المحافظة على سائر العبادات.",
+      "en": "Guarding the prayers means performing them on time with their conditions, pillars and humility. Guarding them leads to guarding all other worship.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والصلاة الوسطى هي العصر عند جمهور الصحابة والتابعين؛ قال النبي يوم الأحزاب: شغلونا عن الصلاة الوسطى صلاة العصر.",
+      "en": "The middle prayer is Asr according to most Companions and their successors. At the battle of al-Ahzab the Prophet said: they kept us from the middle prayer, the Asr prayer.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن فاتته صلاة العصر فكأنما وتر أهله وماله؛ ومن ترك صلاة العصر فقد حبط عمله، فبكّروا بها في يوم الغيم.",
+      "en": "Whoever misses Asr is as one who lost his family and wealth. Whoever abandons Asr has his deeds annulled, so pray it early on a cloudy day.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقوموا لله قانتين: ذليلين خاشعين؛ وفيه النهي عن الكلام في الصلاة؛ قال زيد بن أرقم: كنا نتكلم في الصلاة حتى نزلت فأُمرنا بالسكوت.",
+      "en": "Stand before Allah devoutly: humble and submissive. It forbids speaking in prayer. Zayd ibn Arqam said they used to talk during prayer until this verse came and they were ordered to be silent.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

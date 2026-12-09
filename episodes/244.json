@@ -1,0 +1,71 @@
+{
+  "id": 244,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:237",
+  "ayah_text_ar": "وَإِن طَلَّقْتُمُوهُنَّ مِن قَبْلِ أَن تَمَسُّوهُنَّ وَقَدْ فَرَضْتُمْ لَهُنَّ فَرِيضَةً فَنِصْفُ مَا فَرَضْتُمْ إِلَّآ أَن يَعْفُونَ أَوْ يَعْفُوَا۟ ٱلَّذِى بِيَدِهِۦ عُقْدَةُ ٱلنِّكَاحِ ۚ وَأَن تَعْفُوٓا۟ أَقْرَبُ لِلتَّقْوَىٰ ۚ وَلَا تَنسَوُا۟ ٱلْفَضْلَ بَيْنَكُمْ ۚ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:237, retrieved 2026-12-09.",
+  "translation_en": "And if you divorce them before you have touched them and you have already specified for them an obligation, then [give] half of what you specified - unless they forego the right or the one in whose hand is the marriage contract foregoes it. And to forego it is nearer to righteousness. And do not forget graciousness between you. Indeed Allāh, of whatever you do, is Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نصف المهر لمن طُلقت قبل المسيس | تفسير البقرة (237)",
+  "title_en": "Half the dowry for a wife divorced before consummation | Tafsir of Al-Baqarah (237)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:237/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:237",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: إذا طلقتم النساء قبل المسيس, وبعد فرض المهر, فللمطلقات من المهر المفروض نصفه, ولكم نصفه ... { أَوْ يَعْفُوَ الَّذِي بِيَدِهِ عُقْدَةُ النِّكَاحِ } وهو الزوج على الصحيح لأنه الذي بيده حل عقدته ... ولأن الولي لا يصح أن يعفو عن ما وجب للمرأة, لكونه غير مالك ولا وكيل ... لأن معاملة الناس فيما بينهم على درجتين: إما عدل وإنصاف واجب, وهو: أخذ الواجب, وإعطاء الواجب. وإما فضل وإحسان, وهو إعطاء ما ليس بواجب والتسامح في الحقوق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:237/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:237",
+      "retrieved": "2026-12-09",
+      "excerpt": "Giving away half of the bridal-money in this case is the agreed practice according to the scholars. ... The husband is he who has the marriage tie. ... On the other hand, the Wali of the wife is not allowed to give away any of her rightful dues without her permission, especially the dowry. ... meaning, kindness (or generosity), as Sa`id has stated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا طلقتم قبل المسيس وبعد فرض المهر فلها نصف المهر ولكم نصفه؛ وهذا مجمع عليه بين العلماء.",
+      "en": "If you divorce before consummation but after fixing the dowry, she gets half and you keep half. Scholars agree on this.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا أن يعفون: بأن تعفو الزوجة عن نصفها، أو يعفو الذي بيده عقدة النكاح وهو الزوج على الصحيح، فيعطيها المهر كاملا.",
+      "en": "Unless they forgo it: the wife may waive her half, or the one who holds the marriage tie, the husband on the sound view, may waive his and give her the full dowry.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والولي لا يصح أن يعفو عما وجب للمرأة، لأنه غير مالك ولا وكيل؛ فليس له أن يتنازل عن حقها بغير إذنها.",
+      "en": "A guardian cannot waive what is owed to the woman, since he neither owns it nor is her agent. He may not give up her right without her permission.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأن تعفوا أقرب للتقوى؛ ولا تنسوا الفضل بينكم: فالمعاملة درجتان، عدل واجب، وفضل وإحسان بالتسامح في الحقوق، فلا تُنسى هذه الدرجة.",
+      "en": "To forgo is nearer to piety. Do not forget graciousness: dealings have two levels, due justice, and generosity that overlooks part of one's right. That higher level should not be forgotten.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

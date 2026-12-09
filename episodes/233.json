@@ -1,0 +1,69 @@
+{
+  "id": 233,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:226",
+  "ayah_text_ar": "لِّلَّذِينَ يُؤْلُونَ مِن نِّسَآئِهِمْ تَرَبُّصُ أَرْبَعَةِ أَشْهُرٍ ۖ فَإِن فَآءُو فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:226, retrieved 2026-12-09.",
+  "translation_en": "For those who swear not to have sexual relations with their wives is a waiting time of four months, but if they return [to normal relations] - then indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الإيلاء: حلف الزوج على ترك زوجته | تفسير البقرة (226)",
+  "title_en": "Ila: swearing off one's wife for a time | Tafsir of Al-Baqarah (226)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:226/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:226",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهو حلف الزوج على ترك وطء زوجته مطلقا، أو مقيدا، بأقل من أربعة أشهر أو أكثر. فمن آلى من زوجته خاصة، فإن كان لدون أربعة أشهر, فهذا مثل سائر الأيمان ... وإن كان أبدا, أو مدة تزيد على أربعة أشهر, ضربت له مدة أربعة أشهر من يمينه, إذا طلبت زوجته ذلك, لأنه حق لها، فإذا تمت أمر بالفيئة وهو الوطء، فإن وطئ, فلا شيء عليه إلا كفارة اليمين، وإن امتنع, أجبر على الطلاق ... { فَإِنَّ اللَّهَ غَفُورٌ } يغفر لهم ما حصل منهم من الحلف, بسبب رجوعهم. { رَحِيمٌ } حيث جعل لأيمانهم كفارة وتحلة, ولم يجعلها لازمة لهم غير قابلة للانفكاك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:226/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:226, 2:227",
+      "retrieved": "2026-12-09",
+      "excerpt": "She has to be patient and she cannot ask her husband, in this case, to end his vow before the end of its term. ... swore he would stay away from with his wives for a month. He then came down after twenty-nine days saying: ... The (lunar) month is twenty-nine days. ... Otherwise, he should divorce her, by being forced to do so by the authorities if necessary, so that the wife is not harmed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الإيلاء أن يحلف الزوج على ترك وطء زوجته مطلقا أو مدة؛ فإن كان دون أربعة أشهر فهو كسائر الأيمان، وليس لزوجته عليه سبيل.",
+      "en": "Ila is a husband swearing not to have relations with his wife, indefinitely or for a time. Under four months it is like any oath, and she cannot demand he end it early.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد آلى النبي صلى الله عليه وسلم من نسائه شهرا ثم نزل لتسع وعشرين وقال: الشهر تسع وعشرون.",
+      "en": "The Prophet once swore to stay away from his wives for a month, then came down after twenty-nine days and said: the month is twenty-nine days.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن زاد على أربعة أشهر ضُربت له الأربعة إذا طلبت زوجته، فإذا تمت أُمر بالفيئة وهي الوطء، وإلا أُجبر على الطلاق.",
+      "en": "If it exceeds four months, four months are set once the wife asks. When they end, he is ordered to return, meaning resume relations, or else he is compelled to divorce.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن فاؤوا أي رجعوا إلى ما حلفوا على تركه، فإن الله غفور يغفر لهم الحلف، رحيم حيث جعل لأيمانهم كفارة ولم يجعلها لازمة.",
+      "en": "If they return to what they swore off, Allah is Forgiving of the oath and Merciful: He gave their oaths an expiation and did not make them binding without release.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

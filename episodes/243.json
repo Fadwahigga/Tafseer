@@ -1,0 +1,69 @@
+{
+  "id": 243,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:236",
+  "ayah_text_ar": "لَّا جُنَاحَ عَلَيْكُمْ إِن طَلَّقْتُمُ ٱلنِّسَآءَ مَا لَمْ تَمَسُّوهُنَّ أَوْ تَفْرِضُوا۟ لَهُنَّ فَرِيضَةً ۚ وَمَتِّعُوهُنَّ عَلَى ٱلْمُوسِعِ قَدَرُهُۥ وَعَلَى ٱلْمُقْتِرِ قَدَرُهُۥ مَتَـٰعًۢا بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:236, retrieved 2026-12-09.",
+  "translation_en": "There is no blame upon you if you divorce women you have not touched nor specified for them an obligation. But give them [a gift of] compensation - the wealthy according to his capability and the poor according to his capability - a provision according to what is acceptable, a duty upon the doers of good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "المتعة للمطلقة قبل المسيس | تفسير البقرة (236)",
+  "title_en": "A gift for the wife divorced before consummation | Tafsir of Al-Baqarah (236)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:236/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:236",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: ليس عليكم يا معشر الأزواج جناح وإثم, بتطليق النساء قبل المسيس, وفرض المهر, وإن كان في ذلك كسر لها, فإنه ينجبر بالمتعة ... فعليكم أن تمتعوهن بأن تعطوهن شيئا من المال, جبرا لخواطرهن ... وهذا يرجع إلى العرف, وأنه يختلف باختلاف الأحوال ... فكما تسببوا لتشوفهن واشتياقهن, وتعلق قلوبهن, ثم لم يعطوهن ما رغبن فيه, فعليهم في مقابلة ذلك المتعة. فلله ما أحسن هذا الحكم الإلهي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:236/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:236",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah allowed divorce after the marriage contract and before consummating the marriage. ... Allah commands the husband to give the wife (whom he divorces before consummating the marriage) a gift of a reasonable amount, the rich according to his means and the poor according to his means, to compensate her for her loss. ... married Umaymah bint Sharahil. When she was brought to the Prophet he extended his hand to her, but she did not like that. The Prophet then ordered Abu Usayd to provide provisions for her along with a gift of two garments."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا إثم على الأزواج في تطليق النساء قبل المسيس وفرض المهر، وإن كان في ذلك كسر لها فإنه ينجبر بالمتعة.",
+      "en": "There is no sin on husbands in divorcing before consummation and before setting a dowry. The hurt it causes her is mended by the gift.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومتعوهن: أعطوهن شيئا من المال جبرا لخواطرهن، على الموسع قدره وعلى المقتر قدره، ومرجعه إلى العرف.",
+      "en": "Give them a gift of wealth to soothe their hearts, the wealthy according to his means and the poor according to his, with custom setting the measure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد تزوج النبي صلى الله عليه وسلم أميمة بنت شراحيل فلم ترغب فيه، فأمر أبا أسيد أن يجهزها ويمتعها ثوبين.",
+      "en": "The Prophet married Umaymah bint Sharahil and she drew back from him, so he had Abu Usayd provide for her along with a gift of two garments.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حقا على المحسنين: فكما تسببوا لتشوفهن وتعلق قلوبهن ثم لم يعطوهن ما رغبن فيه، فعليهم في مقابلة ذلك المتعة. فلله ما أحسن هذا الحكم.",
+      "en": "A duty on the doers of good: since they raised her hopes and attached her heart, then withheld what she wished for, they owe this gift in return. How fine is this divine ruling.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

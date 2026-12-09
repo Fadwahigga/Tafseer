@@ -1,0 +1,77 @@
+{
+  "id": 242,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:235",
+  "ayah_text_ar": "وَلَا جُنَاحَ عَلَيْكُمْ فِيمَا عَرَّضْتُم بِهِۦ مِنْ خِطْبَةِ ٱلنِّسَآءِ أَوْ أَكْنَنتُمْ فِىٓ أَنفُسِكُمْ ۚ عَلِمَ ٱللَّهُ أَنَّكُمْ سَتَذْكُرُونَهُنَّ وَلَـٰكِن لَّا تُوَاعِدُوهُنَّ سِرًّا إِلَّآ أَن تَقُولُوا۟ قَوْلًا مَّعْرُوفًا ۚ وَلَا تَعْزِمُوا۟ عُقْدَةَ ٱلنِّكَاحِ حَتَّىٰ يَبْلُغَ ٱلْكِتَـٰبُ أَجَلَهُۥ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ يَعْلَمُ مَا فِىٓ أَنفُسِكُمْ فَٱحْذَرُوهُ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَفُورٌ حَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:235, retrieved 2026-12-09.",
+  "translation_en": "There is no blame upon you for that to which you [indirectly] allude concerning a proposal to women or for what you conceal within yourselves. Allāh knows that you will have them in mind. But do not promise them secretly except for saying a proper saying. And do not determine to undertake a marriage contract until the decreed period reaches its end. And know that Allāh knows what is within yourselves, so beware of Him. And know that Allāh is Forgiving and Forbearing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "التعريض بالخطبة في العدة | تفسير البقرة (235)",
+  "title_en": "Hinting at a proposal during the waiting period | Tafsir of Al-Baqarah (235)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:235/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:235",
+      "retrieved": "2026-12-09",
+      "excerpt": "كأن يقول لها: إني أريد التزوج, وإني أحب أن تشاوريني عند انقضاء عدتك ... أن التصريح, لا يحتمل غير النكاح, فلهذا حرم, خوفا من استعجالها, وكذبها في انقضاء عدتها, رغبة في النكاح، ففيه دلالة على منع وسائل المحرم, وقضاء لحق زوجها الأول ... وكذلك إضمار الإنسان في نفسه أن يتزوج من هي في عدتها, إذا انقضت ... { وَاعْلَمُوا أَنَّ اللَّهَ يَعْلَمُ مَا فِي أَنْفُسِكُمْ } أي: فانووا الخير, ولا تنووا الشر, خوفا من عقابه ورجاء لثوابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:235/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:235",
+      "retrieved": "2026-12-09",
+      "excerpt": "The man could say, `I wish to marry,' `I desire a wife,' or, `I wish I could find a good wife'. ... As for the divorced wife (not irrevocably divorced), there is no disagreement that it is not allowed for other than her husband to mention marriage proposals to her directly or indirectly (before the `Iddah finishes). ... do not say to her, \"I am in love (with you),\" or, \"Promise me you will not marry someone else (after the `Iddah finishes),\" and so forth. ... to indirectly refer to marriage, such as saying, \"I desire someone like you.\" ... The scholars agree that marriage contracts during the `Iddah are invalid."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا حكم المعتدة من وفاة أو المبانة: يحرم التصريح لها بالخطبة في العدة، ويجوز التعريض، كأن يقول: إني أريد التزوج.",
+      "en": "This concerns a widow or an irrevocably divorced woman in her waiting period. A direct proposal is forbidden, but a hint is allowed, like saying: I wish to marry.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والفرق: التصريح لا يحتمل غير النكاح، فحُرم خوفا من استعجالها وكذبها في انقضاء العدة؛ وفيه منع وسائل المحرم وقضاء لحق زوجها الأول.",
+      "en": "The difference: an explicit proposal can only mean marriage, so it is banned lest she rush and lie about her period ending. This blocks the means to the forbidden and honours the first husband's right.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أما المطلقة الرجعية فلا يجوز لغير زوجها خطبتها تصريحا ولا تعريضا؛ وما أضمره الإنسان في نفسه فلا حرج فيه، علم الله أنكم ستذكرونهن.",
+      "en": "A revocably divorced woman may not be approached by anyone but her husband, openly or by hint. What a man conceals in his heart carries no blame: Allah knows you will think of them.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تواعدوهن سرا: قال ابن عباس: لا يقل لها إني عاشق، أو عاهديني ألا تنكحي غيري؛ إلا قولا معروفا كقوله: إني فيك لراغب.",
+      "en": "Do not make secret promises: Ibn Abbas said do not tell her I am in love, or make her promise not to marry anyone else. A proper word is allowed, like: I desire someone like you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يُعقد النكاح حتى تنقضي العدة، والعقد فيها باطل بالاتفاق؛ واعلموا أن الله يعلم ما في أنفسكم فانووا الخير، وهو غفور حليم.",
+      "en": "No marriage contract until the waiting period ends. A contract within it is invalid by agreement. Know that Allah knows what is within you, so intend good. He is Forgiving and Forbearing.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

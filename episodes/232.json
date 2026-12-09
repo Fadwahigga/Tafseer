@@ -1,0 +1,77 @@
+{
+  "id": 232,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:225",
+  "ayah_text_ar": "لَّا يُؤَاخِذُكُمُ ٱللَّهُ بِٱللَّغْوِ فِىٓ أَيْمَـٰنِكُمْ وَلَـٰكِن يُؤَاخِذُكُم بِمَا كَسَبَتْ قُلُوبُكُمْ ۗ وَٱللَّهُ غَفُورٌ حَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:225, retrieved 2026-12-09.",
+  "translation_en": "Allāh does not impose blame upon you for what is unintentional in your oaths, but He imposes blame upon you for what your hearts have earned. And Allāh is Forgiving and Forbearing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لغو اليمين وما يؤاخذ به القلب | تفسير البقرة (225)",
+  "title_en": "Unintended oaths and what the heart earns | Tafsir of Al-Baqarah (225)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:225/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:225",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي لا يؤاخذكم بما يجري على ألسنتكم من الأيمان اللاغية، التي يتكلم بها العبد، من غير قصد منه ولا كسب قلب ... وكحلفه على أمر ماض, يظن صدق نفسه ... وإنما المؤاخذة على ما قصده القلب. وفي هذا دليل على اعتبار المقاصد في الأقوال, كما هي معتبرة في الأفعال ... { حليم } بمن عصاه, حيث لم يعاجله بالعقوبة, بل حلم عنه وستر, وصفح مع قدرته عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:225/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:224, 2:225",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Laghw vows are unintentional and are just like the habitual statements that the tongue repeats, without really intending them. ... The Laghw vow includes vowing while angry. ... The Laghw vow includes vowing to prohibit what Allah has allowed, and this type does not require a Kaffarah (expiation). ... Ibn `Abbas, Mujahid and several others said that this Ayah means swearing about a matter while knowing that he is lying. ... The Ka`bah does not need your money. So break your vow, pay the Kaffarah and come to terms with your brother."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يؤاخذكم الله بالأيمان اللاغية التي تجري على اللسان بلا قصد، كقول الرجل: لا والله، وبلى والله.",
+      "en": "Allah does not hold you to oaths that slip off the tongue without intent, like a man saying: no, by Allah, or yes, by Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومنه الحلف على أمر ماض يظن صدق نفسه فيه؛ وقال ابن عباس: ومنه الحلف في الغضب، وتحريم ما أحل الله، ولا كفارة فيه.",
+      "en": "It includes swearing about a past matter one believes true. Ibn Abbas added swearing in anger, and vowing to forbid what Allah allowed, which carries no expiation.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنما المؤاخذة على ما قصده القلب؛ قال ابن عباس ومجاهد: هو أن يحلف على الشيء وهو يعلم أنه كاذب.",
+      "en": "Blame falls only on what the heart intends. Ibn Abbas and Mujahid said: swearing about a matter while knowing one is lying.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أخوان تنازعا ميراثا فحلف أحدهما أن ينفق ماله على باب الكعبة إن سأله أخوه القسمة، فقال عمر: الكعبة غنية عن مالك، كفّر وكلّم أخاك.",
+      "en": "Two brothers quarrelled over inheritance and one swore to spend all he owned on the Kaabah's door. Umar said: the Kaabah does not need your money, break your vow, pay the expiation and reconcile.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله غفور لمن تاب إليه، حليم بمن عصاه حيث لم يعاجله بالعقوبة بل حلم عنه وستر مع قدرته عليه.",
+      "en": "Allah is Forgiving to those who turn to Him, and Forbearing with those who disobey: He does not hasten their punishment but bears with them and covers them, though He is able.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

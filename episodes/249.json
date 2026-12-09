@@ -1,0 +1,62 @@
+{
+  "id": 249,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:242",
+  "ayah_text_ar": "كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:242, retrieved 2026-12-09.",
+  "translation_en": "Thus does Allāh make clear to you His verses [i.e., laws] that you might use reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذلك يبين الله لكم آياته | تفسير البقرة (242)",
+  "title_en": "Thus Allah makes His verses clear | Tafsir of Al-Baqarah (242)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:242/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:242",
+      "retrieved": "2026-12-09",
+      "excerpt": "ولما بيّن تعالى هذه الأحكام العظيمة المشتملة على الحكمة والرحمة امتن بها على عباده ... { كذلك يبين الله لكم آياته } أي: حدوده، وحلاله وحرامه والأحكام النافعة لكم ... لعلكم تعقلونها فتعرفونها وتعرفون المقصود منها، فإن من عرف ذلك أوجب له العمل بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:242/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:240, 2:241, 2:242",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, what He allows, forbids, requires, His set limits, His commandments and His prohibitions are all explained and made plain and clear for you. He did not leave any matter in general terms if you needed the specifics, ... meaning, understand and comprehend."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما بيّن تعالى هذه الأحكام العظيمة المشتملة على الحكمة والرحمة، امتنّ بها على عباده: كذلك يبين الله لكم آياته.",
+      "en": "Having explained these great rulings full of wisdom and mercy, Allah reminds His servants of the favour: thus He makes His verses clear to you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "آياته أي حدوده وحلاله وحرامه والأحكام النافعة لكم؛ بيّنها كلها ولم يترك شيئا مجملا تحتاجون إلى بيانه.",
+      "en": "His verses: His limits, what He allows and forbids, and the rulings that benefit you. He made all of it plain and left nothing general where you needed the detail.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لعلكم تعقلون: تعقلونها فتعرفونها وتعرفون المقصود منها، فإن من عرف ذلك أوجب له العمل بها.",
+      "en": "That you may use reason: understand them, know them and their purpose, for whoever truly knows that is moved to act on them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

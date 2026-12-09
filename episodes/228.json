@@ -1,0 +1,76 @@
+{
+  "id": 228,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:221",
+  "ayah_text_ar": "وَلَا تَنكِحُوا۟ ٱلْمُشْرِكَـٰتِ حَتَّىٰ يُؤْمِنَّ ۚ وَلَأَمَةٌ مُّؤْمِنَةٌ خَيْرٌ مِّن مُّشْرِكَةٍ وَلَوْ أَعْجَبَتْكُمْ ۗ وَلَا تُنكِحُوا۟ ٱلْمُشْرِكِينَ حَتَّىٰ يُؤْمِنُوا۟ ۚ وَلَعَبْدٌ مُّؤْمِنٌ خَيْرٌ مِّن مُّشْرِكٍ وَلَوْ أَعْجَبَكُمْ ۗ أُو۟لَـٰٓئِكَ يَدْعُونَ إِلَى ٱلنَّارِ ۖ وَٱللَّهُ يَدْعُوٓا۟ إِلَى ٱلْجَنَّةِ وَٱلْمَغْفِرَةِ بِإِذْنِهِۦ ۖ وَيُبَيِّنُ ءَايَـٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:221, retrieved 2026-12-09.",
+  "translation_en": "And do not marry polytheistic women until they believe. And a believing slave woman is better than a polytheist, even though she might please you. And do not marry polytheistic men [to your women] until they believe. And a believing slave is better than a polytheist, even though he might please you. Those invite [you] to the Fire, but Allāh invites to Paradise and to forgiveness, by His permission. And He makes clear His verses [i.e., ordinances] to the people that perhaps they may remember.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تنكحوا المشركات حتى يؤمنّ | تفسير البقرة (221)",
+  "title_en": "Do not marry polytheists until they believe | Tafsir of Al-Baqarah (221)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:221/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:221",
+      "retrieved": "2026-12-09",
+      "excerpt": "لأن المؤمنة ولو بلغت من الدمامة ما بلغت خير من المشركة, ولو بلغت من الحسن ما بلغت ... وخصصتها آية المائدة, في إباحة نساء أهل الكتاب ... { وَلَا تُنْكِحُوا الْمُشْرِكِينَ حَتَّى يُؤْمِنُوا } وهذا عام لا تخصيص فيه ... { أُولَئِكَ يَدْعُونَ إِلَى النَّارِ } أي: في أقوالهم أو أفعالهم وأحوالهم, فمخالطتهم على خطر منهم, والخطر ليس من الأخطار الدنيوية, إنما هو الشقاء الأبدي ... يدعو عباده لتحصيل الجنة والمغفرة, التي من آثارها, دفع العقوبات وذلك بالدعوة إلى أسبابها من الأعمال الصالحة, والتوبة النصوح, والعلم النافع, والعمل الصالح ... وفي قوله: { وَلَا تُنْكِحُوا الْمُشْرِكِينَ } دليل على اعتبار الولي في النكاح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:221/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:221",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah has excluded the women of the People of the Scripture. ... A woman is chosen for marriage for four reasons: her wealth, social status, beauty, and religion. So, marry the religious woman ... The life of this world is but a delight, and the best of the delights of this earthly life is the righteous wife. ... meaning, associating and mingling with the disbelievers makes one love this life and prefer it over the Hereafter, leading to the severest repercussions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نُهي المؤمنون عن نكاح المشركات حتى يؤمنّ؛ فالمؤمنة ولو بلغت من الدمامة ما بلغت خير من المشركة ولو بلغت من الحسن ما بلغت.",
+      "en": "Believers are forbidden to marry polytheist women until they believe. A believing woman, however plain, is better than a polytheist, however beautiful.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وخصصت آية المائدة نساء أهل الكتاب فأباحتهن؛ قال ابن عباس: استثنى الله نساء أهل الكتاب. أما تزويج المشركين فعام لا تخصيص فيه.",
+      "en": "The verse in al-Maidah excepted the women of the People of the Book. Ibn Abbas said Allah excluded them. Marrying polytheist men to Muslim women has no exception.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: تُنكح المرأة لأربع، فاظفر بذات الدين؛ والدنيا متاع وخير متاعها المرأة الصالحة.",
+      "en": "The Prophet said a woman is chosen for four things, so marry the religious one. And the world is a delight, and its best delight is the righteous wife.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الحكمة في التحريم: أولئك يدعون إلى النار بأقوالهم وأفعالهم، فمخالطتهم خطر، والخطر هنا الشقاء الأبدي لا خطر دنيوي.",
+      "en": "The reason for the ban: they call to the Fire by their words and deeds, so closeness to them is a danger, and the danger is eternal misery, not a worldly loss.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله يدعو إلى الجنة والمغفرة بالدعوة إلى أسبابها: الأعمال الصالحة والتوبة والعلم النافع؛ وفي الآية دليل على اعتبار الولي في النكاح.",
+      "en": "Allah calls to Paradise and forgiveness by calling to their means: good deeds, sincere repentance and useful knowledge. The verse also shows a guardian is needed in marriage.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,77 @@
+{
+  "id": 250,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:243",
+  "ayah_text_ar": "۞ أَلَمْ تَرَ إِلَى ٱلَّذِينَ خَرَجُوا۟ مِن دِيَـٰرِهِمْ وَهُمْ أُلُوفٌ حَذَرَ ٱلْمَوْتِ فَقَالَ لَهُمُ ٱللَّهُ مُوتُوا۟ ثُمَّ أَحْيَـٰهُمْ ۚ إِنَّ ٱللَّهَ لَذُو فَضْلٍ عَلَى ٱلنَّاسِ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:243, retrieved 2026-12-09.",
+  "translation_en": "Have you not considered those who left their homes in many thousands, fearing death? Allāh said to them, \"Die\"; then He restored them to life. And Allāh is the possessor of bounty for the people, but most of the people do not show gratitude.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قوم خرجوا حذر الموت فماتوا ثم أُحيوا | تفسير البقرة (243)",
+  "title_en": "They fled death, died, and were brought back | Tafsir of Al-Baqarah (243)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:243/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:243",
+      "retrieved": "2026-12-09",
+      "excerpt": "بأن الذي أخرجهم منها حذر الموت من وباء أو غيره، يقصدون بهذا الخروج السلامة من الموت، ولكن لا يغني حذر عن قدر ... { ثم } إن الله تعالى { أحياهم } إما بدعوة نبي أو بغير ذلك، رحمة بهم ولطفا وحلما ... وبيانا لآياته لخلقه بإحياء الموتى ... فلا تزيدهم النعمة شكرا، بل ربما استعانوا بنعم الله على معاصيه، وقليل منهم الشكور الذي يعرف النعمة ويقر بها ويصرفها في طاعة المنعم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:243/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:243, 2:244, 2:245",
+      "retrieved": "2026-12-09",
+      "excerpt": "They said, \"We should go to a land that is free of death!\" ... Long afterwards, one of the Prophets of the Children of Israel, whose name was Hizqil (Ezekiel), passed by them and asked Allah to bring them back to life by his hand. Allah accepted his supplication ... We should state that bringing these people back to life is a clear proof that physical resurrection shall occur on the Day of Resurrection. ... If it (the plague) breaks out in a land that you are in, do not leave that land to escape from it. If you hear about it in a land, do not enter it. ... Umar then thanked Allah and went back."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خرجوا من ديارهم وهم ألوف حذر الموت من وباء أو غيره، يقصدون السلامة، ولكن لا يغني حذر عن قدر؛ فقال الله لهم موتوا فماتوا.",
+      "en": "Thousands left their homes fearing death from a plague or the like, seeking safety. But caution does not avert destiny. Allah said to them: die, and they died.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أحياهم إما بدعوة نبي أو غير ذلك؛ وقال كثير من السلف: مر بهم حزقيل من أنبياء بني إسرائيل فدعا الله فأحياهم.",
+      "en": "Then He restored them, by a prophet's prayer or otherwise. Many early scholars said the prophet Hizqil, Ezekiel, passed by them and prayed, and Allah brought them back to life.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي إحيائهم دليل واضح على البعث يوم القيامة، وبيان لآيات الله لخلقه بإحياء الموتى.",
+      "en": "Bringing them back is a clear proof of bodily resurrection on the Day of Judgement, and a sign from Allah to His creation that He gives life to the dead.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: إذا كان الطاعون بأرض وأنتم بها فلا تخرجوا فرارا منه، وإذا سمعتم به بأرض فلا تقدموا عليه؛ فرجع عمر عن الشام.",
+      "en": "The Prophet said: if plague is in a land you are in, do not leave fleeing it, and if you hear of it in a land, do not enter it. So Umar turned back from Syria.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله لذو فضل على الناس ولكن أكثرهم لا يشكرون، بل ربما استعانوا بنعم الله على معاصيه؛ وقليل منهم الشكور.",
+      "en": "Allah is full of bounty to people, yet most do not give thanks. Some even use His blessings to disobey Him. Few are the truly grateful.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

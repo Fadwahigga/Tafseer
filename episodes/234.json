@@ -1,0 +1,67 @@
+{
+  "id": 234,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:227",
+  "ayah_text_ar": "وَإِنْ عَزَمُوا۟ ٱلطَّلَـٰقَ فَإِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:227, retrieved 2026-12-09.",
+  "translation_en": "And if they decide on divorce - then indeed, Allāh is Hearing and Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن عزموا الطلاق | تفسير البقرة (227)",
+  "title_en": "And if they decide on divorce | Tafsir of Al-Baqarah (227)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:227/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:227",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ وَإِنْ عَزَمُوا الطَّلَاقَ } أي: امتنعوا من الفيئة, فكان ذلك دليلا على رغبتهم عنهن, وعدم إرادتهم لأزواجهم, وهذا لا يكون إلا عزما على الطلاق، فإن حصل هذا الحق الواجب منه مباشرة, وإلا أجبره الحاكم عليه أو قام به ... { فَإِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ } فيه وعيد وتهديد, لمن يحلف هذا الحلف, ويقصد بذلك المضارة والمشاقة ... وعلى وجوب الوطء في كل أربعة أشهر مرة, لأنه بعد الأربعة, يجبر إما على الوطء, أو على الطلاق, ولا يكون ذلك إلا لتركه واجبا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:227/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:226, 2:227",
+      "retrieved": "2026-12-09",
+      "excerpt": "indicating that divorce does not occur by merely passing the four month mark (during the Ila'). ... When he stops at the four months mark, he should either divorce or return. ... I asked twelve Companions about the man who does Ila' with his wife. They all stated that he does not have to do anything until the four months have passed and then has to either retain or divorce her."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن عزموا الطلاق أي امتنعوا من الفيئة، فذلك دليل على رغبتهم عن أزواجهم؛ فإن طلّق وإلا أجبره الحاكم أو قام به.",
+      "en": "If they decide on divorce, meaning refuse to return, that shows they no longer want their wives. He divorces, or else the judge compels him or does it for him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والطلاق لا يقع بمجرد مضي الأربعة؛ قال ابن عمر: إذا وقف على الأربعة فإما طلّق وإما فاء. وسُئل اثنا عشر من الصحابة فقالوا مثله.",
+      "en": "Divorce does not happen just because four months pass. Ibn Umar said that at the four month mark he must either divorce or return. Twelve Companions ruled the same.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الله سميع عليم: فيه وعيد وتهديد لمن يحلف هذا الحلف ويقصد به المضارة والمشاقة.",
+      "en": "Allah is Hearing and Knowing: a warning and threat to whoever swears such an oath meaning to harm his wife and make life difficult for her.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويُستدل بالآية على وجوب الوطء في كل أربعة أشهر مرة، لأنه بعد الأربعة يُجبر على الوطء أو الطلاق، ولا يكون ذلك إلا لتركه واجبا.",
+      "en": "The verse is used as proof that relations are due at least once every four months, since after four months he is compelled to return or divorce, which only happens when a duty is neglected.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,77 @@
+{
+  "id": 252,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:245",
+  "ayah_text_ar": "مَّن ذَا ٱلَّذِى يُقْرِضُ ٱللَّهَ قَرْضًا حَسَنًا فَيُضَـٰعِفَهُۥ لَهُۥٓ أَضْعَافًا كَثِيرَةً ۚ وَٱللَّهُ يَقْبِضُ وَيَبْصُۜطُ وَإِلَيْهِ تُرْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:245, retrieved 2026-12-09.",
+  "translation_en": "Who is it that would loan Allāh a goodly loan so He may multiply it for him many times over? And it is Allāh who withholds and grants abundance, and to Him you will be returned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من ذا الذي يقرض الله قرضا حسنا | تفسير البقرة (245)",
+  "title_en": "Who will lend Allah a goodly loan | Tafsir of Al-Baqarah (245)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:245/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:245",
+      "retrieved": "2026-12-09",
+      "excerpt": "ولما كان القتال فى سبيل الله لا يتم إلا بالنفقة وبذل الأموال في ذلك، أمر تعالى بالإنفاق في سبيله ورغب فيه، وسماه قرضا ... والحسن هو الحلال المقصود به وجه الله تعالى، { فيضاعفه له أضعافا كثيرة } الحسنة بعشرة أمثالها إلى سبع مائة ضعف إلى أضعاف كثيرة، بحسب حالة المنفق، ونيته ونفع نفقته والحاجة إليها ... ولما كان الإنسان ربما توهم أنه إذا أنفق افتقر دفع تعالى هذا الوهم بقوله: { والله يقبض ويبسط } ... فالإمساك لا يبسط الرزق، والإنفاق لا يقبضه ... ومع ذلك فالإنفاق غير ضائع على أهله، بل لهم يوم يجدون ما قدموه كاملا موفرا مضاعفا، فلهذا قال: { وإليه ترجعون } فيجازيكم بأعمالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:245/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:243, 2:244, 2:245",
+      "retrieved": "2026-12-09",
+      "excerpt": "In this Ayah, Allah encourages His servants to spend in His cause. ... it grows seven ears, and each ear has a hundred grains. Allah gives manifold increase to whom He wills. ... Who would give a loan to He Who is neither poor nor unjust. ... Certainly, Allah is the Sustainer Who increases or decreases the provisions to whomever He wills among His servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما كان القتال لا يتم إلا بالنفقة، أمر الله بالإنفاق في سبيله ورغّب فيه وسماه قرضا، لينفق العبد ما تيسر في طرق الخير وخصوصا الجهاد.",
+      "en": "Since fighting cannot happen without spending, Allah commands spending in His cause and calls it a loan, so the servant gives what he can in good causes, especially Jihad.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والقرض الحسن هو الحلال المقصود به وجه الله؛ فيضاعفه أضعافا كثيرة: الحسنة بعشرة أمثالها إلى سبعمائة ضعف إلى أضعاف كثيرة بحسب النية والنفع.",
+      "en": "A goodly loan is lawful wealth given for Allah's sake. He multiplies it many times: ten for one, up to seven hundred and beyond, according to the giver's intention and the good it does.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي حديث النزول في ثلث الليل الأخير يقول الله: من يقرض غير عديم ولا ظلوم.",
+      "en": "In the hadith of Allah's descent in the last third of the night, He says: who will lend to the One who is neither poor nor unjust?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما توهم الإنسان أنه إذا أنفق افتقر، دفع الله هذا الوهم: والله يقبض ويبسط؛ فالإمساك لا يبسط الرزق والإنفاق لا يقبضه.",
+      "en": "People fear that giving makes them poor. Allah removes that fear: He withholds and grants. Hoarding does not widen provision and giving does not shrink it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإليه ترجعون فيجازيكم بأعمالكم؛ والإنفاق غير ضائع، بل لهم يوم يجدون ما قدموه كاملا موفرا مضاعفا.",
+      "en": "To Him you return and He repays your deeds. Spending is never lost: a day comes when they find what they gave, complete, preserved and multiplied.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
