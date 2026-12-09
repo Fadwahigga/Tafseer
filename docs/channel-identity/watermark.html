@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Light, video watermark</title>
+<style>
+  html,body{margin:0;background:transparent}
+  .mark{position:relative;width:150px;height:150px;overflow:hidden;background:transparent}
+  .disc{position:absolute;inset:0;border-radius:50%;background:rgba(14,36,32,.82)}
+  .lamp{position:absolute;left:45px;top:16px;width:60px;height:118px}
+</style>
+</head>
+<body>
+<div class="mark">
+  <div class="disc"></div>
+  <svg class="lamp" aria-hidden="true" viewBox="0 0 200 362" fill="none" stroke="#D9B86A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="0" x2="100" y2="78"/>
+    <circle cx="100" cy="86" r="9" fill="#D9B86A" stroke="none"/>
+    <path d="M60 104 L140 104 L128 134 L72 134 Z"/>
+    <path d="M72 134 C22 178 20 272 100 316 C180 272 178 178 128 134 Z"/>
+    <path d="M100 192 C117 213 119 236 100 258 C81 236 83 213 100 192 Z" fill="#FFE2A3" stroke="none"/>
+    <circle cx="100" cy="328" r="10" fill="#D9B86A" stroke="none"/>
+    <line x1="100" y1="338" x2="100" y2="352"/>
+  </svg>
+</div>
+</body>
+</html>
