@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Light, channel banner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap">
+<style>
+  :root{--bg:#0E2420;--gold:#D9B86A;--cream:#F3EBDA}
+  html,body{margin:0;background:var(--bg)}
+  .banner{position:relative;width:2560px;height:1440px;overflow:hidden;background:var(--bg);font-family:'Cormorant Garamond',serif;color:var(--cream)}
+  .glow{position:absolute;inset:0;background:radial-gradient(ellipse 900px 700px at 760px 720px,rgba(217,184,106,.22),rgba(217,184,106,0) 70%)}
+  .pattern{position:absolute;inset:0;width:2560px;height:1440px;opacity:.07}
+  .medallion{position:absolute;left:1440px;top:60px;width:1180px;height:1180px;opacity:.12}
+  .lamp{position:absolute;left:640px;top:0;width:240px;height:1000px}
+  .text{position:absolute;left:900px;top:508px;width:1153px;height:423px;display:flex;align-items:center;gap:56px}
+  .name{display:flex;flex-direction:column;gap:6px;flex:0 0 auto}
+  .ar{font-family:'Reem Kufi',sans-serif;font-weight:700;font-size:160px;line-height:1;color:var(--gold);text-align:left}
+  .en{font-family:Cinzel,serif;font-weight:600;font-size:52px;line-height:1.1;letter-spacing:.34em}
+  .tag{margin-top:8px;font-style:italic;font-size:30px;line-height:1.3;color:rgba(243,235,218,.7)}
+  .divider{width:1px;height:300px;background:linear-gradient(180deg,rgba(217,184,106,0),rgba(217,184,106,.7),rgba(217,184,106,0));flex:0 0 auto}
+  .lists{display:flex;flex-direction:column;gap:26px;min-width:0}
+  .item{display:flex;align-items:center;gap:18px;font-size:30px;line-height:1.2;color:var(--cream)}
+  .item .dot{width:10px;height:10px;transform:rotate(45deg);background:var(--gold);flex:0 0 auto}
+  .item .ar-small{font-family:'Reem Kufi',sans-serif;font-weight:500;font-size:28px;color:var(--gold);margin-left:14px}
+</style>
+</head>
+<body>
+<div class="banner">
+  <div class="glow"></div>
+  <svg class="pattern" aria-hidden="true" viewBox="0 0 2560 1440">
+    <defs><pattern id="star8" width="160" height="160" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#D9B86A" stroke-width="1.5">
+        <rect x="52" y="52" width="56" height="56"/><rect x="52" y="52" width="56" height="56" transform="rotate(45 80 80)"/>
+      </g></pattern></defs>
+    <rect width="2560" height="1440" fill="url(#star8)"/>
+  </svg>
+  <svg class="medallion" aria-hidden="true" viewBox="0 0 200 200" fill="none" stroke="#D9B86A" stroke-width=".8">
+    <circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="70"/>
+    <rect x="40" y="40" width="120" height="120"/><rect x="40" y="40" width="120" height="120" transform="rotate(45 100 100)"/>
+  </svg>
+  <svg class="lamp" aria-hidden="true" viewBox="0 0 200 600" fill="none" stroke="#D9B86A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="0" x2="100" y2="318"/>
+    <circle cx="100" cy="324" r="6" fill="#D9B86A" stroke="none"/>
+    <path d="M66 340 L134 340 L124 366 L76 366 Z"/>
+    <path d="M76 366 C34 404 32 486 100 524 C168 486 166 404 124 366 Z"/>
+    <ellipse cx="100" cy="450" rx="30" ry="46" fill="#D9B86A" opacity=".14" stroke="none"/>
+    <path d="M100 420 C113 437 115 455 100 472 C85 455 87 437 100 420 Z" fill="#FFE2A3" stroke="none"/>
+    <circle cx="100" cy="534" r="7" fill="#D9B86A" stroke="none"/>
+    <line x1="100" y1="541" x2="100" y2="570"/>
+    <circle cx="100" cy="578" r="6" fill="#D9B86A" stroke="none"/>
+  </svg>
+  <div class="text">
+    <div class="name">
+      <div class="ar" dir="rtl">المصباح</div>
+      <div class="en">THE LIGHT</div>
+      <div class="tag">Short daily lessons, in Arabic and English</div>
+    </div>
+    <div class="divider" aria-hidden="true"></div>
+    <div class="lists">
+      <div class="item"><span class="dot" aria-hidden="true"></span><span>Tafsir, one ayah at a time</span><span class="ar-small" dir="rtl">التفسير آية آية</span></div>
+      <div class="item"><span class="dot" aria-hidden="true"></span><span>The 99 Names of Allah</span><span class="ar-small" dir="rtl">أسماء الله الحسنى</span></div>
+      <div class="item"><span class="dot" aria-hidden="true"></span><span>More playlists to come</span><span class="ar-small" dir="rtl">والمزيد قادم</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

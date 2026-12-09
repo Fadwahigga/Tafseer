@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Light, profile photo</title>
+<style>
+  :root{--bg:#0E2420;--gold:#D9B86A}
+  html,body{margin:0;background:var(--bg)}
+  .avatar{position:relative;width:800px;height:800px;overflow:hidden;background:var(--bg)}
+  .glow{position:absolute;inset:0;background:radial-gradient(circle at 400px 430px,rgba(217,184,106,.28),rgba(217,184,106,0) 62%)}
+  .ring{position:absolute;left:44px;top:44px;width:712px;height:712px;border-radius:50%;border:3px solid rgba(217,184,106,.35);box-sizing:border-box}
+  .lamp{position:absolute;left:240px;top:110px;width:320px;height:580px}
+</style>
+</head>
+<body>
+<div class="avatar">
+  <div class="glow"></div><div class="ring"></div>
+  <svg class="lamp" aria-hidden="true" viewBox="0 0 200 362" fill="none" stroke="#D9B86A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="0" x2="100" y2="78"/>
+    <circle cx="100" cy="86" r="8" fill="#D9B86A" stroke="none"/>
+    <path d="M60 104 L140 104 L128 134 L72 134 Z"/>
+    <path d="M72 134 C22 178 20 272 100 316 C180 272 178 178 128 134 Z"/>
+    <ellipse cx="100" cy="230" rx="36" ry="54" fill="#D9B86A" opacity=".16" stroke="none"/>
+    <path d="M100 192 C117 213 119 236 100 258 C81 236 83 213 100 192 Z" fill="#FFE2A3" stroke="none"/>
+    <circle cx="100" cy="328" r="9" fill="#D9B86A" stroke="none"/>
+    <line x1="100" y1="337" x2="100" y2="352"/>
+  </svg>
+</div>
+</body>
+</html>
