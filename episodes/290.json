@@ -1,0 +1,78 @@
+{
+  "id": 290,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:283",
+  "ayah_text_ar": "۞ وَإِن كُنتُمْ عَلَىٰ سَفَرٍ وَلَمْ تَجِدُوا۟ كَاتِبًا فَرِهَـٰنٌ مَّقْبُوضَةٌ ۖ فَإِنْ أَمِنَ بَعْضُكُم بَعْضًا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَـٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ ۗ وَلَا تَكْتُمُوا۟ ٱلشَّهَـٰدَةَ ۚ وَمَن يَكْتُمْهَا فَإِنَّهُۥٓ ءَاثِمٌ قَلْبُهُۥ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:283, retrieved 2026-12-09.",
+  "translation_en": "And if you are on a journey and cannot find a scribe, then a security deposit [should be] taken. And if one of you entrusts another, then let him who is entrusted discharge his trust [faithfully] and let him fear Allāh, his Lord. And do not conceal testimony, for whoever conceals it - his heart is indeed sinful, and Allāh is Knowing of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فرهان مقبوضة: التوثق بالرهن | تفسير البقرة (283)",
+  "title_en": "A pledge in hand when no scribe is found | Tafsir of Al-Baqarah (283)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:283/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:283",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ فرهان مقبوضة } أي: يقبضها صاحب الحق وتكون وثيقة عنده حتى يأتيه حقه ... ولما كان المقصود بالرهن التوثق جاز حضرا وسفرا، وإنما نص الله على السفر، لأنه في مظنة الحاجة إليه لعدم الكاتب فيه ... فما كان صاحب الحق آمنا من غريمه وأحب أن يعامله من دون رهن فعلى من عليه الحق أن يؤدي إليه كاملا غير ظالم له ولا باخس حقه ... { ولا تكتموا الشهادة } لأن الحق مبني عليها لا يثبت بدونها، فكتمها من أعظم الذنوب ... وقد اشتملت هذه الأحكام الحسنة التي أرشد الله عباده إليها على حكم عظيمة ومصالح عميمة دلت على أن الخلق لو اهتدوا بإرشاد الله لصلحت دنياهم مع صلاح دينهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:283/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:283",
+      "retrieved": "2026-12-09",
+      "excerpt": "And even if they find a scribe, but did not find paper, ink or pen. ... died while his shield was mortgaged with a Jew in return for thirty Wasq (approximately 180 kg) of barley, which the Prophet bought on credit as provisions for his household. ... The hand (of the debtor) will carry the burden of what it took until it gives it back. ... False testimony is one of the worst of the major sins, and such is the case with hiding the true testimony."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كنتم على سفر ولم تجدوا كاتبا فرهان مقبوضة: يقبضها صاحب الحق وثيقة عنده حتى يأتيه حقه؛ وقال ابن عباس: وإن وجدوا كاتبا ولم يجدوا صحيفة ولا دواة ولا قلما.",
+      "en": "If you are travelling and find no scribe, a pledge taken in hand: the creditor holds it as security until he is paid. Ibn Abbas added: even if a scribe is found but no paper, ink or pen.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما كان المقصود بالرهن التوثق جاز حضرا وسفرا، وإنما نص على السفر لأنه مظنة الحاجة؛ وقد مات النبي صلى الله عليه وسلم ودرعه مرهونة عند يهودي في ثلاثين وسقا من شعير.",
+      "en": "Since the aim of a pledge is security, it is valid at home as on a journey; travel is named because the need is likelier there. The Prophet died with his shield pledged to a Jew for thirty wasq of barley.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن أمن بعضكم بعضا فليؤد الذي اؤتمن أمانته: من عامل غريمه بلا رهن فعلى من عليه الحق أن يؤديه كاملا ويتقي الله ربه؛ وفي الحديث: على اليد ما أخذت حتى تؤديه.",
+      "en": "If you trust one another, let the one entrusted discharge his trust: whoever is dealt with without a pledge must repay in full and fear his Lord. The hadith says the hand bears what it took until it returns it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تكتموا الشهادة، فالحق مبني عليها لا يثبت بدونها، فكتمها من أعظم الذنوب؛ قال ابن عباس: شهادة الزور من أكبر الكبائر، وكذلك كتمان الشهادة؛ ومن يكتمها فإنه آثم قلبه.",
+      "en": "Do not conceal testimony, for rights rest on it and cannot stand without it, so hiding it is among the gravest sins. Ibn Abbas said false witness is among the worst major sins, and so is hiding true witness. Whoever hides it, his heart is sinful.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "اشتملت هذه الأحكام على حِكم عظيمة ومصالح عميمة، تدل على أن الخلق لو اهتدوا بإرشاد الله لصلحت دنياهم مع صلاح دينهم؛ فلله الحمد.",
+      "en": "These rulings hold great wisdom and far-reaching benefit. They show that if people followed Allah's guidance, their worldly life would be set right along with their religion. All praise is Allah's.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

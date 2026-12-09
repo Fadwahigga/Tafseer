@@ -1,0 +1,77 @@
+{
+  "id": 283,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:276",
+  "ayah_text_ar": "يَمْحَقُ ٱللَّهُ ٱلرِّبَوٰا۟ وَيُرْبِى ٱلصَّدَقَـٰتِ ۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:276, retrieved 2026-12-09.",
+  "translation_en": "Allāh destroys interest and gives increase for charities. And Allāh does not like every sinning disbeliever.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يمحق الله الربا ويربي الصدقات | تفسير البقرة (276)",
+  "title_en": "Allah destroys riba and grows charity | Tafsir of Al-Baqarah (276)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:276/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:276",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ يمحق الله الربا } أي: يذهبه ويذهب بركته ذاتا ووصفا، فيكون سببا لوقوع الآفات فيه ونزع البركة عنه، وإن أنفق منه لم يؤجر عليه بل يكون زادا له إلى النار ... { ويربي الصدقات } أي: ينميها وينزل البركة في المال الذي أخرجت منه وينمي أجر صاحبها ... وهذا لأن الجزاء من جنس العمل، فإن المرابي قد ظلم الناس وأخذ أموالهم على وجه غير شرعي، فجوزي بذهاب ماله، والمحسن إليهم بأنواع الإحسان ربه أكرم منه، فيحسن عليه كما أحسن على عباده ... { والله لا يحب كل كفار } لنعم الله، لا يؤدي ما أوجب عليه من الصدقات، ولا يسلم منه ومن شره عباد الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:276/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:276, 2:277",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah states that He destroys Riba, either by removing this money from those who eat it, or by depriving them of the blessing, and thus the benefit of their money. ... Riba will end up with less, even if it was substantial. ... Whoever gives in charity what equals a date from honest resources, and Allah only accepts that which is good and pure, then Allah accepts it with His right (Hand) and raises it for its giver, just as one of you raises his animal, until it becomes as big as a mountain. ... Those who consume Riba are not satisfied with the permissible and pure resources that Allah provided them. Instead, they try to illegally acquire people's money by relying on evil methods."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يمحق الله الربا: يذهبه ويذهب بركته ذاتا ووصفا، فيكون سببا لوقوع الآفات فيه، وإن أنفق منه لم يؤجر عليه بل يكون زادا له إلى النار.",
+      "en": "Allah destroys riba: He removes it and strips its blessing, in substance and in effect, so calamities befall it. Whatever one gives from it earns no reward but becomes provision toward the Fire.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: الربا وإن كثر فإن عاقبته تصير إلى قُلّ؛ ويربي الصدقات: ينميها وينزل البركة في المال الذي أُخرجت منه وينمي أجر صاحبها.",
+      "en": "Ibn Masud said riba ends in less, however much it was. Allah grows charity: He increases it, blesses the wealth it came from, and multiplies the giver's reward.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: من تصدق بعدل تمرة من كسب طيب فإن الله يتقبلها بيمينه ثم يربيها لصاحبه كما يربي أحدكم فلوّه حتى تكون مثل الجبل.",
+      "en": "The hadith says whoever gives a date's worth from honest earnings, Allah accepts it with His right hand and raises it for its giver as one of you raises his foal, until it is like a mountain.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا لأن الجزاء من جنس العمل: المرابي ظلم الناس وأخذ أموالهم بغير حق فجوزي بذهاب ماله، والمحسن إليهم ربه أكرم منه فيحسن إليه.",
+      "en": "This is recompense in kind: the usurer wronged people and took their wealth unlawfully, so he is repaid by losing his wealth. The one who does good to them finds his Lord more generous still.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والله لا يحب كل كفار أثيم: كفور لنعم الله لا يؤدي ما وجب عليه من الصدقات؛ فآكل الربا لم يقنع بالحلال الذي رزقه الله فسعى في أموال الناس بالباطل.",
+      "en": "Allah does not love any ungrateful sinner: one thankless for His gifts who withholds the charity due. The usurer is not content with the lawful provision Allah gave, so he goes after people's wealth by wrong means.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

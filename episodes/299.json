@@ -1,0 +1,69 @@
+{
+  "id": 299,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:6",
+  "ayah_text_ar": "هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:6, retrieved 2026-12-09.",
+  "translation_en": "It is He who forms you in the wombs however He wills. There is no deity except Him, the Exalted in Might, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو الذي يصوركم في الأرحام كيف يشاء | تفسير آل عمران (6)",
+  "title_en": "He shapes you in the wombs as He wills | Tafsir of Ali 'Imran (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:6",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ هو الذي يصوركم في الأرحام كيف يشاء } من كامل الخلق وناقصه، وحسن وقبيح، وذكر وأنثى ... وفي ضمن ذلك رد على النصارى الذين يزعمون إلهية عيسى ابن مريم عليه السلام ... تضمنت هذه الآيات تقرير إلهية الله وتعينها، وإبطال إلهية ما سواه ... وإثبات الشرائع الكبار، وأنها رحمة وهداية للناس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:5, 3:6",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, He creates you in the wombs as He wills, whether male or female, handsome or otherwise, happy or miserable. ... This Ayah refers to the fact that `Isa, son of Mary, is a created servant, just as Allah created the rest of mankind. Allah created `Isa in the womb (of his mother) and shaped him as He willed. ... meaning, He is the Creator and thus is the only deity worthy of worship, without partners, and His is the perfect might, wisdom and decision."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يصوركم في الأرحام كيف يشاء: من كامل الخلق وناقصه، وحسن وقبيح، وذكر وأنثى، وسعيد وشقي.",
+      "en": "He shapes you in the wombs as He wills: complete or lacking, handsome or otherwise, male or female, happy or wretched.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا رد على النصارى الذين يزعمون إلهية عيسى ابن مريم: فقد خُلق في الرحم وصُوّر كما شاء الله، فكيف يكون إلها وهو عبد مخلوق؟",
+      "en": "This refutes the Christians who claim Isa, son of Maryam, is divine: he was created in the womb and shaped as Allah willed, so how could he be a god when he is a created servant?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تضمنت هذه الآيات تقرير إلهية الله وإبطال إلهية ما سواه، وإثبات حياته الكاملة وقيوميته التامة، وإثبات الشرائع الكبار وأنها رحمة وهداية للناس.",
+      "en": "These verses establish Allah's sole divinity and refute every other, affirm His perfect life and complete sustaining of all, and affirm the great revealed laws as mercy and guidance for people.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا إله إلا هو العزيز الحكيم: هو الخالق فهو المعبود وحده بلا شريك، وله العزة الكاملة والحكمة التامة في خلقه وأمره.",
+      "en": "No god but He, the Mighty, the Wise: He is the Creator and therefore the only one worthy of worship, without partner, with perfect might and complete wisdom in His creation and command.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

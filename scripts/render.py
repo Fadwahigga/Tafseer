@@ -107,27 +107,65 @@ def slide_title(ep):
     return img
 
 
-def slide_ayah(ep):
-    """Ayah text plus translation, shrunk to the largest size that fits and vertically centred."""
-    img, d = new_frame()
+AYAH_TOP, AYAH_BOTTOM = 120, H - 200  # the block of the ayah slide between the frame and the surah label
+
+
+def ayah_layout(d, ep):
+    """Largest sizes at which verse plus translation fit the ayah slide.
+
+    Returns (size, tr_size, tr_chars, height, fits). When even the smallest sizes do not
+    fit, fits is False and the episode is rendered on two ayah slides instead.
+    """
     tr = ep.get("translation_en")
-    top, bottom = 120, H - 200
     for size in range(96, 39, -4):
         tr_size = max(28, min(44, int(size * 0.46)))
         tr_chars = int(1560 / (tr_size * 0.5))  # characters per line at this size, about 64 at 44 px
         h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.6)
         if tr:
             h += 40 + len(textwrap.wrap(tr, width=tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
-        if h <= bottom - top:
+        if h <= AYAH_BOTTOM - AYAH_TOP:
+            return size, tr_size, tr_chars, h, True
+    return size, tr_size, tr_chars, h, False
+
+
+def slide_ayah(ep):
+    """Ayah text plus translation, shrunk to the largest size that fits and vertically centred.
+
+    Returns a list of frames: one, or two (the verse, then its translation) for a verse so
+    long that both cannot share a frame even at 40 px Arabic and 28 px translation.
+    """
+    img, d = new_frame()
+    tr = ep.get("translation_en")
+    label = f"{ep['surah_name_en']} {ep['ayahs']}"
+    ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
+    size, tr_size, tr_chars, h, fits = ayah_layout(d, ep)
+    if fits or not tr:
+        y = AYAH_TOP + max(0, (AYAH_BOTTOM - AYAH_TOP - h) // 2)
+        y = draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.6)
+        if tr:
+            y = draw_en(d, tr, y + 40, tr_size, WHITE, chars=tr_chars)
+            draw_en(d, ed, y + 16, 30, MUTED)
+        draw_en(d, label, H - 150, 38, MUTED)
+        return [img]
+    # Too long for one frame (2:282 is the first): the verse alone, then the translation alone.
+    for size in range(96, 39, -4):
+        h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.6)
+        if h <= AYAH_BOTTOM - AYAH_TOP:
             break
-    y = top + max(0, (bottom - top - h) // 2)
-    y = draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.6)
-    if tr:
-        y = draw_en(d, tr, y + 40, tr_size, WHITE, chars=tr_chars)
-        ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
-        draw_en(d, ed, y + 16, 30, MUTED)
-    draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 150, 38, MUTED)
-    return img
+    y = AYAH_TOP + max(0, (AYAH_BOTTOM - AYAH_TOP - h) // 2)
+    draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.6)
+    draw_en(d, label, H - 150, 38, MUTED)
+    img2, d2 = new_frame()
+    for tr_size in range(44, 27, -2):
+        tr_chars = int(1560 / (tr_size * 0.5))
+        h = len(textwrap.wrap(tr, width=tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
+        if h <= AYAH_BOTTOM - AYAH_TOP:
+            break
+    y = AYAH_TOP + max(0, (AYAH_BOTTOM - AYAH_TOP - h) // 2)
+    y = draw_en(d2, tr, y, tr_size, WHITE, chars=tr_chars)
+    draw_en(d2, ed, y + 16, 30, MUTED)
+    draw_en(d2, label, H - 150, 38, MUTED)
+    return [img, img2]
 
 
 def slide_line(ep, line, idx, total, src_names):
@@ -233,7 +271,10 @@ def main():
 
     src_names = {s["id"]: s["name_en"] for s in ep["sources"]}
     audio, audio_sec = fetch_recitation(ep["ayahs"], frames_dir)
-    slides = [(slide_title(ep), TITLE_SEC), (slide_ayah(ep), round(audio_sec + 1.5, 2))]
+    ayah_frames = slide_ayah(ep)
+    slides = [(slide_title(ep), TITLE_SEC), (ayah_frames[0], round(audio_sec + 1.5, 2))]
+    if len(ayah_frames) > 1:  # a verse too long for one frame: its translation gets a slide of its own
+        slides.append((ayah_frames[1], duration_for(ep["translation_en"])))
     total = len(ep["summary"])
     for i, line in enumerate(ep["summary"], start=1):
         slides.append((slide_line(ep, line, i, total, src_names), duration_for(line["ar"], line["en"])))

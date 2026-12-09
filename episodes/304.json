@@ -1,0 +1,61 @@
+{
+  "id": 304,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:11",
+  "ayah_text_ar": "كَدَأْبِ ءَالِ فِرْعَوْنَ وَٱلَّذِينَ مِن قَبْلِهِمْ ۚ كَذَّبُوا۟ بِـَٔايَـٰتِنَا فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمْ ۗ وَٱللَّهُ شَدِيدُ ٱلْعِقَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:11, retrieved 2026-12-09.",
+  "translation_en": "[Theirs is] like the custom of the people of Pharaoh and those before them. They denied Our signs, so Allāh seized them for their sins. And Allāh is severe in penalty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كدأب آل فرعون والذين من قبلهم | تفسير آل عمران (11)",
+  "title_en": "Like the way of Pharaoh's people before them | Tafsir of Ali 'Imran (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:11",
+      "retrieved": "2026-12-09",
+      "excerpt": "كما جرى لفرعون ومن قبله ومن بعدهم من الفراعنة العتاة الطغاة أرباب الأموال والجنود لما كذبوا بآيات الله وجحدوا ما جاءت به الرسل وعاندوا، أخذهم الله بذنوبهم عدلا منه لا ظلما ... والله شديد العقاب على من أتى بأسباب العقاب وهو الكفر والذنوب على اختلاف أنواعها وتعدد مراتبها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:10, 3:11",
+      "retrieved": "2026-12-09",
+      "excerpt": "Like the behavior of the people of Fir`awn. ... These meanings are all plausible, for the Da'b means practice, behavior, tradition and habit. ... None can escape Allah's grasp, nor does anything escape His knowledge."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كدأب آل فرعون: قال ابن عباس: كصنيع آل فرعون، وقيل: كعادتهم وحالهم؛ فالدأب العادة والشأن.",
+      "en": "Like the way of Pharaoh's people: Ibn Abbas said like their behaviour, and others said like their practice and condition, for dab means custom and habit.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما جرى لفرعون ومن قبله ومن بعده من الفراعنة الطغاة أرباب الأموال والجنود، لما كذبوا بآيات الله وعاندوا أخذهم الله بذنوبهم عدلا منه لا ظلما.",
+      "en": "As happened to Pharaoh and the tyrant pharaohs before and after him, masters of wealth and armies: when they denied Allah's signs and defied Him, He seized them for their sins, in justice, not injustice.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم تنفعهم أموالهم ولا أولادهم، وهذه سنة الله الجارية في الأمم؛ والله شديد العقاب على من أتى بأسباب العقاب وهو الكفر والذنوب، لا يفلت أحد من قبضته.",
+      "en": "Their wealth and children did not help them, and this is Allah's constant way with nations. Allah is severe in punishing those who bring its causes, disbelief and sins, and none escapes His grasp.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

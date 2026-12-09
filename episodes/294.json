@@ -1,0 +1,62 @@
+{
+  "id": 294,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:1",
+  "ayah_text_ar": " الٓمٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:1, retrieved 2026-12-09.",
+  "translation_en": "Alif, Lām, Meem.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سورة آل عمران: الم | تفسير آل عمران (1)",
+  "title_en": "Surah Aal Imran begins: Alif Lam Meem | Tafsir of Ali 'Imran (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:1",
+      "retrieved": "2026-12-09",
+      "excerpt": "نزل صدرها إلى بضع وثمانين آية في مخاصمة النصارى وإبطال مذهبهم ودعوتهم إلى الدخول في الدين الحق دين الإسلام كما نزل صدر البقرة في محاجة اليهود كما تقدم ... تقدم تفسيرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:1, 3:2, 3:3, 3:4",
+      "retrieved": "2026-12-09",
+      "excerpt": "Surah Al `Imran was revealed in Al-Madinah, as evident by the fact that the first eighty-three Ayat in it relate to the delegation from Najran that arrived in Al-Madinah on the ninth year of Hijrah (632 CE). ... We will elaborate on this subject when we explain the Ayah about the Mubahalah 3:61 in this Surah, Allah willing. ... We mentioned the Hadith in the Tafsir of Ayat Al-Kursi 2:255 that mentions that Allah's Greatest Name is contained in these two Ayat,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سورة آل عمران مدنية، نزل صدرها إلى بضع وثمانين آية في مخاصمة النصارى وإبطال مذهبهم ودعوتهم إلى الإسلام، كما نزل صدر البقرة في محاجة اليهود.",
+      "en": "Surah Aal Imran is Madinan. Its first eighty-odd verses came down to debate the Christians, refute their doctrine and call them to Islam, just as the opening of al-Baqarah argued with the Jews.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن كثير: نزلت في وفد نجران الذين قدموا المدينة في السنة التاسعة من الهجرة، وسيأتي بيان ذلك عند آية المباهلة.",
+      "en": "Ibn Kathir says these verses concern the delegation from Najran that came to Madinah in the ninth year after the Hijrah, to be detailed at the verse of mutual cursing.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الم: تقدم تفسيرها في أول البقرة؛ وفي هاتين الآيتين، الم الله لا إله إلا هو الحي القيوم، اسم الله الأعظم كما في الحديث.",
+      "en": "Alif Lam Meem was explained at the start of al-Baqarah. These two verses, Alif Lam Meem, Allah, there is no god but He, the Living, the Sustainer, contain Allah's Greatest Name, as the hadith states.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

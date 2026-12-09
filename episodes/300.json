@@ -1,0 +1,78 @@
+{
+  "id": 300,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:7",
+  "ayah_text_ar": "هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَـٰبَ مِنْهُ ءَايَـٰتٌ مُّحْكَمَـٰتٌ هُنَّ أُمُّ ٱلْكِتَـٰبِ وَأُخَرُ مُتَشَـٰبِهَـٰتٌ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَـٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:7, retrieved 2026-12-09.",
+  "translation_en": "It is He who has sent down to you, [O Muḥammad], the Book; in it are verses [that are] precise - they are the foundation of the Book - and others unspecific. As for those in whose hearts is deviation [from truth], they will follow that of it which is unspecific, seeking discord and seeking an interpretation [suitable to them]. And no one knows its [true] interpretation except Allāh. But those firm in knowledge say, \"We believe in it. All [of it] is from our Lord.\" And no one will be reminded except those of understanding.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "المحكم والمتشابه في القرآن | تفسير آل عمران (7)",
+  "title_en": "Clear and ambiguous verses in the Quran | Tafsir of Ali 'Imran (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:7",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ منه آيات محكمات } أي: واضحات الدلالة، ليس فيها شبهة ولا إشكال { هن أم الكتاب } أي: أصله الذي يرجع إليه كل متشابه، وهي معظمه وأكثره ... فالواجب في هذا أن يرد المتشابه إلى المحكم والخفي إلى الجلي ... { فيتبعون ما تشابه منه } أي: يتركون المحكم الواضح ويذهبون إلى المتشابه، ويعكسون الأمر فيحملون المحكم على المتشابه ... فإن التأويل إن أريد به علم حقيقة الشيء وكنهه كان الصواب الوقوف على { إلا الله } ... وإن أريد بالتأويل التفسير والكشف والإيضاح، كان الصواب عطف { الراسخون } على { الله } ... فقال مالك: الاستواء معلوم، والكيف مجهول، والإيمان به واجب، والسؤال عنه بدعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:7, 3:8, 3:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "So those who refer to the Muhkam Ayat to understand the Mutashabih Ayat, will have acquired the correct guidance, and vice versa. ... For instance, Christians might claim that `Isa is divine because the Qur'an states that he is Ruhullah and His Word, which He gave to Mary, all the while ignoring Allah's statements, ... When you see those who follow what is not so clear of the Qur'an, then they are those whom Allah described, so beware of them. ... Ta'wil has two meanings in the Qur'an, the true reality of things, and what they will turn out to be. ... meaning, both the Muhkam and the Mutashabih are true and authentic, and each one of them testifies to the truth of the other. This is because they both are from Allah and nothing that comes from Allah is ever met by contradiction or discrepancy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "القرآن منه آيات محكمات واضحات الدلالة هن أم الكتاب وأصله ومعظمه، وأخر متشابهات يلتبس معناها على كثير من الأذهان؛ فالواجب رد المتشابه إلى المحكم.",
+      "en": "The Quran has clear verses, plain in meaning, which are the Book's foundation and the greater part of it, and others whose meaning is unclear to many minds. The duty is to refer the unclear back to the clear.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأما الذين في قلوبهم زيغ فيتركون المحكم الواضح ويتبعون المتشابه ابتغاء الفتنة؛ كالنصارى يحتجون بأن عيسى روح الله وكلمته ويتركون: إن هو إلا عبد أنعمنا عليه.",
+      "en": "Those with deviation in their hearts leave the clear and chase the unclear, seeking discord, like Christians who cite Isa being Allah's spirit and word while ignoring: he was no more than a servant We favoured.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قرأ النبي هذه الآية ثم قال: فإذا رأيتم الذين يتبعون ما تشابه منه فأولئك الذين سمى الله فاحذروهم.",
+      "en": "The Prophet recited this verse and said: when you see those who follow what is unclear of it, they are the ones Allah named, so beware of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يعلم تأويله إلا الله: إن أريد بالتأويل حقيقة الشيء وكنهه ككيفية الصفات فالوقف على الله، وإن أريد التفسير فالراسخون يعلمونه أيضا؛ والقولان محتملان.",
+      "en": "None knows its interpretation but Allah: if interpretation means the true reality of things, like the how of His attributes, the pause is at Allah. If it means explanation, those firm in knowledge know it too. Both readings hold.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مالك لمن سأله عن الاستواء: الاستواء معلوم، والكيف مجهول، والإيمان به واجب، والسؤال عنه بدعة؛ والراسخون يقولون آمنا به كل من عند ربنا، وما كان من عنده فلا تناقض فيه.",
+      "en": "Malik, asked how Allah rose over the Throne, said: the rising is known, the how is unknown, belief in it is obligatory, and asking about it is innovation. Those firm in knowledge say: we believe, all is from our Lord, and what is from Him has no contradiction.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

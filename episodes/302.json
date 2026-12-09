@@ -1,0 +1,69 @@
+{
+  "id": 302,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:9",
+  "ayah_text_ar": "رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:9, retrieved 2026-12-09.",
+  "translation_en": "Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبع صفات للراسخين في العلم | تفسير آل عمران (9)",
+  "title_en": "Seven traits of those firm in knowledge | Tafsir of Ali 'Imran (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "فمجازيهم بأعمالهم حسنها وسيئها ... وقد أثنى الله تعالى على الراسخين في العلم بسبع صفات هي عنوان سعادة العبد ... الثالثة: أنه وصفهم بالإيمان بجميع كتابه ورد لمتشابهه إلى محكمه ... الرابعة: أنهم سألوا الله العفو والعافية مما ابتلي به الزائغون المنحرفون، الخامسة: اعترافهم بمنة الله عليهم بالهداية ... وتوسلوا إليه باسمه الوهاب ... السابعة: أنه أخبر عن إيمانهم وإيقانهم بيوم القيامة وخوفهم منه، وهذا هو الموجب للعمل الرادع عن الزلل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:7, 3:8, 3:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, they say in their supplication: O our Lord! You will gather Your creation on the Day of Return, judge between them and decide over what they disputed about. Thereafter, You will reward or punish each according to the deeds they did in this life. ... Those firmly grounded in knowledge are those who are modest for Allah's sake, humbly seek His pleasure, and do not exaggerate regarding those above them, or belittle those below them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربنا إنك جامع الناس ليوم لا ريب فيه: تجمع خلقك يوم القيامة فتقضي بينهم وتجازي كلا بعمله، إن الله لا يخلف الميعاد.",
+      "en": "Our Lord, You will gather people for a Day beyond doubt: You gather Your creation on the Day of Return, judge between them and repay each for his deeds. Allah does not fail His promise.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أثنى الله على الراسخين في العلم بسبع صفات هي عنوان سعادة العبد: العلم، والرسوخ فيه، والإيمان بجميع الكتاب ورد متشابهه إلى محكمه.",
+      "en": "Allah praises those firm in knowledge with seven traits that mark a servant's happiness: knowledge, being deeply grounded in it, and believing in the whole Book while referring its unclear to its clear.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والرابعة: سؤالهم العفو والعافية مما ابتلي به الزائغون، والخامسة: اعترافهم بمنة الله عليهم بالهداية، والسادسة: سؤالهم رحمته متوسلين باسمه الوهاب.",
+      "en": "Fourth, they ask pardon and safety from what befell the deviant. Fifth, they acknowledge Allah's favour of guidance. Sixth, they ask His mercy, appealing through His name the Bestower.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والسابعة: إيمانهم وإيقانهم بيوم القيامة وخوفهم منه، وهذا هو الموجب للعمل الرادع عن الزلل؛ وقال نافع بن يزيد: الراسخون هم المتواضعون لله، لا يتعظمون على من فوقهم ولا يحقرون من دونهم.",
+      "en": "Seventh, their faith and certainty in the Day of Resurrection and their fear of it, which drives good work and restrains from slips. Nafi ibn Yazid said the firmly grounded are humble before Allah, neither exalting themselves over their superiors nor belittling those below.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

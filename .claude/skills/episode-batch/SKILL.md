@@ -133,10 +133,13 @@ docker run --rm -v "$PWD":/w:ro -v "$S":/s python:3.12-bookworm bash -c \
    limit` must be `none` (the command exits 1 otherwise). Look at the saved
    frames (the two tightest line slides and the longest ayah slide) with the
    Read tool. Shorten any line that is over or that wraps badly, then
-   re-measure. If the ayah slide itself overflows (the Arabic is scaled down
-   to 40 px and still does not fit), stop and tell the user: the Quran text is
-   never edited, so that needs a change in `scripts/render.py`. Without Docker
-   the measurement cannot run; do not commit, say so.
+   re-measure. The command also lists `ayah slides split in two`: a verse whose
+   text and translation cannot share one frame even at 40 px Arabic and 28 px
+   translation (2:282 was the first) renders as two slides, the verse then the
+   translation, and both frames are saved; look at them too. If a verse alone
+   does not fit at 40 px, stop and tell the user: the Quran text is never
+   edited, so that needs a change in `scripts/render.py`. Without Docker the
+   measurement cannot run; do not commit, say so.
 3. Reread all thirty episodes against the dump. Fix loose paraphrases, wrong
    attributions and anything that contradicts the quote on the same slide.
 4. Load the `change-log` skill, then add an entry at the top of

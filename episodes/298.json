@@ -1,0 +1,62 @@
+{
+  "id": 298,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:5",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ لَا يَخْفَىٰ عَلَيْهِ شَىْءٌ فِى ٱلْأَرْضِ وَلَا فِى ٱلسَّمَآءِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:5, retrieved 2026-12-09.",
+  "translation_en": "Indeed, from Allāh nothing is hidden in the earth nor in the heaven.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله لا يخفى عليه شيء | تفسير آل عمران (5)",
+  "title_en": "Nothing is hidden from Allah | Tafsir of Ali 'Imran (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:5",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهذا فيه تقرير إحاطة علمه بالمعلومات كلها، جليها وخفيها، ظاهرها وباطنها ... ومن جملة ذلك الأجنة في البطون التي لا يدركها بصر المخلوقين، ولا ينالها علمهم، وهو تعالى يدبرها بألطف تدبير، ويقدرها بكل تقدير ... فلهذا قال { هو الذي يصوركم في الأرحام كيف يشاء }"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:5, 3:6",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah states that He has perfect knowledge in the heavens and earth and that nothing in them is hidden from His watch. ... meaning, He is the Creator and thus is the only deity worthy of worship, without partners, and His is the perfect might, wisdom and decision."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله لا يخفى عليه شيء في الأرض ولا في السماء: تقرير لإحاطة علمه بالمعلومات كلها، جليها وخفيها، ظاهرها وباطنها.",
+      "en": "Nothing in the earth or heaven is hidden from Allah: a declaration that His knowledge encompasses everything, plain and hidden, outward and inward.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن جملة ذلك الأجنة في البطون التي لا يدركها بصر المخلوقين ولا ينالها علمهم، وهو تعالى يدبرها بألطف تدبير ويقدرها بكل تقدير.",
+      "en": "That includes the embryos in the wombs, which no creature's sight reaches and no creature's knowledge grasps, while He governs them with the subtlest care and shapes them by His decree.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهذا قال بعدها: هو الذي يصوركم في الأرحام كيف يشاء؛ فعلمه المحيط وتصويره الخلق في الأرحام دليلان على تفرده بالإلهية.",
+      "en": "This is why the next verse says: it is He who forms you in the wombs as He wills. His all-encompassing knowledge and His shaping of creation in the womb both prove He alone is God.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

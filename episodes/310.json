@@ -1,0 +1,76 @@
+{
+  "id": 310,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:17",
+  "ayah_text_ar": "ٱلصَّـٰبِرِينَ وَٱلصَّـٰدِقِينَ وَٱلْقَـٰنِتِينَ وَٱلْمُنفِقِينَ وَٱلْمُسْتَغْفِرِينَ بِٱلْأَسْحَارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:17, retrieved 2026-12-09.",
+  "translation_en": "The patient, the true, the obedient, those who spend [in the way of Allāh], and those who seek forgiveness before dawn.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الصابرين والصادقين والمستغفرين بالأسحار | تفسير آل عمران (17)",
+  "title_en": "The patient, the truthful, and those who pray at dawn | Tafsir of Ali 'Imran (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:17",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ الصابرين } أنفسهم على ما يحبه الله من طاعته، وعن معصيته، وعلى أقداره المؤلمة، { والصادقين } في إيمانهم وأقوالهم وأحوالهم ... { والمنفقين } مما رزقهم الله بأنواع النفقات على المحاويج من الأقارب وغيرهم ... بل يرون أنفسهم مذنبين مقصرين فيستغفرون ربهم، ويتوقعون أوقات الإجابة وهي السحر، قال الحسن: مدوا الصلاة إلى السحر، ثم جلسوا يستغفرون ربهم ... ووصف أهل الجنة وهم المتقون، ثم فصل خصال التقوى، فبهذه الخصال يزن العبد نفسه، هل هو من أهل الجنة أم لا؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:16, 3:17",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, they submit and obey Allah, ... from their wealth on all the acts of obedience they were commanded, being kind to kith and kin, helping the needy, and comforting the destitute. ... Every night, when the last third of it remains, our Lord, the Blessed, the Superior, descends to the lowest heaven saying,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الصابرين أنفسهم على طاعة الله وعن معصيته وعلى أقداره المؤلمة؛ والصادقين في إيمانهم وأقوالهم وأحوالهم؛ والقانتين المطيعين الخاضعين لله.",
+      "en": "The patient, holding themselves to Allah's obedience, away from His disobedience, and under His painful decrees. The truthful in faith, word and state. The devout, obedient and submissive to Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمنفقين مما رزقهم الله بأنواع النفقات على المحاويج من الأقارب وغيرهم، في كل ما أُمروا به من البر.",
+      "en": "Those who spend from what Allah gave them, in every kind of giving, on the needy among relatives and others, in all the righteous ways they were commanded.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمستغفرين بالأسحار: بعد صفاتهم الحميدة يرون أنفسهم مذنبين مقصرين فيستغفرون ربهم في أوقات الإجابة؛ قال الحسن: مدوا الصلاة إلى السحر ثم جلسوا يستغفرون.",
+      "en": "Those who seek forgiveness before dawn: for all their fine qualities, they see themselves as sinners falling short, so they seek pardon at the hour of answered prayer. Al-Hasan said they prayed until dawn and then sat asking forgiveness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: ينزل ربنا كل ليلة إلى سماء الدنيا حين يبقى ثلث الليل الآخر فيقول: هل من سائل فأعطيه؟ هل من مستغفر فأغفر له؟",
+      "en": "The hadith says: every night, when the last third remains, our Lord descends to the lowest heaven and says: is there anyone asking, that I may give? Anyone seeking forgiveness, that I may forgive?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبهذه الخصال يزن العبد نفسه: هل هو من أهل الجنة أم لا؟ فقد وصف الله أهل الجنة وهم المتقون ثم فصّل خصال التقوى.",
+      "en": "By these traits a servant weighs himself: is he of the people of Paradise or not? Allah described the people of Paradise, the God-fearing, then spelled out the qualities of taqwa.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -202,7 +202,12 @@ def cmd_measure(out, first, last):
         R.slide_line(ep, ep["summary"][j - 1], j, len(ep["summary"]), names).save(
             os.path.join(out, f"line_{i:03d}_{j}.png"))
     longest = max((len(eps[i]["ayah_text_ar"]), i) for i in eps if first <= i <= last)[1]
-    R.slide_ayah(eps[longest]).save(os.path.join(out, f"ayah_{longest:03d}.png"))
+    _, d = R.new_frame()
+    split = [i for i in sorted(eps) if first <= i <= last and not R.ayah_layout(d, eps[i])[4]]
+    print("ayah slides split in two (verse, then translation):", split or "none")
+    for i in dict.fromkeys([longest, *split]):
+        for k, img in enumerate(R.slide_ayah(eps[i]), 1):
+            img.save(os.path.join(out, f"ayah_{i:03d}_{k}.png"))
     print(f"frames saved in {out}")
     return 1 if over else 0
 

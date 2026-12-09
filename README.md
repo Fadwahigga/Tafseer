@@ -1,6 +1,6 @@
 # Tafseer: daily Quran verses with sourced tafsir
 
-A daily landscape video (1920x1080, a regular video, not a Short): the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, starting on the ayah slide and repeating until the video ends), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
+A daily landscape video (1920x1080, a regular video, not a Short): the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, starting on the ayah slide and repeating until the video ends), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit. A verse too long to share a frame with its translation (2:282 is the first) gets two ayah slides: the verse, then the translation.
 
 ## Rules for every episode
 1. Explanations come only from named tafsir. Nothing in a summary line is the channel's own opinion.
