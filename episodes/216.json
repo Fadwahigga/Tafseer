@@ -1,0 +1,61 @@
+{
+  "id": 216,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:209",
+  "ayah_text_ar": "فَإِن زَلَلْتُم مِّنۢ بَعْدِ مَا جَآءَتْكُمُ ٱلْبَيِّنَـٰتُ فَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:209, retrieved 2026-12-09.",
+  "translation_en": "But if you slip [i.e., deviate] after clear proofs have come to you, then know that Allāh is Exalted in Might and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإن زللتم | تفسير البقرة (209)",
+  "title_en": "If you slip after the clear proofs | Tafsir of Al-Baqarah (209)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:209/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:209",
+      "retrieved": "2026-12-09",
+      "excerpt": "ولما كان العبد لا بد أن يقع منه خلل وزلل, قال تعالى ... أي: على علم ويقين ... وفيه من الوعيد الشديد, والتخويف, ما يوجب ترك الزلل, فإن العزيز القاهر الحكيم, إذا عصاه العاصي, قهره بقوته, وعذبه بمقتضى حكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:209/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:208, 2:209",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, if you deviate from the Truth after clear proofs have been established against you, ... He is Mighty in His vengeance, Wise in His decision ... in His punishment, and no one can escape His vengeance or defeat Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما كان العبد لا بد أن يقع منه خلل وزلل قال الله: فإن زللتم من بعد ما جاءتكم البينات، أي على علم ويقين.",
+      "en": "Since a servant will inevitably stumble and slip, Allah said: if you slip after the clear proofs have come to you, meaning with knowledge and certainty.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاعلموا أن الله عزيز حكيم: وفيه من الوعيد الشديد ما يوجب ترك الزلل، فإن العزيز القاهر الحكيم إذا عصاه العاصي قهره بقوته وعذبه بمقتضى حكمته.",
+      "en": "Then know that Allah is Mighty and Wise: a severe threat that should make one avoid slipping, for the Mighty, Overpowering, Wise One, when disobeyed, overpowers the sinner by His strength and punishes him by His wisdom.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال أبو العالية وقتادة والربيع: عزيز في نقمته، حكيم في أمره؛ فلا يفوته أحد ولا يغلبه أحد.",
+      "en": "Abu al-Aliyah, Qatadah and al-Rabi said: Mighty in His vengeance, Wise in His decree; none escapes Him and none overcomes Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

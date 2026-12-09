@@ -1,0 +1,70 @@
+{
+  "id": 212,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:205",
+  "ayah_text_ar": "وَإِذَا تَوَلَّىٰ سَعَىٰ فِى ٱلْأَرْضِ لِيُفْسِدَ فِيهَا وَيُهْلِكَ ٱلْحَرْثَ وَٱلنَّسْلَ ۗ وَٱللَّهُ لَا يُحِبُّ ٱلْفَسَادَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:205, retrieved 2026-12-09.",
+  "translation_en": "And when he goes away, he strives throughout the land to cause corruption therein and destroy crops and animals. And Allāh does not like corruption.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والله لا يحب الفساد | تفسير البقرة (205)",
+  "title_en": "Allah does not love corruption | Tafsir of Al-Baqarah (205)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:205/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:205",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: يجتهد على أعمال المعاصي, التي هي إفساد في الأرض ... فالزروع والثمار والمواشي, تتلف وتنقص, وتقل بركتها, بسبب العمل في المعاصي ... وإذا كان لا يحب الفساد, فهو يبغض العبد المفسد في الأرض, غاية البغض, وإن قال بلسانه قولا حسنا ... ففي هذه الآية دليل على أن الأقوال التي تصدر من الأشخاص, ليست دليلا على صدق ولا كذب, ولا بر ولا فجور حتى يوجد العمل المصدق لها ... وأن لا يغتر بتمويههم وتزكيتهم أنفسهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:205/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:204, 2:205, 2:206, 2:207",
+      "retrieved": "2026-12-09",
+      "excerpt": "This Ayah indicates that such persons are deviant in the tongue, evil in the deeds, their words are fabricated, their belief is wicked and their works are immoral ... If the hypocrite strives for mischief in the land, Allah prevents the rain from falling and thus the crops and the offspring perish ... that is, Allah does not like those who possess these characteristics, or those who act like this"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا تولى سعى في الأرض ليفسد فيها: هذا الذي يعجبك قوله إذا حضر عندك، فإذا انصرف اجتهد في أعمال المعاصي التي هي إفساد في الأرض؛ فهو منحرف اللسان خبيث العمل.",
+      "en": "And when he turns away he strives to spread corruption in the land: the one whose speech pleased you in your presence, once gone, works hard at sins, which are corruption on earth; his tongue is crooked and his deeds are foul.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويهلك الحرث والنسل: فالزروع والثمار والمواشي تتلف وتنقص وتقل بركتها بسبب العمل بالمعاصي؛ قال مجاهد: إذا سعى المنافق بالفساد حبس الله المطر فهلك الحرث والنسل.",
+      "en": "And destroys crops and livestock: crops, fruits and cattle perish, diminish and lose their blessing because of sin; Mujahid said that when the hypocrite spreads corruption, Allah withholds the rain and the crops and offspring perish.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله لا يحب الفساد: فهو يبغض العبد المفسد في الأرض غاية البغض وإن قال بلسانه قولاً حسناً.",
+      "en": "And Allah does not love corruption: He utterly detests the servant who corrupts the earth, however fine the words on his tongue.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ففي الآية دليل على أن الأقوال ليست دليلاً على صدق ولا كذب ولا بر ولا فجور حتى يوجد العمل المصدق لها، وأنه ينبغي اختبار أحوال الناس بسبر أعمالهم وألا يُغتر بتزكيتهم أنفسهم.",
+      "en": "The verse shows that words alone prove neither truth nor falsehood, neither piety nor wickedness, until deeds confirm them, and that people should be judged by examining their actions, not by the praise they give themselves.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

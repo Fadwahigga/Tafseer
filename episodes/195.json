@@ -1,0 +1,68 @@
+{
+  "id": 195,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:188",
+  "ayah_text_ar": "وَلَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَـٰطِلِ وَتُدْلُوا۟ بِهَآ إِلَى ٱلْحُكَّامِ لِتَأْكُلُوا۟ فَرِيقًا مِّنْ أَمْوَٰلِ ٱلنَّاسِ بِٱلْإِثْمِ وَأَنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:188, retrieved 2026-12-09.",
+  "translation_en": "And do not consume one another's wealth unjustly or send it [in bribery] to the rulers in order that [they might aid] you [to] consume a portion of the wealth of the people in sin, while you know [it is unlawful].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تأكلوا أموالكم بينكم بالباطل | تفسير البقرة (188)",
+  "title_en": "Do not consume wealth unjustly | Tafsir of Al-Baqarah (188)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:188/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:188",
+      "retrieved": "2026-12-09",
+      "excerpt": "لأنه ينبغي للمسلم أن يحب لأخيه ما يحب لنفسه, ويحترم ماله كما يحترم ماله ... ويدخل في ذلك أكلها على وجه الغَصْبِ والسرقة والخيانة في وديعة أو عارية ... كعقود الربا, والقمار كلها, فإنها من أكل المال بالباطل ... فإن حكم الحاكم, لا يبيح محرما, ولا يحلل حراما, إنما يحكم على نحو مما يسمع, وإلا فحقائق الأمور باقية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:188/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:188",
+      "retrieved": "2026-12-09",
+      "excerpt": "This (Ayah 2:188) is about the indebted person when there is no evidence of the loan. So he denies taking the loan and the case goes to the authorities ... So, if I give a Muslim's right to another, I am really giving him a piece of fire; so he should not take it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تأكلوا أموالكم بينكم بالباطل: أضاف أموال الغير إليهم لأنه ينبغي للمسلم أن يحب لأخيه ما يحب لنفسه ويحترم ماله كما يحترم ماله.",
+      "en": "Do not consume one another's wealth unjustly: others' wealth is called your own because a Muslim should love for his brother what he loves for himself and respect his brother's property as he respects his own.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويدخل في الباطل أكلها بالغصب والسرقة والخيانة في الوديعة، وبالمعاوضة المحرمة كعقود الربا والقمار، وبالغش في البيع والشراء والإجارة.",
+      "en": "Unjust consumption includes seizure, theft and betrayal of a trust, forbidden exchanges such as usury contracts and gambling, and fraud in buying, selling and hiring.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتدلوا بها إلى الحكام: قال ابن عباس: هو الذي عليه دين ولا بينة فيجحده ويخاصم إلى الحاكم وهو يعلم أنه ليس له؛ فحكم الحاكم لا يبيح محرماً ولا يحلل حراماً، إنما يحكم على نحو ما يسمع.",
+      "en": "Nor send it to the judges: Ibn Abbas said it is the debtor with no evidence against him who denies the debt and takes the case to the judge, knowing it is not his; a judge's ruling makes nothing lawful or unlawful, he only rules by what he hears.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ﷺ: إنما أنا بشر، ولعل بعضكم ألحن بحجته من بعض فأقضي له، فمن قضيت له بحق مسلم فإنما هي قطعة من نار فليحملها أو ليذرها.",
+      "en": "The Prophet said: I am only human, and one of you may be more eloquent in his argument so I rule in his favor; whoever I grant a Muslim's right, I am only handing him a piece of fire, so let him take it or leave it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

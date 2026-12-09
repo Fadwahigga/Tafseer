@@ -1,0 +1,69 @@
+{
+  "id": 215,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:208",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱدْخُلُوا۟ فِى ٱلسِّلْمِ كَآفَّةً وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَـٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:208, retrieved 2026-12-09.",
+  "translation_en": "O you who have believed, enter into Islām completely [and perfectly] and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ادخلوا في السلم كافة | تفسير البقرة (208)",
+  "title_en": "Enter into Islam completely | Tafsir of Al-Baqarah (208)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:208/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:208",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: في جميع شرائع الدين, ولا يتركوا منها شيئا, وأن لا يكونوا ممن اتخذ إلهه هواه, إن وافق الأمر المشروع هواه فعله, وإن خالفه, تركه ... بل الواجب أن يكون الهوى, تبعا للدين, وأن يفعل كل ما يقدر عليه, من أفعال الخير, وما يعجز عنه, يلتزمه وينويه, فيدركه بنيته ... ولما كان الدخول في السلم كافة, لا يمكن ولا يتصور إلا بمخالفة طرق الشيطان قال ... والعدو المبين, لا يأمر إلا بالسوء والفحشاء, وما به الضرر عليكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:208/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:208, 2:209",
+      "retrieved": "2026-12-09",
+      "excerpt": "(Enter Silm) means Islam ... (...perfectly) means, in its entirety ... to implement all of Islam's legislation and law, to adhere to all of its commandments, as much as they can, and to refrain from all of its prohibitions ... refers to the believers among the People of the Scripture. This is because they believed in Allah, some of them still followed some parts of the Tawrah and the previous revelations"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ادخلوا في السلم كافة: السلم الإسلام، وكافة أي بجميع شرائعه، لا يتركون منها شيئاً، ولا يكونون ممن اتخذ إلهه هواه، إن وافق الأمر المشروع هواه فعله وإن خالفه تركه.",
+      "en": "Enter into al-silm completely: al-silm is Islam, and completely means with all its laws, leaving none of them, and not being like one who takes his desire as his god, doing a command when it suits him and leaving it when it does not.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل الواجب أن يكون الهوى تبعاً للدين، وأن يفعل كل ما يقدر عليه من أفعال الخير، وما يعجز عنه يلتزمه وينويه فيدركه بنيته.",
+      "en": "Rather, desire must follow the religion; one does every good he can, and what he cannot do he commits to and intends, and so attains it by his intention.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: نزلت في مؤمني أهل الكتاب الذين كانوا مع إيمانهم يتمسكون ببعض ما في التوراة، فأُمروا بالدخول في شرائع محمد ﷺ كلها.",
+      "en": "Ibn Abbas said it came down about believers from the People of the Book who, despite their faith, still held to parts of the Torah; they were commanded to enter fully into the laws of Muhammad.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تتبعوا خطوات الشيطان: لأن الدخول في السلم كافة لا يتصور إلا بمخالفة طرق الشيطان؛ إنه لكم عدو مبين، والعدو المبين لا يأمر إلا بالسوء والفحشاء.",
+      "en": "And do not follow the footsteps of Satan: entering Islam completely is only possible by opposing Satan's ways; he is a clear enemy to you, and a clear enemy commands only evil and immorality.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

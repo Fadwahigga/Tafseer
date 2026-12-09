@@ -1,0 +1,68 @@
+{
+  "id": 208,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:201",
+  "ayah_text_ar": "وَمِنْهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:201, retrieved 2026-12-09.",
+  "translation_en": "But among them is he who says, \"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربنا آتنا في الدنيا حسنة | تفسير البقرة (201)",
+  "title_en": "Our Lord, give us good in this world | Tafsir of Al-Baqarah (201)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:201/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:201",
+      "retrieved": "2026-12-09",
+      "excerpt": "ومنهم من يدعو الله لمصلحة الدارين, ويفتقر إليه في مهمات دينه ودنياه ... والحسنة المطلوبة في الدنيا يدخل فيها كل ما يحسن وقعه عند العبد, من رزق هنيء واسع حلال, وزوجة صالحة, وولد تقر به العين, وراحة, وعلم نافع, وعمل صالح ... وحسنة الآخرة, هي السلامة من العقوبات, في القبر, والموقف, والنار, وحصول رضا الله, والفوز بالنعيم المقيم, والقرب من الرب الرحيم، فصار هذا الدعاء, أجمع دعاء وأكمله ... ولهذا كان النبي صلى الله عليه وسلم يكثر من الدعاء به, والحث عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:201/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:200, 2:201, 2:202",
+      "retrieved": "2026-12-09",
+      "excerpt": "I used to say: O Allah! Whatever punishment you saved for me in the Hereafter, give it to me in this life ... The man began reciting this Du`a and he was cured ... Whoever is gifted with a grateful heart, a remembering tongue and a patient body, will have been endowed with a good deed in this life, a good deed in the Hereafter and saved from the torment of the Fire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومنهم من يدعو الله لمصلحة الدارين ويفتقر إليه في مهمات دينه ودنياه؛ فحسنة الدنيا كل ما يحسن وقعه عند العبد من رزق هنيء واسع حلال، وزوجة صالحة، وولد تقر به العين، وعلم نافع، وعمل صالح.",
+      "en": "And among them are those who pray for the good of both worlds, turning to Him in the concerns of their religion and their life; the good of this world is all that pleases a servant: ample lawful provision, a righteous spouse, children who delight the eye, beneficial knowledge and good deeds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وحسنة الآخرة هي السلامة من العقوبات في القبر والموقف والنار، وحصول رضا الله والفوز بالنعيم المقيم والقرب من الرب الرحيم؛ فصار هذا الدعاء أجمع دعاء وأكمله.",
+      "en": "The good of the Hereafter is safety from punishment in the grave, at the standing and in the Fire, attaining Allah's pleasure, winning lasting bliss and nearness to the Merciful Lord; so this is the most comprehensive and complete of prayers.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهذا كان النبي ﷺ يكثر من هذا الدعاء ويحث عليه؛ وعاد رجلاً صار كالفرخ لأنه دعا أن يُعجل له عقاب الآخرة في الدنيا، فقال: هلا قلت ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار، فدعا به فشُفي.",
+      "en": "So the Prophet often said this prayer and urged it; he visited a man wasted like a chick for asking that his punishment be hastened in this life, and told him to say instead: our Lord, give us good in this world and the Hereafter and save us from the Fire; he said it and was cured.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال القاسم بن عبد الرحمن: من أُعطي قلباً شاكراً ولساناً ذاكراً وبدناً صابراً فقد أوتي في الدنيا حسنة وفي الآخرة حسنة ووُقي عذاب النار.",
+      "en": "Al-Qasim ibn Abd al-Rahman said: whoever is given a grateful heart, a remembering tongue and a patient body has been given good in this world and good in the Hereafter and saved from the punishment of the Fire.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

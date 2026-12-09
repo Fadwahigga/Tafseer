@@ -1,6 +1,6 @@
 # Plan: 99 Names of Allah playlist
 
-Written 2026-12-09, reviewed four times the same day against the current scripts,
+Written 2026-12-09, reviewed five times the same day against the current scripts,
 the workflow and the official YouTube quota documentation. Status: plan only,
 nothing implemented yet.
 
@@ -112,7 +112,19 @@ Nothing in `scripts/render.py`, `scripts/make_episodes.py`,
   written and verified for all 99 before the first upload. There is no
   "phase two"; the block is required.
 - **Schedule:** 10:30 AM, 1:30 PM and 4:30 PM Riyadh.
-- Still open: the playlist name.
+- **Sound:** no music. The name is pronounced by a human recording made once
+  for all 99 (see "Audio"); the verse keeps the Alafasy recitation.
+- Still open: the playlist name; who records the names; whether the name
+  clip plays once or twice on the title slide.
+
+## Status
+
+- 2026-12-09: step 1 drafted. `names/list.json` holds all 99 entries with
+  their verse mapping, English rendering and explanation line, and every quote
+  verified verbatim against the API text (89 from al-Sa'di, 11 from
+  al-Muyassar, none needed Ibn Kathir). `docs/plans/99-names-review.md` is
+  the human-readable version for the qualified reviewer, with the points to
+  decide listed at the top. Not yet reviewed, not yet committed.
 
 ## Channel rules applied to this playlist
 
@@ -135,8 +147,11 @@ screen is the channel's own opinion. A names video follows the same rule:
   are welcome. Anything in the line that is not in the quoted passage is a
   rule 1 violation.
 - **The list itself is a source and is graded.** The order and membership of
-  the 99 follow the narration in Jami' at-Tirmidhi 3507 (sunnah.com
-  `tirmidhi:3507`), which lists the names one by one. sunnah.com shows it as
+  the 99 follow the text of the narration in Jami' at-Tirmidhi 3507 (sunnah.com
+  `tirmidhi:3507`), which lists the names one by one. In that text the first
+  name is Allah and the list runs Al-Wahid, As-Samad with no Al-Ahad, so
+  video 1 is "Allah" and video 99 is As-Sabur. Popular printed lists sometimes
+  add Al-Ahad; this playlist does not. sunnah.com shows it as
   graded weak (da'if) by Darussalam, because the enumeration is considered an
   insertion by a narrator; the hadith that Allah has ninety-nine names without
   the list is in al-Bukhari (2736) and Muslim (2677); the reviewer confirms
@@ -155,16 +170,29 @@ screen is the channel's own opinion. A names video follows the same rule:
 One entry per name, in the order of the common list of 99:
 
 ```json
-{"n": 1, "name_ar": "الرَّحْمَنُ", "translit": "Ar-Rahman",
- "rendering_en": "The Most Merciful",
- "ayahs": "1:3", "ayah_note": "name", "hadith_ref": null,
- "explanation": {
-   "ar": "ذو الرحمة الواسعة التي وسعت كل شيء",
-   "en": "The One whose vast mercy encompasses all things.",
-   "source_ids": ["saadi"],
-   "quotes": [{"source_id": "saadi", "text": "exact passage from al-Sa'di on 1:3"}],
-   "source_ayah": null}}
+{"list_source": {"name": "Jami' at-Tirmidhi 3507", "grade": "...", "url": "...", "note": "..."},
+ "names": [
+  {"n": 2, "name_ar": "الرحمن", "translit": "Ar-Rahman",
+   "rendering_en": "The Most Merciful",
+   "ayahs": "59:22", "ayah_note": "name", "hadith_ref": null,
+   "explanation": {
+     "ar": "الرحمن: ذو الرحمة العامة التي وسعت كل شيء ووصلت إلى كل حي.",
+     "en": "Ar-Rahman: the One whose all-embracing mercy encompasses everything and reaches every living being.",
+     "source_ids": ["saadi"],
+     "quotes": [{"source_id": "saadi", "text": "exact passage from al-Sa'di on 59:22"}],
+     "source_ayah": null},
+   "review_flag": null}
+ ]}
 ```
+
+`review_flag` is a note for the reviewer on entries whose explanation comes
+from a tafsir passage that does not name the name itself (five entries in the
+draft). The generator copies it into nothing; it exists only for the review.
+`name_ar` is the bare form used as the key and in titles; `name_ar_vocalised`
+is the fully vowelled form copied from the Tirmidhi text itself (for example
+الرَّحْمَنُ, with the nominative ending) and is what the title slide shows at
+large size. The reviewer may prefer the form without the final vowel; that is
+a one-field change.
 
 - `explanation` is the same shape as a line in `drafts/S_A.lines.json`, so the
   writing habit is the one already used for the tafseer episodes. Keep the
@@ -184,9 +212,13 @@ One entry per name, in the order of the common list of 99:
   55:27), or `hadith` when the name is in neither form in the Quran. Then
   `ayahs` is null and `hadith_ref` is required:
   `{"collection": "Sahih Muslim", "number": "771", "grade": "Sahih", "text_ar": "...", "text_en": "...", "url": "https://sunnah.com/muslim:771"}`.
-  Expected to be a handful of names (Al-Muqaddim, Al-Mu'akhkhir, Al-Mani',
-  As-Sabur, Ar-Rashid are the likely ones); the reviewer decides each, and
-  `text_ar` must be the verbatim text from the cited page.
+  In the draft these are five: Al-Wajid, Ar-Rashid and As-Sabur (in no verse
+  and in no hadith other than the Tirmidhi list itself, so their reference is
+  Tirmidhi 3507), Al-Muqaddim (Bukhari 1120) and Al-Mani' (Bukhari 844).
+  Al-Mu'akhkhir is `verb` on 14:42. The reviewer decides each, and `text_ar`
+  must be the verbatim text from the cited page (the draft's excerpts were
+  checked against the free hadith CDN text, which follows sunnah.com
+  numbering).
 - `rendering_en` is under 6 words. There is no Arabic gloss: the name is
   already Arabic and any Arabic sentence about it would be an explanation.
 - `translit` follows one scheme for all 99: article joined with a hyphen
@@ -281,7 +313,10 @@ The gate for the workflow. Fails if:
   source, or a source is listed but unused;
 - `id` does not match the file name;
 - `title_ar + " | " + title_en` is longer than 100 characters (the upload
-  script would otherwise truncate it with "...").
+  script would otherwise truncate it with "..."). The generator first tries
+  `<name_ar> | أسماء الله الحسنى (N) | <translit>, <rendering> | 99 Names of
+  Allah (N)` and, when that passes 100, drops the rendering; Malik al-Mulk and
+  Dhul-Jalali wal-Ikram need the short form.
 
 `--verify-text` re-fetches each verse from the API and fails if `ayah_text_ar`
 differs. Run once over all 99 before going public (README open item: compare
@@ -304,9 +339,9 @@ that file stays untouched.
 
 Slides, 1920x1080 landscape (YouTube never treats landscape as a Short):
 
-1. Title, 4 s: the number, the name in Arabic (gold, about 160 px, with its
-   tashkeel), transliteration, English rendering, and
-   "أسماء الله الحسنى / 99 Names of Allah".
+1. Title, name clip length plus 1 s: the number, `name_ar_vocalised` in gold
+   at about 160 px, transliteration, English rendering, and
+   "أسماء الله الحسنى / 99 Names of Allah", while the name clip plays.
 2. Explanation, `duration_for(ar, en)`: the sourced line in Arabic and
    English with "Source: <name>" under it, laid out like `slide_line` in
    `render.py`, plus one short line saying the name appears in the verse,
@@ -321,14 +356,12 @@ Slides, 1920x1080 landscape (YouTube never treats landscape as a Short):
    description, for a `hadith` entry that has no recitation), and "The
    English rendering of the name is the channel's translation".
 
-Audio: for a verse entry, the recitation starts on the ayah slide and loops
-with a 1 s pause to the end with a fade, the same filter chain as `render.py`
-with one change: `adelay` is the sum of the durations of the slides before
-the ayah slide (title plus explanation), not `TITLE_SEC`, because in
-this layout the ayah is the third slide, not the second. For a `hadith` entry
-there is no recitation; the renderer uses
-`-f lavfi -t <total_sec> -i anullsrc=r=44100:cl=stereo` so the MP4 still has
-an audio track of the right length (a missing track trips some players).
+Audio: see the "Audio" section. The recitation's `adelay` is the sum of the
+durations of the slides before the ayah slide (title plus explanation), not
+`TITLE_SEC`, because in this layout the ayah is the third slide, not the
+second. For a `hadith` entry there is no recitation; after the name clip the
+track is padded with silence to the video length (`apad`), so the MP4 still
+has an audio track of the right length (a missing track trips some players).
 
 Output `out/name_001.mp4` and `out/name_001_metadata.txt` (title on line 1,
 description after; the format `upload_youtube.py` already reads). The
@@ -340,6 +373,39 @@ differ on the enumeration, the translation note, both credits, and
 `#Quran #NamesOfAllah #AsmaUlHusna`. **The renderer fails if the description
 is over 4500 bytes**, because `upload_youtube.py` would otherwise cut it
 silently at 4900 bytes and the hashtags and credits are at the end.
+
+## Audio
+
+The tafseer videos have one sound: the verse recitation. A names video needs
+the name itself to be heard, because the audience includes people who cannot
+read the Arabic. No music anywhere, consistent with the channel.
+
+- **Name clips, recorded once by a person.** `names/audio/NN.mp3`, one per
+  name, the name said twice: normal speed, a short pause, then slowly. Quiet
+  room, phone is enough, nominative ending as in `name_ar_vocalised`. About 99
+  clips of 3 to 4 seconds, a few megabytes committed to the repo. Recording
+  checklist for whoever records: say the number first (cut later), keep the
+  same distance from the microphone, re-record any clip with background noise.
+  Rejected: cutting the word out of the verse recitation (Quran.com per-word
+  audio), because the word carries the verse's case ending and often a
+  prefixed "and", and it does not exist for the 22 verb-form names or the 5
+  hadith names. Rejected: text to speech, because a synthetic voice on the
+  names of Allah will be refused by part of the audience and its pronunciation
+  of shadda and long vowels is unreliable.
+- **Where the sound goes:** title slide, the name clip (slide lasts clip
+  length plus 1 s); explanation slide, silence; ayah slide to the end, the
+  Alafasy recitation looping with the 1 s pause and the fade, as today. Option
+  for the owner: play the clip once more at the start of the ayah slide so the
+  name and the verse sit together. For a `hadith` entry: the clip on the title
+  slide, then silence to the end.
+- **Renderer:** the audio track is built from two inputs, the clip at t=0 and
+  the recitation delayed to the ayah slide; both are passed through ffmpeg
+  `loudnorm` first so a phone recording and the EveryAyah file sit at the same
+  level. The clip's duration comes from `ffprobe`, as the recitation's does.
+- **Checker:** `check_names.py` fails a name whose clip is missing, empty, or
+  longer than 8 s. Clips are committed before the first render.
+- **Credit:** the sources slide and the description name who recorded the
+  names ("Names recited by ...") next to the recitation credit.
 
 ## Workflow `.github/workflows/names.yml`
 
@@ -393,8 +459,9 @@ in `upload_youtube.py`).
    tafsir of each verse (a `fetch` subcommand of `make_names.py` that writes
    `drafts/names_NN.json`, mirroring `make_episodes.py fetch`), and write the
    99 explanation lines with their quotes. Then have the whole file reviewed
-   by a qualified person. This is the only step that costs writing time; at
-   the pace of the tafseer batches (30 episodes a day) it is 3 to 4 days.
+   by a qualified person. **Done 2026-12-09 (draft, unreviewed):** the draft
+   was produced with scratch scripts before `make_names.py` exists; its
+   `build` step will re-verify the same quotes.
 2. `scripts/check_names.py` and `tests/fails_names.json`; confirm the fixture
    fails and a hand-made good file passes.
 3. `scripts/make_names.py`; build `names/001.json` to `names/099.json`; run
@@ -403,7 +470,10 @@ in `upload_youtube.py`).
 4. `scripts/render_names.py`; render names 1, 5 and one `hadith` entry
    locally; look at every frame PNG and play the MP4s. Check the longest
    verse in the list fits the ayah slide, and that the description byte check
-   passes for the longest hadith entry.
+   passes for the longest hadith entry. Then measure every slide of all 99
+   with the real fonts the way the `episode-batch` skill does for tafseer
+   batches (Docker, `scripts/batch_tools.py measure` or a names equivalent),
+   because the explanation slide has no auto-fit.
 5. The two lines in `upload_youtube.py`. Verify with `DRY_RUN=1` that the
    default path and tags are unchanged and that the overrides work. Commit,
    then watch the next scheduled tafseer run succeed and append to
@@ -531,6 +601,24 @@ Fourth review (the reworked generator and renderer):
 27. `git pull --rebase` on a depth-1 checkout can lack history. The names
     workflow checks out with full depth.
 
+Fifth review (after the data draft, and the sound question):
+
+28. The videos had no sound for the name itself, only the verse recitation,
+    so a non-Arabic speaker would never hear the name on its own and the five
+    hadith-only names would be silent. Added the "Audio" section: a human
+    recording of each name, committed to the repo, with a gate check.
+29. The data draft stores the bare name but the title slide was specified
+    with tashkeel. Added `name_ar_vocalised`, copied from the Tirmidhi text.
+30. The hadith-only entries turned out to be Al-Wajid, Ar-Rashid, As-Sabur,
+    Al-Muqaddim and Al-Mani', not the list guessed earlier; the data section
+    now matches the draft, and Al-Mu'akhkhir is a verb-form entry on 14:42.
+31. The explanation slide fit was only a word limit. The 99 lines were run
+    through the row arithmetic in `scripts/batch_tools.py`; the tallest reach
+    about 674 px of 880, so there is headroom for the occurrence line. The
+    Docker measurement stays as the proof.
+32. The review document had no overview. It now opens with an index table of
+    all 99 (verse, classification, source, flag) before the entries.
+
 ## Traps to write into the change log when done
 
 - `render_names.py` depends on helper names in `render.py`; renaming one
@@ -544,7 +632,13 @@ Fourth review (the reworked generator and renderer):
 - Explanation lines must pass the same verbatim check as tafseer lines; a
   line without an excerpt is a rule 1 violation even if it is true. Fix the
   line or the quote in `names/list.json`, never by editing `names/NNN.json`.
+- A missing name clip must fail the gate, not fall back to silence; a video
+  without the name spoken is the one thing this playlist exists to avoid.
 
-## Open decision for the owner
+## Open decisions for the owner
 
 - The new playlist name (needed at step 6).
+- Who records the 99 name clips, and whether the clip plays once or twice on
+  the title slide (needed before step 4).
+- The reviewer's answers to the points at the top of
+  `docs/plans/99-names-review.md`.

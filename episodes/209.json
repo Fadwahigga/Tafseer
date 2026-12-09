@@ -1,0 +1,61 @@
+{
+  "id": 209,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:202",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ لَهُمْ نَصِيبٌ مِّمَّا كَسَبُوا۟ ۚ وَٱللَّهُ سَرِيعُ ٱلْحِسَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:202, retrieved 2026-12-09.",
+  "translation_en": "Those will have a share of what they have earned, and Allāh is swift in account.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لهم نصيب مما كسبوا | تفسير البقرة (202)",
+  "title_en": "A share of what they earned | Tafsir of Al-Baqarah (202)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:202/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:202",
+      "retrieved": "2026-12-09",
+      "excerpt": "وكل من هؤلاء وهؤلاء, لهم نصيب من كسبهم وعملهم, وسيجازيهم تعالى على حسب أعمالهم, وهماتهم ونياتهم, جزاء دائرا بين العدل والفضل ... وسيجازيهم تعالى على حسب أعمالهم, وهماتهم ونياتهم, جزاء دائرا بين العدل والفضل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:202/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:200, 2:201, 2:202",
+      "retrieved": "2026-12-09",
+      "excerpt": "Hence, Allah praised those who ask for the affairs of both this life and the Hereafter ... I worked for some people and settled for a part of my compensation in return for their taking me to perform Hajj with them. Is this acceptable ... (For them there will be alloted a share for what they have earned. And Allah is swift at reckoning.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك لهم نصيب مما كسبوا: كل من هؤلاء وهؤلاء لهم نصيب من كسبهم وعملهم، وسيجازيهم الله على حسب أعمالهم وهممهم ونياتهم، جزاءً دائراً بين العدل والفضل.",
+      "en": "Those will have a share of what they earned: each of the two groups has a share of their earning and deeds, and Allah will repay them according to their deeds, ambitions and intentions, a recompense that turns between justice and grace.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمدح الله الذين يسألون خير الدنيا والآخرة معاً؛ وسأل رجل ابن عباس عمن عمل لقوم على أن يحجوا به فقال: أنت ممن قال الله فيهم: أولئك لهم نصيب مما كسبوا.",
+      "en": "So Allah praised those who ask for the good of both this world and the Hereafter; a man asked Ibn Abbas about working for people in return for being taken on hajj, and he said: you are among those of whom Allah said, those will have a share of what they earned.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله سريع الحساب: يحاسب الخلائق جميعاً ويوفيهم أعمالهم، جزاءً دائراً بين العدل والفضل.",
+      "en": "And Allah is swift in reckoning: He takes account of all creation and pays them their deeds in full, a recompense between justice and grace.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -25,7 +25,9 @@ It prints the last episode, the next range, the exact fetch and build commands,
 and any lines files already written but not yet built (a session that stopped
 mid-batch). If lines files are pending, continue from step 4 for those ayat.
 If a surah ends inside the batch, do the rest of the batch in the next surah
-with a second fetch and build.
+with a second fetch and build. `drafts/` is not in git: on a machine without
+it, fetch again (fetch never touches lines files). If the API is unreachable,
+read the last file in `episodes/` yourself; the next ayah is the one after it.
 
 ## 2. Fetch
 
@@ -36,15 +38,20 @@ python3 scripts/make_episodes.py fetch SURAH FIRST LAST
 One draft per ayah with the Uthmani text, Saheeh International, al-Sa'di
 (Arabic) and Ibn Kathir abridged (English); al-Muyassar replaces a source that
 is missing or shorter than 100 characters. A 404 from a tafsir endpoint is
-treated as empty text. Watch the printed lengths.
+treated as empty text. Watch the printed lengths. If the fetch dies part way
+(network), rerun it for the remaining ayat only.
 
 ## 3. Read every source text
 
 ```
-python3 scripts/batch_tools.py dump SURAH FIRST LAST > /tmp/dump.txt
+python3 scripts/batch_tools.py dump SURAH FIRST LAST > FILE
 ```
 
-Read the whole dump (it prints each grouped Ibn Kathir text once). Check that
+Dump in files of about six ayat each (`dump 2 186 191`, `dump 2 192 197`, and
+so on, into the scratchpad directory) and read every file in full: the Read
+tool returns about 25k tokens per call and says when a file is partial, so
+read the rest with `offset` before writing anything. The dump prints each
+grouped Ibn Kathir text once. Check that
 each al-Sa'di segment is actually about its ayah: the API sometimes returns a
 neighbouring paragraph (2:108 and 2:110 got his naskh paragraph from 2:106,
 2:122 and 2:123 got his 2:121 paragraph). Length alone proves nothing. For a
@@ -85,7 +92,8 @@ One `drafts/S_A.lines.json` per ayah:
   English rows x 58 must stay under 880 px, and four Arabic rows with five
   English rows overlaps the credit. `check` and `review` estimate the rows;
   the Docker measure in step 6 is the proof.
-- Hooks are short titles: `hook_ar | تفسير SURAH (AYAH)`.
+- Hooks are short titles: `hook_ar | تفسير SURAH (AYAH)`. YouTube allows 100
+  characters per title, so keep a hook under about 60.
 - Write all thirty in one Python heredoc using a helper
   `L(ar, en, ids, *quotes)`, then:
 
@@ -121,13 +129,19 @@ docker run --rm -v "$PWD":/w:ro -v "$S":/s python:3.12-bookworm bash -c \
    && pip -q install Pillow >/dev/null 2>&1 && cd /w && python3 scripts/batch_tools.py measure /s FIRST_ID LAST_ID"
 ```
 
-   `over the limit` must be `none` (the command exits 1 otherwise). Look at the saved frames (the two
-   tightest line slides and the longest ayah slide) with the Read tool.
-   Shorten any line that is over or that wraps badly, then re-measure.
+   FIRST_ID and LAST_ID are the new episode numbers from `next`. `over the
+   limit` must be `none` (the command exits 1 otherwise). Look at the saved
+   frames (the two tightest line slides and the longest ayah slide) with the
+   Read tool. Shorten any line that is over or that wraps badly, then
+   re-measure. If the ayah slide itself overflows (the Arabic is scaled down
+   to 40 px and still does not fit), stop and tell the user: the Quran text is
+   never edited, so that needs a change in `scripts/render.py`. Without Docker
+   the measurement cannot run; do not commit, say so.
 3. Reread all thirty episodes against the dump. Fix loose paraphrases, wrong
    attributions and anything that contradicts the quote on the same slide.
-4. Add an entry at the top of `docs/change-log/<YYYY-MM>.md` (format in
-   `docs/change-log/README.md`): range, checks run, what was fixed, any trap.
+4. Load the `change-log` skill, then add an entry at the top of
+   `docs/change-log/<YYYY-MM>.md` (format in `docs/change-log/README.md`):
+   range, checks run, what was fixed, any trap.
 5. Commit: `Episodes N to M (Al-Baqarah A to B), reviewed`, ending with the
    attribution line the session asks for. Then tell the user to run
    `! git push origin main` and report: coverage date at five a day

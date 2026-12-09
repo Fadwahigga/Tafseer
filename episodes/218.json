@@ -1,0 +1,63 @@
+{
+  "id": 218,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:211",
+  "ayah_text_ar": "سَلْ بَنِىٓ إِسْرَٰٓءِيلَ كَمْ ءَاتَيْنَـٰهُم مِّنْ ءَايَةٍۭ بَيِّنَةٍ ۗ وَمَن يُبَدِّلْ نِعْمَةَ ٱللَّهِ مِنۢ بَعْدِ مَا جَآءَتْهُ فَإِنَّ ٱللَّهَ شَدِيدُ ٱلْعِقَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:211, retrieved 2026-12-09.",
+  "translation_en": "Ask the Children of Israel how many a sign of evidence We have given them. And whoever exchanges the favor of Allāh [for disbelief] after it has come to him - then indeed, Allāh is severe in penalty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كم آتيناهم من آية بينة | تفسير البقرة (211)",
+  "title_en": "How many clear signs We gave them | Tafsir of Al-Baqarah (211)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:211/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:211",
+      "retrieved": "2026-12-09",
+      "excerpt": "تدل على الحق، وعلى صدق الرسل، فتقينوها وعرفوها، فلم يقوموا بشكر هذه النعمة ... وسمى الله تعالى كفر النعمة تبديلا لها، لأن من أنعم الله عليه نعمة دينية أو دنيوية، فلم يشكرها، ولم يقم بواجبها، اضمحلت عنه وذهبت، وتبدلت بالكفر والمعاصي ... وأما من شكر الله تعالى، وقام بحقها، فإنها تثبت وتستمر، ويزيده الله منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:211/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:211, 2:212",
+      "retrieved": "2026-12-09",
+      "excerpt": "They witnessed his hand (when it became lit with light), his parting the sea, his striking the rock (and water flowed from the rock), the clouds that shaded them during the intense heat, the manna and the quails ... Yet, so many among them changed Allah's favor, by preferring disbelief to faith and by ignoring Allah's favors, ... then surely, Allah is severe in punishment"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سل بني إسرائيل كم آتيناهم من آية بينة تدل على الحق وعلى صدق الرسل: شاهدوا يد موسى وفلق البحر وضرب الحجر والغمام والمن والسلوى، فتيقنوها ولم يقوموا بشكر هذه النعمة.",
+      "en": "Ask the Children of Israel how many clear signs We gave them, pointing to the truth and the truthfulness of the messengers: they saw Moses' hand, the parting of the sea, the striking of the rock, the shading clouds, the manna and quails, and knew them for certain, yet did not give thanks for this favor.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يبدل نعمة الله من بعد ما جاءته: سمى الله كفر النعمة تبديلاً لها، لأن من أُنعم عليه بنعمة دينية أو دنيوية فلم يشكرها ولم يقم بواجبها اضمحلت عنه وتبدلت بالكفر والمعاصي.",
+      "en": "Whoever exchanges Allah's favor after it has come to him: Allah calls ingratitude for a favor an exchange of it, because whoever receives a religious or worldly favor and neither thanks for it nor fulfils its duty finds it fade and turn into disbelief and sin.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأما من شكر الله وقام بحق النعمة فإنها تثبت وتستمر ويزيده الله منها؛ فإن الله شديد العقاب لمن بدل نعمته كفراً.",
+      "en": "But whoever thanks Allah and fulfils the right of the favor finds it stay and continue, and Allah gives him more of it; and Allah is severe in punishment for whoever exchanges His favor for ingratitude.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

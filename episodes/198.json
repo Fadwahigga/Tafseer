@@ -1,0 +1,70 @@
+{
+  "id": 198,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:191",
+  "ayah_text_ar": "وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ وَأَخْرِجُوهُم مِّنْ حَيْثُ أَخْرَجُوكُمْ ۚ وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ ۚ وَلَا تُقَـٰتِلُوهُمْ عِندَ ٱلْمَسْجِدِ ٱلْحَرَامِ حَتَّىٰ يُقَـٰتِلُوكُمْ فِيهِ ۖ فَإِن قَـٰتَلُوكُمْ فَٱقْتُلُوهُمْ ۗ كَذَٰلِكَ جَزَآءُ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:191, retrieved 2026-12-09.",
+  "translation_en": "And kill them [in battle] wherever you overtake them and expel them from wherever they have expelled you, and fitnah is worse than killing. And do not fight them at al-Masjid al-Ḥarām until they fight you there. But if they fight you, then kill them. Such is the recompense of the disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والفتنة أشد من القتل | تفسير البقرة (191)",
+  "title_en": "Fitnah is worse than killing | Tafsir of Al-Baqarah (191)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:191/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:191",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا أمر بقتالهم, أينما وجدوا في كل وقت, وفي كل زمان قتال مدافعة, وقتال مهاجمة ثم استثنى من هذا العموم قتالهم ... أخبر تعالى أن المفسدة بالفتنة عنده بالشرك, والصد عن دينه, أشد من مفسدة القتل ... وأنه لا يجوز إلا أن يبدأوا بالقتال ... ويستدل بهذه الآية على القاعدة المشهورة، وهي: أنه يرتكب أخف المفسدتين, لدفع أعلاهما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:191/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:190, 2:191, 2:192, 2:193",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, `Your energy should be spent on fighting them, just as their energy is spent on fighting you, and on expelling them from the areas from which they have expelled you, as a law of equality in punishment.' ... Shirk (polytheism) is worse than killing ... `Do not fight them in the area of the Sacred Mosque unless they start fighting you in it. In this case, you are allowed to fight them and kill them to stop their aggression.' ... Its trees should not be cut, and its grass should not be uprooted"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واقتلوهم حيث ثقفتموهم: أمر بقتال هؤلاء المعتدين أينما وُجدوا، مدافعة ومهاجمة، وإخراجهم من حيث أخرجوكم، مقابلة بالمثل.",
+      "en": "Kill them wherever you overtake them: a command to fight those aggressors wherever they are found, in defence and attack, and to expel them from where they expelled you, like for like.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والفتنة أشد من القتل: قال ابن عباس ومجاهد وقتادة: الشرك أشد من القتل؛ فمفسدة الفتنة بالشرك والصد عن دين الله أشد من مفسدة القتل.",
+      "en": "Fitnah is worse than killing: Ibn Abbas, Mujahid and Qatadah said shirk is worse than killing; the harm of fitnah, shirk and barring people from Allah's religion, is greater than the harm of killing.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تقاتلوهم عند المسجد الحرام حتى يقاتلوكم فيه: استثنى القتال عند المسجد الحرام فلا يجوز إلا أن يبدؤوا هم بالقتال؛ فمكة حرم لا يُعضد شجرها ولا يُختلى خلاها.",
+      "en": "And do not fight them at the Sacred Mosque unless they fight you there: fighting at the Sacred Mosque is excepted and is allowed only if they begin it; Makkah is a sanctuary whose trees are not cut and whose grass is not uprooted.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويستدل بهذه الآية على القاعدة المشهورة: أنه يرتكب أخف المفسدتين لدفع أعلاهما.",
+      "en": "The verse supports the well-known rule: the lesser of two harms is accepted to ward off the greater.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

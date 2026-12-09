@@ -1,0 +1,69 @@
+{
+  "id": 200,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:193",
+  "ayah_text_ar": "وَقَـٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ لِلَّهِ ۖ فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:193, retrieved 2026-12-09.",
+  "translation_en": "Fight them until there is no [more] fitnah and [until] religion [i.e., worship] is [acknowledged to be] for Allāh. But if they cease, then there is to be no aggression [i.e., assault] except against the oppressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حتى لا تكون فتنة | تفسير البقرة (193)",
+  "title_en": "Until there is no fitnah | Tafsir of Al-Baqarah (193)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:193/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:193",
+      "retrieved": "2026-12-09",
+      "excerpt": "ويدفع كل ما يعارضه, من الشرك وغيره, وهو المراد بالفتنة ... أي: فليس عليهم منكم اعتداء, إلا من ظلم منهم, فإنه يستحق المعاقبة, بقدر ظلمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:193/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:190, 2:191, 2:192, 2:193",
+      "retrieved": "2026-12-09",
+      "excerpt": "(...until there is no more Fitnah) meaning, Shirk ... (He who fights so that Allah's Word is superior, then he fights in Allah's cause.) ... `If they stop their Shirk and fighting the believers, then cease warfare against them. Whoever fights them afterwards will be committing an injustice. Verily aggression can only be started against the unjust.' ... We did fight until there was no more Fitnah and the religion became for Allah Alone. You want to fight until there is Fitnah and the religion becomes for other than Allah!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقاتلوهم حتى لا تكون فتنة: الفتنة هنا الشرك، قاله ابن عباس وأبو العالية ومجاهد وقتادة؛ ويكون الدين لله: فيظهر دين الله ويدفع كل ما يعارضه من الشرك وغيره.",
+      "en": "Fight them until there is no fitnah: fitnah here is shirk, as Ibn Abbas, Abu al-Aliyah, Mujahid and Qatadah said; and religion is for Allah: Allah's religion prevails and whatever opposes it, shirk and the like, is repelled.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سُئل النبي ﷺ عن الرجل يقاتل شجاعة ويقاتل رياء، أيهم في سبيل الله؟ فقال: من قاتل لتكون كلمة الله هي العليا فهو في سبيل الله.",
+      "en": "The Prophet was asked about a man who fights out of bravery and one who fights to show off, which is in Allah's cause; he said: whoever fights so that Allah's word is supreme, he is in Allah's cause.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن انتهوا فلا عدوان إلا على الظالمين: إذا تركوا الشرك وقتال المؤمنين فكفوا عنهم، ومن قاتلهم بعد ذلك فهو ظالم، ولا يُعاقب إلا من ظلم منهم بقدر ظلمه.",
+      "en": "If they cease, there is no aggression except against the wrongdoers: once they leave shirk and fighting the believers, hold back from them; whoever fights them after that is unjust, and only the wrongdoer among them is punished, in proportion to his wrong.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما طُلب من ابن عمر الخروج في فتنة ابن الزبير بهذه الآية قال: قد قاتلنا حتى لم تكن فتنة وكان الدين لله، وأنتم تريدون أن تقاتلوا حتى تكون فتنة ويكون الدين لغير الله.",
+      "en": "When Ibn Umar was urged with this verse to join the strife of Ibn al-Zubayr's time, he said: we fought until there was no fitnah and religion was for Allah; you want to fight until there is fitnah and religion is for other than Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

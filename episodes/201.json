@@ -1,0 +1,70 @@
+{
+  "id": 201,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:194",
+  "ayah_text_ar": "ٱلشَّهْرُ ٱلْحَرَامُ بِٱلشَّهْرِ ٱلْحَرَامِ وَٱلْحُرُمَـٰتُ قِصَاصٌ ۚ فَمَنِ ٱعْتَدَىٰ عَلَيْكُمْ فَٱعْتَدُوا۟ عَلَيْهِ بِمِثْلِ مَا ٱعْتَدَىٰ عَلَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَعَ ٱلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:194, retrieved 2026-12-09.",
+  "translation_en": "[Battle in] the sacred month is for [aggression committed in] the sacred month, and for [all] violations is legal retribution. So whoever has assaulted you, then assault him in the same way that he has assaulted you. And fear Allāh and know that Allāh is with those who fear Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الشهر الحرام بالشهر الحرام | تفسير البقرة (194)",
+  "title_en": "The sacred month for the sacred month | Tafsir of Al-Baqarah (194)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:194/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:194",
+      "retrieved": "2026-12-09",
+      "excerpt": "يحتمل أن يكون المراد به ما وقع من صد المشركين للنبي صلى الله عليه وسلم وأصحابه عام الحديبية, عن الدخول لمكة, وقاضوهم على دخولها من قابل, وكان الصد والقضاء في شهر حرام, وهو ذو القعدة ... أي: كل شيء يحترم من شهر حرام, أو بلد حرام, أو إحرام, أو ما هو أعم من ذلك, جميع ما أمر الشرع باحترامه, فمن تجرأ عليها فإنه يقتص منه ... هذا تفسير لصفة المقاصة, وأنها هي المماثلة في مقابلة المعتدي ... أمر تعالى بلزوم تقواه, التي هي الوقوف عند حدوده, وعدم تجاوزها ... أي: بالعون, والنصر, والتأييد, والتوفيق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:194/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:194",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah's Messenger ﷺ would not engage in warfare during the Sacred Month unless he was first attacked, then he would march forth. He would otherwise remain idle until the end of the Sacred Months ... ordains justice even with the polytheists ... The Ayah informs us that Allah is with those who have Taqwa by His aid and support in this life and the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الشهر الحرام بالشهر الحرام: لما صد المشركون النبي ﷺ وأصحابه عام الحديبية عن مكة في ذي القعدة، قاضوهم على دخولها من قابل في الشهر الحرام نفسه، فكان هذا بهذا.",
+      "en": "The sacred month for the sacred month: when the idolaters barred the Prophet and his Companions from Makkah at Hudaybiyyah in Dhul-Qa'dah, they agreed to let them enter the next year in the same sacred month, so one answered the other.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والحرمات قصاص: كل ما يُحترم من شهر حرام أو بلد حرام أو إحرام أو غير ذلك مما أمر الشرع باحترامه، فمن تجرأ عليه اقتُص منه؛ فمن قاتل في الشهر الحرام قوتل.",
+      "en": "And for sacred things there is retribution: whatever the law makes sacred, a sacred month, a sacred city, the state of ihram or anything else, whoever violates it is answered in kind; whoever fights in the sacred month is fought.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن اعتدى عليكم فاعتدوا عليه بمثل ما اعتدى عليكم: تفسير لصفة المقاصة وأنها المماثلة في مقابلة المعتدي؛ وهو أمر بالعدل حتى مع المشركين.",
+      "en": "Whoever assaults you, assault him in the same way he assaulted you: this defines retribution as exact equivalence in answering the aggressor; it is a command of justice even toward the idolaters.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما كانت النفوس لا تقف عند حدها إذا رُخص لها في المعاقبة، أمر الله بلزوم تقواه وهي الوقوف عند حدوده؛ واعلموا أن الله مع المتقين بالعون والنصر والتأييد والتوفيق.",
+      "en": "Since souls given leave to retaliate rarely stop at the limit, Allah commands holding to His taqwa, which is stopping at His bounds; and know that Allah is with the God-conscious, with help, victory, support and success.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

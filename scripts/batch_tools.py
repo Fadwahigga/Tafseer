@@ -99,6 +99,10 @@ def cmd_check(s, a, b):
         if not 3 <= len(L["lines"]) <= 5:
             print(f"{s}:{n}: {len(L['lines'])} lines (need 3 to 5)")
             bad += 1
+        for k in ("hook_ar", "hook_en"):
+            if len(L.get(k, "")) > 60 or "—" in L.get(k, "") or L.get(k, "").endswith("."):
+                print(f"{s}:{n}: {k} is over 60 characters, has an em dash or ends with a period")
+                bad += 1
         used = set()
         for i, l in enumerate(L["lines"], 1):
             used.update(l["source_ids"])
@@ -155,6 +159,9 @@ def cmd_review():
         for k in ("title_ar", "title_en"):
             if "—" in e[k] or e[k].endswith("."):
                 print(f"episode {i}: {k} has an em dash or trailing period")
+                problems += 1
+            if len(e[k]) > 100:
+                print(f"episode {i}: {k} is over YouTube's 100 characters")
                 problems += 1
         for j, l in enumerate(e["summary"], 1):
             if "—" in l["ar"] + l["en"]:

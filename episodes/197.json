@@ -1,0 +1,70 @@
+{
+  "id": 197,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:190",
+  "ayah_text_ar": "وَقَـٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَـٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:190, retrieved 2026-12-09.",
+  "translation_en": "Fight in the way of Allāh those who fight against you but do not transgress. Indeed, Allāh does not like transgressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقاتلوا في سبيل الله الذين يقاتلونكم | تفسير البقرة (190)",
+  "title_en": "Fight those who fight you | Tafsir of Al-Baqarah (190)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:190/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:190",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهذا كان بعد الهجرة إلى المدينة, لما قوي المسلمون للقتال, أمرهم الله به, بعد ما كانوا مأمورين بكف أيديهم ... حث على الإخلاص, ونهي عن الاقتتال في الفتن بين المسلمين ... أي: الذين هم مستعدون لقتالكم, وهم المكلفون الرجال, غير الشيوخ الذين لا رأي لهم ولا قتال ... والنهي عن الاعتداء, يشمل أنواع الاعتداء كلها, من قتل من لا يقاتل, من النساء, والمجانين والأطفال, والرهبان ونحوهم والتمثيل بالقتلى, وقتل الحيوانات, وقطع الأشجار ونحوها لغير مصلحة تعود للمسلمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:190/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:190, 2:191, 2:192, 2:193",
+      "retrieved": "2026-12-09",
+      "excerpt": "This was the first Ayah about fighting that was revealed in Al-Madinah. Ever since it was revealed, Allah's Messenger ﷺ used to fight only those who fought him and avoid non-combatants ... applies only to fighting the enemies who are engaged in fighting Islam and its people ... includes mutilating the dead, theft (from the captured goods), killing women, children and old people who do not participate in warfare, killing priests and residents of houses of worship, burning down trees and killing animals without real benefit ... A woman was found dead during one of the Prophet's battles and the Prophet then forbade killing women and children"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه أول آية نزلت في القتال بالمدينة، بعد ما كان المسلمون مأمورين بكف أيديهم؛ فكان ﷺ يقاتل من قاتله ويكف عمن لم يقاتله.",
+      "en": "This was the first verse about fighting revealed in Madinah, after the Muslims had been ordered to hold back their hands; the Prophet then fought only those who fought him and left alone those who did not.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "في سبيل الله: حث على الإخلاص ونهي عن الاقتتال في الفتن بين المسلمين؛ الذين يقاتلونكم: المستعدون لقتالكم، وهم الرجال المكلفون دون الشيوخ الذين لا رأي لهم ولا قتال.",
+      "en": "In the way of Allah: a call to sincerity and a ban on fighting in strife between Muslims; those who fight you: those ready to fight you, the able-bodied men, not the old who neither counsel nor fight.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تعتدوا: يشمل أنواع الاعتداء كلها، من قتل من لا يقاتل من النساء والأطفال والرهبان، والتمثيل بالقتلى، وقتل الحيوانات، وقطع الأشجار لغير مصلحة.",
+      "en": "Do not transgress: this covers every kind of transgression, killing non-combatants such as women, children and monks, mutilating the dead, killing animals, and cutting down trees without real benefit.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وُجدت امرأة مقتولة في بعض غزوات النبي ﷺ فنهى عن قتل النساء والصبيان؛ إن الله لا يحب المعتدين.",
+      "en": "A woman was found killed in one of the Prophet's campaigns, and he forbade the killing of women and children; Allah does not love the transgressors.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

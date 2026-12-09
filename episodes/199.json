@@ -1,0 +1,60 @@
+{
+  "id": 199,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:192",
+  "ayah_text_ar": "فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:192, retrieved 2026-12-09.",
+  "translation_en": "And if they cease, then indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإن انتهوا فإن الله غفور رحيم | تفسير البقرة (192)",
+  "title_en": "If they cease, Allah is Forgiving | Tafsir of Al-Baqarah (192)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:192/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:192",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم ذكر تعالى المقصود من القتال في سبيله, وأنه ليس المقصود به, سفك دماء الكفار, وأخذ أموالهم ... فإذا حصل هذا المقصود, فلا قتل ولا قتال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:192/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:190, 2:191, 2:192, 2:193",
+      "retrieved": "2026-12-09",
+      "excerpt": "`If they (polytheists) cease fighting you in the Sacred Area, and come to Islam and repent, then Allah will forgive them their sins, even if they had before killed Muslims in Allah's Sacred Area.' ... Indeed, Allah's forgiveness encompasses every sin, whatever its enormity, when the sinner repents it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ذكر الله المقصود من القتال في سبيله، وأنه ليس سفك دماء الكفار وأخذ أموالهم، ولكن أن يكون الدين لله؛ فإذا حصل هذا المقصود فلا قتل ولا قتال.",
+      "en": "Then Allah states the purpose of fighting in His way: not the shedding of disbelievers' blood or taking their wealth, but that religion be for Allah; once that purpose is attained there is no killing and no fighting.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن انتهوا عن قتالكم عند المسجد الحرام وأسلموا وتابوا، غفر الله لهم ذنوبهم ولو كانوا قد قتلوا مسلمين في حرم الله.",
+      "en": "If they stop fighting you at the Sacred Mosque, embrace Islam and repent, Allah forgives them their sins, even if they had killed Muslims in Allah's sanctuary before.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الله غفور رحيم: ومغفرة الله تسع كل ذنب مهما عظم إذا تاب صاحبه منه.",
+      "en": "For Allah is Forgiving and Merciful: His forgiveness covers every sin, however grave, when its doer repents of it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
