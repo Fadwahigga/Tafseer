@@ -1,0 +1,68 @@
+{
+  "id": 87,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:80",
+  "ayah_text_ar": "وَقَالُوا۟ لَن تَمَسَّنَا ٱلنَّارُ إِلَّآ أَيَّامًا مَّعْدُودَةً ۚ قُلْ أَتَّخَذْتُمْ عِندَ ٱللَّهِ عَهْدًا فَلَن يُخْلِفَ ٱللَّهُ عَهْدَهُۥٓ ۖ أَمْ تَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:80, retrieved 2026-12-09.",
+  "translation_en": "And they say, \"Never will the Fire touch us, except for [a few] numbered days.\" Say, \"Have you taken a covenant with Allāh? For Allāh will never break His covenant. Or do you say about Allāh that which you do not know?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لن تمسنا النار إلا أياماً | تفسير البقرة (80)",
+  "title_en": "Only a few days in the Fire | Tafsir of Al-Baqarah (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:80",
+      "retrieved": "2026-12-09",
+      "excerpt": "وأنهم لن تمسهم النار إلا أياما معدودة, أي: قليلة تعد بالأصابع, فجمعوا بين الإساءة والأمن ... أي بالإيمان به وبرسله وبطاعته ... فأخبر تعالى أن صدق دعواهم متوقفة على أحد هذين الأمرين اللذين لا ثالث لهما ... وقد علم من حالهم أنهم لم يتخذوا عند الله عهدا, لتكذيبهم كثيرا من الأنبياء, حتى وصلت بهم الحال إلى أن قتلوا طائفة منهم ... والقول عليه بلا علم, من أعظم المحرمات, وأشنع القبيحات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:80",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Fire will only touch us for forty days ... Others added that this was the period during which the Jews worshipped the calf ... if you had a promise from Allah for that, then Allah will never break His promise. However, such promise never existed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذكر أفعالهم القبيحة، ثم ذكر أنهم مع هذا يزكون أنفسهم ويزعمون أن النار لن تمسهم إلا أياماً معدودة؛ فجمعوا بين الإساءة والأمن.",
+      "en": "After their ugly deeds, He mentions that they still praise themselves and claim the Fire will only touch them for a few counted days; so they combined wrongdoing with a false sense of safety.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: قالت اليهود: لن تمسنا النار إلا أربعين يوماً؛ وزاد غيره: مدة عبادتهم العجل.",
+      "en": "Ibn Abbas said: the Jews said the Fire would only touch them for forty days; others added that this was the period they worshipped the calf.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل: أتخذتم عند الله عهداً بالإيمان به وبرسله وطاعته؟ فإن كان فلن يخلف الله عهده؛ أم تقولون على الله ما لا تعلمون؟ لا ثالث لهما.",
+      "en": "Say: have you taken a covenant with Allah through faith in Him, His messengers and obedience? If so, Allah never breaks His covenant. Or do you say about Allah what you do not know? There is no third option.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد عُلم من حالهم أنهم لم يتخذوا عند الله عهداً، لتكذيبهم كثيراً من الأنبياء حتى قتلوا طائفة منهم؛ فتعيّن أنهم قائلون عليه ما لا يعلمون، وهو من أعظم المحرمات.",
+      "en": "Their history shows they took no covenant with Allah, for they denied many prophets and even killed some; so it is certain they say about Allah what they do not know, one of the gravest sins.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

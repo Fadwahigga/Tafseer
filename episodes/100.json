@@ -1,0 +1,70 @@
+{
+  "id": 100,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:93",
+  "ayah_text_ar": "وَإِذْ أَخَذْنَا مِيثَـٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَـٰكُم بِقُوَّةٍ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْمُرُكُم بِهِۦٓ إِيمَـٰنُكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:93, retrieved 2026-12-09.",
+  "translation_en": "And [recall] when We took your covenant and raised over you the mount, [saying], \"Take what We have given you with determination and listen.\" They said [instead], \"We hear and disobey.\" And their hearts absorbed [the worship of] the calf because of their disbelief. Say, \"How wretched is that which your faith enjoins upon you, if you should be believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سمعنا وعصينا | تفسير البقرة (93)",
+  "title_en": "We hear and disobey | Tafsir of Al-Baqarah (93)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:93/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:93",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: سماع قبول وطاعة واستجابة ... أي: صارت هذه حالتهم ... بسبب كفرهم ... فالتزمتم بالقول, ونقضتم بالفعل، فما هذا الإيمان الذي ادعيتم, وما هذا الدين؟ ... وقد عهد أن الإيمان الصحيح, يأمر صاحبه بكل خير, وينهاه عن كل شر، فوضح بهذا كذبهم, وتبين تناقضهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:93",
+      "retrieved": "2026-12-09",
+      "excerpt": "Yet, they broke it soon afterwards, ... They absorbed its love, until its love resided in their hearts ... How can you then claim that you believe, while committing the evil of breaking Allah's covenant, disbelieving in Allah's Ayat and worshipping the calf instead of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخذنا ميثاقكم ورفعنا فوقكم الطور: خذوا ما آتيناكم بقوة واسمعوا سماع قبول وطاعة، فقالوا سمعنا وعصينا، أي صارت هذه حالتهم.",
+      "en": "We took your covenant and raised the Mount above you: hold what We gave you firmly and listen with acceptance and obedience; they said we hear and disobey, and that became their state.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأُشربوا في قلوبهم العجل بكفرهم: قال قتادة: أُشربوا حبه حتى خلص إلى قلوبهم.",
+      "en": "Their hearts absorbed the calf because of their disbelief: Qatadah said they drank in its love until it settled in their hearts.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل بئسما يأمركم به إيمانكم: تدّعون الإيمان وأنتم قتلتم أنبياء الله واتخذتم العجل إلهاً، والتزمتم بالقول ونقضتم بالفعل؛ فما هذا الإيمان؟",
+      "en": "Say: wretched is what your faith commands you. You claim faith while you killed Allah's prophets, took the calf as a god, pledged in word and broke it in deed; what faith is this?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالإيمان الصحيح يأمر صاحبه بكل خير وينهاه عن كل شر؛ فوضح بهذا كذبهم وتبين تناقضهم.",
+      "en": "True faith commands its holder to every good and forbids every evil; thus their lie was exposed and their contradiction made clear.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

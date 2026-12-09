@@ -1,0 +1,67 @@
+{
+  "id": 102,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:95",
+  "ayah_text_ar": "وَلَن يَتَمَنَّوْهُ أَبَدًۢا بِمَا قَدَّمَتْ أَيْدِيهِمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:95, retrieved 2026-12-09.",
+  "translation_en": "But never will they wish for it, ever, because of what their hands have put forth. And Allāh is Knowing of the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولن يتمنوه أبداً | تفسير البقرة (95)",
+  "title_en": "They will never wish for it | Tafsir of Al-Baqarah (95)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:95/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:95",
+      "retrieved": "2026-12-09",
+      "excerpt": "من الكفر والمعاصي, لأنهم يعلمون أنه طريق لهم إلى المجازاة بأعمالهم الخبيثة، فالموت أكره شيء إليهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:94, 2:95, 2:96",
+      "retrieved": "2026-12-09",
+      "excerpt": "Had they wished death that day, no Jew would have remained alive on the face of the earth ... Had the Jews wished for death, they would have died and seen their seats in the Fire ... This life is a prison for the believer and Paradise for the disbeliever. Therefore, the People of the Book wish they could delay the Hereafter, as much as possible ... Allah knows what His servants are doing, whether good or evil, and will compensate each of them accordingly"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولن يتمنوه أبداً بما قدمت أيديهم من الكفر والمعاصي، لأنهم يعلمون أنه طريق لهم إلى المجازاة بأعمالهم الخبيثة، فالموت أكره شيء إليهم.",
+      "en": "They will never wish for it because of the disbelief and sins their hands sent ahead; they know it is the road to being repaid for their foul deeds, so death is the most hateful thing to them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو تمنوا الموت يومئذ ما بقي على وجه الأرض يهودي؛ وقال ﷺ: لو أن اليهود تمنوا الموت لماتوا ولرأوا مقاعدهم من النار.",
+      "en": "Had they wished for death that day no Jew would have remained on earth; the Prophet said: had the Jews wished for death they would have died and seen their seats in the Fire.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم أحرص الناس على حياة، لأنهم يعلمون سوء مصيرهم؛ والدنيا سجن المؤمن وجنة الكافر، فأهل الكتاب يودون تأخير الآخرة ما أمكن.",
+      "en": "They are the greediest of people for life, because they know their evil end; this world is the believer's prison and the disbeliever's paradise, so the People of the Book wish to delay the Hereafter as long as possible.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله عليم بالظالمين: يعلم ما يعمل عباده من خير وشر ويجازي كلاً بعمله.",
+      "en": "Allah knows the wrongdoers: He knows what His servants do of good and evil, and repays each according to his deeds.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

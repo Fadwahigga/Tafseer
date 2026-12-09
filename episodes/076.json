@@ -1,0 +1,60 @@
+{
+  "id": 76,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:69",
+  "ayah_text_ar": "قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا لَوْنُهَا ۚ قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَآءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ ٱلنَّـٰظِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:69, retrieved 2026-12-09.",
+  "translation_en": "They said, \"Call upon your Lord to show us what is her color.\" He said, \"He says, 'It is a yellow cow, bright in color - pleasing to the observers.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بقرة صفراء فاقع لونها | تفسير البقرة (69)",
+  "title_en": "A bright yellow cow | Tafsir of Al-Baqarah (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:69",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: شديد ... من حسنها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:68, 2:69, 2:70, 2:71",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, that it pleases those who see it ... If you look at the cow's skin, you will think that the sun's rays radiate through its skin ... A deep yellowish white ... The modern version of the Tawrah mentions that the cow in the Ayah was red, but this is an error"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا ادع لنا ربك يبين لنا ما لونها، قال: إنها بقرة صفراء فاقع لونها أي شديد الصفرة، تسر الناظرين من حسنها.",
+      "en": "They said: ask your Lord to tell us its color. He said: a yellow cow of intense color, delighting those who look at it with its beauty.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال السدي: تسر الناظرين أي تعجب من ينظر إليها؛ وقال وهب بن منبه: إذا نظرت إلى جلدها خُيّل إليك أن شعاع الشمس يخرج منه.",
+      "en": "Al-Suddi said: it pleases those who see it; Wahb ibn Munabbih said: if you looked at its hide you would think the sun's rays shone through it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: فاقع لونها أي صافٍ شديد الصفرة؛ وما في التوراة المتداولة من أنها حمراء فهو خطأ.",
+      "en": "Ibn Abbas said bright in color means a deep, pure yellow; the claim in the current Torah that it was red is an error.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

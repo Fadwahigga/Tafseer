@@ -1,0 +1,76 @@
+{
+  "id": 81,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:74",
+  "ayah_text_ar": "ثُمَّ قَسَتْ قُلُوبُكُم مِّنۢ بَعْدِ ذَٰلِكَ فَهِىَ كَٱلْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةً ۚ وَإِنَّ مِنَ ٱلْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ ٱلْأَنْهَـٰرُ ۚ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ ٱلْمَآءُ ۚ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ ٱللَّهِ ۗ وَمَا ٱللَّهُ بِغَـٰفِلٍ عَمَّا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:74, retrieved 2026-12-09.",
+  "translation_en": "Then your hearts became hardened after that, being like stones or even harder. For indeed, there are stones from which rivers burst forth, and there are some of them that split open and water comes out, and there are some of them that fall down for fear of Allāh. And Allāh is not unaware of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قلوب كالحجارة | تفسير البقرة (74)",
+  "title_en": "Hearts like stones | Tafsir of Al-Baqarah (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:74",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: اشتدت وغلظت, فلم تؤثر فيها الموعظة ... التي هي أشد قسوة من الحديد، لأن الحديد والرصاص إذا أذيب في النار, ذاب بخلاف الأحجار ... ثم ذكر فضيلة الأحجار على قلوبهم ... بل هو عالم بها حافظ لصغيرها وكبيرها, وسيجازيكم على ذلك أتم الجزاء وأوفاه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:74",
+      "retrieved": "2026-12-09",
+      "excerpt": "they witnessed the tremendous signs and the Ayat of Allah, including bringing the dead back to life, yet, ... Some stones are softer than your hearts, they acknowledge the truth that you are being called to, ... This is why Allah forbade the believers from imitating the Jews when He said,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم قست قلوبكم: اشتدت وغلظت فلم تؤثر فيها الموعظة، من بعد ما أنعم عليكم بالنعم العظيمة وأراكم الآيات، ومنها إحياء الميت.",
+      "en": "Then your hearts hardened, grew tough and unmoved by admonition, after He had granted you great favors and shown you signs, including reviving the dead.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهي كالحجارة التي هي أشد قسوة من الحديد، لأن الحديد والرصاص يذوبان في النار بخلاف الأحجار، أو أشد قسوة.",
+      "en": "They are like stones, which are harder than iron, since iron and lead melt in fire while stones do not, or even harder.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم ذكر فضيلة الأحجار على قلوبهم: فمن الحجارة ما تتفجر منه الأنهار، ومنها ما يتشقق فيخرج منه الماء، ومنها ما يهبط من خشية الله.",
+      "en": "Then He showed how stones surpass their hearts: some stones burst with rivers, some split and water flows out, and some fall down in fear of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونهى الله المؤمنين عن التشبه بهم: ألم يأن للذين آمنوا أن تخشع قلوبهم لذكر الله ولا يكونوا كالذين أوتوا الكتاب من قبل فطال عليهم الأمد فقست قلوبهم.",
+      "en": "Allah forbade the believers to imitate them: has the time not come for the believers' hearts to humble themselves to Allah's remembrance, and not to be like those given the Book before, for whom the term was prolonged so their hearts hardened.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما الله بغافل عما تعملون: بل هو عالم بها حافظ لصغيرها وكبيرها، وسيجازيكم على ذلك أتم الجزاء.",
+      "en": "Allah is not unaware of what you do: He knows it all and preserves the small and the great of it, and He will repay you for it in full.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

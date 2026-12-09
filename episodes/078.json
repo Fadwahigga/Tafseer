@@ -1,0 +1,69 @@
+{
+  "id": 78,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:71",
+  "ayah_text_ar": "قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌ لَّا ذَلُولٌ تُثِيرُ ٱلْأَرْضَ وَلَا تَسْقِى ٱلْحَرْثَ مُسَلَّمَةٌ لَّا شِيَةَ فِيهَا ۚ قَالُوا۟ ٱلْـَٔـٰنَ جِئْتَ بِٱلْحَقِّ ۚ فَذَبَحُوهَا وَمَا كَادُوا۟ يَفْعَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:71, retrieved 2026-12-09.",
+  "translation_en": "He said, \"He says, 'It is a cow neither trained to plow the earth nor to irrigate the field, one free from fault with no spot upon her.'\" They said, \"Now you have come with the truth.\" So they slaughtered her, but they could hardly do it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الآن جئت بالحق | تفسير البقرة (71)",
+  "title_en": "Now you have brought the truth | Tafsir of Al-Baqarah (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:71",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: مذللة بالعمل ... أي: لا لون فيها غير لونها الموصوف المتقدم ... أي: بالبيان الواضح، وهذا من جهلهم, وإلا فقد جاءهم بالحق أول مرة ... ولكنهم شددوا بكثرة الأسئلة فشدد الله عليهم ... بسبب التعنت الذي جرى منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:68, 2:69, 2:70, 2:71",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, it is not used in farming, or for watering purposes. Rather, it is honorable and fair looking ... They did not want to slaughter it ... The Jews bought the cow with a large amount of money"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال: إنها بقرة لا ذلول: غير مذللة بالعمل، لا تثير الأرض بالحراثة ولا تسقي الحرث، مسلّمة من العيوب، لا شية فيها: لا لون فيها غير لونها.",
+      "en": "He said: a cow not broken to labor, that neither plows the earth nor waters the field, free of defects, with no spot of another color on it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا: الآن جئت بالحق، أي بالبيان الواضح؛ وهذا من جهلهم، وإلا فقد جاءهم بالحق أول مرة.",
+      "en": "They said: now you have brought the truth, meaning the clear statement; that was their ignorance, for he had brought the truth the first time.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو أنهم ذبحوا أي بقرة لحصل المقصود، ولكنهم شددوا بكثرة الأسئلة فشدد الله عليهم.",
+      "en": "Had they slaughtered any cow the purpose would have been met, but they made it hard with many questions, so Allah made it hard for them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فذبحوها وما كادوا يفعلون بسبب تعنتهم؛ قال ابن عباس: ما كادوا يفعلون أي لم يريدوا ذبحها، وقيل: اشتروها بمال كثير.",
+      "en": "So they slaughtered it, though they nearly did not, because of their obstinacy; Ibn Abbas said they did not want to slaughter it, and it is said they bought it for a great price.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

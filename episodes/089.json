@@ -1,0 +1,68 @@
+{
+  "id": 89,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:82",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْجَنَّةِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:82, retrieved 2026-12-09.",
+  "translation_en": "But they who believe and do righteous deeds - those are the companions of Paradise; they will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أصحاب الجنة | تفسير البقرة (82)",
+  "title_en": "Companions of Paradise | Tafsir of Al-Baqarah (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:82",
+      "retrieved": "2026-12-09",
+      "excerpt": "بالله وملائكته, وكتبه, ورسله, واليوم الآخر ... ولا تكون الأعمال صالحة إلا بشرطين: أن تكون خالصة لوجه الله, متبعا بها سنة رسوله ... فحاصل هاتين الآيتين, أن أهل النجاة والفوز, هم أهل الإيمان والعمل الصالح، والهالكون أهل النار المشركون بالله, الكافرون به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:81, 2:82",
+      "retrieved": "2026-12-09",
+      "excerpt": "They believe in Allah and His Messenger and perform the good deeds that conform with the Islamic Law. They shall be among the people of Paradise ... Whoever believes in what you (Jews) did not believe in and implements what you refrained from implementing of Muhammad's ﷺ religion, shall acquire Paradise for eternity. Allah stated that the recompense for good or evil works shall remain with its people for eternity"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين آمنوا بالله وملائكته وكتبه ورسله واليوم الآخر، وعملوا الصالحات، أولئك أصحاب الجنة هم فيها خالدون.",
+      "en": "Those who believe in Allah, His angels, Books, messengers and the Last Day, and do righteous deeds, are the people of Paradise, abiding there forever.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تكون الأعمال صالحة إلا بشرطين: أن تكون خالصة لوجه الله، متبعاً بها سنة رسوله.",
+      "en": "Deeds are righteous only on two conditions: they are sincerely for Allah's sake, and they follow the Sunnah of His Messenger.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فحاصل هاتين الآيتين أن أهل النجاة والفوز هم أهل الإيمان والعمل الصالح، والهالكون أهل النار المشركون بالله الكافرون به.",
+      "en": "The sum of these two verses: the saved and successful are the people of faith and good deeds, and the ruined are the people of the Fire, those who associate partners with Allah and disbelieve in Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: من آمن بما كفرتم به وعمل بما تركتم من دين محمد ﷺ فله الجنة خالداً؛ فجزاء الخير والشر باقٍ لأهله أبداً.",
+      "en": "Ibn Abbas said: whoever believes in what you denied and practices what you abandoned of Muhammad's religion has Paradise forever; the recompense of good and evil stays with its people eternally.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

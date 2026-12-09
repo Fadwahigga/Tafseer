@@ -1,0 +1,60 @@
+{
+  "id": 77,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:70",
+  "ayah_text_ar": "قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِىَ إِنَّ ٱلْبَقَرَ تَشَـٰبَهَ عَلَيْنَا وَإِنَّآ إِن شَآءَ ٱللَّهُ لَمُهْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:70, retrieved 2026-12-09.",
+  "translation_en": "They said, \"Call upon your Lord to make clear to us what it is. Indeed, [all] cows look alike to us. And indeed we, if Allāh wills, will be guided.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن البقر تشابه علينا | تفسير البقرة (70)",
+  "title_en": "All cows look alike to us | Tafsir of Al-Baqarah (70)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:70/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:70",
+      "retrieved": "2026-12-09",
+      "excerpt": "فلم نهتد إلى ما تريد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:70/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:68, 2:69, 2:70, 2:71",
+      "retrieved": "2026-12-09",
+      "excerpt": "this means, that since cows are plentiful, then describe this cow for us further ... and if you further describe it to us, ... Allah mentioned the stubbornness of the Children of Israel and the many unnecessary questions they asked their Messengers. This is why when they were stubborn, Allah made the decisions difficult for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا ادع لنا ربك يبين لنا ما هي، إن البقر تشابه علينا فلم نهتد إلى ما تريد، وإنا إن شاء الله لمهتدون.",
+      "en": "They said: ask your Lord to make clear to us what it is, for cows look alike to us and we have not found the one you mean; and if Allah wills we will be guided.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي: لمّا كان البقر كثيراً، صفها لنا وصفاً زائداً، فإن وصفتها لنا فإن شاء الله اهتدينا إليها.",
+      "en": "Meaning: since cows are plentiful, describe this cow further; if you describe it more, then by Allah's will we will be guided to it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذكر الله تعنّت بني إسرائيل وكثرة أسئلتهم التي لا حاجة إليها؛ فلما تعنتوا شدد الله عليهم.",
+      "en": "Allah mentions the obstinacy of the Children of Israel and their many needless questions; when they were obstinate, Allah made the ruling hard for them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

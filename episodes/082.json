@@ -1,0 +1,68 @@
+{
+  "id": 82,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:75",
+  "ayah_text_ar": "۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌ مِّنْهُمْ يَسْمَعُونَ كَلَـٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:75, retrieved 2026-12-09.",
+  "translation_en": "Do you covet [the hope, O believers], that they would believe for you while a party of them used to hear the words of Allāh and then distort it [i.e., the Torah] after they had understood it while they were knowing?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يحرفونه من بعد ما عقلوه | تفسير البقرة (75)",
+  "title_en": "Distorting after understanding | Tafsir of Al-Baqarah (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:75",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا قطع لأطماع المؤمنين من إيمان أهل الكتاب, أي: فلا تطمعوا في إيمانهم وحالتهم لا تقتضي الطمع فيهم ... فإنهم كانوا يحرفون كلام الله من بعد ما عقلوه وعلموه, فيضعون له معاني ما أرادها الله, ليوهموا الناس أنها من عند الله ... فإذا كانت هذه حالهم في كتابهم الذي يرونه شرفهم ودينهم يصدون به الناس عن سبيل الله, فكيف يرجى منهم إيمان لكم؟! فهذا من أبعد الأشياء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:75, 2:76, 2:77",
+      "retrieved": "2026-12-09",
+      "excerpt": "They understood well, yet they used to defy the truth, ... Those who used to alter it and conceal its truths; they were their scholars ... making it say that the lawful is unlawful and the prohibited is allowed, and that what is right is false and that what is false is right"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا قطع لأطماع المؤمنين في إيمان أهل الكتاب: فلا تطمعوا في إيمانهم، فحالتهم لا تقتضي الطمع فيهم.",
+      "en": "This cuts off the believers' hopes that the People of the Book would believe: do not hope for their faith, for their condition gives no ground for hope.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإنهم كانوا يحرفون كلام الله من بعد ما عقلوه وعلموه، فيضعون له معاني ما أرادها الله، ليوهموا الناس أنها من عند الله.",
+      "en": "For they used to distort the word of Allah after they had understood and known it, giving it meanings Allah never intended, to make people think those came from Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: الذين كانوا يحرفونه ويكتمونه هم علماؤهم؛ وقال ابن زيد: بدّلوا التوراة فجعلوا الحلال حراماً والحرام حلالاً، والحق باطلاً والباطل حقاً.",
+      "en": "Mujahid said those who altered and concealed it were their scholars; Ibn Zayd said they changed the Torah, making the lawful unlawful and the unlawful lawful, the right false and the false right.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا كانت هذه حالهم في كتابهم الذي يرونه شرفهم ودينهم، فكيف يُرجى منهم إيمان لكم؟ فهذا من أبعد الأشياء.",
+      "en": "If this is how they treat their own Book, which they regard as their honor and religion, how can their belief in you be hoped for? It is among the most remote of things.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

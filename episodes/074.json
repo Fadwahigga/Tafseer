@@ -1,0 +1,67 @@
+{
+  "id": 74,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:67",
+  "ayah_text_ar": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةً ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَـٰهِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:67, retrieved 2026-12-09.",
+  "translation_en": "And [recall] when Moses said to his people, \"Indeed, Allāh commands you to slaughter a cow.\" They said, \"Do you take us in ridicule?\" He said, \"I seek refuge in Allāh from being among the ignorant.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اذبحوا بقرة | تفسير البقرة (67)",
+  "title_en": "Slaughter a cow | Tafsir of Al-Baqarah (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:67",
+      "retrieved": "2026-12-09",
+      "excerpt": "حين قتلتم قتيلا, وادارأتم فيه, أي: تدافعتم واختلفتم في قاتله ... فقال لكم موسى في تبيين القاتل: اذبحوا بقرة ... وكان من الواجب المبادرة إلى امتثال أمره, وعدم الاعتراض عليه، ولكنهم أبوا إلا الاعتراض ... فإن الجاهل هو الذي يتكلم بالكلام الذي لا فائدة فيه, وهو الذي يستهزئ بالناس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:67",
+      "retrieved": "2026-12-09",
+      "excerpt": "So his nephew killed him and moved his body at night, placing it at the doorstep of a certain man. The next morning, the nephew cried out for revenge, and the people took up their weapons and almost fought each other"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اذكروا ما جرى لكم مع موسى حين قتلتم قتيلاً واختلفتم في قاتله، حتى كاد يحدث بينكم شر كبير، فقال لكم موسى: اذبحوا بقرة.",
+      "en": "Remember what happened with Moses when you killed a man and disputed over who killed him, until great harm nearly broke out, and Moses told you: slaughter a cow.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "روى عبيدة السلماني أن رجلاً من بني إسرائيل قتله ابن أخيه ليرثه، وألقاه بباب قوم، ثم طالب بدمه، فكادوا يقتتلون حتى رفعوا الأمر إلى موسى.",
+      "en": "Ubaydah al-Salmani related that a man among the Children of Israel was killed by his nephew for his inheritance, left at another's door, and the nephew then demanded blood, until they nearly fought and took the matter to Moses.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كان الواجب المبادرة إلى امتثال أمره وعدم الاعتراض، ولكنهم أبوا إلا الاعتراض فقالوا: أتتخذنا هزواً؟",
+      "en": "They should have hastened to obey the command without objection, but they insisted on objecting and said: are you mocking us?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال: أعوذ بالله أن أكون من الجاهلين؛ فالجاهل هو الذي يتكلم بما لا فائدة فيه ويستهزئ بالناس، والعاقل يرى الاستهزاء بآدمي مثله من أكبر العيوب.",
+      "en": "He said: I seek refuge in Allah from being among the ignorant; the ignorant one speaks uselessly and mocks people, while the wise see mocking a fellow human as one of the worst flaws.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

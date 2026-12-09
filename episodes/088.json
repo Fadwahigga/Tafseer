@@ -1,0 +1,76 @@
+{
+  "id": 88,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:81",
+  "ayah_text_ar": "بَلَىٰ مَن كَسَبَ سَيِّئَةً وَأَحَـٰطَتْ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:81, retrieved 2026-12-09.",
+  "translation_en": "Yes, [on the contrary], whoever earns evil and his sin has encompassed him - those are the companions of the Fire; they will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من كسب سيئة وأحاطت به خطيئته | تفسير البقرة (81)",
+  "title_en": "Whose sin encompassed him | Tafsir of Al-Baqarah (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:81",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم ذكر تعالى حكما عاما لكل أحد, يدخل به بنو إسرائيل وغيرهم ... فإن من معه الإيمان لا تحيط به خطيئته ... وقد احتج بها الخوارج على كفر صاحب المعصية, وهي حجة عليهم كما ترى, فإنها ظاهرة في الشرك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:81, 2:82",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah says, the matter is not as you have wished and hoped it to be ... His Shirk (polytheism) has surrounded him ... Whoever dies before repenting from his wrongs ... refers to major sins. All of these statements carry similar meanings ... (Beware of the belittled sins, because they gather on a person until they destroy him.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ذكر حكماً عاماً لكل أحد، لا أمانيهم ودعاويهم: بلى، ليس الأمر كما ذكرتم، ولكن من كسب سيئة وأحاطت به خطيئته فأولئك أصحاب النار.",
+      "en": "Then He states a universal rule, not their wishes and claims: no, it is not as you said; rather whoever earns evil and is encompassed by his sin, those are the people of the Fire.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمراد بالسيئة هنا الشرك، بدليل قوله: وأحاطت به خطيئته، فإن من معه الإيمان لا تحيط به خطيئته.",
+      "en": "The evil meant here is shirk, as shown by his sin encompassing him, for one who has faith is not fully encompassed by his sin.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الربيع بن خثيم: هو من مات على ذنوبه قبل أن يتوب؛ وقال آخرون: الكبائر؛ وكلها متقاربة المعنى.",
+      "en": "Al-Rabi ibn Khuthaym said it is one who dies in his sins before repenting; others said major sins; the meanings are close.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد احتج بها الخوارج على كفر صاحب المعصية، وهي حجة عليهم لأنها ظاهرة في الشرك؛ وهكذا كل مبطل يحتج بآية فلا بد أن تكون حجة عليه.",
+      "en": "The Kharijites used it to argue that a sinner is a disbeliever, but it argues against them since it plainly concerns shirk; so it is with every one in error who cites a verse, it turns out to be a proof against him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ﷺ: إياكم ومحقرات الذنوب، فإنهن يجتمعن على الرجل حتى يهلكنه.",
+      "en": "The Prophet said: beware of belittled sins, for they gather on a person until they destroy him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
