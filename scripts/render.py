@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Render one episode to a silent vertical MP4 (1080x1920) and a metadata text file.
+"""Render one episode to a vertical MP4 (1080x1920) and a metadata text file.
 
-Needs: Pillow with libraqm (for Arabic shaping), ffmpeg, and a Noto Naskh Arabic font.
-No audio, no recitation. Text only.
+Needs: Pillow with libraqm (for Arabic shaping), ffmpeg with ffprobe, a Noto Naskh Arabic
+font, and network access to download the ayah recitation from EveryAyah.com.
+The recitation (Mishary Rashid Alafasy) plays on the ayah slide only; the other slides are silent.
 
 Usage: python scripts/render.py episodes/001.json out/
 """
@@ -11,6 +12,8 @@ import os
 import subprocess
 import sys
 import textwrap
+import urllib.error
+import urllib.request
 
 from PIL import Image, ImageDraw, ImageFont, features
 
@@ -22,6 +25,9 @@ MUTED = (170, 190, 182)
 
 CREDIT_EN = "Quran data provided by Quran Foundation."
 CREDIT_AR = "بيانات القرآن مقدمة من مؤسسة القرآن."
+RECITER_ID = "Alafasy_128kbps"  # folder name on EveryAyah.com
+RECITATION_CREDIT_EN = "Recitation: Mishary Rashid Alafasy (EveryAyah.com)"
+TITLE_SEC = 3.0
 
 ARABIC_FONTS = [
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf",
@@ -131,6 +137,7 @@ def slide_sources(ep):
     y += 60
     y = draw_en(d, CREDIT_EN, y, 38, GOLD, chars=40)
     y = draw_ar(d, CREDIT_AR, y + 10, 44, GOLD)
+    draw_en(d, RECITATION_CREDIT_EN, y + 20, 34, MUTED, chars=44)
     draw_en(d, "Condensed summary. Read the full tafsir at the links in the description.",
             H - 330, 32, MUTED, chars=44)
     return img
@@ -139,6 +146,37 @@ def slide_sources(ep):
 def duration_for(*texts):
     chars = sum(len(t) for t in texts)
     return max(4.0, min(14.0, chars / 14.0))
+
+
+def ayah_keys(ayahs):
+    """'1:1' -> [(1, 1)]; '2:255-257' -> [(2, 255), (2, 256), (2, 257)]."""
+    surah, rng = ayahs.split(":")
+    first, _, last = rng.partition("-")
+    return [(int(surah), a) for a in range(int(first), int(last or first) + 1)]
+
+
+def fetch_recitation(ayahs, dest_dir):
+    """Download the per-ayah MP3s from EveryAyah.com, join them, return (path, seconds)."""
+    parts = []
+    for surah, ayah in ayah_keys(ayahs):
+        url = f"https://everyayah.com/data/{RECITER_ID}/{surah:03d}{ayah:03d}.mp3"
+        path = os.path.join(dest_dir, f"{surah:03d}{ayah:03d}.mp3")
+        try:
+            urllib.request.urlretrieve(url, path)
+        except (urllib.error.URLError, OSError) as e:
+            raise SystemExit(f"Could not download recitation {url}: {e}")
+        parts.append(path)
+    audio = parts[0]
+    if len(parts) > 1:
+        list_path = os.path.join(dest_dir, "audio_list.txt")
+        with open(list_path, "w") as f:
+            f.write("\n".join(f"file '{os.path.abspath(p)}'" for p in parts))
+        audio = os.path.join(dest_dir, "recitation.mp3")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+                        "-i", list_path, "-c", "copy", audio], check=True)
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                            "-of", "csv=p=0", audio], check=True, capture_output=True, text=True)
+    return audio, float(probe.stdout.strip())
 
 
 def build_metadata(ep):
@@ -158,6 +196,7 @@ def build_metadata(ep):
     body.extend(src_lines)
     body.append("")
     body.append(CREDIT_EN)
+    body.append(RECITATION_CREDIT_EN)
     body.append(ep.get("translation_note", ""))
     body.append("This is a condensed summary of the cited tafsirs, not a fatwa. Please read the full sources.")
     body.append("")
@@ -180,7 +219,8 @@ def main():
     os.makedirs(frames_dir, exist_ok=True)
 
     src_names = {s["id"]: s["name_en"] for s in ep["sources"]}
-    slides = [(slide_title(ep), 3.0), (slide_ayah(ep), duration_for(ep["ayah_text_ar"]) + 2)]
+    audio, audio_sec = fetch_recitation(ep["ayahs"], frames_dir)
+    slides = [(slide_title(ep), TITLE_SEC), (slide_ayah(ep), round(audio_sec + 1.5, 2))]
     total = len(ep["summary"])
     for i, line in enumerate(ep["summary"], start=1):
         slides.append((slide_line(ep, line, i, total, src_names), duration_for(line["ar"], line["en"])))
@@ -197,15 +237,19 @@ def main():
         f.write("\n".join(concat))
 
     mp4 = os.path.join(out_dir, f"episode_{name}.mp4")
+    total_sec = sum(d for _, d in slides)
+    # Recitation starts when the ayah slide appears; silence is padded before and after it.
+    audio_filter = f"[1:a]adelay=delays={int(TITLE_SEC * 1000)}:all=1,apad=whole_dur={total_sec}[a]"
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list_path,
-        "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-movflags", "+faststart", mp4,
+        "-i", audio, "-filter_complex", audio_filter, "-map", "0:v", "-map", "[a]",
+        "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-c:a", "aac", "-b:a", "128k",
+        "-movflags", "+faststart", mp4,
     ], check=True)
 
     meta = os.path.join(out_dir, f"episode_{name}_metadata.txt")
     with open(meta, "w", encoding="utf-8") as f:
         f.write(build_metadata(ep))
-    total_sec = sum(d for _, d in slides)
     print(f"Wrote {mp4} ({total_sec:.0f}s) and {meta}")
     if total_sec > 180:
         print("WARNING: longer than 3 minutes, YouTube Shorts limit")

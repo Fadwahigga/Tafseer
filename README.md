@@ -1,6 +1,6 @@
 # Tafseer: daily Quran verses with sourced tafsir
 
-A daily short vertical video (text only, no recitation): the ayah text, a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
+A daily short vertical video: the ayah text with its recitation (Mishary Rashid Alafasy, downloaded per ayah from EveryAyah.com, played on the ayah slide only), a short Arabic and English summary of tafsir, the named sources, and the Quran Foundation credit.
 
 ## Rules for every episode
 1. Explanations come only from named tafsir. Nothing in a summary line is the channel's own opinion.
@@ -56,4 +56,4 @@ If `translation_en` is used, also add `translation_edition` and `translation_tra
 - Open items before going public: compare each `ayah_text_ar` to the official text, confirm Quran Foundation permits monetized YouTube use in writing, and decide on a translation edition if you want one.
 
 ## Not included
-No recitation audio. No automatic fetching of tafsir text: the episode files were written by hand from the pages cited in each source URL. If you later add the Quran Foundation API (needs credentials), fetch and compare text in a new script rather than copying from web pages. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
+Recitation audio comes from EveryAyah.com at render time; if that site is unreachable the render fails rather than producing a silent video. No automatic fetching of tafsir text: the episode files were written by hand from the pages cited in each source URL. If you later add the Quran Foundation API (needs credentials), fetch and compare text in a new script rather than copying from web pages. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
