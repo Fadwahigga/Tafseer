@@ -1,0 +1,68 @@
+{
+  "id": 153,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:146",
+  "ayah_text_ar": "ٱلَّذِينَ ءَاتَيْنَـٰهُمُ ٱلْكِتَـٰبَ يَعْرِفُونَهُۥ كَمَا يَعْرِفُونَ أَبْنَآءَهُمْ ۖ وَإِنَّ فَرِيقًا مِّنْهُمْ لَيَكْتُمُونَ ٱلْحَقَّ وَهُمْ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:146, retrieved 2026-12-09.",
+  "translation_en": "Those to whom We gave the Scripture know him [i.e., Prophet Muḥammad (ﷺ)] as they know their own sons. But indeed, a party of them conceal the truth while they know [it].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يعرفونه كما يعرفون أبناءهم | تفسير البقرة (146)",
+  "title_en": "They know him as they know their sons | Tafsir of Al-Baqarah (146)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:146/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:146",
+      "retrieved": "2026-12-09",
+      "excerpt": "أن أهل الكتاب قد تقرر عندهم, وعرفوا أن محمدا رسول الله, وأن ما جاء به, حق وصدق, وتقينوا ذلك, كما تيقنوا أبناءهم بحيث لا يشتبهون عليهم بغيرهم ... كتموا هذه الشهادة مع تيقنها, وهم يعلمون ... وفريق منهم لم يكتموا الحق وهم يعلمون، فمنهم من آمن به ومنهم من كفر به جهلا ... فالعالم عليه إظهار الحق, وتبيينه وتزيينه, بكل ما يقدر عليه من عبارة وبرهان ومثال ... فهولاء الكاتمون, عكسوا الأمر, فانعكست أحوالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:146/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:146, 2:147",
+      "retrieved": "2026-12-09",
+      "excerpt": "which is a parable that the Arabs use to describe what is very apparent ... Do you recognize Muhammad ﷺ as you recognize your own son ... Yes, and even more. The Honest One descended from heaven on the Honest One on the earth with his (i.e., Muhammad's) description and I recognized him, although I do not know anything about his mother's story"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أهل الكتاب قد تقرر عندهم وعرفوا أن محمداً رسول الله وأن ما جاء به حق، وتيقنوا ذلك كما تيقنوا أبناءهم بحيث لا يشتبهون عليهم بغيرهم؛ وهذا مثل تضربه العرب لما هو بيّن جداً.",
+      "en": "The People of the Book knew with certainty that Muhammad is Allah's Messenger and that what he brought is true, as surely as they know their own sons and cannot mistake them for others; a parable the Arabs use for what is utterly plain.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال عمر لعبد الله بن سلام: أتعرف محمداً كما تعرف ابنك؟ قال: نعم وأكثر؛ نزل الأمين من السماء على الأمين في الأرض بصفته فعرفته، وأما ابني فلا أدري ما كان من أمه.",
+      "en": "Umar asked Abdullah ibn Salam: do you know Muhammad as you know your son? He said: yes, and more; the Trustworthy One came down from heaven to the Trustworthy One on earth with his description and I recognized him, whereas of my son I do not know his mother's story.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن فريقاً منهم كتموا هذه الشهادة مع تيقنها وهم يعلمون، وفريق لم يكتموا الحق فمنهم من آمن به ومنهم من كفر به جهلاً.",
+      "en": "But a party of them hid this testimony despite their certainty, knowingly; another party did not hide the truth, and of these some believed in him and some rejected him out of ignorance.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالعالم عليه إظهار الحق وتبيينه وتزيينه بكل ما يقدر عليه من عبارة وبرهان ومثال؛ فهؤلاء الكاتمون عكسوا الأمر فانعكست أحوالهم.",
+      "en": "The scholar's duty is to show the truth, explain it and make it attractive by every means he can, by word, proof and example; these concealers reversed the matter, and their condition was reversed.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

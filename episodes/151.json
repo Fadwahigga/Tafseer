@@ -1,0 +1,71 @@
+{
+  "id": 151,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:144",
+  "ayah_text_ar": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَـٰفِلٍ عَمَّا يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:144, retrieved 2026-12-09.",
+  "translation_en": "We have certainly seen the turning of your face, [O Muḥammad], toward the heaven, and We will surely turn you to a qiblah with which you will be pleased. So turn your face [i.e., yourself] toward al-Masjid al-Ḥarām. And wherever you [believers] are, turn your faces [i.e., yourselves] toward it [in prayer]. Indeed, those who have been given the Scripture [i.e., the Jews and the Christians] well know that it is the truth from their Lord. And Allāh is not unaware of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قبلة ترضاها | تفسير البقرة (144)",
+  "title_en": "A qiblah that pleases you | Tafsir of Al-Baqarah (144)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:144/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:144",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: كثرة تردده في جميع جهاته, شوقا وانتظارا لنزول الوحي باستقبال الكعبة ... أي: تحبها, وهي الكعبة، وفي هذا بيان لفضله وشرفه صلى الله عليه وسلم, حيث إن الله تعالى يسارع في رضاه ... أي: من بر وبحر, وشرق وغرب, جنوب وشمال ... ففيها اشتراط استقبال الكعبة, للصلوات كلها, فرضها, ونفلها, وأنه إن أمكن استقبال عينها, وإلا فيكفي شطرها وجهتها ... يعلمون أنك في ذلك على حق وأمر، لما يجدونه في كتبهم, فيعترضون عنادا وبغيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:144/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:144",
+      "retrieved": "2026-12-09",
+      "excerpt": "He used to supplicate to Allah and look up to the sky (awaiting Allah's command) ... The first abrogated part in the Qur'an was about the Qiblah ... means its direction ... The exception is of the voluntary prayer (Nafl) while one is traveling, for one is allowed to offer it in any direction his body is facing, while his heart is intending the Ka`bah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قد نرى تقلب وجهك في السماء: كثرة تردده في جميع جهاته شوقاً وانتظاراً لنزول الوحي باستقبال الكعبة؛ وكان يدعو الله ويرفع بصره إلى السماء.",
+      "en": "We see the turning of your face toward the heaven: his repeatedly looking in every direction, longing and waiting for revelation to face the Kaaba; he would pray to Allah and raise his eyes to the sky.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلنولينك قبلة ترضاها: تحبها وهي الكعبة؛ وفي هذا بيان لفضله وشرفه ﷺ حيث إن الله يسارع في رضاه؛ قال ابن عباس: أول ما نُسخ من القرآن شأن القبلة.",
+      "en": "We will turn you to a qiblah that pleases you: one you love, the Kaaba; this shows the Prophet's excellence and honor, in that Allah hastens to please him; Ibn Abbas said the first abrogation in the Quran concerned the qiblah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحيثما كنتم من بر وبحر وشرق وغرب فولوا وجوهكم شطره: جهته؛ ففيها اشتراط استقبال الكعبة للصلوات كلها فرضها ونفلها، وإن أمكن استقبال عينها وإلا فتكفي جهتها.",
+      "en": "Wherever you are, on land or sea, east or west, turn your faces toward it, meaning its direction; so facing the Kaaba is a condition of every prayer, obligatory and voluntary; face it exactly if possible, otherwise its direction suffices.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويُستثنى النافلة في السفر فتُصلى حيث توجه البدن والقلب يقصد الكعبة، ومن اشتبهت عليه القبلة فاجتهد؛ وإن أهل الكتاب ليعلمون أنه الحق لما يجدونه في كتبهم، فيعترضون عناداً.",
+      "en": "Voluntary prayer while travelling is excepted, prayed wherever the body faces with the heart intent on the Kaaba, as is one unsure of the direction who does his best; the People of the Book know it is the truth from what they find in their Books, yet object out of obstinacy.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

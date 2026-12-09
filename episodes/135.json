@@ -1,0 +1,69 @@
+{
+  "id": 135,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:128",
+  "ayah_text_ar": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:128, retrieved 2026-12-09.",
+  "translation_en": "Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites [of worship] and accept our repentance. Indeed, You are the Accepting of Repentance, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واجعلنا مسلمين لك | تفسير البقرة (128)",
+  "title_en": "Make us submissive to You | Tafsir of Al-Baqarah (128)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:128/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:128",
+      "retrieved": "2026-12-09",
+      "excerpt": "ودعوا لأنفسهما, وذريتهما بالإسلام, الذي حقيقته, خضوع القلب, وانقياده لربه المتضمن لانقياد الجوارح ... أي: عَلِّمْنَاهَا على وجه الإراءة والمشاهدة, ليكون أبلغ ... فيكون حاصل دعائهما, يرجع إلى التوفيق للعلم النافع, والعمل الصالح ... لا بد أن يعتريه التقصير, ويحتاج إلى التوبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:128/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:126, 2:127, 2:128",
+      "retrieved": "2026-12-09",
+      "excerpt": "Make us submit to Your command and obedience and not associate anyone with You in obedience or worship ... loving to have offspring who worship Allah alone without partners is a sign of complete love of Allah ... (When the son of Adam dies, his deeds end except for three deeds: an ongoing charity, a knowledge that is being benefited from and a righteous son who supplicates (to Allah) for him.) ... Jibril held Ibrahim's hand, led him to As-Safa and said, `This is among the rituals of Allah.'"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ودعوا لأنفسهما وذريتهما بالإسلام، الذي حقيقته خضوع القلب وانقياده لربه المتضمن لانقياد الجوارح؛ قال ابن جرير: اجعلنا منقادين لأمرك لا نشرك بك أحداً.",
+      "en": "They prayed for themselves and their offspring to have Islam, whose essence is the heart's submission and obedience to its Lord, which brings the obedience of the limbs; Ibn Jarir said: make us submit to Your command and associate none with You.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وطلب الذرية الصالحة دليل كمال محبة الله؛ قال ﷺ: إذا مات ابن آدم انقطع عمله إلا من ثلاث: صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له.",
+      "en": "Asking for righteous offspring is a sign of complete love of Allah; the Prophet said: when a person dies his deeds end except three, an ongoing charity, knowledge that benefits, or a righteous child who prays for him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأرنا مناسكنا: علّمناها على وجه الإراءة والمشاهدة ليكون أبلغ؛ قال مجاهد: أخذ جبريل بيد إبراهيم فأراه الصفا والمروة ومنى والجمار وعرفات وقال: هذه من شعائر الله.",
+      "en": "Show us our rites: teach them to us by showing and witnessing, which is more effective; Mujahid said Gabriel took Abraham by the hand and showed him Safa, Marwah, Mina, the stoning places and Arafat, saying: these are among Allah's rites.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فحاصل دعائهما يرجع إلى التوفيق للعلم النافع والعمل الصالح؛ ولما كان العبد لا بد أن يعتريه التقصير ويحتاج إلى التوبة قالا: وتب علينا إنك أنت التواب الرحيم.",
+      "en": "The sum of their prayer is to be granted beneficial knowledge and righteous deeds; and since a servant will always fall short and need repentance, they said: accept our repentance, You are the Accepting of repentance, the Merciful.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

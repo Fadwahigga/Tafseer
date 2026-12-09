@@ -1,0 +1,70 @@
+{
+  "id": 144,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:137",
+  "ayah_text_ar": "فَإِنْ ءَامَنُوا۟ بِمِثْلِ مَآ ءَامَنتُم بِهِۦ فَقَدِ ٱهْتَدَوا۟ ۖ وَّإِن تَوَلَّوْا۟ فَإِنَّمَا هُمْ فِى شِقَاقٍ ۖ فَسَيَكْفِيكَهُمُ ٱللَّهُ ۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:137, retrieved 2026-12-09.",
+  "translation_en": "So if they believe in the same as you believe in, then they have been [rightly] guided; but if they turn away, they are only in dissension, and Allāh will be sufficient for you against them. And He is the Hearing, the Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسيكفيكهم الله | تفسير البقرة (137)",
+  "title_en": "Allah will suffice you against them | Tafsir of Al-Baqarah (137)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:137/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:137",
+      "retrieved": "2026-12-09",
+      "excerpt": "للصراط المستقيم, الموصل لجنات النعيم، أي: فلا سبيل لهم إلى الهداية, إلا بهذا الإيمان ... هو العلم بالحق, والعمل به, وضده الضلال عن العلم والضلال عن العمل بعد العلم ... فالمشاق: هو الذي يكون في شق والله ورسوله في شق ... فلهذا وعد الله رسوله, أن يكفيه إياهم ... ففيه معجزة من معجزات القرآن, وهو الإخبار بالشيء قبل وقوعه, فوقع طبق ما أخبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:137/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:137, 2:138",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, they would acquire the truth and be directed to it ... from truth to falsehood after proof had been presented to them ... meaning, Allah will aid the believers against them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن آمن أهل الكتاب بمثل ما آمنتم به من جميع الرسل وجميع الكتب فقد اهتدوا للصراط المستقيم الموصل لجنات النعيم؛ فلا سبيل لهم إلى الهداية إلا بهذا الإيمان.",
+      "en": "If the People of the Book believe as you believe, in all the messengers and all the Books, they are guided to the straight path that leads to the gardens of bliss; there is no road to guidance for them but this faith.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والهدى هو العلم بالحق والعمل به، وضده الضلال؛ وإن تولوا فإنما هم في شقاق: والمشاق هو الذي يكون في شق والله ورسوله في شق.",
+      "en": "Guidance is knowing the truth and acting on it, and its opposite is error; if they turn away they are only in dissension: the dissenter stands on one side while Allah and His Messenger stand on the other.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويلزم من المشاقة العداوة البليغة وبذل ما يقدرون عليه من أذية الرسول، فلهذا وعد الله رسوله أن يكفيه إياهم وينصر المؤمنين عليهم.",
+      "en": "Dissension brings bitter enmity and every effort they can make to harm the Messenger, so Allah promised His Messenger to suffice him against them and to aid the believers over them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد أنجز الله لرسوله وعده وسلّطه عليهم؛ ففيه معجزة من معجزات القرآن، وهو الإخبار بالشيء قبل وقوعه فوقع طبق ما أخبر.",
+      "en": "Allah fulfilled His promise to His Messenger and gave him power over them; this is one of the miracles of the Quran, telling of a thing before it happens, and it happened exactly as told.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

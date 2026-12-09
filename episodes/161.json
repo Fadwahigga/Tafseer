@@ -1,0 +1,70 @@
+{
+  "id": 161,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:154",
+  "ayah_text_ar": "وَلَا تَقُولُوا۟ لِمَن يُقْتَلُ فِى سَبِيلِ ٱللَّهِ أَمْوَٰتٌۢ ۚ بَلْ أَحْيَآءٌ وَلَـٰكِن لَّا تَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:154, retrieved 2026-12-09.",
+  "translation_en": "And do not say about those who are killed in the way of Allāh, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل أحياء ولكن لا تشعرون | تفسير البقرة (154)",
+  "title_en": "Alive, though you perceive not | Tafsir of Al-Baqarah (154)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:154/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:154",
+      "retrieved": "2026-12-09",
+      "excerpt": "ذكر نموذجا مما يُستعان بالصبر عليه, وهو الجهاد في سبيله, وهو أفضل الطاعات البدنية, وأشقها على النفوس ... ومن المعلوم أن المحبوب لا يتركه العاقل إلا لمحبوب أعلى منه وأعظم ... فإنه لم تفته الحياة المحبوبة, بل حصل له حياة أعظم وأكمل, مما تظنون وتحسبون ... أن أرواح الشهداء في أجواف طيور خضر ترد أنهار الجنة, وتأكل من ثمارها, وتأوي إلى قناديل معلقة بالعرش ... وهذه حياة برزخية أكمل من الحياة الدنيا ... وفي الآية, دليل على نعيم البرزخ وعذابه, كما تكاثرت بذلك النصوص"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:154/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:153, 2:154",
+      "retrieved": "2026-12-09",
+      "excerpt": "indicates that the martyrs are alive and receiving their sustenance ... (The souls of the martyrs are inside green birds and move about in Paradise wherever they wish. Then, they take refuge in lamps that are hanging under the Throne (of Allah) ... `We wish that You send us back to the earthly life, so that we fight in Your cause until we are killed in Your cause again,' ... (The believer's soul is a bird that feeds on the trees of Paradise until Allah sends it back to its body when the person is resurrected.) ... the fact that the Qur'an mentions the martyrs in particular in the above Ayah serves to honor, glorify and favor them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أمر بالاستعانة بالصبر ذكر نموذجاً مما يُستعان بالصبر عليه، وهو الجهاد في سبيله، أفضل الطاعات البدنية وأشقها على النفوس لأنه قد يؤدي إلى القتل.",
+      "en": "After commanding help through patience, He gives an example of what patience is needed for: striving in His cause, the best bodily act of worship and the hardest on souls, since it may lead to being killed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والمحبوب لا يتركه العاقل إلا لمحبوب أعلى منه؛ فأخبر الله أن من قُتل في سبيله لم تفته الحياة المحبوبة، بل حصل له حياة أعظم وأكمل مما تظنون.",
+      "en": "A wise person gives up something beloved only for something more beloved; so Allah tells us that whoever is killed in His cause has not lost the life he loved, but gained a greater and fuller life than you imagine.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "روى مسلم: أرواح الشهداء في أجواف طير خضر تسرح في الجنة حيث شاءت ثم تأوي إلى قناديل معلقة تحت العرش؛ فلما رأوا ثواب الشهادة تمنوا أن يُردوا إلى الدنيا فيُقتلوا مرة أخرى.",
+      "en": "Muslim relates: the souls of the martyrs are in green birds that roam Paradise as they wish and then rest in lamps hanging beneath the Throne; having seen the reward of martyrdom they wished to be returned to the world and killed in His cause again.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذه حياة برزخية أكمل من الحياة الدنيا؛ وفي الآية دليل على نعيم البرزخ وعذابه كما تكاثرت به النصوص، وتخصيص الشهداء بالذكر تشريف لهم مع أن نسمة كل مؤمن طائر يعلق في شجر الجنة.",
+      "en": "This is a life in the intermediate realm, fuller than earthly life; the verse proves the bliss and punishment of that realm, as many texts affirm, and naming the martyrs is an honor for them, though every believer's soul is a bird feeding in the trees of Paradise.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

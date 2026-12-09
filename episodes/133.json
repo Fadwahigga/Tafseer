@@ -1,0 +1,70 @@
+{
+  "id": 133,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:126",
+  "ayah_text_ar": "وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ ٱجْعَلْ هَـٰذَا بَلَدًا ءَامِنًا وَٱرْزُقْ أَهْلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنْ ءَامَنَ مِنْهُم بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلًا ثُمَّ أَضْطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِ ۖ وَبِئْسَ ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:126, retrieved 2026-12-09.",
+  "translation_en": "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits - whoever of them believes in Allāh and the Last Day.\" [Allāh] said, \"And whoever disbelieves - I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب اجعل هذا بلداً آمناً | تفسير البقرة (126)",
+  "title_en": "Make this a secure city | Tafsir of Al-Baqarah (126)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:126/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:126",
+      "retrieved": "2026-12-09",
+      "excerpt": "وإذ دعا إبراهيم لهذا البيت, أن يجعله الله بلدا آمنا, ويرزق أهله من أنواع الثمرات ... ثم قيد عليه السلام هذا الدعاء للمؤمنين, تأدبا مع الله, إذ كان دعاؤه الأول, فيه الإطلاق, فجاء الجواب فيه مقيدا بغير الظالم ... أي: أرزقهم كلهم, مسلمهم وكافرهم، أما المسلم فيستعين بالرزق على عبادة الله, ثم ينتقل منه إلى نعيم الجنة، وأما الكافر, فيتمتع فيها قليلا ... أي: ألجئه وأخرجه مكرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:126/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:126, 2:127, 2:128",
+      "retrieved": "2026-12-09",
+      "excerpt": "since Ibrahim conveyed Allah's decree that Makkah is a sanctuary, before he built the House ... I will also provide for the disbelievers, just as I shall provide for the believers. Would I create something and not sustain and provide for ... This Ayah indicates that Allah gives the disbelievers respite and then seizes them in a manner compatible to His greatness and ability"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دعا إبراهيم لهذا البيت أن يجعله الله بلداً آمناً ويرزق أهله من أنواع الثمرات؛ وقد حرم الله مكة يوم خلق السماوات والأرض، وبلّغ إبراهيم حرمتها قبل أن يبني البيت.",
+      "en": "Abraham prayed that Allah make this a secure city and provide its people with fruits; Allah made Makkah sacred the day He created the heavens and the earth, and Abraham proclaimed its sanctity before he built the House.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قيّد دعاءه للمؤمنين تأدباً مع الله، إذ كان دعاؤه الأول بالإمامة مطلقاً فجاء الجواب مقيداً بغير الظالم.",
+      "en": "Then he limited his prayer to the believers, out of courtesy with Allah, since his first prayer for leadership had been unrestricted and the answer came restricted to exclude the wrongdoers.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الله: ومن كفر، أي أرزقهم كلهم مسلمهم وكافرهم؛ فالمسلم يستعين بالرزق على عبادة الله ثم ينتقل إلى نعيم الجنة، والكافر يتمتع قليلاً.",
+      "en": "Allah said: and whoever disbelieves, meaning I provide for them all, Muslim and disbeliever; the Muslim uses provision to worship Allah and then passes to the bliss of Paradise, while the disbeliever enjoys a little.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أضطره: ألجئه وأخرجه مكرهاً إلى عذاب النار وبئس المصير؛ فالله يمهل الكافر ثم يأخذه أخذ عزيز مقتدر.",
+      "en": "Then I will force him: drive him out unwillingly to the punishment of the Fire, a wretched destination; Allah gives the disbeliever respite and then seizes him with the grip of the Mighty.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

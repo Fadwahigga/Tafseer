@@ -1,0 +1,61 @@
+{
+  "id": 154,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:147",
+  "ayah_text_ar": "ٱلْحَقُّ مِن رَّبِّكَ ۖ فَلَا تَكُونَنَّ مِنَ ٱلْمُمْتَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:147, retrieved 2026-12-09.",
+  "translation_en": "The truth is from your Lord, so never be among the doubters.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحق من ربك | تفسير البقرة (147)",
+  "title_en": "The truth is from your Lord | Tafsir of Al-Baqarah (147)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:147/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:147",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا الحق الذي هو أحق أن يسمى حقا من كل شيء, لما اشتمل عليه من المطالب العالية, والأوامر الحسنة, وتزكية النفوس ... لصدوره من ربك, الذي من جملة تربيته لك أن أنزل عليك هذا القرآن الذي فيه تربية العقول والنفوس ... أي: فلا يحصل لك أدنى شك وريبة فيه، بل تفكَّر فيه وتأمل, حتى تصل بذلك إلى اليقين, لأن التفكر فيه لا محالة, دافع للشك, موصل لليقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:147/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:146, 2:147",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah then strengthens the resolve of His Prophet and the believers and affirms that what the Prophet came with is the truth without doubt"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الحق من ربك: هذا الحق الذي هو أحق أن يسمى حقاً من كل شيء، لما اشتمل عليه من المطالب العالية والأوامر الحسنة وتزكية النفوس.",
+      "en": "The truth is from your Lord: this truth deserves the name more than anything, for the lofty aims, good commands and purification of souls it contains.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لصدوره من ربك الذي من جملة تربيته لك أن أنزل عليك هذا القرآن الذي فيه تربية العقول والنفوس؛ فثبّت الله بذلك نبيه والمؤمنين على أن ما جاء به حق لا ريب فيه.",
+      "en": "Because it comes from your Lord, part of whose nurturing of you was to send down this Quran, which nurtures minds and souls; so Allah strengthened His Prophet and the believers in the certainty that what he brought is truth beyond doubt.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا تكونن من الممترين: فلا يحصل لك أدنى شك فيه، بل تفكر فيه وتأمل حتى تصل إلى اليقين، لأن التفكر فيه دافع للشك موصل لليقين.",
+      "en": "So never be among the doubters: let not the slightest doubt about it touch you; rather reflect on it and ponder until you reach certainty, for reflecting on it drives away doubt and leads to certainty.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

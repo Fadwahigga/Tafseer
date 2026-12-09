@@ -1,0 +1,62 @@
+{
+  "id": 141,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:134",
+  "ayah_text_ar": "تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْـَٔلُونَ عَمَّا كَانُوا۟ يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:134, retrieved 2026-12-09.",
+  "translation_en": "That was a nation which has passed on. It will have [the consequence of] what it earned, and you will have what you have earned. And you will not be asked about what they used to do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لها ما كسبت ولكم ما كسبتم | تفسير البقرة (134)",
+  "title_en": "Each has what it earned | Tafsir of Al-Baqarah (134)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:134/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:134",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: كُلٌّ له عمله, وكل سُيجَازى بما فعله, لا يؤخذ أحد بذنب أحد ولا ينفع أحدا إلا إيمانه وتقواه ... فاشتغالكم بهم وادعاؤكم, أنكم على ملتهم, والرضا بمجرد القول, أمر فارغ لا حقيقة له ... بل الواجب عليكم, أن تنظروا حالتكم التي أنتم عليها, هل تصلح للنجاة أم لا؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:134/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:133, 2:134",
+      "retrieved": "2026-12-09",
+      "excerpt": "Your relationship to the Prophets or righteous people among your ancestors will not benefit you, unless you perform good deeds that bring about you religious benefit ... (Whoever was slowed on account of his deeds will not get any faster on account of his family lineage.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تلك أمة قد مضت، لها ما كسبت ولكم ما كسبتم: كل له عمله وكل سيُجازى بما فعله، لا يؤخذ أحد بذنب أحد ولا ينفع أحداً إلا إيمانه وتقواه.",
+      "en": "That nation has passed; it has what it earned and you have what you earned: each has his own deeds and will be repaid for them, no one bears another's sin, and nothing benefits a person but his own faith and piety.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاشتغالكم بهم وادعاؤكم أنكم على ملتهم والرضا بمجرد القول أمر فارغ لا حقيقة له؛ فالانتساب إلى الأنبياء والصالحين لا ينفع إلا بالعمل الصالح.",
+      "en": "Your preoccupation with them, your claim to follow their religion and your contentment with mere words is empty and unreal; kinship to prophets and righteous ancestors benefits only with righteous deeds.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ﷺ: من بطّأ به عمله لم يسرع به نسبه؛ بل الواجب عليكم أن تنظروا حالتكم التي أنتم عليها، هل تصلح للنجاة أم لا؟",
+      "en": "The Prophet said: whoever is slowed by his deeds will not be sped up by his lineage; your duty is to look at the state you are in and ask whether it is fit for salvation or not.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

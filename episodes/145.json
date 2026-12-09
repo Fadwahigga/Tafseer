@@ -1,0 +1,69 @@
+{
+  "id": 145,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:138",
+  "ayah_text_ar": "صِبْغَةَ ٱللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ ٱللَّهِ صِبْغَةً ۖ وَنَحْنُ لَهُۥ عَـٰبِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:138, retrieved 2026-12-09.",
+  "translation_en": "[And say, \"Ours is] the religion of Allāh. And who is better than Allāh in [ordaining] religion? And we are worshippers of Him.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "صبغة الله | تفسير البقرة (138)",
+  "title_en": "The coloring of Allah | Tafsir of Al-Baqarah (138)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:138/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:138",
+      "retrieved": "2026-12-09",
+      "excerpt": "الزموا صبغة الله, وهو دينه, وقوموا به قياما تاما, بجميع أعماله الظاهرة والباطنة, وجميع عقائده في جميع الأوقات, حتى يكون لكم صبغة, وصفة من صفاتكم ... وصار الدين طبيعة لكم بمنزلة الصبغ التام للثوب الذي صار له صفة ... أي: لا أحسن صبغة من صبغته ... فوصفه: الصدق في قوله وفعله, والصبر والحلم, والعفة, والشجاعة, والإحسان القولي والفعلي, ومحبة الله وخشيته, وخوفه, ورجاؤه ... وهي القيام بهذين الأصلين: الإخلاص والمتابعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:138/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:137, 2:138",
+      "retrieved": "2026-12-09",
+      "excerpt": "The religion of Allah ... (Allah's Fitrah (i.e. Allah's Islamic Monotheism)) (30:30) directs Muslims to,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "صبغة الله: قال ابن عباس: دين الله؛ أي الزموا دين الله وقوموا به قياماً تاماً بجميع أعماله الظاهرة والباطنة وعقائده في جميع الأوقات حتى يكون لكم صبغة وصفة من صفاتكم.",
+      "en": "The coloring of Allah: Ibn Abbas said, the religion of Allah; hold to Allah's religion and fulfil it completely, in all its outward and inward deeds and beliefs at all times, until it becomes your dye and one of your own traits.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيصير الدين طبيعة لكم بمنزلة الصبغ التام للثوب الذي صار له صفة، فتحصل لكم السعادة الدنيوية والأخروية.",
+      "en": "Then the religion becomes your nature, like a dye that has fully taken in a garment and become its color, and you gain happiness in this world and the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن أحسن من الله صبغة: لا أحسن صبغة من صبغته؛ قس عبداً آمن فتحلى بالصدق والصبر والحلم والعفة والشجاعة والإحسان ومحبة الله وخشيته، بعبد كفر فاتصف بالكذب والخيانة والمكر والإساءة.",
+      "en": "Who is better than Allah in coloring: none; compare a believer adorned with truthfulness, patience, forbearance, chastity, courage, kindness, love and fear of Allah, with a disbeliever marked by lying, treachery, deceit and ill-treatment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونحن له عابدون: بيان لهذه الصبغة، وهي القيام بالأصلين الإخلاص والمتابعة؛ وقد قال تعالى عن الفطرة: فطرة الله التي فطر الناس عليها، فالزموها.",
+      "en": "And we are His worshippers: this explains the coloring, upholding the two foundations of sincerity and following the Messenger; Allah likewise said of the fitrah, the natural disposition He created people upon, hold to it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

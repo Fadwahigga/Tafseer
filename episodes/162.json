@@ -1,0 +1,77 @@
+{
+  "id": 162,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:155",
+  "ayah_text_ar": "وَلَنَبْلُوَنَّكُم بِشَىْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ ۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:155, retrieved 2026-12-09.",
+  "translation_en": "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبشر الصابرين | تفسير البقرة (155)",
+  "title_en": "Give good news to the patient | Tafsir of Al-Baqarah (155)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:155/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:155",
+      "retrieved": "2026-12-09",
+      "excerpt": "أخبر تعالى أنه لا بد أن يبتلي عباده بالمحن, ليتبين الصادق من الكاذب, والجازع من الصابر, وهذه سنته تعالى في عباده ... هذه فائدة المحن, لا إزالة ما مع المؤمنين من الإيمان, ولا ردهم عن دينهم ... أي: بشيء يسير منهما؛ لأنه لو ابتلاهم بالخوف كله, أو الجوع, لهلكوا, والمحن تمحص لا تهلك ... أي: ذهاب الأحباب من الأولاد, والأقارب, والأصحاب, ومن أنواع الأمراض في بدن العبد, أو بدن من يحبه ... فإذا وقعت انقسم الناس قسمين: جازعين وصابرين، فالجازع, حصلت له المصيبتان, فوات المحبوب, وهو وجود هذه المصيبة، وفوات ما هو أعظم منها, وهو الأجر بامتثال أمر الله بالصبر ... بل المصيبة تكون نعمة في حقه, لأنها صارت طريقا لحصول ما هو خير له وأنفع منها ... أي: بشرهم بأنهم يوفون أجرهم بغير حساب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:155/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:155, 2:156, 2:157",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, a little of each ... meaning, the gardens and the farms will not produce the usual or expected amounts ... (No Muslim is struck with an affliction and then says Istirja` when the affliction strikes, and then says: `O Allah! Reward me for my loss and give me what is better than it,' but Allah will do just that.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخبر الله أنه لا بد أن يبتلي عباده بالمحن ليتبين الصادق من الكاذب والجازع من الصابر، وهذه سنته في عباده؛ وفائدة المحن التمحيص لا إزالة الإيمان.",
+      "en": "Allah tells us He must test His servants with trials to distinguish the truthful from the liar and the impatient from the patient; this is His way with His servants, and the purpose of trials is refinement, not removing faith.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بشيء من الخوف والجوع: بشيء يسير منهما، لأنه لو ابتلاهم بالخوف كله أو الجوع لهلكوا، والمحن تمحص لا تهلك.",
+      "en": "With something of fear and hunger: a little of each, for had He tried them with all fear or all hunger they would have perished, and trials refine, they do not destroy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونقص من الأموال والأنفس والثمرات: ذهاب الأحباب من الأولاد والأقارب والأصحاب، والأمراض في بدن العبد أو بدن من يحبه، وقلة ما تخرجه البساتين والمزارع.",
+      "en": "And loss of wealth, lives and fruits: losing loved ones among children, relatives and friends, illness in one's own body or in one he loves, and gardens and farms yielding less than expected.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا وقعت انقسم الناس قسمين: جازعين وصابرين؛ فالجازع حصلت له المصيبتان، فوات المحبوب وفوات ما هو أعظم منها وهو أجر الصبر؛ والصابر تكون المصيبة نعمة في حقه لأنها طريق إلى ما هو خير له.",
+      "en": "When they come, people divide in two, the impatient and the patient; the impatient suffers two losses, the thing he loved and something greater, the reward of patience; for the patient the affliction becomes a blessing, a road to what is better for him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبشر الصابرين بأنهم يوفون أجرهم بغير حساب؛ وقال ﷺ: ما من مسلم تصيبه مصيبة فيقول إنا لله وإنا إليه راجعون، اللهم أجرني في مصيبتي وأخلف لي خيراً منها، إلا فعل الله ذلك به.",
+      "en": "Give good news to the patient that they will be paid their reward without measure; the Prophet said: no Muslim is struck by an affliction and says, to Allah we belong and to Him we return, O Allah reward me in my affliction and replace it with something better, except that Allah does so for him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
