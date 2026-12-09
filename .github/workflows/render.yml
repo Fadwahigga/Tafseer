@@ -15,7 +15,7 @@ on:
 
 # ---- Settings you can change ------------------------------------------------
 env:
-  YOUTUBE_PRIVACY: "unlisted"      # public | unlisted | private
+  YOUTUBE_PRIVACY: "public"      # public | unlisted | private
   UPLOAD_TO_YOUTUBE: "true"      # "false" = render only, never upload
 # -----------------------------------------------------------------------------
 
