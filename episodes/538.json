@@ -1,0 +1,61 @@
+{
+  "id": 538,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:45",
+  "ayah_text_ar": "وَٱللَّهُ أَعْلَمُ بِأَعْدَآئِكُمْ ۚ وَكَفَىٰ بِٱللَّهِ وَلِيًّا وَكَفَىٰ بِٱللَّهِ نَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:45, retrieved 2026-12-10.",
+  "translation_en": "And Allāh is most knowing of your enemies; and sufficient is Allāh as an ally, and sufficient is Allāh as a helper.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والله أعلم بأعدائكم وكفى بالله وليا وكفى بالله نصيرا | تفسير النساء (45)",
+  "title_en": "Allah knows your enemies; He suffices as Protector | Tafsir of An-Nisa (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يتولى أحوال عباده ويلطف بهم في جميع أمورهم، وييسر لهم ما به سعادتهم وفلاحهم ... ينصرهم على أعدائهم ويبين لهم ما يحذرون منهم ويعينهم عليهم. فولايته تعالى فيها حصول الخير، ونصره فيه زوال الشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:44, 4:45, 4:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Allah has full knowledge of your enemies) meaning, Allah has better knowledge of your enemies, and He warns you against them. ... He is a Sufficient Protector for those who seek refuge with Him and a Sufficient Supporter for those who seek His help."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والله أعلم بأعدائكم منكم، فهو يحذركم منهم ويبين لكم ما تحذرون؛ فلا يخفى عليه ما يضمرونه لكم من الكيد.",
+      "en": "Allah knows your enemies better than you do, so He warns you of them and shows you what to guard against; none of the schemes they conceal for you escape Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكفى بالله وليا: يتولى أحوال عباده ويلطف بهم في جميع أمورهم وييسر لهم ما به سعادتهم وفلاحهم؛ فهو كاف لمن لجأ إليه.",
+      "en": "Allah suffices as Protector: He manages His servants' affairs, is gentle with them in everything and eases for them what brings their happiness and success; He is enough for whoever takes refuge in Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكفى بالله نصيرا: ينصرهم على أعدائهم ويبين لهم ما يحذرون منهم ويعينهم عليهم؛ فولايته فيها حصول الخير، ونصره فيه زوال الشر.",
+      "en": "Allah suffices as Helper: He gives them victory over their enemies, shows them what to beware of and aids them against them. His protection brings good, and His help removes harm.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
