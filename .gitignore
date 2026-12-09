@@ -1,3 +1,6 @@
 out/
 __pycache__/
 drafts/
+
+# Playwright MCP session logs and snapshots
+.playwright-mcp/
