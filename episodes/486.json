@@ -1,0 +1,63 @@
+{
+  "id": 486,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:193",
+  "ayah_text_ar": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِى لِلْإِيمَـٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:193, retrieved 2026-12-10.",
+  "translation_en": "Our Lord, indeed we have heard a caller [i.e., Prophet Muḥammad (ﷺ)] calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die among the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربنا إننا سمعنا مناديا ينادي للإيمان | تفسير آل عمران (193)",
+  "title_en": "Our Lord, we heard a caller calling to faith | Tafsir of Ali 'Imran (193)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:193/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:193",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ربنا إننا سمعنا مناديا ينادي للإيمان} وهو محمد صلى الله عليه وسلم، أي: يدعو الناس إليه، ويرغبهم فيه، في أصوله وفروعه. {فآمنا} أي: أجبناه مبادرة، وسارعنا إليه ... وفي هذا إخبار منهم بمنة الله عليهم، وتبجح بنعمته، وتوسل إليه بذلك، أن يغفر ذنوبهم ويكفر سيئاتهم، لأن الحسنات يذهبن السيئات ... {وتوفنا مع الأبرار} يتضمن هذا الدعاء التوفيق لفعل الخير، وترك الشر، الذي به يكون العبد من الأبرار، والاستمرار عليه، والثبات إلى الممات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:193/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:190, 3:191, 3:192, 3:193, 3:194",
+      "retrieved": "2026-12-10",
+      "excerpt": "a caller who calls to faith, referring to the Messenger of Allah ﷺ, ... (\"Our Lord! Forgive us our sins\"), on account of our faith and obeying Your Prophet ... (\"and make us die along with Al-Abrar.\"), join us with the righteous people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربنا إننا سمعنا مناديا ينادي للإيمان، وهو محمد صلى الله عليه وسلم، يدعو الناس إليه ويرغبهم فيه في أصوله وفروعه، فآمنا، أي أجبناه مبادرة وسارعنا إليه.",
+      "en": "Our Lord, we heard a caller calling to faith, Muhammad, peace and blessings upon him, inviting people to it and drawing them to it in its roots and branches, and we believed, answering him at once and hastening to him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا إخبار منهم بمنة الله عليهم وتبجح بنعمته، وتوسل إليه بذلك أن يغفر ذنوبهم ويكفر سيئاتهم، لأن الحسنات يذهبن السيئات، والذي من عليهم بالإيمان سيمن عليهم بالأمان التام.",
+      "en": "In this they acknowledge Allah's grace upon them and take pride in His blessing, and they plead by it that He forgive their sins and wipe away their misdeeds, for good deeds erase bad ones, and He who graced them with faith will grace them with complete safety.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتوفنا مع الأبرار: يتضمن هذا الدعاء التوفيق لفعل الخير وترك الشر الذي به يكون العبد من الأبرار، والاستمرار عليه والثبات إلى الممات، وأن يلحقوا بالصالحين.",
+      "en": "And cause us to die among the righteous: this prayer asks for the grace to do good and leave evil, by which a servant becomes one of the righteous, to persevere in it and stand firm until death, and to be joined with the righteous.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

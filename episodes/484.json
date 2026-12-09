@@ -1,0 +1,71 @@
+{
+  "id": 484,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:191",
+  "ayah_text_ar": "ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَـٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَـٰذَا بَـٰطِلًا سُبْحَـٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:191, retrieved 2026-12-10.",
+  "translation_en": "Who remember Allāh while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين يذكرون الله قياما وقعودا وعلى جنوبهم | تفسير آل عمران (191)",
+  "title_en": "Who remember Allah standing, sitting and lying down | Tafsir of Ali 'Imran (191)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:191/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:191",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا يشمل جميع أنواع الذكر بالقول والقلب، ويدخل في ذلك الصلاة قائما، فإن لم يستطع فقاعدا، فإن لم يستطع فعلى جنب ... ودل هذا على أن التفكر عبادة من صفات أولياء الله العارفين، فإذا تفكروا بها، عرفوا أن الله لم يخلقها عبثا ... فيقولون: { ربنا ما خلقت هذا باطلا سبحانك } عن كل ما لا يليق بجلالك، بل خلقتها بالحق وللحق، مشتملة على الحق ... ويتضمن ذلك سؤال الجنة، لأنهم إذا وقاهم الله عذاب النار حصلت لهم الجنة، ولكن لما قام الخوف بقلوبهم، دعوا الله بأهم الأمور عندهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:191/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:190, 3:191, 3:192, 3:193, 3:194",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Pray while standing, and if you can't, pray while sitting, and if you cannot do even that, then pray lying on your side.) These people remember Allah in all situations, in their heart and speech, ... contemplating about signs in the sky and earth that testify to the might, ability, knowledge, wisdom, will and mercy of the Creator. ... You did not create all this in jest and play. Rather, You created it in truth, so that You recompense those who do evil in kind, and reward those who do righteous deeds with what is better. ... save us from the torment of the Fire with Your power and strength. Direct us to perform the deeds that make You pleased with us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وصف الله أولي الألباب بأنهم يذكرون الله في جميع أحوالهم، قياما وقعودا وعلى جنوبهم، وهذا يشمل جميع أنواع الذكر بالقول والقلب؛ ويدخل فيه الصلاة قائما، فإن لم يستطع فقاعدا، فإن لم يستطع فعلى جنب.",
+      "en": "Allah describes people of understanding as remembering Him in every state, standing, sitting and lying on their sides, which covers every kind of remembrance by tongue and heart. It includes praying standing, or sitting if one cannot, or on one's side if one cannot do that.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويتفكرون في خلق السماوات والأرض ليستدلوا بها على المقصود منها؛ ودل هذا على أن التفكر عبادة من صفات أولياء الله العارفين، فإذا تفكروا عرفوا أن الله لم يخلقها عبثا.",
+      "en": "They reflect on the creation of the heavens and the earth to draw from it the lesson intended. This shows that reflection is an act of worship and a trait of Allah's knowing allies, and when they reflect they realise Allah did not create it in vain.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيقولون: ربنا ما خلقت هذا باطلا سبحانك عن كل ما لا يليق بجلالك، بل خلقتها بالحق وللحق مشتملة على الحق؛ ما خلقته عبثا ولعبا، بل لتجزي المسيء بإساءته والمحسن بإحسانه.",
+      "en": "So they say: our Lord, You did not create this in vain; glory be to You above all that does not befit Your majesty. You created it in truth and for truth, holding truth within it; not in jest and play, but to repay the evildoer for his evil and the doer of good with better.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقنا عذاب النار: بأن تعصمنا من السيئات وتوفقنا للأعمال الصالحات لننال النجاة من النار؛ ويتضمن ذلك سؤال الجنة، ولكن لما قام الخوف بقلوبهم دعوا الله بأهم الأمور عندهم.",
+      "en": "Protect us from the punishment of the Fire: by guarding us from sins and granting us righteous deeds so we are saved from the Fire. This implicitly asks for Paradise, but since fear filled their hearts, they asked Allah for what mattered most to them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

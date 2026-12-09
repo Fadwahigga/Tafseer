@@ -1,0 +1,61 @@
+{
+  "id": 489,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:196",
+  "ayah_text_ar": "لَا يَغُرَّنَّكَ تَقَلُّبُ ٱلَّذِينَ كَفَرُوا۟ فِى ٱلْبِلَـٰدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:196, retrieved 2026-12-10.",
+  "translation_en": "Be not deceived by the [uninhibited] movement of the disbelievers throughout the land.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يغرنك تقلب الذين كفروا في البلاد | تفسير آل عمران (196)",
+  "title_en": "Be not deceived by the disbelievers' roaming the land | Tafsir of Ali 'Imran (196)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:196/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:196",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذه الآية المقصود منها التسلية عما يحصل للذين كفروا من متاع الدنيا، وتنعمهم فيها، وتقلبهم في البلاد بأنواع التجارات والمكاسب واللذات، وأنواع العز، والغلبة في بعض الأوقات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:196/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:196, 3:197, 3:198",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah said, do not look at the disbelievers, who are enjoying various delights and joys. ... Soon, they will loose all this and be tied to their evil works, for verily, we are only giving them time, which deceives them, when all they have is, ... (None disputes in the Ayat of Allah but those who disbelieve. So, let not their ability of going about here and there through the land deceive you!) 40:4, ... (We let them enjoy for a little while, then in the end We shall oblige them to (enter) a great torment.) 31:24,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المقصود من هذه الآية التسلية عما يحصل للذين كفروا من متاع الدنيا وتنعمهم فيها وتقلبهم في البلاد بأنواع التجارات والمكاسب واللذات وأنواع العز والغلبة في بعض الأوقات.",
+      "en": "The point of this verse is consolation over what the disbelievers enjoy of worldly goods, their comforts and their roaming through the land in trade, gain and pleasure, with their kinds of power and occasional victory.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعن قريب يزول عنهم كل ذلك ويرتهنون بأعمالهم السيئة؛ وإنما نملي لهم ليغتروا، وما لهم في الحقيقة إلا متاع قليل ثم مأواهم جهنم.",
+      "en": "Soon all of it will slip from them and they will be held hostage to their evil deeds. We only give them rein so they are deluded, and in truth all they have is a brief enjoyment, then their refuge is Hell.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونظير هذه الآية قوله: ما يجادل في آيات الله إلا الذين كفروا فلا يغررك تقلبهم في البلاد، وقوله: نمتعهم قليلا ثم نضطرهم إلى عذاب غليظ.",
+      "en": "Similar verses include: none dispute the signs of Allah but those who disbelieve, so let not their roaming through the land deceive you; and: We let them enjoy a little, then We drive them to a harsh punishment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

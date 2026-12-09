@@ -1,0 +1,61 @@
+{
+  "id": 465,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:172",
+  "ayah_text_ar": "ٱلَّذِينَ ٱسْتَجَابُوا۟ لِلَّهِ وَٱلرَّسُولِ مِنۢ بَعْدِ مَآ أَصَابَهُمُ ٱلْقَرْحُ ۚ لِلَّذِينَ أَحْسَنُوا۟ مِنْهُمْ وَٱتَّقَوْا۟ أَجْرٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:172, retrieved 2026-12-10.",
+  "translation_en": "Those [believers] who responded to Allāh and the Messenger after injury had struck them. For those who did good among them and feared Allāh is a great reward -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين استجابوا لله والرسول من بعد ما أصابهم القرح | تفسير آل عمران (172)",
+  "title_en": "Those who answered the call despite their wounds | Tafsir of Ali 'Imran (172)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:172/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:172",
+      "retrieved": "2026-12-10",
+      "excerpt": "ندب أصحابه إلى الخروج، فخرجوا -على ما بهم من الجراح- استجابة لله ولرسوله، وطاعة لله ولرسوله، فوصلوا إلى \"حمراء الأسد\""
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:172/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:169, 3:170, 3:171, 3:172, 3:173, 3:174, 3:175",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Muslims mobilized, even though they were still suffering from their injuries, in obedience to Allah and His Messenger . ... he commanded the Muslims to march to meet the disbelievers, to bring fear to their hearts and to demonstrate that the Muslims still had strength to fight. ... The idolators said, `Rather, we will meet next year', and the Messenger of Allah ﷺ went back to Al-Madinah, and this was considered a Ghazwah (battle). ... \"My nephew! Your fathers Az-Zubayr and Abu Bakr were among them. After the Prophet suffered the calamity at Uhud and the idolators went back, he feared that the idolators might try to come back and he said, `Who would follow them' Seventy men, including Az-Zubayr and Abu Bakr, volunteered.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما رجع النبي من أحد إلى المدينة وسمع أن أبا سفيان ومن معه هموا بالرجوع إلى المدينة، ندب أصحابه إلى الخروج، فخرجوا على ما بهم من الجراح استجابة لله ولرسوله، فوصلوا إلى حمراء الأسد.",
+      "en": "When the Prophet returned from Uhud to Madinah and heard that Abu Sufyan and his men meant to turn back on Madinah, he called his Companions out. They marched despite their wounds, answering Allah and His Messenger, and reached Hamra al-Asad.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أراد النبي بخروجهم أن يلقي الرعب في قلوب المشركين ويظهر أن في المسلمين قوة على القتال، ولم يأذن إلا لمن شهد أحدا؛ فلما بلغ المشركين خروجهم قالوا: نلقاهم العام المقبل، ورجع النبي إلى المدينة.",
+      "en": "The Prophet meant by this march to strike fear into the idolaters and show that the Muslims still had strength to fight, and he allowed only those who had been at Uhud to come. When the idolaters heard of it they said, we will meet them next year, and the Prophet went back to Madinah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "روى البخاري أن عائشة قالت لعروة: كان أبواك، الزبير وأبو بكر، منهم؛ لما أصاب النبي ما أصابه يوم أحد وانصرف المشركون خاف أن يرجعوا فقال: من يخرج في إثرهم؟ فانتدب منهم سبعون رجلا.",
+      "en": "Al-Bukhari relates that Aishah said to Urwah: your two forefathers, az-Zubayr and Abu Bakr, were among them. After the Prophet suffered what he did at Uhud and the idolaters withdrew, he feared they would return and said, who will go after them? Seventy men volunteered.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

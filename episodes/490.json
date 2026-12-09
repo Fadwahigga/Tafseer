@@ -1,0 +1,61 @@
+{
+  "id": 490,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:197",
+  "ayah_text_ar": "مَتَـٰعٌ قَلِيلٌ ثُمَّ مَأْوَىٰهُمْ جَهَنَّمُ ۚ وَبِئْسَ ٱلْمِهَادُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:197, retrieved 2026-12-10.",
+  "translation_en": "[It is but] a small enjoyment; then their [final] refuge is Hell, and wretched is the resting place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "متاع قليل ثم مأواهم جهنم وبئس المهاد | تفسير آل عمران (197)",
+  "title_en": "A brief enjoyment, then Hell is their refuge | Tafsir of Ali 'Imran (197)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:197/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:197",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن هذا كله { متاع قليل } ليس له ثبوت ولا بقاء، بل يتمتعون به قليلا، ويعذبون عليه طويلا ... هذه أعلى حالة تكون للكافر، وقد رأيت ما تؤول إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:197/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:196, 3:197, 3:198",
+      "retrieved": "2026-12-10",
+      "excerpt": "(A brief enjoyment; then their ultimate abode is Hell; and worst indeed is that place for rest.) ... (Verily, those who invent a lie against Allah, will never be successful. (A brief) enjoyment in this world! and then unto Us will be their return, then We shall make them taste the severest torment because they used to disbelieve.) 10:69,70, ... (So, give a respite to the disbelievers; deal gently with them for a while.) 86:17, and,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن هذا كله متاع قليل ليس له ثبوت ولا بقاء، بل يتمتعون به قليلا ويعذبون عليه طويلا.",
+      "en": "All of this is a brief enjoyment with no permanence and no lasting, for they enjoy it a little and are punished for it long.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هذه أعلى حالة تكون للكافر، وقد رأيت ما تؤول إليه: ثم مأواهم جهنم وبئس المهاد.",
+      "en": "This is the very best a disbeliever can have, and you have seen where it ends: then their refuge is Hell, and wretched is that resting place.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا كقوله: قل إن الذين يفترون على الله الكذب لا يفلحون، متاع في الدنيا ثم إلينا مرجعهم ثم نذيقهم العذاب الشديد بما كانوا يكفرون؛ وقوله: فمهل الكافرين أمهلهم رويدا.",
+      "en": "This is like His words: say, those who invent lies against Allah will not succeed; a brief enjoyment in this world, then to Us is their return, then We make them taste the severe punishment for their disbelief; and: so give the disbelievers respite, deal gently with them for a while.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

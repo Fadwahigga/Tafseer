@@ -1,0 +1,61 @@
+{
+  "id": 475,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:182",
+  "ayah_text_ar": "ذَٰلِكَ بِمَا قَدَّمَتْ أَيْدِيكُمْ وَأَنَّ ٱللَّهَ لَيْسَ بِظَلَّامٍ لِّلْعَبِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:182, retrieved 2026-12-10.",
+  "translation_en": "That is for what your hands have put forth and because Allāh is not ever unjust to [His] servants.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك بما قدمت أيديكم وأن الله ليس بظلام للعبيد | تفسير آل عمران (182)",
+  "title_en": "For what your hands sent forth; Allah wrongs no one | Tafsir of Ali 'Imran (182)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:182/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:182",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأن عذابهم ليس ظلما من الله لهم، فإنه { ليس بظلام للعبيد } فإنه منزه عن ذلك، وإنما ذلك بما قدمت أيديهم من المخازي والقبائح، التي أوجبت استحقاقهم العذاب، وحرمانهم الثواب ... وقد ذكر المفسرون أن هذه الآية نزلت في قوم من اليهود، تكلموا بذلك، وذكروا منهم \"فنحاص بن عازوراء\" من رؤساء علماء اليهود في المدينة ... وهو: { قتلهم الأنبياء بغير حق } هذا القيد يراد به، أنهم تجرأوا على قتلهم مع علمهم بشناعته، لا جهلا وضلالا، بل تمردا وعنادا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:182/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:181, 3:182, 3:183, 3:184",
+      "retrieved": "2026-12-10",
+      "excerpt": "(and We shall say: \"Taste you the torment of the burning (Fire).\" This is because of that which your hands have sent before you. And certainly, Allah is never unjust to (His) servants.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عذابهم ليس ظلما من الله لهم، فإنه ليس بظلام للعبيد، منزه عن ذلك، وإنما ذلك بما قدمت أيديهم من المخازي والقبائح التي أوجبت استحقاقهم العذاب وحرمانهم الثواب.",
+      "en": "Their punishment is no injustice from Allah, for He is never unjust to His servants and is far above that. It is for what their own hands sent forth of disgraceful and ugly deeds, which made them deserve punishment and forfeit reward.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذكر المفسرون أن هذه الآية نزلت في قوم من اليهود تكلموا بذلك، منهم فنحاص بن عازوراء من رؤساء علمائهم في المدينة، لما سمع: من ذا الذي يقرض الله قرضا حسنا، قال هذه المقالة على وجه التكبر والتجرؤ.",
+      "en": "The commentators say this verse came down about a group of Jews who spoke those words, among them Finhas ibn Azura, one of their leading scholars in Madinah, who, on hearing, who will lend Allah a goodly loan, said it in arrogance and insolence.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأخبر الله أن هذا ليس ببدع من شنائعهم، بل سبق لهم ما هو نظيره، وهو قتلهم الأنبياء بغير حق؛ وهذا القيد يراد به أنهم تجرؤوا على قتلهم مع علمهم بشناعته، لا جهلا، بل تمردا وعنادا.",
+      "en": "Allah tells that this was nothing new among their outrages; they had done its like before in killing the prophets without right. That qualifier means they dared to kill them knowing full well how heinous it was, not out of ignorance but out of rebellion and obstinacy.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

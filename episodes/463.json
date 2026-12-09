@@ -1,0 +1,70 @@
+{
+  "id": 463,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:170",
+  "ayah_text_ar": "فَرِحِينَ بِمَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ وَيَسْتَبْشِرُونَ بِٱلَّذِينَ لَمْ يَلْحَقُوا۟ بِهِم مِّنْ خَلْفِهِمْ أَلَّا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:170, retrieved 2026-12-10.",
+  "translation_en": "Rejoicing in what Allāh has bestowed upon them of His bounty, and they receive good tidings about those [to be martyred] after them who have not yet joined them - that there will be no fear concerning them, nor will they grieve.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فرحين بما آتاهم الله من فضله | تفسير آل عمران (170)",
+  "title_en": "Rejoicing in what Allah gave them of His bounty | Tafsir of Ali 'Imran (170)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:170/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:170",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: مغتبطين بذلك، قد قرت به عيونهم، وفرحت به نفوسهم، وذلك لحسنه وكثرته، وعظمته، وكمال اللذة في الوصول إليه، وعدم المنغص ... فجمع الله لهم بين نعيم البدن بالرزق، ونعيم القلب والروح بالفرح بما آتاهم من فضله: فتم لهم النعيم والسرور ... أي: يبشر بعضهم بعضا، بوصول إخوانهم الذين لم يلحقوا بهم، وأنهم سينالون ما نالوا ... أي: يستبشرون بزوال المحذور عنهم وعن إخوانهم المستلزم كمال السرور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:170/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:169, 3:170, 3:171, 3:172, 3:173, 3:174, 3:175",
+      "retrieved": "2026-12-10",
+      "excerpt": "indicates that the martyrs who were killed in Allah's cause are alive with Allah, delighted because of the bounty and happiness they are enjoying. ... They are also awaiting their brethren, who will die in Allah's cause after them, for they will be meeting them soon. ... These martyrs do not have fear about the future or sorrow for what they left behind."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فرحين بما آتاهم الله من فضله: مغتبطين به، قد قرت به عيونهم وفرحت به نفوسهم، لحسنه وكثرته وعظمته وكمال اللذة في الوصول إليه وعدم المنغص.",
+      "en": "Rejoicing in what Allah gave them of His bounty: delighting in it, their eyes cooled and their souls gladdened by its beauty, abundance and greatness, the perfect pleasure of reaching it with nothing to spoil it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجمع الله لهم بين نعيم البدن بالرزق ونعيم القلب والروح بالفرح بما آتاهم من فضله، فتم لهم النعيم والسرور.",
+      "en": "So Allah joined for them the bliss of the body through provision and the bliss of heart and soul through joy in what He gave them of His bounty, and their bliss and happiness were made complete.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويستبشرون بالذين لم يلحقوا بهم من خلفهم: يبشر بعضهم بعضا بوصول إخوانهم الذين لم يلحقوا بهم بعد، وأنهم سينالون ما نالوا؛ فهم ينتظرون إخوانهم الذين سيقتلون في سبيل الله بعدهم.",
+      "en": "They receive glad tidings about those behind them who have not yet joined them: they tell one another the good news that their brothers will arrive and gain what they gained. They await their brothers who will die in Allah's cause after them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألا خوف عليهم ولا هم يحزنون: يستبشرون بزوال المحذور عنهم وعن إخوانهم، وهو ما يستلزم كمال السرور؛ فلا خوف عندهم مما يستقبلون ولا حزن على ما خلفوا.",
+      "en": "No fear shall be upon them, nor shall they grieve: they rejoice that all dread has been lifted from them and their brothers, which brings complete happiness. They have no fear of what lies ahead and no sorrow for what they left behind.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
