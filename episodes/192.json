@@ -1,0 +1,78 @@
+{
+  "id": 192,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:185",
+  "ayah_text_ar": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَـٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:185, retrieved 2026-12-09.",
+  "translation_en": "The month of Ramaḍān [is that] in which was revealed the Qur’ān, a guidance for the people and clear proofs of guidance and criterion. So whoever sights [the crescent of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days. Allāh intends for you ease and does not intend for you hardship and [wants] for you to complete the period and to glorify Allāh for that [to] which He has guided you; and perhaps you will be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "شهر رمضان | تفسير البقرة (185)",
+  "title_en": "The month of Ramadan | Tafsir of Al-Baqarah (185)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:185/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:185",
+      "retrieved": "2026-12-09",
+      "excerpt": "فحقيق بشهر, هذا فضله, وهذا إحسان الله عليكم فيه, أن يكون موسما للعباد مفروضا فيه الصيام ... هذا فيه تعيين الصيام على القادر الصحيح الحاضر ... أعاد الرخصة للمريض والمسافر, لئلا يتوهم أن الرخصة أيضا منسوخة ... ولهذا كان جميع ما أمر الله به عباده في غاية السهولة في أصله. وإذا حصلت بعض العوارض الموجبة لثقله, سهَّله تسهيلا آخر, إما بإسقاطه, أو تخفيفه بأنواع التخفيفات ... ويدخل في ذلك التكبير عند رؤية هلال شوال إلى فراغ خطبة العيد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:185/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:185",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah praised the month of Ramadan out of the other months by choosing it to send down the Glorious Qur'an ... This Ayah abrogated the Ayah that allows a choice of fasting or paying the Fidyah ... (Those who did not fast have done good, and there is no harm for those who fasted.) ... (It is not a part of Birr (piety) to fast while traveling.) ... As for making up for missed fasting days, it is not required to be consecutive ... (Treat the people with ease and don't be hard on them; give them glad tidings and don't fill them with aversion.) ... (I was sent with the easy Hanifiyyah (Islamic Monotheism).) ... So that you remember Allah upon finishing the act of worship"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "شهر رمضان الذي أنزل فيه القرآن: الشهر العظيم الذي حصل لكم فيه من الله الفضل العظيم وهو القرآن المشتمل على الهداية؛ فحقيق بشهر هذا فضله أن يكون موسماً للعباد مفروضاً فيه الصيام.",
+      "en": "The month of Ramadan in which the Quran was sent down: the great month in which Allah gave you His great favor, the Quran that holds guidance; a month of such merit deserves to be a season of worship with fasting prescribed in it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن شهد منكم الشهر فليصمه: تعيين الصيام على القادر الصحيح الحاضر؛ ولما نُسخ التخيير بين الصيام والفدية أعاد الرخصة للمريض والمسافر لئلا يُتوهم أنها منسوخة أيضاً.",
+      "en": "Whoever witnesses the month must fast it: fasting is fixed upon the able, healthy resident; and since the choice between fasting and feeding was abrogated, He restated the concession for the ill and the traveller so no one would think it abrogated too.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والأخذ برخصة الفطر في السفر أولى؛ قال ﷺ: من أفطر فحسن ومن صام فلا جناح عليه، وقال لما رأى من يشق عليه الصوم: ليس من البر الصيام في السفر؛ ولا يلزم في القضاء التتابع.",
+      "en": "Taking the concession to break the fast while travelling is preferable; the Prophet said whoever breaks it does well and whoever fasts has no blame, and on seeing a man struggling he said it is no piety to fast while travelling; making up need not be consecutive.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يريد الله بكم اليسر: فجميع ما أمر الله به عباده في غاية السهولة في أصله، وإذا حصلت بعض العوارض الموجبة لثقله سهّله تسهيلاً آخر بإسقاطه أو تخفيفه؛ قال ﷺ: يسّروا ولا تعسّروا، وبُعثت بالحنيفية السمحة.",
+      "en": "Allah intends ease for you: all He commands is easy in its origin, and when something makes it heavy He eases it again by lifting or lightening it; the Prophet said make things easy and not hard, and I was sent with the easy, upright religion.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولتكملوا العدة ولتكبروا الله على ما هداكم: فيُكمل العدد ويُذكر الله عند الفراغ من العبادة ويُكبّر عند انقضاء الشهر، من رؤية هلال شوال إلى فراغ خطبة العيد، ولعلكم تشكرون.",
+      "en": "To complete the count and to glorify Allah for guiding you: the number is completed, Allah is remembered on finishing the act of worship, and the takbir is said at the month's end, from the sighting of the Shawwal crescent until the Eid sermon ends, that you may be grateful.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

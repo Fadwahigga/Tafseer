@@ -1,0 +1,61 @@
+{
+  "id": 168,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:161",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ وَمَاتُوا۟ وَهُمْ كُفَّارٌ أُو۟لَـٰٓئِكَ عَلَيْهِمْ لَعْنَةُ ٱللَّهِ وَٱلْمَلَـٰٓئِكَةِ وَٱلنَّاسِ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:161, retrieved 2026-12-09.",
+  "translation_en": "Indeed, those who disbelieve and die while they are disbelievers - upon them will be the curse of Allāh and of the angels and the people, all together,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وماتوا وهم كفار | تفسير البقرة (161)",
+  "title_en": "They died as disbelievers | Tafsir of Al-Baqarah (161)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:161/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:161",
+      "retrieved": "2026-12-09",
+      "excerpt": "وأما من كفر واستمر على كفره حتى مات ولم يرجع إلى ربه, ولم ينب إليه, ولم يتب عن قريب ... لأنه لما صار كفرهم وصفا ثابتا, صارت اللعنة عليهم وصفا ثابتا لا تزول, لأن الحكم يدور مع علته, وجودا وعدما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:161/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:159, 2:160, 2:161, 2:162",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah afterwards states that those who disbelieve in Him and remain in this state until they die ... As for cursing a specific disbeliever, some scholars stated that it is not allowed to curse him, because we do not know how Allah will make his end ... Therefore, they will suffer the eternal curse until the Day of Resurrection and after that in the fire of Jahannam"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما من كفر واستمر على كفره حتى مات ولم يرجع إلى ربه ولم يتب، فأولئك عليهم لعنة الله والملائكة والناس أجمعين.",
+      "en": "As for those who disbelieve and persist in disbelief until they die, never returning to their Lord or repenting, upon them is the curse of Allah, the angels and all people.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لأنه لما صار كفرهم وصفاً ثابتاً صارت اللعنة عليهم وصفاً ثابتاً لا تزول، لأن الحكم يدور مع علته وجوداً وعدماً.",
+      "en": "Because their disbelief became a fixed attribute, the curse upon them became a fixed attribute that never lifts, for a ruling follows its cause, present when it is present and absent when it is absent.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأما لعن الكافر المعين فقال بعض العلماء: لا يجوز، لأنا لا ندري بما يختم الله له؛ وتلك اللعنة الدائمة لمن مات على الكفر.",
+      "en": "As for cursing a specific disbeliever, some scholars said it is not allowed, since we do not know how Allah will end his life; the lasting curse is for one who dies in disbelief.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

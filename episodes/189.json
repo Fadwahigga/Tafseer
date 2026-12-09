@@ -1,0 +1,68 @@
+{
+  "id": 189,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:182",
+  "ayah_text_ar": "فَمَنْ خَافَ مِن مُّوصٍ جَنَفًا أَوْ إِثْمًا فَأَصْلَحَ بَيْنَهُمْ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:182, retrieved 2026-12-09.",
+  "translation_en": "But if one fears from the bequeather [some] error or sin and corrects that which is between them [i.e., the concerned parties], there is no sin upon him. Indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن خاف من موص جنفاً | تفسير البقرة (182)",
+  "title_en": "Fearing an unjust bequest | Tafsir of Al-Baqarah (182)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:182/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:182",
+      "retrieved": "2026-12-09",
+      "excerpt": "فينبغي لمن حضر المُوصي وقت الوصية بها, أن ينصحه بما هو الأحسن والأعدل, وأن ينهاه عن الجور والجَنَفِ, وهو: الميل بها عن خطأ, من غير تعمد, والإثم: وهو التعمد لذلك ... فإن لم يفعل ذلك, فينبغي له أن يصلح بين الموصى إليهم, ويتوصل إلى العدل بينهم على وجه التراضي والمصالحة ... فهذا قد فعل معروفا عظيما, وليس عليهم إثم, كما على مبدل الوصية الجائزة ... لأن من سامح, سامحه الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:182/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:180, 2:181, 2:182",
+      "retrieved": "2026-12-09",
+      "excerpt": "the testator might include his daughter's son in the legacy to increase his daughter's share in the inheritance ... the executive of the will and testament is allowed to correct the errors and to replace the unjust items in the will with a better solution, so that both the Islamic law and what the dead person had wished for are respected and observed ... (A man might perform the works of righteous people for seventy years, but when he dictates his will, he commits injustice and thus his works end with the worst of his deeds and he enters the Fire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الجنف: الميل بالوصية عن العدل خطأ من غير تعمد، والإثم: التعمد لذلك؛ فينبغي لمن حضر الموصي أن ينصحه بما هو الأحسن والأعدل وينهاه عن الجور.",
+      "en": "Error is the will's unintended tilt away from justice, and sin is doing so deliberately; whoever is present with the testator should advise him toward what is best and fairest and warn him against injustice.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن ذلك أن يوصي لابن بنته ليزيد نصيب بنته؛ فللقائم على الوصية إصلاح الخطأ وتبديل الجائر بما هو أعدل، بحيث يُراعى الشرع ومقصود الميت معاً.",
+      "en": "An example is bequeathing to a daughter's son so as to enlarge the daughter's share; the executor may correct the error and replace the unjust item with something fairer, so that both the law and the deceased's purpose are honored.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن لم يُنصح الموصي فينبغي الإصلاح بين الموصى إليهم والتوصل إلى العدل بينهم بالتراضي؛ فهذا قد فعل معروفاً عظيماً وليس عليه إثم كما على مبدل الوصية العادلة.",
+      "en": "If the testator was not advised, one should reconcile the beneficiaries and reach justice among them by mutual consent; such a person has done a great good and bears no sin, unlike one who alters a just will.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله غفور رحيم: ومن سامح سامحه الله؛ وقال ﷺ: إن الرجل ليعمل بعمل أهل الخير سبعين سنة فإذا أوصى حاف في وصيته فيُختم له بشر عمله فيدخل النار.",
+      "en": "Allah is Forgiving and Merciful: whoever forgives is forgiven by Allah; and the Prophet said a man may do the deeds of the righteous for seventy years, then wrong others in his will, so his deeds are sealed with the worst of them and he enters the Fire.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

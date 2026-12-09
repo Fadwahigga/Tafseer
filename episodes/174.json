@@ -1,0 +1,68 @@
+{
+  "id": 174,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:167",
+  "ayah_text_ar": "وَقَالَ ٱلَّذِينَ ٱتَّبَعُوا۟ لَوْ أَنَّ لَنَا كَرَّةً فَنَتَبَرَّأَ مِنْهُمْ كَمَا تَبَرَّءُوا۟ مِنَّا ۗ كَذَٰلِكَ يُرِيهِمُ ٱللَّهُ أَعْمَـٰلَهُمْ حَسَرَٰتٍ عَلَيْهِمْ ۖ وَمَا هُم بِخَـٰرِجِينَ مِنَ ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:167, retrieved 2026-12-09.",
+  "translation_en": "Those who followed will say, \"If only we had another turn [at worldly life] so we could disassociate ourselves from them as they have disassociated themselves from us.\" Thus will Allāh show them their deeds as regrets upon them. And they are never to emerge from the Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لو أن لنا كرة | تفسير البقرة (167)",
+  "title_en": "If only we could return | Tafsir of Al-Baqarah (167)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:167/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:167",
+      "retrieved": "2026-12-09",
+      "excerpt": "وحينئذ يتمنى التابعون أن يردوا إلى الدنيا فيتبرأوا من متبوعيهم, بأن يتركوا الشرك بالله, ويُقبلوا على إخلاص العمل لله ... وهيهات, فات الأمر, وليس الوقت وقت إمهال وإنظار، ومع هذا, فهم كَذَبَةٌ, فلو ردوا لعادوا لما نهوا عنه ... فرأس المتبوعين على الشر, إبليس, ومع هذا يقول لأتباعه لما قضي الأمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:167/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:165, 2:166, 2:167",
+      "retrieved": "2026-12-09",
+      "excerpt": "But they utter a lie in this regard, because if they were given the chance to go back, they would only return to what they were prohibited from doing ... meaning, their works will vanish and disappear ... (And they will never get out of the Fire.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحينئذ يتمنى التابعون أن يُردوا إلى الدنيا فيتبرؤوا من متبوعيهم، بأن يتركوا الشرك بالله ويقبلوا على إخلاص العمل لله.",
+      "en": "Then the followers wish to be returned to the world to disown those they followed, by leaving shirk and devoting their deeds sincerely to Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهيهات، فات الأمر وليس الوقت وقت إمهال؛ ومع هذا فهم كذبة، فلو رُدوا لعادوا لما نُهوا عنه.",
+      "en": "But it is too late; the matter is over and this is no time for respite; moreover they are lying, for if they were sent back they would return to what they were forbidden.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورأس المتبوعين على الشر إبليس، ومع هذا يقول لأتباعه لما قضي الأمر: إن الله وعدكم وعد الحق ووعدتكم فأخلفتكم، فلا تلوموني ولوموا أنفسكم.",
+      "en": "The chief of those followed in evil is Iblis, yet when the matter is settled he tells his followers: Allah promised you a true promise and I promised you and broke it, so do not blame me, blame yourselves.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كذلك يريهم الله أعمالهم حسرات عليهم: تذهب أعمالهم وتتلاشى، وما هم بخارجين من النار.",
+      "en": "Thus Allah shows them their deeds as regrets: their deeds vanish and come to nothing, and they will never leave the Fire.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

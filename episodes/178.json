@@ -1,0 +1,69 @@
+{
+  "id": 178,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:171",
+  "ayah_text_ar": "وَمَثَلُ ٱلَّذِينَ كَفَرُوا۟ كَمَثَلِ ٱلَّذِى يَنْعِقُ بِمَا لَا يَسْمَعُ إِلَّا دُعَآءً وَنِدَآءً ۚ صُمٌّۢ بُكْمٌ عُمْىٌ فَهُمْ لَا يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:171, retrieved 2026-12-09.",
+  "translation_en": "The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries [i.e., cattle or sheep] - deaf, dumb and blind, so they do not understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "صم بكم عمي | تفسير البقرة (171)",
+  "title_en": "Deaf, dumb and blind | Tafsir of Al-Baqarah (171)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:171/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:171",
+      "retrieved": "2026-12-09",
+      "excerpt": "أخبر تعالى, أن مثلهم عند دعاء الداعي لهم إلى الإيمان كمثل البهائم التي ينعق لها راعيها, وليس لها علم بما يقول راعيها ومناديها ... فهم يسمعون مجرد الصوت, الذي تقوم به عليهم الحجة, ولكنهم لا يفقهونه فقها ينفعهم ... فلهذا كانوا صما, لا يسمعون الحق سماع فهم وقبول, عميا, لا ينظرون نظر اعتبار, بكما, فلا ينطقون بما فيه خير لهم ... وأنه لو اتصف بالمكر والخديعة والدهاء, فإنه من أسفه السفهاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:171/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:170, 2:171",
+      "retrieved": "2026-12-09",
+      "excerpt": "if the shepherd heralds them or calls them to what benefits them, they would not understand what is actually being said to them, for they only hear unintelligible sounds ... means, they are deaf, as they do not hear the truth; mute, as they do not utter it; and blind, as they do not see or recognize its path and way"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مثل الذين كفروا عند دعاء الداعي لهم إلى الإيمان كمثل البهائم التي ينعق لها راعيها، وليس لها علم بما يقول راعيها ومناديها.",
+      "en": "The disbelievers, when a caller calls them to faith, are like cattle at which the shepherd shouts, with no understanding of what their shepherd and caller says.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم يسمعون مجرد الصوت الذي تقوم به عليهم الحجة، ولكنهم لا يفقهونه فقهاً ينفعهم.",
+      "en": "They hear only the sound, by which the proof is established against them, but do not grasp it in a way that benefits them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلهذا كانوا صماً لا يسمعون الحق سماع فهم وقبول، عمياً لا ينظرون نظر اعتبار، بكماً لا ينطقون بما فيه خير لهم.",
+      "en": "So they are deaf, not hearing the truth with understanding and acceptance, blind, not looking with reflection, and dumb, not speaking what would do them good.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم لا يعقلون: من دُعي إلى الرشاد ونُهي عن اقتحام العذاب فعصى الناصح واقتحم النار على بصيرة، فإنه لو اتصف بالمكر والدهاء فهو من أسفه السفهاء.",
+      "en": "So they do not understand: one called to right guidance and warned against rushing into punishment, who defies the adviser and plunges into the Fire knowingly, is among the most foolish of fools even if he is cunning and shrewd.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

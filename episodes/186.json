@@ -1,0 +1,70 @@
+{
+  "id": 186,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:179",
+  "ayah_text_ar": "وَلَكُمْ فِى ٱلْقِصَاصِ حَيَوٰةٌ يَـٰٓأُو۟لِى ٱلْأَلْبَـٰبِ لَعَلَّكُمْ تَتَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:179, retrieved 2026-12-09.",
+  "translation_en": "And there is for you in legal retribution [saving of] life, O you [people] of understanding, that you may become righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولكم في القصاص حياة | تفسير البقرة (179)",
+  "title_en": "In retribution there is life | Tafsir of Al-Baqarah (179)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:179/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:179",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: تنحقن بذلك الدماء, وتنقمع به الأشقياء, لأنَّ من عرف أنه مقتول إذا قتل, لا يكاد يصدر منه القتل ... فلو كانت عقوبة القاتل غير القتل, لم يحصل انكفاف الشر, الذي يحصل بالقتل ... ولما كان هذا الحكم, لا يعرف حقيقته, إلا أهل العقول الكاملة والألباب الثقيلة, خصهم بالخطاب دون غيرهم ... وهذا يدل على أن الله تعالى, يحب من عباده, أن يعملوا أفكارهم وعقولهم, في تدبر ما في أحكامه من الحكم ... أوجب له ذلك أن ينقاد لأمر الله, ويعظم معاصيه فيتركها, فيستحق بذلك أن يكون من المتقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:179/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:178, 2:179",
+      "retrieved": "2026-12-09",
+      "excerpt": "In previous Books, there is a statement that killing stops further killing! This meaning came in much clearer and eloquent terms in the Qur'an ... Allah made the Law of equality a `life'. Hence, how many a man who thought about killing, but this Law prevented him from killing for fear that he will be killed in turn ... Taqwa (mentioned in the Ayah) is a word that means doing all acts of obedience and refraining from all prohibitions"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولكم في القصاص حياة: تُحقن به الدماء وتُقمع به الأشقياء، لأن من عرف أنه مقتول إذا قتل لا يكاد يصدر منه القتل.",
+      "en": "In retribution there is life for you: blood is spared by it and the wicked restrained, because one who knows he will be killed if he kills hardly ever kills.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أبو العالية: جعل الله القصاص حياة، فكم من رجل همّ بالقتل فمنعه هذا الحكم مخافة أن يُقتل؛ فلو كانت عقوبة القاتل غير القتل لم يحصل انكفاف الشر.",
+      "en": "Abu al-Aliyah said: Allah made retribution a life; how many a man intended to kill but this law held him back for fear of being killed; had the killer's penalty been anything else, evil would not be restrained.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يا أولي الألباب: لما كان هذا الحكم لا يعرف حقيقته إلا أهل العقول الكاملة خصهم بالخطاب؛ وهذا يدل على أن الله يحب من عباده أن يعملوا عقولهم في تدبر ما في أحكامه من الحكم.",
+      "en": "O people of understanding: since only those of complete minds grasp the truth of this ruling, He addressed them in particular; it shows that Allah loves His servants to use their minds in pondering the wisdom in His rulings.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لعلكم تتقون: من عرف ربه وعرف ما في شرعه من الحكم العظيمة أوجب له ذلك أن ينقاد لأمر الله ويترك معاصيه فيكون من المتقين؛ والتقوى فعل الطاعات كلها وترك المحرمات كلها.",
+      "en": "That you may be God-conscious: whoever knows his Lord and the great wisdom in His law is moved to submit to Allah's command and leave sin, and so joins the God-conscious; taqwa is doing all acts of obedience and leaving all that is forbidden.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

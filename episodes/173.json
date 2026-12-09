@@ -1,0 +1,68 @@
+{
+  "id": 173,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:166",
+  "ayah_text_ar": "إِذْ تَبَرَّأَ ٱلَّذِينَ ٱتُّبِعُوا۟ مِنَ ٱلَّذِينَ ٱتَّبَعُوا۟ وَرَأَوُا۟ ٱلْعَذَابَ وَتَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:166, retrieved 2026-12-09.",
+  "translation_en": "[And they should consider that] when those who have been followed disassociate themselves from those who followed [them], and they [all] see the punishment, and cut off from them are the ties [of relationship],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تبرأ الذين اتبعوا | تفسير البقرة (166)",
+  "title_en": "The followed disown the followers | Tafsir of Al-Baqarah (166)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:166/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:166",
+      "retrieved": "2026-12-09",
+      "excerpt": "وتبرأ المتبوعون من التابعين, وتقطعت بينهم الوصل, التي كانت في الدنيا, لأنها كانت لغير الله, وعلى غير أمر الله ... وأن أعمالهم التي يؤملون نفعها وحصول نتيجتها, انقلبت عليهم حسرة وندامة ... وهذا بخلاف من تعلق بالله الملك الحق المبين, وأخلص العمل لوجهه, ورجا نفعه، فهذا قد وضع الحق في موضعه, فكانت أعماله حقا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:166/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:165, 2:166, 2:167",
+      "retrieved": "2026-12-09",
+      "excerpt": "the angels, whom they used to claim that they worshipped, declare their innocence of them in the Hereafter ... The Jinn will also disown the disbelievers who worshipped them ... meaning, when they see Allah's torment, their power and means of salvation are all cut off ... meaning the friendship"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ تبرأ المتبوعون من التابعين، وتقطعت بينهم الوصل التي كانت في الدنيا، لأنها كانت لغير الله وعلى غير أمر الله.",
+      "en": "When the followed disown their followers, and the bonds they had in this world are severed, because those bonds were for other than Allah and not by His command.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالملائكة الذين زعموا عبادتهم يتبرؤون منهم في الآخرة، والجن كذلك يتبرؤون ممن عبدهم ويجحدون عبادتهم.",
+      "en": "The angels whom they claimed to worship disown them in the Hereafter, and the jinn likewise disown those who worshipped them and deny that worship.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورأوا العذاب وتقطعت بهم الأسباب: انقطعت عنهم كل وسيلة وحيلة للنجاة؛ قال ابن عباس: الأسباب المودة؛ وانقلبت أعمالهم التي كانوا يؤملون نفعها حسرة وندامة.",
+      "en": "They see the punishment and every means is cut off from them: every path and device of escape is gone; Ibn Abbas said the means are the friendships; and the deeds they hoped would help them turn to regret and remorse.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا بخلاف من تعلق بالله الملك الحق المبين وأخلص العمل لوجهه، فهذا قد وضع الحق في موضعه، فكانت أعماله حقاً وفاز بنتيجة عمله.",
+      "en": "Unlike one who attaches himself to Allah, the true and manifest King, and devotes his deeds to Him alone; he has put truth in its place, so his deeds are true and he wins their fruit.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

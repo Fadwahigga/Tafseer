@@ -1,0 +1,69 @@
+{
+  "id": 191,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:184",
+  "ayah_text_ar": "أَيَّامًا مَّعْدُودَٰتٍ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:184, retrieved 2026-12-09.",
+  "translation_en": "[Fasting for] a limited number of days. So whoever among you is ill or on a journey [during them] - then an equal number of other days [are to be made up]. And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]. And whoever volunteers good [i.e., excess] - it is better for him. But to fast is best for you, if you only knew.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أياماً معدودات | تفسير البقرة (184)",
+  "title_en": "A limited number of days | Tafsir of Al-Baqarah (184)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:184/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:184",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: قليلة في غاية السهولة ... وذلك للمشقة, في الغالب, رَخَّص الله لهما, في الفطر ... فيه دليل على أنه يقضي عدد أيام رمضان, كاملا كان, أو ناقصا, وعلى أنه يجوز أن يقضي أياما قصيرة باردة, عن أيام طويلة حارة كالعكس ... وهذا في ابتداء فرض الصيام, لما كانوا غير معتادين للصيام, وكان فرضه حتما, فيه مشقة عليهم, دَرَّجَهُم الرَّبُّ الحكيم, بأسهل طريق ... أي: يتكلفونه، ويشق عليهم مشقة غير محتملة, كالشيخ الكبير, فدية عن كل يوم مسكين وهذا هو الصحيح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:184/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:183, 2:184",
+      "retrieved": "2026-12-09",
+      "excerpt": "those who did not wish to fast, used to pay the Fidyah (feeding a poor person for each day they did not fast) until the following Ayah (2:185) was revealed abrogating the previous Ayah ... (This Ayah) was not abrogated, it is for the old man and the old woman who are able to fast with difficulty, but choose instead to feed a poor person for every day (they do not fast) ... The same ruling applies for the pregnant and breast-feeding women if they fear for themselves or their children or fetuses"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أياماً معدودات: قليلة في غاية السهولة؛ ثم سهّل تسهيلاً آخر: فمن كان مريضاً أو على سفر فعدة من أيام أخر، رخص الله لهما في الفطر للمشقة في الغالب.",
+      "en": "A limited number of days: few and very easy; then He eased it further: whoever is ill or travelling makes up an equal number of other days, for Allah allowed them to break the fast because of the usual hardship.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي قوله فعدة من أيام دليل على أنه يقضي عدد أيام رمضان كاملاً أو ناقصاً، وأنه يجوز أن يقضي أياماً قصيرة باردة عن أيام طويلة حارة وبالعكس.",
+      "en": "The words an equal number of other days show that one makes up the exact count of Ramadan's days, and that short cold days may be made up for long hot ones and the reverse.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعلى الذين يطيقونه فدية طعام مسكين: كان هذا في ابتداء فرض الصيام، درّجهم الرب الحكيم بأسهل طريق وخيّر المطيق بين الصوم وهو أفضل أو الإطعام، ثم نُسخ بقوله: فمن شهد منكم الشهر فليصمه.",
+      "en": "Those able to fast may instead feed a poor person: this was at the start of the obligation, when the Wise Lord eased them in gently and let the able choose between fasting, which is better, and feeding; it was then abrogated by whoever witnesses the month must fast it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: ليست منسوخة، هي للشيخ الكبير والمرأة الكبيرة اللذين يشق عليهما الصوم فيطعمان عن كل يوم مسكيناً؛ وكان أنس لما كبر يطعم؛ وكذلك الحامل والمرضع إذا خافتا.",
+      "en": "Ibn Abbas said it is not abrogated but applies to the old man and old woman who find fasting too hard, who feed a poor person for each day; Anas fed the poor when he grew old; the same applies to the pregnant and nursing woman who fear harm.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

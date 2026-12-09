@@ -1,0 +1,75 @@
+{
+  "id": 185,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:178",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلْقِصَاصُ فِى ٱلْقَتْلَى ۖ ٱلْحُرُّ بِٱلْحُرِّ وَٱلْعَبْدُ بِٱلْعَبْدِ وَٱلْأُنثَىٰ بِٱلْأُنثَىٰ ۚ فَمَنْ عُفِىَ لَهُۥ مِنْ أَخِيهِ شَىْءٌ فَٱتِّبَاعٌۢ بِٱلْمَعْرُوفِ وَأَدَآءٌ إِلَيْهِ بِإِحْسَـٰنٍ ۗ ذَٰلِكَ تَخْفِيفٌ مِّن رَّبِّكُمْ وَرَحْمَةٌ ۗ فَمَنِ ٱعْتَدَىٰ بَعْدَ ذَٰلِكَ فَلَهُۥ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:178, retrieved 2026-12-09.",
+  "translation_en": "O you who have believed, prescribed for you is legal retribution for those murdered - the free for the free, the slave for the slave, and the female for the female. But whoever overlooks from his brother [i.e., the killer] anything, then there should be a suitable follow-up and payment to him [i.e., the deceased's heir or legal representative] with good conduct. This is an alleviation from your Lord and a mercy. But whoever transgresses after that will have a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كتب عليكم القصاص | تفسير البقرة (178)",
+  "title_en": "Retribution is prescribed | Tafsir of Al-Baqarah (178)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:178/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:178",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: المساواة فيه, وأن يُقتل القاتل على الصفة, التي قُتِلَ عليها المقتول, إقامةً للعدل والقسط بين العباد ... أي: عفا ولي المقتول عن القاتل إلى الدية, أو عفا بعض الأولياء, فإنه يسقط القصاص, وتجب الدية ... من غير أن يشق عليه, ولا يحمله ما لا يُطيق, بل يحسن الاقتضاء والطلب, ولا يحرجه ... من غير مطل ولا نقص, ولا إساءة فعلية أو قولية ... ترقيق وحث على العفو إلى الدية، وأحسن من ذلك العفو مجانا ... دليل على أن القاتل لا يكفر, لأن المراد بالأخوة هنا أخوة الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:178/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:178, 2:179",
+      "retrieved": "2026-12-09",
+      "excerpt": "when a person from Nadir kills a person from Quraizah, he is not killed in retaliation, but only pays a hundred Wasq of dates. However, when a person from Quraizah kills a Nadir man, he would be killed for him ... Allah had mercy on this Ummah by giving them the Diyah which was not allowed for any nation before it ... those who kill in retaliation after taking the Diyah or accepting it, they will suffer a painful and severe torment from Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كتب عليكم القصاص في القتلى: المساواة فيه، وأن يُقتل القاتل على الصفة التي قُتل عليها المقتول، إقامة للعدل والقسط بين العباد.",
+      "en": "Retribution for the slain is prescribed for you: equality in it, that the killer be put to death in the manner he killed, establishing justice and fairness among people.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان بنو النضير في الجاهلية إذا قتل أحدهم قرظياً لم يُقتل به وإنما يدفع مائة وسق من التمر، وإذا قتل القرظي نضيرياً قُتل به؛ فأمر الله بالعدل في القصاص.",
+      "en": "In the age of ignorance, when a man of Nadir killed a man of Qurayzah he was not put to death but paid a hundred loads of dates, yet when a man of Qurayzah killed a man of Nadir he was put to death; so Allah commanded justice in retribution.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن عُفي له من أخيه شيء: عفا ولي المقتول عن القاتل إلى الدية فيسقط القصاص وتجب الدية؛ فعلى الولي اتباع بالمعروف من غير مشقة، وعلى القاتل أداء بإحسان من غير مطل ولا نقص.",
+      "en": "If the killer is pardoned by his brother for blood money, retribution lapses and the blood money is due; the heir must then claim it kindly without hardship, and the killer must pay it well, without delay or shortfall.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك تخفيف من ربكم ورحمة: قال قتادة: رحم الله هذه الأمة بالدية، فأهل التوراة كان القصاص أو العفو ولا دية، وأهل الإنجيل كان العفو، وهذه الأمة خُيرت؛ وقوله أخيه حث على العفو ودليل أن القاتل لا يكفر.",
+      "en": "An alleviation and mercy from your Lord: Qatadah said Allah showed this nation mercy with blood money; the people of the Torah had only retribution or pardon, the people of the Gospel only pardon, while this nation may choose; calling him a brother urges pardon and shows the killer is not a disbeliever.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن اعتدى بعد ذلك: من قتل القاتل بعد أخذ الدية أو قبولها، فله عذاب أليم.",
+      "en": "Whoever transgresses after that, killing the killer after taking or accepting the blood money, will have a painful punishment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

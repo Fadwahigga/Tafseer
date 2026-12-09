@@ -1,0 +1,69 @@
+{
+  "id": 187,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:180",
+  "ayah_text_ar": "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:180, retrieved 2026-12-09.",
+  "translation_en": "Prescribed for you when death approaches [any] one of you if he leaves wealth [is that he should make] a bequest for the parents and near relatives according to what is acceptable - a duty upon the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الوصية للوالدين والأقربين | تفسير البقرة (180)",
+  "title_en": "The bequest for parents and relatives | Tafsir of Al-Baqarah (180)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:180/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:180",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: أسبابه, كالمرض المشرف على الهلاك, وحضور أسباب المهالك ... وهو المال الكثير عرفا, فعليه أن يوصي لوالديه وأقرب الناس إليه بالمعروف, على قدر حاله من غير سرف ... واعلم أن جمهور المفسرين يرون أن هذه الآية منسوخة بآية المواريث ... والأحسن في هذا أن يقال: إن هذه الوصية للوالدين والأقربين مجملة, ردها الله تعالى إلى العرف الجاري"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:180/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:180, 2:181, 2:182",
+      "retrieved": "2026-12-09",
+      "excerpt": "(Allah has given each heir his fixed share. So there is no will for a deserving heir.) ... It is recommended that the remaining relatives who do not have a designated fixed share of the inheritance, be willed up to a third ... (It is not permissible for any Muslim who has something to will to stay for two nights without having his last will and testament written and kept ready with him.) ... Yes, one-third, yet even one-third is too much. It is better for you to leave your inheritors wealthy than to leave them poor, begging from others"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كتب عليكم إذا حضر أحدكم الموت: أسبابه كالمرض المشرف على الهلاك، إن ترك خيراً وهو المال الكثير عرفاً، أن يوصي لوالديه وأقرب الناس إليه بالمعروف على قدر حاله من غير سرف.",
+      "en": "Prescribed for you when death approaches, meaning its causes such as a mortal illness, if one leaves wealth, meaning what custom counts as much, is a bequest to parents and nearest relatives in fairness, according to his means, without excess.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويرى جمهور المفسرين أن هذه الآية منسوخة بآية المواريث؛ قال ﷺ: إن الله قد أعطى كل ذي حق حقه فلا وصية لوارث.",
+      "en": "Most commentators hold that this verse was abrogated by the verse of inheritance; the Prophet said: Allah has given every rightful heir his share, so there is no bequest for an heir.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والأحسن أن يقال: إن هذه الوصية مجملة ردها الله إلى العرف، ثم قدر الله للوارثين حقهم في آيات المواريث، وبقي الحكم فيمن لم يرث من الأقارب فيُوصى لهم وهم أحق الناس ببره.",
+      "en": "The better view is that this bequest was general and left to custom, then Allah fixed the heirs' shares in the inheritance verses, and the ruling remains for relatives who do not inherit, who should be remembered in the will as those most deserving of kindness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ﷺ: ما حق امرئ مسلم له شيء يوصي فيه يبيت ليلتين إلا ووصيته مكتوبة عنده؛ وقال لسعد: الثلث والثلث كثير، إنك أن تذر ورثتك أغنياء خير من أن تذرهم عالة يتكففون الناس.",
+      "en": "The Prophet said: no Muslim who has something to bequeath should pass two nights without his will written beside him; and he told Sa'd: a third, and a third is much; to leave your heirs rich is better than leaving them poor, begging from people.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

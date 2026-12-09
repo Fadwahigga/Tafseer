@@ -1,0 +1,68 @@
+{
+  "id": 176,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:169",
+  "ayah_text_ar": "إِنَّمَا يَأْمُرُكُم بِٱلسُّوٓءِ وَٱلْفَحْشَآءِ وَأَن تَقُولُوا۟ عَلَى ٱللَّهِ مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:169, retrieved 2026-12-09.",
+  "translation_en": "He only orders you to evil and immorality and to say about Allāh what you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن تقولوا على الله ما لا تعلمون | تفسير البقرة (169)",
+  "title_en": "Saying about Allah without knowledge | Tafsir of Al-Baqarah (169)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:169/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:169",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: الشر الذي يسوء صاحبه, فيدخل في ذلك, جميع المعاصي ... لأن الفحشاء من المعاصي, ما تناهى قبحه, كالزنا, وشرب الخمر, والقتل, والقذف, والبخل ونحو ذلك ... فمن وصف الله بغير ما وصف به نفسه, أو وصفه به رسوله, أو نفى عنه ما أثبته لنفسه, أو أثبت له ما نفاه عن نفسه, فقد قال على الله بلا علم ... ومن قال: إن الله أحل كذا, أو حرم كذا, أو أمر بكذا, أو نهى عن كذا, بغير بصيرة, فقد قال على الله بلا علم ... فالقول على الله بلا علم, من أكبر المحرمات, وأشملها, وأكبر طرق الشيطان التي يدعو إليها ... فلينظر العبد نفسه, مع أي الداعيين هو, ومن أي الحزبين؟ ... الذي لا يأمر إلا بالخير, ولا ينهى إلا عن الشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:169/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:168, 2:169",
+      "retrieved": "2026-12-09",
+      "excerpt": "He commands you to commit what is even worse, that is, saying about Allah without knowledge.' So this includes every innovator and disbeliever"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما يأمركم بالسوء: الشر الذي يسوء صاحبه فيدخل فيه جميع المعاصي؛ والفحشاء: ما تناهى قبحه من المعاصي كالزنا وشرب الخمر والقتل والقذف.",
+      "en": "He only commands you to evil, the wrong that harms its doer, which covers every sin; and immorality, the sins whose ugliness is extreme, like adultery, drinking, murder and slander.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأن تقولوا على الله ما لا تعلمون: فمن وصف الله بغير ما وصف به نفسه أو رسوله، أو نفى عنه ما أثبته لنفسه، فقد قال على الله بلا علم.",
+      "en": "And to say about Allah what you do not know: whoever describes Allah with other than what He or His Messenger described Him, or denies what He affirmed of Himself, has spoken about Allah without knowledge.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن قال: إن الله أحل كذا أو حرم كذا أو أمر بكذا بغير بصيرة فقد قال على الله بلا علم؛ وهو من أكبر المحرمات وأشملها وأكبر طرق الشيطان، ويدخل فيه كل مبتدع.",
+      "en": "Whoever says Allah permitted this, forbade that or commanded such without insight has spoken about Allah without knowledge; it is among the gravest and widest of sins and Satan's greatest path, and includes every innovator.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلينظر العبد نفسه مع أي الداعيين هو ومن أي الحزبين: أيتبع داعي الله الذي لا يأمر إلا بالخير ولا ينهى إلا عن الشر، أم داعي الشيطان الذي لا يأمر إلا بشر ولا ينهى إلا عن خير؟",
+      "en": "Let each servant consider which caller he is with and which party he belongs to: does he follow the caller of Allah, who commands only good and forbids only evil, or the caller of Satan, who commands only evil and forbids only good?",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

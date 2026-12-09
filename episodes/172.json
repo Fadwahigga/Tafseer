@@ -1,0 +1,70 @@
+{
+  "id": 172,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:165",
+  "ayah_text_ar": "وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادًا يُحِبُّونَهُمْ كَحُبِّ ٱللَّهِ ۖ وَٱلَّذِينَ ءَامَنُوٓا۟ أَشَدُّ حُبًّا لِّلَّهِ ۗ وَلَوْ يَرَى ٱلَّذِينَ ظَلَمُوٓا۟ إِذْ يَرَوْنَ ٱلْعَذَابَ أَنَّ ٱلْقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلْعَذَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:165, retrieved 2026-12-09.",
+  "translation_en": "And [yet], among the people are those who take other than Allāh as equals [to Him]. They love them as they [should] love Allāh. But those who believe are stronger in love for Allāh. And if only they who have wronged would consider [that] when they see the punishment, [they will be certain] that all power belongs to Allāh and that Allāh is severe in punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أشد حباً لله | تفسير البقرة (165)",
+  "title_en": "Stronger in love for Allah | Tafsir of Al-Baqarah (165)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:165/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:165",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: نظراء ومثلاء, يساويهم في الله بالعبادة والمحبة, والتعظيم والطاعة ... لا يُسوونهم بالله في الخلق والرزق والتدبير, وإنما يسوونهم به في العبادة, فيعبدونهم، ليقربوهم إليه ... لأنهم أخلصوا محبتهم له, وهؤلاء أشركوا بها، ولأنهم أحبوا من يستحق المحبة على الحقيقة, الذي محبته هي عين صلاح العبد وسعادته وفوزه ... أي: لعلموا علما جازما, أن القوة والقدرة لله كلها, وأن أندادهم ليس فيها من القوة شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:165/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:165, 2:166, 2:167",
+      "retrieved": "2026-12-09",
+      "excerpt": "(To appoint a rival to Allah while He Alone has created you.) ... Rather, they worship Him Alone, depend on Him and they seek help from Him for each and every need ... if these people knew what they will face and the terrible punishment they are to suffer because of their disbelief and Shirk (polytheism), then they would shun the deviation that they live by"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الناس من يتخذ من دون الله أنداداً: نظراء ومثلاء يساويهم بالله في العبادة والمحبة والتعظيم والطاعة؛ قال ﷺ: أعظم الذنب أن تجعل لله نداً وهو خلقك.",
+      "en": "Among people are those who take equals besides Allah, peers and likes whom they put level with Allah in worship, love, reverence and obedience; the Prophet said the greatest sin is to set up a rival to Allah while He alone created you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهؤلاء لا يسوّون أندادهم بالله في الخلق والرزق والتدبير، وإنما يسوّونهم به في العبادة، فيعبدونهم ليقربوهم إليه.",
+      "en": "These people do not put their rivals level with Allah in creating, providing and governing; they put them level with Him in worship, worshipping them to bring them near to Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذين آمنوا أشد حباً لله لأنهم أخلصوا محبتهم له، ولأنهم أحبوا من يستحق المحبة على الحقيقة، الذي محبته عين صلاح العبد وسعادته وفوزه؛ فيعبدونه وحده ويتوكلون عليه ويستعينون به.",
+      "en": "Those who believe are stronger in love for Allah because they devote their love to Him alone and love the One who truly deserves it, whose love is the very wellbeing, happiness and success of the servant; so they worship Him alone, rely on Him and seek His help.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو يرى الذين ظلموا إذ يرون العذاب: لعلموا علماً جازماً أن القوة والقدرة لله كلها وأن أندادهم ليس فيها من القوة شيء، ولو علموا ما ينتظرهم لتركوا ما هم عليه من الضلال.",
+      "en": "If only the wrongdoers could see when they see the punishment: they would know with certainty that all power belongs to Allah and that their rivals have none, and had they known what awaits them they would have abandoned their error.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

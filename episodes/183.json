@@ -1,0 +1,61 @@
+{
+  "id": 183,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:176",
+  "ayah_text_ar": "ذَٰلِكَ بِأَنَّ ٱللَّهَ نَزَّلَ ٱلْكِتَـٰبَ بِٱلْحَقِّ ۗ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِى ٱلْكِتَـٰبِ لَفِى شِقَاقٍۭ بَعِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:176, retrieved 2026-12-09.",
+  "translation_en": "That is [deserved by them] because Allāh has sent down the Book in truth. And indeed, those who differ over the Book are in extreme dissension.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نزل الكتاب بالحق | تفسير البقرة (176)",
+  "title_en": "He sent the Book in truth | Tafsir of Al-Baqarah (176)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:176/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:176",
+      "retrieved": "2026-12-09",
+      "excerpt": "المذكور, وهو مجازاته بالعدل, ومنعه أسباب الهداية, ممن أباها واختار سواها ... ما يدل على أن الله أنزله لهداية خلقه, وتبيين الحق من الباطل, والهدى من الضلال، فمن صرفه عن مقصوده, فهو حقيق بأن يجازى بأعظم العقوبة ... أي: وإن الذين اختلفوا في الكتاب, فآمنوا ببعضه, وكفروا ببعضه، والذين حرفوه وصرفوه على أهوائهم ومراداتهم ... بخلاف أهل الكتاب الذين آمنوا به, وحكموه في كل شيء, فإنهم اتفقوا وارتفقوا بالمحبة والاجتماع عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:176/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:174, 2:175, 2:176",
+      "retrieved": "2026-12-09",
+      "excerpt": "Their Books ordered them to announce the truth and to spread the knowledge, but instead, they defied the knowledge and rejected it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك المذكور، وهو مجازاته بالعدل ومنعه أسباب الهداية ممن أباها واختار سواها، بأن الله نزل الكتاب بالحق؛ ومن الحق مجازاة المحسن بإحسانه والمسيء بإساءته.",
+      "en": "That which was mentioned, His just recompense and His withholding the means of guidance from those who refused it and chose otherwise, is because Allah sent down the Book in truth; and part of truth is repaying the good for his good and the evil for his evil.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي قوله نزل الكتاب بالحق ما يدل على أن الله أنزله لهداية خلقه وتبيين الحق من الباطل، فمن صرفه عن مقصوده فهو حقيق بأن يجازى بأعظم العقوبة؛ وكتبهم أمرتهم بإظهار الحق فجحدوه.",
+      "en": "His sending the Book in truth shows He revealed it to guide His creation and separate truth from falsehood; whoever turns it from its purpose deserves the severest punishment, and their Books ordered them to proclaim the truth, yet they denied it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن الذين اختلفوا في الكتاب فآمنوا ببعضه وكفروا ببعضه، وحرّفوه على أهوائهم، لفي شقاق بعيد عن الحق؛ بخلاف الذين آمنوا به وحكّموه في كل شيء فإنهم اتفقوا واجتمعوا عليه.",
+      "en": "Those who differ over the Book, believing part and rejecting part, and twist it to their desires, are in dissension far from the truth; unlike those who believe in it and make it the judge in everything, who are united and gathered upon it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
