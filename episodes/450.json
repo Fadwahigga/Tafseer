@@ -1,0 +1,63 @@
+{
+  "id": 450,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:157",
+  "ayah_text_ar": "وَلَئِن قُتِلْتُمْ فِى سَبِيلِ ٱللَّهِ أَوْ مُتُّمْ لَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرَحْمَةٌ خَيْرٌ مِّمَّا يَجْمَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:157, retrieved 2026-12-10.",
+  "translation_en": "And if you are killed in the cause of Allāh or die - then forgiveness from Allāh and mercy are better than whatever they accumulate [in this world].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولئن قتلتم في سبيل الله أو متم لمغفرة من الله ورحمة | تفسير آل عمران (157)",
+  "title_en": "Killed or dying in Allah's cause, forgiveness awaits | Tafsir of Ali 'Imran (157)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:157/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:157",
+      "retrieved": "2026-12-10",
+      "excerpt": "ثم أخبر تعالى أن القتل في سبيله أو الموت فيه، ليس فيه نقص ولا محذور، وإنما هو مما ينبغي أن يتنافس فيه المتنافسون، لأنه سبب مفض وموصل إلى مغفرة الله ورحمته ... وذلك خير مما يجمع أهل الدنيا من دنياهم ... فيجازي كلا بعمله، فأين الفرار إلا إلى الله، وما للخلق عاصم إلا الاعتصام بحبل الله؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:157/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:156, 3:157, 3:158",
+      "retrieved": "2026-12-10",
+      "excerpt": "indicating that death and martyrdom in Allah's cause are a means of earning Allah's mercy, forgiveness and pleasure. ... This, indeed, is better than remaining in this life with its short lived delights. ... Furthermore, whoever dies or is killed will return to Allah, the Exalted and Most Honored, and He will reward him if he has done good deeds, or will punish him for his evil deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخبر الله أن القتل في سبيله أو الموت فيه ليس فيه نقص ولا محذور، وإنما هو مما ينبغي أن يتنافس فيه المتنافسون، لأنه سبب موصل إلى مغفرة الله ورحمته.",
+      "en": "Allah declares that being killed in His cause or dying in it carries no loss and nothing to fear. It is something worth competing for, because it is a path that leads to Allah's forgiveness and mercy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك خير مما يجمع أهل الدنيا من دنياهم: مغفرة ورحمة من الله خير من كل ما يجمعون، فالبقاء في الدنيا بلذاتها القليلة لا يقارن بذلك.",
+      "en": "That is better than all the people of this world gather of it: forgiveness and mercy from Allah outweigh everything they amass, and remaining in this life with its brief pleasures cannot compare.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكل من مات أو قتل بأي حالة فمرجعه إلى الله ليجازى بعمله، فمن أحسن جزي ومن أساء عوقب؛ فأين الفرار إلا إلى الله، وما للخلق عاصم إلا الاعتصام بحبل الله.",
+      "en": "Everyone who dies or is killed, in whatever state, returns to Allah to be repaid for his deeds, rewarded for good or punished for evil. Where is there to flee but to Allah, and what protects creation but holding fast to His rope?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

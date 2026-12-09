@@ -1,0 +1,70 @@
+{
+  "id": 448,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:155",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ تَوَلَّوْا۟ مِنكُمْ يَوْمَ ٱلْتَقَى ٱلْجَمْعَانِ إِنَّمَا ٱسْتَزَلَّهُمُ ٱلشَّيْطَـٰنُ بِبَعْضِ مَا كَسَبُوا۟ ۖ وَلَقَدْ عَفَا ٱللَّهُ عَنْهُمْ ۗ إِنَّ ٱللَّهَ غَفُورٌ حَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:155, retrieved 2026-12-10.",
+  "translation_en": "Indeed, those of you who turned back on the day the two armies met [at Uḥud] - it was Satan who caused them to slip because of some [blame] they had earned. But Allāh has already forgiven them. Indeed, Allāh is Forgiving and Forbearing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما استزلهم الشيطان ببعض ما كسبوا | تفسير آل عمران (155)",
+  "title_en": "Satan made them slip through some of what they earned | Tafsir of Ali 'Imran (155)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:155/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:155",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأنه من تسويل الشيطان، وأنه تسلط عليهم ببعض ذنوبهم. فهم الذين أدخلوه على أنفسهم، ومكنوه بما فعلوا من المعاصي، لأنها مركبه ومدخله ... فلو اعتصموا بطاعة ربهم لما كان له عليهم من سلطان. قال تعالى: { إن عبادي ليس لك عليهم سلطان } ... ثم أخبر أنه عفا عنهم بعدما فعلوا ما يوجب المؤاخذة، وإلا فلو واخذهم لاستأصلهم ... { حليم } لا يعاجل من عصاه، بل يستأني به، ويدعوه إلى الإنابة إليه، والإقبال عليه. ثم إن تاب وأناب قبل منه، وصيره كأنه لم يجر منه ذنب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:155/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:154, 3:155",
+      "retrieved": "2026-12-10",
+      "excerpt": "because of some of their previous errors. Indeed, some of the Salaf said, \"The reward of the good deed includes being directed to another good deed that follows it, while the retribution of sin includes committing another sin that follows it.\" ... `As for his statement, `I did not run away during Uhud,' how can he blame me for an error that Allah has already forgiven. Allah said, ... He forgives sins, pardons and exonerates His creatures."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن حال الذين انهزموا يوم أحد وما أوجب لهم الفرار: أنه من تسويل الشيطان، وأنه تسلط عليهم ببعض ذنوبهم، فهم الذين أدخلوه على أنفسهم بما فعلوا من المعاصي.",
+      "en": "Allah tells of those who turned back at Uhud and what led them to flee: it was Satan's prompting, and he gained a hold over them through some of their sins. They let him in through the disobedience they had committed.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلو اعتصموا بطاعة ربهم لما كان له عليهم من سلطان، قال تعالى: إن عبادي ليس لك عليهم سلطان.",
+      "en": "Had they held fast to obeying their Lord, Satan would have had no power over them, as Allah said: over My servants you have no authority.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولقد عفا الله عنهم بعدما فعلوا ما يوجب المؤاخذة، ولو آخذهم لاستأصلهم؛ ولما عاتب الوليد عبد الرحمن بن عوف، قال عثمان: كيف يعيب علي ذنبا قد عفا الله عنه؟ وتلا هذه الآية.",
+      "en": "Allah pardoned them after they had done what warranted blame, and had He taken them to task He would have wiped them out. When al-Walid faulted Abdur-Rahman ibn Awf, Uthman replied: how can he blame me for an error Allah has already forgiven? And he recited this verse.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله غفور للمذنبين بما يوفقهم له من التوبة والاستغفار والمصائب المكفرة، حليم لا يعاجل من عصاه بل يستأني به ويدعوه إلى الإنابة؛ فإن تاب قبل منه وصيره كأنه لم يجر منه ذنب.",
+      "en": "Allah is Forgiving to sinners through the repentance, seeking of forgiveness and expiating trials He grants them, and Forbearing, not hastening to punish the disobedient but giving time and calling them to return. If one repents He accepts him and makes him as though no sin ever came from him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 443,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:150",
+  "ayah_text_ar": "بَلِ ٱللَّهُ مَوْلَىٰكُمْ ۖ وَهُوَ خَيْرُ ٱلنَّـٰصِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:150, retrieved 2026-12-10.",
+  "translation_en": "But Allāh is your protector, and He is the best of helpers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل الله مولاكم وهو خير الناصرين | تفسير آل عمران (150)",
+  "title_en": "Allah is your protector, the best of helpers | Tafsir of Ali 'Imran (150)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:150/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:150",
+      "retrieved": "2026-12-10",
+      "excerpt": "ثم أخبر أنه مولاهم وناصرهم، ففيه إخبار لهم بذلك، وبشارة بأنه سيتولى أمورهم بلطفه، ويعصمهم من أنواع الشرور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:150/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:149, 3:150, 3:151, 3:152, 3:153",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Nay, Allah is your protector, and He is the best of helpers). ... Allah also commands the believers to obey Him, take Him as their protector, seek His aid and trust in Him. ... Allah next conveys the good news that He will put fear of the Muslims, and feelings of subordination to the Muslims in the hearts of their disbelieving enemies, because of their Kufr and Shirk."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخبر الله أنه مولى المؤمنين وناصرهم، ففيه إخبار لهم بذلك وبشارة بأنه سيتولى أمورهم بلطفه ويعصمهم من أنواع الشرور.",
+      "en": "Allah declares that He is the believers' protector and helper, telling them so and giving them good news that He will manage their affairs with His gentleness and shield them from every kind of harm.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مقابل طاعة الكافرين يأمر الله المؤمنين بطاعته واتخاذه وليا والاستعانة به والتوكل عليه، فلا يرجى النصر من غيره.",
+      "en": "In place of obeying the disbelievers, Allah commands the believers to obey Him, take Him as protector, seek His aid and trust in Him, so victory is not hoped for from anyone else.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم بشر الله المؤمنين بأنه سيلقي في قلوب أعدائهم الكافرين الخوف والذلة لهم بسبب كفرهم وشركهم، كما تبينه الآية التالية.",
+      "en": "Then Allah gives the believers good news that He will put fear of them and a sense of subordination in the hearts of their disbelieving enemies because of their disbelief and idolatry, as the next verse explains.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

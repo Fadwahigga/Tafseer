@@ -1,0 +1,61 @@
+{
+  "id": 440,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:147",
+  "ayah_text_ar": "وَمَا كَانَ قَوْلَهُمْ إِلَّآ أَن قَالُوا۟ رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:147, retrieved 2026-12-10.",
+  "translation_en": "And their words were not but that they said, \"Our Lord, forgive us our sins and the excess [committed] in our affairs and plant firmly our feet and give us victory over the disbelieving people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا | تفسير آل عمران (147)",
+  "title_en": "Our Lord, forgive us our sins and our excess | Tafsir of Ali 'Imran (147)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:147/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:147",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ وما كان قولهم } أي: في تلك المواطن الصعبة { إلا أن قالوا ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا } والإسراف: هو مجاوزة الحد إلى ما حرم ... علموا أن الذنوب والإسراف من أعظم أسباب الخذلان، وأن التخلي منها من أسباب النصر، فسألوا ربهم مغفرتها ... فجمعوا بين الصبر وترك ضده، والتوبة والاستغفار، والاستنصار بربهم، لا جرم أن الله نصرهم، وجعل لهم العاقبة في الدنيا والآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:147/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:144, 3:145, 3:146, 3:147, 3:148",
+      "retrieved": "2026-12-10",
+      "excerpt": "(And Allah loves the patient. And they said nothing but: \"Our Lord! Forgive us our sins and our transgressions, establish our feet firmly, and give us victory over the disbelieving folk.\") 3:146-147, and this was the statement that they kept repeating."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما كان قولهم في تلك المواطن الصعبة إلا أن قالوا: ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا؛ والإسراف مجاوزة الحد إلى ما حرم.",
+      "en": "In those hard moments their only words were: our Lord, forgive us our sins and our excess in our affairs. Excess means crossing the limit into what is forbidden.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "علموا أن الذنوب والإسراف من أعظم أسباب الخذلان، وأن التخلي منها من أسباب النصر، فسألوا ربهم مغفرتها.",
+      "en": "They knew that sins and excess are among the greatest causes of defeat, and that shedding them is a cause of victory, so they asked their Lord to forgive them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم لم يتكلوا على صبرهم، بل اعتمدوا على الله وسألوه أن يثبت أقدامهم عند لقاء الأعداء وأن ينصرهم؛ فجمعوا بين الصبر والتوبة والاستنصار بربهم، لا جرم أن الله نصرهم وجعل لهم العاقبة في الدنيا والآخرة.",
+      "en": "Then they did not rely on their own patience but leaned on Allah, asking Him to plant their feet firm when meeting the enemy and to grant them victory. They joined patience, repentance and seeking help from their Lord, so no wonder Allah gave them victory and the good end in both worlds.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

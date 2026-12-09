@@ -1,0 +1,62 @@
+{
+  "id": 435,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:142",
+  "ayah_text_ar": "أَمْ حَسِبْتُمْ أَن تَدْخُلُوا۟ ٱلْجَنَّةَ وَلَمَّا يَعْلَمِ ٱللَّهُ ٱلَّذِينَ جَـٰهَدُوا۟ مِنكُمْ وَيَعْلَمَ ٱلصَّـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:142, retrieved 2026-12-10.",
+  "translation_en": "Or do you think that you will enter Paradise while Allāh has not yet made evident those of you who fight in His cause and made evident those who are steadfast?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أم حسبتم أن تدخلوا الجنة ولما يعلم الله الذين جاهدوا | تفسير آل عمران (142)",
+  "title_en": "Did you think you would enter Paradise untested? | Tafsir of Ali 'Imran (142)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:142/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:142",
+      "retrieved": "2026-12-10",
+      "excerpt": "هذا استفهام إنكاري، أي: لا تظنوا، ولا يخطر ببالكم أن تدخلوا الجنة من دون مشقة واحتمال المكاره في سبيل الله وابتغاء مرضاته ... فإن الجنة أعلى المطالب، وأفضل ما به يتنافس المتنافسون، وكلما عظم المطلوب عظمت وسيلته، والعمل الموصل إليه، فلا يوصل إلى الراحة إلا بترك الراحة، ولا يدرك النعيم إلا بترك النعيم ... ولكن مكاره الدنيا التي تصيب العبد في سبيل الله عند توطين النفس لها، وتمرينها عليها ومعرفة ما تئول إليه، تنقلب عند أرباب البصائر منحا يسرون بها، ولا يبالون بها، وذلك فضل الله يؤتيه من يشاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:142/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:137, 3:138, 3:139, 3:140, 3:141, 3:142, 3:143",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Ayah asks, do you think that you will enter Paradise without being tested with warfare and hardships ... (Or think you that you will enter Paradise without such (trials) as came to those who passed away before you They were afflicted with severe poverty and ailments and were so shaken. ..) 2:214."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم حسبتم أن تدخلوا الجنة: استفهام إنكاري، أي لا تظنوا أن تدخلوا الجنة من دون مشقة واحتمال المكاره في سبيل الله وابتغاء مرضاته.",
+      "en": "Did you think you would enter Paradise? A question of denial: do not imagine you will enter Paradise without hardship and bearing what is hateful in Allah's cause, seeking His pleasure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الجنة أعلى المطالب، وكلما عظم المطلوب عظمت وسيلته والعمل الموصل إليه؛ فلا يوصل إلى الراحة إلا بترك الراحة، ولا يدرك النعيم إلا بترك النعيم.",
+      "en": "Paradise is the highest of goals, and the greater the goal, the greater the means and the work that lead to it. Rest is not reached except by giving up rest, and bliss is not gained except by giving up bliss.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن مكاره الدنيا في سبيل الله، عند توطين النفس لها ومعرفة ما تؤول إليه، تنقلب عند أرباب البصائر منحا يسرون بها؛ كما قال في البقرة: أم حسبتم أن تدخلوا الجنة ولما يأتكم مثل الذين خلوا من قبلكم.",
+      "en": "Yet the hardships of this world in Allah's cause, once the soul is settled on them and knows where they lead, become for people of insight gifts they rejoice in. As in al-Baqarah: did you think you would enter Paradise without what came to those before you?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

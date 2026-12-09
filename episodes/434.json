@@ -1,0 +1,62 @@
+{
+  "id": 434,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:141",
+  "ayah_text_ar": "وَلِيُمَحِّصَ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ وَيَمْحَقَ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:141, retrieved 2026-12-10.",
+  "translation_en": "And that Allāh may purify the believers [through trials] and destroy the disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وليمحص الله الذين آمنوا ويمحق الكافرين | تفسير آل عمران (141)",
+  "title_en": "To purify the believers and wipe out the disbelievers | Tafsir of Ali 'Imran (141)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:141/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:141",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا أيضا من الحكم أن الله يمحص بذلك المؤمنين من ذنوبهم وعيوبهم، يدل ذلك على أن الشهادة والقتال في سبيل الله يكفر الذنوب، ويزيل العيوب ... وليمحص الله أيضا المؤمنين من غيرهم من المنافقين، فيتخلصون منهم، ويعرفون المؤمن من المنافق ... ومن الحكم أيضا أنه يقدر ذلك، ليمحق الكافرين، أي: ليكون سببا لمحقهم واستئصالهم بالعقوبة، فإنهم إذا انتصروا، بغوا، وازدادوا طغيانا إلى طغيانهم، يستحقون به المعاجلة بالعقوبة، رحمة بعباده المؤمنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:141/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:137, 3:138, 3:139, 3:140, 3:141, 3:142, 3:143",
+      "retrieved": "2026-12-10",
+      "excerpt": "by forgiving them their sins if they have any. Otherwise, Allah will raise their grades according to the losses they suffered. ... for it is their conduct that if they gain the upper hand, they transgress and commit aggression. However, this conduct only leads to ultimate destruction, extermination, perishing and dying out"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وليمحص الله الذين آمنوا: من الحكم أن الله يمحص بالابتلاء المؤمنين من ذنوبهم وعيوبهم؛ فدل على أن الشهادة والقتال في سبيل الله يكفر الذنوب ويزيل العيوب.",
+      "en": "That Allah may purify the believers: one wisdom of the trial is that Allah cleanses the believers of their sins and faults, which shows that martyrdom and fighting in His cause expiate sins and remove faults.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليمحص الله أيضا المؤمنين من غيرهم من المنافقين، فيتخلصون منهم ويعرفون المؤمن من المنافق.",
+      "en": "He also purifies the believers of those who are not of them, the hypocrites, so the ranks are cleared of them and believer is known from hypocrite.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويمحق الكافرين: يقدر الله ذلك ليكون سببا لمحقهم واستئصالهم بالعقوبة، فإنهم إذا انتصروا بغوا وازدادوا طغيانا فاستحقوا تعجيل العقوبة، رحمة بعباده المؤمنين.",
+      "en": "And wipe out the disbelievers: Allah decrees it as a cause of their destruction and uprooting by punishment, for when they win they transgress and grow in tyranny, earning swift punishment, a mercy to His believing servants.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
