@@ -111,20 +111,21 @@ def slide_ayah(ep):
     """Ayah text plus translation, shrunk to the largest size that fits and vertically centred."""
     img, d = new_frame()
     tr = ep.get("translation_en")
-    top, bottom = 140, H - 210
-    for size in range(96, 47, -4):
-        tr_size = 44 if size >= 80 else 36
-        h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.7)
+    top, bottom = 120, H - 200
+    for size in range(96, 39, -4):
+        tr_size = max(28, min(44, int(size * 0.46)))
+        tr_chars = int(1560 / (tr_size * 0.5))  # characters per line at this size, about 64 at 44 px
+        h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.6)
         if tr:
-            h += 50 + len(textwrap.wrap(tr, width=64)) * int(tr_size * 1.4) + 20 + int(30 * 1.4)
+            h += 40 + len(textwrap.wrap(tr, width=tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
         if h <= bottom - top:
             break
     y = top + max(0, (bottom - top - h) // 2)
-    y = draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.7)
+    y = draw_ar(d, ep["ayah_text_ar"], y, size, GOLD, line_gap=1.6)
     if tr:
-        y = draw_en(d, tr, y + 50, tr_size, WHITE)
+        y = draw_en(d, tr, y + 40, tr_size, WHITE, chars=tr_chars)
         ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
-        draw_en(d, ed, y + 20, 30, MUTED)
+        draw_en(d, ed, y + 16, 30, MUTED)
     draw_en(d, f"{ep['surah_name_en']} {ep['ayahs']}", H - 150, 38, MUTED)
     return img
 
