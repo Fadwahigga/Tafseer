@@ -1,0 +1,77 @@
+{
+  "id": 368,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:75",
+  "ayah_text_ar": "۞ وَمِنْ أَهْلِ ٱلْكِتَـٰبِ مَنْ إِن تَأْمَنْهُ بِقِنطَارٍ يُؤَدِّهِۦٓ إِلَيْكَ وَمِنْهُم مَّنْ إِن تَأْمَنْهُ بِدِينَارٍ لَّا يُؤَدِّهِۦٓ إِلَيْكَ إِلَّا مَا دُمْتَ عَلَيْهِ قَآئِمًا ۗ ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لَيْسَ عَلَيْنَا فِى ٱلْأُمِّيِّـۧنَ سَبِيلٌ وَيَقُولُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ وَهُمْ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:75, retrieved 2026-12-09.",
+  "translation_en": "And among the People of the Scripture is he who, if you entrust him with a great amount [of wealth], he will return it to you. And among them is he who, if you entrust him with a [single] coin, he will not return it to you unless you are constantly standing over him [demanding it]. That is because they say, \"There is no blame upon us concerning the unlearned.\" And they speak untruth about Allāh while they know [it].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من إن تأمنه بقنطار يؤده إليك | تفسير آل عمران (75)",
+  "title_en": "The trustworthy and the treacherous among them | Tafsir of Ali 'Imran (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:75",
+      "retrieved": "2026-12-09",
+      "excerpt": "يخبر تعالى عن حال أهل الكتاب في الوفاء والخيانة في الأموال، لما ذكر خيانتهم في الدين ومكرهم وكتمهم الحق، فأخبر أن منهم الخائن والأمين، وأن منهم { من إن تأمنه بقنطار } وهو المال الكثير { يؤده } وهو على أداء ما دونه من باب أولى ... ومنهم { من إن تأمنه بدينار لا يؤده إليك } وهو على عدم أداء ما فوقه من باب أولى وأحرى ... والذي أوجب لهم الخيانة وعدم الوفاء إليكم بأنهم زعموا أنه { ليس } عليهم { في الأميين سبيل } أي: ليس عليهم إثم في عدم أداء أموالهم إليهم، لأنهم بزعمهم الفاسد ورأيهم الكاسد قد احتقروهم غاية الاحتقار ... فجمعوا بين أكل الحرام واعتقاد حله وكان هذا كذبا على الله، لأن العالم الذي يحلل الأشياء المحرمة قد كان عند الناس معلوم أنه يخبر عن حكم الله ليس يخبر عن نفسه، وذلك هو الكذب ... وهذا أعظم إثما من القول على الله بلا علم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:75, 3:76",
+      "retrieved": "2026-12-09",
+      "excerpt": "This Ayah indicates that this type would likewise give what is less than a Qintar, as is obvious. ... If this is what he would do with one Dinar, then what about what is more than a Dinar ... There is no harm in our religion if we eat up the property of the unlettered ones, the Arabs, for Allah has allowed it for us. ... Verily, if they pay the Jizyah, then you are not allowed their property, except when they willingly give it up."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن حال أهل الكتاب في الوفاء والخيانة في الأموال بعد ذكر خيانتهم في الدين: فمنهم الخائن والأمين؛ من إن تأمنه بقنطار من المال الكثير يؤده، وهو على أداء ما دونه من باب أولى.",
+      "en": "After their treachery in religion, Allah describes the People of the Book in money matters: some are treacherous and some trustworthy. One may be trusted with a qintar, a great sum, and returns it, and would all the more return anything less.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومنهم من إن تأمنه بدينار لا يؤده إليك إلا ما دمت عليه قائما تطالبه؛ فإذا فعل ذلك في دينار فكيف فيما فوقه؟",
+      "en": "Others, if trusted with a single dinar, will not return it unless you stand over them demanding it. If this is what he does with one dinar, what of anything more?",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذي أوجب لهم الخيانة زعمهم أنه ليس عليهم في الأميين سبيل، أي لا إثم في عدم أداء أموال العرب الأميين إليهم، فاحتقروهم غاية الاحتقار ولم يجعلوا لهم حرمة.",
+      "en": "What drove them to treachery was their claim that there is no blame on them concerning the unlettered, meaning no sin in withholding the property of the Arabs. They held them in utter contempt and granted them no sanctity.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجمعوا بين أكل الحرام واعتقاد حله، وكان هذا كذبا على الله؛ لأن العالم الذي يحلل المحرمات يخبر عند الناس عن حكم الله لا عن نفسه، وهذا أعظم إثما من القول على الله بلا علم.",
+      "en": "So they joined eating the forbidden with believing it lawful, which is a lie against Allah, since a scholar who permits the forbidden is taken by people to be reporting Allah's ruling, not his own view. This is a graver sin than speaking of Allah without knowledge.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسأل رجل ابن عباس عن أخذ دجاج أهل الذمة وغنمهم في الغزو بحجة أنه لا إثم فيه، فقال: هذا كما قال أهل الكتاب: ليس علينا في الأميين سبيل؛ إنهم إذا أدوا الجزية لم تحل لكم أموالهم إلا بطيب أنفسهم.",
+      "en": "A man asked Ibn Abbas about taking the chickens and sheep of protected non-Muslims during campaigns, claiming no sin in it. He said: that is what the People of the Book said, no blame on us concerning the unlettered. If they pay the jizyah, their property is not yours except by their consent.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

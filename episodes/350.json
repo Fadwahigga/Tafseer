@@ -1,0 +1,61 @@
+{
+  "id": 350,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:57",
+  "ayah_text_ar": "وَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَيُوَفِّيهِمْ أُجُورَهُمْ ۗ وَٱللَّهُ لَا يُحِبُّ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:57, retrieved 2026-12-09.",
+  "translation_en": "But as for those who believed and did righteous deeds, He will give them in full their rewards, and Allāh does not like the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأما الذين آمنوا وعملوا الصالحات فيوفيهم أجورهم | تفسير آل عمران (57)",
+  "title_en": "The believers are paid their reward in full | Tafsir of Ali 'Imran (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:57",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ وأما الذين آمنوا } بالله وملائكته وكتبه ورسله والبعث بعد الموت وغير ذلك مما أمر الله بالإيمان به { وعملوا الصالحات } القلبية والقولية والبدنية التي جاءت بشرعها المرسلون، وقصدوا بها رضا رب العالمين ... دل ذلك على أنه يحصل لهم في الدنيا ثواب لأعمالهم من الإكرام والإعزاز والنصر والحياة الطيبة، وإنما توفية الأجور يوم القيامة، يجدون ما قدموه من الخيرات محضرا موفرا، فيعطي منهم كل عامل أجر عمله ويزيدهم من فضله وكرمه ... { والله لا يحب الظالمين } بل يبغضهم ويحل عليهم سخطه وعذابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:55, 3:56, 3:57, 3:58",
+      "retrieved": "2026-12-09",
+      "excerpt": "in this life, with victory and domination, and in the Hereafter, with Paradise and high grades,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الذين آمنوا بالله وملائكته وكتبه ورسله والبعث، وعملوا الصالحات القلبية والقولية والبدنية التي جاء بها المرسلون قاصدين بها رضا رب العالمين.",
+      "en": "As for those who believe in Allah, His angels, books, messengers and the resurrection, and do righteous deeds of heart, tongue and limb as the messengers brought them, seeking the pleasure of the Lord of the worlds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيوفيهم أجورهم: يحصل لهم في الدنيا ثواب من الإكرام والنصر والحياة الطيبة، وتوفية الأجور يوم القيامة، يجدون ما قدموه محضرا موفرا ويزيدهم من فضله.",
+      "en": "He pays them in full: in this world they receive honour, victory and a good life, and the full payment comes on the Day of Resurrection, when they find what they sent ahead present and complete, with more from His bounty.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله لا يحب الظالمين بل يبغضهم ويحل عليهم سخطه وعذابه.",
+      "en": "Allah does not love the wrongdoers; rather He detests them and sends down on them His anger and punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

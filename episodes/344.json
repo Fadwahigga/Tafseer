@@ -1,0 +1,61 @@
+{
+  "id": 344,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:51",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ رَبِّى وَرَبُّكُمْ فَٱعْبُدُوهُ ۗ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:51, retrieved 2026-12-09.",
+  "translation_en": "Indeed, Allāh is my Lord and your Lord, so worship Him. That is the straight path.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله ربي وربكم فاعبدوه | تفسير آل عمران (51)",
+  "title_en": "Allah is my Lord and your Lord, so worship Him | Tafsir of Ali 'Imran (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:51",
+      "retrieved": "2026-12-09",
+      "excerpt": "استدل بتوحيد الربوبية الذي يقر به كل أحد على توحيد الإلهية الذي ينكره المشركون، فكما أن الله هو الذي خلقنا ورزقنا وأنعم علينا نعما ظاهرة وباطنة، فليكن هو معبودنا الذي نألهه بالحب والخوف والرجاء والدعاء والاستعانة وجميع أنواع العبادة ... وفي هذا رد على النصارى القائلين بأن عيسى إله أو ابن الله، وهذا إقراره عليه السلام بأنه عبد مدبر مخلوق ... وقوله { هذا } أي: عبادة الله وتقواه وطاعة رسوله { صراط مستقيم } موصل إلى الله وإلى جنته، وما عدا ذلك فهي طرق موصلة إلى الجحيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:48, 3:49, 3:50, 3:51",
+      "retrieved": "2026-12-09",
+      "excerpt": "for I and you are equal in our servitude, submission and humbleness to Him,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استدل بتوحيد الربوبية الذي يقر به كل أحد على توحيد الإلهية الذي ينكره المشركون: فكما أن الله خلقنا ورزقنا فليكن هو معبودنا بالحب والخوف والرجاء والدعاء.",
+      "en": "He argues from the Lordship everyone admits to the sole right to worship that idolaters deny: since Allah created and sustains us, He alone should be our object of worship, in love, fear, hope and prayer.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي هذا رد على النصارى القائلين بأن عيسى إله أو ابن الله؛ وهذا إقراره بأنه عبد مدبر مخلوق: إني عبد الله آتاني الكتاب وجعلني نبيا.",
+      "en": "This refutes the Christians who say Isa is God or the son of God. It is his own admission that he is a created, governed servant: I am the servant of Allah; He gave me the Book and made me a prophet.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هذا صراط مستقيم: عبادة الله وتقواه وطاعة رسوله طريق موصل إلى الله وإلى جنته، وما عدا ذلك طرق موصلة إلى الجحيم.",
+      "en": "This is a straight path: worship of Allah, fear of Him and obedience to His messenger lead to Allah and His Paradise, and every other road leads to the Fire.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

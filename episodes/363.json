@@ -1,0 +1,61 @@
+{
+ "id": 363,
+ "surah": 3,
+ "surah_name_ar": "آل عمران",
+ "surah_name_en": "Ali 'Imran",
+ "ayahs": "3:70",
+ "ayah_text_ar": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَكْفُرُونَ بِـَٔايَـٰتِ ٱللَّهِ وَأَنتُمْ تَشْهَدُونَ",
+ "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:70, retrieved 2026-12-09.",
+ "translation_en": "O People of the Scripture, why do you disbelieve in the verses of Allāh while you witness [to their truth]?",
+ "translation_edition": "Saheeh International",
+ "translation_translator": "Saheeh International",
+ "title_ar": "لم تكفرون بآيات الله وأنتم تشهدون | تفسير آل عمران (70)",
+ "title_en": "Why disbelieve while you bear witness? | Tafsir of Ali 'Imran (70)",
+ "sources": [
+  {
+   "id": "saadi",
+   "name_ar": "تفسير السعدي",
+   "name_en": "Tafsir al-Sa'di (Arabic)",
+   "author": "Abd al-Rahman al-Sa'di",
+   "url": "https://quran.com/3:70/tafsirs/ar-tafseer-al-saddi",
+   "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:70",
+   "retrieved": "2026-12-09",
+   "excerpt": "أي: ما الذي دعاكم إلى الكفر بآيات الله مع علمكم بأنَّ ما أنتم عليه باطل، وأن ما جاءكم به محمد صلى الله عليه وسلم هو الحق الذي لا تشكون فيه ... بل تشهدون به ويُسر به بعضكم إلى بعض في بعض الأوقات، فهذا نهيهم عن ضلالهم"
+  },
+  {
+   "id": "ibn_kathir",
+   "name_ar": "تفسير ابن كثير، مختصر",
+   "name_en": "Tafsir Ibn Kathir (abridged, English)",
+   "author": "Hafiz Ibn Kathir",
+   "url": "https://quran.com/3:70/tafsirs/en-tafisr-ibn-kathir",
+   "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:69, 3:70, 3:71, 3:72, 3:73, 3:74",
+   "retrieved": "2026-12-09",
+   "excerpt": "You know for certain that Allah's Ayat are true and authentic,"
+  }
+ ],
+ "summary": [
+  {
+   "ar": "يا أهل الكتاب لم تكفرون بآيات الله وأنتم تشهدون: ما الذي دعاكم إلى الكفر مع علمكم بأن ما أنتم عليه باطل، وأن ما جاء به محمد هو الحق الذي لا تشكون فيه؟",
+   "en": "People of the Book, why do you disbelieve in Allah's signs while you bear witness? What drove you to disbelief when you know that what you follow is false and that what Muhammad brought is the truth you do not doubt?",
+   "source_ids": [
+    "saadi",
+    "ibn_kathir"
+   ]
+  },
+  {
+   "ar": "بل تشهدون به ويُسر به بعضكم إلى بعض في بعض الأوقات؛ فهذا نهي لهم عن ضلالهم، وبعده نهي عن إضلالهم غيرهم.",
+   "en": "Indeed you testify to it and confide it to one another at times. This is a rebuke for their own misguidance, followed by a rebuke for misguiding others.",
+   "source_ids": [
+    "saadi"
+   ]
+  },
+  {
+   "ar": "وأنتم تشهدون: تعلمون يقينا أن آيات الله حق صادقة، ومع ذلك تكفرون بها.",
+   "en": "While you bear witness: you know for certain that Allah's signs are true and authentic, and still you reject them.",
+   "source_ids": [
+    "ibn_kathir"
+   ]
+  }
+ ],
+ "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

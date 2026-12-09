@@ -1,0 +1,61 @@
+{
+  "id": 364,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:71",
+  "ayah_text_ar": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَلْبِسُونَ ٱلْحَقَّ بِٱلْبَـٰطِلِ وَتَكْتُمُونَ ٱلْحَقَّ وَأَنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:71, retrieved 2026-12-09.",
+  "translation_en": "O People of the Scripture, why do you mix [i.e., confuse] the truth with falsehood and conceal the truth while you know [it]?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لم تلبسون الحق بالباطل وتكتمون الحق | تفسير آل عمران (71)",
+  "title_en": "Why mix truth with falsehood and hide the truth? | Tafsir of Ali 'Imran (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:71",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم وبخهم على إضلالهم الخلق، فقال { يا أهل الكتاب لم تلبسون الحق بالباطل وتكتمون الحق وأنتم تعلمون } فوبخهم على لبس الحق بالباطل وعلى كتمان الحق، لأنهم بهذين الأمرين يضلون من انتسب إليهم ... فإن العلماء إذا لبسوا الحق بالباطل فلم يميزوا بينهما، بل أبقوا الأمر مبهما وكتموا الحق الذي يجب عليهم إظهاره، ترتب على ذلك من خفاء الحق وظهور الباطل ما ترتب، ولم يهتد العوام الذين يريدون الحق لمعرفته حتى يؤثروه ... والمقصود من أهل العلم أن يظهروا للناس الحق ويعلنوا به، ويميزوا الحق من الباطل، ويظهروا الخبيث من الطيب، والحلال والحرام ، والعقائد الصحيحة من العقائد الفاسدة، ليهتدي المهتدون ويرجع الضالون وتقوم الحجة على المعاندين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:69, 3:70, 3:71, 3:72, 3:73, 3:74",
+      "retrieved": "2026-12-09",
+      "excerpt": "by hiding what is in your Books about the description of Muhammad , while you know what you do."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبخهم الله على إضلالهم الخلق: لم تلبسون الحق بالباطل وتكتمون الحق وأنتم تعلمون؟ فبهذين الأمرين يضلون من انتسب إليهم.",
+      "en": "Allah rebukes them for misguiding people: why do you dress truth in falsehood and hide the truth while you know? By these two things they mislead those who follow them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن العلماء إذا لبسوا الحق بالباطل فلم يميزوا بينهما وكتموا الحق الذي يجب إظهاره، خفي الحق وظهر الباطل، ولم يهتد العوام الذين يريدون الحق إلى معرفته.",
+      "en": "When scholars blur truth with falsehood and conceal the truth they must declare, truth is hidden and falsehood prevails, and ordinary people who want the truth cannot find it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والمقصود من أهل العلم أن يظهروا الحق ويميزوه من الباطل، والحلال من الحرام، والعقائد الصحيحة من الفاسدة، ليهتدي المهتدون ويرجع الضالون وتقوم الحجة على المعاندين.",
+      "en": "The task of people of knowledge is to make the truth plain and separate it from falsehood, the lawful from the forbidden, sound beliefs from corrupt ones, so the guided are guided, the straying return, and the proof stands against the obstinate.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

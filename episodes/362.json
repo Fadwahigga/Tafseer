@@ -1,0 +1,62 @@
+{
+  "id": 362,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:69",
+  "ayah_text_ar": "وَدَّت طَّآئِفَةٌ مِّنْ أَهْلِ ٱلْكِتَـٰبِ لَوْ يُضِلُّونَكُمْ وَمَا يُضِلُّونَ إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:69, retrieved 2026-12-09.",
+  "translation_en": "A faction of the People of the Scripture wish they could mislead you. But they do not mislead except themselves, and they perceive [it] not.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ودت طائفة من أهل الكتاب لو يضلونكم | تفسير آل عمران (69)",
+  "title_en": "A party of the People of the Book wish to misguide you | Tafsir of Ali 'Imran (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:69",
+      "retrieved": "2026-12-09",
+      "excerpt": "ومن المعلوم أن من ود شيئا سعى بجهده على تحصيل مراده، فهذه الطائفة تسعى وتبذل جهدها في رد المؤمنين وإدخال الشبه عليهم بكل طريق يقدرون عليه ... ولكن من لطف الله أنه لا يحيق المكر السيئ إلا بأهله فلهذا قال تعالى { وما يضلون إلا أنفسهم } فسعيهم في إضلال المؤمنين زيادة في ضلال أنفسهم وزيادة عذاب لهم ... { وما يشعرون } بذلك أنهم يسعون في ضرر أنفسهم وأنهم لا يضرونكم شيئا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:69, 3:70, 3:71, 3:72, 3:73, 3:74",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah states that the Jews envy the faithful and wish they could misguide them. ... Allah states that the punishment of this behavior will fall back upon them, while they are unaware."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحذر الله المؤمنين من مكر هذه الطائفة الخبيثة من أهل الكتاب: يودون أن يضلوكم، ومن ود شيئا سعى بجهده في تحصيله، فهم يبذلون جهدهم في رد المؤمنين وإدخال الشبه عليهم.",
+      "en": "Allah warns the believers of the scheming of this wicked faction of the People of the Book: they wish to lead you astray, and whoever wishes a thing works hard for it, so they strive to turn believers back and plant doubts in them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن من لطف الله أنه لا يحيق المكر السيئ إلا بأهله؛ وما يضلون إلا أنفسهم: فسعيهم في إضلال المؤمنين زيادة في ضلال أنفسهم وزيادة عذاب لهم.",
+      "en": "But by Allah's kindness, evil scheming only engulfs its authors. They mislead none but themselves: their effort to misguide the believers only deepens their own misguidance and adds to their punishment.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يشعرون بذلك: لا يدركون أنهم يسعون في ضرر أنفسهم وأنهم لا يضرونكم شيئا.",
+      "en": "And they do not perceive it: they do not realise they are working their own harm and cannot harm you at all.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

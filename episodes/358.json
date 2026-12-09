@@ -1,0 +1,69 @@
+{
+  "id": 358,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:65",
+  "ayah_text_ar": "يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تُحَآجُّونَ فِىٓ إِبْرَٰهِيمَ وَمَآ أُنزِلَتِ ٱلتَّوْرَىٰةُ وَٱلْإِنجِيلُ إِلَّا مِنۢ بَعْدِهِۦٓ ۚ أَفَلَا تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:65, retrieved 2026-12-09.",
+  "translation_en": "O People of the Scripture, why do you argue about Abraham while the Torah and the Gospel were not revealed until after him? Then will you not reason?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أهل الكتاب لم تحاجون في إبراهيم | تفسير آل عمران (65)",
+  "title_en": "Why do you argue about Ibrahim? | Tafsir of Ali 'Imran (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:65",
+      "retrieved": "2026-12-09",
+      "excerpt": "لما ادعى اليهود أن إبراهيم كان يهوديا، والنصارى أنه نصراني، وجادلوا على ذلك، رد تعالى محاجتهم ومجادلتهم من ثلاثة أوجه ... أحدها: أن جدالهم في إبراهيم جدال في أمر ليس لهم به علم، فلا يمكن لهم ولا يسمح لهم أن يحتجوا ويجادلوا في أمر هم أجانب عنه ... الوجه الثاني: أن اليهود ينتسبون إلى أحكام التوراة، والنصارى ينتسبون إلى أحكام الإنجيل، والتوراة والإنجيل ما أنزلا إلا من بعد إبراهيم، فكيف ينسبون إبراهيم إليهم وهو قبلهم متقدم عليهم، فهل هذا يعقل؟! ... وفيها أيضا حث على علم التاريخ، وأنه طريق لرد كثير من الأقوال الباطلة والدعاوى التي تخالف ما علم من التاريخ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:65, 3:66, 3:67, 3:68",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Christians of Najran and Jewish rabbis gathered before the Messenger of Allah ﷺ and disputed in front of him. The rabbis said, `Ibrahim was certainly Jewish.' The Christians said, `Certainly, Ibrahim was Christian.' So Allah sent down, ... meaning, `How is it that you, Jews, claim that Ibrahim was Jew, although he lived before Allah sent down the Tawrah to Musa How is it that you, Christians, claim that Ibrahim was Christian, although Christianity came after his time"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ادعى اليهود أن إبراهيم كان يهوديا والنصارى أنه نصراني وجادلوا على ذلك؛ قال ابن عباس: اجتمع نصارى نجران وأحبار اليهود عند النبي فتنازعوا في ذلك فنزلت.",
+      "en": "The Jews claimed Ibrahim was a Jew and the Christians that he was a Christian, and argued over it. Ibn Abbas said the Christians of Najran and the Jewish rabbis gathered before the Prophet and disputed it, and the verse came down.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "رد الله عليهم من ثلاثة أوجه، أولها: أن جدالهم في إبراهيم جدال في أمر ليس لهم به علم، فهم أجانب عنه، ولا يسمح لهم أن يحاجوا فيه.",
+      "en": "Allah refuted them from three angles. First: their argument about Ibrahim concerns a matter they have no knowledge of; they are strangers to it and have no standing to dispute it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الثاني: أن اليهود ينتسبون إلى التوراة والنصارى إلى الإنجيل، وما أنزلا إلا من بعد إبراهيم، فكيف ينسبونه إليهم وهو قبلهم؟ أفلا تعقلون.",
+      "en": "Second: the Jews trace themselves to the Torah and the Christians to the Gospel, both revealed only after Ibrahim. How can they claim him when he came before them? Will you not reason?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآيات حث على علم التاريخ، وأنه طريق لرد كثير من الأقوال الباطلة والدعاوى التي تخالف ما علم من التاريخ.",
+      "en": "These verses also commend the study of history as a way of refuting many false statements and claims that contradict what history establishes.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
