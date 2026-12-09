@@ -18,6 +18,12 @@ Usage:
 The metadata file is the one written by render.py: first line is the title, the
 rest is the description. The third argument is the episode number, used to avoid
 uploading the same episode twice (state/uploaded.txt).
+
+Sidecars written by render.py next to the video are applied after a successful upload,
+each best-effort (a failure prints a warning and never fails the run, because the video
+is already uploaded and recorded): <video>_thumb.jpg becomes the custom thumbnail
+(needs a phone-verified channel) and <video stem>.ar.srt / .en.srt become caption tracks
+(needs the youtube.force-ssl scope, the same one the playlist step needs).
 """
 import json
 import os
@@ -32,6 +38,9 @@ UPLOAD_URL = (
     "?uploadType=resumable&part=snippet,status"
 )
 PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet"
+THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?uploadType=media&videoId="
+CAPTIONS_URL = "https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet"
+CAPTION_NAMES = {"ar": "العربية", "en": "English"}
 UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/uploaded.txt")  # the names playlist keeps its own list
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
@@ -104,6 +113,58 @@ def add_to_playlist(token, playlist_id, vid):
         return False
 
 
+def sidecars(video):
+    """Thumbnail and caption files render.py wrote beside the video, if present."""
+    stem = video[:-4] if video.lower().endswith(".mp4") else video
+    thumb = stem + "_thumb.jpg"
+    caps = [(lang, stem + f".{lang}.srt") for lang in ("ar", "en") if os.path.exists(stem + f".{lang}.srt")]
+    return (thumb if os.path.exists(thumb) else None), caps
+
+
+def set_thumbnail(token, vid, path):
+    """Set the custom thumbnail. Best-effort: warns and returns False on any API error."""
+    with open(path, "rb") as f:
+        data = f.read()
+    req = urllib.request.Request(
+        THUMBNAIL_URL + urllib.parse.quote(vid), data=data, method="POST",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg",
+                 "Content-Length": str(len(data))},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=120):
+            return True
+    except urllib.error.HTTPError as e:
+        print(f"::warning::uploaded, but could not set the thumbnail ({e.code}): "
+              f"{e.read().decode('utf-8', 'replace')[:300]}")
+        return False
+
+
+def add_caption(token, vid, lang, path):
+    """Upload one .srt as a published caption track. Best-effort, like set_thumbnail."""
+    with open(path, "rb") as f:
+        srt = f.read()
+    boundary = "tafseer_caption_boundary"
+    snippet = json.dumps({"snippet": {"videoId": vid, "language": lang,
+                                      "name": CAPTION_NAMES.get(lang, lang), "isDraft": False}},
+                         ensure_ascii=False).encode("utf-8")
+    body = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n".encode() + snippet
+            + f"\r\n--{boundary}\r\nContent-Type: application/octet-stream\r\n\r\n".encode() + srt
+            + f"\r\n--{boundary}--\r\n".encode())
+    req = urllib.request.Request(
+        CAPTIONS_URL, data=body, method="POST",
+        headers={"Authorization": f"Bearer {token}",
+                 "Content-Type": f"multipart/related; boundary={boundary}",
+                 "Content-Length": str(len(body))},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=120):
+            return True
+    except urllib.error.HTTPError as e:
+        print(f"::warning::uploaded, but could not add the {lang} captions ({e.code}): "
+              f"{e.read().decode('utf-8', 'replace')[:300]}")
+        return False
+
+
 def main():
     if len(sys.argv) != 4:
         print(__doc__)
@@ -133,8 +194,10 @@ def main():
         },
     }
     size = os.path.getsize(video)
+    thumb, caps = sidecars(video)
     print(f"Episode {episode}: {title}")
     print(f"Privacy: {privacy}. File: {video} ({size} bytes)")
+    print(f"Thumbnail: {thumb or 'none'}. Captions: {', '.join(f'{l} {p}' for l, p in caps) or 'none'}")
     if os.environ.get("DRY_RUN") == "1":
         print("DRY_RUN=1, not uploading. Request body:")
         print(json.dumps(body, ensure_ascii=False, indent=2))
@@ -177,6 +240,11 @@ def main():
     with open(UPLOADED_FILE, "a") as f:
         f.write(f"{episode} {vid} {privacy}\n")
     print(f"Uploaded: https://www.youtube.com/watch?v={vid} (privacy: {privacy})")
+    if thumb and set_thumbnail(token, vid, thumb):
+        print("Thumbnail set.")
+    for lang, path in caps:
+        if add_caption(token, vid, lang, path):
+            print(f"Captions added: {lang}")
     playlist = os.environ.get("YOUTUBE_PLAYLIST_ID", "").strip()
     if playlist and add_to_playlist(token, playlist, vid):
         print(f"Added to playlist https://www.youtube.com/playlist?list={playlist}")

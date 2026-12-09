@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Render one episode to a landscape MP4 (1920x1080, a regular video, not a Short) and a metadata text file.
+"""Render one episode to a landscape MP4 (1920x1080, a regular video, not a Short), a metadata text
+file, a 1280x720 thumbnail and Arabic and English subtitle files (.srt) timed to the slides.
 
 Needs: Pillow with libraqm (for Arabic shaping), ffmpeg with ffprobe, a Noto Naskh Arabic
 font, and network access to download the ayah recitation from EveryAyah.com.
@@ -230,6 +231,80 @@ def fetch_recitation(ayahs, dest_dir):
     return audio, float(probe.stdout.strip())
 
 
+TH_W, TH_H = 1280, 720  # YouTube thumbnail size
+
+
+def draw_lamp(d, cx, top, h, color):
+    """A small hanging lamp in strokes, the channel mark: chain, cap, body, flame, finial."""
+    k = h / 360.0
+    w = int(max(3, 7 * k * 1.6))
+    d.line([(cx, top), (cx, top + 78 * k)], fill=color, width=w)
+    d.ellipse([cx - 9 * k, top + 77 * k, cx + 9 * k, top + 95 * k], fill=color)
+    d.polygon([(cx - 40 * k, top + 104 * k), (cx + 40 * k, top + 104 * k),
+               (cx + 28 * k, top + 134 * k), (cx - 28 * k, top + 134 * k)], outline=color, width=w)
+    d.ellipse([cx - 60 * k, top + 134 * k, cx + 60 * k, top + 316 * k], outline=color, width=w)
+    d.ellipse([cx - 14 * k, top + 196 * k, cx + 14 * k, top + 256 * k], fill=(255, 226, 163))
+    d.ellipse([cx - 10 * k, top + 318 * k, cx + 10 * k, top + 338 * k], fill=color)
+    d.line([(cx, top + 338 * k), (cx, top + 356 * k)], fill=color, width=w)
+
+
+def thumbnail(ep):
+    """1280 x 720 thumbnail: the episode's Arabic hook large and right-aligned, the surah and
+    ayah under it, the lamp mark on the right. Sized to stay readable at 320 px wide."""
+    img = Image.new("RGB", (TH_W, TH_H), BG)
+    d = ImageDraw.Draw(img)
+    d.rectangle([24, 24, TH_W - 24, TH_H - 24], outline=GOLD, width=4)
+    draw_lamp(d, TH_W - 130, 48, 250, GOLD)
+    right = TH_W - 250
+    max_w = right - 90
+    hook = ep["title_ar"].split(" | ")[0]  # the Arabic hook without the "| تفسير ... (n)" suffix
+    for size in range(100, 55, -4):
+        lines = wrap_arabic(d, hook, font(AR_FONT, size), max_w)
+        if len(lines) <= 3:
+            break
+    fnt = font(AR_FONT, size)
+    y = 96
+    for line in lines:
+        w = d.textlength(line, font=fnt, direction="rtl", language="ar")
+        d.text((right - w, y), line, font=fnt, fill=WHITE, direction="rtl", language="ar")
+        y += int(size * 1.5)
+    n = ep["ayahs"].split(":")[-1]
+    fnt = font(AR_FONT, 56)
+    label = f"سورة {ep['surah_name_ar']}، الآية {n}"
+    w = d.textlength(label, font=fnt, direction="rtl", language="ar")
+    d.text((right - w, TH_H - 230), label, font=fnt, fill=GOLD, direction="rtl", language="ar")
+    fnt = font(EN_FONT, 40)
+    label = f"{ep['surah_name_en']} {ep['ayahs']}"
+    d.text((right - d.textlength(label, font=fnt), TH_H - 140), label, font=fnt, fill=MUTED)
+    fnt = font(EN_FONT, 30)
+    d.text((90, TH_H - 90), "The Light |", font=fnt, fill=MUTED)
+    x = 90 + d.textlength("The Light | ", font=fnt)
+    d.text((x, TH_H - 96), "المصباح", font=font(AR_FONT, 32), fill=MUTED, direction="rtl", language="ar")
+    return img
+
+
+def srt_time(sec):
+    ms = int(round(sec * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def write_srt(path, cues):
+    """cues: (start, end, text); empty texts are skipped. Returns the number written."""
+    out, n = [], 0
+    for start, end, text in cues:
+        text = (text or "").strip()
+        if not text:
+            continue
+        n += 1
+        out.append(f"{n}\n{srt_time(start)} --> {srt_time(end)}\n{text}\n")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(out))
+    return n
+
+
 def build_metadata(ep):
     src_lines = [f"- {s['name_en']} ({s['author']}): {s['url']}" for s in ep["sources"]]
     body = [
@@ -272,13 +347,28 @@ def main():
     src_names = {s["id"]: s["name_en"] for s in ep["sources"]}
     audio, audio_sec = fetch_recitation(ep["ayahs"], frames_dir)
     ayah_frames = slide_ayah(ep)
-    slides = [(slide_title(ep), TITLE_SEC), (ayah_frames[0], round(audio_sec + 1.5, 2))]
+    n = ep["ayahs"].split(":")[-1]
+    # Each slide carries its caption text (Arabic, English) so the subtitle files share the
+    # exact slide timings. Empty strings mean no cue for that slide.
+    slides = [(slide_title(ep), TITLE_SEC,
+               f"سورة {ep['surah_name_ar']}، الآية {n}", f"Surah {ep['surah_name_en']}, ayah {ep['ayahs']}"),
+              (ayah_frames[0], round(audio_sec + 1.5, 2),
+               ep["ayah_text_ar"], "" if len(ayah_frames) > 1 else ep.get("translation_en", ""))]
     if len(ayah_frames) > 1:  # a verse too long for one frame: its translation gets a slide of its own
-        slides.append((ayah_frames[1], duration_for(ep["translation_en"])))
+        slides.append((ayah_frames[1], duration_for(ep["translation_en"]), "", ep["translation_en"]))
     total = len(ep["summary"])
     for i, line in enumerate(ep["summary"], start=1):
-        slides.append((slide_line(ep, line, i, total, src_names), duration_for(line["ar"], line["en"])))
-    slides.append((slide_sources(ep), 7.0))
+        slides.append((slide_line(ep, line, i, total, src_names), duration_for(line["ar"], line["en"]),
+                       line["ar"], line["en"]))
+    src_ar = "المصادر: " + "، ".join(s_["name_ar"] for s_ in ep["sources"])
+    src_en = "Sources: " + ", ".join(src_names[s_["id"]] for s_ in ep["sources"])
+    slides.append((slide_sources(ep), 7.0, src_ar, src_en))
+    cues_ar, cues_en, t = [], [], 0.0
+    for _, dur, ar, en in slides:
+        cues_ar.append((t, t + dur, ar))
+        cues_en.append((t, t + dur, en))
+        t += dur
+    slides = [(img, dur) for img, dur, _, _ in slides]
 
     concat = []
     for i, (img, dur) in enumerate(slides):
@@ -308,7 +398,13 @@ def main():
     meta = os.path.join(out_dir, f"episode_{name}_metadata.txt")
     with open(meta, "w", encoding="utf-8") as f:
         f.write(build_metadata(ep))
-    print(f"Wrote {mp4} ({total_sec:.0f}s) and {meta}")
+    # Sidecars next to the video, picked up by upload_youtube.py by name: the thumbnail and
+    # one subtitle file per language, timed to the slides.
+    thumb = os.path.join(out_dir, f"episode_{name}_thumb.jpg")
+    thumbnail(ep).save(thumb, "JPEG", quality=90)
+    n_ar = write_srt(os.path.join(out_dir, f"episode_{name}.ar.srt"), cues_ar)
+    n_en = write_srt(os.path.join(out_dir, f"episode_{name}.en.srt"), cues_en)
+    print(f"Wrote {mp4} ({total_sec:.0f}s), {meta}, {thumb}, captions ar {n_ar} cues, en {n_en} cues")
     return 0
 
 
