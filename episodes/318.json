@@ -1,0 +1,62 @@
+{
+  "id": 318,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:25",
+  "ayah_text_ar": "فَكَيْفَ إِذَا جَمَعْنَـٰهُمْ لِيَوْمٍ لَّا رَيْبَ فِيهِ وَوُفِّيَتْ كُلُّ نَفْسٍ مَّا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:25, retrieved 2026-12-09.",
+  "translation_en": "So how will it be when We assemble them for a Day about which there is no doubt? And each soul will be compensated [in full for] what it earned, and they will not be wronged.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكيف إذا جمعناهم ليوم لا ريب فيه | تفسير آل عمران (25)",
+  "title_en": "How will it be when We gather them? | Tafsir of Ali 'Imran (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:25",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: كيف يكون حالهم ووخيم ما يقدمون عليه، حالة لا يمكن وصفها ولا يتصور قبحها ... لأن ذلك اليوم يوم توفية النفوس ما كسبت ومجازاتها بالعدل لا بالظلم ... وقد علم أن ذلك على قدر الأعمال، وقد تقدم من أعمالهم ما يبين أنهم من أشد الناس عذابا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:23, 3:24, 3:25",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, what will their condition be like after they have uttered this lie about Allah, rejected His Messengers and killed His Prophets and their scholars who enjoined righteousness and forbade evil ... meaning, there is no doubt that this Day will come,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكيف يكون حالهم ووخيم ما يقدمون عليه: حالة لا يمكن وصفها ولا يتصور قبحها، بعد كذبهم على الله وتكذيبهم رسله وقتلهم أنبياءه.",
+      "en": "How will their state be, and how grim what they come to: a condition beyond description or imagining, after lying about Allah, rejecting His messengers and killing His prophets.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليوم لا ريب فيه: لا شك في مجيئه؛ ووفيت كل نفس ما كسبت وهم لا يظلمون: يوم توفية النفوس ما كسبت ومجازاتها بالعدل لا بالظلم.",
+      "en": "A Day about which there is no doubt that it will come, when every soul is paid in full what it earned and none is wronged: the Day of settling accounts with justice, not injustice.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد علم أن الجزاء على قدر الأعمال، وقد تقدم من أعمالهم ما يبين أنهم من أشد الناس عذابا.",
+      "en": "It is known that recompense matches deeds, and what has already been told of their deeds shows they are among the most severely punished of people.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

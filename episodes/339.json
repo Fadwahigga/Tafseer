@@ -1,0 +1,69 @@
+{
+  "id": 339,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:46",
+  "ayah_text_ar": "وَيُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًا وَمِنَ ٱلصَّـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:46, retrieved 2026-12-09.",
+  "translation_en": "He will speak to the people in the cradle and in maturity and will be of the righteous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويكلم الناس في المهد وكهلا | تفسير آل عمران (46)",
+  "title_en": "He speaks to people in the cradle and in manhood | Tafsir of Ali 'Imran (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:46",
+      "retrieved": "2026-12-09",
+      "excerpt": "وهذا غير التكليم المعتاد، بل المراد يكلم الناس بما فيه صلاحهم وفلاحهم، وهو تكليم المرسلين، ففي هذا إرساله ودعوته الخلق إلى ربهم ... وفي تكليمهم في المهد آية عظيمة من آيات الله ينتفع بها المؤمنون، وتكون حجة على المعاندين، أنه رسول رب العالمين، وأنه عبد الله، وليكون نعمة وبراءة لوالدته مما رميت به ... { ومن الصالحين } أي: يمن عليه بالصلاح، من من عليهم، ويدخله في جملتهم، وفي هذا عدة بشارات لمريم مع ما تضمن من التنويه بذكر المسيح عليه السلام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:45, 3:46, 3:47",
+      "retrieved": "2026-12-09",
+      "excerpt": "calling to the worship of Allah Alone without partners, while still in the cradle, as a miracle from Allah, and when he is a man, by Allah's revelation to him. ... No infant spoke in the cradle except three, `Isa, the boy during the time of Jurayj, and another boy. ... in his statements and actions, for he will possess, pure knowledge and righteous works."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويكلم الناس في المهد وكهلا: ليس هذا التكليم المعتاد، بل يكلم الناس بما فيه صلاحهم وفلاحهم، وهو تكليم المرسلين؛ ففيه إرساله ودعوته الخلق إلى ربهم.",
+      "en": "He speaks to people in the cradle and in manhood: not ordinary speech, but speaking to them of what brings their welfare and success, the speech of messengers. It points to his mission and his call to their Lord.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي تكليمهم في المهد آية عظيمة ينتفع بها المؤمنون وحجة على المعاندين أنه رسول وعبد الله، وبراءة لوالدته مما رميت به.",
+      "en": "His speaking in the cradle is a great sign that benefits believers and a proof against the obstinate that he is Allah's messenger and servant, and it cleared his mother of what she was accused of.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال النبي صلى الله عليه وسلم: لم يتكلم في المهد إلا ثلاثة: عيسى، وصبي في زمن جريج، وصبي آخر.",
+      "en": "The Prophet said: none spoke in the cradle but three: Isa, a boy in the time of Jurayj, and another boy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن الصالحين: يمنّ عليه بالصلاح كما منّ عليهم، ويدخله في جملتهم؛ وفي هذا عدة بشارات لمريم مع التنويه بذكر المسيح.",
+      "en": "And of the righteous: Allah grants him righteousness as He granted them, and counts him among them. All this is a series of glad tidings to Maryam along with the honouring of the Messiah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

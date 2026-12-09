@@ -1,0 +1,68 @@
+{
+  "id": 322,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:29",
+  "ayah_text_ar": "قُلْ إِن تُخْفُوا۟ مَا فِى صُدُورِكُمْ أَوْ تُبْدُوهُ يَعْلَمْهُ ٱللَّهُ ۗ وَيَعْلَمُ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:29, retrieved 2026-12-09.",
+  "translation_en": "Say, \"Whether you conceal what is in your breasts or reveal it, Allāh knows it. And He knows that which is in the heavens and that which is on the earth. And Allāh is over all things competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن تخفوا ما في صدوركم أو تبدوه يعلمه الله | تفسير آل عمران (29)",
+  "title_en": "Hidden or shown, Allah knows what is in your hearts | Tafsir of Ali 'Imran (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:29",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم أخبر عن سعة علمه لما في النفوس خصوصا، ولما في السماء والأرض عموما، وعن كمال قدرته ... ففيه إرشاد إلى تطهير القلوب واستحضار علم الله كل وقت فيستحي العبد من ربه أن يرى قلبه محلا لكل فكر رديء ... بل يشغل أفكاره فيما يقرب إلى الله من تدبر آية من كتاب، أو سنة من أحاديث رسول الله، أو تصور وبحث في علم ينفعه، أو تفكر في مخلوقات الله ونعمه، أو نصح لعباد الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:29, 3:30",
+      "retrieved": "2026-12-09",
+      "excerpt": "His knowledge encompasses all that is in heaven and earth, and nothing not even the weight of an atom, or what is smaller than that in the earth, seas and mountains, escapes His observation. ... This Ayah alerts Allah's servants that they should fear Him enough to not commit what He prohibits and dislikes, for He has perfect knowledge in all they do and is able to punish them promptly. And He gives respite to some of them, then He punishes them, and He is Swift and Mighty in taking account."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخبر الله عن سعة علمه لما في النفوس خصوصا ولما في السماوات والأرض عموما، وعن كمال قدرته؛ فلا يخفى عليه سر ولا علن ولا مثقال ذرة.",
+      "en": "Allah tells of the vastness of His knowledge of what is in souls in particular and all in the heavens and earth in general, and of His complete power. No secret, no open deed, not an atom's weight escapes Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ففيه إرشاد إلى تطهير القلوب واستحضار علم الله كل وقت، فيستحي العبد من ربه أن يرى قلبه محلا لكل فكر رديء.",
+      "en": "This guides to purifying the heart and keeping Allah's knowledge in mind at all times, so the servant is ashamed before his Lord to let his heart harbour every base thought.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل يشغل أفكاره فيما يقرب إلى الله: تدبر آية من كتاب، أو سنة من أحاديث رسول الله، أو بحث في علم ينفعه، أو تفكر في مخلوقات الله ونعمه، أو نصح لعباد الله.",
+      "en": "Instead he occupies his thoughts with what draws him near to Allah: reflecting on a verse, a hadith of the Messenger, a useful branch of knowledge, Allah's creation and blessings, or sincere counsel to His servants.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والآية تنبيه للعباد أن يتقوا الله فلا يرتكبوا ما نهى عنه، فهو عالم بما يعملون قادر على معاجلتهم بالعقوبة؛ وقد يمهل بعضهم ثم يأخذه، وهو سريع الحساب.",
+      "en": "The verse alerts servants to fear Allah and avoid what He forbids, for He knows all they do and can punish at once. Some He grants respite, then seizes, and He is swift in reckoning.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 334,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:41",
+  "ayah_text_ar": "قَالَ رَبِّ ٱجْعَل لِّىٓ ءَايَةً ۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَـٰثَةَ أَيَّامٍ إِلَّا رَمْزًا ۗ وَٱذْكُر رَّبَّكَ كَثِيرًا وَسَبِّحْ بِٱلْعَشِىِّ وَٱلْإِبْكَـٰرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:41, retrieved 2026-12-09.",
+  "translation_en": "He said, \"My Lord, make for me a sign.\" He said, \"Your sign is that you will not [be able to] speak to the people for three days except by gesture. And remember your Lord much and exalt [Him with praise] in the evening and the morning.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آيتك ألا تكلم الناس ثلاثة أيام إلا رمزا | تفسير آل عمران (41)",
+  "title_en": "Your sign: three days of speaking only by gesture | Tafsir of Ali 'Imran (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:41",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ رب اجعل لي آية } أي: علامة على وجود الولد قال { آيتك ألا تكلم الناس ثلاثة أيام إلا رمزًا } أي: ينحبس لسانك عن كلامهم من غير آفة ولا سوء، فلا تقدر إلا على الإشارة والرمز ... وفيه مناسبة عجيبة، وهي أنه كما يمنع نفوذ الأسباب مع وجودها، فإنه يوجدها بدون أسبابها ليدل ذلك أن الأسباب كلها مندرجة في قضائه وقدره ... وأمره الله أن يشكره ويكثر من ذكره بالعشي والإبكار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:38, 3:39, 3:40, 3:41",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, you will not be able to speak except with signals, although you are not mute. ... Allah then commanded Zakariyya to supplicate, thank and praise Him often in that condition, ... We will elaborate more on this subject in the beginning of Surah Maryam (chapter 19), Allah willing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رب اجعل لي آية: علامة على وجود الولد؛ قال: آيتك ألا تكلم الناس ثلاثة أيام إلا رمزا: ينحبس لسانك عن كلامهم من غير آفة ولا سوء، فلا تقدر إلا على الإشارة.",
+      "en": "My Lord, give me a sign of the child. He said: your sign is that you will not speak to people for three days except by gesture: your tongue held from speech with no illness or defect, able only to signal.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيه مناسبة عجيبة: كما يمنع الله نفوذ الأسباب مع وجودها، فإنه يوجد الأشياء بدون أسبابها، ليدل على أن الأسباب كلها مندرجة في قضائه وقدره.",
+      "en": "There is a striking fit here: just as Allah blocks causes from working though present, He brings things about without their causes, showing that all causes fall under His decree and measure.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واذكر ربك كثيرا وسبح بالعشي والإبكار: أمره الله أن يشكره ويكثر من ذكره في تلك الحال، أول النهار وآخره؛ وسيأتي بسط ذلك في أول سورة مريم.",
+      "en": "Remember your Lord much and glorify Him evening and morning: Allah commanded him to give thanks and remember Him abundantly in that state, at the day's start and end. More follows at the opening of Surah Maryam.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

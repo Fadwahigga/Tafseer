@@ -1,0 +1,68 @@
+{
+  "id": 340,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:47",
+  "ayah_text_ar": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌ وَلَمْ يَمْسَسْنِى بَشَرٌ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:47, retrieved 2026-12-09.",
+  "translation_en": "She said, \"My Lord, how will I have a child when no man has touched me?\" [The angel] said, \"Such is Allāh; He creates what He wills. When He decrees a matter, He only says to it, 'Be,' and it is.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب أنى يكون لي ولد ولم يمسسني بشر | تفسير آل عمران (47)",
+  "title_en": "How can I have a child when no man has touched me? | Tafsir of Ali 'Imran (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:47",
+      "retrieved": "2026-12-09",
+      "excerpt": "والولد في العادة لا يكون إلا من مس البشر، وهذا استغراب منها، لا شك في قدرة الله تعالى ... فأخبرها أن هذا أمر خارق للعادة، خلقه من يقول لكل أمر أراده: كن فيكون، فمن تيقن ذلك زال عنه الاستغراب والتعجب ... ومن حكمة الباري تعالى أن تدرج بأخبار العباد من الغريب إلى ما هو أغرب منه، فذكر وجود يحيى بن زكريا بين أبوين أحدهما كبير والآخر عاقر، ثم ذكر أغرب من ذلك وأعجب، وهو وجود عيسى عليه السلام من أم بلا أب ليدل عباده أنه الفعال لما يريد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:45, 3:46, 3:47",
+      "retrieved": "2026-12-09",
+      "excerpt": "How can I have a son while I did not marry, nor intend to marry, nor am I an indecent woman, may Allah forbid ... Allah used the word `create' here instead of the word `does' as in the tale about Zakariyya 3:40, to eradicate any evil thought concerning `Isa. ... meaning, what Allah wills, comes into existence instantly and without delay."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت رب أنى يكون لي ولد ولم يمسسني بشر: الولد في العادة لا يكون إلا من مس البشر، وهذا استغراب منها لا شك في قدرة الله؛ وقالت: لم أتزوج ولست بغيا.",
+      "en": "She said: my Lord, how can I have a child when no man has touched me? A child normally comes only from a man; this was wonder on her part, not doubt in Allah's power. She said: I have not married, nor am I unchaste.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال كذلك الله يخلق ما يشاء: أخبرها أن هذا أمر خارق للعادة، خلقه من يقول لكل أمر أراده: كن فيكون، فمن تيقن ذلك زال عنه الاستغراب.",
+      "en": "He said: thus Allah creates what He wills. She was told this was beyond the ordinary course, created by the One who says to whatever He intends, Be, and it is. Whoever is certain of that loses his wonder.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال هنا: يخلق، وفي قصة زكريا: يفعل، لدفع كل توهم في شأن عيسى؛ وما شاء الله كان في الحال بلا تأخير: وما أمرنا إلا واحدة كلمح بالبصر.",
+      "en": "Here He said creates, while in Zakariyya's story He said does, to remove any wrong notion about Isa. What Allah wills comes to be at once without delay: Our command is but one, like the blink of an eye.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن حكمة الله التدرج بأخبار العباد من الغريب إلى الأغرب: ذكر وجود يحيى بين أبوين أحدهما كبير والآخر عاقر، ثم وجود عيسى من أم بلا أب، ليدل أنه الفعال لما يريد.",
+      "en": "It is Allah's wisdom to move from the strange to the stranger: first Yahya born of an aged father and a barren mother, then Isa born of a mother with no father, to show that He does whatever He wills.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,70 @@
+{
+  "id": 320,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:27",
+  "ayah_text_ar": "تُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۖ وَتُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ ۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:27, retrieved 2026-12-09.",
+  "translation_en": "You cause the night to enter the day, and You cause the day to enter the night; and You bring the living out of the dead, and You bring the dead out of the living. And You give provision to whom You will without account [i.e., limit or measure].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تولج الليل في النهار وتخرج الحي من الميت | تفسير آل عمران (27)",
+  "title_en": "Night into day, the living from the dead | Tafsir of Ali 'Imran (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:27",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: تدخل هذا على هذا، وهذا على هذا، فينشأ عن ذلك من الفصول والضياء والنور والشمس والظل والسكون والانتشار، ما هو من أكبر الأدلة على قدرة الله وعظمته وحكمته ورحمته ... { وتخرج الحي من الميت } كالفرخ من البيضة، وكالشجر من النوى، وكالزرع من بذره، وكالمؤمن من الكافر { وتخرج الميت من الحي } كالبيضة من الطائر وكالنوى من الشجر، وكالحب من الزرع، وكالكافر من المؤمن ... وهذا أعظم دليل على قدرة الله، وأن جميع الأشياء مسخرة مدبرة لا تملك من التدبير شيئا، فخلقه تعالى الأضداد، والضد من ضده بيان أنها مقهورة ... أي: ترزق من تشاء رزقا واسعا من حيث لا يحتسب ولا يكتسب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:26, 3:27",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, You take from the length of one of them and add it to the shortness of the other, so that they become equal, and take from the length of one of them and add it to the other so that they are not equal. ... means, You bring out the seed from the plant and the plant from the seed; the date from its seed and the date's seed from the date; the faithful from the disbeliever and the disbeliever from the faithful; the chicken from the egg and the egg from the chicken, etc. ... meaning, You give whomever You will innumerable amounts of wealth while depriving others from it, out of wisdom, and justice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تولج الليل في النهار وتولج النهار في الليل: تدخل هذا على هذا، فينشأ عنه الفصول والضياء والظل والسكون والانتشار، وهو من أكبر الأدلة على قدرة الله وحكمته.",
+      "en": "You make night enter day and day enter night, one overlapping the other, bringing the seasons, light and shade, rest and activity, among the greatest proofs of Allah's power and wisdom.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتخرج الحي من الميت كالفرخ من البيضة والشجر من النوى والمؤمن من الكافر، وتخرج الميت من الحي كالبيضة من الطائر والكافر من المؤمن.",
+      "en": "You bring the living from the dead, like the chick from the egg, the tree from the seed and the believer from the disbeliever, and the dead from the living, like the egg from the bird and the disbeliever from the believer.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا أعظم دليل على قدرة الله وأن جميع الأشياء مسخرة مدبرة لا تملك من التدبير شيئا؛ فخلقه الأضداد والضد من ضده بيان أنها مقهورة.",
+      "en": "This is the greatest proof of Allah's power and that all things are subjected and governed, owning none of the governing. His creating opposites, each from its opposite, shows they are overpowered.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وترزق من تشاء بغير حساب: رزقا واسعا من حيث لا يحتسب ولا يكتسب، تعطي من تشاء أموالا لا تحصى وتمنع غيره بحكمة وعدل.",
+      "en": "You provide for whom You will without measure: vast provision from where he neither reckons nor earns, giving some untold wealth and withholding it from others, in wisdom and justice.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

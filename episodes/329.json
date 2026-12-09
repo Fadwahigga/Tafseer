@@ -1,0 +1,63 @@
+{
+  "id": 329,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:36",
+  "ayah_text_ar": "فَلَمَّا وَضَعَتْهَا قَالَتْ رَبِّ إِنِّى وَضَعْتُهَآ أُنثَىٰ وَٱللَّهُ أَعْلَمُ بِمَا وَضَعَتْ وَلَيْسَ ٱلذَّكَرُ كَٱلْأُنثَىٰ ۖ وَإِنِّى سَمَّيْتُهَا مَرْيَمَ وَإِنِّىٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:36, retrieved 2026-12-09.",
+  "translation_en": "But when she delivered her, she said, \"My Lord, I have delivered a female.\" And Allāh was most knowing of what she delivered, and the male is not like the female. \"And I have named her Mary, and I seek refuge for her in You and [for] her descendants from Satan, the expelled [from the mercy of Allāh].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب إني وضعتها أنثى وإني سميتها مريم | تفسير آل عمران (36)",
+  "title_en": "I have delivered a girl, and I named her Maryam | Tafsir of Ali 'Imran (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:36",
+      "retrieved": "2026-12-09",
+      "excerpt": "كأنها تشوفت أن يكون ذكرا ليكون أقدر على الخدمة وأعظم موقعا ... أي: لا يحتاج إلى إعلامها، بل علمه متعلق بها قبل أن تعلم أمها ما هي ... فيه دلالة على تفضيل الذكر على الأنثى، وعلى التسمية وقت الولادة، وعلى أن للأم تسمية الولد إذا لم يكره الأب ... دعت لها ولذريتها أن يعيذهم الله من الشيطان الرجيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:35, 3:36",
+      "retrieved": "2026-12-09",
+      "excerpt": "in strength and the commitment to worship Allah and serve the Masjid in Jerusalem. ... This night, a son was born for me and I called him by my father's name, Ibrahim. ... Every newly born baby is touched by Shaytan when it is born, and the baby starts crying because of this touch, except Maryam and her son."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما وضعتها قالت رب إني وضعتها أنثى: كأنها تشوفت أن يكون ذكرا ليكون أقدر على الخدمة، ففي كلامها نوع اعتذار؛ والله أعلم بما وضعت، لا يحتاج إلى إعلامها.",
+      "en": "When she delivered, she said: my Lord, I have delivered a girl, as if she had hoped for a boy, fitter for service, so her words carry an apology. Allah knew best what she bore; He needed no telling.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإني سميتها مريم: فيه دلالة على التسمية وقت الولادة، وعلى أن للأم تسمية الولد إذا لم يكره الأب؛ وقال النبي: ولد لي الليلة ولد فسميته باسم أبي إبراهيم.",
+      "en": "And I named her Maryam: this shows naming on the day of birth, and that the mother may name the child if the father does not object. The Prophet said: a son was born to me tonight and I named him after my father, Ibrahim.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإني أعيذها بك وذريتها من الشيطان الرجيم: دعت لها ولذريتها؛ فاستجاب الله: ما من مولود إلا مسه الشيطان حين يولد فيستهل صارخا إلا مريم وابنها.",
+      "en": "I seek refuge for her and her offspring with You from Satan the outcast: she prayed for her and her line, and Allah answered. The hadith says every newborn is touched by Satan at birth and cries out, except Maryam and her son.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
