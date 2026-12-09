@@ -184,6 +184,17 @@ Post at `https://commons.wikimedia.org/wiki/User_talk:Sadiqmmm`:
   in `names.yml`; check the Quotas page; one manual private run, then make the
   test video public or delete it and clear its line; flip the two settings;
   remove the schedule block after name 99.
+- 2026-12-09, night: switched on. Independent review of the whole commit found
+  one gap, fixed: the save step advanced `state/names_next.txt` on scheduled
+  runs even with uploads off (now requires `UPLOAD_TO_YOUTUBE` true). Manual
+  render-only run of name 1 on GitHub Actions passed. Owner decisions: Quotas
+  page shows the separate upload bucket (all three crons on); no private test,
+  straight to public; licence line `CC BY-SA 4.0` stated in every description.
+  Playlist `PLXsWnv9xvb4s` created, order "Date added (oldest)". Steps 6 to 10
+  done; step 9's private run skipped by decision. **Still open:** licence
+  message to the Commons author, reciter name for `WORD_RECITER`, rule 6
+  review confirmation, and the closing entry plus schedule removal after name
+  99.
 
 ## Channel rules applied to this playlist
 

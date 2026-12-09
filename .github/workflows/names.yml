@@ -21,12 +21,12 @@ on:
 
 # ---- Settings you can change ------------------------------------------------
 env:
-  YOUTUBE_PRIVACY: "private"     # public | unlisted | private
-  UPLOAD_TO_YOUTUBE: "false"     # "false" = render only, never upload
-  YOUTUBE_PLAYLIST_ID: ""        # the "أسماء الله الحسنى | 99 Names of Allah" playlist id; empty = none
+  YOUTUBE_PRIVACY: "public"      # public | unlisted | private
+  UPLOAD_TO_YOUTUBE: "true"      # "false" = render only, never upload
+  YOUTUBE_PLAYLIST_ID: "PLXsWnv9xvb4s"  # "أسماء الله الحسنى | 99 Names of Allah", sorted Date added (oldest); empty = none
   UPLOADED_FILE: "state/names_uploaded.txt"
   YOUTUBE_TAGS: "Quran,Names of Allah,Asma ul Husna"
-  NAMES_VIDEO_LICENCE: ""        # "CC BY-SA 4.0" if the Commons clips are used without a CC BY release
+  NAMES_VIDEO_LICENCE: "CC BY-SA 4.0"  # the Commons clips are CC BY-SA; stated in every description (decided 2026-12-09)
   WORD_RECITER: ""               # name of the Quran.com word-by-word reciter, once audio@quran.com answers
 # -----------------------------------------------------------------------------
 
