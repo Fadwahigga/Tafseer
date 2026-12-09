@@ -1,0 +1,69 @@
+{
+  "id": 270,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:263",
+  "ayah_text_ar": "۞ قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:263, retrieved 2026-12-09.",
+  "translation_en": "Kind speech and forgiveness are better than charity followed by injury. And Allāh is Free of need and Forbearing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قول معروف ومغفرة خير من صدقة يتبعها أذى | تفسير البقرة (263)",
+  "title_en": "Kind words and forgiveness beat charity with injury | Tafsir of Al-Baqarah (263)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:263/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:263",
+      "retrieved": "2026-12-09",
+      "excerpt": "ويدخل في ذلك كل قول كريم فيه إدخال السرور على قلب المسلم، ويدخل فيه رد السائل بالقول الجميل والدعاء له { ومغفرة } لمن أساء إليك بترك مؤاخذته والعفو عنه ... وكلاهما إحسان ما فيه مفسد، فهما أفضل من الإحسان بالصدقة التي يتبعها أذى بمنّ أو غيره، ومفهوم الآية أن الصدقة التي لا يتبعها أذى أفضل من القول المعروف والمغفرة ... وإنما كان المنّ بالصدقة مفسدا لها محرما، لأن المنّة لله تعالى وحده، والإحسان كله لله، فالعبد لا يمنّ بنعمة الله وإحسانه وفضله وهو ليس منه، وأيضا فإن المانّ مستعبِدٌ لمن يمنّ عليه، والذل والاستعباد لا ينبغي إلا لله ... فصدقتكم وإنفاقكم وطاعاتكم يعود مصلحتها إليكم ونفعها إليكم، { والله غني } عنها، ومع هذا فهو { حليم } على من عصاه لا يعاجله بعقوبة مع قدرته عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:263/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:262, 2:263, 2:264",
+      "retrieved": "2026-12-09",
+      "excerpt": "meaning, compassionate words and a supplication for Muslims, ... not needing His creation,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قول معروف: كل قول كريم يُدخل السرور على قلب المسلم، ومنه رد السائل بالقول الجميل والدعاء له؛ ومغفرة: العفو عمن أساء إليك.",
+      "en": "A kind word is any gracious speech that gladdens a Muslim's heart, including turning away a beggar gently and praying for him. Forgiveness is pardoning one who wronged you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهما إحسان لا مفسد فيه، فكانا أفضل من صدقة يتبعها أذى؛ ومفهوم الآية أن الصدقة التي لا أذى معها أفضل من القول المعروف والمغفرة.",
+      "en": "Both are kindness with nothing to spoil them, so they rank above charity followed by injury. By implication, charity with no injury ranks above kind words and forgiveness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما كان المنّ مفسدا للصدقة محرما، لأن المنة لله وحده والإحسان كله له، فالعبد لا يمنّ بنعمة الله؛ ولأن المانّ مستعبِد لمن يمنّ عليه، والذل لا ينبغي إلا لله.",
+      "en": "Reminding spoils charity and is forbidden because favour belongs to Allah alone and all goodness is His, so a servant cannot boast of Allah's gift. And the one who reminds enslaves the one he reminds, while humbling belongs to Allah alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والله غني عن صدقاتكم، نفعها عائد إليكم؛ حليم على من عصاه لا يعاجله بالعقوبة، بل يمهله ويصرّف له الآيات لعله يرجع.",
+      "en": "Allah has no need of your charity; its benefit returns to you. He is Forbearing with those who disobey, not hastening punishment but granting respite and showing signs so they might return.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

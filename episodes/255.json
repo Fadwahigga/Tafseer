@@ -1,0 +1,68 @@
+{
+  "id": 255,
+  "surah": 2,
+  "surah_name_ar": "البقرة",
+  "surah_name_en": "Al-Baqarah",
+  "ayahs": "2:248",
+  "ayah_text_ar": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَـٰرُونَ تَحْمِلُهُ ٱلْمَلَـٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 2:248, retrieved 2026-12-09.",
+  "translation_en": "And their prophet said to them, \"Indeed, a sign of his kingship is that the chest will come to you in which is assurance from your Lord and a remnant of what the family of Moses and the family of Aaron had left, carried by the angels. Indeed in that is a sign for you, if you are believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آية ملكه: أن يأتيكم التابوت | تفسير البقرة (248)",
+  "title_en": "The sign of his kingship: the Tabut returns | Tafsir of Al-Baqarah (248)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/2:248/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 2:248",
+      "retrieved": "2026-12-09",
+      "excerpt": "ثم ذكر لهم نبيهم أيضا آية حسية يشاهدونها وهي إتيان التابوت الذي قد فقدوه زمانا طويلا ... فأتت به الملائكة حاملة له وهم يرونه عيانا ... وفي ذلك التابوت سكينة تسكن بها قلوبهم، وتطمئن لها خواطرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/2:248/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 2:248",
+      "retrieved": "2026-12-09",
+      "excerpt": "(wherein is Sakinah) means grace. In addition, Ar-Rabi` said that Sakinah means mercy. ... Meaning, Moses' staff and the remnants of the Tablets. This is the same Tafsir of Qatadah, As-Suddi, Ar-Rabi` bin Anas and `Ikrimah, who added, \"And also the Torah.\" ... The angels came down while carrying the Tabut between the sky and the earth, until they placed it before Talut while the people were watching. ... so the people believed in the prophethood of Sham`un (Simeon) and obeyed Talut"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذكر لهم نبيهم آية حسية يشاهدونها: إتيان التابوت الذي فقدوه زمانا طويلا، تحمله الملائكة وهم يرونه عيانا.",
+      "en": "Their prophet gave them a tangible sign they could witness: the return of the Tabut they had lost long ago, carried by angels before their eyes.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيه سكينة من ربكم تسكن بها قلوبهم وتطمئن خواطرهم؛ فسرها قتادة بالنعمة، والربيع بالرحمة.",
+      "en": "In it was tranquillity from their Lord that calmed their hearts and settled their minds. Qatadah said sakinah means grace, and ar-Rabi said it means mercy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبقية مما ترك آل موسى وآل هارون: قال ابن عباس: عصا موسى ورضاض الألواح، وزاد عكرمة: والتوراة.",
+      "en": "And a remnant of what the families of Musa and Harun left: Ibn Abbas said Musa's staff and fragments of the Tablets, and Ikrimah added the Torah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: جاءت الملائكة تحمل التابوت بين السماء والأرض حتى وضعته بين يدي طالوت والناس ينظرون؛ وقال السدي: فآمنوا بنبوة نبيهم وأطاعوا طالوت.",
+      "en": "Ibn Abbas said the angels brought the Tabut between heaven and earth and set it before Talut as the people watched. As-Suddi said they then believed their prophet and obeyed Talut.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
