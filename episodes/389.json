@@ -1,0 +1,68 @@
+{
+  "id": 389,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:96",
+  "ayah_text_ar": "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِى بِبَكَّةَ مُبَارَكًا وَهُدًى لِّلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:96, retrieved 2026-12-09.",
+  "translation_en": "Indeed, the first House [of worship] established for mankind was that at Bakkah [i.e., Makkah] - blessed and a guidance for the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن أول بيت وضع للناس للذي ببكة | تفسير آل عمران (96)",
+  "title_en": "The first House set up for mankind | Tafsir of Ali 'Imran (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:96",
+      "retrieved": "2026-12-09",
+      "excerpt": "يخبر تعالى عن شرف هذا البيت الحرام، وأنه أول بيت وضعه الله للناس، يتعبدون فيه لربهم فتغفر أوزارهم، وتقال عثارهم ... { مباركا } أي: فيه البركة الكثيرة في المنافع الدينية والدنيوية ... والهدى نوعان: هدى في المعرفة، وهدى في العمل، فالهدى في العمل ظاهر، وهو ما جعل الله فيه من أنواع التعبدات المختصة به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:96, 3:97",
+      "retrieved": "2026-12-09",
+      "excerpt": "for all people, for their acts of worship and religious rituals. They go around the House in Tawaf, pray in its vicinity and remain in its area in I`tikaf. ... (Wherever (you may be, and) the prayer becomes due, perform the prayer there, for the whole earth was made a Masjid.)\" Al-Bukhari and Muslim also collected this Hadith. ... meaning, the Ka`bah that was built by Ibrahim Al-Khalil, whose religion the Jews and Christians claim they follow. However, they do not perform Hajj to the house that Ibrahim built by Allah's command, and to which he invited the people to perform Hajj. ... where Bakkah is one of the names of Makkah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن شرف البيت الحرام: أول بيت وضعه الله للناس يتعبدون فيه لربهم، يطوفون به ويصلون عنده ويعتكفون فيه، فتغفر أوزارهم وينالون رضى ربهم.",
+      "en": "Allah tells of the honour of the Sacred House: the first house He set up for people to worship their Lord in, circling it, praying by it and staying in retreat there, so their sins are forgiven and they win their Lord's pleasure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "سئل النبي: أي مسجد وضع في الأرض أول؟ قال: المسجد الحرام، قيل: ثم أي؟ قال: المسجد الأقصى، قيل: كم بينهما؟ قال: أربعون سنة، ثم حيث أدركتك الصلاة فصل فكلها مسجد.",
+      "en": "The Prophet was asked which mosque was first built on earth. He said: the Sacred Mosque. Then which? Al-Aqsa. How long between them? Forty years. Then wherever prayer finds you, pray, for all the earth is a mosque.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "للذي ببكة: بكة من أسماء مكة، وهو البيت الذي بناه إبراهيم الخليل الذي يدعي اليهود والنصارى اتباعه، ومع ذلك لا يحجون إلى البيت الذي بناه بأمر الله ودعا الناس إلى حجه.",
+      "en": "At Bakkah: Bakkah is one of Makkah's names. It is the House built by Ibrahim, whose religion the Jews and Christians claim to follow, yet they do not make pilgrimage to the House he built at Allah's command and called people to.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مباركا: فيه البركة الكثيرة في المنافع الدينية والدنيوية؛ وهدى للعالمين: هدى في العمل بما جعل الله فيه من العبادات المختصة به، وهدى في العلم بما فيه من الآيات البينات.",
+      "en": "Blessed: full of blessing in benefits of religion and of this world. A guidance for the worlds: guidance in practice, through the worship Allah placed only there, and guidance in knowledge, through its clear signs.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

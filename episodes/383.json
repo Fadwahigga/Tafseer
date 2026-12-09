@@ -1,0 +1,68 @@
+{
+  "id": 383,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:90",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ بَعْدَ إِيمَـٰنِهِمْ ثُمَّ ٱزْدَادُوا۟ كُفْرًا لَّن تُقْبَلَ تَوْبَتُهُمْ وَأُو۟لَـٰٓئِكَ هُمُ ٱلضَّآلُّونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:90, retrieved 2026-12-09.",
+  "translation_en": "Indeed, those who disbelieve [i.e., reject the message] after their belief and then increase in disbelief - never will their [claimed] repentance be accepted, and they are the ones astray.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الذين كفروا بعد إيمانهم ثم ازدادوا كفرا | تفسير آل عمران (90)",
+  "title_en": "Those who disbelieve and then grow in disbelief | Tafsir of Ali 'Imran (90)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:90/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:90",
+      "retrieved": "2026-12-09",
+      "excerpt": "يخبر تعالى أن من كفر بعد إيمانه، ثم ازداد كفرا إلى كفره بتماديه في الغي والضلال، واستمراره على ترك الرشد والهدى، أنه لا تقبل توبتهم، أي: لا يوفقون لتوبة تقبل بل يمدهم الله في طغيانهم يعمهون ... فالسيئات ينتج بعضها بعضا، وخصوصا لمن أقدم على الكفر العظيم وترك الصراط المستقيم، وقد قامت عليه الحجة ووضح الله له الآيات والبراهين، فهذا هو الذي سعى في قطع أسباب رحمة ربه عنه، وهو الذي سد على نفسه باب التوبة ... ولهذا حصر الضلال في هذا الصنف، فقال { وأولئك هم الضالون } وأي: ضلال أعظم من ضلال من ترك الطريق عن بصيرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:90, 3:91",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah threatens and warns those who revert to disbelief after they believed and who thereafter insist on disbelief until death. He states that in this case, no repentance shall be accepted from them upon their death. ... Al-Hafiz Abu Bakr Al-Bazzar recorded that Ibn `Abbas said that some people embraced Islam, reverted to disbelief, became Muslims again, then reverted from Islam."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كفر بعد إيمانه ثم ازداد كفرا بتماديه في الغي والضلال واستمراره على ترك الهدى، لا تقبل توبتهم: لا يوفقون لتوبة تقبل، بل يمدهم الله في طغيانهم يعمهون.",
+      "en": "Whoever disbelieves after believing, then grows in disbelief by persisting in error and abandoning guidance, their repentance is not accepted: they are not granted a repentance that is accepted, but are left to wander in their transgression.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ابن كثير: هم الذين يصرون على الكفر إلى الموت، فلا تقبل توبتهم عند الموت، كقوله: وليست التوبة للذين يعملون السيئات حتى إذا حضر أحدهم الموت.",
+      "en": "Ibn Kathir said: these are the ones who insist on disbelief until death, so no repentance is accepted from them at death, as in the verse: repentance is not for those who do evil until death comes to one of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالسيئات ينتج بعضها بعضا، خصوصا لمن أقدم على الكفر العظيم بعد قيام الحجة؛ فهذا سعى في قطع أسباب رحمة ربه عنه وسد على نفسه باب التوبة.",
+      "en": "Sins breed one another, above all for one who plunges into grave disbelief after the proof has been established. Such a person has cut himself off from his Lord's mercy and shut the door of repentance on himself.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأولئك هم الضالون: حصر الضلال في هذا الصنف، وأي ضلال أعظم من ضلال من ترك الطريق عن بصيرة؟ وروى البزار عن ابن عباس أنها نزلت في قوم أسلموا ثم ارتدوا ثم أسلموا ثم ارتدوا.",
+      "en": "They are the ones astray: error is confined to this kind, for what error is greater than leaving the road with open eyes? Al-Bazzar relates from Ibn Abbas that it came down about people who embraced Islam, apostatised, returned, then apostatised again.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

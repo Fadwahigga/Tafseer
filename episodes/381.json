@@ -1,0 +1,62 @@
+{
+  "id": 381,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:88",
+  "ayah_text_ar": "خَـٰلِدِينَ فِيهَا لَا يُخَفَّفُ عَنْهُمُ ٱلْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:88, retrieved 2026-12-09.",
+  "translation_en": "Abiding eternally therein. The punishment will not be lightened for them, nor will they be reprieved,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خالدين فيها لا يخفف عنهم العذاب ولا هم ينظرون | تفسير آل عمران (88)",
+  "title_en": "Abiding in it, no relief and no respite | Tafsir of Ali 'Imran (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:88",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: لا يفتر عنهم العذاب ساعة ولا لحظة، لا بإزالته أو إزالة بعض شدته ... { ولا هم ينظرون } أي: يمهلون، لأن زمن الإمهال قد مضى، وقد أعذر الله منهم وعمرهم ما يتذكر فيه من تذكر ... فلو كان فيهم خير لوجد، ولو ردوا لعادوا لما نهوا عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:86, 3:87, 3:88, 3:89",
+      "retrieved": "2026-12-09",
+      "excerpt": "(They will abide therein) in the curse, ... This Ayah indicates Allah's kindness, graciousness, compassion, mercy and favor on His creatures when they repent to Him, for He forgives them in this case."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خالدين فيها: في اللعنة؛ لا يخفف عنهم العذاب ولا هم ينظرون: لا يؤخر عنهم ولا يؤجل، ولا يفتر ساعة ولا لحظة.",
+      "en": "Abiding in it, in the curse. Their punishment is not lightened nor are they reprieved: it is not delayed or postponed, and it does not ease for an hour or a moment.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا هم ينظرون: لا يمهلون، لأن زمن الإمهال قد مضى، وقد أعذر الله منهم وعمرهم ما يتذكر فيه من تذكر.",
+      "en": "Nor are they reprieved: no respite remains, for its time has passed. Allah left them no excuse and gave them long enough in life to take heed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو كان فيهم خير لوجد، ولو ردوا لعادوا لما نهوا عنه؛ ثم يأتي الاستثناء: إلا الذين تابوا من بعد ذلك وأصلحوا، وهذا من لطف الله ورحمته بخلقه إذا تابوا إليه.",
+      "en": "Had there been good in them it would have appeared, and if sent back they would return to what they were forbidden. Then comes the exception: except those who repent afterwards and reform, which shows Allah's kindness and mercy to His creatures when they turn to Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

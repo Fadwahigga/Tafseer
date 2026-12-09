@@ -1,0 +1,61 @@
+{
+  "id": 402,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:109",
+  "ayah_text_ar": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:109, retrieved 2026-12-09.",
+  "translation_en": "To Allāh belongs whatever is in the heavens and whatever is on the earth. And to Allāh will [all] matters be returned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولله ما في السماوات وما في الأرض | تفسير آل عمران (109)",
+  "title_en": "To Allah belongs all, and to Him all matters return | Tafsir of Ali 'Imran (109)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:109/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:109",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: هو المالك لما في السماوات وما في الأرض، الذي خلقهم ورزقهم ويتصرف فيهم بقدره وقضائه، وفي شرعه وأمره ... وإليه يرجعون يوم القيامة فيجازيهم بأعمالهم حسنها وسيئها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:104, 3:105, 3:106, 3:107, 3:108, 3:109",
+      "retrieved": "2026-12-09",
+      "excerpt": "they are all His servants and His property, ... for His is the decision concerning the affairs of this life and the Hereafter, and His is the Supreme Authority in this life and the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولله ما في السماوات وما في الأرض: هو المالك لهم، خلقهم ورزقهم ويتصرف فيهم بقدره وقضائه وبشرعه وأمره؛ فالكل عبيده وملكه.",
+      "en": "To Allah belongs all in the heavens and the earth: He owns them, created and sustains them, and disposes of them by His decree and destiny and by His law and command. All are His servants and His property.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإلى الله ترجع الأمور: إليه يرجعون يوم القيامة فيجازيهم بأعمالهم حسنها وسيئها.",
+      "en": "To Allah all matters return: to Him they go back on the Day of Resurrection, and He repays them for their deeds, the good and the bad.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فله الحكم في أمور الدنيا والآخرة، وله السلطان الأعلى في الدنيا والآخرة.",
+      "en": "His is the decision in the affairs of this world and the next, and His is the supreme authority in this life and the Hereafter.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

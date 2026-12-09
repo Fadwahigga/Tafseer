@@ -1,0 +1,62 @@
+{
+  "id": 399,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:106",
+  "ayah_text_ar": "يَوْمَ تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ ۚ فَأَمَّا ٱلَّذِينَ ٱسْوَدَّتْ وُجُوهُهُمْ أَكَفَرْتُم بَعْدَ إِيمَـٰنِكُمْ فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:106, retrieved 2026-12-09.",
+  "translation_en": "On the Day [some] faces will turn white and [some] faces will turn black. As for those whose faces turn black, [to them it will be said], \"Did you disbelieve [i.e., reject faith] after your belief? Then taste the punishment for what you used to reject.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم تبيض وجوه وتسود وجوه | تفسير آل عمران (106)",
+  "title_en": "The Day faces turn white and faces turn black | Tafsir of Ali 'Imran (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:106",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ يوم تبيض وجوه } وهي وجوه أهل السعادة والخير، أهل الائتلاف والاعتصام بحبل الله { وتسود وجوه } وهي وجوه أهل الشقاوة والشر، أهل الفرقة والاختلاف ... هؤلاء اسودت وجوههم بما في قلوبهم من الخزي والهوان والذلة والفضيحة، وأولئك أبيضت وجوههم، لما في قلوبهم من البهجة والسرور والنعيم والحبور الذي ظهرت آثاره على وجوههم ... فيقال لهم على وجه التوبيخ والتقريع: { أكفرتم بعد إيمانكم } أي: كيف آثرتم الكفر والضلال على الإيمان والهدى؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:104, 3:105, 3:106, 3:107, 3:108, 3:109",
+      "retrieved": "2026-12-09",
+      "excerpt": "This is when the faces of followers of the Sunnah and the Jama`ah will radiate with whiteness, and the faces of followers of Bid`ah (innovation) and division will be darkened, as has been reported from Ibn `Abbas. ... Al-Hasan Al-Basri said, \"They are the hypocrites.\" ... and this description befits every disbeliever."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن حال يوم القيامة وما فيه من الجزاء بالعدل والفضل: يوم تبيض وجوه أهل السعادة، أهل الائتلاف والاعتصام بحبل الله، وتسود وجوه أهل الشقاوة، أهل الفرقة والاختلاف.",
+      "en": "Allah tells of the Day of Resurrection and its just and gracious recompense: the faces of the blessed, the people of unity who held to Allah's rope, turn white, and the faces of the wretched, the people of division and discord, turn black.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هؤلاء اسودت وجوههم بما في قلوبهم من الخزي والهوان، وأولئك ابيضت وجوههم لما في قلوبهم من البهجة والسرور التي ظهرت آثارها على وجوههم: ولقاهم نضرة وسرورا.",
+      "en": "Those faces darken from the disgrace and humiliation in their hearts; these brighten from the joy and delight in their hearts, showing on their faces: He granted them radiance and happiness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأما الذين اسودت وجوههم فيقال لهم توبيخا: أكفرتم بعد إيمانكم؟ كيف آثرتم الكفر على الإيمان والهدى؟ قال الحسن: هم المنافقون؛ فذوقوا العذاب بما كنتم تكفرون، وهذا يصدق على كل كافر.",
+      "en": "To those whose faces darken it is said in rebuke: did you disbelieve after your faith? How did you prefer disbelief to faith and guidance? Al-Hasan said they are the hypocrites. Taste the punishment for your disbelief, and this fits every disbeliever.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,69 @@
+{
+  "id": 395,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:102",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:102, retrieved 2026-12-09.",
+  "translation_en": "O you who have believed, fear Allāh as He should be feared and do not die except as Muslims [in submission to Him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اتقوا الله حق تقاته ولا تموتن إلا وأنتم مسلمون | تفسير آل عمران (102)",
+  "title_en": "Fear Allah as He deserves, and die only as Muslims | Tafsir of Ali 'Imran (102)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:102/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:102",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا أمر من الله لعباده المؤمنين أن يتقوه حق تقواه، وأن يستمروا على ذلك ويثبتوا عليه ويستقيموا إلى الممات، فإن من عاش على شيء مات عليه ... فمن كان في حال صحته ونشاطه وإمكانه مداوما لتقوى ربه وطاعته، منيبا إليه على الدوام، ثبته الله عند موته ورزقه حسن الخاتمة ... وتقوى الله حق تقواه كما قال ابن مسعود: وهو أن يُطاع فلا يُعصى، ويُذكر فلا ينسى، ويشكر فلا يكفر، وهذه الآية بيان لما يستحقه تعالى من التقوى، وأما ما يجب على العبد منها، فكما قال تعالى: { فاتقوا الله ما استطعتم }"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:102/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:102, 3:103",
+      "retrieved": "2026-12-09",
+      "excerpt": "The Most Generous Allah has made it His decision that whatever state one lives in, that is what he dies upon and is resurrected upon. ... \"That He is obeyed and not defied, remembered and not forgotten and appreciated and not unappreciated.\" This has an authentic chain of narration to `Abdullah bin Mas`ud. ... means, preserve your Islam while you are well and safe, so that you die as a Muslim. ... (None of you should die except while having sincere trust in Allah, the Exalted and Most Honorable.) Muslim also recorded it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا أمر من الله لعباده المؤمنين أن يتقوه حق تقواه، وأن يستمروا على ذلك ويثبتوا عليه إلى الممات، فإن من عاش على شيء مات عليه.",
+      "en": "Allah commands His believing servants to fear Him as He truly deserves, and to persist and stand firm on that until death, for whoever lives on something dies on it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن كان في حال صحته ونشاطه مداوما لتقوى ربه وطاعته، منيبا إليه على الدوام، ثبته الله عند موته ورزقه حسن الخاتمة.",
+      "en": "Whoever, in health and vigour, keeps up the fear of his Lord and obedience to Him, turning to Him constantly, Allah keeps him firm at death and grants him a good ending.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتقوى الله حق تقاته كما قال ابن مسعود: أن يطاع فلا يعصى، ويذكر فلا ينسى، ويشكر فلا يكفر؛ وهذه الآية بيان لما يستحقه الله من التقوى، وأما ما يجب على العبد فكما قال: فاتقوا الله ما استطعتم.",
+      "en": "Fearing Allah as He deserves is, as Ibn Masud said: that He is obeyed and not disobeyed, remembered and not forgotten, thanked and not denied. This verse states what Allah deserves; what the servant is bound to is in the verse: fear Allah as much as you can.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تموتن إلا وأنتم مسلمون: حافظوا على إسلامكم في حال صحتكم لتموتوا عليه؛ وقال النبي قبل موته بثلاث: لا يموتن أحدكم إلا وهو يحسن الظن بالله.",
+      "en": "Do not die except as Muslims: guard your Islam while you are well, so that you die upon it. Three nights before his death the Prophet said: let none of you die except thinking well of Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

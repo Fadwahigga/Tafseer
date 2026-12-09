@@ -1,0 +1,61 @@
+{
+  "id": 378,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:85",
+  "ayah_text_ar": "وَمَن يَبْتَغِ غَيْرَ ٱلْإِسْلَـٰمِ دِينًا فَلَن يُقْبَلَ مِنْهُ وَهُوَ فِى ٱلْـَٔاخِرَةِ مِنَ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:85, retrieved 2026-12-09.",
+  "translation_en": "And whoever desires other than Islām as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن يبتغ غير الإسلام دينا فلن يقبل منه | تفسير آل عمران (85)",
+  "title_en": "No religion but Islam is accepted | Tafsir of Ali 'Imran (85)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:85/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:85",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: من يدين لله بغير دين الإسلام الذي ارتضاه الله لعباده، فعمله مردود غير مقبول ... لأن دين الإسلام هو المتضمن للاستسلام لله، إخلاصا وانقيادا لرسله فما لم يأت به العبد لم يأت بسبب النجاة من عذاب الله والفوز بثوابه، وكل دين سواه فباطل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:85/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:83, 3:84, 3:85",
+      "retrieved": "2026-12-09",
+      "excerpt": "whoever seeks other than what Allah has legislated, it will not be accepted from him, ... (Whoever commits an action that does not conform to our matter (religion) then it is rejected)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من يدين لله بغير دين الإسلام الذي ارتضاه الله لعباده فعمله مردود غير مقبول؛ فمن طلب غير ما شرع الله لم يقبل منه.",
+      "en": "Whoever follows a religion other than Islam, which Allah chose for His servants, has his deeds rejected and unaccepted. Whoever seeks other than what Allah legislated will not have it accepted.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لأن دين الإسلام هو المتضمن للاستسلام لله إخلاصا وانقيادا لرسله، فما لم يأت به العبد لم يأت بسبب النجاة من عذاب الله والفوز بثوابه، وكل دين سواه فباطل.",
+      "en": "For Islam means surrender to Allah with sincerity and submission to His messengers. Without it a servant brings no means of escaping Allah's punishment or winning His reward, and every other religion is false.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو في الآخرة من الخاسرين؛ وفي الحديث الصحيح: من عمل عملا ليس عليه أمرنا فهو رد.",
+      "en": "In the Hereafter he is among the losers. The authentic hadith says: whoever does a deed not in accordance with our matter, it is rejected.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

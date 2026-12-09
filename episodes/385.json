@@ -1,0 +1,75 @@
+{
+  "id": 385,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:92",
+  "ayah_text_ar": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:92, retrieved 2026-12-09.",
+  "translation_en": "Never will you attain the good [reward] until you spend [in the way of Allāh] from that which you love. And whatever you spend - indeed, Allāh is Knowing of it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لن تنالوا البر حتى تنفقوا مما تحبون | تفسير آل عمران (92)",
+  "title_en": "No righteousness until you give what you love | Tafsir of Ali 'Imran (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:92",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا حث من الله لعباده على الإنفاق في طرق الخيرات، فقال { لن تنالوا } أي: تدركوا وتبلغوا البر الذي هو كل خير من أنواع الطاعات وأنواع المثوبات الموصل لصاحبه إلى الجنة، { حتى تنفقوا مما تحبون } أي: من أموالكم النفيسة التي تحبها نفوسكم ... فإنكم إذا قدمتم محبة الله على محبة الأموال فبذلتموها في مرضاته، دل ذلك على إيمانكم الصادق وبر قلوبكم ويقين تقواكم ... ودلت الآية أن العبد بحسب إنفاقه للمحبوبات يكون بره ... احترز تعالى عن هذا الوهم بقوله { وما تنفقوا من شيء فإن الله به عليم } فلا يضيق عليكم، بل يثيبكم عليه على حسب نياتكم ونفعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:92",
+      "retrieved": "2026-12-09",
+      "excerpt": "(By no means shall you attain Al-Birr) is in reference to attaining Paradise. ... (Well-done! It is profitable property, it is profitable property. I have heard what you have said, and I think it would be proper if you gave it to your kith and kin.) ... Then Abu Talhah distributed that garden among his relatives and cousins. ... (Retain the land to give its fruits in Allah's cause.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا حث من الله لعباده على الإنفاق: لن تنالوا البر، وهو كل خير من أنواع الطاعات والمثوبات الموصل إلى الجنة، حتى تنفقوا مما تحبون من أموالكم النفيسة.",
+      "en": "Allah urges His servants to spend: you will not attain al-birr, every good of obedience and reward that leads to Paradise, until you spend from what you love of your most precious wealth.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنكم إذا قدمتم محبة الله على محبة الأموال فبذلتموها في مرضاته، دل ذلك على إيمانكم الصادق وبر قلوبكم ويقين تقواكم؛ والعبد بحسب إنفاقه للمحبوبات يكون بره.",
+      "en": "When you put love of Allah before love of wealth and give it for His pleasure, that proves your sincere faith, the goodness of your hearts and the certainty of your piety. A servant's righteousness is measured by how much of what he loves he gives.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لما نزلت قال أبو طلحة: إن أحب أموالي إلي بيرحاء، وإنها صدقة لله أرجو برها وذخرها، فضعها يا رسول الله حيث أراك الله؛ فقال: بخ بخ، ذاك مال رابح، وأرى أن تجعلها في الأقربين.",
+      "en": "When it came down Abu Talhah said: my dearest property is Bayruha; it is charity for Allah and I hope for its reward; place it, Messenger of Allah, where Allah shows you. He said: well done, that is profitable property, and I think you should give it to your relatives.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال عمر: لم أصب مالا قط أنفس عندي من سهمي بخيبر، فما تأمرني؟ قال: حبس الأصل وسبل الثمرة.",
+      "en": "Umar said: I never gained property more precious to me than my share in Khaybar; what do you command me? The Prophet said: retain the land and give its fruits in Allah's cause.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما تنفقوا من شيء فإن الله به عليم: احترز الله عن توهم أن إنفاق غير المحبوب غير نافع؛ فلا يضيق عليكم، بل يثيبكم على كل إنفاق قليل أو كثير على حسب نياتكم ونفعه.",
+      "en": "Whatever you spend, Allah knows it: this guards against thinking that giving what is less loved is useless. He does not constrain you, but rewards every gift, small or large, according to your intention and its benefit.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

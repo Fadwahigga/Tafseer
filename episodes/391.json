@@ -1,0 +1,62 @@
+{
+  "id": 391,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:98",
+  "ayah_text_ar": "قُلْ يَـٰٓأَهْلَ ٱلْكِتَـٰبِ لِمَ تَكْفُرُونَ بِـَٔايَـٰتِ ٱللَّهِ وَٱللَّهُ شَهِيدٌ عَلَىٰ مَا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:98, retrieved 2026-12-09.",
+  "translation_en": "Say, \"O People of the Scripture, why do you disbelieve in the verses of Allāh while Allāh is Witness over what you do?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أهل الكتاب لم تكفرون بآيات الله | تفسير آل عمران (98)",
+  "title_en": "Why disbelieve in Allah's signs while He is Witness? | Tafsir of Ali 'Imran (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:98",
+      "retrieved": "2026-12-09",
+      "excerpt": "يوبخ تعالى أهل الكتاب من اليهود والنصارى على كفرهم بآيات الله التي أنزلها الله على رسله، التي جعلها رحمة لعباده يهتدون بها إليه، ويستدلون بها على جميع المطالب المهمة والعلوم النافعة ... بل محيط بأعمالكم ونياتكم ومكركم السيء، فمجازيكم عليه أشر الجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:98, 3:99",
+      "retrieved": "2026-12-09",
+      "excerpt": "In this Ayah Allah criticizes the disbelieving People of the Book for refusing the truth, rejecting Allah's Ayat and hindering those who seek to believe from His path, although they know that what the Messenger was sent with is the truth from Allah. ... They all brought the glad tidings and the good news of the coming of the unlettered, Arab, Hashimi Prophet from Makkah, the master of the Children of Adam, the Final Prophet and the Messenger of the Lord of heavens and earth. ... They rejected, denied and refused the very Messenger whom they were ordered to convey the glad tidings about his coming. ... (The Day whereon neither wealth nor sons will avail) 26:88."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوبخ الله أهل الكتاب على كفرهم بآيات الله التي أنزلها على رسله وجعلها رحمة لعباده يهتدون بها إليه ويستدلون بها على جميع المطالب المهمة والعلوم النافعة.",
+      "en": "Allah rebukes the People of the Book for rejecting the signs He sent down to His messengers, signs He made a mercy for His servants, by which they are guided to Him and find every important goal and useful knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم يعلمون ذلك من الأنبياء السابقين الذين بشروا كلهم بالنبي الأمي العربي الهاشمي المكي، سيد ولد آدم وخاتم الأنبياء، فجحدوا الرسول الذي أمروا أن يبشروا به.",
+      "en": "They knew this from the earlier prophets, all of whom gave glad tidings of the unlettered, Arab, Hashimi Prophet from Makkah, the master of Adam's children and the final prophet. Yet they denied the very Messenger they were told to announce.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله شهيد على ما تعملون: محيط بأعمالكم ونياتكم ومكركم السيء، فمجازيكم عليه أشر الجزاء يوم لا ينفع مال ولا بنون.",
+      "en": "Allah is Witness over what you do: He encompasses your deeds, your intentions and your evil plotting, and will repay you with the worst requital on a Day when neither wealth nor sons avail.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

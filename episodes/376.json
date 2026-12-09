@@ -1,0 +1,70 @@
+{
+  "id": 376,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:83",
+  "ayah_text_ar": "أَفَغَيْرَ دِينِ ٱللَّهِ يَبْغُونَ وَلَهُۥٓ أَسْلَمَ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ طَوْعًا وَكَرْهًا وَإِلَيْهِ يُرْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:83, retrieved 2026-12-09.",
+  "translation_en": "So is it other than the religion of Allāh they desire, while to Him have submitted [all] those within the heavens and earth, willingly or by compulsion, and to Him they will be returned?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفغير دين الله يبغون | تفسير آل عمران (83)",
+  "title_en": "Do they seek a religion other than Allah's? | Tafsir of Ali 'Imran (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:83",
+      "retrieved": "2026-12-09",
+      "excerpt": "أي: أيطلب الطالبون ويرغب الراغبون في غير دين الله؟ لا يحسن هذا ولا يليق، لأنه لا أحسن دينا من دين الله ... أي: الخلق كلهم منقادون بتسخيره مستسلمون له طوعا واختيارا، وهم المؤمنون المسلمون المنقادون لعبادة ربهم، وكرها وهم سائر الخلق، حتى الكافرون مستسلمون لقضائه وقدره لا خروج لهم عنه، ولا امتناع لهم منه ... وإليه مرجع الخلائق كلها، فيحكم بينهم ويجازيهم بحكمه الدائر بين الفضل والعدل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:83, 3:84, 3:85",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah rebukes those who prefer a religion other than the religion that He sent His Books and Messengers with, which is the worship of Allah Alone without partners, to Whom, ... Therefore, the faithful believer submits to Allah in heart and body, while the disbeliever unwillingly submits to Him in body only, since he is under Allah's power, irresistible control and mighty kingship that cannot be repelled or resisted. ... (And verily, if you ask them: \"Who created the heavens and the earth\" Surely, they will say: \"Allah\") 39:38. ... \"When He took the covenant from them.\" ... on the Day of Return, when He will reward or punish each person according to his or her deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفغير دين الله يبغون: أيطلب الطالبون غير دين الله؟ لا يحسن هذا ولا يليق، لأنه لا أحسن دينا من دين الله الذي بعث به رسله: عبادة الله وحده لا شريك له.",
+      "en": "Do they seek other than Allah's religion? It is neither fitting nor right, for there is no better religion than Allah's, the one He sent His messengers with: worship of Allah alone without partner.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وله أسلم من في السماوات والأرض طوعا وكرها: الخلق كلهم منقادون له؛ طوعا وهم المؤمنون المنقادون لعبادة ربهم، وكرها وهم سائر الخلق، حتى الكافرون مستسلمون لقضائه وقدره لا خروج لهم عنه.",
+      "en": "To Him submit all in the heavens and earth, willingly or unwillingly: all creation yields to Him. Willingly: the believers who submit to worshipping their Lord. Unwillingly: the rest, even the disbelievers, bound by His decree with no escape from it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: هي كقوله: ولئن سألتهم من خلق السماوات والأرض ليقولن الله؛ وقال ابن عباس: حين أخذ منهم الميثاق.",
+      "en": "Mujahid said it is like the verse: if you ask them who created the heavens and the earth, they will say Allah. Ibn Abbas said: when He took the covenant from them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإليه يرجعون: إليه مرجع الخلائق كلها يوم القيامة، فيحكم بينهم ويجازيهم بحكمه الدائر بين الفضل والعدل.",
+      "en": "To Him they return: all creatures go back to Him on the Day of Resurrection, and He judges between them and repays them with a judgement that turns between grace and justice.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

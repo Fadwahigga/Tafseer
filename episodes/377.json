@@ -1,0 +1,70 @@
+{
+  "id": 377,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:84",
+  "ayah_text_ar": "قُلْ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ عَلَيْنَا وَمَآ أُنزِلَ عَلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:84, retrieved 2026-12-09.",
+  "translation_en": "Say, \"We have believed in Allāh and in what was revealed to us and what was revealed to Abraham, Ishmael, Isaac, Jacob, and the Descendants [al-Asbāṭ], and in what was given to Moses and Jesus and to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [submitting] to Him.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل آمنا بالله وما أنزل علينا | تفسير آل عمران (84)",
+  "title_en": "We believe in Allah and all His prophets | Tafsir of Ali 'Imran (84)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/3:84/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 3:84",
+      "retrieved": "2026-12-09",
+      "excerpt": "قل لهم -أيها الرسول-: صدَّقنا بالله وأطعنا، فلا رب لنا غيره، ولا معبود لنا سواه، وآمنَّا بالوحي الذي أنزله الله علينا ... والذي أنزله على إبراهيم خليل الله، وابنيه إسماعيل وإسحاق، وابن ابنه يعقوب بن إسحاق، والذي أنزله على الأسباط -وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة مِن ولد يعقوب- ... وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله، ولا نفرق بين أحد منهم ... ونحن لله وحده منقادون بالطاعة، مُقِرُّون له بالربوبية والألوهية والعبادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:84/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:83, 3:84, 3:85",
+      "retrieved": "2026-12-09",
+      "excerpt": "(Say: \"We believe in Allah and in what has been sent down to us) the Qur'an, ... the Asbat are the twelve tribes who originated from the twelve children of Israel (Ya`qub). ... Therefore, faithful Muslims believe in every Prophet whom Allah has sent and in every Book He revealed, and never disbelieve in any of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لهم أيها الرسول: صدقنا بالله وأطعنا، فلا رب لنا غيره ولا معبود لنا سواه، وآمنا بالوحي الذي أنزله الله علينا وهو القرآن.",
+      "en": "Say to them, Messenger: we affirm Allah and obey Him; we have no Lord but Him and worship none but Him, and we believe in the revelation He sent down to us, the Quran.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبما أنزل على إبراهيم خليل الله وابنيه إسماعيل وإسحاق وابن ابنه يعقوب، وعلى الأسباط: وهم الأنبياء الذين كانوا في قبائل بني إسرائيل الاثنتي عشرة من ولد يعقوب.",
+      "en": "And in what was sent down to Ibrahim, Allah's intimate friend, his sons Ismail and Ishaq, his grandson Yaqub, and the Asbat: the prophets among the twelve tribes of Israel descended from Yaqub.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما أوتي موسى وعيسى من التوراة والإنجيل، وما أنزله الله على أنبيائه، نؤمن بذلك كله ولا نفرق بين أحد منهم؛ فالمسلم يؤمن بكل نبي أرسله الله وكل كتاب أنزله.",
+      "en": "And what Musa and Isa were given, the Torah and the Gospel, and all Allah revealed to His prophets: we believe in all of it and make no distinction between any of them. A Muslim believes in every prophet Allah sent and every Book He revealed.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونحن له مسلمون: لله وحده منقادون بالطاعة، مقرون له بالربوبية والألوهية والعبادة.",
+      "en": "And to Him we submit: to Allah alone we yield in obedience, acknowledging Him as Lord, as God, and as the only one worshipped.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 400,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:107",
+  "ayah_text_ar": "وَأَمَّا ٱلَّذِينَ ٱبْيَضَّتْ وُجُوهُهُمْ فَفِى رَحْمَةِ ٱللَّهِ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:107, retrieved 2026-12-09.",
+  "translation_en": "But as for those whose faces turn white, [they will be] within the mercy of Allāh. They will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأما الذين ابيضت وجوههم ففي رحمة الله | تفسير آل عمران (107)",
+  "title_en": "Those whose faces turn white are in Allah's mercy | Tafsir of Ali 'Imran (107)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:107",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ وأما الذين ابيضت وجوههم } فيهنئون أكمل تهنئة ويبشرون أعظم بشارة، وذلك أنهم يبشرون بدخول الجنات ورضى ربهم ورحمته ... فالجنة أثر من آثار رحمته تعالى، فهم خالدون فيها بما فيها من النعيم المقيم والعيش السليم، في جوار أرحم الراحمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:104, 3:105, 3:106, 3:107, 3:108, 3:109",
+      "retrieved": "2026-12-09",
+      "excerpt": "in Paradise, where they will reside for eternity and shall never desire to be removed. ... Abu Umamah saw heads (of the Khawarij sect) hanging on the streets of Damascus. He commented, `The Dogs of the Fire and the worst dead people under the cover of the sky. The best dead men are those whom these have killed.' He then recited,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الذين ابيضت وجوههم فيهنئون أكمل تهنئة ويبشرون أعظم بشارة: يبشرون بدخول الجنات ورضى ربهم ورحمته.",
+      "en": "Those whose faces turn white receive the fullest congratulation and the greatest good news: they are given tidings of entering the Gardens and of their Lord's pleasure and mercy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ففي رحمة الله هم فيها خالدون: فالجنة أثر من آثار رحمته، فهم خالدون فيها بما فيها من النعيم المقيم والعيش السليم في جوار أرحم الراحمين، لا يبغون عنها حولا.",
+      "en": "In Allah's mercy they abide forever: Paradise is a fruit of His mercy, and they dwell there eternally in lasting bliss and wholesome life, in the neighbourhood of the Most Merciful, never wishing to leave.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورأى أبو أمامة رؤوس الخوارج على درج دمشق فقال: كلاب النار، شر قتلى تحت أديم السماء، خير قتلى من قتلوه، ثم تلا: يوم تبيض وجوه وتسود وجوه.",
+      "en": "Abu Umamah saw the heads of the Khawarij hung in Damascus and said: the dogs of the Fire, the worst dead under the sky; the best dead are those they killed. Then he recited: the Day faces turn white and faces turn black.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
