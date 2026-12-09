@@ -1,0 +1,61 @@
+{
+  "id": 407,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:114",
+  "ayah_text_ar": "يُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَيَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَيُسَـٰرِعُونَ فِى ٱلْخَيْرَٰتِ وَأُو۟لَـٰٓئِكَ مِنَ ٱلصَّـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:114, retrieved 2026-12-10.",
+  "translation_en": "They believe in Allāh and the Last Day, and they enjoin what is right and forbid what is wrong and hasten to good deeds. And those are among the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يؤمنون بالله واليوم الآخر ويسارعون في الخيرات | تفسير آل عمران (114)",
+  "title_en": "They believe and hasten to good deeds | Tafsir of Ali 'Imran (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "وخص الإيمان باليوم الآخر لأن الإيمان الحقيقي باليوم الآخر يحث المؤمن به على ما يقر به إلى الله، ويثاب عليه في ذلك اليوم، وترك كل ما يعاقب عليه في ذلك اليوم ... فحصل منهم تكميل أنفسهم بالإيمان ولوازمه، وتكميل غيرهم بأمرهم بكل خير، ونهيهم عن كل شر، ومن ذلك حثهم أهل دينهم وغيرهم على الإيمان بمحمد صلى الله عليه وسلم ... { يسارعون في الخيرات } أي: يبادرون إليها فينتهزون الفرصة فيها، ويفعلونها في أول وقت إمكانها، وذلك من شدة رغبتهم في الخير ومعرفتهم بفوائده وحسن عوائده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:113, 3:114, 3:115, 3:116, 3:117",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is the same type of people mentioned at the end of the Surah;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يؤمنون بالله واليوم الآخر إيمانا يوجب الإيمان بكل نبي أرسله وكل كتاب أنزله؛ وخص الإيمان باليوم الآخر لأنه يحث المؤمن على ما يقربه إلى الله ويثاب عليه، وترك ما يعاقب عليه في ذلك اليوم.",
+      "en": "They believe in Allah and the Last Day with a faith that includes every prophet He sent and every Book He revealed. The Last Day is singled out because true belief in it drives a person toward what brings him near to Allah and away from what is punished on that Day.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويأمرون بالمعروف وينهون عن المنكر: فحصل منهم تكميل أنفسهم بالإيمان وتكميل غيرهم، ومن ذلك حثهم أهل دينهم وغيرهم على الإيمان بمحمد صلى الله عليه وسلم.",
+      "en": "They enjoin right and forbid wrong, so they perfect themselves through faith and perfect others, including urging their own people and others to believe in Muhammad.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويسارعون في الخيرات: يبادرون إليها وينتهزون الفرصة فيها ويفعلونها في أول وقت إمكانها، من شدة رغبتهم في الخير ومعرفتهم بفوائده؛ وأولئك من الصالحين الذين يدخلهم الله في رحمته.",
+      "en": "They hasten to good deeds, seizing the opportunity and doing them at the first possible moment, out of eagerness for good and knowledge of its rewards. Those are among the righteous whom Allah admits into His mercy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

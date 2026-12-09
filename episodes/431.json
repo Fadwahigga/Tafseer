@@ -1,0 +1,62 @@
+{
+  "id": 431,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:138",
+  "ayah_text_ar": "هَـٰذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِّلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:138, retrieved 2026-12-10.",
+  "translation_en": "This [Qur’ān] is a clear statement to [all] the people and a guidance and instruction for those conscious of Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا بيان للناس وهدى وموعظة للمتقين | تفسير آل عمران (138)",
+  "title_en": "A clear statement for people, guidance for the God-fearing | Tafsir of Ali 'Imran (138)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:138/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:138",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ هذا بيان للناس } أي: دلالة ظاهرة، تبين للناس الحق من الباطل، وأهل السعادة من أهل الشقاوة، وهو الإشارة إلى ما أوقع الله بالمكذبين ... { وهدى وموعظة للمتقين } لأنهم هم المنتفعون بالآيات فتهديهم إلى سبيل الرشاد، وتعظهم وتزجرهم عن طريق الغي، وأما باقي الناس فهي بيان لهم، تقوم به عليهم الحجة من الله، ليهلك من هلك عن بينة ... ويحتمل أن الإشارة في قوله: { هذا بيان للناس } للقرآن العظيم، والذكر الحكيم، وأنه بيان للناس عموما، وهدى وموعظة للمتقين خصوصا، وكلا المعنيين حق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:138/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:137, 3:138, 3:139, 3:140, 3:141, 3:142, 3:143",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, the Qur'an explains the true reality of things and narrates how the previous nations suffered by the hands of their enemies. ... (and instruction for the Muttaqin) to discourage committing the prohibited and forbidden matters."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا بيان للناس: دلالة ظاهرة تبين للناس الحق من الباطل وأهل السعادة من أهل الشقاوة، وهو إشارة إلى ما أوقع الله بالمكذبين.",
+      "en": "This is a clear statement for people: a plain proof that shows truth from falsehood and the people of happiness from the people of misery, pointing to what Allah brought down on the deniers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهدى وموعظة للمتقين: لأنهم المنتفعون بالآيات، فتهديهم إلى سبيل الرشاد وتعظهم وتزجرهم عن طريق الغي؛ وأما باقي الناس فهي بيان تقوم به عليهم الحجة، ليهلك من هلك عن بينة.",
+      "en": "Guidance and admonition for the God-fearing, for they are the ones who benefit from the signs: they are guided to the right path and warned off the way of error. For everyone else it is a statement that establishes the proof, so that whoever perishes does so after clear evidence.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويحتمل أن الإشارة في قوله هذا بيان للناس للقرآن العظيم: بيان للناس عموما وهدى وموعظة للمتقين خصوصا، وكلا المعنيين حق.",
+      "en": "\"This\" may also point to the Quran itself: a clear statement for people in general, and guidance and admonition for the God-fearing in particular. Both meanings are true.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

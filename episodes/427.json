@@ -1,0 +1,78 @@
+{
+  "id": 427,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:134",
+  "ayah_text_ar": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَـٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:134, retrieved 2026-12-10.",
+  "translation_en": "Who spend [in the cause of Allāh] during ease and hardship and who restrain anger and who pardon the people - and Allāh loves the doers of good;",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين ينفقون في السراء والضراء والكاظمين الغيظ | تفسير آل عمران (134)",
+  "title_en": "Those who give in ease and hardship and swallow their anger | Tafsir of Ali 'Imran (134)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:134/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:134",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ الذين ينفقون في السراء والضراء } أي: في حال عسرهم ويسرهم، إن أيسروا أكثروا من النفقة، وإن أعسروا لم يحتقروا من المعروف شيئا ولو قل ... هؤلاء لا يعملون بمقتضى الطباع البشرية، بل يكظمون ما في القلوب من الغيظ، ويصبرون عن مقابلة المسيء إليهم ... يدخل في العفو عن الناس، العفو عن كل من أساء إليك بقول أو فعل، والعفو أبلغ من الكظم، لأن العفو ترك المؤاخذة مع السماحة عن المسيء ... والإحسان نوعان: الإحسان في عبادة الخالق. ،والإحسان إلى المخلوق، فالإحسان في عبادة الخالق فسرها النبي صلى الله عليه وسلم بقوله: \"أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك\" وأما الإحسان إلى المخلوق، فهو إيصال النفع الديني والدنيوي إليهم، ودفع الشر الديني والدنيوي عنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:134/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:130, 3:131, 3:132, 3:133, 3:134, 3:135, 3:136",
+      "retrieved": "2026-12-10",
+      "excerpt": "in hard times and easy times, while active (or enthusiastic) and otherwise, healthy or ill, and in all conditions, ... (The strong person is not he who is able to physically overcome people. The strong person is he who overcomes his rage when he is angry.) ... whenever one forgives people, then Allah will magnify his honor; ... (Whoever controlled rage while able to act upon it, then Allah will call him while all creation is a witness, until He gives him the choice of any of the Huris (fair females with wide, lovely eyes - as mates for the pious) he wishes.) ... This good conduct is a type of Ihsan excellence in the religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وصف الله المتقين وأعمالهم: الذين ينفقون في السراء والضراء، في حال عسرهم ويسرهم؛ إن أيسروا أكثروا من النفقة، وإن أعسروا لم يحتقروا من المعروف شيئا ولو قل.",
+      "en": "Allah describes the God-fearing and their deeds: they spend in ease and in hardship. In plenty they give much, and in need they do not belittle any good, however small.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والكاظمين الغيظ: إذا أصابتهم أذية توجب غيظهم كظموا ما في القلوب وصبروا عن مقابلة المسيء؛ قال النبي: ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب.",
+      "en": "Those who swallow their anger: when hurt in a way that provokes rage, they hold it back and refrain from retaliating. The Prophet said: the strong man is not the wrestler; the strong man is he who controls himself when angry.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والعافين عن الناس: العفو عن كل من أساء إليك بقول أو فعل، وهو أبلغ من الكظم، لأنه ترك المؤاخذة مع السماحة عن المسيء؛ وقال النبي: ما زاد الله عبدا بعفو إلا عزا.",
+      "en": "Those who pardon people: forgiving everyone who wrongs you in word or deed, which goes beyond swallowing anger, for it means dropping the claim with generosity toward the offender. The Prophet said: Allah increases no servant in forgiveness except in honour.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي: من كظم غيظا وهو قادر على أن ينفذه دعاه الله على رؤوس الخلائق حتى يخيره من أي الحور شاء.",
+      "en": "The Prophet said: whoever swallows his anger while able to act on it, Allah will call him before all creation and let him choose whichever of the maidens of Paradise he wishes.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله يحب المحسنين: والإحسان نوعان: إحسان في عبادة الخالق، أن تعبد الله كأنك تراه، وإحسان إلى المخلوق بإيصال النفع الديني والدنيوي إليهم ودفع الشر عنهم.",
+      "en": "Allah loves the doers of good. Excellence is of two kinds: excellence in worshipping the Creator, to worship Allah as though you see Him, and excellence toward creation, bringing them benefit in religion and life and keeping harm from them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 413,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:120",
+  "ayah_text_ar": "إِن تَمْسَسْكُمْ حَسَنَةٌ تَسُؤْهُمْ وَإِن تُصِبْكُمْ سَيِّئَةٌ يَفْرَحُوا۟ بِهَا ۖ وَإِن تَصْبِرُوا۟ وَتَتَّقُوا۟ لَا يَضُرُّكُمْ كَيْدُهُمْ شَيْـًٔا ۗ إِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ مُحِيطٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:120, retrieved 2026-12-10.",
+  "translation_en": "If good touches you, it distresses them; but if harm strikes you, they rejoice at it. And if you are patient and fear Allāh, their plot will not harm you at all. Indeed, Allāh is encompassing of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن تصبروا وتتقوا لا يضركم كيدهم شيئا | تفسير آل عمران (120)",
+  "title_en": "Patience and piety defeat their plotting | Tafsir of Ali 'Imran (120)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:120/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:120",
+      "retrieved": "2026-12-10",
+      "excerpt": "{ إن تمسسكم حسنة } كالنصر على الأعداء وحصول الفتح والغنائم { تسؤهم } أي: تغمهم وتحزنهم ... فإذا أتيتم بالأسباب التي وعد الله عليها النصر - وهي الصبر والتقوى- لم يضركم مكرهم، بل يجعل الله مكرهم في نحورهم ... لأنه محيط بهم علمه وقدرته فلا منفذ لهم عن ذلك ولا يخفى عليهم منهم شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:120/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:118, 3:119, 3:120",
+      "retrieved": "2026-12-10",
+      "excerpt": "This only emphasizes the severity of the enmity that the hypocrites feel against the believers. ... Allah encompasses the enemies of the believers, all the while the believers have no power or strength except from Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن تمسسكم حسنة كالنصر على الأعداء والفتح والغنائم تسؤهم وتحزنهم، وإن تصبكم سيئة كالقحط أو إدالة العدو يفرحوا بها؛ وهذا يبين شدة عداوة المنافقين للمؤمنين.",
+      "en": "If good touches you, such as victory, conquest or spoils, it grieves them; if harm strikes you, such as drought or an enemy gaining the upper hand, they rejoice. This shows how deep the hypocrites' hostility runs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن تصبروا وتتقوا لا يضركم كيدهم شيئا: إذا أتيتم بالأسباب التي وعد الله عليها النصر، وهي الصبر والتقوى، لم يضركم مكرهم، بل يجعله الله في نحورهم.",
+      "en": "If you are patient and God-fearing, their plotting will not harm you at all: when you bring the means Allah tied His victory to, patience and piety, their scheming cannot hurt you; Allah turns it back on them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله بما يعملون محيط: محيط بهم علمه وقدرته فلا منفذ لهم؛ والله محيط بأعداء المؤمنين، ولا حول للمؤمنين ولا قوة إلا به، فمن توكل على الله كفاه.",
+      "en": "Allah encompasses what they do: His knowledge and power surround them and they have no way out. Allah encompasses the believers' enemies, and the believers have no power or strength except through Him; whoever relies on Allah, He suffices him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 418,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:125",
+  "ayah_text_ar": "بَلَىٰٓ ۚ إِن تَصْبِرُوا۟ وَتَتَّقُوا۟ وَيَأْتُوكُم مِّن فَوْرِهِمْ هَـٰذَا يُمْدِدْكُمْ رَبُّكُم بِخَمْسَةِ ءَالَـٰفٍ مِّنَ ٱلْمَلَـٰٓئِكَةِ مُسَوِّمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:125, retrieved 2026-12-10.",
+  "translation_en": "Yes, if you remain patient and conscious of Allāh and they [i.e., the enemy] come upon you [attacking] in rage, your Lord will reinforce you with five thousand angels having marks [of distinction].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بلى إن تصبروا وتتقوا يمددكم ربكم بخمسة آلاف | تفسير آل عمران (125)",
+  "title_en": "Yes, with patience and piety, five thousand angels | Tafsir of Ali 'Imran (125)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:125/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "بلى إن تصبروا وتتقوا ويأتوكم من فورهم هذا } أي: من مقصدهم هذا، وهو وقعة بدر { يمددكم ربكم بخمسة آلاف من الملائكة مسومين } أي: معلمين بعلامة الشجعان ... فشرط الله لإمدادهم ثلاثة شروط: الصبر، والتقوى، وإتيان المشركين من فورهم هذا، فهذا الوعد بإنزال الملائكة المذكورين وإمدادهم بهم، وأما وعد النصر وقمع كيد الأعداء فشرط الله له الشرطين الأولين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:125/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:124, 3:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"The angels were distinguished by wearing white wool at Badr.\" The angels also had special markings distinguishing their horses. ... The Muslims were not patient at Uhud. Rather, they ran away and, consequently, did not receive the support of even one angel."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بلى إن تصبروا وتتقوا ويأتوكم من فورهم هذا، أي من مقصدهم هذا وهو وقعة بدر، يمددكم ربكم بخمسة آلاف من الملائكة مسومين: معلمين بعلامة الشجعان.",
+      "en": "Yes: if you are patient and God-fearing and they come at you in this rush of theirs, meaning this campaign at Badr, your Lord reinforces you with five thousand angels marked out, bearing the marks of the brave.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فشرط الله لإمدادهم بالملائكة ثلاثة شروط: الصبر والتقوى وإتيان المشركين من فورهم هذا؛ وأما وعد النصر وقمع كيد الأعداء فشرطه الشرطان الأولان.",
+      "en": "Allah set three conditions for the angelic reinforcement: patience, piety, and the enemy attacking at once. The promise of victory and the defeat of the enemy's plotting rests on the first two alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال علي: كانت سيما الملائكة يوم بدر الصوف الأبيض، وكانت سيماهم أيضا في نواصي خيولهم؛ ومن قال إن الوعد في أحد قال: لم تأت الملائكة لأن المسلمين لم يصبروا بل انهزموا.",
+      "en": "Ali said the angels' mark at Badr was white wool, and their horses were marked too. Those who place the promise at Uhud say the angels did not come there because the Muslims were not patient but fled.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
