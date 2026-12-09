@@ -1,0 +1,62 @@
+{
+  "id": 563,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:70",
+  "ayah_text_ar": "ذَٰلِكَ ٱلْفَضْلُ مِنَ ٱللَّهِ ۚ وَكَفَىٰ بِٱللَّهِ عَلِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:70, retrieved 2026-12-10.",
+  "translation_en": "That is the bounty from Allāh, and sufficient is Allāh as Knower.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك الفضل من الله وكفى بالله عليما | تفسير النساء (70)",
+  "title_en": "That is Allah's bounty, and He suffices as Knower | Tafsir of An-Nisa (70)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:70/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهو الذي وفقهم لذلك، وأعانهم عليه، وأعطاهم من الثواب ما لا تبلغه أعمالهم ... يعلم أحوال عباده ومن يستحق منهم الثواب الجزيل، بما قام به من الأعمال الصالحة التي تواطأ عليها القلب والجوارح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:70/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:66, 4:67, 4:68, 4:69, 4:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Such is the bounty from Allah) meaning, from Allah by His mercy, for it is He who made them suitable for this, not their good deeds. ... (and Allah is sufficient as All-Knower), He knows those who deserve guidance and success. ... (Then help me (fulfill this wish) for you by performing many prostrations.)\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك الفضل الذي نالوه من الله: فهو الذي وفقهم لذلك وأعانهم عليه، وأعطاهم من الثواب ما لا تبلغه أعمالهم؛ فهو برحمته أهلهم لذلك لا بمجرد أعمالهم.",
+      "en": "That bounty they attained is from Allah: He granted them success in it, helped them to it, and gave them reward their deeds could never reach; by His mercy He made them fit for it, not by their deeds alone.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكفى بالله عليما: يعلم أحوال عباده ومن يستحق منهم الثواب الجزيل بما قام به من الأعمال الصالحة التي تواطأ عليها القلب والجوارح.",
+      "en": "Allah suffices as Knower: He knows the states of His servants and which of them deserve abundant reward for the righteous deeds in which heart and limbs agreed.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ربيعة بن كعب: قال لي النبي: سل، فقلت: أسألك مرافقتك في الجنة، قال: أوغير ذلك؟ قلت: هو ذاك، قال: فأعني على نفسك بكثرة السجود.",
+      "en": "Rabiah ibn Kab said: the Prophet told me, ask. I said, I ask to be your companion in Paradise. He said, anything else? I said, only that. He said: then help me on your behalf with much prostration.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

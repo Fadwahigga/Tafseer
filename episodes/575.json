@@ -1,0 +1,70 @@
+{
+  "id": 575,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:82",
+  "ayah_text_ar": "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَـٰفًا كَثِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:82, retrieved 2026-12-10.",
+  "translation_en": "Then do they not reflect upon the Qur’ān? If it had been from [any] other than Allāh, they would have found within it much contradiction.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفلا يتدبرون القرآن | تفسير النساء (82)",
+  "title_en": "Reflect on the Quran: no contradiction within it | Tafsir of An-Nisa (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:82",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن تدبر كتاب الله مفتاح للعلوم والمعارف، وبه يستنتج كل خير وتستخرج منه جميع العلوم، وبه يزداد الإيمان في القلب وترسخ شجرته ... وكلما ازداد العبد تأملا فيه ازداد علما وعملا وبصيرة، لذلك أمر الله بذلك وحث عليه وأخبر أنه [هو] المقصود بإنزال القرآن ... فترى الحكم والقصة والإخبارات تعاد في القرآن في عدة مواضع، كلها متوافقة متصادقة، لا ينقض بعضها بعضا، فبذلك يعلم كمال القرآن وأنه من عند من أحاط علمه بجميع الأمور ... أي: فلما كان من عند الله لم يكن فيه اختلاف أصلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:82, 4:83",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah commands them to contemplate about the Qur'an and forbids them from ignoring it, or ignoring its wise meanings and eloquent words. ... Allah states that there are no inconsistencies, contradictions, conflicting statements or discrepancies in the Qur'an, because it is a revelation from the Most-Wise, Worthy of all praise. ... The Qur'an does not contradict itself. Rather, it testifies to the truth of itself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يأمر الله بتدبر كتابه، وهو التأمل في معانيه وتحديق الفكر فيه وفي مبادئه وعواقبه؛ فإن تدبر كتاب الله مفتاح للعلوم والمعارف، وبه يزداد الإيمان في القلب وترسخ شجرته.",
+      "en": "Allah commands reflection on His Book, pondering its meanings and fixing thought on it, its beginnings and ends; for reflecting on Allah's Book is the key to knowledge and understanding, and through it faith grows in the heart and its tree takes root.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنه يعرف بالرب المعبود وصفات كماله، ويعرف الطريق الموصلة إليه وصفة أهلها، ويعرف العدو الحقيقي وطريق العذاب؛ وكلما ازداد العبد تأملا فيه ازداد علما وعملا وبصيرة.",
+      "en": "It teaches the Lord who is worshipped and His attributes of perfection, the path that leads to Him and the traits of its people, the true enemy and the road to punishment; the more a servant ponders it, the more he grows in knowledge, action and insight.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن فوائد التدبر أن العبد يصل به إلى اليقين بأنه كلام الله، لأنه يراه يصدق بعضه بعضا: فالحكم والقصة تعاد في عدة مواضع كلها متوافقة لا ينقض بعضها بعضا، فيعلم أنه من عند من أحاط علمه بجميع الأمور.",
+      "en": "Among the fruits of reflection is reaching certainty that it is Allah's speech, for one sees it confirming itself: a ruling or a story recurs in many places, all consistent, none contradicting another, so one knows it comes from the One whose knowledge encompasses all things.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو كان من عند غير الله لوجدوا فيه اختلافا كثيرا، فلما كان من عند الله لم يكن فيه اختلاف أصلا؛ وسمع النبي قوما يتنازعون في آية فغضب وقال: إن القرآن لم ينزل يكذب بعضه بعضا، إنما يصدق بعضه بعضا.",
+      "en": "Had it been from other than Allah they would have found much contradiction in it, but since it is from Allah there is no contradiction at all. The Prophet heard some people disputing over a verse and grew angry, saying: the Quran was not sent down to contradict itself, but to confirm itself.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
