@@ -117,7 +117,7 @@ def slide_line(ep, line, idx, total, src_names):
     d.line([(200, y + 40), (W - 200, y + 40)], fill=GOLD, width=2)
     y = draw_en(d, line["en"], y + 100, 46, WHITE)
     names = " + ".join(src_names[s] for s in line["source_ids"])
-    draw_en(d, f"Source: {names}", H - 330, 34, GOLD)
+    draw_en(d, f"Source: {names}", H - 400, 34, GOLD, chars=40)
     draw_en(d, f"{idx} / {total}", H - 200, 32, MUTED)
     return img
 

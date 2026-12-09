@@ -1,0 +1,59 @@
+{
+  "id": 4,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:4",
+  "ayah_text_ar": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+  "ayah_text_source": "Quran.com (Quran Foundation), https://quran.com/1:4. Must be compared verbatim with the API before publishing.",
+  "translation_en": null,
+  "title_ar": "مالك يوم الدين | تفسير الفاتحة (4)",
+  "title_en": "Maliki Yawmid-Din | Tafsir of Al-Fatihah (4)",
+  "sources": [
+    {
+      "id": "wasit",
+      "name_ar": "التفسير الوسيط للطنطاوي",
+      "name_en": "Al-Tafsir al-Wasit",
+      "author": "Muhammad Sayyid Tantawi",
+      "url": "https://quran.com/1:4/tafsirs/ar-tafsir-al-wasit",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-al-wasit, ayah 1:4, first paragraph (author's own words, before he quotes Ibn Kathir)",
+      "retrieved": "2026-12-09",
+      "excerpt": "والدين: الجزاء والحساب، يقال: دنته بما صنع، أى: جازيته على صنيعه ... والمعنى: أنه - تعالى - يتصرف فى أمور يوم الدين من حساب وثواب وعقاب، تصرف المالك فيما يملك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 1:4, sections 'Indicating Sovereignty on the Day of Judgment' and 'The Meaning of Ad-Din'",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah only mentioned the Day of Recompense here because on that Day, no one except Him will be able to claim ownership of anything whatsoever. ... Ibn `Abbas said, \"Yawm Ad-Din is the Day of Recompense for the creatures, meaning the Day of Judgment.\" ... Ad-Din means the reckoning, the reward or punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "«الدين» هو الجزاء والحساب، و«يوم الدين» هو يوم القيامة.",
+      "en": "Ad-Din means recompense and reckoning, and Yawm ad-Din is the Day of Judgment.",
+      "source_ids": [
+        "wasit",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمعنى: أن الله يتصرف في أمور ذلك اليوم من حساب وثواب وعقاب، تصرف المالك فيما يملك.",
+      "en": "The meaning is that Allah directs the affairs of that Day, the reckoning, reward and punishment, as an owner acts over what he owns.",
+      "source_ids": [
+        "wasit"
+      ]
+    },
+    {
+      "ar": "ونقل ابن كثير: لا ينفي تخصيص ذلك اليوم بالملك ملكه لما سواه، لكن في ذلك اليوم لا يدّعي أحد سواه شيئًا.",
+      "en": "Ibn Kathir explains that naming this Day does not deny His ownership of everything else. It is named because on that Day no one but Him can claim ownership of anything.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel. The English lines drawn from al-Wasit and the Arabic lines drawn from Ibn Kathir are the channel's translations, not the sources' own wording. Al-Wasit later quotes Ibn Kathir, so only al-Wasit's own opening paragraph is used here to keep the two sources independent."
+}

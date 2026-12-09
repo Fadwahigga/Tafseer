@@ -1,20 +1,30 @@
-name: Render daily episode
+name: Render and upload daily episode
 
 # Runs every day at 17:00 UTC (8 PM Riyadh) and can be started by hand.
-# It checks sources, renders the next episode as a vertical MP4 + metadata text,
-# and saves them as a downloadable artifact. It does NOT upload to YouTube.
+# Order: pick episode -> source check (gate) -> render -> save artifact -> upload to YouTube.
+# If the source check fails, nothing is rendered or uploaded.
 on:
   schedule:
     - cron: "0 17 * * *"
   workflow_dispatch:
     inputs:
       episode:
-        description: "Episode number to render (leave empty to use the next one in state/next_episode.txt)"
+        description: "Episode number to run (leave empty to use the next one in state/next_episode.txt)"
         required: false
         default: ""
 
+# ---- Settings you can change ------------------------------------------------
+env:
+  YOUTUBE_PRIVACY: "public"      # public | unlisted | private
+  UPLOAD_TO_YOUTUBE: "true"      # "false" = render only, never upload
+# -----------------------------------------------------------------------------
+
 permissions:
-  contents: write   # only used to bump state/next_episode.txt after a scheduled run
+  contents: write   # to save state/next_episode.txt and state/uploaded.txt after a run
+
+concurrency:
+  group: tafseer-daily
+  cancel-in-progress: false
 
 jobs:
   render:
@@ -36,9 +46,11 @@ jobs:
 
       - name: Pick episode
         id: pick
+        env:
+          INPUT_EPISODE: ${{ github.event.inputs.episode }}
         run: |
-          if [ -n "${{ github.event.inputs.episode }}" ]; then
-            N="${{ github.event.inputs.episode }}"
+          if [ -n "$INPUT_EPISODE" ]; then
+            N="$INPUT_EPISODE"
           else
             N="$(cat state/next_episode.txt)"
           fi
@@ -49,8 +61,9 @@ jobs:
           fi
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "file=$F" >> "$GITHUB_OUTPUT"
+          echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
 
-      - name: Check sources (fails if fewer than 2 sources or a line has no source)
+      - name: Check sources (gate; fails if fewer than 2 sources or a line has no source)
         run: python scripts/check_sources.py "${{ steps.pick.outputs.file }}"
 
       - name: Render
@@ -65,12 +78,34 @@ jobs:
             out/*_metadata.txt
           retention-days: 30
 
-      - name: Advance to next episode (scheduled runs only)
-        if: github.event_name == 'schedule'
+      - name: Upload to YouTube
+        if: env.UPLOAD_TO_YOUTUBE == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
+            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
+            exit 0
+          fi
+          python scripts/upload_youtube.py \
+            "out/episode_${{ steps.pick.outputs.num }}.mp4" \
+            "out/episode_${{ steps.pick.outputs.num }}_metadata.txt" \
+            "${{ steps.pick.outputs.n }}"
+
+      - name: Save state (uploaded list, and next episode on scheduled runs)
+        if: success()
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
+          fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add state/next_episode.txt
-          git commit -m "Next episode"
-          git push
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+          else
+            git commit -m "Update state after episode ${{ steps.pick.outputs.n }}"
+            git push
+          fi

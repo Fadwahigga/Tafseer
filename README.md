@@ -14,7 +14,11 @@ A daily short vertical video (text only, no recitation): the ayah text, a short 
 - `episodes/NNN.json`: one file per episode (format below)
 - `scripts/check_sources.py`: the sourcing check
 - `scripts/render.py`: builds the 1080x1920 MP4 and the title/description text
-- `.github/workflows/render.yml`: daily 17:00 UTC (8 PM Riyadh) render, plus a manual run button
+- `.github/workflows/render.yml`: daily 17:00 UTC (8 PM Riyadh) source check, render and YouTube upload, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
+- `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
+- `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
+- `docs/YOUTUBE_SETUP_AR.md`: Arabic setup guide for Google Cloud and the GitHub secrets
+- `state/uploaded.txt`: created by the workflow, lists uploaded episodes so none is uploaded twice
 - `state/next_episode.txt`: which episode the schedule renders next
 - `tests/fails_one_source.json`: an example that must fail the check
 
@@ -42,7 +46,7 @@ A daily short vertical video (text only, no recitation): the ayah text, a short 
 If `translation_en` is used, also add `translation_edition` and `translation_translator`, and credit them.
 
 ## Run it
-- On GitHub: Actions, "Render daily episode", Run workflow. Download the artifact (MP4 + metadata text). Upload it in YouTube Studio by hand.
+- On GitHub: Actions, "Render daily episode", Run workflow. Download the artifact (MP4 + metadata text). If the YouTube secrets are set and `UPLOAD_TO_YOUTUBE` is "true", the run also uploads it. Otherwise upload by hand in YouTube Studio.
 - Locally: `pip install -r requirements.txt`, install ffmpeg, libraqm and Noto Naskh Arabic, then `python scripts/check_sources.py episodes/001.json` and `python scripts/render.py episodes/001.json out`.
 
 ## Credit and licensing notes
@@ -52,4 +56,4 @@ If `translation_en` is used, also add `translation_edition` and `translation_tra
 - Open items before going public: compare each `ayah_text_ar` to the official text, confirm Quran Foundation permits monetized YouTube use in writing, and decide on a translation edition if you want one.
 
 ## Not included
-No YouTube upload. No recitation audio. No automatic fetching of tafsir text: the episode files were written by hand from the pages cited in each source URL. If you later add the Quran Foundation API (needs credentials), fetch and compare text in a new script rather than copying from web pages. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
+No recitation audio. No automatic fetching of tafsir text: the episode files were written by hand from the pages cited in each source URL. If you later add the Quran Foundation API (needs credentials), fetch and compare text in a new script rather than copying from web pages. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
