@@ -1,0 +1,32 @@
+{
+  "id": 900,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:4",
+  "ayah_text_ar": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+  "ayah_text_source": "test file",
+  "translation_en": null,
+  "title_ar": "اختبار",
+  "title_en": "Test: one source only, the check must fail",
+  "sources": [
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "ayah 1:4",
+      "retrieved": "2026-12-09",
+      "excerpt": "Ad-Din means the reckoning, the reward or punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الدين هو الحساب والجزاء.",
+      "en": "Ad-Din means the reckoning, the reward or punishment.",
+      "source_ids": ["ibn_kathir"]
+    }
+  ],
+  "translation_note": "Test only."
+}

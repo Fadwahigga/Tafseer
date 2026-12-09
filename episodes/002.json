@@ -1,0 +1,62 @@
+{
+  "id": 2,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:2",
+  "ayah_text_ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran.com (Quran Foundation), https://quran.com/1:2. Must be compared verbatim with the API before publishing.",
+  "translation_en": null,
+  "title_ar": "الحمد لله رب العالمين | تفسير الفاتحة (2)",
+  "title_en": "Alhamdu lillahi rabbil-alamin | Tafsir of Al-Fatihah (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/1:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 1:2",
+      "retrieved": "2026-12-09",
+      "excerpt": "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه، ولأوليائه بالإيمان والعمل الصالح."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 1:2, section 'The Meaning of Al-Hamd' (quoting Ibn Jarir)",
+      "retrieved": "2026-12-09",
+      "excerpt": "Abu Ja`far bin Jarir said, \"The meaning of (Al-Hamdu Lillah) (all praise and thanks be to Allah) is: all thanks are due purely to Allah, alone, not any of the objects that are being worshipped instead of Him, nor any of His creation. ... Hamd is more general, in that it is a statement of praise for one's characteristics, or for what he has done. Thanks are given for what was done, not merely for characteristics."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الحمد لله: الثناء عليه بصفاته كلها كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية.",
+      "en": "Al-hamd is praise of Allah for His attributes, all of which are perfect, and for His outward and inward blessings, religious and worldly.",
+      "source_ids": ["muyassar"]
+    },
+    {
+      "ar": "وفي الآية أمرٌ لعباده أن يحمدوه، فهو وحده المستحق للحمد.",
+      "en": "The ayah also carries a command to His servants to praise Him, since He alone deserves it.",
+      "source_ids": ["muyassar"]
+    },
+    {
+      "ar": "وهو المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه.",
+      "en": "He is the One who created all that exists, who manages their affairs, and who nurtures all His creation with His favours.",
+      "source_ids": ["muyassar"]
+    },
+    {
+      "ar": "ونقل ابن كثير عن ابن جرير: الشكر لله وحده، لا لما يُعبد من دونه ولا لأحد من خلقه، لنعمه التي لا يحصيها غيره.",
+      "en": "Ibn Kathir quotes Ibn Jarir: thanks are due to Allah alone, not to what is worshipped besides Him nor to any of His creation, for favours only He can count.",
+      "source_ids": ["ibn_kathir"]
+    },
+    {
+      "ar": "والحمد أعمّ من الشكر: الحمد على الصفات وعلى الفعل، والشكر على ما فُعل.",
+      "en": "Hamd is broader than shukr: praise covers a person's qualities and what he has done, while thanks are given for what was done.",
+      "source_ids": ["ibn_kathir"]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel. The Arabic lines drawn from Ibn Kathir and the English lines drawn from al-Muyassar are the channel's translations, not the sources' own wording."
+}

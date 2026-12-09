@@ -1,0 +1,57 @@
+{
+  "id": 1,
+  "surah": 1,
+  "surah_name_ar": "الفاتحة",
+  "surah_name_en": "Al-Fatihah",
+  "ayahs": "1:1",
+  "ayah_text_ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+  "ayah_text_source": "Quran.com (Quran Foundation), https://quran.com/1:1. Must be compared verbatim with the API before publishing.",
+  "translation_en": null,
+  "title_ar": "بسم الله الرحمن الرحيم | تفسير الفاتحة (1)",
+  "title_en": "Bismillah | Tafsir of Al-Fatihah (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/1:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 1:1",
+      "retrieved": "2026-12-09",
+      "excerpt": "أبتدئ قراءة القرآن باسم الله مستعينا به، (اللهِ) علم على الرب -تبارك وتعالى- المعبود بحق دون سواه، وهو أخص أسماء الله تعالى، ولا يسمى به غيره سبحانه. (الرَّحْمَنِ) ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ) بالمؤمنين، وهما اسمان من أسمائه تعالى، يتضمنان إثبات صفة الرحمة لله تعالى كما يليق بجلاله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 1:1, sections 'The Meaning of Allah' and 'The Meaning of Ar-Rahman Ar-Rahim'",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah is the Name of the Lord, the Exalted. It is said that Allah is the Greatest Name of Allah, because it is referred to when describing Allah by the various attributes. ... Ar-Rahman and Ar-Rahim are two names derived from Ar-Rahmah (the mercy), but Rahman has more meanings that pertain to mercy than Ar-Rahim. ... Al-Azrami said about Ar-Rahman and Ar-Rahim, \"He is Ar-Rahman with all creation and Ar-Rahim with the believers.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نبدأ قراءة القرآن باسم الله، مستعينين به.",
+      "en": "We begin reciting the Quran in the name of Allah, asking for His help.",
+      "source_ids": ["muyassar"]
+    },
+    {
+      "ar": "«الله» علم على الرب المعبود بحق وحده، وهو أخص أسمائه، ولا يُسمّى به غيره.",
+      "en": "\"Allah\" is the name of the Lord who alone is truly worshipped. It is His most specific name, and no one else is called by it.",
+      "source_ids": ["muyassar"]
+    },
+    {
+      "ar": "ويذكر ابن كثير أن أسماءه الأخرى تأتي صفاتٍ لاسم «الله»، كما في سورة الحشر (59:22-24).",
+      "en": "Ibn Kathir notes that His other names are given as attributes of the name \"Allah\", as in 59:22-24.",
+      "source_ids": ["ibn_kathir"]
+    },
+    {
+      "ar": "«الرحمن» ذو الرحمة العامة التي وسعت جميع الخلق، و«الرحيم» بالمؤمنين.",
+      "en": "Ar-Rahman is the One whose mercy is general and embraces all creation. Ar-Rahim is the One who is merciful to the believers.",
+      "source_ids": ["muyassar", "ibn_kathir"]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel. The Arabic lines drawn from Ibn Kathir and the English lines drawn from al-Muyassar are the channel's translations, not the sources' own wording."
+}

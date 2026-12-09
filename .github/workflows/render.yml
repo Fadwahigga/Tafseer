@@ -1,0 +1,76 @@
+name: Render daily episode
+
+# Runs every day at 17:00 UTC (8 PM Riyadh) and can be started by hand.
+# It checks sources, renders the next episode as a vertical MP4 + metadata text,
+# and saves them as a downloadable artifact. It does NOT upload to YouTube.
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode number to render (leave empty to use the next one in state/next_episode.txt)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write   # only used to bump state/next_episode.txt after a scheduled run
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libraqm0 fonts-noto-core fonts-noto-ui-core
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick episode
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.episode }}" ]; then
+            N="${{ github.event.inputs.episode }}"
+          else
+            N="$(cat state/next_episode.txt)"
+          fi
+          F="$(printf 'episodes/%03d.json' "$N")"
+          if [ ! -f "$F" ]; then
+            echo "No episode file $F. Add more episodes to the repo." >&2
+            exit 1
+          fi
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "file=$F" >> "$GITHUB_OUTPUT"
+
+      - name: Check sources (fails if fewer than 2 sources or a line has no source)
+        run: python scripts/check_sources.py "${{ steps.pick.outputs.file }}"
+
+      - name: Render
+        run: python scripts/render.py "${{ steps.pick.outputs.file }}" out
+
+      - name: Save video and metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ steps.pick.outputs.n }}
+          path: |
+            out/*.mp4
+            out/*_metadata.txt
+          retention-days: 30
+
+      - name: Advance to next episode (scheduled runs only)
+        if: github.event_name == 'schedule'
+        run: |
+          echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/next_episode.txt
+          git commit -m "Next episode"
+          git push
