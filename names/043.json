@@ -1,0 +1,60 @@
+{
+  "id": 43,
+  "name_ar": "الكريم",
+  "name_ar_vocalised": "الْكَرِيمُ",
+  "translit": "Al-Karim",
+  "rendering_en": "The Most Generous",
+  "ayahs": "82:6",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الكريم: الجواد كثير الخير، الحقيق بالشكر والطاعة.",
+    "en": "Al-Karim: the Generous, abundant in goodness, who truly deserves gratitude and obedience.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/82:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 82:6, 82:7, 82:8",
+      "retrieved": "2026-12-09",
+      "excerpt": "بربك الجواد كثير الخير الحقيق بالشكر والطاعة"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/43.m4a",
+    "commons_title": "File:42 al-karim.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A42_al-karim.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلْكَرِيمِ",
+      "url": "https://audio.qurancdn.com/wbw/082_006_006.mp3"
+    }
+  ],
+  "title_ar": "الكريم | أسماء الله الحسنى (43)",
+  "title_en": "Al-Karim, The Most Generous | 99 Names of Allah (43)",
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:6, retrieved 2026-12-09.",
+  "translation_en": "O mankind, what has deceived you concerning your Lord, the Generous,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

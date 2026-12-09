@@ -1,0 +1,55 @@
+{
+  "id": 50,
+  "name_ar": "الباعث",
+  "name_ar_vocalised": "الْبَاعِثُ",
+  "translit": "Al-Ba'ith",
+  "rendering_en": "The Resurrector",
+  "ayahs": "22:7",
+  "ayah_note": "verb",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الباعث: الذي يبعث الموتى من قبورهم لحسابهم وجزائهم.",
+    "en": "Al-Ba'ith: the One who raises the dead from their graves for their reckoning and recompense.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:7/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:7",
+      "retrieved": "2026-12-09",
+      "excerpt": "وأن الله يبعث الموتى مِن قبورهم لحسابهم وجزائهم"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/50.m4a",
+    "commons_title": "File:49 al-baith.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A49_al-baith.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "الباعث | أسماء الله الحسنى (50)",
+  "title_en": "Al-Ba'ith, The Resurrector | 99 Names of Allah (50)",
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayah_text_ar": "وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٌ لَّا رَيْبَ فِيهَا وَأَنَّ ٱللَّهَ يَبْعَثُ مَن فِى ٱلْقُبُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:7, retrieved 2026-12-09.",
+  "translation_en": "And [that they may know] that the Hour is coming - no doubt about it - and that Allāh will resurrect those in the graves.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

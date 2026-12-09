@@ -1,0 +1,55 @@
+{
+  "id": 91,
+  "name_ar": "الضار",
+  "name_ar_vocalised": "الضَّارُّ",
+  "translit": "Ad-Darr",
+  "rendering_en": "The Bringer of Harm",
+  "ayahs": "10:107",
+  "ayah_note": "verb",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الضار: الله وحده النافع الضار، فلو اجتمع الخلق على أن يضروا أحداً لم يقدروا على شيء من ضرره إذا لم يرده الله.",
+    "en": "Ad-Darr: Allah alone benefits and harms. If all creation joined to harm someone, they could not harm him at all unless Allah willed it.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:107",
+      "retrieved": "2026-12-09",
+      "excerpt": "هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع ... ولو اجتمعوا على أن يضروا أحدا، لم يقدروا على شيء من ضرره، إذا لم يرده الله"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/91.m4a",
+    "commons_title": "File:91-ad-darr.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A91-ad-darr.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "الضار | أسماء الله الحسنى (91)",
+  "title_en": "Ad-Darr, The Bringer of Harm | 99 Names of Allah (91)",
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayah_text_ar": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَآدَّ لِفَضْلِهِۦ ۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۚ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:107, retrieved 2026-12-09.",
+  "translation_en": "And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 65,
+  "name_ar": "الواجد",
+  "name_ar_vocalised": "الْوَاجِدُ",
+  "translit": "Al-Wajid",
+  "rendering_en": "The Finder",
+  "ayahs": null,
+  "ayah_note": "hadith",
+  "hadith_ref": {
+    "collection": "Jami' at-Tirmidhi",
+    "number": "3507",
+    "grade": "Da'if (al-Albani)",
+    "text_ar": "إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
+    "text_en": "Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise",
+    "url": "https://sunnah.com/tirmidhi:3507"
+  },
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الواجد: الذي له الغنى التام من جميع الوجوه، فلا يحتاج إلى ما يحتاج إليه خلقه، ولا يفتقر إلى شيء.",
+    "en": "Al-Wajid: the One of complete sufficiency in every respect, who needs nothing that His creation needs and lacks nothing.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:15",
+      "retrieved": "2026-12-09",
+      "excerpt": "الذي له الغنى التام من جميع الوجوه، فلا يحتاج إلى ما يحتاج إليه خلقه، ولا يفتقر إلى شيء مما يفتقر إليه الخلق"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/65.m4a",
+    "commons_title": "File:64-al-wajid.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A64-al-wajid.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "الواجد | أسماء الله الحسنى (65)",
+  "title_en": "Al-Wajid, The Finder | 99 Names of Allah (65)"
+}

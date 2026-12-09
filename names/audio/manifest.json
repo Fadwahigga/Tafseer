@@ -1,0 +1,798 @@
+{
+ "set": "Wikimedia Commons, Arabic pronunciation of names of God in Islam, numbered set",
+ "fetched": "2026-12-09",
+ "names": {
+  "1": {
+   "kind": "url",
+   "clip_url": "https://audio.qurancdn.com/wbw/059_022_002.mp3",
+   "word": "ٱللَّهُ (59:22)",
+   "author": "Quran.com word-by-word recitation",
+   "licence": "Quran Foundation developer terms",
+   "url": "https://quran.com/59:22"
+  },
+  "2": {
+   "kind": "file",
+   "file": "names/audio/02.m4a",
+   "commons_title": "File:01-ar-rahman.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A01-ar-rahman.ogg"
+  },
+  "3": {
+   "kind": "file",
+   "file": "names/audio/03.m4a",
+   "commons_title": "File:02-ar-rahim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A02-ar-rahim.ogg"
+  },
+  "4": {
+   "kind": "file",
+   "file": "names/audio/04.m4a",
+   "commons_title": "File:03-al-malik.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A03-al-malik.ogg"
+  },
+  "5": {
+   "kind": "file",
+   "file": "names/audio/05.m4a",
+   "commons_title": "File:04-al-quddus.ogg",
+   "author": "Eesa Inoon",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A04-al-quddus.ogg"
+  },
+  "6": {
+   "kind": "file",
+   "file": "names/audio/06.m4a",
+   "commons_title": "File:05-as-salam.ogg",
+   "author": "Eesa Inoon",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A05-as-salam.ogg"
+  },
+  "7": {
+   "kind": "file",
+   "file": "names/audio/07.m4a",
+   "commons_title": "File:06-al-mumin.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A06-al-mumin.ogg"
+  },
+  "8": {
+   "kind": "file",
+   "file": "names/audio/08.m4a",
+   "commons_title": "File:07-al-muhaymin.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A07-al-muhaymin.ogg"
+  },
+  "9": {
+   "kind": "file",
+   "file": "names/audio/09.m4a",
+   "commons_title": "File:08-al-aziz.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A08-al-aziz.ogg"
+  },
+  "10": {
+   "kind": "file",
+   "file": "names/audio/10.m4a",
+   "commons_title": "File:09-al-jabbar.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A09-al-jabbar.ogg"
+  },
+  "11": {
+   "kind": "file",
+   "file": "names/audio/11.m4a",
+   "commons_title": "File:10-al-mutakabbir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A10-al-mutakabbir.ogg"
+  },
+  "12": {
+   "kind": "file",
+   "file": "names/audio/12.m4a",
+   "commons_title": "File:11-al-khaliq.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A11-al-khaliq.ogg"
+  },
+  "13": {
+   "kind": "file",
+   "file": "names/audio/13.m4a",
+   "commons_title": "File:12-al-bari.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A12-al-bari.ogg"
+  },
+  "14": {
+   "kind": "file",
+   "file": "names/audio/14.m4a",
+   "commons_title": "File:13-al-musawwir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A13-al-musawwir.ogg"
+  },
+  "15": {
+   "kind": "file",
+   "file": "names/audio/15.m4a",
+   "commons_title": "File:14-al-ghaffar.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A14-al-ghaffar.ogg"
+  },
+  "16": {
+   "kind": "file",
+   "file": "names/audio/16.m4a",
+   "commons_title": "File:15-al-qahhar.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A15-al-qahhar.ogg"
+  },
+  "17": {
+   "kind": "file",
+   "file": "names/audio/17.m4a",
+   "commons_title": "File:16-al-wahhab.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A16-al-wahhab.ogg"
+  },
+  "18": {
+   "kind": "file",
+   "file": "names/audio/18.m4a",
+   "commons_title": "File:17-ar-razzaq.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A17-ar-razzaq.ogg"
+  },
+  "19": {
+   "kind": "file",
+   "file": "names/audio/19.m4a",
+   "commons_title": "File:18-al-fattah.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A18-al-fattah.ogg"
+  },
+  "20": {
+   "kind": "file",
+   "file": "names/audio/20.m4a",
+   "commons_title": "File:19-al-alim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A19-al-alim.ogg"
+  },
+  "21": {
+   "kind": "file",
+   "file": "names/audio/21.m4a",
+   "commons_title": "File:20-al-qabid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A20-al-qabid.ogg"
+  },
+  "22": {
+   "kind": "file",
+   "file": "names/audio/22.m4a",
+   "commons_title": "File:21-al-basit.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A21-al-basit.ogg"
+  },
+  "23": {
+   "kind": "file",
+   "file": "names/audio/23.m4a",
+   "commons_title": "File:22-al-khafid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A22-al-khafid.ogg"
+  },
+  "24": {
+   "kind": "file",
+   "file": "names/audio/24.m4a",
+   "commons_title": "File:23-ar-rafi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A23-ar-rafi.ogg"
+  },
+  "25": {
+   "kind": "file",
+   "file": "names/audio/25.m4a",
+   "commons_title": "File:24-al-muizz.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A24-al-muizz.ogg"
+  },
+  "26": {
+   "kind": "file",
+   "file": "names/audio/26.m4a",
+   "commons_title": "File:25-al-mudhill.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A25-al-mudhill.ogg"
+  },
+  "27": {
+   "kind": "file",
+   "file": "names/audio/27.m4a",
+   "commons_title": "File:26-as-sami.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A26-as-sami.ogg"
+  },
+  "28": {
+   "kind": "file",
+   "file": "names/audio/28.m4a",
+   "commons_title": "File:27-al-basir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A27-al-basir.ogg"
+  },
+  "29": {
+   "kind": "file",
+   "file": "names/audio/29.m4a",
+   "commons_title": "File:28-al-hakam.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A28-al-hakam.ogg"
+  },
+  "30": {
+   "kind": "file",
+   "file": "names/audio/30.m4a",
+   "commons_title": "File:29-al-adl.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A29-al-adl.ogg"
+  },
+  "31": {
+   "kind": "file",
+   "file": "names/audio/31.m4a",
+   "commons_title": "File:30-al-latif.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A30-al-latif.ogg"
+  },
+  "32": {
+   "kind": "file",
+   "file": "names/audio/32.m4a",
+   "commons_title": "File:31-al-khabir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A31-al-khabir.ogg"
+  },
+  "33": {
+   "kind": "file",
+   "file": "names/audio/33.m4a",
+   "commons_title": "File:32-al-halim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A32-al-halim.ogg"
+  },
+  "34": {
+   "kind": "file",
+   "file": "names/audio/34.m4a",
+   "commons_title": "File:33-al-azim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A33-al-azim.ogg"
+  },
+  "35": {
+   "kind": "file",
+   "file": "names/audio/35.m4a",
+   "commons_title": "File:34-al-ghafur.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A34-al-ghafur.ogg"
+  },
+  "36": {
+   "kind": "file",
+   "file": "names/audio/36.m4a",
+   "commons_title": "File:35-ash-shakur.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A35-ash-shakur.ogg"
+  },
+  "37": {
+   "kind": "file",
+   "file": "names/audio/37.m4a",
+   "commons_title": "File:36-al-ali.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A36-al-ali.ogg"
+  },
+  "38": {
+   "kind": "file",
+   "file": "names/audio/38.m4a",
+   "commons_title": "File:37 al-kabir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A37_al-kabir.ogg"
+  },
+  "39": {
+   "kind": "file",
+   "file": "names/audio/39.m4a",
+   "commons_title": "File:38-al-hafiz.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A38-al-hafiz.ogg"
+  },
+  "40": {
+   "kind": "file",
+   "file": "names/audio/40.m4a",
+   "commons_title": "File:39-al-muqit.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A39-al-muqit.ogg"
+  },
+  "41": {
+   "kind": "file",
+   "file": "names/audio/41.m4a",
+   "commons_title": "File:40-al-hasib.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A40-al-hasib.ogg"
+  },
+  "42": {
+   "kind": "file",
+   "file": "names/audio/42.m4a",
+   "commons_title": "File:41-al-jalil.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A41-al-jalil.ogg"
+  },
+  "43": {
+   "kind": "file",
+   "file": "names/audio/43.m4a",
+   "commons_title": "File:42 al-karim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A42_al-karim.ogg"
+  },
+  "44": {
+   "kind": "file",
+   "file": "names/audio/44.m4a",
+   "commons_title": "File:43-ar-raqib.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A43-ar-raqib.ogg"
+  },
+  "45": {
+   "kind": "file",
+   "file": "names/audio/45.m4a",
+   "commons_title": "File:44-al-mujib.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A44-al-mujib.ogg"
+  },
+  "46": {
+   "kind": "file",
+   "file": "names/audio/46.m4a",
+   "commons_title": "File:45-al-wasi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A45-al-wasi.ogg"
+  },
+  "47": {
+   "kind": "file",
+   "file": "names/audio/47.m4a",
+   "commons_title": "File:46-al-hakim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A46-al-hakim.ogg"
+  },
+  "48": {
+   "kind": "file",
+   "file": "names/audio/48.m4a",
+   "commons_title": "File:47-al-wadud.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A47-al-wadud.ogg"
+  },
+  "49": {
+   "kind": "file",
+   "file": "names/audio/49.m4a",
+   "commons_title": "File:48-al-majid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A48-al-majid.ogg"
+  },
+  "50": {
+   "kind": "file",
+   "file": "names/audio/50.m4a",
+   "commons_title": "File:49 al-baith.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A49_al-baith.ogg"
+  },
+  "51": {
+   "kind": "file",
+   "file": "names/audio/51.m4a",
+   "commons_title": "File:50-ash-shahid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A50-ash-shahid.ogg"
+  },
+  "52": {
+   "kind": "file",
+   "file": "names/audio/52.m4a",
+   "commons_title": "File:51-al-haqq.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A51-al-haqq.ogg"
+  },
+  "53": {
+   "kind": "file",
+   "file": "names/audio/53.m4a",
+   "commons_title": "File:52-al-wakil.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A52-al-wakil.ogg"
+  },
+  "54": {
+   "kind": "file",
+   "file": "names/audio/54.m4a",
+   "commons_title": "File:53-al-qawi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A53-al-qawi.ogg"
+  },
+  "55": {
+   "kind": "file",
+   "file": "names/audio/55.m4a",
+   "commons_title": "File:54-al-matin.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A54-al-matin.ogg"
+  },
+  "56": {
+   "kind": "file",
+   "file": "names/audio/56.m4a",
+   "commons_title": "File:55-al-wali.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A55-al-wali.ogg"
+  },
+  "57": {
+   "kind": "file",
+   "file": "names/audio/57.m4a",
+   "commons_title": "File:56-al-hamid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A56-al-hamid.ogg"
+  },
+  "58": {
+   "kind": "file",
+   "file": "names/audio/58.m4a",
+   "commons_title": "File:57-al-muhsi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A57-al-muhsi.ogg"
+  },
+  "59": {
+   "kind": "file",
+   "file": "names/audio/59.m4a",
+   "commons_title": "File:58-al-mubdi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A58-al-mubdi.ogg"
+  },
+  "60": {
+   "kind": "file",
+   "file": "names/audio/60.m4a",
+   "commons_title": "File:59-al-muid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A59-al-muid.ogg"
+  },
+  "61": {
+   "kind": "file",
+   "file": "names/audio/61.m4a",
+   "commons_title": "File:60-al-muhyi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A60-al-muhyi.ogg"
+  },
+  "62": {
+   "kind": "file",
+   "file": "names/audio/62.m4a",
+   "commons_title": "File:61-al-mumit.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A61-al-mumit.ogg"
+  },
+  "63": {
+   "kind": "file",
+   "file": "names/audio/63.m4a",
+   "commons_title": "File:62-al-hayy.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A62-al-hayy.ogg"
+  },
+  "64": {
+   "kind": "file",
+   "file": "names/audio/64.m4a",
+   "commons_title": "File:63-al-qayyum.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A63-al-qayyum.ogg"
+  },
+  "65": {
+   "kind": "file",
+   "file": "names/audio/65.m4a",
+   "commons_title": "File:64-al-wajid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A64-al-wajid.ogg"
+  },
+  "66": {
+   "kind": "file",
+   "file": "names/audio/66.m4a",
+   "commons_title": "File:65-al-majid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A65-al-majid.ogg"
+  },
+  "67": {
+   "kind": "file",
+   "file": "names/audio/67.m4a",
+   "commons_title": "File:66-al-wahid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A66-al-wahid.ogg"
+  },
+  "68": {
+   "kind": "file",
+   "file": "names/audio/68.m4a",
+   "commons_title": "File:68-as-samad.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A68-as-samad.ogg"
+  },
+  "69": {
+   "kind": "file",
+   "file": "names/audio/69.m4a",
+   "commons_title": "File:69-al-qadir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A69-al-qadir.ogg"
+  },
+  "70": {
+   "kind": "file",
+   "file": "names/audio/70.m4a",
+   "commons_title": "File:70-al-muqtadir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A70-al-muqtadir.ogg"
+  },
+  "71": {
+   "kind": "file",
+   "file": "names/audio/71.m4a",
+   "commons_title": "File:71-al-muqaddim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A71-al-muqaddim.ogg"
+  },
+  "72": {
+   "kind": "file",
+   "file": "names/audio/72.m4a",
+   "commons_title": "File:72-al-muakhkhir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A72-al-muakhkhir.ogg"
+  },
+  "73": {
+   "kind": "file",
+   "file": "names/audio/73.m4a",
+   "commons_title": "File:73-al-awwal.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A73-al-awwal.ogg"
+  },
+  "74": {
+   "kind": "file",
+   "file": "names/audio/74.m4a",
+   "commons_title": "File:74-al-akhir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A74-al-akhir.ogg"
+  },
+  "75": {
+   "kind": "file",
+   "file": "names/audio/75.m4a",
+   "commons_title": "File:75-az-zahir.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A75-az-zahir.ogg"
+  },
+  "76": {
+   "kind": "file",
+   "file": "names/audio/76.m4a",
+   "commons_title": "File:76-al-batin.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A76-al-batin.ogg"
+  },
+  "77": {
+   "kind": "file",
+   "file": "names/audio/77.m4a",
+   "commons_title": "File:77-al-wali.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A77-al-wali.ogg"
+  },
+  "78": {
+   "kind": "file",
+   "file": "names/audio/78.m4a",
+   "commons_title": "File:78-al-mutaali.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A78-al-mutaali.ogg"
+  },
+  "79": {
+   "kind": "file",
+   "file": "names/audio/79.m4a",
+   "commons_title": "File:79-al-barr.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A79-al-barr.ogg"
+  },
+  "80": {
+   "kind": "file",
+   "file": "names/audio/80.m4a",
+   "commons_title": "File:80-at-tawwab.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A80-at-tawwab.ogg"
+  },
+  "81": {
+   "kind": "file",
+   "file": "names/audio/81.m4a",
+   "commons_title": "File:81-al-muntaqim.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A81-al-muntaqim.ogg"
+  },
+  "82": {
+   "kind": "file",
+   "file": "names/audio/82.m4a",
+   "commons_title": "File:82-al-afuw.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A82-al-afuw.ogg"
+  },
+  "83": {
+   "kind": "file",
+   "file": "names/audio/83.m4a",
+   "commons_title": "File:83-ar-rauf.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A83-ar-rauf.ogg"
+  },
+  "84": {
+   "kind": "file",
+   "file": "names/audio/84.m4a",
+   "commons_title": "File:84-malik-ul-mulk.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A84-malik-ul-mulk.ogg"
+  },
+  "85": {
+   "kind": "file",
+   "file": "names/audio/85.m4a",
+   "commons_title": "File:85-dhul-jalaal-wal-ikraam.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A85-dhul-jalaal-wal-ikraam.ogg"
+  },
+  "86": {
+   "kind": "file",
+   "file": "names/audio/86.m4a",
+   "commons_title": "File:86-al-muqsit.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A86-al-muqsit.ogg"
+  },
+  "87": {
+   "kind": "file",
+   "file": "names/audio/87.m4a",
+   "commons_title": "File:87-al-jame.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A87-al-jame.ogg"
+  },
+  "88": {
+   "kind": "file",
+   "file": "names/audio/88.m4a",
+   "commons_title": "File:88-al-ghani.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A88-al-ghani.ogg"
+  },
+  "89": {
+   "kind": "file",
+   "file": "names/audio/89.m4a",
+   "commons_title": "File:89-al-mughni.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A89-al-mughni.ogg"
+  },
+  "90": {
+   "kind": "file",
+   "file": "names/audio/90.m4a",
+   "commons_title": "File:90-al-mani.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A90-al-mani.ogg"
+  },
+  "91": {
+   "kind": "file",
+   "file": "names/audio/91.m4a",
+   "commons_title": "File:91-ad-darr.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A91-ad-darr.ogg"
+  },
+  "92": {
+   "kind": "file",
+   "file": "names/audio/92.m4a",
+   "commons_title": "File:92-an-nafi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A92-an-nafi.ogg"
+  },
+  "93": {
+   "kind": "file",
+   "file": "names/audio/93.m4a",
+   "commons_title": "File:93-an-nur.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A93-an-nur.ogg"
+  },
+  "94": {
+   "kind": "file",
+   "file": "names/audio/94.m4a",
+   "commons_title": "File:94-al-hadi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A94-al-hadi.ogg"
+  },
+  "95": {
+   "kind": "file",
+   "file": "names/audio/95.m4a",
+   "commons_title": "File:95-al-badi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A95-al-badi.ogg"
+  },
+  "96": {
+   "kind": "file",
+   "file": "names/audio/96.m4a",
+   "commons_title": "File:96-al-baqi.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A96-al-baqi.ogg"
+  },
+  "97": {
+   "kind": "file",
+   "file": "names/audio/97.m4a",
+   "commons_title": "File:97-al-warith.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A97-al-warith.ogg"
+  },
+  "98": {
+   "kind": "file",
+   "file": "names/audio/98.m4a",
+   "commons_title": "File:98-ar-rashid.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A98-ar-rashid.ogg"
+  },
+  "99": {
+   "kind": "file",
+   "file": "names/audio/99.m4a",
+   "commons_title": "File:99-as-sabur.ogg",
+   "author": "Mohammed Sadiq",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File%3A99-as-sabur.ogg"
+  }
+ }
+}

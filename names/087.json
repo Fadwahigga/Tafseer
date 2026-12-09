@@ -1,0 +1,60 @@
+{
+  "id": 87,
+  "name_ar": "الجامع",
+  "name_ar_vocalised": "الْجَامِعُ",
+  "translit": "Al-Jami'",
+  "rendering_en": "The Gatherer",
+  "ayahs": "3:9",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الجامع: الذي يجمع الناس في يوم لا شك فيه، وهو يوم القيامة، ولا يخلف ما وعد به عباده.",
+    "en": "Al-Jami': the One who will gather all people on a Day about which there is no doubt, the Day of Resurrection, and He never fails what He promised His servants.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/3:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 3:9",
+      "retrieved": "2026-12-09",
+      "excerpt": "بأنك ستجمع الناس في يوم لا شَكَّ فيه، وهو يوم القيامة، إنَّك لا تُخلف ما وعَدْتَ به عبادك"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/87.m4a",
+    "commons_title": "File:87-al-jame.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A87-al-jame.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "جَامِعُ",
+      "url": "https://audio.qurancdn.com/wbw/003_009_003.mp3"
+    }
+  ],
+  "title_ar": "الجامع | أسماء الله الحسنى (87)",
+  "title_en": "Al-Jami', The Gatherer | 99 Names of Allah (87)",
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayah_text_ar": "رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوْمٍ لَّا رَيْبَ فِيهِ ۚ إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:9, retrieved 2026-12-09.",
+  "translation_en": "Our Lord, surely You will gather the people for a Day about which there is no doubt. Indeed, Allāh does not fail in His promise.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

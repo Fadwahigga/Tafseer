@@ -1,0 +1,60 @@
+{
+  "id": 64,
+  "name_ar": "القيوم",
+  "name_ar_vocalised": "الْقَيُّومُ",
+  "translit": "Al-Qayyum",
+  "rendering_en": "The Self-Subsisting Sustainer",
+  "ayahs": "3:2",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "القيوم: الذي قام بنفسه فاستغنى عن جميع مخلوقاته، وقام بغيره فافتقرت إليه جميع مخلوقاته في الإيجاد والإعداد والإمداد.",
+    "en": "Al-Qayyum: self-subsisting, needing none of His creation, while sustaining all else, so that all creation depends on Him for its existence, its faculties and its continued provision.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:2",
+      "retrieved": "2026-12-09",
+      "excerpt": "الذي قام بنفسه فاستغنى عن جميع مخلوقاته، وقام بغيره فافتقرت إليه جميع مخلوقاته في الإيجاد والإعداد والإمداد"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/64.m4a",
+    "commons_title": "File:63-al-qayyum.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A63-al-qayyum.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلْقَيُّومُ",
+      "url": "https://audio.qurancdn.com/wbw/003_002_007.mp3"
+    }
+  ],
+  "title_ar": "القيوم | أسماء الله الحسنى (64)",
+  "title_en": "Al-Qayyum, The Self-Subsisting Sustainer | 99 Names of Allah (64)",
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayah_text_ar": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:2, retrieved 2026-12-09.",
+  "translation_en": "Allāh - there is no deity except Him, the Ever-Living, the Self-Sustaining.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

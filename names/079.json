@@ -1,0 +1,60 @@
+{
+  "id": 79,
+  "name_ar": "البر",
+  "name_ar_vocalised": "الْبَرُّ",
+  "translit": "Al-Barr",
+  "rendering_en": "The Most Kind",
+  "ayahs": "52:28",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "البر: من برّه بعباده ورحمته إياهم أن ينيلهم رضاه والجنة، ويقيهم سخطه والنار.",
+    "en": "Al-Barr: of His kindness and mercy toward His servants, He grants them His pleasure and Paradise and protects them from His anger and the Fire.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:28",
+      "retrieved": "2026-12-09",
+      "excerpt": "فمن بره بنا ورحمته إيانا، أنالنا رضاه والجنة، ووقانا سخطه والنار"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/79.m4a",
+    "commons_title": "File:79-al-barr.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A79-al-barr.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلْبَرُّ",
+      "url": "https://audio.qurancdn.com/wbw/052_028_008.mp3"
+    }
+  ],
+  "title_ar": "البر | أسماء الله الحسنى (79)",
+  "title_en": "Al-Barr, The Most Kind | 99 Names of Allah (79)",
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayah_text_ar": "إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ إِنَّهُۥ هُوَ ٱلْبَرُّ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:28, retrieved 2026-12-09.",
+  "translation_en": "Indeed, we used to supplicate Him before. Indeed, it is He who is the Beneficent, the Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

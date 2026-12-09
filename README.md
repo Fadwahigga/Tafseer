@@ -70,3 +70,37 @@ The full batch routine (where the series stands, reading the sources, writing, b
 
 ## Not included
 Recitation audio comes from EveryAyah.com at render time; if that site is unreachable the render fails rather than producing a silent video. No automatic writing of summary lines: episodes 1 to 4 were written by hand from the pages cited in each source URL, and later ones with `scripts/make_episodes.py`, which fetches the texts from the API but still needs a person to write the lines. Text copied from web pages can contain errors; one Ibn Kathir page returned garbled hadith text when we read it.
+
+## The 99 Names playlist
+
+A second playlist, one video per name in the order of Jami' at-Tirmidhi 3507 (Allah first,
+As-Sabur last): the name in Arabic with its transliteration and English rendering, one
+explanation line quoted from a named tafsir, the verse where the name occurs with its
+recitation and translation (or a hadith for the five names not in the Quran), and the
+sources. Plan and decisions: `docs/plans/99-names-of-allah.md`; the reviewer's copy of the
+99 entries: `docs/plans/99-names-review.md`.
+
+Which episode rules apply: rules 1, 5 and 6 always. Rules 2 to 4 apply to the explanation
+line with one tafsir as the minimum instead of two, enforced by `scripts/check_names.py`
+(every quote verified verbatim at build, every source used). The English rendering of a name
+is the channel's translation and is labelled so.
+
+- `names/list.json`: the hand-curated 99 (verse, classification, explanation line and quotes)
+- `names/NNN.json`: one built file per name; `scripts/make_names.py build` writes them
+- `names/audio/`: the name clips (Wikimedia Commons set, CC BY-SA 4.0, see the plan) and
+  `manifest.json` with author and licence per clip; `scripts/make_names.py fetch-audio`
+  downloads them once
+- `scripts/names_audio.py`: finds the name's word in its verse and fetches the Quran.com
+  per-word clip at render time (fails the render if missing)
+- `scripts/check_names.py`: the gate; `tests/fails_names.json` must fail it
+- `scripts/render_names.py`: the MP4 and metadata (`out/name_NNN.mp4`)
+- `scripts/names_tools.py`: `measure` (slide fit with real fonts, in Docker) and `review`
+- `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh,
+  sharing the tafseer workflow's concurrency group; state in `state/names_next.txt` and
+  `state/names_uploaded.txt`
+
+Sound: no music. The name is heard twice on the title slide (normal, then slow), then for a
+name that stands verbatim in the verse the Quran.com word clip plays before the Alafasy
+recitation. Credits for the clips are on the sources slide and in every description; if the
+Commons clips are used without a CC BY release from their author, set `NAMES_VIDEO_LICENCE`
+in the workflow so every description carries the CC BY-SA 4.0 statement.

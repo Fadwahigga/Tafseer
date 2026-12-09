@@ -1,0 +1,55 @@
+{
+  "id": 23,
+  "name_ar": "الخافض",
+  "name_ar_vocalised": "الْخَافِضُ",
+  "translit": "Al-Khafid",
+  "rendering_en": "The Abaser",
+  "ayahs": "56:3",
+  "ayah_note": "verb",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الخافض: القيامة خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة.",
+    "en": "Al-Khafid: on the Day of Resurrection the enemies of Allah are brought low into the Fire while His friends are raised into Paradise.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:1, 56:2, 56:3",
+      "retrieved": "2026-12-09",
+      "excerpt": "إذا قامت القيامة، ليس لقيامها أحد يكذِّب به، هي خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/23.m4a",
+    "commons_title": "File:22-al-khafid.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A22-al-khafid.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "الخافض | أسماء الله الحسنى (23)",
+  "title_en": "Al-Khafid, The Abaser | 99 Names of Allah (23)",
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayah_text_ar": "خَافِضَةٌ رَّافِعَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:3, retrieved 2026-12-09.",
+  "translation_en": "It will bring down [some] and raise up [others].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

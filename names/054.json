@@ -1,0 +1,60 @@
+{
+  "id": 54,
+  "name_ar": "القوي",
+  "name_ar_vocalised": "الْقَوِيُّ",
+  "translit": "Al-Qawiyy",
+  "rendering_en": "The All-Strong",
+  "ayahs": "42:19",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "القوي: الذي له القوة كلها، فلا حول ولا قوة لأحد من المخلوقين إلا به.",
+    "en": "Al-Qawiyy: the One to whom all strength belongs. No created being has any power or strength except through Him.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:19",
+      "retrieved": "2026-12-09",
+      "excerpt": "الذي له القوة كلها، فلا حول ولا قوة لأحد من المخلوقين إلا به"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/54.m4a",
+    "commons_title": "File:53-al-qawi.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A53-al-qawi.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلْقَوِىُّ",
+      "url": "https://audio.qurancdn.com/wbw/042_019_008.mp3"
+    }
+  ],
+  "title_ar": "القوي | أسماء الله الحسنى (54)",
+  "title_en": "Al-Qawiyy, The All-Strong | 99 Names of Allah (54)",
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayah_text_ar": "ٱللَّهُ لَطِيفٌۢ بِعِبَادِهِۦ يَرْزُقُ مَن يَشَآءُ ۖ وَهُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:19, retrieved 2026-12-09.",
+  "translation_en": "Allāh is Subtle with His servants; He gives provision to whom He wills. And He is the Powerful, the Exalted in Might.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

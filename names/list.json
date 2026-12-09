@@ -1,7 +1,7 @@
 {
  "list_source": {
   "name": "Jami' at-Tirmidhi 3507",
-  "grade": "Da'if (al-Albani; Darussalam grade to confirm on sunnah.com)",
+  "grade": "Da'if (al-Albani)",
   "url": "https://sunnah.com/tirmidhi:3507",
   "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
  },
@@ -160,7 +160,7 @@
    "n": 7,
    "name_ar": "المؤمن",
    "translit": "Al-Mu'min",
-   "rendering_en": "The Granter of Security",
+   "rendering_en": "The Affirmer, Granter of Security",
    "ayahs": "59:23",
    "ayah_note": "name",
    "hadith_ref": null,
@@ -594,7 +594,7 @@
     "quotes": [
      {
       "source_id": "muyassar",
-      "text": "هي خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة"
+      "text": "إذا قامت القيامة، ليس لقيامها أحد يكذِّب به، هي خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة"
      }
     ],
     "source_ayah": null
@@ -927,7 +927,7 @@
      },
      {
       "source_id": "saadi",
-      "text": "زيادة عن أجورهم"
+      "text": "{ وَيَزِيدَهُمْ مِنْ فَضْلِهِ } زيادة عن أجورهم"
      }
     ],
     "source_ayah": null
@@ -938,14 +938,14 @@
   {
    "n": 37,
    "name_ar": "العلي",
-   "translit": "Al-'Ali",
+   "translit": "Al-'Aliyy",
    "rendering_en": "The Most High",
    "ayahs": "22:62",
    "ayah_note": "name",
    "hadith_ref": null,
    "explanation": {
     "ar": "العلي: العلي في ذاته فهو عالٍ على جميع المخلوقات، وفي قدره فهو كامل الصفات، وفي قهره لجميع المخلوقات.",
-    "en": "Al-'Ali: High in His essence, above all creation; high in His worth, perfect in His attributes; and high in His dominance over all creation.",
+    "en": "Al-'Aliyy: High in His essence, above all creation; high in His worth, perfect in His attributes; and high in His dominance over all creation.",
     "source_ids": [
      "saadi"
     ],
@@ -1659,13 +1659,13 @@
    "n": 65,
    "name_ar": "الواجد",
    "translit": "Al-Wajid",
-   "rendering_en": "The Self-Sufficient Finder",
+   "rendering_en": "The Finder",
    "ayahs": null,
    "ayah_note": "hadith",
    "hadith_ref": {
     "collection": "Jami' at-Tirmidhi",
     "number": "3507",
-    "grade": "Da'if (al-Albani; Darussalam grade to confirm on sunnah.com)",
+    "grade": "Da'if (al-Albani)",
     "text_ar": "إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
     "text_en": "Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise",
     "url": "https://sunnah.com/tirmidhi:3507"
@@ -1840,7 +1840,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "في القوة والعافية، والرزق والخَلْق والخُلُق"
+      "text": "{ وَرَفَعَ بَعْضَكُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ } في القوة والعافية، والرزق والخَلْق والخُلُق. { لِيَبْلُوَكُمْ فِيمَا آتَاكُمْ } فتفاوتت أعمالكم"
      }
     ],
     "source_ayah": "6:165"
@@ -1866,6 +1866,10 @@
      {
       "source_id": "saadi",
       "text": "فإن الله يملي للظالم ويمهله ليزداد إثما، حتى إذا أخذه لم يفلته"
+     },
+     {
+      "source_id": "saadi",
+      "text": "{ إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍ تَشْخَصُ فِيهِ الْأَبْصَارُ }"
      }
     ],
     "source_ayah": null
@@ -1990,7 +1994,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "يتولى أمورهم فيجلب لهم المحبوب، ويدفع عنهم المكروه"
+      "text": "{ وَمَا لَهُمْ مِنْ دُونِهِ مِنْ وَالٍ } يتولى أمورهم فيجلب لهم المحبوب، ويدفع عنهم المكروه"
      }
     ],
     "source_ayah": null
@@ -2088,6 +2092,10 @@
      "saadi"
     ],
     "quotes": [
+     {
+      "source_id": "saadi",
+      "text": "ممن ذكر بآيات ربه، التي أوصلها إليه ربه"
+     },
      {
       "source_id": "saadi",
       "text": "فلم يؤمن بها، ولا اتبعها، بل أعرض عنها وتركها وراء ظهره، فهذا من أكبر المجرمين، الذين يستحقون شديد النقمة"
@@ -2326,7 +2334,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "فإنه النافع الضار، المعطي المانع، الذي إذا مس بضر، كفقر ومرض، ونحوها { فَلَا كَاشِفَ لَهُ إِلَّا هُوَ }"
+      "text": "هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع، الذي إذا مس بضر، كفقر ومرض، ونحوها { فَلَا كَاشِفَ لَهُ إِلَّا هُوَ }"
      }
     ],
     "source_ayah": "10:107"
@@ -2351,7 +2359,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "فإنه النافع الضار، المعطي المانع"
+      "text": "هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع"
      },
      {
       "source_id": "saadi",
@@ -2380,7 +2388,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "فإنه النافع الضار، المعطي المانع"
+      "text": "هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع"
      },
      {
       "source_id": "saadi",
@@ -2409,11 +2417,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "أنه تعالى بذاته نور"
-     },
-     {
-      "source_id": "saadi",
-      "text": "وبه استنار العرش، والكرسي، والشمس، والقمر"
+      "text": "أنه تعالى بذاته نور، وحجابه -الذي لولا لطفه، لأحرقت سبحات وجهه ما انتهى إليه بصره من خلقه- نور، وبه استنار العرش، والكرسي، والشمس، والقمر"
      },
      {
       "source_id": "saadi",
@@ -2442,7 +2446,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "يهديك فيحصل لك المطلوب ومصالح دينك ودنياك"
+      "text": "{ وَكَفَى بِرَبِّكَ هَادِيًا } يهديك فيحصل لك المطلوب ومصالح دينك ودنياك. { وَنَصِيرًا } ينصرك على أعدائك"
      }
     ],
     "source_ayah": null
@@ -2467,7 +2471,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق"
+      "text": "{ بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ } أي: خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق"
      }
     ],
     "source_ayah": null
@@ -2484,15 +2488,15 @@
    "ayah_note": "verb",
    "hadith_ref": null,
    "explanation": {
-    "ar": "الباقي: كل من على الأرض فانٍ، ويبقى الحي الذي لا يموت، ذو الجلال والإكرام.",
-    "en": "Al-Baqi: all upon the earth will perish, and there remains the Ever-Living who does not die, Owner of Majesty and Honour.",
+    "ar": "الباقي: يبقى الحي الذي لا يموت، ذو الجلال والإكرام، ذو العظمة والكبرياء والمجد.",
+    "en": "Al-Baqi: there remains the Ever-Living who does not die, Owner of Majesty and Honour, of greatness, grandeur and glory.",
     "source_ids": [
      "saadi"
     ],
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "ويبقى الحي الذي لا يموت"
+      "text": "ويبقى الحي الذي لا يموت { ذُو الْجَلَالِ وَالْإِكْرَامِ } أي: ذو العظمة والكبرياء والمجد"
      }
     ],
     "source_ayah": null
@@ -2517,7 +2521,7 @@
     "quotes": [
      {
       "source_id": "saadi",
-      "text": "{ وَنَحْنُ الْوَارِثُونَ } كقوله: { إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ }"
+      "text": "هو وحده لا شريك له الذي يحيي الخلق من العدم بعد أن لم يكونوا شيئا مذكورا ويميتهم لآجالهم التي قدرها { وَنَحْنُ الْوَارِثُونَ } كقوله: { إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ }"
      }
     ],
     "source_ayah": null
@@ -2535,7 +2539,7 @@
    "hadith_ref": {
     "collection": "Jami' at-Tirmidhi",
     "number": "3507",
-    "grade": "Da'if (al-Albani; Darussalam grade to confirm on sunnah.com)",
+    "grade": "Da'if (al-Albani)",
     "text_ar": "إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
     "text_en": "Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise",
     "url": "https://sunnah.com/tirmidhi:3507"
@@ -2567,7 +2571,7 @@
    "hadith_ref": {
     "collection": "Jami' at-Tirmidhi",
     "number": "3507",
-    "grade": "Da'if (al-Albani; Darussalam grade to confirm on sunnah.com)",
+    "grade": "Da'if (al-Albani)",
     "text_ar": "إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
     "text_en": "Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise",
     "url": "https://sunnah.com/tirmidhi:3507"

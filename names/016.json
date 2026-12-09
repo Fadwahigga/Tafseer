@@ -1,0 +1,60 @@
+{
+  "id": 16,
+  "name_ar": "القهار",
+  "name_ar_vocalised": "الْقَهَّارُ",
+  "translit": "Al-Qahhar",
+  "rendering_en": "The Subduer",
+  "ayahs": "39:4",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "القهار: قاهر جميع العالم العلوي والسفلي، فالواحد لا يكون إلا قهاراً، والقهار لا يكون إلا واحداً.",
+    "en": "Al-Qahhar: the Subduer of the entire higher and lower worlds. Only the One can be the Subduer, and the Subduer can only be One.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:4",
+      "retrieved": "2026-12-09",
+      "excerpt": "القهار لجميع العالم العلوي والسفلي ... فالواحد لا يكون إلا قهارا، والقهار لا يكون إلا واحدا"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/16.m4a",
+    "commons_title": "File:15-al-qahhar.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A15-al-qahhar.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلْقَهَّارُ",
+      "url": "https://audio.qurancdn.com/wbw/039_004_016.mp3"
+    }
+  ],
+  "title_ar": "القهار | أسماء الله الحسنى (16)",
+  "title_en": "Al-Qahhar, The Subduer | 99 Names of Allah (16)",
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayah_text_ar": "لَّوْ أَرَادَ ٱللَّهُ أَن يَتَّخِذَ وَلَدًا لَّٱصْطَفَىٰ مِمَّا يَخْلُقُ مَا يَشَآءُ ۚ سُبْحَـٰنَهُۥ ۖ هُوَ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:4, retrieved 2026-12-09.",
+  "translation_en": "If Allāh had intended to take a son, He could have chosen from what He creates whatever He willed. Exalted is He; He is Allāh, the One, the Prevailing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

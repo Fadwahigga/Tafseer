@@ -1,0 +1,60 @@
+{
+  "id": 3,
+  "name_ar": "الرحيم",
+  "name_ar_vocalised": "الرَّحِيمُ",
+  "translit": "Ar-Rahim",
+  "rendering_en": "The Bestower of Mercy",
+  "ayahs": "59:22",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الرحيم: الذي يخص أهل الإيمان به برحمته، بعد أن وسعت رحمته العامة كل شيء.",
+    "en": "Ar-Rahim: the One especially merciful to those who believe in Him, while His general mercy embraces all things.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/59:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 59:22",
+      "retrieved": "2026-12-09",
+      "excerpt": "هو الرحمن الذي وسعت رحمته كل شيء، الرحيم بأهل الإيمان به"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/03.m4a",
+    "commons_title": "File:02-ar-rahim.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A02-ar-rahim.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "ٱلرَّحِيمُ",
+      "url": "https://audio.qurancdn.com/wbw/059_022_013.mp3"
+    }
+  ],
+  "title_ar": "الرحيم | أسماء الله الحسنى (3)",
+  "title_en": "Ar-Rahim, The Bestower of Mercy | 99 Names of Allah (3)",
+  "surah": 59,
+  "surah_name_ar": "الحشر",
+  "surah_name_en": "Al-Hashr",
+  "ayah_text_ar": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ۖ عَـٰلِمُ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ ۖ هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:22, retrieved 2026-12-09.",
+  "translation_en": "He is Allāh, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

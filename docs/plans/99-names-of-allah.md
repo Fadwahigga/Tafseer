@@ -1,15 +1,18 @@
 # Plan: 99 Names of Allah playlist
 
-Written 2026-12-09, reviewed five times the same day against the current scripts,
-the workflow and the official YouTube quota documentation. Status: plan only,
-nothing implemented yet.
+Written 2026-12-09, reviewed ten times the same day against the current scripts,
+the workflow and the official YouTube quota documentation. Status: steps 1 to 7
+implemented and verified on 2026-12-09 (see "Status"); steps 8 to 11 are the
+owner's.
 
 ## Goal
 
 A second playlist, one video per name: the name in Arabic, its transliteration
 and English rendering, one explanation line quoted from a named tafsir, an
-ayah where it occurs with its recitation and translation, and the sources. 99 videos, **3 uploads a day, finished in 33
-days**, same look as the tafseer videos. The tafseer pipeline keeps running
+ayah where it occurs with its recitation and translation, and the sources.
+The name is heard twice on the title slide and once more as recited in the
+verse. 99 videos, **3 uploads a day, finished in 33 days**, same look as the
+tafseer videos. The tafseer pipeline keeps running
 exactly as it does today.
 
 ## YouTube API quota (checked 2026-12-09)
@@ -62,6 +65,8 @@ Every new thing gets its own file, folder, state file and workflow.
 | Workflow | `.github/workflows/render.yml` | `.github/workflows/names.yml` |
 | Playlist | `YOUTUBE_PLAYLIST_ID` in render.yml | a new playlist id in names.yml |
 | Failing fixture | `tests/fails_one_source.json` | `tests/fails_names.json` |
+| Word-clip helper | none | `scripts/names_audio.py` (shared by `make_names.py` build and `render_names.py`) |
+| Committed audio | none (recitation fetched at render) | `names/audio/*.m4a` and `names/audio/manifest.json` (name clips); word clips and recitation fetched at render |
 
 ## Existing files touched
 
@@ -112,10 +117,39 @@ Nothing in `scripts/render.py`, `scripts/make_episodes.py`,
   written and verified for all 99 before the first upload. There is no
   "phase two"; the block is required.
 - **Schedule:** 10:30 AM, 1:30 PM and 4:30 PM Riyadh.
-- **Sound:** no music. The name is pronounced by a human recording made once
-  for all 99 (see "Audio"); the verse keeps the Alafasy recitation.
-- Still open: the playlist name; who records the names; whether the name
-  clip plays once or twice on the title slide.
+- **Sound:** no music. The name clips come from the Wikimedia Commons set by
+  Mohammed Sadiq, after the owner has listened to a few, and the author is
+  asked first to also release the set as CC BY (message below). If he agrees,
+  the videos keep YouTube's standard licence; if there is no answer within two
+  weeks, the owner chooses between publishing the videos CC BY-SA 4.0 and
+  recording the names. "Allah" (name 1) comes from the Quran.com word clip of
+  اللَّهُ in 59:22, since the set has no clip for it.
+- **Playback:** on the title slide the name clip plays twice (normal, then
+  slow, so the Commons 3 s clip is played once and then once more stretched by
+  about 1.4 with `atempo`, or the clip is simply repeated if stretching sounds
+  wrong). At the start of the ayah slide the Quran.com word clip plays once for
+  the 72 verbatim names, labelled "the name as recited in the verse", then
+  the full recitation starts. Hadith names: title clip only.
+- **Playlist name:** أسماء الله الحسنى | 99 Names of Allah.
+- **Review of the 99 entries:** the owner states the entries are reviewed;
+  a second one-by-one pass was done in this session (see the review document
+  and the status below). README rule 6 (a qualified person reviews before
+  publication) remains the owner's responsibility to confirm.
+
+### Message to the author of the Commons clips (to post on his talk page)
+
+Post at `https://commons.wikimedia.org/wiki/User_talk:Sadiqmmm`:
+
+> Assalamu alaikum. Thank you for the 99 pronunciation clips of the names of
+> Allah you uploaded in 2014 (01-ar-rahman.ogg to 99-as-sabur.ogg). We run a
+> small non-commercial YouTube channel that publishes one video per name with
+> the name, a verse and a line of tafsir, and we would like to use your clips
+> so viewers can hear each name. They are CC BY-SA 4.0, and because a video
+> is an adaptation under that licence we would have to publish every video as
+> CC BY-SA too. Would you be willing to also release the set under CC BY 4.0
+> (or CC0), for example by adding the second licence template to the file
+> pages? We will credit you by name and link to the file pages in every video
+> description either way. Jazakum Allahu khairan.
 
 ## Status
 
@@ -124,7 +158,32 @@ Nothing in `scripts/render.py`, `scripts/make_episodes.py`,
   verified verbatim against the API text (89 from al-Sa'di, 11 from
   al-Muyassar, none needed Ibn Kathir). `docs/plans/99-names-review.md` is
   the human-readable version for the qualified reviewer, with the points to
-  decide listed at the top. Not yet reviewed, not yet committed.
+  decide listed at the top. Committed with the episode batch of the same
+  evening. The owner states the entries are reviewed; a second one-by-one
+  reading of all 99 was done in this session (two small fixes, below).
+  Confirming README rule 6 (a qualified person) stays with the owner.
+- 2026-12-09, later: `scripts/names_audio.py` written and verified (first code of
+  the plan, step 3/4 material pulled forward because it is self-contained):
+  word lookup in the verse, position-based clip URL, render-time download with
+  a hard failure. All 72 verbatim names locate, 75 clip URLs exist, compound
+  names join, a 404 fails. Change-log entry written. Not committed.
+- 2026-12-09, late evening: steps 2 to 7 done in one session. `check_names.py`
+  with its failing fixture, `make_names.py` (`fetch`, `build`, `fetch-audio`),
+  `render_names.py`, `names_tools.py`, `names.yml`, the 99 built files, the 98
+  Commons clips with their manifest, the state files, the two lines in
+  `upload_youtube.py`, the README section. Verified: 99 files pass the gate and
+  the API text check; Docker measure clean (tightest explanation slide 654 of
+  850 px); five full Docker renders (1, 5, 65, 84, 85) with the audio timeline
+  checked by silence detection. Change-log entry written. Nothing committed;
+  the owner pushes. Deviations from the plan text: the clip set has three
+  uploaders, so the credit is per file; the ayah caption is one Arabic line;
+  the Tirmidhi grade is "Da'if (al-Albani)" (verified on the hadith CDN) with
+  the Darussalam wording left for the reviewer to add if confirmed.
+  **Remaining for the owner:** listen to a few clips in `names/audio/`; post the
+  licence message; email audio@quran.com; create the playlist and put its id
+  in `names.yml`; check the Quotas page; one manual private run, then make the
+  test video public or delete it and clear its line; flip the two settings;
+  remove the schedule block after name 99.
 
 ## Channel rules applied to this playlist
 
@@ -181,7 +240,7 @@ One entry per name, in the order of the common list of 99:
      "source_ids": ["saadi"],
      "quotes": [{"source_id": "saadi", "text": "exact passage from al-Sa'di on 59:22"}],
      "source_ayah": null},
-   "review_flag": null}
+   "review_flag": null, "name_ar_vocalised": "الرَّحْمَنُ"}
  ]}
 ```
 
@@ -238,24 +297,32 @@ a one-field change.
 
 ```json
 {
-  "id": 1, "name_ar": "الرَّحْمَنُ", "translit": "Ar-Rahman",
+  "id": 2, "name_ar": "الرحمن", "translit": "Ar-Rahman",
   "rendering_en": "The Most Merciful",
-  "ayahs": "1:3", "ayah_note": "name", "hadith_ref": null,
-  "surah": 1, "surah_name_ar": "الفاتحة", "surah_name_en": "Al-Fatihah",
+  "ayahs": "59:22", "ayah_note": "name", "hadith_ref": null,
+  "surah": 59, "surah_name_ar": "الحشر", "surah_name_en": "Al-Hashr",
   "ayah_text_ar": "...",
-  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 1:3, retrieved 2026-12-09.",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:22, retrieved 2026-12-09.",
   "translation_en": "...", "translation_edition": "Saheeh International",
   "translation_translator": "Saheeh International",
   "list_source": {"name": "Jami' at-Tirmidhi 3507", "grade": "Da'if (Darussalam)", "url": "https://sunnah.com/tirmidhi:3507"},
   "explanation": {"ar": "...", "en": "...", "source_ids": ["saadi"]},
   "sources": [{"id": "saadi", "name_ar": "تفسير السعدي", "name_en": "Tafsir al-Sa'di (Arabic)",
-               "author": "Abd al-Rahman al-Sa'di", "url": "https://quran.com/1:3/tafsirs/ar-tafseer-al-saddi",
+               "author": "Abd al-Rahman al-Sa'di", "url": "https://quran.com/59:22/tafsirs/ar-tafseer-al-saddi",
                "passage_ref": "...", "retrieved": "2026-12-09", "excerpt": "verified verbatim span"}],
   "translation_note": "...",
-  "title_ar": "الرحمن | أسماء الله الحسنى (1)",
-  "title_en": "Ar-Rahman, The Most Merciful | 99 Names of Allah (1)"
+  "name_ar_vocalised": "الرَّحْمَنُ",
+  "name_audio": {"file": "names/audio/02.m4a", "author": "Mohammed Sadiq", "licence": "CC BY-SA 4.0",
+                 "url": "https://commons.wikimedia.org/wiki/File:01-ar-rahman.ogg"},
+  "word_audio": [{"word": "ٱلرَّحْمَـٰنُ", "url": "https://audio.qurancdn.com/wbw/059_022_012.mp3"}],
+  "title_ar": "الرحمن | أسماء الله الحسنى (2)",
+  "title_en": "Ar-Rahman, The Most Merciful | 99 Names of Allah (2)"
 }
 ```
+
+(`id` 1 is Allah; the example shows name 2.) `name_audio` is copied from
+`names/audio/manifest.json`; `word_audio` is computed at build time and is
+empty for `verb` and `hadith` entries.
 
 For a `hadith` entry the verse fields are null, `hadith_ref` is filled, and
 `sources` point at the tafsir of `source_ayah`. `translation_note` is the
@@ -266,7 +333,8 @@ channel's translation.
 
 ### `scripts/make_names.py`
 
-Two subcommands, mirroring `make_episodes.py`. Imports `get`, `strip_html`,
+Three subcommands (`fetch`, `build`, `fetch-audio`), the first two mirroring
+`make_episodes.py`. Imports `get`, `strip_html`,
 `find_verbatim`, `TAFSIRS` and `TRANSLATION_ID` from `make_episodes.py`
 (importing it only defines things; `main` is guarded). It does **not** call
 `fetch_ayah`: that function exits unless two tafsirs have at least
@@ -288,9 +356,33 @@ writes the verified spans as the source excerpts (same source shape as a
 tafseer episode: `id`, `name_ar`, `name_en`, `author`, `url`, `passage_ref`,
 `retrieved`, `excerpt`), writes `names/NNN.json`, runs `check_names.check` on
 it and deletes the file on failure. A quote that is not found verbatim fails
-that name with the quote text in the message, as `build_episode` does. Idempotent: when the fetched text equals the existing file's text,
+that name with the quote text in the message, as `build_episode` does. For a
+`name` entry it also locates the name's word(s) in the verse (normalising
+dagger alif, hamza seats and pause marks), writes `word_audio` with the
+position-based CDN path and verifies each with a HEAD request. It copies the
+entry's `name_audio` from `names/audio/manifest.json` and fails if it is
+missing. Idempotent: when the fetched text equals the existing file's text,
 the existing `retrieved` date is kept so a rebuild does not churn 99 files in
-git. About 300 API calls for the full list; fine with the existing User-Agent.
+git. About 400 API calls for the full list; fine with the existing User-Agent.
+
+`python scripts/make_names.py fetch-audio` is the one-time download of the
+Commons name clips described under "Audio"; it is run by hand, never by the
+workflow.
+
+### `scripts/names_audio.py` (written 2026-12-09)
+
+The word-clip logic lives in one module so `make_names.py build` and
+`render_names.py` cannot drift: `verse_words(key)` (real words from the API,
+ayah-number token dropped), `word_positions(words, name_ar)` (1-based
+positions, consecutive words for the compound names, `None` when the name is
+not in the verse verbatim), `clip_urls(key, positions)`, `url_exists(url)`
+(HEAD, for build-time verification) and `fetch_word_clips(urls, dest_dir)`
+(render-time download, re-encoded join for several clips, `SystemExit` on any
+missing or empty clip or zero duration). `build` stores the URLs in
+`word_audio`; `render_names.py` calls `fetch_word_clips` with them. The
+matcher is deliberately strict (verse spelling and grammar only) and is
+applied to `name` entries only; `python scripts/names_audio.py 55:27 "ذو
+الجلال والإكرام" out/` is the manual check.
 
 ### `scripts/check_names.py`
 
@@ -304,6 +396,12 @@ The gate for the workflow. Fails if:
   `surah_name_en` is empty (`slide_ayah` reads them);
 - `ayah_note` is `hadith` and any `hadith_ref` field is empty, its url is not
   https, `text_ar` is over 40 words or `text_en` over 60;
+- any `grade` (in `hadith_ref` or `list_source`) does not match
+  `^(Sahih|Hasan|Da'if)( \([^)]+\))?$`. The draft's Tirmidhi grade currently
+  reads "Da'if (al-Albani; Darussalam grade to confirm on sunnah.com)", which
+  is a note to the reviewer, not a grade; it must be replaced by the final
+  wording before build, otherwise the note would be rendered onto the sources
+  slide;
 - `translation_en` is present without `translation_edition` and
   `translation_translator`;
 - `explanation` is missing, or lacks `ar`, `en` or `source_ids`, or `ar` is
@@ -339,17 +437,22 @@ that file stays untouched.
 
 Slides, 1920x1080 landscape (YouTube never treats landscape as a Short):
 
-1. Title, name clip length plus 1 s: the number, `name_ar_vocalised` in gold
-   at about 160 px, transliteration, English rendering, and
-   "أسماء الله الحسنى / 99 Names of Allah", while the name clip plays.
+1. Title, two plays of the name clip plus 1 s (about 9 s): the number,
+   `name_ar_vocalised` in gold at about 160 px, transliteration, English
+   rendering, and "أسماء الله الحسنى / 99 Names of Allah", while the name
+   clip plays normal then slow.
 2. Explanation, `duration_for(ar, en)`: the sourced line in Arabic and
    English with "Source: <name>" under it, laid out like `slide_line` in
    `render.py`, plus one short line saying the name appears in the verse,
    appears as a verb or related form in the verse, or is reported in a hadith.
-3. Ayah, recitation length plus 1.5 s: `slide_ayah(ep)` unchanged, since the
-   file carries the same fields. For a `hadith` entry this slide instead shows
-   `text_ar`, `text_en`, collection, number and grade, for
-   `duration_for(text_ar, text_en)`.
+3. Ayah, word clip plus 0.5 s plus recitation plus 1.5 s (recitation plus
+   1.5 s when there is no word clip): `slide_ayah(ep)` unchanged for the verse
+   block, with the caption "the name as recited in the verse: <word>" added at
+   the bottom for verbatim names (a `render_names.py` function draws the
+   caption over the frame `slide_ayah` returns, so `render.py` stays
+   untouched). For a `hadith` entry this slide instead shows `text_ar`,
+   `text_en`, collection, number and grade, for `duration_for(text_ar,
+   text_en)`.
 4. Sources, 7 s: the tafsir source(s) with author, the list source with its
    grade, the quran.com or sunnah.com link, the Quran Foundation credit in
    both languages, the recitation credit (omitted, on the slide and in the
@@ -357,11 +460,9 @@ Slides, 1920x1080 landscape (YouTube never treats landscape as a Short):
    English rendering of the name is the channel's translation".
 
 Audio: see the "Audio" section. The recitation's `adelay` is the sum of the
-durations of the slides before the ayah slide (title plus explanation), not
-`TITLE_SEC`, because in this layout the ayah is the third slide, not the
-second. For a `hadith` entry there is no recitation; after the name clip the
-track is padded with silence to the video length (`apad`), so the MP4 still
-has an audio track of the right length (a missing track trips some players).
+durations of the slides before the ayah slide (title plus explanation) plus
+the word clip and its 0.5 s gap, not `TITLE_SEC`, because in this layout the
+ayah is the third slide, not the second.
 
 Output `out/name_001.mp4` and `out/name_001_metadata.txt` (title on line 1,
 description after; the format `upload_youtube.py` already reads). The
@@ -380,32 +481,150 @@ The tafseer videos have one sound: the verse recitation. A names video needs
 the name itself to be heard, because the audience includes people who cannot
 read the Arabic. No music anywhere, consistent with the channel.
 
-- **Name clips, recorded once by a person.** `names/audio/NN.mp3`, one per
-  name, the name said twice: normal speed, a short pause, then slowly. Quiet
-  room, phone is enough, nominative ending as in `name_ar_vocalised`. About 99
-  clips of 3 to 4 seconds, a few megabytes committed to the repo. Recording
-  checklist for whoever records: say the number first (cut later), keep the
-  same distance from the microphone, re-record any clip with background noise.
-  Rejected: cutting the word out of the verse recitation (Quran.com per-word
-  audio), because the word carries the verse's case ending and often a
-  prefixed "and", and it does not exist for the 22 verb-form names or the 5
-  hadith names. Rejected: text to speech, because a synthetic voice on the
-  names of Allah will be refused by part of the audience and its pronunciation
-  of shadda and long vowels is unreliable.
-- **Where the sound goes:** title slide, the name clip (slide lasts clip
-  length plus 1 s); explanation slide, silence; ayah slide to the end, the
-  Alafasy recitation looping with the 1 s pause and the fade, as today. Option
-  for the owner: play the clip once more at the start of the ayah slide so the
-  name and the verse sit together. For a `hadith` entry: the clip on the title
-  slide, then silence to the end.
-- **Renderer:** the audio track is built from two inputs, the clip at t=0 and
-  the recitation delayed to the ayah slide; both are passed through ffmpeg
-  `loudnorm` first so a phone recording and the EveryAyah file sit at the same
-  level. The clip's duration comes from `ffprobe`, as the recitation's does.
-- **Checker:** `check_names.py` fails a name whose clip is missing, empty, or
-  longer than 8 s. Clips are committed before the first render.
-- **Credit:** the sources slide and the description name who recorded the
-  names ("Names recited by ...") next to the recitation credit.
+### What plays, and when (decided 2026-12-09)
+
+1. **Title slide:** the name clip, normal speed, then a 0.5 s pause, then the
+   same clip slowed by a factor of about 1.4 with ffmpeg `atempo=0.7` (if the
+   slowed version sounds wrong to the owner, the clip is simply repeated).
+   Slide length: both plays plus 1 s. For "Allah" (name 1), which the Commons
+   set lacks, the clip is the Quran.com word clip of اللَّهُ in 59:22
+   (`wbw/059_022_002.mp3`), a different voice; acceptable for one video.
+2. **Explanation slide:** silence.
+3. **Ayah slide:** for the 72 verbatim names, the Quran.com word clip of the
+   name as it stands in the verse plays once, then after 0.5 s the Alafasy
+   recitation of the whole verse starts and loops with the 1 s pause and the
+   fade to the end, as today. A caption at the bottom of the slide reads
+   "the name as recited in the verse: <word>" in both languages for the whole
+   slide. For the 22 verb-form names there is no word clip (the related
+   verb clips exist and were verified, but playing a verb and calling it the
+   name would mislead; not used). For the 5 hadith names there is no
+   recitation: after the title slide the track is silence to the end.
+4. **Sources slide:** silence (the recitation loop, where present, continues
+   from the ayah slide through it, as in the tafseer videos).
+
+### Name clips: source (decided 2026-12-09, pending the author's answer)
+
+- **Chosen:** Set A on Wikimedia Commons, category "Arabic pronunciation of
+  names of God in Islam": 99 files `01-ar-rahman.ogg` to `99-as-sabur.ogg`
+  (three are named `37 al-kabir.ogg`, `42 al-karim.ogg`, `49 al-baith.ogg`),
+  uploaded 2014 by Mohammed Sadiq (User:Sadiqmmm, "produced by
+  GraphicJunction.com", own work), licence CC BY-SA 4.0, 3.0 s each, 44.1 kHz
+  stereo, quiet (mean about -24 dB). It follows the popular list (Al-Ahad at
+  67, no "Allah"), so it covers 98 of our 99. Mapping to our list: our
+  Al-Maajid, Al-Qawiyy, Al-Waliyy, Al-'Afuww and Al-Jami' are their
+  `65-al-majid`, `53-al-qawi`, `55-al-wali`, `82-al-afuw`, `87-al-jame`. The
+  numbering rule, checked against both lists: our 2 to 67 are their 1 to 66,
+  our 68 to 99 are their 68 to 99, and their 67 (al-ahad) is not used.
+  `fetch-audio` matches by name, not by this rule, and writes the rule's
+  result into the manifest for a human to check.
+- **Licence path:** the author is asked first to also release the set as
+  CC BY 4.0 or CC0 (message in "Decisions taken"). If he agrees, the videos
+  keep YouTube's standard licence and carry a credit line. If there is no
+  answer within two weeks of posting, the owner chooses between (a) using the
+  set anyway and publishing every names video as CC BY-SA 4.0, stated in the
+  description with the credit and file page link (YouTube's own licence menu
+  offers only CC BY, so the statement goes in the text; monetisation is
+  allowed; others may reuse the videos under the same terms), and (b)
+  recording the 99 names: a person, quiet room, phone is enough, each name
+  once at normal speed with the nominative ending as in `name_ar_vocalised`
+  (the renderer makes the slow repeat), one voice for all 99.
+- **Before use:** the owner listens to a handful of clips (clear human voice,
+  correct pronunciation); the reviewer confirms the pronunciation of a sample.
+  Neither could be checked from this session.
+- **Fetching:** `python scripts/make_names.py fetch-audio` downloads the 98
+  files once from Commons with a 2 s pause between requests (Commons answered
+  HTTP 429 to a burst of five requests during the check), converts each to
+  `names/audio/NN.m4a` (mono AAC, `loudnorm` to -16 LUFS, leading and trailing
+  silence trimmed), and writes `names/audio/manifest.json`: per name the
+  source file title, file page URL, author, licence and the download date, plus
+  the entry for name 1 pointing at the Quran.com word clip. The clips and the
+  manifest are committed; nothing about the Commons clips is fetched at
+  render time. Each manifest entry has a `kind`: `file` (a committed clip,
+  the 98 Commons names) or `url` (name 1, the Quran.com word clip, fetched at
+  render time under the Quran Foundation terms). The checker and the renderer
+  handle both kinds.
+
+### Word clips from the Quran Foundation API (checked 2026-12-09)
+
+- Quran.com serves a free per-word recitation clip for every word at
+  `https://audio.qurancdn.com/wbw/SSS_AAA_PPP.mp3`. All 72 verbatim names
+  resolve to an existing clip (74 files checked, none missing; the two compound
+  names take 2 and 3 consecutive clips, concatenated at render time).
+- Terms: the developer terms allow this audio in social-media videos as
+  end-user use, with credit to Quran Foundation and the reciter, downloaded
+  at render time and not rehosted, which is how `fetch_recitation` already
+  treats EveryAyah. The word clips are therefore fetched at render time, like
+  the recitation, not committed, and a failed download fails the render, the
+  same policy `fetch_recitation` applies (no silent video goes out).
+- The word keeps the verse's grammatical form (الرَّحْمَنُ in 59:22, but
+  اللَّهِ in 1:1, الْكَرِيمِ in 82:6, and indefinite forms such as غَفُورٌ,
+  رَقِيبًا, حَسِيبًا, مُقِيتًا in about 15 names). That is why the caption
+  says "as recited in the verse" and shows the word.
+- **Trap:** the API's `audio_url` field counts pause marks (ۖ ۗ ۚ) as words,
+  so for any word after a pause mark it points to a file that does not exist
+  (24 of 71 paths were 404 in the check). `make_names.py build` computes the
+  path from the word's 1-based position among real words, stores it in
+  `names/NNN.json` as `word_audio`, and verifies it with a HEAD request.
+- The reciter of the word-by-word audio is not named in the API or docs. Ask
+  audio@quran.com before the first upload; the credit line reads "Word
+  recitation: <reciter> (Quran.com)" and falls back to "Quran.com word-by-word
+  recitation" if no answer arrives.
+
+### Checked and not used
+
+- Set B on Commons: 40 files `Ar-<name>.oga`, 2011, anonymous Mechanical
+  Turk donors, CC0, about 1 s each, 16 kHz mono. Lower fidelity and only 40
+  names; kept as a fallback for single names if a Set A clip is unusable.
+- Hisn al-Muslim (hisnmuslim.com, free API): a human recording of the
+  after-prayer dhikr containing "لا مانع لما أعطيت" (item 67, 23 s); reuse
+  terms not published. Not needed once Set A covers Al-Mani'.
+- YouTube "copyright free" videos: re-uploads of other people's nasheeds, one
+  admitting it re-edited another creator's video; CC labels not trustworthy.
+  One Arabic channel (واحة القلوب) publishes its own 30 s episode per name
+  under CC BY; not needed. Ordinary videos are not an option at all (the
+  recording belongs to the uploader and YouTube's terms forbid downloading).
+- Internet Archive: a 90 minute lecture series and a continuous 3.5 minute
+  sung track (same recording as the CC0 Commons file) with no gaps between
+  names; neither yields clips. The per-name item found there is 98 lectures of
+  10 minutes each by Dr al-Ridwani, useful reading for the reviewer, no
+  licence.
+- IslamicAPI's Asma ul Husna endpoint (free, needs a key, per-name MP3s, no
+  reciter, licence or reuse terms); GitHub datasets with audio (provenance
+  unknown, one is text to speech, one has an unanswered licence question);
+  text to speech of any kind (a synthetic voice on the names of Allah will be
+  refused by part of the audience, and its handling of shadda and long vowels
+  is unreliable).
+
+### Renderer, checker, credit
+
+- **Renderer:** the audio track is assembled from the committed name clip
+  (played twice as above), the word clip (downloaded at render time for
+  verbatim names) and the recitation (downloaded at render time). The three
+  come as 44.1 kHz stereo Ogg, 16 kHz or 44.1 kHz MP3 and 44.1 kHz MP3, so
+  each input is first forced to one format (`aformat=sample_rates=44100:
+  channel_layouts=stereo`) before any concat or mix, or ffmpeg refuses or
+  produces garbage. Levels: `loudnorm` on the recitation and on the name clip
+  (both long enough), but a measured gain for clips under about 3 s (the word
+  clips are 1 to 2 s): `loudnorm` needs roughly 3 s of audio to measure and
+  misbehaves on shorter input, so the renderer measures peak or mean with
+  `volumedetect` and applies `volume=` to reach the same target. Delays
+  are computed from `ffprobe` durations: the word clip starts at the ayah
+  slide; the recitation starts at the ayah slide plus word clip plus 0.5 s.
+  Where a part is absent (no word clip, no recitation) the track is padded
+  with silence to the video length with `apad`, so the MP4 always has an audio
+  track (a missing track trips some players).
+- **Checker:** `check_names.py` fails a name whose manifest entry is missing,
+  lacks author, licence or source URL, or has an unknown `kind`; for `kind:
+  file`, whose clip file is missing, empty or longer than 8 s; for `kind:
+  url`, whose URL is not https on `audio.qurancdn.com`; and whose
+  `word_audio` (for a `name` entry) is not an https URL on
+  `audio.qurancdn.com`.
+- **Credit:** the sources slide and the description carry "Name
+  pronunciation: Mohammed Sadiq (Wikimedia Commons, CC BY-SA 4.0)" with the
+  file page link in the description, "Word recitation: <reciter>
+  (Quran.com)", the recitation credit (omitted for hadith entries), and the
+  Quran Foundation credit as today. If the videos are published CC BY-SA, the
+  description also carries "This video is licensed CC BY-SA 4.0".
 
 ## Workflow `.github/workflows/names.yml`
 
@@ -462,13 +681,22 @@ in `upload_youtube.py`).
    by a qualified person. **Done 2026-12-09 (draft, unreviewed):** the draft
    was produced with scratch scripts before `make_names.py` exists; its
    `build` step will re-verify the same quotes.
+   In parallel, three things that take calendar time: (a) the owner listens
+   to a handful of the Commons clips and posts the licence message to the
+   author's talk page (text in "Decisions taken"); (b) email audio@quran.com
+   for the name of the word-by-word reciter; (c) once the clips are approved
+   by ear, run `make_names.py fetch-audio` and commit `names/audio/`. The
+   two-week wait for the author's answer runs alongside steps 2 to 8 and must
+   be settled before step 9, because it decides the licence text in every
+   description.
 2. `scripts/check_names.py` and `tests/fails_names.json`; confirm the fixture
    fails and a hand-made good file passes.
 3. `scripts/make_names.py`; build `names/001.json` to `names/099.json`; run
    `python scripts/check_names.py --verify-text names/*.json`. A quote that
    fails verbatim is fixed in `list.json`, never in the generated file.
-4. `scripts/render_names.py`; render names 1, 5 and one `hadith` entry
-   locally; look at every frame PNG and play the MP4s. Check the longest
+4. `scripts/render_names.py`; render names 1 (the word-clip voice), 5, one
+   `hadith` entry and one compound name (84 or 85, three concatenated word
+   clips) locally; look at every frame PNG and play the MP4s. Check the longest
    verse in the list fits the ayah slide, and that the description byte check
    passes for the longest hadith entry. Then measure every slide of all 99
    with the real fonts the way the `episode-batch` skill does for tafseer
@@ -478,7 +706,9 @@ in `upload_youtube.py`).
    default path and tags are unchanged and that the overrides work. Commit,
    then watch the next scheduled tafseer run succeed and append to
    `state/uploaded.txt` before going on: that run is the real test of the
-   default path.
+   default path. (Repo convention from the `episode-batch` skill: the session
+   commits, the owner pushes with `! git push origin main`. Every step here
+   that says "commit" means that.)
 6. Create the YouTube playlist by hand, ordering "Date added (oldest)" so name
    1 stays first, copy its id.
 7. Add `names.yml` with `UPLOAD_TO_YOUTUBE: "false"`, `state/names_next.txt`
@@ -519,6 +749,12 @@ in `upload_youtube.py`).
 - The three names crons and the five tafseer crons are at least 90 minutes
   apart.
 - The Quotas page shows the separate upload bucket (step 8).
+- The owner has listened to the name clips of at least five videos, including
+  Allah (the one word-clip voice) and one hadith entry, and the licence line
+  in the description matches the author's answer (CC BY credit, or the
+  CC BY-SA statement).
+- The word-by-word reciter credit is either confirmed by audio@quran.com or
+  uses the fallback wording.
 
 ## Review findings folded into this version
 
@@ -619,6 +855,93 @@ Fifth review (after the data draft, and the sound question):
 32. The review document had no overview. It now opens with an index table of
     all 99 (verse, classification, source, flag) before the entries.
 
+Sixth review (plan and data together, after the audio research):
+
+33. Ten explanation lines used words that come from the verse al-Sa'di cites
+    rather than from the quoted passage (for example "ويبقى" with "ذو الجلال"
+    for Al-Baqi, "وكفى بربك هاديا" for Al-Hadi, "ورفع بعضكم فوق بعض درجات"
+    for Al-Muqaddim, "وحده" for Al-Mani', Ad-Darr and An-Nafi'). The quotes
+    were widened to include the bracketed verse words as al-Sa'di quotes them,
+    and Al-Baqi's line was rewritten; all 99 re-verified verbatim.
+34. Transliteration was inconsistent on final shadda: Al-'Ali beside
+    Al-Waliyy and Al-Qawiyy. Now Al-'Aliyy, and the scheme is written into
+    the review document.
+35. "The Self-Sufficient Finder" for Al-Wajid read awkwardly. Now "The
+    Finder".
+36. The decisions section still said the name audio would be a human
+    recording, while the audio section had grown three options. Decisions and
+    open items now match the audio section, and the checker and credit rules
+    cover a downloaded set with a manifest.
+37. The review document now states the transliteration scheme and the
+    Al-Khafid classification note, so the reviewer is not left to infer them.
+
+Seventh review (one-by-one reading of the 99 entries, after the decisions):
+
+38. Al-'Aliyy's English line still began "Al-'Ali:" after the transliteration
+    fix. Corrected.
+39. Al-Mu'min's rendering ("The Granter of Security") did not match its
+    sourced line, which follows al-Sa'di's meaning (the One who affirms His
+    messengers with proofs). Rendering now carries both classical senses:
+    "The Affirmer, Granter of Security".
+40. Everything else held: each line is covered by its quote, each English
+    line matches its Arabic line, the five flags are still the right five,
+    and the verse classifications stand (Al-Khafid noted as a related form).
+
+Eighth review (the whole plan after the four decisions):
+
+41. The audio section still described the pre-decision design (a human
+    recording as the only source, the clip once, two audio inputs) while the
+    decisions section said Commons clips, twice, plus the word clip. The
+    section was rewritten around the decisions, with the research kept as
+    "checked and not used", and the slide timings, renderer, checker and
+    credit paragraphs were updated to three audio sources.
+42. The data schema had no place for the audio: `name_audio` (from the
+    committed manifest) and `word_audio` (computed at build) are now in the
+    generated file, with checker rules; the manifest is specified, and the
+    mapping between our numbering (Allah first) and the Commons numbering
+    (Al-Ahad at 67) is a manifest matter, called out as a trap.
+43. `make_names.py` had no download step for the clips and no word-audio
+    logic at build. `fetch-audio` and the position-based word lookup are now
+    specified, with the HEAD check.
+44. The order of work did not carry the two calendar waits (the author's
+    answer, the reciter's name) and did not say by when they must be settled.
+    Now both run alongside steps 2 to 8 and gate step 9.
+45. The verification checklist had no listening step and no licence-line
+    check. Added.
+46. "Allah" has no Commons clip; the plan now says which clip is used for it
+    and that it is a different voice.
+47. The generated-file example used Al-Rahman with id 1 and verse 1:3, which
+    matched neither the Tirmidhi order (Allah is 1) nor the draft (Al-Rahman
+    is on 59:22). Corrected.
+
+Ninth review (the rewritten audio section against the data):
+
+48. The numbering relation between our list and the Commons set was stated
+    wrongly ("their 1 to 98 with 67 skipped"). Checked name by name: our 2 to
+    67 are their 1 to 66, our 68 to 99 are their 68 to 99. Corrected, and the
+    download step matches by name rather than trusting the rule.
+49. The committed audio folder was missing from the isolation table, so a
+    reader checking "only the files listed in this plan" would have flagged
+    it. Added.
+50. The render-time download of word clips had no failure policy. Now it
+    fails the render, like the recitation.
+51. The local render test did not cover a compound name, the only case where
+    word clips are concatenated. Added.
+
+Tenth review (mixing details, on-screen leakage, repo conventions):
+
+52. The Tirmidhi grade in the draft is a reviewer note ("to confirm on
+    sunnah.com") that would have been rendered onto the sources slide. The
+    checker now accepts only a real grade pattern, so build fails until the
+    reviewer finalises it.
+53. Three recordings in three formats would have been fed to ffmpeg without a
+    common format, and `loudnorm` would have been applied to 1 s word clips
+    that it cannot measure. Both now specified.
+54. Name 1's clip is a URL, not a committed file, but the manifest and the
+    checker only knew files. Manifest entries now have a `kind`.
+55. The plan said "commit" without the repo's convention that the owner
+    pushes. Stated once in the order of work.
+
 ## Traps to write into the change log when done
 
 - `render_names.py` depends on helper names in `render.py`; renaming one
@@ -634,11 +957,18 @@ Fifth review (after the data draft, and the sound question):
   line or the quote in `names/list.json`, never by editing `names/NNN.json`.
 - A missing name clip must fail the gate, not fall back to silence; a video
   without the name spoken is the one thing this playlist exists to avoid.
+- Quran.com word clip paths come from the word's position, never from the
+  API's `audio_url`, which miscounts after pause marks.
+- Commons rate-limits bursts (HTTP 429); the name clips are fetched once with
+  a pause and committed, never at render time.
+- The Commons set is numbered for the popular list (Al-Ahad at 67, no Allah);
+  the manifest, not arithmetic, maps our numbers to its files.
 
 ## Open decisions for the owner
 
 - The new playlist name (needed at step 6).
 - Who records the 99 name clips, and whether the clip plays once or twice on
-  the title slide (needed before step 4).
+  the title slide (needed before step 4). And whether to add the Quran.com
+  word clip on the ayah slide for the 72 verbatim names (recommended).
 - The reviewer's answers to the points at the top of
   `docs/plans/99-names-review.md`.

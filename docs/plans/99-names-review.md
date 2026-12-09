@@ -1,17 +1,18 @@
 # 99 Names of Allah: draft list for review
 
-Draft written 2026-12-09 from `names/list.json`. Every quote below was verified verbatim against the Quran Foundation API text of the named tafsir (diacritics and whitespace ignored). This document is for the qualified reviewer; the JSON file is what the pipeline will read.
+Draft written 2026-12-09, audited twice the same evening (a mechanical quote check, then a one-by-one reading of all 99 entries), from `names/list.json`. Every quote below was verified verbatim against the Quran Foundation API text of the named tafsir (diacritics and whitespace ignored). This document is for the qualified reviewer; the JSON file is what the pipeline will read.
 
 ## Points for the reviewer
 
 1. **The list follows the text of Jami' at-Tirmidhi 3507 exactly.** In that narration the first name is Allah and the list has Al-Wahid followed by As-Samad, with no Al-Ahad. Popular printed lists sometimes add Al-Ahad; this draft does not. The narration is graded weak by al-Albani (and others on the hadith CDN used here); the Darussalam grade shown on sunnah.com could not be opened from this session and must be confirmed.
 2. **Five names carry a review flag** (Al-Wajid, Al-Muqaddim, Al-Mani', Ar-Rashid, As-Sabur). Al-Maajid has no flag but note that it shares verse 11:73 and the same al-Sa'di passage with Al-Majid, as a related form. Three of them (Al-Wajid, Ar-Rashid, As-Sabur) occur in no verse and in no hadith other than the Tirmidhi list itself, so their hadith reference is Tirmidhi 3507 and their explanation is drawn from al-Sa'di on a verse about the related meaning. The reviewer decides whether that is acceptable or whether these entries should quote a names-specific work instead (for example al-Sa'di's treatise on the names), which the pipeline cannot verify automatically.
-3. **`ayah_note` tells the viewer what the verse shows.** `name`: the name appears verbatim. `verb`: only the attribute appears, as a verb or related form. `hadith`: the name is not in the Quran; a hadith is shown instead. Please check each `verb` classification.
+3. **`ayah_note` tells the viewer what the verse shows.** `name`: the name appears verbatim. `verb`: only the attribute appears, as a verb or related form. `hadith`: the name is not in the Quran; a hadith is shown instead. Please check each `verb` classification. Note Al-Khafid: 56:3 describes the Hour as lowering and raising, so it is a related form, not a verb with Allah as subject.
 4. **The English rendering of each name is the channel's translation**, not a quote. Say if any rendering should change.
-5. **The vocalised Arabic form** shown on the title slide is copied from the Tirmidhi text itself (field `name_ar_vocalised`), so it carries the nominative ending (الرَّحْمَنُ). Say if you prefer the bare form without the final vowel.
-6. **Titles over 100 characters** (Malik al-Mulk and Dhul-Jalali wal-Ikram) drop the English rendering from the title; the generator will apply that rule.
-7. **Sources used:** al-Sa'di (Arabic) for most names; al-Muyassar (Arabic, King Fahd Complex) where al-Sa'di's passage on the verse does not discuss the name. Ibn Kathir was not needed.
-8. **Slide fit:** every explanation line was checked with the row arithmetic from `scripts/batch_tools.py`; the tallest (An-Nur, Al-Hamid, Al-Waliyy, Al-Matin) reach about 674 px of the 880 px budget, so no line needs shortening. The Docker measurement with real fonts remains the proof before upload.
+5. **The vocalised Arabic form** shown on the title slide is copied from the Tirmidhi text itself (field `name_ar_vocalised`), so it carries the nominative ending (الرَّحْمَنُ). Say if you prefer the form without the final vowel.
+6. **Transliteration scheme:** article with a hyphen, no diacritics, apostrophe for ayn and hamza, a doubled final letter where the Arabic has a final shadda (Al-'Aliyy, Al-Waliyy, Al-Qawiyy, Al-Ghaniyy, Al-Hayy, Al-'Afuww), so that Al-Waliyy (الولي) and Al-Wali (الوالي) stay distinct; Al-Maajid (الماجد) is spelled with a double a to stay distinct from Al-Majid (المجيد).
+7. **Titles over 100 characters** (Malik al-Mulk and Dhul-Jalali wal-Ikram) drop the English rendering from the title; the generator will apply that rule.
+8. **Sources used:** al-Sa'di (Arabic) for most names; al-Muyassar (Arabic, King Fahd Complex) where al-Sa'di's passage on the verse does not discuss the name. Ibn Kathir was not needed. Every word of every explanation line is covered by the quoted passage (words of the verse that al-Sa'di cites inside braces count as part of his passage).
+9. **Slide fit:** every explanation line was checked with the row arithmetic from `scripts/batch_tools.py`; the tallest reach about 674 px of the 880 px budget, so no line needs shortening. The Docker measurement with real fonts remains the proof before upload.
 
 ## Index
 
@@ -23,7 +24,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 | 4 | الْمَلِكُ | Al-Malik | The King | 59:23 | name | al-Sa'di |  |
 | 5 | الْقُدُّوسُ | Al-Quddus | The Most Holy | 59:23 | name | al-Sa'di |  |
 | 6 | السَّلاَمُ | As-Salam | The Source of Peace | 59:23 | name | al-Sa'di |  |
-| 7 | الْمُؤْمِنُ | Al-Mu'min | The Granter of Security | 59:23 | name | al-Sa'di |  |
+| 7 | الْمُؤْمِنُ | Al-Mu'min | The Affirmer, Granter of Security | 59:23 | name | al-Sa'di |  |
 | 8 | الْمُهَيْمِنُ | Al-Muhaymin | The Overseer | 59:23 | name | al-Muyassar |  |
 | 9 | الْعَزِيزُ | Al-'Aziz | The Almighty | 59:23 | name | al-Sa'di |  |
 | 10 | الْجَبَّارُ | Al-Jabbar | The Compeller | 59:23 | name | al-Sa'di |  |
@@ -53,7 +54,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 | 34 | الْعَظِيمُ | Al-'Azim | The Magnificent | 2:255 | name | al-Sa'di |  |
 | 35 | الْغَفُورُ | Al-Ghafur | The All-Forgiving | 39:53 | name | al-Sa'di |  |
 | 36 | الشَّكُورُ | Ash-Shakur | The Most Appreciative | 35:30 | name | al-Sa'di |  |
-| 37 | الْعَلِيُّ | Al-'Ali | The Most High | 22:62 | name | al-Sa'di |  |
+| 37 | الْعَلِيُّ | Al-'Aliyy | The Most High | 22:62 | name | al-Sa'di |  |
 | 38 | الْكَبِيرُ | Al-Kabir | The Most Great | 22:62 | name | al-Sa'di |  |
 | 39 | الْحَفِيظُ | Al-Hafiz | The Preserver | 34:21 | name | al-Sa'di |  |
 | 40 | الْمُقِيتُ | Al-Muqit | The Sustainer | 4:85 | name | al-Sa'di |  |
@@ -81,7 +82,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 | 62 | الْمُمِيتُ | Al-Mumit | The Bringer of Death | 15:23 | verb | al-Sa'di |  |
 | 63 | الْحَىُّ | Al-Hayy | The Ever-Living | 3:2 | name | al-Sa'di |  |
 | 64 | الْقَيُّومُ | Al-Qayyum | The Self-Subsisting Sustainer | 3:2 | name | al-Sa'di |  |
-| 65 | الْوَاجِدُ | Al-Wajid | The Self-Sufficient Finder | hadith: Jami' at-Tirmidhi 3507 | hadith | al-Sa'di on 35:15 | yes |
+| 65 | الْوَاجِدُ | Al-Wajid | The Finder | hadith: Jami' at-Tirmidhi 3507 | hadith | al-Sa'di on 35:15 | yes |
 | 66 | الْمَاجِدُ | Al-Maajid | The Noble | 11:73 | verb | al-Sa'di |  |
 | 67 | الْوَاحِدُ | Al-Wahid | The One | 2:163 | name | al-Sa'di |  |
 | 68 | الصَّمَدُ | As-Samad | The Self-Sufficient Master | 112:2 | name | al-Sa'di |  |
@@ -167,7 +168,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Explanation (en):** As-Salam: the One free from every defect, harm and deficiency, the Exalted and Glorified.
 - **Quote, al-Sa'di:** المقدس السالم من كل عيب وآفة ونقص، المعظم الممجد
 
-### 7. الْمُؤْمِنُ (Al-Mu'min, The Granter of Security)
+### 7. الْمُؤْمِنُ (Al-Mu'min, The Affirmer, Granter of Security)
 - **Verse:** 59:23 (Al-Hashr), shown as `name`
   - هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَـٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ ۚ سُبْحَـٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ
   - He is Allāh, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Grantor of Security, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allāh above whatever they associate with Him.
@@ -306,7 +307,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - It will bring down [some] and raise up [others].
 - **Explanation (ar):** الخافض: القيامة خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة.
 - **Explanation (en):** Al-Khafid: on the Day of Resurrection the enemies of Allah are brought low into the Fire while His friends are raised into Paradise.
-- **Quote, al-Muyassar:** هي خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة
+- **Quote, al-Muyassar:** إذا قامت القيامة، ليس لقيامها أحد يكذِّب به، هي خافضة لأعداء الله في النار، رافعة لأوليائه في الجنة
 
 ### 24. الرَّافِعُ (Ar-Rafi', The Exalter)
 - **Verse:** 58:11 (Al-Mujadila), shown as `verb`
@@ -412,14 +413,14 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Explanation (ar):** الشكور: الذي يغفر السيئات، ويقبل القليل من الحسنات، ويزيد عليها من فضله.
 - **Explanation (en):** Ash-Shakur: the One who forgives bad deeds, accepts even a few good deeds, and adds to their reward from His bounty.
 - **Quote, al-Sa'di:** غفر لهم السيئات، وقبل منهم القليل من الحسنات
-- **Quote, al-Sa'di:** زيادة عن أجورهم
+- **Quote, al-Sa'di:** { وَيَزِيدَهُمْ مِنْ فَضْلِهِ } زيادة عن أجورهم
 
-### 37. الْعَلِيُّ (Al-'Ali, The Most High)
+### 37. الْعَلِيُّ (Al-'Aliyy, The Most High)
 - **Verse:** 22:62 (Al-Hajj), shown as `name`
   - ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلْحَقُّ وَأَنَّ مَا يَدْعُونَ مِن دُونِهِۦ هُوَ ٱلْبَـٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ
   - That is because Allāh is the True Reality, and that which they call upon other than Him is falsehood, and because Allāh is the Most High, the Grand.
 - **Explanation (ar):** العلي: العلي في ذاته فهو عالٍ على جميع المخلوقات، وفي قدره فهو كامل الصفات، وفي قهره لجميع المخلوقات.
-- **Explanation (en):** Al-'Ali: High in His essence, above all creation; high in His worth, perfect in His attributes; and high in His dominance over all creation.
+- **Explanation (en):** Al-'Aliyy: High in His essence, above all creation; high in His worth, perfect in His attributes; and high in His dominance over all creation.
 - **Quote, al-Sa'di:** العلي في ذاته، فهو عال على جميع المخلوقات وفي قدره، فهو كامل الصفات، وفي قهره لجميع المخلوقات
 
 ### 38. الْكَبِيرُ (Al-Kabir, The Most Great)
@@ -643,7 +644,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Explanation (en):** Al-Qayyum: self-subsisting, needing none of His creation, while sustaining all else, so that all creation depends on Him for its existence, its faculties and its continued provision.
 - **Quote, al-Sa'di:** الذي قام بنفسه فاستغنى عن جميع مخلوقاته، وقام بغيره فافتقرت إليه جميع مخلوقاته في الإيجاد والإعداد والإمداد
 
-### 65. الْوَاجِدُ (Al-Wajid, The Self-Sufficient Finder)
+### 65. الْوَاجِدُ (Al-Wajid, The Finder)
 - **No verse; hadith shown instead:** Jami' at-Tirmidhi 3507, Da'if (al-Albani; Darussalam grade to confirm on sunnah.com), https://sunnah.com/tirmidhi:3507
   - إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ
   - Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise
@@ -701,7 +702,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Tafsir quoted from verse:** 6:165
 - **Explanation (ar):** المقدم: يقدّم بعض خلقه على بعض درجات في القوة والعافية والرزق والخَلق والخُلق، ليبلوهم فيما آتاهم.
 - **Explanation (en):** Al-Muqaddim: He advances some of His creation over others in degrees of strength, health, provision, form and character, to test them in what He has given.
-- **Quote, al-Sa'di:** في القوة والعافية، والرزق والخَلْق والخُلُق
+- **Quote, al-Sa'di:** { وَرَفَعَ بَعْضَكُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ } في القوة والعافية، والرزق والخَلْق والخُلُق. { لِيَبْلُوَكُمْ فِيمَا آتَاكُمْ } فتفاوتت أعمالكم
 - **REVIEW FLAG:** Name from the hadith of Bukhari 1120. Explanation drawn from al-Sa'di on 6:165 (raising some above others in rank); the passage does not name al-Muqaddim
 
 ### 72. الْمُؤَخِّرُ (Al-Mu'akhkhir, The One Who Delays)
@@ -711,6 +712,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Explanation (ar):** المؤخر: يملي للظالم ويمهله ويؤخره إلى يوم القيامة، حتى إذا أخذه لم يفلته.
 - **Explanation (en):** Al-Mu'akhkhir: He gives the wrongdoer respite and delays him until the Day of Resurrection, and when He finally seizes him, He does not let him go.
 - **Quote, al-Sa'di:** فإن الله يملي للظالم ويمهله ليزداد إثما، حتى إذا أخذه لم يفلته
+- **Quote, al-Sa'di:** { إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍ تَشْخَصُ فِيهِ الْأَبْصَارُ }
 
 ### 73. الأَوَّلُ (Al-Awwal, The First)
 - **Verse:** 57:3 (Al-Hadid), shown as `name`
@@ -750,7 +752,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - For him [i.e., each one] are successive [angels] before and behind him who protect him by the decree of Allāh. Indeed, Allāh will not change the condition of a people until they change what is in themselves. And when Allāh intends for a people ill, there is no repelling it. And there is not for them besides Him any patron.
 - **Explanation (ar):** الوالي: الذي يتولى أمور عباده، فيجلب لهم المحبوب، ويدفع عنهم المكروه، وليس لهم من دونه من وال.
 - **Explanation (en):** Al-Wali: the One who governs the affairs of His servants, bringing them what they love and repelling what they dislike. Besides Him they have no governor.
-- **Quote, al-Sa'di:** يتولى أمورهم فيجلب لهم المحبوب، ويدفع عنهم المكروه
+- **Quote, al-Sa'di:** { وَمَا لَهُمْ مِنْ دُونِهِ مِنْ وَالٍ } يتولى أمورهم فيجلب لهم المحبوب، ويدفع عنهم المكروه
 
 ### 78. الْمُتَعَالِي (Al-Muta'ali, The Supremely Exalted)
 - **Verse:** 13:9 (Ar-Ra'd), shown as `name`
@@ -782,6 +784,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution.
 - **Explanation (ar):** المنتقم: ينتقم من المجرمين الذين ذُكِّروا بآيات ربهم ثم أعرضوا عنها، فهم يستحقون شديد النقمة.
 - **Explanation (en):** Al-Muntaqim: He takes retribution from the criminals who are reminded of their Lord's signs and then turn away, for they deserve severe retribution.
+- **Quote, al-Sa'di:** ممن ذكر بآيات ربه، التي أوصلها إليه ربه
 - **Quote, al-Sa'di:** فلم يؤمن بها، ولا اتبعها، بل أعرض عنها وتركها وراء ظهره، فهذا من أكبر المجرمين، الذين يستحقون شديد النقمة
 
 ### 82. الْعَفُوُّ (Al-'Afuww, The Pardoner)
@@ -856,7 +859,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
 - **Tafsir quoted from verse:** 10:107
 - **Explanation (ar):** المانع: الله وحده المعطي المانع، النافع الضار، فإذا مسّ عبده بضرّ كفقر أو مرض فلا كاشف له إلا هو.
 - **Explanation (en):** Al-Mani': Allah alone gives and withholds, benefits and harms. If He touches His servant with hardship such as poverty or illness, none can remove it but He.
-- **Quote, al-Sa'di:** فإنه النافع الضار، المعطي المانع، الذي إذا مس بضر، كفقر ومرض، ونحوها { فَلَا كَاشِفَ لَهُ إِلَّا هُوَ }
+- **Quote, al-Sa'di:** هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع، الذي إذا مس بضر، كفقر ومرض، ونحوها { فَلَا كَاشِفَ لَهُ إِلَّا هُوَ }
 - **REVIEW FLAG:** Name from the hadith of Bukhari 844. Explanation from al-Sa'di on 10:107, which names Allah al-Mani' directly
 
 ### 91. الضَّارُّ (Ad-Darr, The Bringer of Harm)
@@ -865,7 +868,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.
 - **Explanation (ar):** الضار: الله وحده النافع الضار، فلو اجتمع الخلق على أن يضروا أحداً لم يقدروا على شيء من ضرره إذا لم يرده الله.
 - **Explanation (en):** Ad-Darr: Allah alone benefits and harms. If all creation joined to harm someone, they could not harm him at all unless Allah willed it.
-- **Quote, al-Sa'di:** فإنه النافع الضار، المعطي المانع
+- **Quote, al-Sa'di:** هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع
 - **Quote, al-Sa'di:** ولو اجتمعوا على أن يضروا أحدا، لم يقدروا على شيء من ضرره، إذا لم يرده الله
 
 ### 92. النَّافِعُ (An-Nafi', The Bringer of Benefit)
@@ -874,7 +877,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.
 - **Explanation (ar):** النافع: الله وحده النافع الضار، فلو اجتمع الخلق على أن ينفعوا بشيء لم ينفعوا إلا بما كتبه الله.
 - **Explanation (en):** An-Nafi': Allah alone benefits and harms. If all creation joined to benefit someone, they could benefit him only with what Allah has written.
-- **Quote, al-Sa'di:** فإنه النافع الضار، المعطي المانع
+- **Quote, al-Sa'di:** هذا من أعظم الأدلة على أن الله وحده المستحق للعبادة، فإنه النافع الضار، المعطي المانع
 - **Quote, al-Sa'di:** لو اجتمعوا على أن ينفعوا بشيء، لم ينفعوا إلا بما كتبه الله
 
 ### 93. النُّورُ (An-Nur, The Light)
@@ -883,8 +886,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - Allāh is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp; the lamp is within glass, the glass as if it were a pearly [white] star lit from [the oil of] a blessed olive tree, neither of the east nor of the west, whose oil would almost glow even if untouched by fire. Light upon light. Allāh guides to His light whom He wills. And Allāh presents examples for the people, and Allāh is Knowing of all things.
 - **Explanation (ar):** النور: هو بذاته نور، وحجابه نور، وبه استنار العرش والكرسي والشمس والقمر، وكتابه نور، وشرعه نور، والإيمان في قلوب عباده المؤمنين نور.
 - **Explanation (en):** An-Nur: He is Light in His essence, His veil is light, and by Him the Throne, the Kursi, the sun and the moon are lit. His Book is light, His law is light, and faith in the hearts of His believing servants is light.
-- **Quote, al-Sa'di:** أنه تعالى بذاته نور
-- **Quote, al-Sa'di:** وبه استنار العرش، والكرسي، والشمس، والقمر
+- **Quote, al-Sa'di:** أنه تعالى بذاته نور، وحجابه -الذي لولا لطفه، لأحرقت سبحات وجهه ما انتهى إليه بصره من خلقه- نور، وبه استنار العرش، والكرسي، والشمس، والقمر
 - **Quote, al-Sa'di:** فكتابه نور، وشرعه نور، والإيمان والمعرفة في قلوب رسله وعباده المؤمنين نور
 
 ### 94. الْهَادِي (Al-Hadi, The Guide)
@@ -893,7 +895,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - And thus have We made for every prophet an enemy from among the criminals. But sufficient is your Lord as a guide and a helper.
 - **Explanation (ar):** الهادي: الذي يهدي عبده فيحصل له المطلوب ومصالح دينه ودنياه، وكفى به هادياً ونصيراً.
 - **Explanation (en):** Al-Hadi: the One who guides His servant so that he attains what he seeks and the good of his religion and worldly life. Sufficient is He as guide and helper.
-- **Quote, al-Sa'di:** يهديك فيحصل لك المطلوب ومصالح دينك ودنياك
+- **Quote, al-Sa'di:** { وَكَفَى بِرَبِّكَ هَادِيًا } يهديك فيحصل لك المطلوب ومصالح دينك ودنياك. { وَنَصِيرًا } ينصرك على أعدائك
 
 ### 95. الْبَدِيعُ (Al-Badi', The Incomparable Originator)
 - **Verse:** 2:117 (Al-Baqarah), shown as `name`
@@ -901,15 +903,15 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - Originator of the heavens and the earth. When He decrees a matter, He only says to it, "Be," and it is.
 - **Explanation (ar):** البديع: خالق السماوات والأرض على وجه قد أتقنهما وأحسنهما، على غير مثال سبق.
 - **Explanation (en):** Al-Badi': the Creator of the heavens and the earth, perfecting and beautifying them, without any prior model.
-- **Quote, al-Sa'di:** خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق
+- **Quote, al-Sa'di:** { بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ } أي: خالقهما على وجه قد أتقنهما وأحسنهما على غير مثال سبق
 
 ### 96. الْبَاقِي (Al-Baqi, The Everlasting)
 - **Verse:** 55:27 (Ar-Rahman), shown as `verb`
   - وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ
   - And there will remain the Face of your Lord, Owner of Majesty and Honor.
-- **Explanation (ar):** الباقي: كل من على الأرض فانٍ، ويبقى الحي الذي لا يموت، ذو الجلال والإكرام.
-- **Explanation (en):** Al-Baqi: all upon the earth will perish, and there remains the Ever-Living who does not die, Owner of Majesty and Honour.
-- **Quote, al-Sa'di:** ويبقى الحي الذي لا يموت
+- **Explanation (ar):** الباقي: يبقى الحي الذي لا يموت، ذو الجلال والإكرام، ذو العظمة والكبرياء والمجد.
+- **Explanation (en):** Al-Baqi: there remains the Ever-Living who does not die, Owner of Majesty and Honour, of greatness, grandeur and glory.
+- **Quote, al-Sa'di:** ويبقى الحي الذي لا يموت { ذُو الْجَلَالِ وَالْإِكْرَامِ } أي: ذو العظمة والكبرياء والمجد
 
 ### 97. الْوَارِثُ (Al-Warith, The Inheritor)
 - **Verse:** 15:23 (Al-Hijr), shown as `verb`
@@ -917,7 +919,7 @@ Draft written 2026-12-09 from `names/list.json`. Every quote below was verified 
   - And indeed, it is We who give life and cause death, and We are the Inheritor.
 - **Explanation (ar):** الوارث: هو الذي يحيي الخلق ويميتهم، ويرث الأرض ومن عليها، وإليه يُرجعون.
 - **Explanation (en):** Al-Warith: He gives creation life and causes them to die, and He inherits the earth and all upon it, and to Him all are returned.
-- **Quote, al-Sa'di:** { وَنَحْنُ الْوَارِثُونَ } كقوله: { إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ }
+- **Quote, al-Sa'di:** هو وحده لا شريك له الذي يحيي الخلق من العدم بعد أن لم يكونوا شيئا مذكورا ويميتهم لآجالهم التي قدرها { وَنَحْنُ الْوَارِثُونَ } كقوله: { إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ }
 
 ### 98. الرَّشِيدُ (Ar-Rashid, The Guide to the Right Way)
 - **No verse; hadith shown instead:** Jami' at-Tirmidhi 3507, Da'if (al-Albani; Darussalam grade to confirm on sunnah.com), https://sunnah.com/tirmidhi:3507

@@ -1,0 +1,134 @@
+name: Render and upload 99 Names episode
+
+# The 99 Names of Allah playlist: three a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh time
+# (UTC+3), one name per run, and a manual run button. Every cron sits at least 90 minutes from
+# the tafseer crons in render.yml, and both workflows share one concurrency group so they never
+# run at the same time (both commit to main).
+# Order: pick name -> names check (gate) -> render -> save artifact -> upload to YouTube.
+# After name 99 the scheduled runs end quietly; then remove the schedule block and keep the
+# manual button for re-renders.
+on:
+  schedule:
+    - cron: "30 7 * * *"    # 10:30 AM Riyadh
+    - cron: "30 10 * * *"   # 1:30 PM Riyadh
+    - cron: "30 13 * * *"   # 4:30 PM Riyadh
+  workflow_dispatch:
+    inputs:
+      name_number:
+        description: "Name number 1 to 99 to run (leave empty to use the next one in state/names_next.txt)"
+        required: false
+        default: ""
+
+# ---- Settings you can change ------------------------------------------------
+env:
+  YOUTUBE_PRIVACY: "private"     # public | unlisted | private
+  UPLOAD_TO_YOUTUBE: "false"     # "false" = render only, never upload
+  YOUTUBE_PLAYLIST_ID: ""        # the "أسماء الله الحسنى | 99 Names of Allah" playlist id; empty = none
+  UPLOADED_FILE: "state/names_uploaded.txt"
+  YOUTUBE_TAGS: "Quran,Names of Allah,Asma ul Husna"
+  NAMES_VIDEO_LICENCE: ""        # "CC BY-SA 4.0" if the Commons clips are used without a CC BY release
+  WORD_RECITER: ""               # name of the Quran.com word-by-word reciter, once audio@quran.com answers
+# -----------------------------------------------------------------------------
+
+permissions:
+  contents: write   # to save state/names_next.txt and state/names_uploaded.txt after a run
+
+concurrency:
+  group: tafseer-daily   # shared with render.yml on purpose: never two runs pushing to main at once
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the save step rebases before pushing
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libraqm0 fonts-noto-core fonts-noto-ui-core
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick name
+        id: pick
+        env:
+          INPUT_NUMBER: ${{ github.event.inputs.name_number }}
+        run: |
+          if [ -n "$INPUT_NUMBER" ]; then
+            N="$INPUT_NUMBER"
+          else
+            N="$(cat state/names_next.txt)"
+            if [ "$N" -gt 99 ]; then
+              echo "::notice::All 99 names are published; nothing to do. Remove the schedule block from names.yml."
+              echo "done=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          F="$(printf 'names/%03d.json' "$N")"
+          if [ ! -f "$F" ]; then
+            echo "No names file $F." >&2
+            exit 1
+          fi
+          echo "done=false" >> "$GITHUB_OUTPUT"
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "file=$F" >> "$GITHUB_OUTPUT"
+          echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
+
+      - name: Check names file (gate)
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/check_names.py "${{ steps.pick.outputs.file }}"
+
+      - name: Render
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/render_names.py "${{ steps.pick.outputs.file }}" out
+
+      - name: Save video and metadata
+        if: steps.pick.outputs.done != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: name-${{ steps.pick.outputs.n }}
+          path: |
+            out/*.mp4
+            out/*_metadata.txt
+          retention-days: 30
+
+      - name: Upload to YouTube
+        if: env.UPLOAD_TO_YOUTUBE == 'true' && steps.pick.outputs.done != 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
+            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
+            exit 0
+          fi
+          python scripts/upload_youtube.py \
+            "out/name_${{ steps.pick.outputs.num }}.mp4" \
+            "out/name_${{ steps.pick.outputs.num }}_metadata.txt" \
+            "${{ steps.pick.outputs.n }}"
+
+      - name: Save state (uploaded list, and next name on scheduled runs)
+        if: success() && steps.pick.outputs.done != 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+          else
+            git commit -m "Update names state after name ${{ steps.pick.outputs.n }}"
+            git pull --rebase origin main
+            git push
+          fi

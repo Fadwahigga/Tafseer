@@ -1,0 +1,60 @@
+{
+  "id": 44,
+  "name_ar": "الرقيب",
+  "name_ar_vocalised": "الرَّقِيبُ",
+  "translit": "Ar-Raqib",
+  "rendering_en": "The Watchful",
+  "ayahs": "4:1",
+  "ayah_note": "name",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الرقيب: المطلع على العباد في حركاتهم وسكونهم، وسرهم وعلنهم، وجميع أحوالهم.",
+    "en": "Ar-Raqib: fully aware of His servants in their movement and stillness, their secret and open affairs, and all their states.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:1",
+      "retrieved": "2026-12-09",
+      "excerpt": "مطلع على العباد في حال حركاتـهم وسكونـهم، وسرهم وعلنهم، وجميع أحوالهم"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/44.m4a",
+    "commons_title": "File:43-ar-raqib.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A43-ar-raqib.ogg"
+  },
+  "word_audio": [
+    {
+      "word": "رَقِيبًۭا",
+      "url": "https://audio.qurancdn.com/wbw/004_001_028.mp3"
+    }
+  ],
+  "title_ar": "الرقيب | أسماء الله الحسنى (44)",
+  "title_en": "Ar-Raqib, The Watchful | 99 Names of Allah (44)",
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayah_text_ar": " يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمُ ٱلَّذِى خَلَقَكُم مِّن نَّفْسٍ وَٰحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَآءً ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامَ ۚ إِنَّ ٱللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:1, retrieved 2026-12-09.",
+  "translation_en": "O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women. And fear Allāh, through whom you ask one another, and the wombs. Indeed Allāh is ever, over you, an Observer.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}

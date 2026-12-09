@@ -1,0 +1,34 @@
+{
+  "id": 900,
+  "name_ar": "الصبور",
+  "name_ar_vocalised": "الصَّبُورُ",
+  "translit": "As-Sabur",
+  "rendering_en": "The Most Patient",
+  "ayahs": null,
+  "ayah_note": "hadith",
+  "hadith_ref": {
+    "collection": "Jami' at-Tirmidhi",
+    "number": "3507",
+    "grade": "Da'if (grade to confirm on sunnah.com)",
+    "text_ar": "",
+    "text_en": "Indeed, Allah has ninety-nine Names",
+    "url": "http://sunnah.com/tirmidhi:3507"
+  },
+  "list_source": {"name": "Jami' at-Tirmidhi 3507", "grade": "Da'if (al-Albani)", "url": "https://sunnah.com/tirmidhi:3507"},
+  "explanation": {
+    "ar": "الصبور: يمهل العصاة ولا يهملهم.",
+    "en": "As-Sabur: He gives sinners respite but does not neglect them.",
+    "source_ids": ["saadi"]
+  },
+  "sources": [
+    {"id": "saadi", "name_ar": "تفسير السعدي", "name_en": "Tafsir al-Sa'di (Arabic)",
+     "author": "Abd al-Rahman al-Sa'di", "url": "https://quran.com/35:45/tafsirs/ar-tafseer-al-saddi",
+     "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:45",
+     "retrieved": "2026-12-09", "excerpt": "يمهلهم تعالى ولا يهملهم"}
+  ],
+  "name_audio": {"kind": "file", "file": "names/audio/does-not-exist.m4a", "author": "Mohammed Sadiq",
+                 "licence": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:99-as-sabur.ogg"},
+  "word_audio": [{"word": "x", "url": "https://audio.qurancdn.com/wbw/035_045_001.mp3"}],
+  "title_ar": "الصبور | أسماء الله الحسنى (99).",
+  "title_en": "As-Sabur, The Most Patient | 99 Names of Allah (99)"
+}

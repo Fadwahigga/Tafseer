@@ -1,0 +1,54 @@
+{
+  "id": 98,
+  "name_ar": "الرشيد",
+  "name_ar_vocalised": "الرَّشِيدُ",
+  "translit": "Ar-Rashid",
+  "rendering_en": "The Guide to the Right Way",
+  "ayahs": null,
+  "ayah_note": "hadith",
+  "hadith_ref": {
+    "collection": "Jami' at-Tirmidhi",
+    "number": "3507",
+    "grade": "Da'if (al-Albani)",
+    "text_ar": "إِنَّ لِلَّهِ تَعَالَى تِسْعَةً وَتِسْعِينَ اسْمًا مِائَةً غَيْرَ وَاحِدَةٍ مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ",
+    "text_en": "Indeed, Allah has ninety-nine Names, one hundred less one, whoever counts them shall enter Paradise",
+    "url": "https://sunnah.com/tirmidhi:3507"
+  },
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "الرشيد: لا سبيل إلى نيل الهداية إلا من الله، فهو الهادي المرشد لمصالح الدارين.",
+    "en": "Ar-Rashid: there is no way to attain guidance except from Allah. He is the Guide who directs to what is right in both this world and the next.",
+    "source_ids": [
+      "saadi"
+    ]
+  },
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:17",
+      "retrieved": "2026-12-09",
+      "excerpt": "لا سبيل إلى نيل الهداية إلا من الله، فهو الهادي المرشد لمصالح الدارين"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/98.m4a",
+    "commons_title": "File:98-ar-rashid.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A98-ar-rashid.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "الرشيد | أسماء الله الحسنى (98)",
+  "title_en": "Ar-Rashid, The Guide to the Right Way | 99 Names of Allah (98)"
+}

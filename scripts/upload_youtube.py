@@ -8,6 +8,8 @@ Other environment variables:
   YOUTUBE_PRIVACY      private (default if unset) | unlisted | public. The workflow sets it.
   YOUTUBE_PLAYLIST_ID  if set, the uploaded video is added to this playlist. Needs a refresh
                        token with the youtube.force-ssl scope (upload alone is not enough).
+  UPLOADED_FILE        the dedupe list, default state/uploaded.txt (the names workflow sets its own).
+  YOUTUBE_TAGS         comma-separated tags, default "Quran,Tafsir".
   DRY_RUN              "1" to check everything and print the request without uploading
 
 Usage:
@@ -30,7 +32,7 @@ UPLOAD_URL = (
     "?uploadType=resumable&part=snippet,status"
 )
 PLAYLIST_ITEMS_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet"
-UPLOADED_FILE = "state/uploaded.txt"
+UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/uploaded.txt")  # the names playlist keeps its own list
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
 
@@ -123,7 +125,7 @@ def main():
             "title": title,
             "description": description,
             "categoryId": CATEGORY_EDUCATION,
-            "tags": ["Quran", "Tafsir"],
+            "tags": [t.strip() for t in os.environ.get("YOUTUBE_TAGS", "Quran,Tafsir").split(",") if t.strip()],
         },
         "status": {
             "privacyStatus": privacy,

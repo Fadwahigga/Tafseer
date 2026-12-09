@@ -1,0 +1,55 @@
+{
+  "id": 58,
+  "name_ar": "المحصي",
+  "name_ar_vocalised": "الْمُحْصِي",
+  "translit": "Al-Muhsi",
+  "rendering_en": "The Reckoner of All",
+  "ayahs": "72:28",
+  "ayah_note": "verb",
+  "hadith_ref": null,
+  "list_source": {
+    "name": "Jami' at-Tirmidhi 3507",
+    "grade": "Da'if (al-Albani)",
+    "url": "https://sunnah.com/tirmidhi:3507",
+    "note": "The 99 names and their order follow the enumeration in this narration, which begins with Allah and ends with As-Sabur. The enumeration is graded weak; the hadith that Allah has ninety-nine names without the list is in Sahih al-Bukhari 2736 and Sahih Muslim 2677."
+  },
+  "explanation": {
+    "ar": "المحصي: أحصى كل شيء عدداً، فلم يخفَ عليه منه شيء.",
+    "en": "Al-Muhsi: He has counted everything in exact number, and nothing of it is hidden from Him.",
+    "source_ids": [
+      "muyassar"
+    ]
+  },
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/72:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 72:26, 72:27, 72:28",
+      "retrieved": "2026-12-09",
+      "excerpt": "وأنه تعالى أحصى كل شيء عددًا، فلم يَخْفَ عليه منه شيء"
+    }
+  ],
+  "translation_note": "The explanation line is a condensed paraphrase by the channel, written from the quoted tafsir passage and checked against it; where the line is in a language the source is not, it is the channel's translation. The English rendering of the name is the channel's translation, not a quotation.",
+  "name_audio": {
+    "kind": "file",
+    "file": "names/audio/58.m4a",
+    "commons_title": "File:57-al-muhsi.ogg",
+    "author": "Mohammed Sadiq",
+    "licence": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3A57-al-muhsi.ogg"
+  },
+  "word_audio": [],
+  "title_ar": "المحصي | أسماء الله الحسنى (58)",
+  "title_en": "Al-Muhsi, The Reckoner of All | 99 Names of Allah (58)",
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayah_text_ar": "لِّيَعْلَمَ أَن قَدْ أَبْلَغُوا۟ رِسَـٰلَـٰتِ رَبِّهِمْ وَأَحَاطَ بِمَا لَدَيْهِمْ وَأَحْصَىٰ كُلَّ شَىْءٍ عَدَدًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:28, retrieved 2026-12-09.",
+  "translation_en": "That he [i.e., Muḥammad (ﷺ)] may know that they have conveyed the messages of their Lord; and He has encompassed whatever is with them and has enumerated all things in number.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International"
+}
