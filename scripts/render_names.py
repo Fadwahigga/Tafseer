@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Render one 99 Names episode (names/NNN.json) to a landscape MP4 and a metadata text file.
+"""Render one 99 Names episode (names/NNN.json) to a landscape MP4, a metadata text file and a
+1280x720 thumbnail.
 
 Same look and tools as render.py (which it imports for the frame, fonts, text helpers and the
 ayah slide), with the audio a names video needs:
@@ -30,7 +31,7 @@ import sys
 import urllib.error
 import urllib.request
 
-from PIL import features
+from PIL import Image, ImageDraw, features
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import names_audio  # noqa: E402
@@ -238,6 +239,46 @@ def title_seconds(name_sec):
     return round(name_sec + PAUSE_SEC + name_sec / SLOW_TEMPO + 1.0, 2)
 
 
+def thumbnail(ep):
+    """1280 x 720 thumbnail, the names counterpart of render.thumbnail: the vocalised name large
+    in gold and right-aligned, the transliteration and rendering under it, the series name at
+    the bottom, the lamp mark on the right. Sized to stay readable at 320 px wide."""
+    img = Image.new("RGB", (R.TH_W, R.TH_H), R.BG)
+    d = ImageDraw.Draw(img)
+    d.rectangle([24, 24, R.TH_W - 24, R.TH_H - 24], outline=R.GOLD, width=4)
+    R.draw_lamp(d, R.TH_W - 130, 48, 250, R.GOLD)
+    right = R.TH_W - 250
+    max_w = right - 90
+    # one line at 180 px, or two lines small enough to take the same height (252 px), so the
+    # transliteration and rendering below never reach the series label in the footer
+    for size in range(180, 63, -8):
+        lines = R.wrap_arabic(d, ep["name_ar_vocalised"], R.font(R.AR_FONT, size), max_w)
+        if len(lines) * int(size * 1.4) <= 252:
+            break
+    fnt = R.font(R.AR_FONT, size)
+    y = 70
+    for line in lines:
+        w = d.textlength(line, font=fnt, direction="rtl", language="ar")
+        d.text((right - w, y), line, font=fnt, fill=R.GOLD, direction="rtl", language="ar")
+        y += int(size * 1.4)
+    fnt = R.font(R.EN_FONT, 64)
+    d.text((right - d.textlength(ep["translit"], font=fnt), y + 10), ep["translit"], font=fnt, fill=R.WHITE)
+    fnt = R.font(R.EN_FONT, 44)
+    d.text((right - d.textlength(ep["rendering_en"], font=fnt), y + 100), ep["rendering_en"], font=fnt, fill=R.MUTED)
+    fnt = R.font(R.AR_FONT, 56)
+    label = "أسماء الله الحسنى"
+    w = d.textlength(label, font=fnt, direction="rtl", language="ar")
+    d.text((right - w, R.TH_H - 230), label, font=fnt, fill=R.GOLD, direction="rtl", language="ar")
+    fnt = R.font(R.EN_FONT, 40)
+    label = f"99 Names of Allah  {ep['id']} / 99"
+    d.text((right - d.textlength(label, font=fnt), R.TH_H - 140), label, font=fnt, fill=R.MUTED)
+    fnt = R.font(R.EN_FONT, 30)
+    d.text((90, R.TH_H - 90), "The Light |", font=fnt, fill=R.MUTED)
+    x = 90 + d.textlength("The Light | ", font=fnt)
+    d.text((x, R.TH_H - 96), "المصباح", font=R.font(R.AR_FONT, 32), fill=R.MUTED, direction="rtl", language="ar")
+    return img
+
+
 # ---------------------------------------------------------------------------------------------
 # metadata
 
@@ -351,7 +392,10 @@ def main():
     meta = os.path.join(out_dir, f"name_{name}_metadata.txt")
     with open(meta, "w", encoding="utf-8") as f:
         f.write(build_metadata(ep))
-    print(f"Wrote {mp4} ({total_sec:.0f}s: " + ", ".join(f"{k} {v}" for k, v in durations.items()) + f") and {meta}")
+    # Sidecar next to the video, picked up by upload_youtube.py by name (stem + "_thumb.jpg").
+    thumb = os.path.join(out_dir, f"name_{name}_thumb.jpg")
+    thumbnail(ep).save(thumb, "JPEG", quality=90)
+    print(f"Wrote {mp4} ({total_sec:.0f}s: " + ", ".join(f"{k} {v}" for k, v in durations.items()) + f"), {meta} and {thumb}")
     return 0
 
 

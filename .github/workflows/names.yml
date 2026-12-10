@@ -103,6 +103,7 @@ jobs:
           path: |
             out/*.mp4
             out/*_metadata.txt
+            out/*_thumb.jpg
           retention-days: 30
 
       - name: Upload to YouTube

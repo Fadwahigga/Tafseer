@@ -97,7 +97,7 @@ is the channel's translation and is labelled so.
 - `scripts/names_audio.py`: finds the name's word in its verse and fetches the Quran.com
   per-word clip at render time (fails the render if missing)
 - `scripts/check_names.py`: the gate; `tests/fails_names.json` must fail it
-- `scripts/render_names.py`: the MP4 and metadata (`out/name_NNN.mp4`)
+- `scripts/render_names.py`: the MP4, metadata and thumbnail (`out/name_NNN.mp4`, `out/name_NNN_thumb.jpg`: the vocalised name, transliteration and rendering, the lamp mark; `upload_youtube.py` applies it like the episode thumbnail)
 - `scripts/names_tools.py`: `measure` (slide fit with real fonts, in Docker) and `review`
 - `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh,
   sharing the tafseer workflow's concurrency group; state in `state/names_next.txt` and

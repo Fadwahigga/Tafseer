@@ -475,7 +475,8 @@ durations of the slides before the ayah slide (title plus explanation) plus
 the word clip and its 0.5 s gap, not `TITLE_SEC`, because in this layout the
 ayah is the third slide, not the second.
 
-Output `out/name_001.mp4` and `out/name_001_metadata.txt` (title on line 1,
+Output `out/name_001.mp4`, `out/name_001_thumb.jpg` (added 2026-12-10, the
+names counterpart of the episode thumbnail) and `out/name_001_metadata.txt` (title on line 1,
 description after; the format `upload_youtube.py` already reads). The
 description holds: both titles, the name, transliteration and rendering, the
 explanation line in both languages, the verse or hadith text with its
