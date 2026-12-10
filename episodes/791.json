@@ -1,0 +1,70 @@
+{
+  "id": 791,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:2",
+  "ayah_text_ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:2, retrieved 2026-12-10.",
+  "translation_en": "It is He who created you from clay and then decreed a term and a specified time [known] to Him; then [still] you are in dispute.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو الذي خلقكم من طين ثم قضى أجلا وأجل مسمى عنده | تفسير الأنعام (2)",
+  "title_en": "Created from clay, with two appointed terms | Tafsir of Al-An'am (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ضرب لمدة إقامتكم في هذه الدار أجلا، تتمتعون به وتمتحنون، وتبتلون بما يرسل إليكم به رسله ... وهي: الدار الآخرة، التي ينتقل العباد إليها من هذه الدار، فيجازيهم بأعمالهم من خير وشر ... أي: تشكون في وعد الله ووعيده، ووقوع الجزاء يوم القيامة ... ووحد النور لكون الصراط الموصلة إلى الله واحدة لا تعدد فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:1, 6:2, 6:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "refers to the father of mankind, Adam, from whom mankind originated, multiplied in numbers and spread about, east and west. ... (With Him) is that none but Him knows when it will occur. ... (Yet you doubt.) the coming of the (last) Hour, according to As-Suddi."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي خلقكم من طين، وذلك بخلق مادتكم وأبيكم آدم الذي منه تفرع البشر وانتشروا شرقا وغربا؛ ثم قضى أجلا: ضرب لمدة إقامتكم في هذه الدار أجلا تتمتعون به وتمتحنون وتبتلون بما يرسل إليكم به رسله.",
+      "en": "It is He who created you from clay, by creating your substance and your father Adam, from whom mankind branched out and spread east and west; then decreed a term: He set a term for your stay in this world, in which you enjoy and are tested and tried by what He sends His messengers with.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأجل مسمى عنده وهي الدار الآخرة التي ينتقل العباد إليها من هذه الدار فيجازيهم بأعمالهم؛ وقال ابن عباس: الأول أجل الدنيا والثاني أجل الموت، وعنده أي لا يعلمه إلا هو.",
+      "en": "And a determined term with Him, which is the Hereafter, to which the servants pass from this world to be repaid for their deeds. Ibn Abbas said: the first is the term of this life and the second the term of death; with Him means none knows it but He.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم، مع هذا البيان التام وقطع الحجة، أنتم تمترون: تشكون في وعد الله ووعيده ووقوع الجزاء يوم القيامة، وفي قيام الساعة.",
+      "en": "Yet, despite this complete explanation that cuts off every excuse, you doubt: you doubt Allah's promise and threat and the coming of the recompense on the Day of Resurrection, and the coming of the Hour.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر الله الظلمات بالجمع لكثرة موادها وتنوع طرقها، ووحد النور لكون الصراط الموصلة إلى الله واحدة لا تعدد فيها، وهي المتضمنة للعلم بالحق والعمل به: وأن هذا صراطي مستقيما فاتبعوه ولا تتبعوا السبل.",
+      "en": "Allah mentioned darkness in the plural for the many sources and varied paths of it, and light in the singular because the path leading to Allah is one, with no multiplicity, holding knowledge of the truth and acting on it: this is My straight path, so follow it and do not follow the other ways.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

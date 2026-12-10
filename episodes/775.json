@@ -1,0 +1,71 @@
+{
+  "id": 775,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:106",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ شَهَـٰدَةُ بَيْنِكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ حِينَ ٱلْوَصِيَّةِ ٱثْنَانِ ذَوَا عَدْلٍ مِّنكُمْ أَوْ ءَاخَرَانِ مِنْ غَيْرِكُمْ إِنْ أَنتُمْ ضَرَبْتُمْ فِى ٱلْأَرْضِ فَأَصَـٰبَتْكُم مُّصِيبَةُ ٱلْمَوْتِ ۚ تَحْبِسُونَهُمَا مِنۢ بَعْدِ ٱلصَّلَوٰةِ فَيُقْسِمَانِ بِٱللَّهِ إِنِ ٱرْتَبْتُمْ لَا نَشْتَرِى بِهِۦ ثَمَنًا وَلَوْ كَانَ ذَا قُرْبَىٰ ۙ وَلَا نَكْتُمُ شَهَـٰدَةَ ٱللَّهِ إِنَّآ إِذًا لَّمِنَ ٱلْـَٔاثِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:106, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, testimony [should be taken] among you when death approaches one of you at the time of bequest - [that of] two just men from among you or two others from outside if you are traveling through the land and the disaster of death should strike you. Detain them after the prayer and let them both swear by Allāh if you doubt [their testimony, saying], \"We will not exchange it [i.e., our oath] for a price [i.e., worldly gain], even if he should be a near relative, and we will not withhold the testimony of [i.e., ordained by] Allāh. Indeed, we would then be of the sinful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "شهادة بينكم إذا حضر أحدكم الموت حين الوصية | تفسير المائدة (106)",
+  "title_en": "Two witnesses for the bequest at death | Tafsir of Al-Ma'idah (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "فينبغي له أن يكتب وصيته، ويشهد عليها اثنين ذوي عدل ممن تعتبر شهادتهما ... أي: من غير أهل دينكم، من اليهود أو النصارى أو غيرهم، وذلك عند الحاجة والضرورة وعدم غيرهما من المسلمين ... فإن صدقتموهما، فلا حاجة إلى القسم بذلك ... بل نؤديها على ما سمعناها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:106, 5:107, 5:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning that there should be two witnesses in such cases, ... These are two conditions that permit using non-Muslims from among the Dhimmis for witnesses when there are no Muslims present ... refers to the `Asr prayer, according to Al-`Awfi who reported it from Ibn `Abbas. ... thus stating that the testimony is Allah's, as a way of respecting it and valuing its significance,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر تعالى خبرا متضمنا للأمر بإشهاد اثنين على الوصية إذا حضر الإنسان مقدمات الموت وعلائمه، فينبغي له أن يكتب وصيته ويشهد عليها اثنين ذوي عدل ممن تعتبر شهادتهما.",
+      "en": "Allah gives a statement that carries a command: have two witnesses to the bequest when the signs and approach of death come to a person; he should write his will and have two just men whose testimony counts witness it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أو آخران من غيركم: من غير أهل دينكم من اليهود أو النصارى أو غيرهم، وذلك عند الحاجة والضرورة وعدم غيرهما من المسلمين، إن أنتم ضربتم في الأرض، أي سافرتم، فأصابتكم مصيبة الموت.",
+      "en": "Or two others not of you: not of your religion, Jews, Christians or others, when there is need and necessity and no Muslims are available, if you are travelling through the land and the calamity of death strikes you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تحبسونهما من بعد الصلاة التي يعظمونها، وقيل هي صلاة العصر؛ فيقسمان بالله أنهما صدقا وما غيرا ولا بدلا، هذا إن ارتبتم في شهادتهما، فإن صدقتموهما فلا حاجة إلى القسم.",
+      "en": "You detain them after the prayer which they revere, said to be the Asr prayer, and they swear by Allah that they told the truth and neither changed nor altered anything, this if you doubt their testimony; if you believe them, there is no need for the oath.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويقولان: لا نشتري بأيماننا ثمنا بأن نكذب فيها لأجل عرض من الدنيا، ولو كان ذا قربى فلا نراعيه لأجل قربه منا، ولا نكتم شهادة الله بل نؤديها على ما سمعناها، إنا إذا، إن كتمناها، لمن الآثمين.",
+      "en": "They say: we will not sell our oaths for a price by lying in them for some worldly gain, even if the beneficiary is a relative, whom we will not favour for his kinship, and we will not hide the testimony of Allah but deliver it as we heard it; if we hid it we would be of the sinful.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

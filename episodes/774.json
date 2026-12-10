@@ -1,0 +1,69 @@
+{
+  "id": 774,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:105",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ عَلَيْكُمْ أَنفُسَكُمْ ۖ لَا يَضُرُّكُم مَّن ضَلَّ إِذَا ٱهْتَدَيْتُمْ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًا فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:105, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, upon you is [responsibility for] yourselves. Those who have gone astray will not harm you when you have been guided. To Allāh is your return all together; then He will inform you of what you used to do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عليكم أنفسكم لا يضركم من ضل إذا اهتديتم | تفسير المائدة (105)",
+  "title_en": "Take care of yourselves, and still forbid evil | Tafsir of Al-Ma'idah (105)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:105/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: اجتهدوا في إصلاحها وكمالها وإلزامها سلوك الصراط المستقيم ... فإنه لا يتم هداه, إلا بالإتيان بما يجب عليه من الأمر بالمعروف والنهي عن المنكر ... أي: مآلكم يوم القيامة، واجتماعكم بين يدي الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:105/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "He also informs them that whoever reforms himself, he would not be affected by the wickedness of the wicked, whether they were his relatives or otherwise. ... (If the people witness evil and do not change it, then Allah is about to send His punishment to encompass them.) ... `O people! Beware of lying, for lying contradicts faith.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا عليكم أنفسكم: اجتهدوا في إصلاحها وكمالها وإلزامها سلوك الصراط المستقيم، فإنكم إذا صلحتم لا يضركم من ضل عن الصراط المستقيم، وإنما يضر نفسه.",
+      "en": "O you who believe, upon you is yourselves: strive to reform them, perfect them and bind them to the straight path, for when you are righteous, whoever strays from the straight path does not harm you; he harms only himself.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يدل هذا على أن الأمر بالمعروف والنهي عن المنكر لا يضر العبد تركهما، فإنه لا يتم هداه إلا بالإتيان بما يجب عليه منهما؛ نعم إذا كان عاجزا عن إنكار المنكر بيده ولسانه وأنكره بقلبه فلا يضره ضلال غيره.",
+      "en": "This does not mean that neglecting to enjoin good and forbid evil does no harm, for one's guidance is not complete without doing what is required of them. Yes, if one cannot oppose evil with hand and tongue and rejects it with his heart, the straying of others does not harm him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قام أبو بكر فقال: يا أيها الناس إنكم تقرؤون هذه الآية وتضعونها على غير موضعها، وإني سمعت رسول الله يقول: إن الناس إذا رأوا المنكر ولا يغيرونه يوشك الله أن يعمهم بعقابه.",
+      "en": "Abu Bakr stood and said: O people, you read this ayah and put it in the wrong place. I heard the Messenger of Allah say: when people see evil and do not change it, Allah is about to encompass them all with His punishment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلى الله مرجعكم جميعا: مآلكم يوم القيامة واجتماعكم بين يدي الله تعالى، فينبئكم بما كنتم تعملون من خير وشر؛ وقال أبو بكر: إياكم والكذب فإنه مجانب للإيمان.",
+      "en": "To Allah is your return all together: your destination on the Day of Resurrection and your gathering before Allah, and He will inform you of what you used to do, good and evil. And Abu Bakr said: beware of lying, for lying contradicts faith.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,70 @@
+{
+  "id": 785,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:116",
+  "ayah_text_ar": "وَإِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَـٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَـٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:116, retrieved 2026-12-10.",
+  "translation_en": "And [beware the Day] when Allāh will say, \"O Jesus, Son of Mary, did you say to the people, 'Take me and my mother as deities besides Allāh?'\" He will say, \"Exalted are You! It was not for me to say that to which I have no right. If I had said it, You would have known it. You know what is within myself, and I do not know what is within Yourself. Indeed, it is You who is Knower of the unseen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أأنت قلت للناس اتخذوني وأمي إلهين من دون الله | تفسير المائدة (116)",
+  "title_en": "Isa questioned before those who worshipped him | Tafsir of Al-Ma'idah (116)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:116/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:116",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا توبيخ للنصارى الذين قالوا: إن الله ثالث ثلاثة ... فإنه ليس أحد من المخلوقين، لا الملائكة المقربون ولا الأنبياء المرسلون ولا غيرهم له حق ولا استحقاق لمقام الإلهية ... فأنت أعلم بما صدر مني ... وهذا من كمال أدب المسيح عليه الصلاة والسلام في خطابه لربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:116/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:116, 5:117, 5:118",
+      "retrieved": "2026-12-10",
+      "excerpt": "saying to him on the Day of Resurrection in the presence of those who worshipped `Isa and his mother as gods besides Allah, ... contains Allah's direction for `Isa to utter the perfect answer. ... Rather, I have not said these words nor did the thought even cross my mind, this why he said,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذ قال الله يا عيسى ابن مريم أأنت قلت للناس اتخذوني وأمي إلهين من دون الله: هذا توبيخ للنصارى الذين قالوا إن الله ثالث ثلاثة، فيقول الله هذا الكلام لعيسى يوم القيامة بحضرة من عبده وأمه.",
+      "en": "When Allah says: O Isa son of Maryam, did you tell the people, take me and my mother as two gods besides Allah: this is a rebuke to the Christians who said Allah is the third of three; Allah says this to Isa on the Day of Resurrection in the presence of those who worshipped him and his mother.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيتبرأ عيسى ويقول: سبحانك عن هذا الكلام القبيح وعما لا يليق بك، ما يكون لي أن أقول ما ليس لي بحق: ما ينبغي لي أن أقول شيئا ليس من أوصافي ولا من حقوقي، فليس لأحد من المخلوقين حق في مقام الإلهية.",
+      "en": "Isa disowns it and says: glory be to You above this ugly saying and what does not befit You; it is not for me to say what I have no right to: it is not fitting for me to say anything not among my attributes or my rights, for no created being has any claim to the station of divinity.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن كنت قلته فقد علمته، تعلم ما في نفسي ولا أعلم ما في نفسك: فأنت أعلم بما صدر مني، ولو قلته لعلمته فلا يخفى عليك شيء، بل لم أقله ولم يخطر ببالي؛ إنك أنت علام الغيوب.",
+      "en": "If I had said it You would have known it; You know what is in my self and I do not know what is in Yours: You know best what came from me, and had I said it You would know, for nothing is hidden from You; rather I never said it nor did it cross my mind. Indeed You are the Knower of the unseen.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من كمال أدب المسيح في خطابه لربه، فلم يقل: لم أقل شيئا من ذلك، وإنما أخبر بكلام ينفي عن نفسه كل مقالة تنافي منصبه الشريف، ونزه ربه أتم تنزيه، ورد العلم إلى عالم الغيب والشهادة.",
+      "en": "This is the perfect courtesy of the Messiah in addressing his Lord: he did not say, I never said any of that, but spoke words that deny of himself every saying unfit for his noble station, declared his Lord utterly free of it, and referred knowledge back to the Knower of the unseen and the seen.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

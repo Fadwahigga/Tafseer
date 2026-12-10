@@ -1,0 +1,70 @@
+{
+  "id": 778,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:109",
+  "ayah_text_ar": "۞ يَوْمَ يَجْمَعُ ٱللَّهُ ٱلرُّسُلَ فَيَقُولُ مَاذَآ أُجِبْتُمْ ۖ قَالُوا۟ لَا عِلْمَ لَنَآ ۖ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:109, retrieved 2026-12-10.",
+  "translation_en": "[Be warned of] the Day when Allāh will assemble the messengers and say, \"What was the response you received?\" They will say, \"We have no knowledge. Indeed, it is You who is Knower of the unseen\" -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم يجمع الله الرسل فيقول ماذا أجبتم | تفسير المائدة (109)",
+  "title_en": "The messengers questioned about their nations | Tafsir of Al-Ma'idah (109)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:109/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ماذا أجابتكم به أممكم ... وإنما العلم لك يا ربنا، فأنت أعلم منا ... أي: تعلم الأمور الغائبة والحاضرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that on the Day of Resurrection, He will ask the Messengers about how their nations, to whom He sent them, answered and responded to their teachings. ... They will become afraid and reply, ... Therefore, our knowledge only grasped the visible behavior of these people, not the secrets of their hearts. ... You are the Knower of everything, Who has encompassing knowledge of all things"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر تعالى عن يوم القيامة وما فيه من الأهوال العظام، وأن الله يجمع به جميع الرسل فيسألهم: ماذا أجبتم، أي ماذا أجابتكم به أممكم؛ فلنسألن الذين أرسل إليهم ولنسألن المرسلين.",
+      "en": "Allah tells of the Day of Resurrection and its great terrors, and that He gathers all the messengers and asks them: what was the response, meaning how did your nations answer you; We shall question those to whom the message was sent, and We shall question the messengers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقالوا: لا علم لنا، وإنما العلم لك يا ربنا فأنت أعلم منا؛ وقال مجاهد: يفزعون من هول ذلك اليوم فيقولون لا علم لنا.",
+      "en": "They say: we have no knowledge; knowledge is Yours, our Lord, and You know better than we. Mujahid said: they are terrified by the horror of that Day and so say, we have no knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: يقولون لا علم لنا إلا علما أنت أعلم به منا؛ فهذا أدب مع الرب، أي لا علم لنا بجنب علمك المحيط، فإنما أدركنا ظواهر أممنا لا سرائر قلوبهم، وعلمنا بجنب علمك كلا علم.",
+      "en": "Ibn Abbas said: they say, we have no knowledge except what You know better than we. This is courtesy before the Lord: we have no knowledge beside Your encompassing knowledge, for we grasped only the outward conduct of our nations, not the secrets of their hearts, and our knowledge beside Yours is as no knowledge.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنك أنت علام الغيوب: تعلم الأمور الغائبة والحاضرة، لك العلم المحيط بكل شيء؛ فردوا العلم إلى من لا يعزب عنه شيء.",
+      "en": "Indeed You are the Knower of the unseen: You know what is absent and what is present, Yours is the knowledge encompassing all things; so they referred knowledge back to the One from whom nothing escapes.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

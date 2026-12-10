@@ -1,0 +1,71 @@
+{
+  "id": 781,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:112",
+  "ayah_text_ar": "إِذْ قَالَ ٱلْحَوَارِيُّونَ يَـٰعِيسَى ٱبْنَ مَرْيَمَ هَلْ يَسْتَطِيعُ رَبُّكَ أَن يُنَزِّلَ عَلَيْنَا مَآئِدَةً مِّنَ ٱلسَّمَآءِ ۖ قَالَ ٱتَّقُوا۟ ٱللَّهَ إِن كُنتُم مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:112, retrieved 2026-12-10.",
+  "translation_en": "[And remember] when the disciples said, \"O Jesus, Son of Mary, can your Lord send down to us a table [spread with food] from the heaven?\" [Jesus] said, \"Fear Allāh, if you should be believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل يستطيع ربك أن ينزل علينا مائدة من السماء | تفسير المائدة (112)",
+  "title_en": "The disciples ask for a table from heaven | Tafsir of Al-Ma'idah (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:112",
+      "retrieved": "2026-12-10",
+      "excerpt": "والحواريون هم: الأنصار ... وهذا ليس منهم عن شك في قدرة الله، واستطاعته على ذلك. وإنما ذلك من باب العرض والأدب منهم ... فإن المؤمن يحمله ما معه من الإيمان على ملازمة التقوى، وأن ينقاد لأمر الله ... ولا يطلب من آيات الاقتراح التي لا يدري ما يكون بعدها شيئا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:112, 5:113, 5:114, 5:115",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Ma'idah is the table that has food on it. ... Some scholars said that the disciples requested this table because they were poor and deprived. ... `Isa answered them by saying, `Have Taqwa of Allah! And do not ask for this, for it may become a trial for you, but trust in Allah for your provisions, if you are truly believers. ... but trust in Allah for your provisions, if you are truly believers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والحواريون هم الأنصار، كما قال عيسى: من أنصاري إلى الله قال الحواريون نحن أنصار الله؛ إذ قالوا: يا عيسى ابن مريم هل يستطيع ربك أن ينزل علينا مائدة من السماء، أي مائدة فيها طعام.",
+      "en": "The disciples are the helpers, as Isa said: who are my helpers toward Allah, and the disciples said, we are Allah's helpers. They said: O Isa son of Maryam, can your Lord send down to us a table from heaven, that is, a table with food on it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا ليس منهم عن شك في قدرة الله واستطاعته، وإنما ذلك من باب العرض والأدب منهم؛ وقيل إنهم طلبوها لفقرهم وحاجتهم ليأكلوا منها كل يوم فيتقووا على العبادة.",
+      "en": "This was not from doubt in Allah's power and ability, but by way of request and courtesy from them. Some said they asked for it because they were poor and in need, to eat from it each day and so be stronger for worship.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما كان سؤال آيات الاقتراح منافيا للانقياد للحق وكان هذا الكلام ربما أوهم ذلك، وعظهم عيسى فقال: اتقوا الله إن كنتم مؤمنين، فإن المؤمن يحمله إيمانه على ملازمة التقوى والانقياد لأمر الله.",
+      "en": "Since demanding signs of one's own choosing conflicts with submission to the truth, and these words might have suggested that, Isa admonished them: fear Allah if you are believers, for the believer's faith moves him to keep to taqwa and submit to Allah's command.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يطلب المؤمن من آيات الاقتراح التي لا يدري ما يكون بعدها شيئا، فقد تكون فتنة له؛ بل يتوكل على الله في رزقه ويرضى بما قسم.",
+      "en": "The believer does not ask for signs of his own choosing, not knowing what may follow them, for they may become a trial for him; rather he relies on Allah for his provision and is content with what He apportions.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

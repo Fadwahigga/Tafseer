@@ -1,0 +1,62 @@
+{
+  "id": 768,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:99",
+  "ayah_text_ar": "مَّا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَـٰغُ ۗ وَٱللَّهُ يَعْلَمُ مَا تُبْدُونَ وَمَا تَكْتُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:99, retrieved 2026-12-10.",
+  "translation_en": "Not upon the Messenger is [responsibility] except [for] notification. And Allāh knows whatever you reveal and whatever you conceal.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما على الرسول إلا البلاغ | تفسير المائدة (99)",
+  "title_en": "The Messenger conveys, and Allah knows what you hide | Tafsir of Al-Ma'idah (99)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:99/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "وقد بلَّغ كما أُمِر، وقام بوظيفته، وما سـوى ذلك فليـس لـه مـن الأمـر شـيء ... فيجازيكم بما يعلمه تعالى منكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:99/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:96, 5:97, 5:98, 5:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "has only to convey Our Message and then the reward for the obedience, and punishment for the disobedience is on Us. ... and what you hide in your hearts, be it of faith, disbelief, certainty, doubt or hypocrisy. ... In His Hand, alone, is the reward and punishment, and He is worthy to be feared, obeyed and never disobeyed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما على الرسول إلا البلاغ، وقد بلغ كما أمر وقام بوظيفته، وما سوى ذلك فليس له من الأمر شيء؛ فالثواب على الطاعة والعقاب على المعصية إلى الله.",
+      "en": "Upon the Messenger is only conveying, and he conveyed as he was commanded and fulfilled his duty; beyond that nothing of the matter is his. Reward for obedience and punishment for disobedience belong to Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله يعلم ما تبدون وما تكتمون فيجازيكم بما يعلمه منكم؛ يعلم ما يظهره أحدكم بجوارحه ولسانه وما يخفيه في قلبه من إيمان أو كفر أو يقين أو شك أو نفاق.",
+      "en": "And Allah knows what you reveal and what you conceal, and will repay you by what He knows of you; He knows what one shows with his limbs and tongue, and what he hides in his heart of faith or disbelief, certainty or doubt or hypocrisy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن كان كذلك لم يخف عليه ما تكنه الصدور ولا ما تعمله النفوس في السماوات والأرض، وبيده وحده الثواب والعقاب، فهو الذي يستحق أن يخاف ويطاع ولا يعصى.",
+      "en": "From One who is thus, nothing hidden in breasts or done by souls in the heavens and the earth is concealed; in His hand alone are reward and punishment, so He is the One worthy to be feared, obeyed and never disobeyed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 782,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:113",
+  "ayah_text_ar": "قَالُوا۟ نُرِيدُ أَن نَّأْكُلَ مِنْهَا وَتَطْمَئِنَّ قُلُوبُنَا وَنَعْلَمَ أَن قَدْ صَدَقْتَنَا وَنَكُونَ عَلَيْهَا مِنَ ٱلشَّـٰهِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:113, retrieved 2026-12-10.",
+  "translation_en": "They said, \"We wish to eat from it and let our hearts be reassured and know that you have been truthful to us and be among its witnesses.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نريد أن نأكل منها وتطمئن قلوبنا | تفسير المائدة (113)",
+  "title_en": "To eat from it and let our hearts be at rest | Tafsir of Al-Ma'idah (113)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:113/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:113",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا دليل على أنهم محتاجون لها ... فالعبد محتاج إلى زيادة العلم واليقين والإيمان كل وقت ... فتكون مصلحة لمن بعدنا، نشهدها لك، فتقوم الحجة، ويحصل زيادة البرهان بذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:113/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:112, 5:113, 5:114, 5:115",
+      "retrieved": "2026-12-10",
+      "excerpt": "when we witness it descending from heaven as sustenance for us, ... testifying that it is a sign from Allah, as proof and evidence that you are a Prophet, and attesting to the truth of what you brought us,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأخبر الحواريون أنهم ليس مقصودهم هذا المعنى، وإنما لهم مقاصد صالحة: قالوا نريد أن نأكل منها، وهذا دليل على أنهم محتاجون لها، وتطمئن قلوبنا بالإيمان حين نرى الآيات العيانية.",
+      "en": "The disciples made clear that this was not their intent, but that they had sound aims: they said, we wish to eat from it, which shows they were in need of it, and that our hearts be at rest in faith when we see the signs with our own eyes.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيكون الإيمان عين اليقين كما كان قبل ذلك علم اليقين، كما سأل الخليل ربه أن يريه كيف يحيي الموتى: قال أولم تؤمن قال بلى ولكن ليطمئن قلبي؛ فالعبد محتاج إلى زيادة العلم واليقين والإيمان كل وقت.",
+      "en": "So faith becomes the certainty of sight as before it was the certainty of knowledge, as Ibrahim asked his Lord to show him how He gives life to the dead: He said, have you not believed? He said, yes, but so that my heart may be at rest. The servant needs more knowledge, certainty and faith at every moment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونعلم أن قد صدقتنا: نعلم صدق ما جئت به أنه حق وصدق، ونكون عليها من الشاهدين فتكون مصلحة لمن بعدنا، نشهدها لك فتقوم الحجة ويحصل زيادة البرهان بذلك.",
+      "en": "And know that you have told us the truth: know that what you brought is true and right, and be among its witnesses, so that it benefits those after us; we witness it for you, the proof is established and the evidence increased.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
