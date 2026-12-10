@@ -1,0 +1,75 @@
+{
+  "id": 2168,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:28",
+  "ayah_text_ar": "وَٱصْبِرْ نَفْسَكَ مَعَ ٱلَّذِينَ يَدْعُونَ رَبَّهُم بِٱلْغَدَوٰةِ وَٱلْعَشِىِّ يُرِيدُونَ وَجْهَهُۥ ۖ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَلَا تُطِعْ مَنْ أَغْفَلْنَا قَلْبَهُۥ عَن ذِكْرِنَا وَٱتَّبَعَ هَوَىٰهُ وَكَانَ أَمْرُهُۥ فُرُطًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:28, retrieved 2026-12-10.",
+  "translation_en": "And keep yourself patient [by being] with those who call upon their Lord in the morning and the evening, seeking His face [i.e., acceptance]. And let not your eyes pass beyond them, desiring adornments of the worldly life, and do not obey one whose heart We have made heedless of Our remembrance and who follows his desire and whose affair is ever [in] neglect.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اصبر نفسك مع الذاكرين | تفسير الكهف (28)",
+  "title_en": "Keep yourself with those who call on their Lord | Tafsir of Al-Kahf (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن يصبر نفسه مع المؤمنين العباد المنيبين ... ففيها الأمر بصحبة الأخيار، ومجاهدة النفس على صحبتهم، ومخالطتهم وإن كانوا فقراء ... أي: لا تجاوزهم بصرك، وترفع عنهم نظرك ... فإن زينة الدنيا تروق للناظر، وتسحر العقل، فيغفل القلب عن ذكر الله ... غفل عن الله، فعاقبه بأن أغفله عن ذكره ... ودلت الآية، على أن الذي ينبغي أن يطاع، ويكون إماما للناس، من امتلأ قلبه بمحبة الله، وفاض ذلك على لسانه، فلهج بذكر الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:27, 18:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "It was said that this was revealed about the nobles of Quraysh when they asked the Prophet to sit with them on his own, and not to bring his weak Companions with him, ... means, those who are distracted by this world from being committed to the religion and from worshipping their Lord."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمر الله نبيه ﷺ ومن اقتدى به أن يصبر نفسه مع المؤمنين المنيبين، ففيها الأمر بصحبة الأخيار وإن كانوا فقراء",
+      "en": "Allah commanded His Prophet ﷺ, and all who follow him, to keep patiently with the devoted believers: a command to keep good company even if they are poor",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قيل: نزلت في أشراف قريش لما طلبوا من النبي ﷺ أن يجلس معهم وحده دون ضعفاء أصحابه",
+      "en": "It was said this came about the nobles of Quraysh, who asked the Prophet ﷺ to sit with them alone, without his weak Companions",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تعد عيناك عنهم طلبا لزينة الدنيا، فإنها تروق للناظر وتسحر العقل فيغفل القلب عن ذكر الله",
+      "en": "Do not let your eyes pass beyond them seeking worldly glitter, for it dazzles the eye and bewitches the mind until the heart forgets Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تطع من أغفلنا قلبه: من شغلته الدنيا عن دينه وعبادة ربه، غفل عن الله فعاقبه بأن أغفله عن ذكره",
+      "en": "Do not obey one whose heart We made heedless: one distracted by this world from religion and worship, who neglected Allah and was punished with heedlessness",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودلت الآية على أن من يستحق أن يطاع ويكون إماما للناس، من امتلأ قلبه بمحبة الله ففاض على لسانه ذكرا",
+      "en": "The verse shows that the one worth following as a leader is he whose heart is full of love for Allah, overflowing on his tongue as remembrance",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

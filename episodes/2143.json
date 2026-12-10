@@ -1,0 +1,67 @@
+{
+  "id": 2143,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:3",
+  "ayah_text_ar": "مَّـٰكِثِينَ فِيهِ أَبَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:3, retrieved 2026-12-10.",
+  "translation_en": "In which they will remain forever",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أجر لا يزول ولا يزولون عنه | تفسير الكهف (3)",
+  "title_en": "A reward that never ends | Tafsir of Al-Kahf (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يزول عنهم، ولا يزولون عنه، بل نعيمهم في كل وقت متزايد ... وفي ذكر التبشير ما يقتضي ذكر الأعمال الموجبة للمبشر به، وهو أن هذا القرآن قد اشتمل على كل عمل صالح، موصل لما تستبشر به النفوس، وتفرح به الأرواح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:1, 18:2, 18:3, 18:4, 18:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, in what Allah rewards them with, and that is Paradise, where they will live forever. ... means, for always, never ending or ceasing to be. ... means, those who believe in this Qur'an and confirm their faith by righteous actions. ... means, a beautiful reward from Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ماكثين في الأجر الحسن أبدا، لا يزول عنهم ولا يزولون عنه، بل نعيمهم في كل وقت يزداد",
+      "en": "They remain in that fine reward forever: it never leaves them and they never leave it, and their bliss keeps increasing at every moment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذلك الأجر هو الجنة يقيمون فيها، وأبدا أي على الدوام بلا انقطاع ولا زوال",
+      "en": "Ibn Kathir: that reward is Paradise, where they live forever, always, never ending or ceasing to be",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والبشارة لمن آمن بهذا القرآن وصدّق إيمانه بالعمل الصالح، فله أجر حسن جميل من الله",
+      "en": "The good news is for those who believe in this Quran and confirm their faith with righteous deeds: a beautiful reward from Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر البشارة يقتضي ذكر الأعمال الموجبة لها، فالقرآن قد اشتمل على كل عمل صالح يوصل إلى ما تفرح به الأرواح",
+      "en": "Mentioning good news implies the deeds that earn it, and this Quran contains every righteous deed that leads to what souls rejoice in",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

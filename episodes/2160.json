@@ -1,0 +1,67 @@
+{
+  "id": 2160,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:20",
+  "ayah_text_ar": "إِنَّهُمْ إِن يَظْهَرُوا۟ عَلَيْكُمْ يَرْجُمُوكُمْ أَوْ يُعِيدُوكُمْ فِى مِلَّتِهِمْ وَلَن تُفْلِحُوٓا۟ إِذًا أَبَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:20, retrieved 2026-12-10.",
+  "translation_en": "Indeed, if they come to know of you, they will stone you or return you to their religion. And never would you succeed, then - ever.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن يظهروا عليكم يرجموكم | تفسير الكهف (20)",
+  "title_en": "If they find you, they will stone you | Tafsir of Al-Kahf (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "ومنها: الحث على التحرز، والاستخفاء، والبعد عن مواقع الفتن في الدين، واستعمال الكتمان في ذلك على الإنسان وعلى إخوانه في الدين ... ومنها: شدة رغبة هؤلاء الفتية في الدين، وفرارهم من كل فتنة، في دينهم وتركهم أوطانهم في الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:19, 18:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "who they were afraid might find out where they were, and punish them with all kinds of torture until they made them go back to their former religion, or until they died, ... for if they agreed to go back to their (old) religion, they would never attain success in this world or the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خافوا أن يطّلع عليهم قومهم فيعذبوهم بأنواع العذاب حتى يردوهم إلى دينهم أو يموتوا",
+      "en": "They feared their people would find them and torture them in every way until they returned them to their old religion or died",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولن تفلحوا إذا أبدا: فلو رجعوا إلى دينهم القديم ما أفلحوا في الدنيا ولا في الآخرة",
+      "en": "You would never succeed then: had they gone back to their old religion, they would never have succeeded in this world or the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن فوائدها: الحث على الحذر والاستخفاء والبعد عن مواطن الفتن في الدين، والكتمان حفظا للنفس والإخوان",
+      "en": "Among its lessons: caution, keeping hidden and staying away from places of trial in religion, and discretion to protect oneself and one's brothers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومنها: شدة رغبة هؤلاء الفتية في الدين، وفرارهم من كل فتنة، وتركهم أوطانهم في الله",
+      "en": "And the youths' deep devotion to their religion, fleeing every trial and leaving their homeland for Allah's sake",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

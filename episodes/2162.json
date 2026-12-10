@@ -1,0 +1,76 @@
+{
+  "id": 2162,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:22",
+  "ayah_text_ar": "سَيَقُولُونَ ثَلَـٰثَةٌ رَّابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ رَجْمًۢا بِٱلْغَيْبِ ۖ وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ ۚ قُل رَّبِّىٓ أَعْلَمُ بِعِدَّتِهِم مَّا يَعْلَمُهُمْ إِلَّا قَلِيلٌ ۗ فَلَا تُمَارِ فِيهِمْ إِلَّا مِرَآءً ظَـٰهِرًا وَلَا تَسْتَفْتِ فِيهِم مِّنْهُمْ أَحَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:22, retrieved 2026-12-10.",
+  "translation_en": "They [i.e., people] will say there were three, the fourth of them being their dog; and they will say there were five, the sixth of them being their dog - guessing at the unseen; and they will say there were seven, and the eighth of them was their dog. Say, [O Muḥammad], \"My Lord is most knowing of their number. None knows them except a few. So do not argue about them except with an obvious argument and do not inquire about them among [the speculators] from anyone.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عدة أصحاب الكهف | تفسير الكهف (22)",
+  "title_en": "How many were the youths of the Cave | Tafsir of Al-Kahf (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "يخبر تعالى عن اختلاف أهل الكتاب في عدة أصحاب الكهف، اختلافا صادرا عن رجمهم بالغيب، وتقولهم بما لا يعلمون ... وهذان القولان، ذكر الله بعدهما، أن هذا رجم منهم بالغيب، فدل على بطلانهما ... وهذا من الاختلاف الذي لا فائدة تحته، ولا يحصل بمعرفة عددهم مصلحة للناس، دينية ولا دنيوية ... أي: مبنيا على العلم واليقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "Then Allah mentions the third opinion, and does not comment on it, or He affirms it by saying, ... I am one of the few, and they were seven. ... are Sahih, and this is in accordance with what we have stated above. ... They do not have any knowledge about it except what they make up, guessing at the unseen"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اختلف أهل الكتاب في عدة أصحاب الكهف اختلافا صادرا عن رجم بالغيب وقول بلا علم",
+      "en": "The People of the Book disagreed about their number, a disagreement born of guessing at the unseen and speaking without knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أبطل الله القولين الأولين بقوله رجما بالغيب، وذكر الثالث ولم يبطله، فدل على أنهم سبعة وثامنهم كلبهم",
+      "en": "Allah dismissed the first two views as guessing at the unseen and mentioned the third without refuting it, indicating they were seven, the dog the eighth",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: أنا من القليل، كانوا سبعة، قال ابن كثير: وأسانيد ذلك عنه صحيحة",
+      "en": "Ibn Abbas said: I am one of the few, and they were seven; Ibn Kathir says the chains of this report are sound",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا اختلاف لا فائدة تحته، فلا ينال الناس بمعرفة عددهم مصلحة في دين ولا دنيا",
+      "en": "This is a disagreement of no benefit: knowing their number brings people no gain in religion or worldly life",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا تجادل فيهم إلا جدالا مبنيا على العلم، ولا تستفت فيهم أهل الكتاب، فلا علم عندهم إلا الرجم بالغيب",
+      "en": "So debate about them only with clear knowledge, and do not consult the People of the Book about them, for they have nothing but guesses at the unseen",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

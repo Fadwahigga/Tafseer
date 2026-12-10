@@ -1,0 +1,76 @@
+{
+  "id": 2171,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:31",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ لَهُمْ جَنَّـٰتُ عَدْنٍ تَجْرِى مِن تَحْتِهِمُ ٱلْأَنْهَـٰرُ يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍ وَيَلْبَسُونَ ثِيَابًا خُضْرًا مِّن سُندُسٍ وَإِسْتَبْرَقٍ مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلْأَرَآئِكِ ۚ نِعْمَ ٱلثَّوَابُ وَحَسُنَتْ مُرْتَفَقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:31, retrieved 2026-12-10.",
+  "translation_en": "Those will have gardens of perpetual residence; beneath them rivers will flow. They will be adorned therein with bracelets of gold and will wear green garments of fine silk and brocade, reclining therein on adorned couches. Excellent is the reward, and good is the resting place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنات عدن وأساور الذهب | تفسير الكهف (31)",
+  "title_en": "Gardens of Eden and bracelets of gold | Tafsir of Al-Kahf (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "لهم الجنات العاليات التي قد كثرت أشجارها، فأجنت من فيها، وكثرت أنهارها، فصارت تجري من تحت تلك الأشجار الأنيقة، والمنازل الرفيعة ... وحليتهم فيها الذهب، ولباسهم فيها الحرير الأخضر من السندس ... وفي اتكائهم على الأرائك، ما يدل على كمال الراحة، وزوال النصب والتعب ... ودلت الآية الكريمة وما أشبهها، على أن الحلية، عامة للذكور والإناث، كما ورد في الأحاديث الصحيحة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:30, 18:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, with jewelry. ... which is a bed under a canopy. ... means, how blessed is Paradise as a reward for their good deeds. ... how good a place to dwell and rest and stay"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لهم الجنات العاليات، كثرت أشجارها حتى أجنّت من فيها، وتجري أنهارها من تحت أشجارها ومنازلها الرفيعة",
+      "en": "They have lofty Gardens, so thick with trees that they shade whoever is in them, with rivers flowing beneath the trees and high dwellings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يحلون فيها أساور من ذهب، ولباسهم فيها الحرير الأخضر من السندس والإستبرق",
+      "en": "They are adorned there with bracelets of gold, and their clothing is green silk of sundus and istabraq",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "متكئين على الأرائك، وهي السرر تحت الحجال، وفي اتكائهم دليل على كمال الراحة وزوال التعب",
+      "en": "Reclining on couches beneath canopies, their reclining shows perfect rest, with all toil and weariness gone",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "نعم الثواب وحسنت مرتفقا: ما أعظم الجنة جزاء لأعمالهم، وما أحسنها منزلا ومقاما، بخلاف النار التي ساءت مرتفقا",
+      "en": "An excellent reward and resting place: how blessed Paradise is as a reward, and how good a home, unlike the Fire, an evil resting place",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ودلت الآية على أن الحلية في الجنة عامة للرجال والنساء، كما ورد في الأحاديث الصحيحة",
+      "en": "The verse shows that adornment in Paradise is for men and women alike, as reported in authentic hadiths",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

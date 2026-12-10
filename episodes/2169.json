@@ -1,0 +1,78 @@
+{
+  "id": 2169,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:29",
+  "ayah_text_ar": "وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ ۚ إِنَّآ أَعْتَدْنَا لِلظَّـٰلِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا۟ يُغَاثُوا۟ بِمَآءٍ كَٱلْمُهْلِ يَشْوِى ٱلْوُجُوهَ ۚ بِئْسَ ٱلشَّرَابُ وَسَآءَتْ مُرْتَفَقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:29, retrieved 2026-12-10.",
+  "translation_en": "And say, \"The truth is from your Lord, so whoever wills - let him believe; and whoever wills - let him disbelieve.\" Indeed, We have prepared for the wrongdoers a fire whose walls will surround them. And if they call for relief, they will be relieved with water like murky oil, which scalds [their] faces. Wretched is the drink, and evil is the resting place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحق من ربكم | تفسير الكهف (29)",
+  "title_en": "The truth is from your Lord | Tafsir of Al-Kahf (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: قد تبين الهدى من الضلال، والرشد من الغي ... الإذن في كلا الأمرين، وإنما ذلك تهديد ووعيد لمن اختار الكفر بعد البيان التام ... أي: سورها المحيط بها، فليس لهم منفذ ولا طريق ولا مخلص منها ... أي: كالرصاص المذاب، أو كعكر الزيت، من شدة حرارته ... الذي يراد ليطفئ العطش، ويدفع بعض العذاب، فيكون زيادة في عذابهم ... فإنها ليست فيها ارتفاق، وإنما فيها العذاب العظيم الشاق، الذي لا يفتر عنهم ساعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "What I have brought to you from your Lord is the truth, in which there is no confusion or doubt. ... This is a type of threat and stern warning, ... A wall of fire. ... When the disbeliever wants to drink it and brings it close to his face, it will scald it so that the skin of his face falls off into it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل للناس: ما جئتكم به من ربكم هو الحق الذي لا شك فيه، وقد تبين الهدى من الضلال والرشد من الغي",
+      "en": "Tell people: what I brought you from your Lord is the truth without doubt; guidance has become distinct from error and right from wrong",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن شاء فليؤمن ومن شاء فليكفر ليس إذنا في الأمرين، بل تهديد ووعيد لمن اختار الكفر بعد البيان التام",
+      "en": "Let whoever wills believe or disbelieve is not permission for both, but a threat and stern warning to whoever chooses disbelief after full clarity",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نارا أحاط بهم سرادقها: سورها المحيط بها، فلا منفذ لهم ولا مخلص، وقال ابن عباس: حائط من نار",
+      "en": "A Fire whose walls surround them: an enclosing wall with no exit or escape; Ibn Abbas said, a wall of fire",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يغاثوا بماء كالمهل: كالرصاص المذاب أو كعكر الزيت، إذا قرّبه الكافر إلى وجهه شواه حتى يسقط جلد وجهه فيه",
+      "en": "They are given water like molten metal or oil dregs; when the disbeliever brings it near his face, it scalds it so the skin falls into it",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بئس الشراب: يطلب ليطفئ العطش فيزيد في عذابهم، وساءت النار مرتفقا، فلا راحة فيها بل عذاب لا يفتر",
+      "en": "A wretched drink: sought to quench thirst, it only adds to their torment; and the Fire is a wretched resting place, with no rest, only torment that never eases",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

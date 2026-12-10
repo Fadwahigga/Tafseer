@@ -1,0 +1,67 @@
+{
+  "id": 2146,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:6",
+  "ayah_text_ar": "فَلَعَلَّكَ بَـٰخِعٌ نَّفْسَكَ عَلَىٰٓ ءَاثَـٰرِهِمْ إِن لَّمْ يُؤْمِنُوا۟ بِهَـٰذَا ٱلْحَدِيثِ أَسَفًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:6, retrieved 2026-12-10.",
+  "translation_en": "Then perhaps you would kill yourself through grief over them, [O Muḥammad], if they do not believe in this message, [and] out of sorrow.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تهلك نفسك أسفا عليهم | تفسير الكهف (6)",
+  "title_en": "Do not destroy yourself in grief over them | Tafsir of Al-Kahf (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولما كان النبي صلى الله عليه وسلم حريصا على هداية الخلق ... أرشده الله أن لا يشغل نفسه بالأسف على هؤلاء، الذين لا يؤمنون بهذا القرآن ... فإن المأمور بدعاء الخلق إلى الله، عليه التبليغ والسعي بكل سبب يوصل إلى الهداية ... فإن اهتدوا فبها ونعمت، وإلا فلا يحزن ولا يأسف، فإن ذلك مضعف للنفس، هادم للقوى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:6, 18:7, 18:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "killing yourself with anger and grief over them. ... Do not feel sorry for them, just convey the Message of Allah to them. Whoever goes the right way, then he goes the right way only for the benefit of himself. And whoever goes astray, then he strays at his own loss"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كان النبي ﷺ حريصا على هداية الخلق، فأرشده الله ألا يشغل نفسه بالأسف على من لا يؤمن بهذا القرآن",
+      "en": "The Prophet ﷺ was eager to guide people, so Allah directed him not to occupy himself with grief over those who would not believe in this Quran",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "باخع نفسك: قال قتادة: قاتلها غضبا وحزنا عليهم",
+      "en": "Kill yourself in grief: Qatadah said, killing yourself with anger and sorrow over them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تأسف عليهم، بل بلّغهم رسالة الله، فمن اهتدى فلنفسه، ومن ضل فإنما يضل عليها",
+      "en": "Ibn Kathir: do not grieve for them, just convey Allah's Message; whoever is guided is guided for his own good, and whoever strays strays to his own loss",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والعبرة لكل داعية: عليه البلاغ وبذل الأسباب، فإن اهتدوا فبها ونعمت، وإلا فلا يحزن، فالحزن يضعف النفس ويهدم القوى",
+      "en": "The lesson for every caller to Allah: his task is to convey and use every means; if they are guided, good, otherwise he should not grieve, for grief weakens the soul",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

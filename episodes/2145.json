@@ -1,0 +1,67 @@
+{
+  "id": 2145,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:5",
+  "ayah_text_ar": "مَّا لَهُم بِهِۦ مِنْ عِلْمٍ وَلَا لِـَٔابَآئِهِمْ ۚ كَبُرَتْ كَلِمَةً تَخْرُجُ مِنْ أَفْوَٰهِهِمْ ۚ إِن يَقُولُونَ إِلَّا كَذِبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:5, retrieved 2026-12-10.",
+  "translation_en": "They have no knowledge of it, nor had their fathers. Grave is the word that comes out of their mouths; they speak not except a lie.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلمة كبيرة تخرج من أفواههم | تفسير الكهف (5)",
+  "title_en": "A grave word from their mouths | Tafsir of Al-Kahf (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا علم منهم، ولا علم من آبائهم الذين قلدوهم واتبعوهم، بل إن يتبعون إلا الظن وما تهوى الأنفس ... أي: عظمت شناعتها واشتدت عقوبتها، وأي شناعة أعظم من وصفه بالاتخاذ للولد الذي يقتضي نقصه، ومشاركة غيره له في خصائص الربوبية والإلهية ... وتأمل كيف أبطل هذا القول بالتدريج، والانتقال من شيء إلى أبطل منه ... أي: كذبا محضا ما فيه من الصدق شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:1, 18:2, 18:3, 18:4, 18:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, it has no basis apart from what they say, and they have no evidence for it apart from their own lies and fabrications."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا علم عندهم ولا عند آبائهم الذين قلّدوهم، وإنما يتبعون الظن وما تهوى الأنفس",
+      "en": "Neither they nor the fathers they imitated have any knowledge; they follow only conjecture and what the souls desire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كبرت كلمة: عظمت شناعتها واشتدت عقوبتها، فنسبة الولد إليه تقتضي نقصه ومشاركة غيره له في ربوبيته",
+      "en": "Grave is the word: its hideousness is great and its punishment severe, for ascribing a son to Him implies deficiency and a partner in His lordship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا أصل لها إلا قولهم بأفواههم، ولا دليل عليها إلا كذبهم وافتراؤهم",
+      "en": "Ibn Kathir: it has no basis except their saying it, and no evidence except their own lies and fabrications",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتأمل كيف أبطل قولهم بالتدريج: قول بلا علم، ثم كلمة قبيحة، ثم كذب محض لا صدق فيه",
+      "en": "Notice how the claim is refuted step by step: speech without knowledge, then a hideous word, then pure lies with no truth in them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

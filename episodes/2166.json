@@ -1,0 +1,74 @@
+{
+  "id": 2166,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:26",
+  "ayah_text_ar": "قُلِ ٱللَّهُ أَعْلَمُ بِمَا لَبِثُوا۟ ۖ لَهُۥ غَيْبُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ أَبْصِرْ بِهِۦ وَأَسْمِعْ ۚ مَا لَهُم مِّن دُونِهِۦ مِن وَلِىٍّ وَلَا يُشْرِكُ فِى حُكْمِهِۦٓ أَحَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:26, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Allāh is most knowing of how long they remained. He has [knowledge of] the unseen [aspects] of the heavens and the earth. How Seeing is He and how Hearing! They have not besides Him any protector, and He shares not His legislation with anyone.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "له غيب السماوات والأرض | تفسير الكهف (26)",
+  "title_en": "His is the unseen of the heavens and earth | Tafsir of Al-Kahf (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "تعجب من كمال سمعه وبصره، وإحاطتهما بالمسموعات والمبصرات، بعد ما أخبر بإحاطة علمه بالمعلومات ... أي: هو الذي تولى أصحاب الكهف، بلطفه وكرمه، ولم يكلهم إلى أحد من الخلق ... وهذا يشمل الحكم الكوني القدري، والحكم الشرعي الديني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:25, 18:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, no one knows about that except Him, and whoever among His creatures He chooses to tell. ... No one hears or sees more than Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل الله أعلم بما لبثوا: لا يعلم ذلك إلا هو ومن شاء أن يطلعه من خلقه",
+      "en": "Say Allah knows best how long they stayed: no one knows except Him and whomever of His creatures He chooses to tell",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أبصر به وأسمع: تعجب من كمال سمعه وبصره وإحاطتهما بكل مسموع ومبصر، بعد أن أخبر بإحاطة علمه",
+      "en": "How clearly He sees and hears: wonder at His perfect hearing and sight, encompassing all that is heard and seen, after describing His knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: لا أحد أسمع من الله ولا أبصر",
+      "en": "Qatadah said: no one hears or sees more than Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ما لهم من دونه من ولي: هو الذي تولى أصحاب الكهف بلطفه وكرمه، ولم يكلهم إلى أحد من الخلق",
+      "en": "They have no protector besides Him: He took care of the youths of the Cave by His kindness and generosity and left them to no one else",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا يشرك في حكمه أحدا، وهذا يشمل حكمه القدري في خلقه، وحكمه الشرعي بأمره ونهيه",
+      "en": "And He shares His rule with no one, covering both His decree over creation and His law in commands and prohibitions",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

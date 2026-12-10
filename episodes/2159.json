@@ -1,0 +1,76 @@
+{
+  "id": 2159,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:19",
+  "ayah_text_ar": "وَكَذَٰلِكَ بَعَثْنَـٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَـٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:19, retrieved 2026-12-10.",
+  "translation_en": "And similarly, We awakened them that they might question one another. Said a speaker from among them, \"How long have you remained [here]?\" They said, \"We have remained a day or part of a day.\" They said, \"Your Lord is most knowing of how long you remained. So send one of you with this silver coin of yours to the city and let him look to which is the best of food and bring you provision from it and let him be cautious. And let no one be aware of you.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لبثنا يوما أو بعض يوم | تفسير الكهف (19)",
+  "title_en": "We stayed a day or part of a day | Tafsir of Al-Kahf (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ليتباحثوا للوقوف على الحقيقة من مدة لبثهم ... فردوا العلم إلى المحيط علمه بكل شيء، جملة وتفصيلا ... ومنها: الأدب فيمن اشتبه عليه العلم، أن يرده إلى عالمه، وأن يقف عند حده ... أرسلوا أحدهم بورقهم، أي: بالدراهم، التي كانت معهم، ليشتري لهم طعاما يأكلونه ... وأمروه أن يتخير من الطعام أزكاه، أي: أطيبه وألذه ... وأن يتلطف في ذهابه وشرائه وإيابه، وأن يختفي في ذلك، ويخفي حال إخوانه ... منها: الحث على العلم، وعلى المباحثة فيه، لكون الله بعثهم لأجل ذلك ... ومنها: صحة الوكالة في البيع والشراء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:19, 18:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "because they entered the cave at the beginning of the day, and they woke up at the end of the day ... They were telling him to conceal himself as much as he could,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بعثهم الله ليتساءلوا عن مدة لبثهم، فقالوا يوما أو بعض يوم، قال ابن كثير: لأنهم دخلوا أول النهار واستيقظوا آخره",
+      "en": "Allah woke them to ask one another how long they had stayed; they said a day or part of one, since, Ibn Kathir says, they entered early and woke late in the day",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قالوا ربكم أعلم بما لبثتم، فردّوا العلم إلى الله، وهذا أدب من اشتبه عليه العلم أن يرده إلى عالمه",
+      "en": "Then they said your Lord knows best how long you stayed, returning knowledge to Allah; this is the manner of one unsure, to refer it to the One who knows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأرسلوا أحدهم بدراهمهم إلى المدينة ليشتري لهم طعاما، وأمروه أن يتخير أزكاه، أي أطيبه",
+      "en": "They sent one of them with their silver coins to the city to buy food, telling him to choose the purest, the best of it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأمروه أن يتلطف في ذهابه وشرائه وإيابه، وأن يختفي ويخفي حال إخوانه فلا يشعر بهم أحدا",
+      "en": "And to be careful going, buying and returning, keeping himself and his brothers hidden so no one would know of them",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن فوائدها: الحث على العلم والمباحثة فيه، لأن الله بعثهم لأجل ذلك، وصحة الوكالة في البيع والشراء",
+      "en": "Among its lessons: encouragement to seek knowledge and discuss it, since Allah woke them for that, and the validity of appointing an agent to buy and sell",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

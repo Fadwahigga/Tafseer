@@ -1,0 +1,74 @@
+{
+  "id": 2156,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:16",
+  "ayah_text_ar": "وَإِذِ ٱعْتَزَلْتُمُوهُمْ وَمَا يَعْبُدُونَ إِلَّا ٱللَّهَ فَأْوُۥٓا۟ إِلَى ٱلْكَهْفِ يَنشُرْ لَكُمْ رَبُّكُم مِّن رَّحْمَتِهِۦ وَيُهَيِّئْ لَكُم مِّنْ أَمْرِكُم مِّرْفَقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:16, retrieved 2026-12-10.",
+  "translation_en": "[The youths said to one another], \"And when you have withdrawn from them and that which they worship other than Allāh, retreat to the cave. Your Lord will spread out for you of His mercy and will prepare for you from your affair facility.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأووا إلى الكهف | تفسير الكهف (16)",
+  "title_en": "Take refuge in the Cave | Tafsir of Al-Kahf (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: قال بعضهم لبعض، إذ حصل لكم اعتزال قومكم في أجسامكم وأديانكم، فلم يبق إلا النجاء من شرهم ... فجمعوا بين التبري من حولهم وقوتهم، والالتجاء إلى الله في صلاح أمرهم، ودعائه بذلك، وبين الثقة بالله أنه سيفعل ذلك ... لا جرم أن الله نشر لهم من رحمته، وهيأ لهم من أمرهم مرفقا، فحفظ أديانهم وأبدانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:13, 18:14, 18:15, 18:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "a person who fears for his religion should flee from his persecutors ... In such cases, it is allowed to seclude oneself from people, but this is not prescribed in any other case, because by such seclusion one loses the benefits of congregational and Friday prayers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال بعضهم لبعض: إذ اعتزلتم قومكم بأبدانكم وأديانكم، فلم يبق إلا النجاة من شرهم",
+      "en": "They said to one another: since you have parted from your people in body and religion, nothing remains but to escape their harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا هو المشروع عند الفتن، أن يفر من خاف على دينه ممن يضطهده",
+      "en": "Ibn Kathir: this is what is prescribed in times of persecution: one who fears for his religion should flee from his persecutors",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتجوز العزلة عن الناس في هذه الحال فقط، لأنها في غيرها تفوّت صلاة الجماعة والجمعة",
+      "en": "Seclusion is allowed only in such a case, since otherwise one loses the congregational and Friday prayers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجمعوا بين التبرؤ من حولهم وقوتهم، والالتجاء إلى الله، والثقة بأنه سينشر لهم من رحمته",
+      "en": "They combined disowning their own strength, turning to Allah, and trusting that He would spread His mercy over them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فنشر الله لهم من رحمته وهيأ لهم من أمرهم مرفقا، فحفظ أديانهم وأبدانهم",
+      "en": "So Allah spread His mercy over them and eased their affair, preserving both their religion and their bodies",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

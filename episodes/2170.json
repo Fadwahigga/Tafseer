@@ -1,0 +1,67 @@
+{
+  "id": 2170,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:30",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ إِنَّا لَا نُضِيعُ أَجْرَ مَنْ أَحْسَنَ عَمَلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:30, retrieved 2026-12-10.",
+  "translation_en": "Indeed, those who have believed and done righteous deeds - indeed, We will not allow to be lost the reward of any who did well in deeds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يضيع أجر من أحسن عملا | تفسير الكهف (30)",
+  "title_en": "Allah never wastes the reward of good deeds | Tafsir of Al-Kahf (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: جمعوا بين الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره، وعمل الصالحات من الواجبات والمستحبات ... وإحسان العمل: أن يريد العبد العمل لوجه الله، متبعا في ذلك شرع الله ... فهذا العمل لا يضيعه الله، ولا شيئا منه، بل يحفظه للعاملين، ويوفيهم من الأجر، بحسب عملهم وفضله وإحسانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:30, 18:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "When Allah mentions the state of those who are doomed, He follows that by mentioning the blessed who believed in Allah and believed what His Messengers brought,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين آمنوا وعملوا الصالحات: جمعوا بين الإيمان بأركانه، وعمل الصالحات من الواجبات والمستحبات",
+      "en": "Those who believe and do righteous deeds combine faith in all its pillars with good works, both obligatory and recommended",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما ذكر حال الأشقياء أتبعه بذكر السعداء، الذين آمنوا بالله وصدقوا ما جاءت به رسله",
+      "en": "Ibn Kathir: after describing the doomed, Allah follows with the blessed, who believed in Him and in what His Messengers brought",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإحسان العمل أن يريد العبد بعمله وجه الله، متبعا فيه شرع الله",
+      "en": "Doing deeds well means intending them for Allah's Face while following His law",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهذا العمل لا يضيع الله شيئا منه، بل يحفظه لأهله ويوفيهم أجرهم بحسب عملهم وفضله وإحسانه",
+      "en": "Allah wastes none of such work; He preserves it for its doers and pays them in full according to their deeds, His grace and His kindness",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
