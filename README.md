@@ -148,3 +148,25 @@ sets (al-Kahf would run for hours), Ali Jaber (his Bismillah file opens with the
 the Bismillah slide does not show) and Muhammad Abdul Kareem (his first-ayah files appear to
 carry the Bismillah already, so it would be heard twice). Before adding a reciter, compare the
 length of their `001001`, `018001` and `067001` files with the others.
+
+## The Duas of the Prophets and the Righteous playlist
+
+A fourth playlist, "أدعية الأنبياء والصالحين في القرآن | Duas of the Prophets and the Righteous
+in the Quran" (`PLbUMFvADpaFg`, sorted oldest first): the well-known forty "Rabbana" duas of the
+Quran, recited by Mishary Rashid Alafasy, one video a day at 7:30 PM Riyadh time.
+
+- Videos 1 to 35 are one dua each, in the order of the Quran: a title slide (the dua's opening
+  words, its transliteration and who says it in the Quran), the ayah slides recited three times,
+  a credits slide. The recitation comes one file per ayah, so a video is a whole ayah: 2:286
+  holds three of the forty duas, 3:193, 40:7-9 and 59:10 two each. Duas said by the people of
+  the Fire are left out.
+- Video 36 is all 35 together, each recited once, with a timestamp per dua in the description.
+- `scripts/make_duas.py fetch` writes `duas/duas.json` from the list `DUAS` (label,
+  transliteration, who says it); `check` (run before every render) fails when a label's words are
+  not in its ayah or a recitation file is missing on EveryAyah.com.
+- `scripts/render_duas.py N OUT_DIR`: the MP4, metadata, tags and thumbnail (`out/dua_<NNN>.*`).
+  Titles drop the reciter, then the surah name, when they would pass 100 characters.
+- `.github/workflows/duas.yml`: the daily cron and a manual button; next video in
+  `state/duas_next.txt`, uploaded list in `state/duas_uploaded.txt`. One a day because the
+  channel can upload about 11 videos in 24 hours and the tafseer and names workflows already use
+  8. After video 36 the runs end quietly; then remove the schedule block.

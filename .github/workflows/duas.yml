@@ -1,0 +1,172 @@
+name: Render and upload Duas of the Prophets and the Righteous
+
+# The "أدعية الأنبياء والصالحين في القرآن | Duas of the Prophets and the Righteous in the Quran"
+# playlist: one video a day at 7:30 PM Riyadh time (UTC+3), and a manual run button. Videos 1 to 35
+# are one Rabbana dua each, recited three times by Mishary Alafasy; video 36 is all of them
+# together. One a day, not more: the channel can upload about 11 videos in 24 hours, and the
+# tafseer (5) and names (3) workflows already use 8 (decided 2026-12-10). The cron sits 90 minutes
+# from the tafseer crons at 15:00 and 18:00 UTC, and all workflows share one concurrency group.
+# Order: pick dua -> data check (gate) -> render -> save artifact -> upload to YouTube -> save state.
+# After video 36 the scheduled runs end quietly; then remove the schedule block and keep the
+# manual button for re-renders.
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 7:30 PM Riyadh
+  workflow_dispatch:
+    inputs:
+      dua_number:
+        description: "Video number 1 to 36 to run (leave empty to use the next one in state/duas_next.txt)"
+        required: false
+        default: ""
+
+# ---- Settings you can change ------------------------------------------------
+env:
+  YOUTUBE_PRIVACY: "public"      # public | unlisted | private
+  UPLOAD_TO_YOUTUBE: "true"      # "false" = render only, never upload
+  YOUTUBE_PLAYLIST_ID: "PLbUMFvADpaFg"  # "أدعية الأنبياء والصالحين في القرآن | Duas of the Prophets and the Righteous in the Quran", sorted Date published (oldest); empty = none
+  UPLOADED_FILE: "state/duas_uploaded.txt"
+  YOUTUBE_TAGS: "Quran,Dua"
+# -----------------------------------------------------------------------------
+
+permissions:
+  contents: write   # to save state/duas_next.txt and state/duas_uploaded.txt after a run
+  issues: write     # to open "Scheduled run failed" issues and close them on recovery
+
+concurrency:
+  group: tafseer-daily   # shared with render.yml, names.yml and surahs.yml: never two runs pushing to main at once
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the save step rebases before pushing
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # Same cached apt step as render.yml and names.yml (pinned to cache-apt-pkgs-action v2.0.4).
+      - name: Install system packages (cached)
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        with:
+          packages: ffmpeg libraqm0 fonts-noto-core fonts-noto-ui-core
+          version: 1.0
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick dua
+        id: pick
+        env:
+          INPUT_NUMBER: ${{ github.event.inputs.dua_number }}
+        run: |
+          if [ -n "$INPUT_NUMBER" ]; then N="$INPUT_NUMBER"; else N="$(cat state/duas_next.txt)"; fi
+          case "$N" in
+            ""|*[!0-9]*|0*) echo "Video number must be a whole number from 1 (no leading zero), got '$N'." >&2; exit 1 ;;
+          esac
+          if [ "$N" -gt 36 ]; then
+            if [ -n "$INPUT_NUMBER" ]; then echo "Video number must be 1 to 36, got $N." >&2; exit 1; fi
+            echo "::notice::All 36 dua videos are published; nothing to do. Remove the schedule block from duas.yml."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "done=false" >> "$GITHUB_OUTPUT"
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
+
+      - name: Check duas data (gate)
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/make_duas.py check   # every label in its ayah, every recitation file on EveryAyah
+
+      - name: Render
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/render_duas.py "${{ steps.pick.outputs.n }}" out
+
+      - name: Save video and metadata
+        if: steps.pick.outputs.done != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dua-${{ steps.pick.outputs.n }}
+          path: |
+            out/*.mp4
+            out/*_metadata.txt
+            out/*_thumb.jpg
+            out/*_tags.txt
+          retention-days: 30
+
+      - name: Upload to YouTube
+        if: env.UPLOAD_TO_YOUTUBE == 'true' && steps.pick.outputs.done != 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
+            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
+            exit 0
+          fi
+          python scripts/upload_youtube.py \
+            "out/dua_${{ steps.pick.outputs.num }}.mp4" \
+            "out/dua_${{ steps.pick.outputs.num }}_metadata.txt" \
+            "${{ steps.pick.outputs.n }}"
+
+      - name: Save state (uploaded list, and next dua on scheduled runs that upload)
+        if: success() && steps.pick.outputs.done != 'true'
+        run: |
+          # The pointer moves only when a scheduled run actually uploads. With UPLOAD_TO_YOUTUBE
+          # "false" the cron would otherwise consume a dua a day and the early duas would never be
+          # uploaded once the flag is flipped.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
+            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/duas_next.txt
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+          else
+            git commit -m "Update duas state after dua ${{ steps.pick.outputs.n }}"
+            # main may have moved during the run; rebase and push, three tries
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$attempt" = 3 ]; then echo "could not push the state files after 3 attempts" >&2; exit 1; fi
+              sleep 15
+            done
+          fi
+
+      - name: Close the failure issue for this dua, if one is open
+        if: success() && steps.pick.outputs.done != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Scheduled run failed: dua $N"
+          for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
+            gh issue close "$NUM" --comment "A run for dua $N succeeded: $RUN"
+          done
+
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          N="${N:-$(cat state/duas_next.txt 2>/dev/null || echo unknown)}"
+          TITLE="Scheduled run failed: dua $N"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "Failed again: $RUN"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+              "The run failed before its state was saved, so the next scheduled slot retries dua $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this dua until the cause is fixed." \
+              "Run: $RUN" \
+              "This issue closes itself when a run for dua $N succeeds.")"
+          fi
