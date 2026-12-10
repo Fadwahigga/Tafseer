@@ -15,12 +15,17 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `scripts/check_sources.py`: the sourcing check
 - `scripts/make_episodes.py`: builds new episode files from the Quran Foundation API plus hand-written summary lines (see Adding episodes)
 - `scripts/render.py`: builds the 1920x1080 MP4 and the title/description text
-- `.github/workflows/render.yml`: five runs a day (9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
+- `.github/workflows/render.yml`: five runs a day (9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time, started by `scheduler.yml`), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
 - `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
 - `docs/YOUTUBE_SETUP_AR.md`: Arabic setup guide for Google Cloud and the GitHub secrets
 - `state/uploaded.txt`: created by the workflow, lists uploaded episodes so none is uploaded twice
 - `state/next_episode.txt`: which episode the schedule renders next
+- `.github/workflows/scheduler.yml`: the only timer. GitHub's own timer is best effort and dropped
+  most fires on 2026-12-10, so this runs every hour and starts render, names or duas when one has
+  fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
+  slots are made up later the same day, never carried over, so the daily counts (5, 3, 1) hold.
+  It uses the built-in `GITHUB_TOKEN`: no personal token to expire
 - `tests/fails_one_source.json`: an example that must fail the check
 
 ## Episode file format
@@ -71,7 +76,7 @@ The full batch routine (where the series stands, reading the sources, writing, b
 ## Not included
 Beside the MP4 and the metadata file, `render.py` writes a 1280x720 thumbnail (`episode_NNN_thumb.jpg`: the Arabic hook, surah and ayah, the lamp mark) and two subtitle files timed to the slides (`episode_NNN.ar.srt`, `episode_NNN.en.srt`). `upload_youtube.py` applies them after a successful upload, each best-effort: a failure prints a warning and never fails the run, since the video is already uploaded and recorded. The thumbnail needs a phone-verified channel; captions need the youtube.force-ssl scope.
 
-What happens when a run fails: the state files move only in the last step, so a failed render or upload leaves `state/next_episode.txt` (or `state/names_next.txt`) where it was and the next scheduled slot retries the same episode; nothing is ever skipped, but a lasting failure stalls the pipeline on that episode until it is fixed. The upload itself is retried up to three times on network errors and YouTube 5xx answers, checking the resumable session between tries so a video that did arrive is never uploaded twice. Before every upload the channel's newest 100 uploads are checked for the same title, so a video from a run that died before its state was committed is recorded rather than uploaded again (to re-upload on purpose, delete or rename the old video first). The state push rebases on main and retries three times. A failed run opens a GitHub issue titled "Scheduled run failed: episode N" (or "name N"), adds a comment on each further failure, and the issue closes itself when a run for that episode succeeds.
+What happens when a run fails: the state files move only in the last step, so a failed render or upload leaves `state/next_episode.txt` (or `state/names_next.txt`) where it was and the next scheduler run retries the same episode; nothing is ever skipped, but a lasting failure stalls the pipeline on that episode until it is fixed. The upload itself is retried up to three times on network errors and YouTube 5xx answers, checking the resumable session between tries so a video that did arrive is never uploaded twice. Before every upload the channel's newest 100 uploads are checked for the same title, so a video from a run that died before its state was committed is recorded rather than uploaded again (to re-upload on purpose, delete or rename the old video first). The state push rebases on main and retries three times. A failed run opens a GitHub issue titled "Scheduled run failed: episode N" (or "name N"), adds a comment on each further failure, and the issue closes itself when a run for that episode succeeds.
 
 `render.py` also writes `episode_NNN_tags.txt`, bilingual search tags for the episode (surah name, ayah reference, the two tafsirs), which `upload_youtube.py` adds to `YOUTUBE_TAGS` under YouTube's 500-character limit. `upload_youtube.py` also appends a bilingual footer to every description: the channel link (`YOUTUBE_CHANNEL_URL`, default the @TheLightMisbah URL), the playlist link when `YOUTUBE_PLAYLIST_ID` is set, and the previous episode's link read from the uploaded list.
 
@@ -101,7 +106,7 @@ is the channel's translation and is labelled so.
 - `scripts/check_names.py`: the gate; `tests/fails_names.json` must fail it
 - `scripts/render_names.py`: the MP4, metadata and thumbnail (`out/name_NNN.mp4`, `out/name_NNN_thumb.jpg`: the vocalised name, transliteration and rendering, the lamp mark; `upload_youtube.py` applies it like the episode thumbnail)
 - `scripts/names_tools.py`: `measure` (slide fit with real fonts, in Docker) and `review`
-- `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh,
+- `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh (started by `scheduler.yml`),
   in its own concurrency group; state in `state/names_next.txt` and
   `state/names_uploaded.txt`
 
@@ -165,7 +170,7 @@ Quran, recited by Mishary Rashid Alafasy, one video a day at 7:30 PM Riyadh time
   not in its ayah or a recitation file is missing on EveryAyah.com.
 - `scripts/render_duas.py N OUT_DIR`: the MP4, metadata, tags and thumbnail (`out/dua_<NNN>.*`).
   Titles drop the reciter, then the surah name, when they would pass 100 characters.
-- `.github/workflows/duas.yml`: the daily cron and a manual button; next video in
+- `.github/workflows/duas.yml`: one run a day (started by `scheduler.yml`) and a manual button; next video in
   `state/duas_next.txt`, uploaded list in `state/duas_uploaded.txt`. One a day because the
   channel can upload about 11 videos in 24 hours and the tafseer and names workflows already use
-  8. After video 36 the runs end quietly; then remove the schedule block.
+  8. After video 36 the scheduler stops starting it.

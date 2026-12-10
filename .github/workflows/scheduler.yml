@@ -1,0 +1,64 @@
+name: Scheduler (starts the upload workflows)
+
+# GitHub's own timer is best effort: on 2026-12-10 it fired 2 of 9 upload slots and none for ten
+# hours. So the upload workflows have no timer of their own any more; this one runs every hour
+# and, for each playlist, compares the uploads due by now today (UTC day, from the slot times
+# below) with the uploads done today (the bot's "Update ... state after ..." commits on main
+# since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
+# the next item and moves its pointer. A missed hour is made up the next time this fires; an
+# upload still missing at midnight UTC is not carried into the next day, so the daily count
+# never goes over 5 tafseer + 3 names + 1 dua (the channel can upload about 11 in 24 hours).
+# It uses the built-in GITHUB_TOKEN, which GitHub allows to start workflow_dispatch runs and
+# which is created fresh for every run, so there is no personal token to expire.
+# Decided 2026-12-10, instead of an outside timer (cron-job.org) with a personal token.
+on:
+  schedule:
+    - cron: "7 * * * *"   # every hour at :07, off the top of the hour when GitHub is busiest
+  workflow_dispatch:
+
+permissions:
+  actions: write    # to start the upload workflows
+  contents: read
+
+concurrency:
+  group: tafseer-scheduler
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # today's state commits are counted from the history
+
+      - name: Start the playlists that are behind
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NOW=$(date -u +%H%M)
+          SINCE=$(date -u +%Y-%m-%dT00:00:00Z)
+
+          # workflow, slot times (UTC HHMM), start of its state commit message, whether items are left
+          run_if_behind() {
+            wf="$1"; slots="$2"; msg="$3"; left="$4"
+            due=0
+            for s in $slots; do [ "$((10#$s))" -le "$((10#$NOW))" ] && due=$((due + 1)); done
+            done_today=$(git log origin/main --since="$SINCE" --format=%s | grep -c "^$msg" || true)
+            busy=$(gh run list --workflow "$wf" --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length')
+            echo "$wf: due $due, done today $done_today, running or queued $busy, items left $left"
+            if [ "$left" = "yes" ] && [ "$busy" = "0" ] && [ "$done_today" -lt "$due" ]; then
+              gh workflow run "$wf" --ref main
+              echo "::notice::Started $wf ($done_today of $due done today)"
+            fi
+          }
+
+          EP="$(cat state/next_episode.txt)"
+          [ -f "$(printf 'episodes/%03d.json' "$EP")" ] && LEFT=yes || LEFT=no
+          run_if_behind render.yml "0600 0900 1200 1500 1800" "Update state after episode " "$LEFT"
+
+          [ "$(cat state/names_next.txt)" -le 99 ] && LEFT=yes || LEFT=no
+          run_if_behind names.yml "0730 1030 1330" "Update names state after name " "$LEFT"
+
+          [ "$(cat state/duas_next.txt)" -le 36 ] && LEFT=yes || LEFT=no
+          run_if_behind duas.yml "1630" "Update duas state after dua " "$LEFT"

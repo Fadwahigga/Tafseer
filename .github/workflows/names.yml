@@ -1,17 +1,12 @@
 name: Render and upload 99 Names episode
 
-# The 99 Names of Allah playlist: three a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh time
-# (UTC+3), one name per run, and a manual run button. Every cron sits at least 90 minutes from
-# the tafseer crons in render.yml. Each workflow has its own concurrency group (a shared one
+# The 99 Names of Allah playlist: three a day, started by scheduler.yml (slots 10:30 AM, 1:30 PM
+# and 4:30 PM Riyadh time, UTC+3, 90 minutes from the tafseer slots), one name per run, and a
+# manual run button. Each workflow has its own concurrency group (a shared one
 # dropped queued runs); the save step rebases before pushing, and the state files do not overlap.
 # Order: pick name -> names check (gate) -> render -> save artifact -> upload to YouTube.
-# After name 99 the scheduled runs end quietly; then remove the schedule block and keep the
-# manual button for re-renders.
+# After name 99 the scheduler stops starting it (state/names_next.txt past 99).
 on:
-  schedule:
-    - cron: "30 7 * * *"    # 10:30 AM Riyadh
-    - cron: "30 10 * * *"   # 1:30 PM Riyadh
-    - cron: "30 13 * * *"   # 4:30 PM Riyadh
   workflow_dispatch:
     inputs:
       name_number:
@@ -77,7 +72,7 @@ jobs:
           else
             N="$(cat state/names_next.txt)"
             if [ "$N" -gt 99 ]; then
-              echo "::notice::All 99 names are published; nothing to do. Remove the schedule block from names.yml."
+              echo "::notice::All 99 names are published; nothing to do."
               echo "done=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
@@ -91,7 +86,7 @@ jobs:
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "file=$F" >> "$GITHUB_OUTPUT"
           echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
-          # auto: no number given (a scheduled run, or a timed run started through the API), so this
+          # auto: no number given (a run started by scheduler.yml), so this
           # run takes the next item and moves the pointer; a number given is a one-off re-run.
           echo "auto=$([ -z "$INPUT_NUMBER" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
@@ -137,7 +132,7 @@ jobs:
         if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
           # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
-          # "false" the crons would otherwise consume three names a day and the early names would
+          # "false" the scheduler would otherwise consume three names a day and the early names would
           # never be uploaded once the flag is flipped.
           if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
@@ -185,7 +180,7 @@ jobs:
             gh issue comment "$NUM" --body "Failed again: $RUN"
           else
             gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
-              "The run failed before its state was saved, so the next scheduled slot retries name $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this name until the cause is fixed." \
+              "The run failed before its state was saved, so the next scheduler run retries name $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this name until the cause is fixed." \
               "Run: $RUN" \
               "This issue closes itself when a run for name $N succeeds.")"
           fi

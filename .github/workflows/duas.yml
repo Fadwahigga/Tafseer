@@ -1,17 +1,15 @@
 name: Render and upload Duas of the Prophets and the Righteous
 
 # The "أدعية الأنبياء والصالحين في القرآن | Duas of the Prophets and the Righteous in the Quran"
-# playlist: one video a day at 7:30 PM Riyadh time (UTC+3), and a manual run button. Videos 1 to 35
+# playlist: one video a day, started by scheduler.yml (slot 7:30 PM Riyadh time, UTC+3), and a
+# manual run button. Videos 1 to 35
 # are one Rabbana dua each, recited three times by Mishary Alafasy; video 36 is all of them
 # together. One a day, not more: the channel can upload about 11 videos in 24 hours, and the
-# tafseer (5) and names (3) workflows already use 8 (decided 2026-12-10). The cron sits 90 minutes
-# from the tafseer crons at 15:00 and 18:00 UTC; each workflow has its own concurrency group.
+# tafseer (5) and names (3) workflows already use 8 (decided 2026-12-10). The slot sits 90 minutes
+# from the tafseer slots at 15:00 and 18:00 UTC; each workflow has its own concurrency group.
 # Order: pick dua -> data check (gate) -> render -> save artifact -> upload to YouTube -> save state.
-# After video 36 the scheduled runs end quietly; then remove the schedule block and keep the
-# manual button for re-renders.
+# After video 36 the scheduler stops starting it (state/duas_next.txt past 36).
 on:
-  schedule:
-    - cron: "30 16 * * *"   # 7:30 PM Riyadh
   workflow_dispatch:
     inputs:
       dua_number:
@@ -74,14 +72,14 @@ jobs:
           esac
           if [ "$N" -gt 36 ]; then
             if [ -n "$INPUT_NUMBER" ]; then echo "Video number must be 1 to 36, got $N." >&2; exit 1; fi
-            echo "::notice::All 36 dua videos are published; nothing to do. Remove the schedule block from duas.yml."
+            echo "::notice::All 36 dua videos are published; nothing to do."
             echo "done=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           echo "done=false" >> "$GITHUB_OUTPUT"
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
-          # auto: no number given (a scheduled run, or a timed run started through the API), so this
+          # auto: no number given (a run started by scheduler.yml), so this
           # run takes the next item and moves the pointer; a number given is a one-off re-run.
           echo "auto=$([ -z "$INPUT_NUMBER" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
@@ -128,7 +126,7 @@ jobs:
         if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
           # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
-          # "false" the cron would otherwise consume a dua a day and the early duas would never be
+          # "false" the scheduler would otherwise consume a dua a day and the early duas would never be
           # uploaded once the flag is flipped.
           if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/duas_next.txt
@@ -176,7 +174,7 @@ jobs:
             gh issue comment "$NUM" --body "Failed again: $RUN"
           else
             gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
-              "The run failed before its state was saved, so the next scheduled slot retries dua $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this dua until the cause is fixed." \
+              "The run failed before its state was saved, so the next scheduler run retries dua $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this dua until the cause is fixed." \
               "Run: $RUN" \
               "This issue closes itself when a run for dua $N succeeds.")"
           fi

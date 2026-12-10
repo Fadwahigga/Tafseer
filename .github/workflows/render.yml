@@ -1,16 +1,11 @@
 name: Render and upload daily episode
 
-# Runs five times a day at 9 AM, 12 PM, 3 PM, 6 PM and 9 PM Riyadh time (UTC+3),
-# one episode per run, and can be started by hand.
+# Five episodes a day, started by scheduler.yml (slots 9 AM, 12 PM, 3 PM, 6 PM and 9 PM Riyadh
+# time, UTC+3; it makes up missed slots later the same day), one episode per run, and can be
+# started by hand. No timer of its own since 2026-12-10: GitHub dropped most of its fires.
 # Order: pick episode -> source check (gate) -> render -> save artifact -> upload to YouTube.
 # If the source check fails, nothing is rendered or uploaded.
 on:
-  schedule:
-    - cron: "0 6 * * *"    # 9 AM Riyadh
-    - cron: "0 9 * * *"    # 12 PM Riyadh
-    - cron: "0 12 * * *"   # 3 PM Riyadh
-    - cron: "0 15 * * *"   # 6 PM Riyadh
-    - cron: "0 18 * * *"   # 9 PM Riyadh
   workflow_dispatch:
     inputs:
       episode:
@@ -83,7 +78,7 @@ jobs:
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "file=$F" >> "$GITHUB_OUTPUT"
           echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
-          # auto: no number given (a scheduled run, or a timed run started through the API), so this
+          # auto: no number given (a run started by scheduler.yml), so this
           # run takes the next item and moves the pointer; a number given is a one-off re-run.
           echo "auto=$([ -z "$INPUT_EPISODE" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
@@ -175,7 +170,7 @@ jobs:
             gh issue comment "$NUM" --body "Failed again: $RUN"
           else
             gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
-              "The run failed before its state was saved, so the next scheduled slot retries episode $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this episode until the cause is fixed." \
+              "The run failed before its state was saved, so the next scheduler run retries episode $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this episode until the cause is fixed." \
               "Run: $RUN" \
               "This issue closes itself when a run for episode $N succeeds.")"
           fi
