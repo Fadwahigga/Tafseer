@@ -1,0 +1,67 @@
+{
+  "id": 2084,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:55",
+  "ayah_text_ar": "وَرَبُّكَ أَعْلَمُ بِمَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ وَلَقَدْ فَضَّلْنَا بَعْضَ ٱلنَّبِيِّـۧنَ عَلَىٰ بَعْضٍ ۖ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:55, retrieved 2026-12-10.",
+  "translation_en": "And your Lord is most knowing of whoever is in the heavens and the earth. And We have made some of the prophets exceed others [in various ways], and to David We gave the book [of Psalms].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد فضلنا بعض النبيين على بعض | تفسير الإسراء (55)",
+  "title_en": "We favoured some prophets over others | Tafsir of Al-Isra (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "من جميع أصناف الخلائق فيعطي كلا منهم ما يستحقه تقتضيه حكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:54, 17:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "There is no dispute that the Messengers are better than the rest of the Prophets, and that the mighty Messengers of Great Resolve are the best of all. ... What is meant in this Hadith is giving a superiority based on whims and fanaticism or sectarian feelings, not on the basis of evidence. ... is an indication of his virtue and honor"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وربك أعلم بمن في السماوات والأرض: فيعطي كلا ما يستحقه، بمقتضى حكمته.",
+      "en": "Your Lord knows best all in the heavens and earth: He gives each what it deserves, as His wisdom requires.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولقد فضلنا بعض النبيين على بعض: والرسل أفضل من سائر الأنبياء، وأولو العزم أفضلهم.",
+      "en": "We favoured some prophets over others: the messengers are above the other prophets, and those of firm resolve are the best of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحديث: لا تفضلوا بين الأنبياء، معناه التفضيل بالهوى والعصبية، لا بالدليل.",
+      "en": "The hadith, do not prefer among the prophets, means preferring out of whim and partisanship, not on evidence.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وآتينا داود زبورا: وفي البخاري: خفف على داود القرآن، فكان يقرؤه قبل أن تسرج دوابه.",
+      "en": "We gave Dawud the Zabur: in al-Bukhari, reciting was made easy for Dawud; he would finish it before his mounts were saddled.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

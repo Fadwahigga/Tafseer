@@ -1,0 +1,61 @@
+{
+  "id": 2104,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:75",
+  "ayah_text_ar": "إِذًا لَّأَذَقْنَـٰكَ ضِعْفَ ٱلْحَيَوٰةِ وَضِعْفَ ٱلْمَمَاتِ ثُمَّ لَا تَجِدُ لَكَ عَلَيْنَا نَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:75, retrieved 2026-12-10.",
+  "translation_en": "Then [if you had], We would have made you taste double [punishment in] life and double [after] death. Then you would not find for yourself against Us a helper.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا لأذقناك ضعف الحياة وضعف الممات | تفسير الإسراء (75)",
+  "title_en": "Double punishment in life and in death | Tafsir of Al-Isra (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي لأصبناك بعذاب مضاعف ، في الحياة الدنيا والآخرة ... وذلك لكمال نعمة الله عليك ، وكمال معرفتك ... ولكن الله تعالى عصمك من أسباب الشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:73, 17:74, 17:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "He is the One Who is His Helper, Supporter and Protector"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا لأذقناك ضعف الحياة وضعف الممات: عذابا مضاعفا في الدنيا والآخرة.",
+      "en": "Then We would have made you taste double in life and double in death: doubled punishment in this world and the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذلك لكمال نعمة الله عليك، وكمال معرفتك.",
+      "en": "That is because of the fullness of Allah's favour on you and the fullness of your knowledge.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن الله عصمه، وهو ناصره ومؤيده على من خالفه.",
+      "en": "But Allah protected him; He is his Helper and Supporter against those who opposed him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

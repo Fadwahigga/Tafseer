@@ -1,0 +1,67 @@
+{
+  "id": 2095,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:66",
+  "ayah_text_ar": "رَّبُّكُمُ ٱلَّذِى يُزْجِى لَكُمُ ٱلْفُلْكَ فِى ٱلْبَحْرِ لِتَبْتَغُوا۟ مِن فَضْلِهِۦٓ ۚ إِنَّهُۥ كَانَ بِكُمْ رَحِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:66, retrieved 2026-12-10.",
+  "translation_en": "It is your Lord who drives the ship for you through the sea that you may seek of His bounty. Indeed, He is ever, to you, Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربكم الذي يزجي لكم الفلك في البحر | تفسير الإسراء (66)",
+  "title_en": "Your Lord drives the ships across the sea | Tafsir of Al-Isra (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "بما سخر لهم من الفلك والسفن والمراكب وألهمهم كيفية صنعتها ... وسخر لها البحر الملتطم يحملها على ظهره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "seeking His bounty through trade between one region and another ... He does this for you out of His grace and mercy towards you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربكم الذي يزجي لكم الفلك: سخر لكم السفن، وألهمكم كيفية صنعتها.",
+      "en": "Your Lord drives the ships for you: He subjected ships to you and inspired you how to build them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسخر لها البحر المتلاطم، يحملها على ظهره.",
+      "en": "And subjected the surging sea to carry them on its back.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لتبتغوا من فضله: بالتجارة من إقليم إلى إقليم.",
+      "en": "That you may seek His bounty: by trade from one region to another.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه كان بكم رحيما: يفعل ذلك فضلا منه ورحمة بكم.",
+      "en": "He is ever Merciful to you: He does this out of His grace and mercy toward you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

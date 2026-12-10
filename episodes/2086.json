@@ -1,0 +1,74 @@
+{
+  "id": 2086,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:57",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ يَدْعُونَ يَبْتَغُونَ إِلَىٰ رَبِّهِمُ ٱلْوَسِيلَةَ أَيُّهُمْ أَقْرَبُ وَيَرْجُونَ رَحْمَتَهُۥ وَيَخَافُونَ عَذَابَهُۥٓ ۚ إِنَّ عَذَابَ رَبِّكَ كَانَ مَحْذُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:57, retrieved 2026-12-10.",
+  "translation_en": "Those whom they invoke seek means of access to their Lord, [striving as to] which of them would be nearest, and they hope for His mercy and fear His punishment. Indeed, the punishment of your Lord is ever feared.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يبتغون إلى ربهم الوسيلة | تفسير الإسراء (57)",
+  "title_en": "They seek a means of nearness to their Lord | Tafsir of Al-Isra (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "من الأنبياء والصالحين والملائكة ... أي: يتنافسون في القرب من ربهم ... وهذه الأمور الثلاثة الخوف والرجاء والمحبة ... هي الأصل والمادة في كل خير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:56, 17:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "Some of the Jinn used to be worshipped, then they became Muslims. ... Worship cannot be complete or perfect unless it is accompanied by both fear and hope. Fear stops one from doing things that are forbidden, and hope makes one do more good deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك الذين يدعون: من الأنبياء والصالحين والملائكة، يبتغون إلى ربهم الوسيلة.",
+      "en": "Those they call upon: prophets, the righteous and angels, themselves seek a means to their Lord.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود في البخاري: كان ناس من الجن يعبدون، فأسلموا.",
+      "en": "Ibn Masud said, in al-Bukhari: some jinn used to be worshipped, then they became Muslims.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أيهم أقرب: يتنافسون في القرب من ربهم، ويرجون رحمته ويخافون عذابه.",
+      "en": "Which of them is nearest: they compete to draw near to their Lord, hoping for His mercy and fearing His punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تكمل العبادة إلا بالخوف والرجاء: الخوف يمنع من المحرمات، والرجاء يبعث على الطاعات.",
+      "en": "Worship is complete only with fear and hope: fear stops the forbidden, and hope drives good deeds.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والخوف والرجاء والمحبة هي الأصل في كل خير.",
+      "en": "Fear, hope and love are the root of all good.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

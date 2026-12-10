@@ -1,0 +1,67 @@
+{
+  "id": 2087,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:58",
+  "ayah_text_ar": "وَإِن مِّن قَرْيَةٍ إِلَّا نَحْنُ مُهْلِكُوهَا قَبْلَ يَوْمِ ٱلْقِيَـٰمَةِ أَوْ مُعَذِّبُوهَا عَذَابًا شَدِيدًا ۚ كَانَ ذَٰلِكَ فِى ٱلْكِتَـٰبِ مَسْطُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:58, retrieved 2026-12-10.",
+  "translation_en": "And there is no city but that We will destroy it before the Day of Resurrection or punish it with a severe punishment. That has ever been in the Register inscribed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن من قرية إلا نحن مهلكوها | تفسير الإسراء (58)",
+  "title_en": "Every town will be destroyed or punished | Tafsir of Al-Isra (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ما من قرية من القرى المكذبة للرسل إلا لا بد أن يصيبهم هلاك قبل يوم القيامة أو عذاب شديد ... فليبادر المكذبون بالإنابة إلى الله وتصديق رسله قبل أن تتم عليهم كلمة العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "it is written in Al-Lawh Al-Mahfuz (The Preserved Tablet) which is with Him ... This will be because of their sins"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما من قرية من القرى المكذبة للرسل، إلا لا بد أن يصيبها هلاك قبل يوم القيامة، أو عذاب شديد.",
+      "en": "There is no town that denies the messengers but it will meet destruction before the Day of Resurrection, or severe punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان ذلك في الكتاب مسطورا: مكتوب في اللوح المحفوظ عند الله.",
+      "en": "That is inscribed in the Book: written in the Preserved Tablet with Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك بسبب ذنوبهم: وما ظلمناهم ولكن ظلموا أنفسهم.",
+      "en": "That is because of their sins: We did not wrong them, but they wronged themselves.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فليبادر المكذبون بالإنابة إلى الله، قبل أن تتم عليهم كلمة العذاب.",
+      "en": "So let the deniers hasten to turn to Allah before the word of punishment is fulfilled against them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

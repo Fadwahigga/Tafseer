@@ -1,0 +1,67 @@
+{
+  "id": 2091,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:62",
+  "ayah_text_ar": "قَالَ أَرَءَيْتَكَ هَـٰذَا ٱلَّذِى كَرَّمْتَ عَلَىَّ لَئِنْ أَخَّرْتَنِ إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ لَأَحْتَنِكَنَّ ذُرِّيَّتَهُۥٓ إِلَّا قَلِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:62, retrieved 2026-12-10.",
+  "translation_en": "[Iblees] said, \"Do You see this one whom You have honored above me? If You delay me [i.e., my death] until the Day of Resurrection, I will surely destroy his descendants, except for a few.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لأحتنكن ذريته إلا قليلا | تفسير الإسراء (62)",
+  "title_en": "I will seize his offspring, all but a few | Tafsir of Al-Isra (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لأستأصلنهم بالإضلال ولأغوينهم ... عرف الخبيث أنه لا بد أن يكون منهم من يعاديه ويعصيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:61, 17:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "speaking to the Lord with disbelief and insolence, but the Lord bore it patiently ... I am going to dominate his offspring, all but a few. ... I am going to surround them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال أرأيتك هذا الذي كرمت علي: قالها كفرا وجرأة، والرب يحلم عنه.",
+      "en": "He said, do You see this one You have honoured above me: in disbelief and insolence, while the Lord bore it patiently.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لئن أخرتن إلى يوم القيامة لأحتنكن ذريته: لأستأصلنهم بالإضلال.",
+      "en": "If You delay me to the Day of Resurrection, I will seize his descendants: uproot them by misleading them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: لأستولين عليهم، وقال مجاهد: لأحتوينهم، وقال ابن زيد: لأضلنهم.",
+      "en": "Ibn Abbas said: I will dominate them; Mujahid said: I will surround them; Ibn Zayd: I will lead them astray.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا قليلا: عرف الخبيث أنه لا بد أن يكون منهم من يعاديه ويعصيه.",
+      "en": "Except a few: the wicked one knew some of them would surely oppose and defy him.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

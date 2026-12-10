@@ -1,0 +1,69 @@
+{
+  "id": 2083,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:54",
+  "ayah_text_ar": "رَّبُّكُمْ أَعْلَمُ بِكُمْ ۖ إِن يَشَأْ يَرْحَمْكُمْ أَوْ إِن يَشَأْ يُعَذِّبْكُمْ ۚ وَمَآ أَرْسَلْنَـٰكَ عَلَيْهِمْ وَكِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:54, retrieved 2026-12-10.",
+  "translation_en": "Your Lord is most knowing of you. If He wills, He will have mercy upon you; or if He wills, He will punish you. And We have not sent you, [O Muḥammad], over them as a manager.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربكم أعلم بكم | تفسير الإسراء (54)",
+  "title_en": "Your Lord knows you best | Tafsir of Al-Isra (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:54",
+      "retrieved": "2026-12-10",
+      "excerpt": "من أنفسكم فلذلك لا يريد لكم إلا ما هو الخير ... ويخذل من شاء فيضل عنها فيستحق العذاب ... وإنما الله هو الوكيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:54, 17:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "He knows best who among you deserves to be guided and who does not deserve to be guided ... by helping you to obey Him and turn to Him ... We have sent you as a warner"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربكم أعلم بكم: من أنفسكم، فلا يريد لكم إلا الخير.",
+      "en": "Your Lord knows you best: better than you know yourselves, so He wants only good for you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يعلم من يستحق الهداية منكم، ومن لا يستحقها.",
+      "en": "He knows best who among you deserves guidance and who does not.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن يشأ يرحمكم: بتوفيقكم لطاعته، أو إن يشأ يعذبكم: فيخذل من شاء فيستحق العذاب.",
+      "en": "If He wills, He shows you mercy: guiding you to obey Him; or if He wills, He punishes: leaving whom He wills to stray and earn punishment.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أرسلناك عليهم وكيلا: إنما أنت نذير، والله هو الوكيل.",
+      "en": "We did not send you as their guardian: you are a warner, and Allah is the Guardian.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

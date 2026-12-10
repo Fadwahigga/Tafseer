@@ -1,0 +1,74 @@
+{
+  "id": 2108,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:79",
+  "ayah_text_ar": "وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةً لَّكَ عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:79, retrieved 2026-12-10.",
+  "translation_en": "And from [part of] the night, pray with it [i.e., recitation of the Qur’ān] as additional [worship] for you; it is expected that your Lord will resurrect you to a praised station.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عسى أن يبعثك ربك مقاما محمودا | تفسير الإسراء (79)",
+  "title_en": "Your Lord may raise you to a praised station | Tafsir of Al-Isra (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لتكون صلاة الليل زيادة لك في علو القدر، ورفع الدرجات، بخلاف غيرك، فإنها تكون كفارة لسيئاته ... وهو المقام الذي يحمده فيه الأولون والآخرون، مقام الشفاعة العظمى ... حين يتشفع الخلائق بآدم، ثم بنوح، ثم إبراهيم، ثم موسى، ثم عيسى، وكلهم يعتذر ويتأخر عنها، حتى يستشفعوا بسيد ولد آدم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:78, 17:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "the term Tahajjud refers to prayer that is offered after sleeping ... Allah commanded His Messenger to pray the Night prayer after offering the prescribed prayers"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الليل فتهجد به: والتهجد الصلاة بعد النوم، كما قال علقمة والنخعي.",
+      "en": "Pray with it in part of the night: tahajjud is prayer after sleeping, as Alqamah and an-Nakhai said.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: أفضل الصلاة بعد المكتوبة صلاة الليل.",
+      "en": "In Sahih Muslim: the best prayer after the obligatory ones is the night prayer.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نافلة لك: زيادة لك في علو القدر ورفع الدرجات، ولغيرك كفارة لسيئاته.",
+      "en": "As extra for you: an increase for you in rank and degrees, while for others it expiates sins.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عسى أن يبعثك ربك مقاما محمودا: مقام الشفاعة العظمى، يحمده فيه الأولون والآخرون.",
+      "en": "Your Lord may raise you to a praised station: the station of the great intercession, praised by the first and the last.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حين يتشفع الناس بآدم ثم نوح ثم إبراهيم ثم موسى ثم عيسى، فكلهم يعتذر، حتى يشفع سيد ولد آدم.",
+      "en": "People ask Adam, Nuh, Ibrahim, Musa and Isa to intercede; each declines, until the master of Adam's children intercedes.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

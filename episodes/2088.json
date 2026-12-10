@@ -1,0 +1,67 @@
+{
+  "id": 2088,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:59",
+  "ayah_text_ar": "وَمَا مَنَعَنَآ أَن نُّرْسِلَ بِٱلْـَٔايَـٰتِ إِلَّآ أَن كَذَّبَ بِهَا ٱلْأَوَّلُونَ ۚ وَءَاتَيْنَا ثَمُودَ ٱلنَّاقَةَ مُبْصِرَةً فَظَلَمُوا۟ بِهَا ۚ وَمَا نُرْسِلُ بِٱلْـَٔايَـٰتِ إِلَّا تَخْوِيفًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:59, retrieved 2026-12-10.",
+  "translation_en": "And nothing has prevented Us from sending signs [i.e., miracles] except that the former peoples denied them. And We gave Thamūd the she-camel as a visible sign, but they wronged her. And We send not the signs except as a warning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما نرسل بالآيات إلا تخويفا | تفسير الإسراء (59)",
+  "title_en": "We send signs only as a warning | Tafsir of Al-Isra (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "يذكر تعالى رحمته بعدم إنزاله الآيات التي يقترح بها المكذبون ... فإذا كذبوا بها عاجلهم العقاب ... ومع ذلك كذبوا بها فأصابهم ما قص الله علينا في كتابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "Ask your Lord to turn As-Safa ... Rather the gates of repentance and mercy. ... so that they may learn a lesson and remember and return to Him ... Allah uses them to make His servants afraid"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما منعنا أن نرسل بالآيات: التي يقترحونها، إلا أن كذب بها الأولون فأهلكوا.",
+      "en": "Nothing stops Us sending the signs: they demand, except that former peoples denied them and were destroyed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سألت قريش أن يجعل الصفا ذهبا، فخيره الله، فقال: بل باب التوبة والرحمة.",
+      "en": "Quraysh asked that as-Safa be turned to gold; Allah gave him the choice, and he said: rather, the gate of repentance and mercy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وآتينا ثمود الناقة مبصرة، فظلموا بها: ومع عظمها كذبوا بها، فأصابهم ما أصابهم.",
+      "en": "We gave Thamud the she camel as a clear sign, but they wronged her: great as it was, they denied it and met their fate.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما نرسل بالآيات إلا تخويفا: ليعتبروا ويتذكروا ويرجعوا، كالكسوف في الحديث.",
+      "en": "We send the signs only to warn: that they may learn, remember and return, like the eclipses in the hadith.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

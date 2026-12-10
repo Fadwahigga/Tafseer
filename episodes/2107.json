@@ -1,0 +1,74 @@
+{
+  "id": 2107,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:78",
+  "ayah_text_ar": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ وَقُرْءَانَ ٱلْفَجْرِ ۖ إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:78, retrieved 2026-12-10.",
+  "translation_en": "Establish prayer at the decline of the sun [from its meridian] until the darkness of the night and [also] the Qur’ān [i.e., recitation] of dawn. Indeed, the recitation of dawn is ever witnessed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أقم الصلاة لدلوك الشمس | تفسير الإسراء (78)",
+  "title_en": "Establish prayer from the sun's decline | Tafsir of Al-Isra (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ميلانها إلى الأفق الغربي بعد الزوال، فيدخل في ذلك صلاة الظهر وصلاة العصر ... أي: ظلمته، فدخل في ذلك صلاة المغرب وصلاة العشاء ... أي: صلاة الفجر، وسميت قرآنا، لمشروعية إطالة القرآن فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:78, 17:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "It is witnessed by the angels of the night and the angels of the day. ... The details of the timings of the prayers were reported in the Mutawatir Sunnah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقم الصلاة لدلوك الشمس: ميلها بعد الزوال، فيدخل الظهر والعصر.",
+      "en": "Establish prayer at the sun's decline: its leaning after noon, covering Dhuhr and Asr.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلى غسق الليل: ظلمته، فيدخل المغرب والعشاء.",
+      "en": "Until the darkness of night: covering Maghrib and Isha.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقرآن الفجر: صلاة الفجر، سميت قرآنا لإطالة القراءة فيها.",
+      "en": "And the recitation of dawn: the Fajr prayer, called recitation because its reading is lengthened.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن قرآن الفجر كان مشهودا: تشهده ملائكة الليل وملائكة النهار.",
+      "en": "The recitation of dawn is ever witnessed: by the angels of the night and the angels of the day.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتفاصيل أوقات الصلاة منقولة بالسنة المتواترة، جيلا بعد جيل.",
+      "en": "The details of the prayer times come through the mass transmitted Sunnah, generation after generation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
