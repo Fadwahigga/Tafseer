@@ -1,0 +1,74 @@
+{
+  "id": 2530,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:47",
+  "ayah_text_ar": "وَنَضَعُ ٱلْمَوَٰزِينَ ٱلْقِسْطَ لِيَوْمِ ٱلْقِيَـٰمَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْـًٔا ۖ وَإِن كَانَ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ أَتَيْنَا بِهَا ۗ وَكَفَىٰ بِنَا حَـٰسِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:47, retrieved 2026-12-11.",
+  "translation_en": "And We place the scales of justice for the Day of Resurrection, so no soul will be treated unjustly at all. And if there is [even] the weight of a mustard seed, We will bring it forth. And sufficient are We as accountant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونضع الموازين القسط | تفسير الأنبياء (47)",
+  "title_en": "We set up just scales | Tafsir of Al-Anbya (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه يضع لهم الموازين العادلة، التي يبين فيها مثاقيل الذر، الذي توزن بها الحسنات والسيئات ... وأحضرناها، ليجازى بها صاحبها ... أي: عالما بأعمال العباد، حافظا لها ... موصلا للعمال جزاءها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:44, 21:45, 21:46, 21:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "The majority of scholars state that it is one Balance, and the plural form is used here to reflect the large number of deeds which will be weighed therein. ... Two words which are light on the tongue, heavy in the Balance and beloved to Ar"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونضع الموازين القسط ليوم القيامة: موازين عادلة توزن بها مثاقيل الذر من الحسنات والسيئات",
+      "en": "We set up just scales for the Day of Resurrection: fair balances weighing even specks of good and bad deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأكثر على أنه ميزان واحد، وجمع لكثرة ما يوزن فيه من الأعمال",
+      "en": "Ibn Kathir: most scholars say it is one scale, named in the plural for the great number of deeds weighed in it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا تظلم نفس شيئا، وإن كان مثقال حبة من خردل أتينا بها",
+      "en": "No soul is wronged at all; even a mustard seed's weight of good or evil We bring forth, so its owner is repaid",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: كلمتان خفيفتان على اللسان، ثقيلتان في الميزان: سبحان الله وبحمده، سبحان الله العظيم",
+      "en": "In the Two Sahihs: two phrases light on the tongue, heavy in the Balance: Subhan Allahi wa bihamdihi, Subhan Allahil Azim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكفى بنا حاسبين: عالما بأعمال العباد، حافظا لها، موصلا لكل عامل جزاءه",
+      "en": "Sufficient are We as Reckoners: knowing and recording every deed, and giving each doer his due",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

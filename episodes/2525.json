@@ -1,0 +1,68 @@
+{
+  "id": 2525,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:42",
+  "ayah_text_ar": "قُلْ مَن يَكْلَؤُكُم بِٱلَّيْلِ وَٱلنَّهَارِ مِنَ ٱلرَّحْمَـٰنِ ۗ بَلْ هُمْ عَن ذِكْرِ رَبِّهِم مُّعْرِضُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:42, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Who can protect you at night or by day from the Most Merciful?\" But they are, from the remembrance of their Lord, turning away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل من يكلؤكم بالليل والنهار | تفسير الأنبياء (42)",
+  "title_en": "Who guards you night and day | Tafsir of Al-Anbya (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يحرسكم ويحفظكم ... إذ كنتم نائمين على فرشكم ... لا حافظ إلا هو ... فلو أقبلوا على ذكر ربهم، وتلقوا نصائحه، لهدوا لرشدهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:41, 21:42, 21:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, other than the Most Gracious Himself ... He protects them by night and by day, taking care of them and watching over them with His Eye that never sleeps."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل من يكلؤكم: يحرسكم بالليل وأنتم نائمون، والنهار وأنتم غافلون",
+      "en": "Say: who guards you by night while you sleep, and by day while you go about heedless",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من الرحمن: أي بدلا منه، فلا حافظ إلا هو",
+      "en": "From the Most Merciful: meaning other than Him; there is no guardian but Him",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحفظ خلقه ليلا ونهارا، ويكلؤهم بعينه التي لا تنام",
+      "en": "Ibn Kathir: He protects His creatures night and day, watching over them with His Eye that never sleeps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل هم عن ذكر ربهم معرضون، ولو أقبلوا عليه لهدوا لرشدهم",
+      "en": "Yet they turn from their Lord's remembrance; had they turned to it, they would have been guided",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

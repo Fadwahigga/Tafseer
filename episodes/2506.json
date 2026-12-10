@@ -1,0 +1,67 @@
+{
+  "id": 2506,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:23",
+  "ayah_text_ar": "لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:23, retrieved 2026-12-11.",
+  "translation_en": "He is not questioned about what He does, but they will be questioned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يسأل عما يفعل وهم يسألون | تفسير الأنبياء (23)",
+  "title_en": "He is not questioned, they are | Tafsir of Al-Anbya (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "لعظمته وعزته، وكمال قدرته، لا يقدر أحد أن يمانعه أو يعارضه، لا بقول، ولا بفعل ... ولكمال حكمته ووضعه الأشياء مواضعها ... فلا يتوجه إليه سؤال، لأن خلقه ليس فيه خلل ولا إخلال ... عن أفعالهم وأقوالهم، لعجزهم وفقرهم، ولكونهم عبيدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:21, 21:22, 21:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "He is the Ruler Whose rule cannot be overturned and none can object to it, because of His might, majesty, pride, knowledge, wisdom, justice and subtlety."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يسأل عما يفعل لعظمته وعزته، فلا يقدر أحد أن يعارضه بقول ولا فعل",
+      "en": "He is not questioned about what He does, for His greatness and might; none can oppose Him in word or deed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكمال حكمته ووضعه الأشياء مواضعها، فلا يتوجه إليه سؤال، فليس في خلقه خلل",
+      "en": "And for His perfect wisdom in putting everything in its place, no question is directed at Him, for His creation has no flaw",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو الحاكم الذي لا معقب لحكمه، لعظمته وعلمه وحكمته وعدله",
+      "en": "Ibn Kathir: He is the Ruler whose ruling none can overturn, by His might, majesty, knowledge, wisdom and justice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم يسألون: الخلق كلهم يسألون عن أفعالهم وأقوالهم، لعجزهم وفقرهم وكونهم عبيدا",
+      "en": "But they will be questioned: all creatures are asked about their deeds and words, being weak, needy servants",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
