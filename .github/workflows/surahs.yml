@@ -28,8 +28,8 @@ on:
 # ---- Settings you can change ------------------------------------------------
 env:
   YOUTUBE_PRIVACY: "public"      # public | unlisted | private
-  UPLOAD_TO_YOUTUBE: "false"     # "false" = render only, never upload; flip once the playlist id is set
-  YOUTUBE_PLAYLIST_ID: ""        # "سور يومية وأسبوعية | Daily & Weekly Surahs"; empty = none
+  UPLOAD_TO_YOUTUBE: "true"      # "false" = render only, never upload
+  YOUTUBE_PLAYLIST_ID: "PLWs68PqCcLwE"  # "سور يومية وأسبوعية | Daily & Weekly Surahs", newest first; empty = none
   UPLOADED_FILE: "state/surahs_uploaded.txt"
   YOUTUBE_TAGS: "Quran,Quran recitation"
 # -----------------------------------------------------------------------------
