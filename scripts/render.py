@@ -334,10 +334,24 @@ def episode_tags(ep):
     return list(dict.fromkeys(t for t in tags if t))
 
 
+def episode_title(ep):
+    """The YouTube title, whole and at most 100 characters (the uploader would cut it mid-word):
+    the first of these that fits. Every one keeps the surah and ayah."""
+    hook_ar, hook_en = ep["title_ar"].split(" | ")[0], ep["title_en"].split(" | ")[0]
+    for t in (f"{ep['title_ar']} | {ep['title_en']}",
+              f"{ep['title_ar']} | {hook_en}",
+              f"{hook_ar} | {hook_en} | {ep['surah_name_en']} {ep['ayahs']}",
+              f"{hook_ar} | {hook_en} | {ep['ayahs']}",
+              ep["title_ar"]):
+        if len(t) <= 100:
+            return t
+    raise SystemExit(f"Title is {len(t)} characters, over YouTube's 100: {t}")
+
+
 def build_metadata(ep):
     src_lines = [f"- {s['name_en']} ({s['author']}): {s['url']}" for s in ep["sources"]]
     body = [
-        ep["title_ar"] + " | " + ep["title_en"],
+        episode_title(ep),
         "",
         ep["ayah_text_ar"],
         f"{ep['surah_name_en']} {ep['ayahs']}",
