@@ -1,0 +1,62 @@
+{
+  "id": 698,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:29",
+  "ayah_text_ar": "إِنِّىٓ أُرِيدُ أَن تَبُوٓأَ بِإِثْمِى وَإِثْمِكَ فَتَكُونَ مِنْ أَصْحَـٰبِ ٱلنَّارِ ۚ وَذَٰلِكَ جَزَٰٓؤُا۟ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:29, retrieved 2026-12-10.",
+  "translation_en": "Indeed, I want you to obtain [thereby] my sin and your sin so you will be among the companions of the Fire. And that is the recompense of wrongdoers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني أريد أن تبوء بإثمي وإثمك فتكون من أصحاب النار | تفسير المائدة (29)",
+  "title_en": "Let the sin be yours, not mine | Tafsir of Al-Ma'idah (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: إنه إذا دار الأمر بين أن أكون قاتلا أو تقتلني فإني أوثر أن تقتلني، فتبوء بالوزرين ... دل هذا على أن القتل من كبائر الذنوب، وأنه موجب لدخول النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:27, 5:28, 5:29, 5:30, 5:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "(\"Verily, I intend to let you draw my sin on yourself as well as yours...\") means, the sin of murdering me, in addition to your previous sins. ... Ibn `Abbas, Mujahid, Ad-Dahhak, As-Suddi and Qatadah said that, ... When he was asked, `What if someone enters my home and stretched his hand to kill me' He said,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني أريد أن تبوء، أي ترجع، بإثمي وإثمك: إذا دار الأمر بين أن أكون قاتلا أو تقتلني فإني أوثر أن تقتلني فتبوء بالوزرين، فتكون من أصحاب النار وذلك جزاء الظالمين.",
+      "en": "I want you to bear, that is, return with, my sin and your sin: if the choice is between my being a killer or your killing me, I prefer that you kill me and you carry both burdens, and so be among the people of the Fire, which is the recompense of wrongdoers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس ومجاهد وقتادة: بإثمي أي إثم قتلي، وإثمك أي ما تقدم لك من الذنوب؛ ودل هذا على أن القتل من كبائر الذنوب وأنه موجب لدخول النار.",
+      "en": "Ibn Abbas, Mujahid and Qatadah said: my sin, meaning the sin of killing me, and your sin, meaning your earlier sins; this shows that killing is among the major sins and that it brings entry into the Fire.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي: إنها ستكون فتنة، القاعد فيها خير من القائم والقائم خير من الماشي، قيل: أرأيت إن دخل علي بيتي وبسط يده ليقتلني؟ قال: كن كابن آدم.",
+      "en": "The Prophet said: there will be strife in which the one sitting is better than the one standing, and the one standing better than the one walking. It was asked, what if someone enters my house and stretches out his hand to kill me? He said: be like the son of Adam.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

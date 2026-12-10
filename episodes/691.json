@@ -1,0 +1,63 @@
+{
+  "id": 691,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:22",
+  "ayah_text_ar": "قَالُوا۟ يَـٰمُوسَىٰٓ إِنَّ فِيهَا قَوْمًا جَبَّارِينَ وَإِنَّا لَن نَّدْخُلَهَا حَتَّىٰ يَخْرُجُوا۟ مِنْهَا فَإِن يَخْرُجُوا۟ مِنْهَا فَإِنَّا دَٰخِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:22, retrieved 2026-12-10.",
+  "translation_en": "They said, \"O Moses, indeed within it is a people of tyrannical strength, and indeed, we will never enter it until they leave it; but if they leave it, then we will enter.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالوا يا موسى إن فيها قوما جبارين | تفسير المائدة (22)",
+  "title_en": "They refused to enter while the mighty people remained | Tafsir of Al-Ma'idah (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "فقالوا قولا يدل على ضعف قلوبهم، وخور نفوسهم، وعدم اهتمامهم بأمر الله ورسوله ... وهذا من الجبن وقلة اليقين، وإلا فلو كان معهم رشدهم، لعلموا أنهم كلهم من بني آدم، وأن القوي من أعانه الله بقوة من عنده ... فإنه لا حول ولا قوة إلا بالله، ولعلموا أنهم سينصرون عليهم، إذ وعدهم الله بذلك، وعدا خاصا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:20, 5:21, 5:22, 5:23, 5:24, 5:25, 5:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "Their excuse was this, in this very town you commanded us to enter and fight its people, there is a mighty, strong, vicious people who have tremendous physique and physical ability. ... Therefore, they said, we are incapable of entering this city as long as they are still in it, but if they leave it, we will enter it. ... Otherwise, we cannot stand against them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقالوا قولا يدل على ضعف قلوبهم وخور نفوسهم وعدم اهتمامهم بأمر الله ورسوله: يا موسى إن فيها قوما جبارين شديدي القوة والشجاعة، فهذا من الموانع لنا من دخولها.",
+      "en": "They said something that shows the weakness of their hearts, the feebleness of their souls and their lack of concern for the command of Allah and His Messenger: Musa, in it is a mighty people of great strength and courage, and this is what prevents us from entering it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنا لن ندخلها حتى يخرجوا منها فإن يخرجوا منها فإنا داخلون: وهذا من الجبن وقلة اليقين، وإلا فلو كان معهم رشدهم لعلموا أنهم كلهم من بني آدم، وأن القوي من أعانه الله بقوة من عنده.",
+      "en": "We will never enter it until they leave it; if they leave, then we will enter: this is cowardice and lack of certainty, for had they any sense they would have known that all of them are children of Adam, and that the strong one is he whom Allah aids with strength from Himself.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنه لا حول ولا قوة إلا بالله، ولعلموا أنهم سينصرون عليهم إذ وعدهم الله بذلك وعدا خاصا؛ ولكنهم لم يصدقوا الوعد ولم يقووا على مجاهدة عدوهم.",
+      "en": "For there is no power and no strength except by Allah, and they would have known they would be given victory over them, since Allah had promised them that specifically; but they did not trust the promise and could not bring themselves to face their enemy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

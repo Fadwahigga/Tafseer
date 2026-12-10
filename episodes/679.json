@@ -1,0 +1,61 @@
+{
+  "id": 679,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:10",
+  "ayah_text_ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَآ أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:10, retrieved 2026-12-10.",
+  "translation_en": "But those who disbelieve and deny Our signs - those are the companions of Hellfire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين كفروا وكذبوا بآياتنا أولئك أصحاب الجحيم | تفسير المائدة (10)",
+  "title_en": "Those who deny the signs are the people of the Blaze | Tafsir of Al-Ma'idah (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:10",
+      "retrieved": "2026-12-10",
+      "excerpt": "الملازمون لها ملازمة الصاحب لصاحبه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:10, 5:11, 5:7, 5:8, 5:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "(And they who disbelieve and deny our Ayat are those who will be the dwellers of the Hell-fire.) ... Hence Allah's statement afterwards, ... This only demonstrates Allah's perfect justice, wisdom and judgment, He is never wrong, for He is the Most Wise, Most Just and Most Able."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين كفروا وكذبوا بآياتنا الدالة على الحق المبين، فكذبوا بها بعد ما أبانت الحقائق، أولئك أصحاب الجحيم الملازمون لها ملازمة الصاحب لصاحبه.",
+      "en": "Those who disbelieve and deny Our signs that point to the clear truth, denying them after they made the realities plain, are the people of the Blaze, cleaving to it as a companion cleaves to his companion.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا بعد ذكر وعد المؤمنين بالمغفرة والأجر العظيم، فذكر عقوبة ضدهم ليجتمع الترغيب والترهيب، وليعلم أن الجزاء من جنس العمل.",
+      "en": "This comes after the promise to the believers of forgiveness and great reward; He then mentions the punishment of their opposite so that encouragement and warning stand together, and so it is known that the recompense matches the deed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا بيان كمال عدل الله وحكمته وحكمه، فإنه لا يجور أبدا، لأنه الحكيم العدل القدير.",
+      "en": "In this is a demonstration of Allah's perfect justice, wisdom and judgement, for He never wrongs anyone, being the Wise, the Just, the Able.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

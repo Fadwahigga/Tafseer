@@ -1,0 +1,69 @@
+{
+  "id": 695,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:26",
+  "ayah_text_ar": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةً ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَـٰسِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:26, retrieved 2026-12-10.",
+  "translation_en": "[Allāh] said, \"Then indeed, it is forbidden to them for forty years [in which] they will wander throughout the land. So do not grieve over the defiantly disobedient people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قال فإنها محرمة عليهم أربعين سنة يتيهون في الأرض | تفسير المائدة (26)",
+  "title_en": "Forty years of wandering in the wilderness | Tafsir of Al-Ma'idah (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "وتلك المدة أيضا يتيهون في الأرض، لا يهتدون إلى طريق ولا يبقون مطمئنين ... ولعل الحكمة في هذه المدة أن يموت أكثر هؤلاء الذين قالوا هذه المقالة، الصادرة عن قلوب لا صبر فيها ولا ثبات ... أي: لا تأسف عليهم ولا تحزن، فإنهم قد فسقوا، وفسقهم اقتضى وقوع ما نزل بهم لا ظلما منا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:20, 5:21, 5:22, 5:23, 5:24, 5:25, 5:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "They wandered about lost in the land of At-Tih, unable to find their way out. ... During this time, tremendous miracles occurred, such as the clouds that shaded them and the manna and quails Allah sent down for them. ... Allah said: Do not feel sorrow or sadness over My judgment against them, for they deserve such judgment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الله مجيبا لدعوة موسى: فإنها محرمة عليهم أربعين سنة يتيهون في الأرض: من عقوبتهم أن نحرم عليهم دخول هذه القرية التي كتبها الله لهم مدة أربعين سنة، يتيهون فيها لا يهتدون إلى طريق ولا يبقون مطمئنين.",
+      "en": "Allah said, answering Musa's prayer: it is forbidden to them for forty years, wandering in the land: part of their punishment is that We forbid them entry to this land Allah had assigned them for forty years, during which they wander, finding no road and never settling.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه عقوبة دنيوية لعل الله كفر بها عنهم ودفع عنهم عقوبة أعظم؛ ولعل الحكمة في هذه المدة أن يموت أكثر الذين قالوا هذه المقالة، وقد ألفت قلوبهم الاستعباد، ولتظهر ناشئة جديدة تتربى على طلب قهر الأعداء.",
+      "en": "This was a worldly punishment by which Allah perhaps expiated for them and warded off a greater one; the wisdom of this period may be that most of those who said these words would die, their hearts used to servitude, and a new generation would rise, raised to seek mastery over enemies.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي هذه المدة جرت الآيات العظيمة من تظليل الغمام وإنزال المن والسلوى وتفجير الماء من الحجر، ونزلت التوراة؛ فلما انقضت قام يوشع بن نون بمن بقي وفتح بيت المقدس.",
+      "en": "During this period great signs occurred: the clouds shading them, the sending down of manna and quails, the gushing of water from the rock, and the Torah came down; when it ended, Yusha ibn Nun led those who remained and conquered Jerusalem.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما علم الله أن موسى في غاية الرحمة على الخلق وربما رق لهم، قال: فلا تأس على القوم الفاسقين، لا تأسف عليهم ولا تحزن، فإنهم قد فسقوا وفسقهم اقتضى وقوع ما نزل بهم لا ظلما منا.",
+      "en": "Since Allah knew that Musa was most merciful to people and might feel pity for them, He said: do not grieve over the rebellious people; do not sorrow or be sad over them, for they rebelled, and their rebellion required what befell them, with no injustice from Us.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 699,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:30",
+  "ayah_text_ar": "فَطَوَّعَتْ لَهُۥ نَفْسُهُۥ قَتْلَ أَخِيهِ فَقَتَلَهُۥ فَأَصْبَحَ مِنَ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:30, retrieved 2026-12-10.",
+  "translation_en": "And his soul permitted to him the murder of his brother, so he killed him and became among the losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فطوعت له نفسه قتل أخيه فقتله فأصبح من الخاسرين | تفسير المائدة (30)",
+  "title_en": "His soul led him to kill his brother | Tafsir of Al-Ma'idah (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولم يزل يعزم نفسه ويجزمها، حتى طوعت له قتل أخيه الذي يقتضي الشرع والطبع احترامه ... وأصبح قد سن هذه السنة لكل قاتل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:27, 5:28, 5:29, 5:30, 5:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, his conscience encouraged him to kill his brother by making it seem like a sensible thing to do, so he killed him, even after his brother admonished him. ... So Shaytan took an animal and placed its head on a rock, then he took another rock, and smashed its head with it until he killed it while the son of Adam was looking. So he did the same thing to his brother.\" ... (Any soul that is unjustly killed, then the first son of Adam will carry a burden of its shedding, for he was the first to practice the crime of murder.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلم يرتدع ذلك الجاني ولم ينزجر، ولم يزل يعزم نفسه ويجزمها حتى طوعت له قتل أخيه الذي يقتضي الشرع والطبع احترامه، فقتله فأصبح من الخاسرين دنياهم وآخرتهم.",
+      "en": "That offender was not deterred and did not desist, but kept steeling and resolving himself until his soul made the killing of his brother easy for him, a brother whom law and nature alike require him to honour; so he killed him and became one of the losers in this world and the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر ابن جرير أنه لما أراد قتله جعل يلوي عنقه ولا يدري كيف يقتله، فأخذ إبليس دابة فوضع رأسها على حجر ثم أخذ حجرا فشدخ به رأسها وابن آدم ينظر، ففعل بأخيه مثل ذلك.",
+      "en": "Ibn Jarir related that when he wanted to kill him he kept twisting his neck, not knowing how to kill him, so Iblis took an animal, laid its head on a rock, took another rock and smashed its head while the son of Adam watched, and he did the same to his brother.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأصبح قد سن هذه السنة لكل قاتل، ولهذا قال النبي: لا تقتل نفس ظلما إلا كان على ابن آدم الأول كفل من دمها، لأنه كان أول من سن القتل.",
+      "en": "He established this practice for every killer after him, and so the Prophet said: no soul is killed unjustly but the first son of Adam carries a share of its blood, because he was the first to set the precedent of killing.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

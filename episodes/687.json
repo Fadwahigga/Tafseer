@@ -1,0 +1,63 @@
+{
+  "id": 687,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:18",
+  "ayah_text_ar": "وَقَالَتِ ٱلْيَهُودُ وَٱلنَّصَـٰرَىٰ نَحْنُ أَبْنَـٰٓؤُا۟ ٱللَّهِ وَأَحِبَّـٰٓؤُهُۥ ۚ قُلْ فَلِمَ يُعَذِّبُكُم بِذُنُوبِكُم ۖ بَلْ أَنتُم بَشَرٌ مِّمَّنْ خَلَقَ ۚ يَغْفِرُ لِمَن يَشَآءُ وَيُعَذِّبُ مَن يَشَآءُ ۚ وَلِلَّهِ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ۖ وَإِلَيْهِ ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:18, retrieved 2026-12-10.",
+  "translation_en": "But the Jews and the Christians say, \"We are the children of Allāh and His beloved.\" Say, \"Then why does He punish you for your sins?\" Rather, you are human beings from among those He has created. He forgives whom He wills, and He punishes whom He wills. And to Allāh belongs the dominion of the heavens and the earth and whatever is between them, and to Him is the [final] destination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقالت اليهود والنصارى نحن أبناء الله وأحباؤه | تفسير المائدة (18)",
+  "title_en": "If you were His beloved, why does He punish you? | Tafsir of Al-Ma'idah (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "والابن في لغتهم هو الحبيب، ولم يريدوا البنوة الحقيقية، فإن هذا ليس من مذهبهم إلا مذهب النصارى في المسيح ... فلو كنتم أحبابه ما عذبكم [لكون الله لا يحب إلا من قام بمراضيه] ... أي: فأي شيء خصكم بهذه الفضيلة، وأنتم من جملة المماليك ومن جملة من يرجع إلى الله في الدار الآخرة، فيجازيكم بأعمالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:17, 5:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "This statement only indicates honor and respect, as is common in their speech at that time.\" ... meaning, if you were truly as you claim, Allah's children and loved ones, then why did He prepare the Fire because of your disbelief, lies and false claims ... (Nay, you are but human beings, of those He has created,) Allah states: you are just like the rest of the children of Adam, and Allah is the Lord of all His creation,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن مقالات اليهود والنصارى أن كلا منهما ادعى دعوى باطلة يزكون بها أنفسهم: نحن أبناء الله وأحباؤه، والابن في لغتهم هو الحبيب، ولم يريدوا البنوة الحقيقية إلا ما قالته النصارى في المسيح.",
+      "en": "Among the sayings of the Jews and Christians is a false claim each made to commend themselves: we are the children of Allah and His beloved; a son in their usage means a beloved, and they did not mean literal sonship, except what the Christians said of the Messiah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال الله ردا عليهم حيث ادعوا بلا برهان: قل فلم يعذبكم بذنوبكم؟ فلو كنتم أحبابه ما عذبكم، لكون الله لا يحب إلا من قام بمراضيه؛ فلم أعد لكم النار على كفركم وكذبكم؟",
+      "en": "Allah replied to their claim made without proof: say, then why does He punish you for your sins? Had you been His beloved He would not have punished you, for Allah loves only those who do what pleases Him; so why did He prepare the Fire for your disbelief and lies?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل أنتم بشر ممن خلق، تجري عليكم أحكام العدل والفضل، يغفر لمن يشاء ويعذب من يشاء إذا أتوا بأسباب المغفرة أو العذاب؛ ولله ملك السماوات والأرض وإليه المصير، فأي شيء خصكم بهذه الفضيلة؟",
+      "en": "Rather you are humans among those He created, subject to His justice and bounty; He forgives whom He wills and punishes whom He wills when they bring the causes of either. To Allah belongs the dominion of the heavens and earth, and to Him is the return; so what singles you out?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

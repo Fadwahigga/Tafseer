@@ -1,0 +1,70 @@
+{
+  "id": 677,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:8",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:8, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, be persistently standing firm for Allāh, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. And fear Allāh; indeed, Allāh is [fully] Aware of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كونوا قوامين لله شهداء بالقسط | تفسير المائدة (8)",
+  "title_en": "Be just, even with those you hate | Tafsir of Al-Ma'idah (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأن يكون ذلك القيام لله وحده، لا لغرض من الأغراض الدنيوية، وأن تكونوا قاصدين للقسط، الذي هو العدل، لا الإفراط ولا التفريط ... فإنه يجب العدل فيه، وقبول ما يأتي به من الحق، لأنه حق لا لأنه قاله، ولا يرد الحق لأجل قوله، فإن هذا ظلم للحق ... أي: كلما حرصتم على العدل واجتهدتم في العمل به، كان ذلك أقرب لتقوى قلوبكم، فإن تم العدل كملت التقوى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:10, 5:11, 5:7, 5:8, 5:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "(O you who believe! Stand out firmly for Allah...) meaning, in truth for the sake of Allah, not for the sake of people or for fame, ... (Have Taqwa of Allah and treat your children equally.) And said; ... The Ayah commands: Do not be carried away by your hatred for some people to avoid observing justice with them. Rather, be just with every one, whether a friend or an enemy. ... (Be just: that is nearer to Taqwa) this is better than if you abandon justice in this case."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا قوموا بلازم إيمانكم بأن تكونوا قوامين لله شهداء بالقسط: تنشط للقيام بالقسط حركاتكم الظاهرة والباطنة، ويكون ذلك لله وحده لا لغرض دنيوي، على القريب والبعيد والصديق والعدو.",
+      "en": "O believers, fulfil what your faith requires by standing firm for Allah as witnesses in justice: let your outward and inward motions be active in justice, for Allah alone and not for any worldly aim, toward near and far, friend and foe.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال النعمان بن بشير: نحلني أبي نحلة فقالت أمي: لا أرضى حتى تشهد رسول الله، فأتاه فقال: أكل ولدك نحلت مثله؟ قال لا، قال: اتقوا الله واعدلوا في أولادكم، إني لا أشهد على جور، فرد أبي العطية.",
+      "en": "An-Numan ibn Bashir said: my father gave me a gift and my mother said, I will not accept until the Messenger of Allah witnesses it. He asked him: have you given all your children the like? He said no. He said: fear Allah and be just among your children; I will not witness injustice. So my father took it back.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يجرمنكم شنآن قوم على ألا تعدلوا: لا يحملنكم بغض قوم على ترك العدل، بل كما تشهدون لوليكم فاشهدوا عليه، وكما تشهدون على عدوكم فاشهدوا له ولو كان كافرا أو مبتدعا، ويقبل الحق منه لأنه حق لا لأنه قاله.",
+      "en": "Let not hatred of a people make you unjust: let hatred not lead you to abandon fairness; as you testify for your ally, testify against him, and as you testify against your enemy, testify for him, even a disbeliever or innovator, accepting the truth from him because it is truth, not because he said it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "اعدلوا هو أقرب للتقوى: كلما حرصتم على العدل واجتهدتم في العمل به كان ذلك أقرب لتقوى قلوبكم، فإن تم العدل كملت التقوى؛ واتقوا الله إن الله خبير بما تعملون، فمجازيكم بأعمالكم خيرها وشرها.",
+      "en": "Be just, that is nearer to piety: the more you strive for justice and work at it, the nearer your hearts come to piety, and when justice is complete, piety is perfected; and fear Allah, for Allah is Aware of what you do and will repay your deeds, good and bad.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
