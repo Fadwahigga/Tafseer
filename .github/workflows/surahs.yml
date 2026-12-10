@@ -4,8 +4,8 @@ name: Render and upload Daily & Weekly Surahs
 # Surah al-Mulk, the last two ayat of al-Baqarah and Surah al-Kahf, uploaded once (round 1) on
 # 2026-12-10. No schedule since then (decided 2026-12-10): one video per surah, and the titles say
 # when each is read. This manual button re-renders or uploads a round by hand; the round picks the
-# reciter from surahs/reciters.json. It shares the concurrency group of render.yml and names.yml,
-# which holds one pending run: start a manual run only while no other run is queued.
+# reciter from surahs/reciters.json. Its concurrency group holds one pending run: start a manual
+# run only while no other surahs run is queued.
 # Order: pick item and round -> render -> save artifact -> upload to YouTube -> save state.
 # A failed run opens (or comments on) a "Scheduled run failed: surahs <item>" issue, closed on the next success.
 on:
@@ -35,7 +35,7 @@ permissions:
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
-  group: tafseer-daily   # shared with render.yml and names.yml on purpose: never two runs pushing to main at once
+  group: tafseer-surahs   # own group: a shared group keeps one pending run and drops the rest
   cancel-in-progress: false
 
 jobs:

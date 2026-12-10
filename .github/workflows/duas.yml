@@ -5,7 +5,7 @@ name: Render and upload Duas of the Prophets and the Righteous
 # are one Rabbana dua each, recited three times by Mishary Alafasy; video 36 is all of them
 # together. One a day, not more: the channel can upload about 11 videos in 24 hours, and the
 # tafseer (5) and names (3) workflows already use 8 (decided 2026-12-10). The cron sits 90 minutes
-# from the tafseer crons at 15:00 and 18:00 UTC, and all workflows share one concurrency group.
+# from the tafseer crons at 15:00 and 18:00 UTC; each workflow has its own concurrency group.
 # Order: pick dua -> data check (gate) -> render -> save artifact -> upload to YouTube -> save state.
 # After video 36 the scheduled runs end quietly; then remove the schedule block and keep the
 # manual button for re-renders.
@@ -33,7 +33,7 @@ permissions:
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
-  group: tafseer-daily   # shared with render.yml, names.yml and surahs.yml: never two runs pushing to main at once
+  group: tafseer-duas   # own group: a shared group keeps one pending run and drops the rest
   cancel-in-progress: false
 
 jobs:

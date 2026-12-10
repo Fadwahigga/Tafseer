@@ -102,7 +102,7 @@ is the channel's translation and is labelled so.
 - `scripts/render_names.py`: the MP4, metadata and thumbnail (`out/name_NNN.mp4`, `out/name_NNN_thumb.jpg`: the vocalised name, transliteration and rendering, the lamp mark; `upload_youtube.py` applies it like the episode thumbnail)
 - `scripts/names_tools.py`: `measure` (slide fit with real fonts, in Docker) and `review`
 - `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh,
-  sharing the tafseer workflow's concurrency group; state in `state/names_next.txt` and
+  in its own concurrency group; state in `state/names_next.txt` and
   `state/names_uploaded.txt`
 
 Sound: no music. The name is heard twice on the title slide (normal, then slow), then for a
@@ -137,9 +137,9 @@ references and the channel's translations live in `WHEN` in `scripts/render_sura
 - `scripts/render_surahs.py ITEM ROUND OUT_DIR`: the MP4, metadata, tags and thumbnail
   (`out/surah_<item>_<round>.mp4`, `_thumb.jpg`: the title, the reciter, the series name, the
   lamp mark)
-- `.github/workflows/surahs.yml`: manual runs only (item and round), sharing the other
-  workflows' concurrency group, which holds one pending run, so start one only while nothing
-  else is queued; uploaded list in `state/surahs_uploaded.txt` (keys like `mulk-1`), so the
+- `.github/workflows/surahs.yml`: manual runs only (item and round), in its own concurrency
+  group, which holds one pending run, so start one only while no other surahs run is queued;
+  uploaded list in `state/surahs_uploaded.txt` (keys like `mulk-1`), so the
   same round never uploads twice. A failed run opens a "Scheduled run failed: surahs <item>"
   issue that closes itself on the next success.
 

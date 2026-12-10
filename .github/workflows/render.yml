@@ -29,8 +29,11 @@ permissions:
   contents: write   # to save state/next_episode.txt and state/uploaded.txt after a run
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
+# One group per workflow: a group keeps one running and one pending run, so a group shared by
+# all workflows silently dropped queued runs. The state files differ per workflow and the save
+# step rebases before pushing, so two workflows running at once do not conflict.
 concurrency:
-  group: tafseer-daily
+  group: tafseer-render
   cancel-in-progress: false
 
 jobs:
@@ -96,6 +99,7 @@ jobs:
           retention-days: 30
 
       - name: Upload to YouTube
+        id: upload
         if: env.UPLOAD_TO_YOUTUBE == 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -103,8 +107,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
-            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
-            exit 0
+            # Fail, not skip: a skipped upload would still advance state/next_episode.txt and lose the episode
+            echo "::error::UPLOAD_TO_YOUTUBE is true but a YouTube secret is missing. See docs/YOUTUBE_SETUP_AR.md"
+            exit 1
           fi
           python scripts/upload_youtube.py \
             "out/episode_${{ steps.pick.outputs.num }}.mp4" \
@@ -112,7 +117,7 @@ jobs:
             "${{ steps.pick.outputs.n }}"
 
       - name: Save state (uploaded list, and next episode on scheduled runs)
-        if: success()
+        if: success() && (env.UPLOAD_TO_YOUTUBE != 'true' || steps.upload.outcome == 'success')
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt

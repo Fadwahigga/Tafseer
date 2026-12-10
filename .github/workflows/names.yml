@@ -2,8 +2,8 @@ name: Render and upload 99 Names episode
 
 # The 99 Names of Allah playlist: three a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh time
 # (UTC+3), one name per run, and a manual run button. Every cron sits at least 90 minutes from
-# the tafseer crons in render.yml, and both workflows share one concurrency group so they never
-# run at the same time (both commit to main).
+# the tafseer crons in render.yml. Each workflow has its own concurrency group (a shared one
+# dropped queued runs); the save step rebases before pushing, and the state files do not overlap.
 # Order: pick name -> names check (gate) -> render -> save artifact -> upload to YouTube.
 # After name 99 the scheduled runs end quietly; then remove the schedule block and keep the
 # manual button for re-renders.
@@ -35,7 +35,7 @@ permissions:
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
-  group: tafseer-daily   # shared with render.yml on purpose: never two runs pushing to main at once
+  group: tafseer-names   # own group: a shared group keeps one pending run and drops the rest
   cancel-in-progress: false
 
 jobs:
