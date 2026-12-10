@@ -1,0 +1,62 @@
+{
+  "id": 1064,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:110",
+  "ayah_text_ar": "يُرِيدُ أَن يُخْرِجَكُم مِّنْ أَرْضِكُمْ ۖ فَمَاذَا تَأْمُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:110, retrieved 2026-12-10.",
+  "translation_en": "Who wants to expel you from your land [through magic], so what do you instruct?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريد أن يخرجكم من أرضكم فماذا تأمرون | تفسير الأعراف (110)",
+  "title_en": "He wants to drive you from your land | Tafsir of Al-A'raf (110)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:110/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:110",
+      "retrieved": "2026-12-10",
+      "excerpt": "ثم خوفوا ضعفاء الأحلام وسفهاء العقول ... فإن ما جاء به إن لم يقابل بما يبطله ويدحضه، وإلا دخل في عقول أكثر الناس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:110/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:109, 7:110",
+      "retrieved": "2026-12-10",
+      "excerpt": "They plotted to portray Musa as a liar and fake. ... They held counsel to decide what they should do about Musa. ... They feared that he might lure people to his side by his magic, they claimed, and thus prevail over them and drive them away from their land."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم خوفوا ضعفاء الأحلام وسفهاء العقول بأن موسى يريد بفعله هذا أن يخرجكم من أرضكم، أي يجليكم عن أوطانكم؛ وذلك مما زعموه ليصوروا موسى كاذبا مموها.",
+      "en": "Then they frightened the feeble-minded and the foolish by saying that Musa, through this deed, wants to expel you from your land, to drive you from your homes; this was part of what they claimed in order to portray Musa as a liar and a fraud.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فماذا تأمرون: تشاوروا فيما بينهم ما يفعلون بموسى وما يندفع به ضرره بزعمهم عنهم، فإن ما جاء به إن لم يقابل بما يبطله ويدحضه دخل في عقول أكثر الناس.",
+      "en": "So what do you advise: they consulted among themselves what to do with Musa and how to ward off his harm, as they imagined it, for unless what he brought was met with something to nullify and refute it, it would enter the minds of most people.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وخافوا أن يستميل الناس إليه بسحره، بزعمهم، فيغلبهم ويخرجهم من أرضهم؛ فوقع ما كانوا يحذرون، كما قال تعالى: ونري فرعون وهامان وجنودهما منهم ما كانوا يحذرون.",
+      "en": "They feared he would draw people to himself by his magic, as they claimed, and so prevail over them and drive them from their land; and what they dreaded came to pass, as Allah said: We let Pharaoh and Haman and their hosts receive from them what they dreaded.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

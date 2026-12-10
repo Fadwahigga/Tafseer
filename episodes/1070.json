@@ -1,0 +1,62 @@
+{
+  "id": 1070,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:116",
+  "ayah_text_ar": "قَالَ أَلْقُوا۟ ۖ فَلَمَّآ أَلْقَوْا۟ سَحَرُوٓا۟ أَعْيُنَ ٱلنَّاسِ وَٱسْتَرْهَبُوهُمْ وَجَآءُو بِسِحْرٍ عَظِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:116, retrieved 2026-12-10.",
+  "translation_en": "He said, \"Throw,\" and when they threw, they bewitched the eyes of the people and struck terror into them, and they presented a great [feat of] magic.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلما ألقوا سحروا أعين الناس واسترهبوهم | تفسير الأعراف (116)",
+  "title_en": "Eyes bewitched, people terrified | Tafsir of Al-A'raf (116)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:116/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:116",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأجل أن يرى الناس ما معهم وما مع موسى ... لم يوجد له نظير من السحر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:116/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:115, 7:116",
+      "retrieved": "2026-12-10",
+      "excerpt": "Musa said to them, you throw first. ... meaning, they deceived the eyes and made them think that thet trick was real, when it was only an illusion, ... and the magician will never be successful, to whatever amount (of skill) he may attain"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقال موسى: ألقوا، لأجل أن يرى الناس ما معهم وما مع موسى؛ فلما ألقوا حبالهم وعصيهم إذا هي من سحرهم كأنها حيات تسعى.",
+      "en": "Musa said: throw, so that the people might see what they had and what Musa had; and when they threw their ropes and staffs, by their magic these seemed like snakes gliding about.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فسحروا أعين الناس واسترهبوهم: خيلوا للأعين وأوهموها أن ما صنعوه حقيقة وهو تخييل لا حقيقة له؛ وجاءوا بسحر عظيم لم يوجد له نظير من السحر.",
+      "en": "So they bewitched the eyes of the people and struck terror into them: they deceived the eyes and made them think their trick was real when it was only illusion with no reality; and they came with a great magic whose like had never been seen.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأوجس في نفسه خيفة موسى، قلنا لا تخف إنك أنت الأعلى، وألق ما في يمينك تلقف ما صنعوا، إنما صنعوا كيد ساحر ولا يفلح الساحر حيث أتى.",
+      "en": "Musa conceived a fear within himself; We said: do not fear, you will have the upper hand; throw what is in your right hand and it will swallow what they have made; what they have made is only a magician's trick, and the magician never prospers wherever he goes.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

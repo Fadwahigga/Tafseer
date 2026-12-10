@@ -1,0 +1,69 @@
+{
+  "id": 1082,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:128",
+  "ayah_text_ar": "قَالَ مُوسَىٰ لِقَوْمِهِ ٱسْتَعِينُوا۟ بِٱللَّهِ وَٱصْبِرُوٓا۟ ۖ إِنَّ ٱلْأَرْضَ لِلَّهِ يُورِثُهَا مَن يَشَآءُ مِنْ عِبَادِهِۦ ۖ وَٱلْعَـٰقِبَةُ لِلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:128, retrieved 2026-12-10.",
+  "translation_en": "Said Moses to his people, \"Seek help through Allāh and be patient. Indeed, the earth belongs to Allāh. He causes to inherit it whom He wills of His servants. And the [best] outcome is for the righteous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "استعينوا بالله واصبروا إن الأرض لله | تفسير الأعراف (128)",
+  "title_en": "Seek Allah's help and be patient | Tafsir of Al-A'raf (128)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:128/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:128",
+      "retrieved": "2026-12-10",
+      "excerpt": "بالمقاومة الإلهية، والاستعانة الربانية ... ليست لفرعون ولا لقومه حتى يتحكموا فيها ... فإنهم - وإن امتحنوا مدة ابتلاء من الله وحكمة، فإن النصر لهم ... وهذه وظيفة العبد، أنه عند القدرة، أن يفعل من الأسباب الدافعة عنه أذى الغير، ما يقدر عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:128/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:127, 7:128, 7:129",
+      "retrieved": "2026-12-10",
+      "excerpt": "When Fir`awn insisted on his evil plot against the Children of Israel, ... and promised them that the good end will be theirs and that they will prevail, saying,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقال موسى لقومه موصيا لهم في هذه الحالة التي لا يقدرون معها على مقاومة، بالاستعانة الربانية: استعينوا بالله، أي اعتمدوا عليه في جلب ما ينفعكم ودفع ما يضركم، وثقوا بالله أنه سيتم أمركم.",
+      "en": "Musa said to his people, counselling them in a state where they had no means of resistance, to seek Allah's help: seek help in Allah, rely on Him to bring what benefits you and ward off what harms you, and trust that He will complete your affair.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واصبروا: الزموا الصبر على ما يحل بكم منتظرين للفرج؛ إن الأرض لله ليست لفرعون ولا لقومه حتى يتحكموا فيها، يورثها من يشاء من عباده، أي يداولها بين الناس على حسب مشيئته وحكمته.",
+      "en": "And be patient: hold to patience over what befalls you, awaiting relief; the earth belongs to Allah, not to Pharaoh or his people that they should rule it as they please; He gives it as inheritance to whom He wills of His servants, passing it among people according to His will and wisdom.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والعاقبة للمتقين: فإنهم وإن امتحنوا مدة ابتلاء من الله وحكمة، فإن النصر لهم والعاقبة الحميدة على قومهم؛ فوعدهم موسى أن العاقبة الحسنة لهم وأنهم سيغلبون.",
+      "en": "And the good end is for the God-fearing: though they are tested for a time, as a trial from Allah and by His wisdom, victory is theirs and the praiseworthy end over their people; so Musa promised them that the good end would be theirs and that they would prevail.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه وظيفة العبد: أنه عند القدرة يفعل من الأسباب الدافعة عنه أذى الغير ما يقدر عليه، وعند العجز يصبر ويستعين الله وينتظر الفرج.",
+      "en": "This is the servant's task: when he has the power, he takes whatever means he can to ward off the harm of others, and when he is powerless he is patient, seeks Allah's help and awaits relief.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

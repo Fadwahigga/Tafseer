@@ -1,0 +1,61 @@
+{
+  "id": 1068,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:114",
+  "ayah_text_ar": "قَالَ نَعَمْ وَإِنَّكُمْ لَمِنَ ٱلْمُقَرَّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:114, retrieved 2026-12-10.",
+  "translation_en": "He said, \"Yes, and, [moreover], you will be among those made near [to me].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قال نعم وإنكم لمن المقربين | تفسير الأعراف (114)",
+  "title_en": "Yes, and you will be among those brought near | Tafsir of Al-A'raf (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "فوعدهم الأجر والتقريب، وعلو المنـزلة عنده، ليجتهدوا ويبذلوا وسعهم وطاقتهم في مغالبة موسى ... ليجتهدوا ويبذلوا وسعهم وطاقتهم في مغالبة موسى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:113, 7:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "He made them hope in acquiring what they wished for and to make them among his private audience and best associates. ... When they were assured of the cursed Fir`awn's promises,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقال فرعون: نعم لكم أجر، وإنكم لمن المقربين؛ فوعدهم الأجر والتقريب وعلو المنزلة عنده، ليجتهدوا ويبذلوا وسعهم وطاقتهم في مغالبة موسى.",
+      "en": "Pharaoh said: yes, you shall have a reward, and you will be among those brought near; he promised them reward, nearness and high rank with him so that they would strive and spend all their effort and power in contending with Musa.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجمع لهم بين العطاء الجزيل والمنزلة عنده ورغبهم في نيل ما يطلبون؛ فلما اطمأنوا إلى وعوده أقبلوا على مغالبة موسى.",
+      "en": "So he combined for them lavish gifts with rank at his side and made them hope to gain what they sought; and when they were assured of his promises they set about contending with Musa.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكانت غاية ما وعدهم به: أجرا في المال، وتقريبا في المجلس، وعلوا في المنزلة عنده؛ ولأجل ذلك اجتهدوا وبذلوا وسعهم وطاقتهم.",
+      "en": "The sum of what he promised them was reward in wealth, nearness in his court and high standing with him; and for that they strove and spent all their effort and power.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1067,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:113",
+  "ayah_text_ar": "وَجَآءَ ٱلسَّحَرَةُ فِرْعَوْنَ قَالُوٓا۟ إِنَّ لَنَا لَأَجْرًا إِن كُنَّا نَحْنُ ٱلْغَـٰلِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:113, retrieved 2026-12-10.",
+  "translation_en": "And the magicians came to Pharaoh. They said, \"Indeed for us is a reward if we are the predominant.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجاء السحرة فرعون قالوا إن لنا لأجرا | تفسير الأعراف (113)",
+  "title_en": "The sorcerers ask Pharaoh for a reward | Tafsir of Al-A'raf (113)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:113/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:113",
+      "retrieved": "2026-12-10",
+      "excerpt": "طالبين منه الجزاء إن غلبوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:113/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:113, 7:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah describes the conversation that took place between Fir`awn and the magicians he collected to defeat Musa, peace be upon him. ... Fir`awn told them that he will reward them and give them tremendous provisions. ... When they were assured of the cursed Fir`awn's promises,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجاء السحرة فرعون طالبين منه الجزاء إن غلبوا، فقالوا: إن لنا لأجرا إن كنا نحن الغالبين؟ وهذا حوار جرى بين فرعون والسحرة الذين جمعهم ليغلبوا موسى.",
+      "en": "The sorcerers came to Pharaoh asking him for a reward should they win, saying: shall we have a reward if we are the victors? This is the exchange that took place between Pharaoh and the sorcerers he had gathered to defeat Musa.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأخبرهم فرعون أنه سيجزيهم ويعطيهم عطاء عظيما، ورغبهم فيما يطلبون، وأن يجعلهم من خاصته وأقرب أصحابه إليه.",
+      "en": "Pharaoh told them that he would reward them and give them vast provision, made them hope for what they sought, and promised to make them part of his inner circle and his closest companions.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما اطمأنوا إلى وعود فرعون الملعون أقبلوا على مغالبة موسى، كما سيأتي في قولهم: يا موسى إما أن تلقي وإما أن نكون نحن الملقين.",
+      "en": "When they were assured of the promises of the accursed Pharaoh, they turned to contending with Musa, as comes next in their words: O Musa, either you throw, or we will be the ones to throw.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

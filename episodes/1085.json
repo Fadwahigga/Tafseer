@@ -1,0 +1,63 @@
+{
+  "id": 1085,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:131",
+  "ayah_text_ar": "فَإِذَا جَآءَتْهُمُ ٱلْحَسَنَةُ قَالُوا۟ لَنَا هَـٰذِهِۦ ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌ يَطَّيَّرُوا۟ بِمُوسَىٰ وَمَن مَّعَهُۥٓ ۗ أَلَآ إِنَّمَا طَـٰٓئِرُهُمْ عِندَ ٱللَّهِ وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:131, retrieved 2026-12-10.",
+  "translation_en": "But when good [i.e., provision] came to them, they said, \"This is ours [by right].\" And if a bad [condition] struck them, they saw an evil omen in Moses and those with him. Unquestionably, their fortune is with Allāh, but most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا جاءتهم الحسنة قالوا لنا هذه | تفسير الأعراف (131)",
+  "title_en": "Good is ours, bad is Musa's omen | Tafsir of Al-A'raf (131)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:131/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:131",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: نحن مستحقون لها، فلم يشكروا اللّه عليها ... أي: يقولوا: إنما جاءنا بسبب مجيء موسى، واتباع بني إسرائيل له ... بل إن ذنوبهم وكفرهم هو السبب في ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:131/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:130, 7:131",
+      "retrieved": "2026-12-10",
+      "excerpt": "(they said, \"This is for us.\"), because we deserve it, ... saying that this hardship is because of them and what they have done. ... \"Allah says that their afflictions are with and from Him,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإذا جاءتهم الحسنة، أي الخصب وإدرار الرزق، قالوا لنا هذه، أي نحن مستحقون لها، فلم يشكروا الله عليها؛ وإن تصبهم سيئة، أي قحط وجدب، يطيروا بموسى ومن معه.",
+      "en": "When good came to them, fertility and flowing provision, they said: this is ours, we deserve it, and did not thank Allah for it; and when evil struck them, drought and famine, they saw an evil omen in Musa and those with him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي يقولون: إنما جاءنا هذا بسبب مجيء موسى واتباع بني إسرائيل له، فينسبون الشدة إليهم وإلى ما فعلوه.",
+      "en": "That is, they say: this has come upon us only because Musa came and the Children of Israel followed him, attributing the hardship to them and to what they had done.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال الله: ألا إنما طائرهم عند الله، أي بقضائه وقدرته، ليس كما قالوا، بل ذنوبهم وكفرهم هو السبب في ذلك؛ قال ابن عباس: مصائبهم عند الله ومن عنده؛ ولكن أكثرهم لا يعلمون، فلذلك قالوا ما قالوا.",
+      "en": "Allah says: their omen is with Allah, by His decree and power, not as they said; rather their sins and disbelief were the cause; Ibn Abbas said: their afflictions are with Allah and from Him; but most of them do not know, and that is why they said what they said.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
