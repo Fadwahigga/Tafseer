@@ -1,0 +1,67 @@
+{
+  "id": 2204,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:64",
+  "ayah_text_ar": "قَالَ ذَٰلِكَ مَا كُنَّا نَبْغِ ۚ فَٱرْتَدَّا عَلَىٰٓ ءَاثَارِهِمَا قَصَصًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:64, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"That is what we were seeking.\" So they returned, following their footprints.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك ما كنا نبغ | تفسير الكهف (64)",
+  "title_en": "That is what we were seeking | Tafsir of Al-Kahf (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي رجعا يقصان أثرهما إلى المكان الذي نسيا فيه الحوت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:60, 18:61, 18:62, 18:63, 18:64, 18:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, this is what we have been looking for. ... when you lose the fish, that will be a sign that you have reached the right place. ... So they went back retracing their steps until they reached the rock. There they found a man covered with a garment. Musa greeted him. ... Are you the Musa of the Children of Israel"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال موسى: ذلك ما كنا نطلب، فرجعا يقصان أثرهما إلى المكان الذي نسيا فيه الحوت",
+      "en": "Musa said: that is what we were seeking, and they went back retracing their steps to the place where they had forgotten the fish",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي هذا هو الذي نبحث عنه، فقد كان فقد الحوت علامة بلوغ المكان",
+      "en": "Ibn Kathir: this is what we have been looking for, for losing the fish was the sign of reaching the right place",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: فرجعا يقصان آثارهما حتى انتهيا إلى الصخرة، فإذا رجل مسجى بثوب، فسلم عليه موسى",
+      "en": "In al Bukhari: they went back on their tracks until they reached the rock, and there was a man covered with a garment, and Musa greeted him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعجب الخضر من السلام بتلك الأرض، فقال: أنا موسى، فسأله: موسى بني إسرائيل، قال: نعم",
+      "en": "Al Khidr wondered at a greeting of peace in that land; he said he was Musa, and when asked whether he was Musa of the Children of Israel, he said yes",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

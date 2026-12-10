@@ -1,0 +1,67 @@
+{
+  "id": 2230,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:90",
+  "ayah_text_ar": "حَتَّىٰٓ إِذَا بَلَغَ مَطْلِعَ ٱلشَّمْسِ وَجَدَهَا تَطْلُعُ عَلَىٰ قَوْمٍ لَّمْ نَجْعَل لَّهُم مِّن دُونِهَا سِتْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:90, retrieved 2026-12-11.",
+  "translation_en": "Until, when he came to the rising of the sun [i.e., the east], he found it rising on a people for whom We had not made against it any shield.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قوم لم نجعل لهم من دونها سترا | تفسير الكهف (90)",
+  "title_en": "A people with no shelter from the sun | Tafsir of Al-Kahf (90)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:90/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "فوصل إلى مطلع الشمس ... أي: وجدها تطلع على أناس ليس لهم ستر من الشمس ... إما لعدم استعدادهم في المساكن، وذلك لزيادة همجيتهم وتوحشهم، وعدم تمدنهم ... وإما لكون الشمس دائمة عندهم، لا تغرب عنهم غروبا يذكر ... فوصل إلى موضع انقطع عنه علم أهل الأرض، فضلا عن وصولهم إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:89, 18:90, 18:91",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, they had no buildings or trees to cover them and shade them from the heat of the sun."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فوصل إلى مطلع الشمس، فوجدها تطلع على أناس ليس لهم ستر منها",
+      "en": "He reached the place of sunrise and found it rising on people who had no shelter from it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يكن لهم بناء ولا شجر يسترهم ويظلهم من حر الشمس",
+      "en": "Ibn Kathir: they had no buildings or trees to cover them and shade them from the sun's heat",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إما لأنهم لم يتخذوا مساكن لشدة بداوتهم وعدم تمدنهم، وإما لدوام الشمس عندهم فلا تغرب غروبا يذكر",
+      "en": "Either because they had built no homes, being wild and without settled life, or because the sun stays with them and hardly sets",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبلغ موضعا انقطع عنه علم أهل الأرض، فضلا عن أن يصلوا إليه بأبدانهم",
+      "en": "He reached a place beyond what the people of the earth knew, let alone reached in person",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

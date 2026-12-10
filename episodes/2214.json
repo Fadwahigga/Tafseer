@@ -1,0 +1,75 @@
+{
+  "id": 2214,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:74",
+  "ayah_text_ar": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا لَقِيَا غُلَـٰمًا فَقَتَلَهُۥ قَالَ أَقَتَلْتَ نَفْسًا زَكِيَّةًۢ بِغَيْرِ نَفْسٍ لَّقَدْ جِئْتَ شَيْـًٔا نُّكْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:74, retrieved 2026-12-11.",
+  "translation_en": "So they set out, until when they met a boy, he [i.e., al-Khiḍr] killed him. [Moses] said, \"Have you killed a pure soul for other than [having killed] a soul? You have certainly done a deplorable thing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أقتلت نفسا زكية | تفسير الكهف (74)",
+  "title_en": "Have you killed an innocent soul | Tafsir of Al-Kahf (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاشتد بموسى الغضب، وأخذته الحمية الدينية، حين قتل غلاما صغيرا لم يذنب ... نكر مثل قتل الصغير، الذي ليس عليه ذنب، ولم يقتل أحد ... وكانت الأولى من موسى نسيانا، وهذه غير نسيان، ولكن عدم صبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:74, 18:75, 18:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "he denounced him even more fervently than in the first case, ... meaning, a young person who had not yet committed any sin or done anything wrong, yet you killed him ... with no reason for killing him. ... meaning, something that is clearly evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فانطلقا حتى لقيا غلاما صغيرا فقتله الخضر، فاشتد غضب موسى غيرة لدينه، إذ قتل صغيرا لم يذنب",
+      "en": "They went on until they met a young boy, and al Khidr killed him; Musa was furious, zealous for his religion, since a child who had done no wrong was killed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فأنكر عليه موسى أشد من إنكاره الأول",
+      "en": "Ibn Kathir: Musa objected even more strongly than the first time",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نفسا زكية أي صغيرا لم يرتكب ذنبا، بغير نفس أي بلا سبب يوجب قتله",
+      "en": "Ibn Kathir: an innocent soul means a young person who had committed no sin, and for no soul means with no reason for killing him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لقد جئت شيئا نكرا: منكرا ظاهرا، وأي نكر مثل قتل صغير لا ذنب عليه ولم يقتل أحدا",
+      "en": "You have done a terrible thing: a clear evil, and nothing is worse than killing a child with no sin who killed no one",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكانت الأولى من موسى نسيانا، أما هذه فلم تكن نسيانا بل عدم صبر",
+      "en": "The first objection came from forgetting; this one was not forgetting but lack of patience",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

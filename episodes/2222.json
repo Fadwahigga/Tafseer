@@ -1,0 +1,75 @@
+{
+  "id": 2222,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:82",
+  "ayah_text_ar": "وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَـٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ وَكَانَ تَحْتَهُۥ كَنزٌ لَّهُمَا وَكَانَ أَبُوهُمَا صَـٰلِحًا فَأَرَادَ رَبُّكَ أَن يَبْلُغَآ أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَةً مِّن رَّبِّكَ ۚ وَمَا فَعَلْتُهُۥ عَنْ أَمْرِى ۚ ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:82, retrieved 2026-12-11.",
+  "translation_en": "And as for the wall, it belonged to two orphan boys in the city, and there was beneath it a treasure for them, and their father had been righteous. So your Lord intended that they reach maturity and extract their treasure, as a mercy from your Lord. And I did it not of my own accord. That is the interpretation of that about which you could not have patience.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكان أبوهما صالحا | تفسير الكهف (82)",
+  "title_en": "Their father was righteous | Tafsir of Al-Kahf (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "حالهما تقتضي الرأفة بهما ورحمتهما؛ لكونهما صغيرين عدما أباهما، وحفظهما الله أيضا بصلاح والدهما ... أي: ما أتيت شيئا من قبل نفسي، ومجرد إرادتي، وإنما ذلك من رحمة الله وأمره ... ومنها: استعمال الأدب مع الله تعالى في الألفاظ، فإن الخضر أضاف عيب السفينة إلى نفسه بقوله فأردت أن أعيبها وأما الخير فأضافه إلى الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "indicates that a righteous person's offspring will be taken care of, ... They were taken care of because their father was a righteous man, although it is not stated that they themselves were righteous. ... Underneath it there was some wealth that was buried for them. ... This is proof and evidence in support of those who say that Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الجدار فكان لغلامين يتيمين صغيرين فقدا أباهما، فحالهما تقتضي الرحمة، وحفظهما الله بصلاح والدهما",
+      "en": "The wall belonged to two young orphans who had lost their father, whose state called for mercy, and Allah protected them through their father's righteousness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صلاح الأب يُحفظ به أبناؤه، قال ابن عباس: حُفظا بصلاح أبيهما، ولم يذكر عنهما صلاح",
+      "en": "Ibn Kathir: a righteous man's children are cared for; Ibn Abbas said they were protected for their father's righteousness, with no mention of their own",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان تحته كنز لهما، قال عكرمة وقتادة: مال مدفون لهما، فأراد ربك أن يبلغا أشدهما ويستخرجاه",
+      "en": "Beneath it was their treasure; Ikrimah and Qatadah said wealth buried for them, and your Lord willed that they reach maturity and take it out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما فعلته عن أمري: لم آت شيئا من قبل نفسي بل برحمة الله وأمره، قال ابن كثير: وفيه حجة لمن قال بنبوته",
+      "en": "I did it not of my own accord: nothing came from myself, all was by Allah's mercy and command; Ibn Kathir says this supports those who hold he was a prophet",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن فوائد القصة الأدب مع الله في الألفاظ: أضاف الخضر عيب السفينة إلى نفسه، وأضاف الخير إلى الله: فأراد ربك",
+      "en": "Among the story's lessons is courtesy toward Allah in speech: al Khidr attributed damaging the ship to himself and the good to Allah: your Lord intended",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,76 @@
+{
+  "id": 2211,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:71",
+  "ayah_text_ar": "فَٱنطَلَقَا حَتَّىٰٓ إِذَا رَكِبَا فِى ٱلسَّفِينَةِ خَرَقَهَا ۖ قَالَ أَخَرَقْتَهَا لِتُغْرِقَ أَهْلَهَا لَقَدْ جِئْتَ شَيْـًٔا إِمْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:71, retrieved 2026-12-11.",
+  "translation_en": "So they set out, until when they had embarked on the ship, he [i.e., al-Khiḍr] tore it open. [Moses] said, \"Have you torn it open to drown its people? You have certainly done a grave thing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أخرقتها لتغرق أهلها | تفسير الكهف (71)",
+  "title_en": "Did you hole it to drown its people | Tafsir of Al-Kahf (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: اقتلع الخضر منها لوحا، وكان له مقصود في ذلك، سيبينه ... فلم يصبر موسى عليه السلام، لأن ظاهره أنه منكر، لأنه عيب للسفينة، وسبب لغرق أهلها ... أي: عظيما شنيعا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:71, 18:72, 18:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "and let them ride on board free of charge, as an honor to Al ... When the boat took them out to sea and they were far from the shore, ... pulling out one of its planks and then patching it up again. ... The grammatical structure of the sentence in Arabic implies that this was the consequence, not the purpose, of his action. ... An astounding thing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فانطلقا فركبا السفينة، فعرف أهلها الخضر فحملوهما بغير أجر إكراما له",
+      "en": "They set out and boarded a ship whose crew recognized al Khidr and carried them free of charge in his honour",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما بعدوا عن الشاطئ خرقها الخضر، فاقتلع منها لوحا ثم رقعه، وكان له في ذلك مقصود سيبينه",
+      "en": "Out at sea al Khidr holed it, pulling out a plank and then patching it, with a purpose he would later explain",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم يصبر موسى لأن ظاهره منكر، فهو عيب للسفينة وسبب لغرق أهلها",
+      "en": "Musa could not bear it, since outwardly it was wrong: it damaged the ship and could drown its people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لتغرق أهلها بيان لعاقبة فعله، لا لقصده",
+      "en": "Ibn Kathir: the wording means drowning would be the consequence of his act, not its purpose",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لقد جئت شيئا إمرا: عظيما شنيعا، وقال قتادة: عجبا",
+      "en": "You have done a grave thing: something huge and hideous; Qatadah said, astounding",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

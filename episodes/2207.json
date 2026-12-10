@@ -1,0 +1,67 @@
+{
+  "id": 2207,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:67",
+  "ayah_text_ar": "قَالَ إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:67, retrieved 2026-12-11.",
+  "translation_en": "He said, \"Indeed, with me you will never be able to have patience.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنك لن تستطيع معي صبرا | تفسير الكهف (67)",
+  "title_en": "You will not be able to bear with me | Tafsir of Al-Kahf (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقال الخضر لموسى: لا أمتنع من ذلك، ولكنك ... أي: لا تقدر على اتباعي وملازمتي ... لأنك ترى ما لا تقدر على الصبر عليه من الأمور التي ظاهرها المنكر، وباطنها غير ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:66, 18:67, 18:68, 18:69, 18:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "You will not be able to accompany with me when you see me doing things that go against your law, because I have knowledge from Allah that He has not taught you, and you have knowledge from Allah that He has not taught me. ... Each of us has responsibilities before Allah that the other does not share,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الخضر: لا أمتنع من ذلك، ولكنك لن تستطيع معي صبرا، أي لا تقدر على اتباعي وملازمتي",
+      "en": "Al Khidr said: I do not refuse, but you will not be able to have patience with me, unable to follow me and stay with me",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لأنك سترى أمورا لا تصبر عليها، ظاهرها منكر وباطنها غير ذلك",
+      "en": "For you will see things you cannot bear, wrong on the surface but otherwise underneath",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لن تطيق صحبتي وأنت تراني أفعل ما يخالف شريعتك، فعندي علم من الله لم يعلمكه، وعندك علم لم يعلمنيه",
+      "en": "Ibn Kathir: you cannot keep my company seeing me do things against your law, for I have knowledge from Allah He did not teach you, and you have knowledge He did not teach me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكل منا تكاليف أمام الله لا يشاركه فيها الآخر",
+      "en": "Each of us has duties before Allah that the other does not share",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 2232,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:92",
+  "ayah_text_ar": "ثُمَّ أَتْبَعَ سَبَبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:92, retrieved 2026-12-11.",
+  "translation_en": "Then he followed a way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رحلته نحو السدين | تفسير الكهف (92)",
+  "title_en": "On toward the two barriers | Tafsir of Al-Kahf (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:92",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال المفسرون: ذهب متوجها من المشرق، قاصدا للشمال، فوصل إلى ما بين السدين ... وهما سدان، كانا سلاسل جبال معروفين في ذلك الزمان، سدا بين يأجوج ومأجوج وبين الناس ... وهما أمتان عظيمتان من بني آدم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:92, 18:93, 18:94, 18:95, 18:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, he traveled from the east of the earth until he reached a place between the two mountains which were next to one another with a valley in between, ... are among the progeny of Adam, peace be upon him, as was recorded in the Two Sahihs;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أتبع سببا: قال المفسرون: سار من المشرق قاصدا الشمال، حتى وصل إلى ما بين السدين",
+      "en": "Then he followed another way: the commentators said he went from the east toward the north until he reached the place between the two barriers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سار من شرق الأرض حتى بلغ ما بين جبلين متقابلين بينهما واد",
+      "en": "Ibn Kathir: he travelled from the east of the earth until he reached a place between two facing mountains with a valley between them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والسدان سلسلتا جبال كانتا معروفتين في ذلك الزمان، حاجزتين بين يأجوج ومأجوج وبين الناس",
+      "en": "The two barriers were mountain ranges well known at that time, standing between Yajuj and Majuj and the rest of mankind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويأجوج ومأجوج أمتان عظيمتان من بني آدم، كما في الصحيحين",
+      "en": "Yajuj and Majuj are two great nations from the children of Adam, as recorded in the Two Sahihs",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

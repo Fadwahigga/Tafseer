@@ -1,0 +1,67 @@
+{
+  "id": 2219,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:79",
+  "ayah_text_ar": "أَمَّا ٱلسَّفِينَةُ فَكَانَتْ لِمَسَـٰكِينَ يَعْمَلُونَ فِى ٱلْبَحْرِ فَأَرَدتُّ أَنْ أَعِيبَهَا وَكَانَ وَرَآءَهُم مَّلِكٌ يَأْخُذُ كُلَّ سَفِينَةٍ غَصْبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:79, retrieved 2026-12-11.",
+  "translation_en": "As for the ship, it belonged to poor people working at sea. So I intended to cause defect in it as there was after them a king who seized every [good] ship by force.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أما السفينة فكانت لمساكين | تفسير الكهف (79)",
+  "title_en": "The ship belonged to poor people | Tafsir of Al-Kahf (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "يقتضي ذلك الرقة عليهم، والرأفة بهم ... أي: كان مرورهم على ذلك الملك الظالم، فكل سفينة صالحة تمر عليه ما فيها عيب غصبها وأخذها ظلما ... فأردت أن أخرقها ليكون فيها عيب، فتسلم من ذلك الظالم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "So I wanted to prevent him from taking this boat by making it appear faulty, so that its poor owners who had nothing else could benefit from it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أما السفينة التي خرقتها فكانت لمساكين يعملون في البحر، وحالهم تقتضي الرقة عليهم والرأفة بهم",
+      "en": "As for the ship I holed, it belonged to poor people working at sea, whose state called for tenderness and kindness toward them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان طريقهم على ملك ظالم يغصب كل سفينة صالحة لا عيب فيها",
+      "en": "Their route passed a tyrant king who seized every sound ship that had no defect",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأردت أن أعيبها بالخرق لتسلم من ذلك الظالم",
+      "en": "So I wanted to damage it with the hole so it would be spared by that tyrant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أراد أن يبقى نفعها لأصحابها الفقراء الذين لا يملكون غيرها",
+      "en": "Ibn Kathir: he wanted its poor owners, who had nothing else, to keep benefiting from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

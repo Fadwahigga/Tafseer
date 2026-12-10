@@ -1,0 +1,60 @@
+{
+  "id": 2216,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:76",
+  "ayah_text_ar": "قَالَ إِن سَأَلْتُكَ عَن شَىْءٍۭ بَعْدَهَا فَلَا تُصَـٰحِبْنِى ۖ قَدْ بَلَغْتَ مِن لَّدُنِّى عُذْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:76, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"If I should ask you about anything after this, then do not keep me as a companion. You have obtained from me an excuse.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد بلغت من لدني عذرا | تفسير الكهف (76)",
+  "title_en": "You have received an excuse from me | Tafsir of Al-Kahf (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فأنت معذور بذلك، وبترك صحبتي ... أي: أعذرت مني، ولم تقصر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:74, 18:75, 18:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "if I object to anything else you do after this, ... you have accepted my apology twice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال موسى: إن سألتك عن شيء بعدها، أي إن اعترضت على شيء تفعله بعد هذه المرة، فلا تصاحبني",
+      "en": "Musa said: if I ask you about anything after this, objecting to anything else you do, then do not keep me as a companion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأنت معذور في ترك صحبتي، قد بلغت من لدني عذرا، أي أعذرت مني ولم تقصر",
+      "en": "You would be excused in leaving me; you have received an excuse from me, having been fair to me and fallen short in nothing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي قبلت عذري مرتين",
+      "en": "Ibn Kathir: meaning, you have accepted my apology twice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

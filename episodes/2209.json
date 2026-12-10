@@ -1,0 +1,60 @@
+{
+  "id": 2209,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:69",
+  "ayah_text_ar": "قَالَ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ صَابِرًا وَلَآ أَعْصِى لَكَ أَمْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:69, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"You will find me, if Allāh wills, patient, and I will not disobey you in [any] order.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ستجدني إن شاء الله صابرا | تفسير الكهف (69)",
+  "title_en": "You will find me patient, if Allah wills | Tafsir of Al-Kahf (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا عزم منه، قبل أن يوجد الشيء الممتحن به، والعزم شيء، ووجود الصبر شيء آخر ... فلذلك ما صبر موسى عليه السلام حين وقع الأمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:66, 18:67, 18:68, 18:69, 18:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "with whatever I see of your affairs, ... I will not go against you in anything."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال موسى: ستجدني إن شاء الله صابرا على ما أرى من أمرك، ولا أعصي لك أمرا ولا أخالفك في شيء",
+      "en": "Musa said: if Allah wills you will find me patient with whatever I see you do, and I will not disobey or oppose you in anything",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا عزم منه قبل أن يقع ما يمتحن به، والعزم شيء ووجود الصبر شيء آخر",
+      "en": "This was his resolve before the test arrived, and resolve is one thing while actual patience is another",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهذا لم يصبر موسى عليه السلام حين وقع الأمر",
+      "en": "That is why Musa did not hold out when the matter came",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
