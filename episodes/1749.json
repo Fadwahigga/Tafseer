@@ -1,0 +1,60 @@
+{
+  "id": 1749,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:42",
+  "ayah_text_ar": "وَقَدْ مَكَرَ ٱلَّذِينَ مِن قَبْلِهِمْ فَلِلَّهِ ٱلْمَكْرُ جَمِيعًا ۖ يَعْلَمُ مَا تَكْسِبُ كُلُّ نَفْسٍ ۗ وَسَيَعْلَمُ ٱلْكُفَّـٰرُ لِمَنْ عُقْبَى ٱلدَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:42, retrieved 2026-12-10.",
+  "translation_en": "And those before them had plotted, but to Allāh belongs the plan entirely. He knows what every soul earns, and the disbelievers will know for whom is the final home.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلله المكر جميعا | تفسير الرعد (42)",
+  "title_en": "All planning belongs to Allah | Tafsir of Ar-Ra'd (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن مكرهم سيعود عليهم بالخيبة والندم ... ومن المعلوم أن العاقبة للمتقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "they wanted to expel them from their land"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقد مكر الذين من قبلهم برسلهم وأرادوا إخراجهم، فمكر الله بهم وجعل العاقبة للمتقين.",
+      "en": "Those before them plotted against their messengers, seeking to drive them out, but Allah planned against them and gave the good end to the God-fearing.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلله المكر جميعا، لا يقدر أحد أن يمكر إلا بإذنه وتحت قضائه، فمكرهم بدينه يعود عليهم بالخيبة والندم.",
+      "en": "All planning belongs to Allah; no one can plot except by His leave and under His decree, so their plotting against His religion returns on them as failure and regret.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يعلم ما تكسب كل نفس، وسيعلم الكفار لمن عقبى الدار، ألهم أم للرسل؟ والعاقبة للمتقين.",
+      "en": "He knows what every soul earns, and the disbelievers will know whose is the final home, theirs or the messengers'; and the end belongs to the God-fearing.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1743,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:36",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَاتَيْنَـٰهُمُ ٱلْكِتَـٰبَ يَفْرَحُونَ بِمَآ أُنزِلَ إِلَيْكَ ۖ وَمِنَ ٱلْأَحْزَابِ مَن يُنكِرُ بَعْضَهُۥ ۚ قُلْ إِنَّمَآ أُمِرْتُ أَنْ أَعْبُدَ ٱللَّهَ وَلَآ أُشْرِكَ بِهِۦٓ ۚ إِلَيْهِ أَدْعُوا۟ وَإِلَيْهِ مَـَٔابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:36, retrieved 2026-12-10.",
+  "translation_en": "And [the believers among] those to whom We have given the [previous] Scripture rejoice at what has been revealed to you, [O Muḥammad], but among the [opposing] factions are those who deny part of it [i.e., the Qur’ān]. Say, \"I have only been commanded to worship Allāh and not associate [anything] with Him. To Him I invite, and to Him is my return.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين آتيناهم الكتاب يفرحون بما أنزل إليك | تفسير الرعد (36)",
+  "title_en": "Those given the Book rejoice at what was sent to you | Tafsir of Ar-Ra'd (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويفرحون بموافقة الكتب بعضها لبعض ... مرجعي الذي أرجع به إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:36, 13:37",
+      "retrieved": "2026-12-10",
+      "excerpt": "because they have evidence in their Books affirming the truth of the Qur'an ... refers to Jews and Christians"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين آتيناهم الكتاب يفرحون بما أنزل إليك، لأن في كتبهم البشارة به وما يصدقه، فيفرحون بموافقة الكتب بعضها لبعض.",
+      "en": "Those given the Book rejoice at what was sent down to you, for their scriptures foretold it and confirm it, and they rejoice that the Books agree with one another.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن الأحزاب من ينكر بعضه، قال مجاهد: هم اليهود والنصارى، ينكرون بعض ما أنزل إليك.",
+      "en": "And among the factions are some who deny part of it; Mujahid said: they are the Jews and Christians, rejecting part of what was sent to you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل إنما أمرت أن أعبد الله ولا أشرك به، إليه أدعو وإليه مآب، مرجعي فيجازيني على ما قمت به من الدعوة.",
+      "en": "Say: I am only commanded to worship Allah and not associate anything with Him; to Him I call and to Him is my return, where He will repay me for my call.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

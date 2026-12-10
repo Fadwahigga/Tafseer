@@ -1,0 +1,61 @@
+{
+  "id": 1731,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:24",
+  "ayah_text_ar": "سَلَـٰمٌ عَلَيْكُم بِمَا صَبَرْتُمْ ۚ فَنِعْمَ عُقْبَى ٱلدَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:24, retrieved 2026-12-10.",
+  "translation_en": "\"Peace [i.e., security] be upon you for what you patiently endured. And excellent is the final home.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سلام عليكم بما صبرتم | تفسير الرعد (24)",
+  "title_en": "Peace be upon you for your patience | Tafsir of Ar-Ra'd (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:24",
+      "retrieved": "2026-12-10",
+      "excerpt": "وذلك متضمن لزوال كل مكروه ... صبركم هو الذي أوصلكم إلى هذه المنازل العالية ... فلمثلها فليعمل العاملون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:20, 13:21, 13:22, 13:23, 13:24",
+      "retrieved": "2026-12-10",
+      "excerpt": "So the angels will go to them from every gate"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سلام عليكم، حلت عليكم السلامة والتحية من الله، وذلك يتضمن زوال كل مكروه وحصول كل محبوب.",
+      "en": "Peace be upon you: safety and greeting from Allah have come to you, meaning the end of every hardship and the attainment of every joy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بما صبرتم، فصبركم هو الذي أوصلكم إلى هذه المنازل العالية؛ وفي الحديث أن أول من يدخل الجنة فقراء المهاجرين، تأتيهم الملائكة من كل باب.",
+      "en": "For what you patiently endured: your patience brought you to these lofty ranks; in the hadith, the first to enter Paradise are the poor emigrants, and the angels come to them from every gate.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنعم عقبى الدار، فلمثلها فليعمل العاملون وفيها فليتنافس المتنافسون.",
+      "en": "Excellent is the final home; for the like of this let the workers work, and for it let those who compete compete.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

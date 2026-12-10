@@ -1,0 +1,61 @@
+{
+  "id": 1735,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:28",
+  "ayah_text_ar": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:28, retrieved 2026-12-10.",
+  "translation_en": "Those who have believed and whose hearts are assured by the remembrance of Allāh. Unquestionably, by the remembrance of Allāh hearts are assured.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألا بذكر الله تطمئن القلوب | تفسير الرعد (28)",
+  "title_en": "Truly, in the remembrance of Allah hearts find rest | Tafsir of Ar-Ra'd (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "يزول قلقها واضطرابها ... فإنه لا شيء ألذ للقلوب ... فإنها لا تطمئن القلوب إلا باليقين والعلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:27, 13:28, 13:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "become tranquil when He is remembered"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين آمنوا وتطمئن قلوبهم بذكر الله، يزول قلقها واضطرابها وتحضرها أفراحها ولذاتها.",
+      "en": "Those who believe and whose hearts find rest in the remembrance of Allah: their anxiety and agitation vanish and their joys and delights come to them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ألا بذكر الله تطمئن القلوب، فلا شيء ألذ للقلوب ولا أحلى من محبة خالقها والأنس به ومعرفته.",
+      "en": "Truly, in the remembrance of Allah hearts find rest, for nothing is sweeter to hearts than loving their Creator, being at home with Him and knowing Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: ذكر الله كتابه، فإن القلوب لا تطمئن إلا باليقين والعلم، وذلك في كتاب الله على أتم الوجوه.",
+      "en": "It was also said: the remembrance of Allah is His Book, for hearts find rest only in certainty and knowledge, found most completely in the Book of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

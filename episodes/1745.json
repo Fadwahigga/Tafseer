@@ -1,0 +1,61 @@
+{
+  "id": 1745,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:38",
+  "ayah_text_ar": "وَلَقَدْ أَرْسَلْنَا رُسُلًا مِّن قَبْلِكَ وَجَعَلْنَا لَهُمْ أَزْوَٰجًا وَذُرِّيَّةً ۚ وَمَا كَانَ لِرَسُولٍ أَن يَأْتِىَ بِـَٔايَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ لِكُلِّ أَجَلٍ كِتَابٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:38, retrieved 2026-12-10.",
+  "translation_en": "And We have already sent messengers before you and assigned to them wives and descendants. And it was not for a messenger to come with a sign except by permission of Allāh. For every term is a decree.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلنا لهم أزواجا وذرية: الرسل بشر | تفسير الرعد (38)",
+  "title_en": "We gave them wives and children: messengers were human | Tafsir of Ar-Ra'd (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلا يعيبك أعداؤك بأن يكون لك أزواج وذرية ... لا يتقدم عليه ولا يتأخر عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:38, 13:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "so whoever turns away from my Sunnah is not of mine. ... for this matter is only decided by Allah the Exalted and Most Honored, not the Prophets"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أرسلنا رسلا من قبلك وجعلنا لهم أزواجا وذرية، فلا يعيبك أعداؤك بذلك وهم يعلمون أن الرسل قبلك كذلك.",
+      "en": "We sent messengers before you and gave them wives and children; so let your enemies not fault you for it, knowing the messengers before you were the same.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال النبي: أما أنا فأصوم وأفطر، وأقوم وأنام، وأتزوج النساء، فمن رغب عن سنتي فليس مني.",
+      "en": "The Prophet said: as for me, I fast and break my fast, pray at night and sleep, and marry women; whoever turns away from my Sunnah is not of me.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما كان لرسول أن يأتي بآية إلا بإذن الله، لكل أجل كتاب لا يتقدم عليه ولا يتأخر، فليس استعجالهم بالآيات أو بالعذاب يقدم ما كتب الله تأخيره.",
+      "en": "No messenger could bring a sign except by Allah's leave; every term has a decree, neither advanced nor delayed; their urging for signs or punishment does not bring forward what Allah wrote to come later.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

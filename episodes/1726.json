@@ -1,0 +1,61 @@
+{
+  "id": 1726,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:19",
+  "ayah_text_ar": "۞ أَفَمَن يَعْلَمُ أَنَّمَآ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ ٱلْحَقُّ كَمَنْ هُوَ أَعْمَىٰٓ ۚ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:19, retrieved 2026-12-10.",
+  "translation_en": "Then is he who knows that what has been revealed to you from your Lord is the truth like one who is blind? They will only be reminded who are people of understanding -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما يتذكر أولو الألباب | تفسير الرعد (19)",
+  "title_en": "Only people of understanding take heed | Tafsir of Ar-Ra'd (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يعلم الحق ولا يعمل به ... فبينهما من الفرق كما بين السماء والأرض ... أولو العقول الرزينة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "We ask Allah to make us among them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفمن يعلم أنما أنزل إليك من ربك الحق ففهمه وعمل به، كمن هو أعمى لا يعلم الحق ولا يعمل به؟",
+      "en": "Is one who knows that what was sent down to you from your Lord is the truth, understanding and acting on it, like one who is blind, neither knowing nor acting on the truth?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبينهما من الفرق كما بين السماء والأرض، فحقيق بالعبد أن يتفكر أي الفريقين أحسن حالا فيسلك طريقه.",
+      "en": "Between them is the difference between heaven and earth; so a servant should consider which group is better off and follow its way.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنما يتذكر أولو الألباب، أصحاب العقول الرزينة الذين يعتبرون ويفهمون، نسأل الله أن يجعلنا منهم.",
+      "en": "Only those of understanding take heed, people of sound minds who learn lessons and understand; we ask Allah to make us among them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

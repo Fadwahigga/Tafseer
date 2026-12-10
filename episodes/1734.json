@@ -1,0 +1,60 @@
+{
+  "id": 1734,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:27",
+  "ayah_text_ar": "وَيَقُولُ ٱلَّذِينَ كَفَرُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ ءَايَةٌ مِّن رَّبِّهِۦ ۗ قُلْ إِنَّ ٱللَّهَ يُضِلُّ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَنْ أَنَابَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:27, retrieved 2026-12-10.",
+  "translation_en": "And those who disbelieved say, \"Why has a sign not been sent down to him from his Lord?\" Say, [O Muḥammad], \"Indeed, Allāh leaves astray whom He wills and guides to Himself whoever turns back [to Him] -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لولا أنزل عليه آية: لماذا لم تعط الآيات المقترحة؟ | تفسير الرعد (27)",
+  "title_en": "Why not a sign? Why the demanded miracles were withheld | Tafsir of Ar-Ra'd (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "فليست الهداية والضلال بأيديهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:27, 13:28, 13:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "If You wish, O Muhammad, I will give them what they asked for. ... Rather, open for them the door to repentance and mercy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويقول الذين كفروا لولا أنزل عليه آية من ربه، كما طلبوا أن يجعل الصفا ذهبا، فخير الله نبيه بين إجابتهم ثم العذاب إن كفروا، وبين باب التوبة.",
+      "en": "The disbelievers say: why has no sign been sent down to him? as when they asked that as-Safa become gold; Allah gave His Prophet the choice between granting it, with punishment if they then disbelieved, and the door of repentance.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال النبي: بل تفتح لهم باب التوبة والرحمة.",
+      "en": "The Prophet said: rather, open for them the door of repentance and mercy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل إن الله يضل من يشاء ويهدي إليه من أناب، فليست الهداية والضلال بأيديهم حتى يجعلوها متوقفة على الآيات.",
+      "en": "Say: Allah leaves astray whom He wills and guides to Himself whoever turns to Him; guidance and misguidance are not in their hands, to be made conditional on signs.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

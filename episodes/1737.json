@@ -1,0 +1,67 @@
+{
+  "id": 1737,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:30",
+  "ayah_text_ar": "كَذَٰلِكَ أَرْسَلْنَـٰكَ فِىٓ أُمَّةٍ قَدْ خَلَتْ مِن قَبْلِهَآ أُمَمٌ لِّتَتْلُوَا۟ عَلَيْهِمُ ٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَهُمْ يَكْفُرُونَ بِٱلرَّحْمَـٰنِ ۚ قُلْ هُوَ رَبِّى لَآ إِلَـٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ مَتَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:30, retrieved 2026-12-10.",
+  "translation_en": "Thus have We sent you to a community before which [other] communities have passed on so you might recite to them that which We revealed to you, while they disbelieve in the Most Merciful. Say, \"He is my Lord; there is no deity except Him. Upon Him I rely, and to Him is my return.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهم يكفرون بالرحمن: لماذا أنكروا هذا الاسم؟ | تفسير الرعد (30)",
+  "title_en": "They disbelieve in ar-Rahman: why that name? | Tafsir of Ar-Ra'd (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلست ببدع من الرسل ... بالقبول والشكر بل قابلوها بالإنكار والرد ... فهو ربي الذي رباني بنعمه منذ أوجدني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "We do not know Ar-Rahman Ar-Rahim!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذلك أرسلناك في أمة قد خلت من قبلها أمم، فلست بدعا من الرسل، تتلو عليهم ما أوحينا إليك.",
+      "en": "Thus We sent you to a nation before which other nations passed; you are not the first of the messengers, reciting to them what We revealed to you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم يكفرون بالرحمن، ولما كتب يوم الحديبية: بسم الله الرحمن الرحيم، قالوا: لا نعرف الرحمن الرحيم.",
+      "en": "Yet they disbelieve in ar-Rahman; on the day of al-Hudaybiyyah, when \"In the name of Allah, ar-Rahman, ar-Rahim\" was written, they said: we do not know ar-Rahman ar-Rahim.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم يقابلوا رحمته العظمى، إرسال الرسول وإنزال الكتاب، بالقبول والشكر، بل بالإنكار والرد.",
+      "en": "They did not meet His greatest mercy, sending the Messenger and revealing the Book, with acceptance and thanks, but with denial and rejection.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل هو ربي لا إله إلا هو، فهو ربي الذي رباني بنعمه، عليه توكلت في جميع أموري وإليه متاب، أرجع في عباداتي وحاجاتي.",
+      "en": "Say: He is my Lord, there is no god but Him; He nurtured me with His blessings; in Him I trust in all my affairs, and to Him I return in my worship and my needs.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

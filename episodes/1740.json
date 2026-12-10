@@ -1,0 +1,61 @@
+{
+  "id": 1740,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:33",
+  "ayah_text_ar": "أَفَمَنْ هُوَ قَآئِمٌ عَلَىٰ كُلِّ نَفْسٍۭ بِمَا كَسَبَتْ ۗ وَجَعَلُوا۟ لِلَّهِ شُرَكَآءَ قُلْ سَمُّوهُمْ ۚ أَمْ تُنَبِّـُٔونَهُۥ بِمَا لَا يَعْلَمُ فِى ٱلْأَرْضِ أَم بِظَـٰهِرٍ مِّنَ ٱلْقَوْلِ ۗ بَلْ زُيِّنَ لِلَّذِينَ كَفَرُوا۟ مَكْرُهُمْ وَصُدُّوا۟ عَنِ ٱلسَّبِيلِ ۗ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:33, retrieved 2026-12-10.",
+  "translation_en": "Then is He who is a maintainer of every soul, [knowing] what it has earned, [like any other]? But to Allāh they have attributed partners. Say, \"Name them. Or do you inform Him of that which He knows not upon the earth or of what is apparent [i.e., alleged] of speech?\" Rather, their [own] plan has been made attractive to those who disbelieve, and they have been averted from the way. And whomever Allāh sends astray - there will be for him no guide.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل سموهم: هل يعلم الله ما لا يعلمون؟ | تفسير الرعد (33)",
+  "title_en": "Say, name them: is there something Allah does not know? | Tafsir of Ar-Ra'd (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "علم بذلك بطلان دعوى الشريك له ... غاية ما يمكن من دعوى الشريك له تعالى أنه بظاهر أقوالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah is the guard and watcher over every living soul ... while Ad-Dahhak and Qatadah said, false words"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفمن هو قائم على كل نفس بما كسبت، رقيب على كل نفس يعلم خيرها وشرها، كالأصنام التي لا تسمع ولا تبصر؟",
+      "en": "Is He who stands over every soul and what it earns, watching each one and knowing its good and evil, like idols that neither hear nor see?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعلوا لله شركاء، قل سموهم، أم تنبئونه بما لا يعلم في الأرض؟ فإذا كان لا يعلم له شريكا علم بطلان دعواهم.",
+      "en": "Yet they assign partners to Allah; say: name them, or will you inform Him of something on earth He does not know? If He knows of no partner, their claim is plainly false.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أم بظاهر من القول، أي غاية دعواهم ظاهر أقوالهم بلا حقيقة؛ بل زين للذين كفروا مكرهم وصدوا عن السبيل، ومن يضلل الله فما له من هاد.",
+      "en": "Or is it merely outward words, their claim being only their words with no reality? Rather, their scheming was made fair to the disbelievers and they were barred from the path; whom Allah leaves astray has no guide.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

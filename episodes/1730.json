@@ -1,0 +1,61 @@
+{
+  "id": 1730,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:23",
+  "ayah_text_ar": "جَنَّـٰتُ عَدْنٍ يَدْخُلُونَهَا وَمَن صَلَحَ مِنْ ءَابَآئِهِمْ وَأَزْوَٰجِهِمْ وَذُرِّيَّـٰتِهِمْ ۖ وَٱلْمَلَـٰٓئِكَةُ يَدْخُلُونَ عَلَيْهِم مِّن كُلِّ بَابٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:23, retrieved 2026-12-10.",
+  "translation_en": "Gardens of perpetual residence; they will enter them with whoever were righteous among their forefathers, their spouses and their descendants. And the angels will enter upon them from every gate, [saying],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنات عدن: من يدخلها معهم؟ | تفسير الرعد (23)",
+  "title_en": "Gardens of Eden: who enters them along with them? | Tafsir of Ar-Ra'd (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولا يبغون عنها حولا ... يهنئونهم بالسلامة وكرامة الله لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:20, 13:21, 13:22, 13:23, 13:24",
+      "retrieved": "2026-12-10",
+      "excerpt": "indicates continuous residence ... without decreasing the grade of those who are higher up"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جنات عدن، إقامة لا يزولون عنها ولا يبغون عنها حولا، لأنهم لا يرون فوقها غاية.",
+      "en": "Gardens of Eden, of everlasting stay, which they will never leave nor wish to leave, for they see nothing beyond them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يدخلونها ومن صلح من آبائهم وأزواجهم وذرياتهم، فيجمعهم الله بأحبابهم لتقر أعينهم، ويرفع درجة الأدنى إلى الأعلى من غير أن ينقص الأعلى.",
+      "en": "They enter them with the righteous among their fathers, spouses and offspring; Allah gathers them with their loved ones to delight their eyes, raising the lower to the higher without lowering the higher.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والملائكة يدخلون عليهم من كل باب، يهنئونهم بالسلامة وكرامة الله لهم.",
+      "en": "And the angels enter upon them from every gate, congratulating them on their safety and on Allah's honour to them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
