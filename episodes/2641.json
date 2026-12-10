@@ -1,0 +1,67 @@
+{
+  "id": 2641,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:46",
+  "ayah_text_ar": "أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَتَكُونَ لَهُمْ قُلُوبٌ يَعْقِلُونَ بِهَآ أَوْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۖ فَإِنَّهَا لَا تَعْمَى ٱلْأَبْصَـٰرُ وَلَـٰكِن تَعْمَى ٱلْقُلُوبُ ٱلَّتِى فِى ٱلصُّدُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:46, retrieved 2026-12-11.",
+  "translation_en": "So have they not traveled through the earth and have hearts by which to reason and ears by which to hear? For indeed, it is not eyes that are blinded, but blinded are the hearts which are within the breasts.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولكن تعمى القلوب التي في الصدور | تفسير الحج (46)",
+  "title_en": "It is the hearts that go blind | Tafsir of Al-Hajj (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأبدانهم وقلوبهم ... آيات الله ويتأملون بها مواقع عبره ... وإلا فمجرد نظر العين، وسماع الأذن ... الخالي من التفكر والاعتبار، غير مفيد ... أي: هذا العمى الضار في الدين، عمى القلب عن الحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:42, 22:43, 22:44, 22:45, 22:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, the blind person is not the one whose eyes cannot see, but rather the one who has no insight."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفلم يسيروا في الأرض بأبدانهم وقلوبهم، فتكون لهم قلوب يعقلون بها آيات الله",
+      "en": "Have they not travelled the land in body and heart, to gain hearts that understand Allah's signs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمجرد نظر العين وسماع الأذن، بلا تفكر واعتبار، غير مفيد",
+      "en": "Mere seeing and hearing, without reflection or taking lessons, is of no use",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإنها لا تعمى الأبصار ولكن تعمى القلوب: فالأعمى من لا بصيرة له",
+      "en": "It is not the eyes that go blind but the hearts: the blind one is he who has no insight",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعمى القلب عن الحق هو العمى الضار في الدين",
+      "en": "Blindness of the heart to truth is the blindness that harms one's religion",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

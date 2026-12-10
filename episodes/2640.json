@@ -1,0 +1,67 @@
+{
+  "id": 2640,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:45",
+  "ayah_text_ar": "فَكَأَيِّن مِّن قَرْيَةٍ أَهْلَكْنَـٰهَا وَهِىَ ظَالِمَةٌ فَهِىَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا وَبِئْرٍ مُّعَطَّلَةٍ وَقَصْرٍ مَّشِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:45, retrieved 2026-12-11.",
+  "translation_en": "And how many a city did We destroy while it was committing wrong - so it is [now] fallen into ruin - and [how many] an abandoned well and [how many] a lofty palace.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبئر معطلة وقصر مشيد | تفسير الحج (45)",
+  "title_en": "An abandoned well and a lofty palace | Tafsir of Al-Hajj (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأصبحت خرابا بعد أن كانت عامرة ... قد كان يزدحم عليه الخلق ... ففقد أهله، وعدم منه الوارد والصادر ... فحين جاءهم أمر الله، لم يغن عنهم شيئا ... قد صاروا عبرة لمن اعتبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:42, 22:43, 22:44, 22:45, 22:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means whitened with plaster. ... Others said that it means high and impenetrable fortresses."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكأين من قرية أهلكناها وهي ظالمة بكفرها، فهي خاوية على عروشها: خراب بعد العمران",
+      "en": "How many a town We destroyed for its wrongdoing, now fallen on its roofs: ruined after it had thrived",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبئر معطلة: كان يزدحم عليها الخلق، ففقد أهلها، وعدم منها الوارد والصادر",
+      "en": "And an abandoned well: once crowded with people, now its folk are gone and no one comes or goes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقصر مشيد: قال عكرمة: مجصص، وقيل: المنيف الحصين، والأقوال متقاربة",
+      "en": "And a lofty palace: Ikrimah said plastered white, others said high and fortified; the views are close",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فحين جاءهم أمر الله لم يغن عنهم شيئا، فصاروا عبرة لمن اعتبر",
+      "en": "When Allah's command came, it availed them nothing, and they became a lesson for those who reflect",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

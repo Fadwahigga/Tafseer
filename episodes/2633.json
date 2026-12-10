@@ -1,0 +1,68 @@
+{
+  "id": 2633,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:38",
+  "ayah_text_ar": "۞ إِنَّ ٱللَّهَ يُدَٰفِعُ عَنِ ٱلَّذِينَ ءَامَنُوٓا۟ ۗ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ خَوَّانٍ كَفُورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:38, retrieved 2026-12-11.",
+  "translation_en": "Indeed, Allāh defends those who have believed. Indeed, Allāh does not like everyone treacherous and ungrateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله يدافع عن الذين آمنوا | تفسير الحج (38)",
+  "title_en": "Allah defends the believers | Tafsir of Al-Hajj (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن الله يدافع عنهم كل مكروه ... من شر الكفار، وشر وسوسة الشيطان، وشرور أنفسهم ... كل مؤمن له من هذه المدافعة والفضيلة بحسب إيمانه، فمستقل ومستكثر ... أي: خائن في أمانته التي حمله الله إياها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "Here Allah tells us that He defends His servants who put their trust in Him and turn to Him in repentance; ... and ingratitude is to deny the blessings,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله يدافع عن الذين آمنوا كل مكروه وشر، من الكفار ووسوسة الشيطان وشرور أنفسهم",
+      "en": "Allah defends the believers from every harm and evil: from disbelievers, Satan's whispers and their own souls",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكل مؤمن من هذه المدافعة بحسب إيمانه، فمستقل ومستكثر",
+      "en": "Each believer receives this defence in proportion to his faith, some less and some more",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يدافع عن عباده المتوكلين عليه المنيبين إليه، كقوله: أليس الله بكاف عبده",
+      "en": "Ibn Kathir: He defends His servants who rely on Him and turn to Him, as in: is Allah not enough for His servant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله لا يحب كل خوان كفور: خائن في الأمانة، جاحد للنعم",
+      "en": "Allah does not love any treacherous ingrate: one who betrays trusts and denies blessings",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

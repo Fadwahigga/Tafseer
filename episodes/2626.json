@@ -1,0 +1,74 @@
+{
+  "id": 2626,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:31",
+  "ayah_text_ar": "حُنَفَآءَ لِلَّهِ غَيْرَ مُشْرِكِينَ بِهِۦ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَكَأَنَّمَا خَرَّ مِنَ ٱلسَّمَآءِ فَتَخْطَفُهُ ٱلطَّيْرُ أَوْ تَهْوِى بِهِ ٱلرِّيحُ فِى مَكَانٍ سَحِيقٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:31, retrieved 2026-12-11.",
+  "translation_en": "Inclining [only] to Allāh, not associating [anything] with Him. And he who associates with Allāh - it is as though he had fallen from the sky and was snatched by the birds or the wind carried him down into a remote place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكأنما خر من السماء | تفسير الحج (31)",
+  "title_en": "As if he fell from the sky | Tafsir of Al-Hajj (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: مقبلين عليه وعلى عبادته، معرضين عما سواه ... أي: سقط منها ... فالإيمان بمنزلة السماء، محفوظة مرفوعة ... عرضة للآفات والبليات ... تخطفته الشياطين من كل جانب، ومزقوه، وأذهبوا عليه دينه ودنياه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:28, 22:29, 22:30, 22:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then Allah gives a likeness of the idolator in his misguidance and being doomed and being far away from true guidance,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حنفاء لله: مقبلين عليه وعلى عبادته، معرضين عما سواه، غير مشركين به",
+      "en": "Devoted to Allah: turning to Him and His worship, away from all else, associating none with Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن يشرك بالله فكأنما خر من السماء فتخطفه الطير أو تهوي به الريح في مكان سحيق",
+      "en": "Whoever associates with Allah is as if he fell from the sky and birds snatched him, or the wind hurled him far away",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالإيمان كالسماء محفوظة مرفوعة، ومن تركه كالساقط منها، عرضة للآفات",
+      "en": "Faith is like the sky, protected and raised; whoever leaves it is like one falling from it, exposed to every harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كذلك المشرك تتخطفه الشياطين من كل جانب، فتذهب عليه دينه ودنياه",
+      "en": "So the idolater is snatched by devils from every side, robbing him of his religion and his world",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مثل للمشرك في ضلاله وهلاكه وبعده عن الهدى",
+      "en": "Ibn Kathir: a parable of the idolater in his error, ruin and distance from guidance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

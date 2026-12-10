@@ -1,0 +1,67 @@
+{
+  "id": 2629,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:34",
+  "ayah_text_ar": "وَلِكُلِّ أُمَّةٍ جَعَلْنَا مَنسَكًا لِّيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَـٰمِ ۗ فَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ فَلَهُۥٓ أَسْلِمُوا۟ ۗ وَبَشِّرِ ٱلْمُخْبِتِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:34, retrieved 2026-12-11.",
+  "translation_en": "And for every [religious] community We have appointed a rite [of sacrifice] that they may mention the name of Allāh over what He has provided for them of [sacrificial] animals. For your god is one God, so to Him submit. And, [O Muḥammad], give good tidings to the humble [before their Lord]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإلهكم إله واحد فله أسلموا | تفسير الحج (34)",
+  "title_en": "Your God is One, so submit to Him | Tafsir of Al-Hajj (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "والحكمة في جعل الله لكل أمة منسكا، لإقامة ذكره، والالتفات لشكره ... وإن اختلفت أجناس الشرائع، فكلها متفقة على هذا الأصل ... أي: انقادوا واستسلموا له لا لغيره ... والمخبت: الخاضع لربه، المستسلم لأمره، المتواضع لعباده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:34, 22:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "brought two fat, horned rams; he said Bismillah and Allahu Akbar,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولكل أمة جعلنا منسكا: لإقامة ذكر الله والالتفات لشكره",
+      "en": "For every nation We appointed a rite: to establish Allah's remembrance and turn to thanking Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: ضحى النبي ﷺ بكبشين أملحين أقرنين، سمى وكبر",
+      "en": "In the Two Sahihs: the Prophet sacrificed two fat, horned rams, saying Bismillah and Allahu Akbar",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإلهكم إله واحد: وإن اختلفت الشرائع، فكلها متفقة على توحيده",
+      "en": "Your God is One God: though the laws differ, all agree on His oneness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فله أسلموا: انقادوا له لا لغيره، وبشر المخبتين: الخاضعين لربهم المتواضعين لعباده",
+      "en": "So submit to Him alone; and give good news to the humble: submissive to their Lord, modest with His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

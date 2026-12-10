@@ -1,0 +1,60 @@
+{
+  "id": 2652,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:57",
+  "ayah_text_ar": "وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَا فَأُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ مُّهِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:57, retrieved 2026-12-11.",
+  "translation_en": "And they who disbelieved and denied Our signs - for those there will be a humiliating punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأولئك لهم عذاب مهين | تفسير الحج (57)",
+  "title_en": "For them is a humiliating punishment | Tafsir of Al-Hajj (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكذبوا بآياته الهادية للحق والصواب فأعرضوا عنها، أو عاندوها ... كما استهانوا برسله وآياته، أهانهم الله بالعذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:55, 22:56, 22:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, their hearts rejected and denied the truth; ... and were too proud to follow them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين كفروا وكذبوا بآياتنا الهادية للحق، فأعرضوا عنها أو عاندوها",
+      "en": "Those who disbelieve and deny Our signs that guide to truth, turning away from them or defying them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كفرت قلوبهم بالحق، واستكبروا عن اتباع الرسل",
+      "en": "Ibn Kathir: their hearts rejected the truth and they were too proud to follow the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأولئك لهم عذاب مهين: كما استهانوا برسله وآياته، أهانهم الله بالعذاب",
+      "en": "For them is a humiliating punishment: as they belittled His messengers and signs, Allah humiliates them with punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

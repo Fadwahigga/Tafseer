@@ -1,0 +1,74 @@
+{
+  "id": 2625,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:30",
+  "ayah_text_ar": "ذَٰلِكَ وَمَن يُعَظِّمْ حُرُمَـٰتِ ٱللَّهِ فَهُوَ خَيْرٌ لَّهُۥ عِندَ رَبِّهِۦ ۗ وَأُحِلَّتْ لَكُمُ ٱلْأَنْعَـٰمُ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ ۖ فَٱجْتَنِبُوا۟ ٱلرِّجْسَ مِنَ ٱلْأَوْثَـٰنِ وَٱجْتَنِبُوا۟ قَوْلَ ٱلزُّورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:30, retrieved 2026-12-11.",
+  "translation_en": "That [has been commanded], and whoever honors the sacred ordinances of Allāh - it is best for him in the sight of his Lord. And permitted to you are the grazing livestock, except what is recited to you. So avoid the uncleanliness of idols and avoid false statement,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن يعظم حرمات الله | تفسير الحج (30)",
+  "title_en": "Whoever honours Allah's sacred limits | Tafsir of Al-Hajj (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "وحرمات الله: كل ماله حرمة، وأمر باحترامه ... كالمناسك كلها، وكالحرم والإحرام، وكالهدايا ... ومن ذلك شهادة الزور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:28, 22:29, 22:30, 22:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, whoever avoids disobeying Him and does not transgress that which is sacred, and regards committing sin as a very serious matter, ... the prohibition of Al ... blood, the flesh of swine, ... Shall I not tell you about the worst of major sins"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يعظم حرمات الله، وهي كل ما أمر باحترامه كالمناسك والحرم والإحرام والهدايا",
+      "en": "Whoever honours Allah's sacred things: all He ordered respected, like the rites, the Sanctuary, ihram and offerings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من اجتنب معاصيه، واستعظم الوقوع فيها، فهو خير له عند ربه",
+      "en": "Ibn Kathir: whoever avoids disobeying Him and counts sin as grave, that is better for him with his Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأحلت لكم الأنعام إلا ما يتلى عليكم: كالميتة والدم ولحم الخنزير",
+      "en": "Livestock are lawful for you except what is recited to you: such as carrion, blood and swine",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاجتنبوا الرجس من الأوثان، واجتنبوا قول الزور، ومنه شهادة الزور",
+      "en": "So shun the filth of idols and shun false speech, which includes false testimony",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: ألا أنبئكم بأكبر الكبائر؟ الإشراك بالله وعقوق الوالدين، ألا وقول الزور",
+      "en": "In the Two Sahihs: shall I tell you the worst of major sins? Associating others with Allah, disobeying parents, and false speech",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

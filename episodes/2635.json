@@ -1,0 +1,74 @@
+{
+  "id": 2635,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:40",
+  "ayah_text_ar": "ٱلَّذِينَ أُخْرِجُوا۟ مِن دِيَـٰرِهِم بِغَيْرِ حَقٍّ إِلَّآ أَن يَقُولُوا۟ رَبُّنَا ٱللَّهُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌ وَصَلَوَٰتٌ وَمَسَـٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللَّهِ كَثِيرًا ۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓ ۗ إِنَّ ٱللَّهَ لَقَوِىٌّ عَزِيزٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:40, retrieved 2026-12-11.",
+  "translation_en": "[They are] those who have been evicted from their homes without right - only because they say, \"Our Lord is Allāh.\" And were it not that Allāh checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allāh is much mentioned [i.e., praised]. And Allāh will surely support those who support Him [i.e., His cause]. Indeed, Allāh is Powerful and Exalted in Might.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولينصرن الله من ينصره | تفسير الحج (40)",
+  "title_en": "Allah will surely help those who help Him | Tafsir of Al-Hajj (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إلا أنهم وحدوا الله، وعبدوه مخلصين له الدين ... أي: لهدمت هذه المعابد الكبار، لطوائف أهل الكتاب، معابد اليهود والنصارى، والمساجد للمسلمين ... فدل هذا، أن الجهاد مشروع، لأجل دفع الصائل والمؤذي ... وأن المقصود منه إقامة دين الله ... أي: كامل القوة، عزيز لا يرام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:39, 22:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "They were driven out of Makkah to Al ... unjustly, i.e., Muhammad"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين أخرجوا من ديارهم بغير حق، إلا أن يقولوا ربنا الله، أي إلا أنهم وحدوا الله",
+      "en": "Those driven from their homes unjustly, only for saying our Lord is Allah, meaning only for affirming His oneness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: أخرجوا من مكة إلى المدينة بغير حق، يعني محمدا ﷺ وأصحابه",
+      "en": "Ibn Abbas said: they were driven unjustly from Makkah to Madinah, meaning Muhammad and his Companions",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولولا دفع الله الناس بعضهم ببعض لهدمت صوامع وبيع وصلوات ومساجد يذكر فيها اسم الله كثيرا",
+      "en": "Were it not for Allah checking people by one another, monasteries, churches, synagogues and mosques would have been demolished",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالجهاد مشروع لدفع الصائل المؤذي، ومقصود لإقامة دين الله",
+      "en": "So jihad is prescribed to repel aggressors, and its aim is establishing Allah's religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولينصرن الله من ينصره، إن الله لقوي عزيز: كامل القوة، لا يرام",
+      "en": "Allah will surely help those who help Him; Allah is Strong and Mighty: perfect in power, beyond reach",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

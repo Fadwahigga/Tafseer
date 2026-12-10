@@ -1,0 +1,67 @@
+{
+  "id": 2630,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:35",
+  "ayah_text_ar": "ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ وَٱلصَّـٰبِرِينَ عَلَىٰ مَآ أَصَابَهُمْ وَٱلْمُقِيمِى ٱلصَّلَوٰةِ وَمِمَّا رَزَقْنَـٰهُمْ يُنفِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:35, retrieved 2026-12-11.",
+  "translation_en": "Who, when Allāh is mentioned, their hearts are fearful, and [to] the patient over what has afflicted them, and the establishers of prayer and those who spend from what We have provided them.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا ذكر الله وجلت قلوبهم | تفسير الحج (35)",
+  "title_en": "When Allah is mentioned, their hearts tremble | Tafsir of Al-Hajj (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: خوفا وتعظيما، فتركوا لذلك المحرمات ... من البأساء والضراء ... محتسبين ثوابه ... فيا أيها المرزوق من فضل الله، أنفق مما رزقك الله، ينفق الله عليك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:34, 22:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "They spend on their families and servants, and on the poor and needy; ... This is in contrast to the hypocrites,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين إذا ذكر الله وجلت قلوبهم خوفا وتعظيما، فتركوا المحرمات",
+      "en": "Whose hearts tremble when Allah is mentioned, out of fear and reverence, so they leave what is forbidden",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والصابرين على ما أصابهم من البأساء والضراء، محتسبين ثوابه",
+      "en": "And patient with what befalls them of hardship and harm, seeking His reward",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والمقيمي الصلاة، ومما رزقناهم ينفقون على أهليهم والفقراء، بخلاف المنافقين",
+      "en": "Who establish prayer and spend from Our provision on families and the poor, unlike the hypocrites",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيا أيها المرزوق من فضل الله، أنفق مما رزقك الله، ينفق الله عليك",
+      "en": "So you who are provided by Allah's grace, spend from it, and Allah will spend on you",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

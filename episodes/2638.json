@@ -1,0 +1,60 @@
+{
+  "id": 2638,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:43",
+  "ayah_text_ar": "وَقَوْمُ إِبْرَٰهِيمَ وَقَوْمُ لُوطٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:43, retrieved 2026-12-11.",
+  "translation_en": "And the people of Abraham and the people of Lot.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقوم إبراهيم وقوم لوط | تفسير الحج (43)",
+  "title_en": "The people of Ibrahim and of Lut | Tafsir of Al-Hajj (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلست بأول رسول كذب ... فليعتبر بهم هؤلاء المكذبون ... فإنهم ليسوا خيرا منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:42, 22:43, 22:44, 22:45, 22:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, despite all the clear signs and evidence that they brought."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقوم إبراهيم وقوم لوط كذبوا رسلهم، كما كذبك قومك",
+      "en": "The people of Ibrahim and of Lut denied their messengers, as your people deny you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مع ما جاؤوا به من الآيات والبينات",
+      "en": "Ibn Kathir: despite all the clear signs and evidence they brought",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فليعتبر بهم هؤلاء المكذبون، فإنهم ليسوا خيرا منهم",
+      "en": "So let these deniers take a lesson from them, for they are no better",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
