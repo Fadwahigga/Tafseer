@@ -1,0 +1,63 @@
+{
+  "id": 1098,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:144",
+  "ayah_text_ar": "قَالَ يَـٰمُوسَىٰٓ إِنِّى ٱصْطَفَيْتُكَ عَلَى ٱلنَّاسِ بِرِسَـٰلَـٰتِى وَبِكَلَـٰمِى فَخُذْ مَآ ءَاتَيْتُكَ وَكُن مِّنَ ٱلشَّـٰكِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:144, retrieved 2026-12-10.",
+  "translation_en": "[Allāh] said, \"O Moses, I have chosen you over the people with My messages and My words [to you]. So take what I have given you and be among the grateful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني اصطفيتك على الناس برسالاتي وبكلامي | تفسير الأعراف (144)",
+  "title_en": "Chosen with My messages and My speech | Tafsir of Al-A'raf (144)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:144/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:144",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: اخترتك واجتبيتك وفضلتك وخصصتك بفضائل عظيمة، ومناقب جليلة ... وهذه فضيلة اختص بها موسى الكليم، وعرف بها من بين إخوانه من المرسلين ... وخذ ما آتيتك من الأمر والنهي بانشراح صدر، وتلقه بالقبول والانقياد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:144/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:144, 7:145",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that He spoke to Musa directly and informed him that He has chosen him above the people of his time, by His Message and by speaking to him. ... After Muhammad ﷺ, the next in rank of honor and virtue is Ibrahim upon him be peace,, then Musa, son of `Imran, who spoke to the Most Beneficent directly. ... for it and do not ask for what is beyond your capacity to bear."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا موسى إني اصطفيتك على الناس: اخترتك واجتبيتك وفضلتك وخصصتك بفضائل عظيمة ومناقب جليلة، برسالاتي التي لا أخص بها إلا أفضل الخلق، وبكلامي إياك من غير واسطة.",
+      "en": "O Musa, I have chosen you over the people: selected you, elected you, preferred you and singled you out with great merits and noble distinctions, with My messages, which I grant only to the best of creation, and with My speaking to you without an intermediary.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه فضيلة اختص بها موسى الكليم وعرف بها من بين إخوانه من المرسلين؛ والمراد أهل زمانه، فإن محمدا سيد ولد آدم أولهم وآخرهم، ثم إبراهيم الخليل، ثم موسى بن عمران كليم الرحمن.",
+      "en": "This is a merit particular to Musa, who spoke with Allah, by which he is known among his brother messengers; the people meant are those of his time, for Muhammad is the master of the children of Adam, first and last, then Ibrahim the intimate friend, then Musa son of Imran who spoke with the Most Merciful.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فخذ ما آتيتك من النعم، وما آتيتك من الأمر والنهي بانشراح صدر، وتلقه بالقبول والانقياد، وكن من الشاكرين لله على ما خصك وفضلك، ولا تسأل ما لا طاقة لك به.",
+      "en": "So take what I have given you of favours, and the commands and prohibitions I have given you, with an open heart, receive them with acceptance and submission, and be among those grateful to Allah for what He singled you out with, and do not ask for what you cannot bear.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

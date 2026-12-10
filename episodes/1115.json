@@ -1,0 +1,61 @@
+{
+  "id": 1115,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:161",
+  "ayah_text_ar": "وَإِذْ قِيلَ لَهُمُ ٱسْكُنُوا۟ هَـٰذِهِ ٱلْقَرْيَةَ وَكُلُوا۟ مِنْهَا حَيْثُ شِئْتُمْ وَقُولُوا۟ حِطَّةٌ وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًا نَّغْفِرْ لَكُمْ خَطِيٓـَٔـٰتِكُمْ ۚ سَنَزِيدُ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:161, retrieved 2026-12-10.",
+  "translation_en": "And [mention, O Muḥammad], when it was said to them, \"Dwell in this city [i.e., Jerusalem] and eat from it wherever you will and say, 'Relieve us of our burdens [i.e., sins],' and enter the gate bowing humbly; We will [then] forgive you your sins. We will increase the doers of good [in goodness and reward].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذ قيل لهم اسكنوا هذه القرية وقولوا حطة | تفسير الأعراف (161)",
+  "title_en": "Enter the gate humbly and say: relieve us | Tafsir of Al-A'raf (161)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:161/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:161",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهي (إيلياء) ... أي: خاضعين لربكم مستكينين لعزته، شاكرين لنعمته، فأمرهم بالخضوع، وسؤال المغفرة ... ووعدهم على ذلك مغفرة ذنوبهم والثواب العاجل والآجل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:161/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:159, 7:160, 7:161, 7:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "And they fall down on their faces weeping and it increases their humility.)17:107-109"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذ قيل لهم اسكنوا هذه القرية، أي ادخلوها لتكون وطنا لكم ومسكنا، وهي إيلياء، وكلوا منها حيث شئتم: قرية كانت كثيرة الأشجار غزيرة الثمار رغيدة العيش، فلذلك أمرهم الله أن يأكلوا منها حيث شاءوا.",
+      "en": "When they were told: dwell in this town, enter it to be your home and dwelling, and it is Iliya, Jerusalem, and eat from it wherever you wish: a town rich in trees, abundant in fruit and easy in living, which is why Allah told them to eat from it wherever they wished.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقولوا حين تدخلون الباب: حطة، أي احطط عنا خطايانا واعف عنا، وادخلوا الباب سجدا، أي خاضعين لربكم مستكينين لعزته شاكرين لنعمته؛ فأمرهم بالخضوع وسؤال المغفرة.",
+      "en": "And say as you enter the gate: relieve us, that is, lift our sins from us and pardon us, and enter the gate bowing, humble before your Lord, lowly before His might and thankful for His favour; so He commanded them humility and the asking of forgiveness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ووعدهم على ذلك مغفرة ذنوبهم والثواب العاجل والآجل: نغفر لكم خطيئاتكم، سنزيد المحسنين من خير الدنيا والآخرة؛ وذكر ابن كثير هنا من أهل الكتاب من إذا تلي عليهم القرآن يخرون للأذقان سجدا.",
+      "en": "For this He promised them forgiveness of their sins and reward now and later: We will forgive you your sins and increase the doers of good in the good of both worlds; Ibn Kathir cites here those of the People of the Book who fall prostrate on their faces when the Quran is recited to them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

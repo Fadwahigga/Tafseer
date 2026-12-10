@@ -1,0 +1,61 @@
+{
+  "id": 1107,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:153",
+  "ayah_text_ar": "وَٱلَّذِينَ عَمِلُوا۟ ٱلسَّيِّـَٔاتِ ثُمَّ تَابُوا۟ مِنۢ بَعْدِهَا وَءَامَنُوٓا۟ إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:153, retrieved 2026-12-10.",
+  "translation_en": "But those who committed misdeeds and then repented after them and believed - indeed your Lord, thereafter, is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين عملوا السيئات ثم تابوا من بعدها وآمنوا | تفسير الأعراف (153)",
+  "title_en": "Repentance after sin: forgiven and shown mercy | Tafsir of Al-A'raf (153)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:153/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:153",
+      "retrieved": "2026-12-10",
+      "excerpt": "بأن ندموا على ما مضى، وأقلعوا عنها، وعزموا على أن لا يعودوا ... لَغَفُورٌ يغفر السيئات ويمحوها، ولو كانت قراب الأرض رَحِيمٌ بقبول التوبة، والتوفيق لأفعال الخير وقبولها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:153/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:152, 7:153",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah tells His servants that He accepts repentance from His servants for any sin, even Shirk, Kufr, hypocrisy and disobedience. ... `Abdullah recited this Ayah ten times, neither allowing nor disallowing it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين عملوا السيئات من شرك وكبائر وصغائر، ثم تابوا من بعدها بأن ندموا على ما مضى وأقلعوا عنها وعزموا على أن لا يعودوا، وآمنوا بالله وبما أوجب الله من الإيمان به.",
+      "en": "Those who do evil deeds, shirk, major sins and minor ones, then repent after them by regretting what has passed, giving them up and resolving not to return, and believe in Allah and in what Allah has made it obligatory to believe.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يتم الإيمان إلا بأعمال القلوب والجوارح؛ إن ربك من بعدها، أي بعد حالة التوبة من السيئات والرجوع إلى الطاعات، لغفور يغفر السيئات ويمحوها ولو كانت قراب الأرض، رحيم بقبول التوبة والتوفيق لأفعال الخير.",
+      "en": "Faith is complete only with the deeds of the heart and the limbs; your Lord, after that, after the state of repenting from sins and returning to obedience, is Forgiving, wiping out sins even if they fill the earth, and Merciful in accepting repentance and enabling good deeds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وروى ابن أبي حاتم أن عبد الله بن مسعود سئل عن رجل زنى بامرأة ثم تزوجها، فتلا هذه الآية: والذين عملوا السيئات ثم تابوا من بعدها وآمنوا، تلاها عشر مرات، لا يأمر بها ولا ينهى عنها.",
+      "en": "Ibn Abi Hatim reported that Abdullah ibn Masud was asked about a man who committed fornication with a woman and then married her; he recited this verse, those who do evil deeds then repent after them and believe, ten times over, neither permitting it nor forbidding it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

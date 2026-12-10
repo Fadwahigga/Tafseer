@@ -1,0 +1,71 @@
+{
+  "id": 1117,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:163",
+  "ayah_text_ar": "وَسْـَٔلْهُمْ عَنِ ٱلْقَرْيَةِ ٱلَّتِى كَانَتْ حَاضِرَةَ ٱلْبَحْرِ إِذْ يَعْدُونَ فِى ٱلسَّبْتِ إِذْ تَأْتِيهِمْ حِيتَانُهُمْ يَوْمَ سَبْتِهِمْ شُرَّعًا وَيَوْمَ لَا يَسْبِتُونَ ۙ لَا تَأْتِيهِمْ ۚ كَذَٰلِكَ نَبْلُوهُم بِمَا كَانُوا۟ يَفْسُقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:163, retrieved 2026-12-10.",
+  "translation_en": "And ask them about the town that was by the sea - when they transgressed in [the matter of] the sabbath - when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them. Thus did We give them trial because they were defiantly disobedient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واسألهم عن القرية التي كانت حاضرة البحر | تفسير الأعراف (163)",
+  "title_en": "The Sabbath town by the sea | Tafsir of Al-A'raf (163)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:163/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:163",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على ساحله في حال تعديهم وعقاب اللّه إياهم ... أي: كثيرة طافية على وجه البحر ... فكانوا يحفرون لها حفرا، وينصبون لها الشباك ... وكثر فيهم ذلك، وانقسموا ثلاث فرق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:163/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:163",
+      "retrieved": "2026-12-10",
+      "excerpt": "A village called Aylah between Madyan and At-Tur (which is in Sinai). ... visible on top of the water, according to Ad-Dahhak who reported it from Ibn `Abbas. ... Therefore, these were a people who used a trick to violate Allah's prohibitions, taking an action that seemed legal on the surface. ... (Do not repeat what the Jews committed, and violate Allah's prohibitions using deceitful tricks.) This Hadith has a reasonable chain."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واسألهم، أي اسأل بني إسرائيل، عن القرية التي كانت حاضرة البحر، أي على ساحله، في حال تعديهم وعقاب الله إياهم؛ قال ابن عباس: هي أيلة بين مدين والطور، وكذا قال عكرمة ومجاهد وقتادة.",
+      "en": "And ask them, the Children of Israel, about the town that was by the sea, on its shore, at the time of their transgression and Allah's punishment of them; Ibn Abbas said it was Aylah, between Madyan and the Mount, and so said Ikrimah, Mujahid and Qatadah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إذ يعدون في السبت، وكان الله قد أمرهم أن يعظموه ولا يصيدوا فيه، فابتلاهم: كانت الحيتان تأتيهم يوم سبتهم شرعا، أي كثيرة طافية على وجه البحر، ويوم لا يسبتون لا تأتيهم: تذهب في البحر فلا يرون منها شيئا.",
+      "en": "When they transgressed on the Sabbath; Allah had commanded them to honour it and not fish on it, and He tested them: the fish came to them on their Sabbath openly, in numbers, floating on the surface, and on the day they kept no Sabbath they did not come, but went down out of sight.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كذلك نبلوهم بما كانوا يفسقون: ففسقهم هو الذي أوجب أن يبتليهم الله، ولو لم يفسقوا لعافاهم؛ فتحيلوا على الصيد: يحفرون لها حفرا وينصبون الشباك، فإذا وقعت فيها يوم السبت تركوها، فإذا جاء الأحد أخذوها.",
+      "en": "Thus We tried them because they were defiant: their defiance brought this trial, and had they not been defiant He would have spared them; so they schemed: digging pits and setting nets, leaving the fish caught on the Sabbath and taking them on Sunday.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وروى ابن بطة عن أبي هريرة أن رسول الله قال: لا ترتكبوا ما ارتكبت اليهود فتستحلوا محارم الله بأدنى الحيل، وإسناده لا بأس به؛ وكثر ذلك فيهم وانقسموا ثلاث فرق.",
+      "en": "Ibn Battah reported from Abu Hurayrah that the Messenger of Allah said: do not commit what the Jews committed, making Allah's prohibitions lawful by the flimsiest of tricks; its chain is acceptable. This spread among them, and they split into three groups.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

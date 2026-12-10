@@ -1,0 +1,61 @@
+{
+  "id": 1113,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:159",
+  "ayah_text_ar": "وَمِن قَوْمِ مُوسَىٰٓ أُمَّةٌ يَهْدُونَ بِٱلْحَقِّ وَبِهِۦ يَعْدِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:159, retrieved 2026-12-10.",
+  "translation_en": "And among the people of Moses is a community which guides by truth and by it establishes justice.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن قوم موسى أمة يهدون بالحق وبه يعدلون | تفسير الأعراف (159)",
+  "title_en": "A community guiding by truth and judging with it | Tafsir of Al-A'raf (159)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:159/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:159",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يهدون به الناس في تعليمهم إياهم وفتواهم لهم، ويعدلون به بينهم في الحكم بينهم، بقضاياهم ... فذكر تعالى أن منهم طائفة مستقيمة هادية مهدية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:159/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:159, 7:160, 7:161, 7:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "(A party of the people of the Scripture stand for the right, they recite the verses of Allah during the hours of the night, prostrating themselves in prayer) 3:113, ... These will be given their reward twice over, because they are patient.)28:52-54, and,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن قوم موسى أمة، أي جماعة، يهدون بالحق وبه يعدلون: يهدون به الناس في تعليمهم إياهم وفتواهم لهم، ويعدلون به بينهم في الحكم في قضاياهم، كما قال: وجعلنا منهم أئمة يهدون بأمرنا لما صبروا.",
+      "en": "Among the people of Musa is a community, a group, who guide by the truth and judge by it: they guide people by it in teaching them and giving them rulings, and they judge justly by it among them in their disputes, as He said: We made from among them leaders guiding by Our command when they were patient.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا فضيلة لأمة موسى، وأن الله جعل منهم هداة يهدون بأمره؛ وكأن في الآية احترازا مما تقدم، فإنه ذكر جملة من معايب بني إسرائيل، فربما توهم أنها تعم جميعهم، فذكر أن منهم طائفة مستقيمة هادية مهدية.",
+      "en": "This is a merit of the people of Musa, that Allah made among them guides who guide by His command; the verse seems to guard against a misreading, since many faults of Israel were listed and one might think they covered all, so He stated that among them is an upright group, guiding and guided.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا كقوله: وإن من أهل الكتاب لمن يؤمن بالله وما أنزل إليكم وما أنزل إليهم خاشعين لله؛ وقوله: الذين آتيناهم الكتاب من قبله هم به يؤمنون، أولئك يؤتون أجرهم مرتين بما صبروا.",
+      "en": "This is like His words: among the People of the Book are those who believe in Allah and in what was sent down to you and to them, humble before Allah; and: those to whom We gave the Book before it believe in it; they will be given their reward twice over for their patience.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 1108,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:154",
+  "ayah_text_ar": "وَلَمَّا سَكَتَ عَن مُّوسَى ٱلْغَضَبُ أَخَذَ ٱلْأَلْوَاحَ ۖ وَفِى نُسْخَتِهَا هُدًى وَرَحْمَةٌ لِّلَّذِينَ هُمْ لِرَبِّهِمْ يَرْهَبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:154, retrieved 2026-12-10.",
+  "translation_en": "And when the anger subsided in Moses, he took up the tablets; and in their inscription was guidance and mercy for those who are fearful of their Lord.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولما سكت عن موسى الغضب أخذ الألواح | تفسير الأعراف (154)",
+  "title_en": "The anger subsides; the Tablets taken up again | Tafsir of Al-A'raf (154)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:154/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:154",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: سكن غضبه، وتراجعت نفسه، وعرف ما هو فيه، اشتغل بأهم الأشياء عنده ... ورحمة وسعادة لمن عمل بها، وعلم أحكامها ومعانيها ... وأما من لم يخف اللّه ولا المقام بين يديه، فإنه لا يزداد بها إلا عتوا ونفورا وتقوم عليه حجة اللّه فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:154/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:154",
+      "retrieved": "2026-12-10",
+      "excerpt": "which he had thrown out of jealousy for Allah and anger for His sake, because of his people worshipping the calf, ... Only Allah knows if these statements are true."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما سكت عن موسى الغضب، أي سكن غضبه وتراجعت نفسه وعرف ما هو فيه، اشتغل بأهم الأشياء عنده، فأخذ الألواح التي ألقاها غضبا لله وغيرة على دينه حين عبد قومه العجل، وهي ألواح عظيمة المقدار جليلة.",
+      "en": "When the anger subsided in Musa, when it calmed, his soul settled and he saw his situation, he turned to what mattered most to him and took up the Tablets he had thrown in anger for Allah and zeal for His religion when his people worshipped the calf, Tablets of great worth and majesty.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي نسختها، أي مشتملة ومتضمنة، هدى ورحمة: فيها الهدى من الضلالة وبيان الحق من الباطل، والهدى لأحسن الأعمال والأخلاق والآداب، ورحمة وسعادة لمن عمل بها وعلم أحكامها ومعانيها.",
+      "en": "In their inscription, contained within them, was guidance and mercy: guidance out of error, the distinction of truth from falsehood, guidance to the best of deeds, character and manners, and mercy and happiness for whoever acts on them and learns their rulings and meanings.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن ليس كل أحد يقبل هدى الله ورحمته، وإنما يقبله وينقاد له الذين هم لربهم يرهبون، أي يخافون منه ويخشونه؛ وأما من لم يخف الله فإنه لا يزداد بها إلا عتوا ونفورا، وتقوم عليه حجة الله فيها.",
+      "en": "But not everyone accepts Allah's guidance and mercy; those who accept and submit to it are those who fear their Lord, who dread Him and are in awe of Him; as for one who does not fear Allah, it only increases him in insolence and aversion, and Allah's proof is established against him through it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال جماعة من المفسرين: لما ألقى موسى الألواح تكسرت، فجمع قطعها فوجد فيها هدى ورحمة وذهب تفصيل الأحكام، وبقيت القطع في خزائن بعض ملوك بني إسرائيل إلى دولة الإسلام؛ والله أعلم بصحة ذلك.",
+      "en": "Some commentators said that when Musa threw the Tablets they shattered; he gathered the pieces and found in them guidance and mercy while the detail of the law was lost, and the pieces stayed in the treasuries of some kings of Israel until the Islamic state; Allah knows if this is true.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

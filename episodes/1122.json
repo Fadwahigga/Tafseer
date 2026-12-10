@@ -1,0 +1,63 @@
+{
+  "id": 1122,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:168",
+  "ayah_text_ar": "وَقَطَّعْنَـٰهُمْ فِى ٱلْأَرْضِ أُمَمًا ۖ مِّنْهُمُ ٱلصَّـٰلِحُونَ وَمِنْهُمْ دُونَ ذَٰلِكَ ۖ وَبَلَوْنَـٰهُم بِٱلْحَسَنَـٰتِ وَٱلسَّيِّـَٔاتِ لَعَلَّهُمْ يَرْجِعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:168, retrieved 2026-12-10.",
+  "translation_en": "And We divided them throughout the earth into nations. Of them some were righteous, and of them some were otherwise. And We tested them with good [times] and bad that perhaps they would return [to obedience].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقطعناهم في الأرض أمما منهم الصالحون | تفسير الأعراف (168)",
+  "title_en": "Scattered into nations, tested with ease and hardship | Tafsir of Al-A'raf (168)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:168/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:168",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: فرقناهم ومزقناهم في الأرض بعد ما كانوا مجتمعين ... أي: دون الصلاح، إما مقتصدون، وإما ظالمون لأنفسهم ... لَعَلَّهُمْ يَرْجِعُونَ عما هم عليه مقيمون من الردى، يراجعون ما خلقوا له من الهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:168/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:168, 7:169, 7:170",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that He divided the Jews into various nations, sects and groups, ... some of them are led aright and some are not righteous, just as the Jinns declared, ... with times of ease, difficulty, eagerness, fear, well-being and affliction,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقطعناهم في الأرض أمما، أي فرقناهم ومزقناهم في الأرض بعد ما كانوا مجتمعين، أمما وفرقا وطوائف؛ كما قال: وقلنا من بعده لبني إسرائيل اسكنوا الأرض فإذا جاء وعد الآخرة جئنا بكم لفيفا.",
+      "en": "We divided them in the earth into nations, scattering and splitting them across the earth after they had been together, into nations, sects and groups; as He said: We said to the Children of Israel after him, dwell in the land, and when the promise of the Hereafter comes We will bring you all together.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منهم الصالحون القائمون بحقوق الله وحقوق عباده، ومنهم دون ذلك، أي دون الصلاح، إما مقتصدون وإما ظالمون لأنفسهم؛ كما قال الجن: وأنا منا الصالحون ومنا دون ذلك كنا طرائق قددا.",
+      "en": "Some of them are righteous, fulfilling the rights of Allah and the rights of His servants, and some are otherwise, short of righteousness, either middling or wronging themselves; as the jinn said: among us are the righteous and among us are otherwise; we were of divergent ways.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبلوناهم على عادتنا وسنتنا بالحسنات والسيئات، أي بالعسر واليسر، بالرخاء والشدة والرغبة والرهبة والعافية والبلاء، لعلهم يرجعون عما هم عليه مقيمون من الردى، ويراجعون ما خلقوا له من الهدى.",
+      "en": "And We tested them, as is Our custom and way, with good and bad, with hardship and ease, prosperity and adversity, hope and fear, health and affliction, that they might turn back from the ruin they persist in and return to the guidance they were created for.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
