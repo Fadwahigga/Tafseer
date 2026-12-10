@@ -1,0 +1,61 @@
+{
+  "id": 1779,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:29",
+  "ayah_text_ar": "جَهَنَّمَ يَصْلَوْنَهَا ۖ وَبِئْسَ ٱلْقَرَارُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:29, retrieved 2026-12-10.",
+  "translation_en": "[It is] Hell, which they will [enter to] burn, and wretched is the settlement.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جهنم يصلونها وبئس القرار | تفسير ابراهيم (29)",
+  "title_en": "Hell, which they will burn in; a wretched settling place | Tafsir of Ibrahim (29)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/14:29/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 14:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "على نعمة الأمن بالحرم ... حين تَسببوا بإخراجهم إلى ... يدخلونها ويقاسون حرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:28, 14:29, 14:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "while those who denied it and disbelieved in it, will enter the Fire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استبدلوا الكفر بالله بدلا عن شكره على نعمة الأمن بالحرم وبعثة النبي فيهم.",
+      "en": "They took disbelief in Allah in place of thanking Him for the blessing of safety in the Sanctuary and the Prophet sent among them.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فأنزلوا أتباعهم دار الهلاك حين تسببوا بإخراجهم إلى بدر فقتلوا.",
+      "en": "So they brought their followers to the home of destruction, driving them out to Badr where they were killed.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فمن قبل هذه النعمة وشكرها دخل الجنة، ومن جحدها صار إلى دار البوار وهي جهنم، يدخلونها ويقاسون حرها، وقبح المستقر.",
+      "en": "Whoever accepted this blessing and was grateful enters Paradise; whoever denied it ends in the home of ruin, Hell, which they enter and whose heat they endure; wretched is that settling place.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1753,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:3",
+  "ayah_text_ar": "ٱلَّذِينَ يَسْتَحِبُّونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا عَلَى ٱلْـَٔاخِرَةِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ وَيَبْغُونَهَا عِوَجًا ۚ أُو۟لَـٰٓئِكَ فِى ضَلَـٰلٍۭ بَعِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:3, retrieved 2026-12-10.",
+  "translation_en": "The ones who prefer the worldly life over the Hereafter and avert [people] from the way of Allāh, seeking to make it [seem] deviant. Those are in extreme error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يستحبون الحياة الدنيا على الآخرة | تفسير ابراهيم (3)",
+  "title_en": "They prefer this world over the Hereafter | Tafsir of Ibrahim (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "فرضوا بها واطمأنوا، وغفلوا عن الدار الآخرة ... يحرصون على تهجينها وتقبيحها، للتنفير عنها ... لأنهم ضلوا وأضلوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:1, 14:2, 14:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "even though it is straight itself and does not deviate on account of those who defy or betray it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين يستحبون الحياة الدنيا على الآخرة، فرضوا بها واطمأنوا وغفلوا عن الدار الآخرة.",
+      "en": "Those who prefer the life of this world to the Hereafter, content and at ease with it, heedless of the home to come.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويصدون عن سبيل الله ويبغونها عوجا، يحرصون على تقبيحها للتنفير عنها، وهي مستقيمة في نفسها لا تعوج بمن خالفها.",
+      "en": "They bar people from Allah's way and seek to make it crooked, eager to make it look ugly to drive people from it, though it is straight in itself and is not bent by those who oppose it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولئك في ضلال بعيد، لأنهم ضلوا وأضلوا، وأما أهل الإيمان فيستحبون الآخرة ويدعون إلى سبيل الله ويبينون استقامتها.",
+      "en": "Those are far astray, for they strayed and led astray; the believers are the opposite, preferring the Hereafter, calling to Allah's way and showing how straight it is.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

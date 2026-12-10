@@ -1,0 +1,62 @@
+{
+  "id": 1781,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:31",
+  "ayah_text_ar": "قُل لِّعِبَادِىَ ٱلَّذِينَ ءَامَنُوا۟ يُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُنفِقُوا۟ مِمَّا رَزَقْنَـٰهُمْ سِرًّا وَعَلَانِيَةً مِّن قَبْلِ أَن يَأْتِىَ يَوْمٌ لَّا بَيْعٌ فِيهِ وَلَا خِلَـٰلٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:31, retrieved 2026-12-10.",
+  "translation_en": "[O Muḥammad], tell My servants who have believed to establish prayer and spend from what We have provided them, secretly and publicly, before a Day comes in which there will be no exchange [i.e., ransom], nor any friendships.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من قبل أن يأتي يوم لا بيع فيه ولا خلال | تفسير ابراهيم (31)",
+  "title_en": "Before a Day comes with no trade and no friendship | Tafsir of Ibrahim (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "ظاهرا وباطنا ... والمستحبة كالصدقات ونحوها ... ويحاسب نفسه، قبل الحساب الأكبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "Establishing the prayer requires performing it on time ... on which no ransom will be accepted from anyone"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لعبادي الذين آمنوا يقيموا الصلاة ظاهرا وباطنا، في وقتها بخشوع وإتمام ركوع وسجود.",
+      "en": "Tell My servants who believe to establish prayer, outwardly and inwardly, on time, with humility and complete bowing and prostration.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وينفقوا مما رزقناهم سرا وعلانية، النفقة الواجبة كالزكاة ونفقة من تجب نفقته، والمستحبة كالصدقات.",
+      "en": "And spend from what We provided them, secretly and openly: obligatory spending such as zakah and supporting dependants, and voluntary such as charity.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من قبل أن يأتي يوم لا بيع فيه ولا خلال، لا يقبل فيه فداء ولا تنفع صداقة، فليقدم العبد لنفسه ويحاسبها قبل الحساب الأكبر.",
+      "en": "Before a Day comes with no trade and no friendship, when no ransom is accepted and no friendship avails; so let a servant send ahead for himself and take account of himself before the greater reckoning.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

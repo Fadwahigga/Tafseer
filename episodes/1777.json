@@ -1,0 +1,67 @@
+{
+  "id": 1777,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:27",
+  "ayah_text_ar": "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ بِٱلْقَوْلِ ٱلثَّابِتِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَفِى ٱلْـَٔاخِرَةِ ۖ وَيُضِلُّ ٱللَّهُ ٱلظَّـٰلِمِينَ ۚ وَيَفْعَلُ ٱللَّهُ مَا يَشَآءُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:27, retrieved 2026-12-10.",
+  "translation_en": "Allāh keeps firm those who believe, with the firm word, in worldly life and in the Hereafter. And Allāh sends astray the wrongdoers. And Allāh does what He wills.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يثبت الله الذين آمنوا بالقول الثابت: سؤال القبر | تفسير ابراهيم (27)",
+  "title_en": "Allah keeps believers firm: the questioning in the grave | Tafsir of Ibrahim (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "وعند عروض الشهوات بالإرادة الجازمة ... الله ربي والإسلام ديني ومحمد نبيي ... وفي هذه الآية دلالة على فتنة القبر وعذابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "When the Muslim is questioned in the grave, he will testify that"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يثبت الله الذين آمنوا في الحياة الدنيا، عند الشبهات باليقين، وعند الشهوات بالإرادة الجازمة على تقديم ما يحبه الله.",
+      "en": "Allah keeps the believers firm in this life: in the face of doubts with certainty, and in the face of desires with a firm resolve to put what Allah loves first.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الآخرة عند الموت بالخاتمة الحسنة، وفي القبر عند سؤال الملكين: من ربك وما دينك ومن نبيك؟ فيقول: الله ربي والإسلام ديني ومحمد نبيي.",
+      "en": "And in the Hereafter: at death with a good ending, and in the grave when the two angels ask: who is your Lord, what is your religion, who is your prophet? He says: Allah is my Lord, Islam my religion, Muhammad my prophet.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: المسلم إذا سئل في القبر شهد أن لا إله إلا الله وأن محمدا رسول الله، فذلك قوله: يثبت الله الذين آمنوا بالقول الثابت.",
+      "en": "In al-Bukhari: when the Muslim is questioned in the grave, he testifies there is no god but Allah and Muhammad is His Messenger; that is His saying: Allah keeps firm those who believe with the firm word.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويضل الله الظالمين عن الصواب في الدنيا والآخرة، ويفعل الله ما يشاء؛ وفي الآية دلالة على فتنة القبر ونعيمه وعذابه.",
+      "en": "And Allah leaves the wrongdoers astray from what is right in this world and the next, and Allah does what He wills; the verse points to the trial of the grave, its bliss and its punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

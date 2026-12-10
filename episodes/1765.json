@@ -1,0 +1,61 @@
+{
+  "id": 1765,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:15",
+  "ayah_text_ar": "وَٱسْتَفْتَحُوا۟ وَخَابَ كُلُّ جَبَّارٍ عَنِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:15, retrieved 2026-12-10.",
+  "translation_en": "And they requested decision [i.e., victory from Allāh], and disappointed, [therefore], was every obstinate tyrant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واستفتحوا وخاب كل جبار عنيد | تفسير ابراهيم (15)",
+  "title_en": "They sought judgment, and every stubborn tyrant failed | Tafsir of Ibrahim (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:15",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإلا فالله حليم لا يعاجل من عصاه بالعقوبة ... خسر في الدنيا والآخرة من تجبر على الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:13, 14:14, 14:15, 14:16, 14:17",
+      "retrieved": "2026-12-10",
+      "excerpt": "refers to the Messengers who sought the help and victory of their Lord over their nations ... I was given the responsibility of every rebellious tyrant."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واستفتحوا، قال ابن عباس ومجاهد: الرسل استنصروا ربهم على أقوامهم.",
+      "en": "They sought a decisive judgment; Ibn Abbas and Mujahid said: the messengers sought their Lord's help against their peoples.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: الكفار طلبوا فتح الله واستعجلوه، فجاءهم ما استفتحوا به، وإلا فالله حليم لا يعاجل من عصاه.",
+      "en": "It was also said: the disbelievers demanded Allah's judgment and hastened it, and what they asked for came to them; otherwise Allah is forbearing and does not hasten to punish.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وخاب كل جبار عنيد، خسر في الدنيا والآخرة من تجبر على الحق وعاند الرسل؛ وفي الحديث: تقول جهنم: إني وكلت بكل جبار عنيد.",
+      "en": "And every stubborn tyrant failed, losing this world and the next for defying the truth and opposing the messengers; in the hadith, Hell says: I have been entrusted with every stubborn tyrant.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

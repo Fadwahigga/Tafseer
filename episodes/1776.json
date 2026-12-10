@@ -1,0 +1,62 @@
+{
+  "id": 1776,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:26",
+  "ayah_text_ar": "وَمَثَلُ كَلِمَةٍ خَبِيثَةٍ كَشَجَرَةٍ خَبِيثَةٍ ٱجْتُثَّتْ مِن فَوْقِ ٱلْأَرْضِ مَا لَهَا مِن قَرَارٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:26, retrieved 2026-12-10.",
+  "translation_en": "And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلمة خبيثة كشجرة خبيثة | تفسير ابراهيم (26)",
+  "title_en": "A bad word like a bad tree | Tafsir of Ibrahim (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهي: شجرة الحنظل ونحوها ... فلا عروق تمسكها، ولا ثمرة صالحة، تنتجها ... ولا تثمر إلا كل قول خبيث وعمل خبيث"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:24, 14:25, 14:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "Anas bin Malik said that it is the colocynth tree ... Surely, the works of the disbelievers will never ascend nor will any of them be accepted."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومثل كلمة خبيثة، كلمة الكفر وفروعها، كشجرة خبيثة المطعم، وهي شجرة الحنظل ونحوها، كما قال أنس.",
+      "en": "And the likeness of a bad word, the word of disbelief and its branches, is a bad tree, foul to eat, the colocynth and the like, as Anas said.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "اجتثت من فوق الأرض ما لها من قرار، فلا عروق تمسكها ولا ثمرة صالحة تنتجها.",
+      "en": "Uprooted from the surface of the earth with no stability: no roots to hold it and no good fruit to bear.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كذلك كلمة الكفر ليس لها ثبوت في القلب، ولا تثمر إلا قولا خبيثا وعملا خبيثا، فلا يصعد إلى الله منه عمل صالح.",
+      "en": "So too the word of disbelief: it has no firm place in the heart and bears only foul words and foul deeds, from which no good deed rises to Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

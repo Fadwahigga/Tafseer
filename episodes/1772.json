@@ -1,0 +1,68 @@
+{
+  "id": 1772,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:22",
+  "ayah_text_ar": "وَقَالَ ٱلشَّيْطَـٰنُ لَمَّا قُضِىَ ٱلْأَمْرُ إِنَّ ٱللَّهَ وَعَدَكُمْ وَعْدَ ٱلْحَقِّ وَوَعَدتُّكُمْ فَأَخْلَفْتُكُمْ ۖ وَمَا كَانَ لِىَ عَلَيْكُم مِّن سُلْطَـٰنٍ إِلَّآ أَن دَعَوْتُكُمْ فَٱسْتَجَبْتُمْ لِى ۖ فَلَا تَلُومُونِى وَلُومُوٓا۟ أَنفُسَكُم ۖ مَّآ أَنَا۠ بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِىَّ ۖ إِنِّى كَفَرْتُ بِمَآ أَشْرَكْتُمُونِ مِن قَبْلُ ۗ إِنَّ ٱلظَّـٰلِمِينَ لَهُمْ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:22, retrieved 2026-12-10.",
+  "translation_en": "And Satan will say when the matter has been concluded, \"Indeed, Allāh had promised you the promise of truth. And I promised you, but I betrayed you. But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid. Indeed, I deny your association of me [with Allāh] before. Indeed, for the wrongdoers is a painful punishment.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خطبة الشيطان في النار: فلا تلوموني ولوموا أنفسكم | تفسير ابراهيم (22)",
+  "title_en": "Satan's speech in the Fire: blame yourselves, not me | Tafsir of Ibrahim (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "ودخل أهل الجنة الجنة وأهل النار النار ... فاستجبتم لي اتباعا لأهوائكم وشهواتكم ... تبرأت من جعلكم لي شريكا مع الله ... فالسلطان الذي نفاه عنه هو سلطان الحجة والدليل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:22, 14:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "I had no proof for what I called you to"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال الشيطان لما قضي الأمر ودخل أهل الجنة الجنة وأهل النار النار: إن الله وعدكم وعد الحق، ووعدتكم فأخلفتكم.",
+      "en": "Satan will say when the matter is decided, with the people of Paradise in Paradise and the people of the Fire in the Fire: Allah promised you the true promise, and I promised you and betrayed you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كان لي عليكم من سلطان، من حجة، إلا أن دعوتكم فاستجبتم لي اتباعا لأهوائكم، فلا تلوموني ولوموا أنفسكم.",
+      "en": "I had no authority over you, no proof, except that I called you and you answered me, following your own desires; so do not blame me, but blame yourselves.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ما أنا بمصرخكم وما أنتم بمصرخي، إني كفرت بما أشركتمون من قبل، أي تبرأت من جعلكم لي شريكا مع الله.",
+      "en": "I cannot rescue you, nor can you rescue me; I reject your having made me a partner with Allah before, disowning your setting me up beside Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والسلطان المنفي هنا سلطان الحجة، أما الذي أثبته في آية أخرى فهو تسلطه بالإغراء على أوليائه الذين تولوه، وليس له سلطان على المؤمنين المتوكلين.",
+      "en": "The authority denied here is the authority of proof; what is affirmed elsewhere is his power to tempt those who take him as patron; he has no power over the believers who rely on their Lord.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

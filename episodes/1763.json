@@ -1,0 +1,60 @@
+{
+  "id": 1763,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:13",
+  "ayah_text_ar": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لِرُسُلِهِمْ لَنُخْرِجَنَّكُم مِّنْ أَرْضِنَآ أَوْ لَتَعُودُنَّ فِى مِلَّتِنَا ۖ فَأَوْحَىٰٓ إِلَيْهِمْ رَبُّهُمْ لَنُهْلِكَنَّ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:13, retrieved 2026-12-10.",
+  "translation_en": "And those who disbelieved said to their messengers, \"We will surely drive you out of our land, or you must return to our religion.\" So their Lord inspired to them, \"We will surely destroy the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لنخرجنكم من أرضنا: لمن الأرض حقا؟ | تفسير ابراهيم (13)",
+  "title_en": "We will drive you from our land: whose land is it? | Tafsir of Ibrahim (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا أبلغ ما يكون من الرد ... ليس لهم شيء من الأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:13, 14:14, 14:15, 14:16, 14:17",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah kept granting His Messenger more dominance until He opened for him Makkah, which sought to expel him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال الذين كفروا لرسلهم: لنخرجنكم من أرضنا أو لتعودن في ملتنا، وهذا أبلغ ما يكون من الرد.",
+      "en": "The disbelievers said to their messengers: we will drive you from our land, or you must return to our religion; the most extreme rejection there could be.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونسبوا الأرض إلى أنفسهم، والله أخرج عباده إلى الأرض وسخرها لهم ليستعينوا بها على عبادته، فليس لأعداء الرسل فيها حق في الحقيقة.",
+      "en": "They claimed the land as theirs, though Allah placed His servants on earth and subjected it to them to help them worship Him; in truth the messengers' enemies have no right to it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأوحى إليهم ربهم: لنهلكن الظالمين، كما نصر محمدا بعد أن أخرجه قومه حتى فتح مكة التي أرادت إخراجه.",
+      "en": "Then their Lord revealed to them: We will surely destroy the wrongdoers; just as He aided Muhammad after his people drove him out, until He opened Makkah, which had sought to expel him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

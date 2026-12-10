@@ -1,0 +1,61 @@
+{
+  "id": 1768,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:18",
+  "ayah_text_ar": "مَّثَلُ ٱلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ ۖ أَعْمَـٰلُهُمْ كَرَمَادٍ ٱشْتَدَّتْ بِهِ ٱلرِّيحُ فِى يَوْمٍ عَاصِفٍ ۖ لَّا يَقْدِرُونَ مِمَّا كَسَبُوا۟ عَلَىٰ شَىْءٍ ۚ ذَٰلِكَ هُوَ ٱلضَّلَـٰلُ ٱلْبَعِيدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:18, retrieved 2026-12-10.",
+  "translation_en": "The example of those who disbelieve in their Lord is [that] their deeds are like ashes which the wind blows forcefully on a stormy day; they are unable [to keep] from what they earned a [single] thing. That is what is extreme error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أعمالهم كرماد اشتدت به الريح | تفسير ابراهيم (18)",
+  "title_en": "Their deeds are like ashes blown in a storm | Tafsir of Ibrahim (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي هو أدق الأشياء وأخفها ... لأنه مبني على الكفر والتكذيب ... ومكرهم عائد عليهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "Their actions vanished from them when they were most in need of their rewards."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مثل الذين كفروا بربهم أعمالهم كرماد، أدق الأشياء وأخفها، اشتدت به الريح في يوم عاصف فلم يبق منه شيء.",
+      "en": "The likeness of those who disbelieve in their Lord: their deeds are like ashes, the finest and lightest of things, blown hard by the wind on a stormy day until nothing remains.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا يقدرون مما كسبوا على شيء، لأن أعمالهم مبنية على الكفر، فتذهب عنهم أحوج ما كانوا إليها يوم القيامة.",
+      "en": "They have no power over anything they earned, for their deeds were built on disbelief, and vanish when they need them most on the Day of Judgment.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذلك هو الضلال البعيد؛ وقيل: هي أعمالهم التي كادوا بها الحق، فمكرهم عائد عليهم ولن يضروا الله شيئا.",
+      "en": "That is the far error; it was also said these are the deeds by which they plotted against the truth, and their plotting returns on them, harming Allah not at all.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

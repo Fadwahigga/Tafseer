@@ -1,0 +1,62 @@
+{
+  "id": 1760,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:10",
+  "ayah_text_ar": "۞ قَالَتْ رُسُلُهُمْ أَفِى ٱللَّهِ شَكٌّ فَاطِرِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ يَدْعُوكُمْ لِيَغْفِرَ لَكُم مِّن ذُنُوبِكُمْ وَيُؤَخِّرَكُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى ۚ قَالُوٓا۟ إِنْ أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا تُرِيدُونَ أَن تَصُدُّونَا عَمَّا كَانَ يَعْبُدُ ءَابَآؤُنَا فَأْتُونَا بِسُلْطَـٰنٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:10, retrieved 2026-12-10.",
+  "translation_en": "Their messengers said, \"Can there be doubt about Allāh, Creator of the heavens and earth? He invites you that He may forgive you of your sins, and He delays you [i.e., your death] for a specified term.\" They said, \"You are not but men like us who wish to avert us from what our fathers were worshipping. So bring us a clear authority [i.e., evidence].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفي الله شك فاطر السماوات والأرض؟ | تفسير ابراهيم (10)",
+  "title_en": "Can there be doubt about Allah, Creator of all? | Tafsir of Ibrahim (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:10",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنه أظهر الأشياء وأجلاها ... فلم يدعكم لينتفع بعبادتكم ... ومرادهم بينة يقترحونها هم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:10, 14:11, 14:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "(and give you respite for a term appointed.), in this worldly life. ... a miracle of our choice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت رسلهم: أفي الله شك فاطر السماوات والأرض؟ فإنه أظهر الأشياء، ومن شك فيه لم يثق بشيء حتى المحسوسات.",
+      "en": "Their messengers said: is there any doubt about Allah, Creator of the heavens and earth? He is the most evident of all things; whoever doubts Him can trust nothing, not even what he senses.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يدعوكم ليغفر لكم من ذنوبكم في الآخرة ويؤخركم إلى أجل مسمى في الدنيا، فلم يدعكم لينتفع بعبادتكم بل النفع لكم.",
+      "en": "He calls you to forgive your sins in the Hereafter and give you respite to an appointed term in this world; He did not call you to benefit from your worship; the benefit is yours.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا إن أنتم إلا بشر مثلنا تريدون أن تصدونا عما كان يعبد آباؤنا، فأتونا بسلطان مبين، يريدون آية يقترحونها هم.",
+      "en": "They said: you are only humans like us, wanting to turn us from what our fathers worshipped; bring us clear authority; they meant a sign of their own choosing.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
