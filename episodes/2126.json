@@ -1,0 +1,67 @@
+{
+  "id": 2126,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:97",
+  "ayah_text_ar": "وَمَن يَهْدِ ٱللَّهُ فَهُوَ ٱلْمُهْتَدِ ۖ وَمَن يُضْلِلْ فَلَن تَجِدَ لَهُمْ أَوْلِيَآءَ مِن دُونِهِۦ ۖ وَنَحْشُرُهُمْ يَوْمَ ٱلْقِيَـٰمَةِ عَلَىٰ وُجُوهِهِمْ عُمْيًا وَبُكْمًا وَصُمًّا ۖ مَّأْوَىٰهُمْ جَهَنَّمُ ۖ كُلَّمَا خَبَتْ زِدْنَـٰهُمْ سَعِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:97, retrieved 2026-12-10.",
+  "translation_en": "And whoever Allāh guides - he is the [rightly] guided; and whoever He sends astray - you will never find for them protectors besides Him, and We will gather them on the Day of Resurrection [fallen] on their faces - blind, dumb and deaf. Their refuge is Hell; every time it subsides, We increase [for] them blazing fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونحشرهم يوم القيامة على وجوههم | تفسير الإسراء (97)",
+  "title_en": "They will be gathered on their faces | Tafsir of Al-Isra (97)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:97/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:97",
+      "retrieved": "2026-12-10",
+      "excerpt": "فمن يهده، فييسره لليسرى ويجنبه العسرى، فهو المهتدي على الحقيقة ... أي: تهيأت للانطفاء ... أي: سعرناها بهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:97/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:97",
+      "retrieved": "2026-12-10",
+      "excerpt": "The One Who made them walk on their feet is able to make them walk on their faces. ... They will be in this state as a punishment for the way they were in this world, blind, dumb and deaf to the truth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يهد الله فهو المهتد: ييسره لليسرى، ومن يضلل فلن تجد له وليا يهديه.",
+      "en": "Whoever Allah guides is truly guided: eased toward ease; and whoever He sends astray finds no guide.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونحشرهم يوم القيامة على وجوههم: قال النبي: الذي أمشاهم على أرجلهم قادر أن يمشيهم على وجوههم.",
+      "en": "On their faces: the Prophet said, He who made them walk on their feet can make them walk on their faces.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "عميا وبكما وصما: جزاء على عماهم وصممهم عن الحق في الدنيا.",
+      "en": "Blind, dumb and deaf: recompense for being blind, dumb and deaf to the truth in this world.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كلما خبت زدناهم سعيرا: كلما تهيأت للانطفاء، سعرناها بهم.",
+      "en": "Every time it subsides, We increase the blaze: whenever it is about to die down, We stoke it with them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

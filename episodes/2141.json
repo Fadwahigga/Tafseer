@@ -1,0 +1,68 @@
+{
+  "id": 2141,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:1",
+  "ayah_text_ar": " ٱلْحَمْدُ لِلَّهِ ٱلَّذِىٓ أَنزَلَ عَلَىٰ عَبْدِهِ ٱلْكِتَـٰبَ وَلَمْ يَجْعَل لَّهُۥ عِوَجَا ۜ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:1, retrieved 2026-12-10.",
+  "translation_en": "[All] praise is [due] to Allāh, who has sent down upon His Servant [Muḥammad (ﷺ)] the Book and has not made therein any deviance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحمد لله الذي أنزل على عبده الكتاب | تفسير الكهف (1)",
+  "title_en": "Praise Allah, who sent the Book to His servant | Tafsir of Al-Kahf (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:1",
+      "retrieved": "2026-12-10",
+      "excerpt": "الحمد لله هو الثناء عليه بصفاته، التي هي كلها صفات كمال، وبنعمه الظاهرة والباطنة ... وأجل نعمه على الإطلاق، إنزاله الكتاب العظيم على عبده ورسوله ... فنفي العوج يقتضي أنه ليس في أخباره كذب، ولا في أوامره ونواهيه ظلم ولا عبث"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:1, 18:2, 18:3, 18:4, 18:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "Whoever memorizes ten Ayat from the beginning of Surat Al-Kahf will be protected from the Dajjal. ... Through the Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في صحيح مسلم: من حفظ عشر آيات من أول سورة الكهف عصم من الدجال.",
+      "en": "In Sahih Muslim: whoever memorises ten verses from the start of al-Kahf is protected from the Dajjal.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الحمد لله: الثناء عليه بصفاته الكاملة، وبنعمه الظاهرة والباطنة.",
+      "en": "Praise be to Allah: extolling Him for His perfect attributes and His blessings, outward and inward.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الذي أنزل على عبده الكتاب: وهو أجل النعم، يخرج به الناس من الظلمات إلى النور.",
+      "en": "Who sent down the Book on His servant: the greatest blessing, through which He brings people out of darkness into light.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم يجعل له عوجا: ليس في أخباره كذب، ولا في أوامره ونواهيه ظلم ولا عبث.",
+      "en": "And made in it no crookedness: no lie in its reports, and no injustice or vanity in its commands and prohibitions.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2140,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:111",
+  "ayah_text_ar": "وَقُلِ ٱلْحَمْدُ لِلَّهِ ٱلَّذِى لَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُن لَّهُۥ شَرِيكٌ فِى ٱلْمُلْكِ وَلَمْ يَكُن لَّهُۥ وَلِىٌّ مِّنَ ٱلذُّلِّ ۖ وَكَبِّرْهُ تَكْبِيرًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:111, retrieved 2026-12-10.",
+  "translation_en": "And say, \"Praise to Allāh, who has not taken a son and has had no partner in [His] dominion and has no [need of a] protector out of weakness; and glorify Him with [great] glorification.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقل الحمد لله الذي لم يتخذ ولدا | تفسير الإسراء (111)",
+  "title_en": "Praise Allah, who has taken no son | Tafsir of Al-Isra (111)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:111/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "له الكمال والثناء والحمد والمجد من جميع الوجوه، المنزه عن كل آفة ونقص ... بل الملك كله لله الواحد القهار ... أي: عظمه وأجله بالإخبار بأوصافه العظيمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:110, 17:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "He is not so humble or weak that He needs to have a helper or supporter or adviser"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقل الحمد لله: له الكمال والثناء والمجد من جميع الوجوه، المنزه عن كل نقص.",
+      "en": "Say, praise be to Allah: His is perfection, praise and glory in every way, free of all deficiency.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الذي لم يتخذ ولدا ولم يكن له شريك في الملك: بل الملك كله لله الواحد القهار.",
+      "en": "Who has taken no son and has no partner in dominion: all dominion belongs to Allah, the One, the Subduer.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولم يكن له ولي من الذل: ليس ضعيفا يحتاج إلى معين أو ناصر، كما قال مجاهد.",
+      "en": "Nor any protector out of weakness: He is not weak, needing a helper or supporter, as Mujahid said.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكبره تكبيرا: عظمه وأجله، بأوصافه وأسمائه الحسنى، وبعبادته وحده.",
+      "en": "And magnify Him greatly: exalt and revere Him by His attributes and beautiful names, and by worshipping Him alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

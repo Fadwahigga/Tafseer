@@ -1,0 +1,68 @@
+{
+  "id": 2142,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:2",
+  "ayah_text_ar": "قَيِّمًا لِّيُنذِرَ بَأْسًا شَدِيدًا مِّن لَّدُنْهُ وَيُبَشِّرَ ٱلْمُؤْمِنِينَ ٱلَّذِينَ يَعْمَلُونَ ٱلصَّـٰلِحَـٰتِ أَنَّ لَهُمْ أَجْرًا حَسَنًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:2, retrieved 2026-12-10.",
+  "translation_en": "[He has made it] straight, to warn of severe punishment from Him and to give good tidings to the believers who do righteous deeds that they will have a good reward [i.e., Paradise].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قيما لينذر بأسا شديدا | تفسير الكهف (2)",
+  "title_en": "Straight, warning of severe punishment | Tafsir of Al-Kahf (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "على من خالف أمره، وهذا يشمل عقاب الدنيا وعقاب الآخرة ... وهذا أيضا، من نعمه أن خوف عباده ... وبين لهم الأسباب الموصلة إليها ... وفي وصفه بالحسن، دلالة على أنه لا مكدر فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:1, 18:2, 18:3, 18:4, 18:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, there is nothing twisted or confusing about it ... that they shall have a fair reward"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قيما: مستقيما معتدلا، لا التواء فيه.",
+      "en": "Straight: upright and balanced, with nothing twisted in it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لينذر بأسا شديدا من لدنه: عقابه في الدنيا والآخرة، على من خالف أمره.",
+      "en": "To warn of severe punishment from Him: His punishment in this world and the next, for whoever opposes His command.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن رحمته أن خوف عباده، وبين لهم أسباب العقوبة ليجتنبوها.",
+      "en": "It is His mercy that He warned His servants and showed them what leads to punishment, so they avoid it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويبشر المؤمنين الذين يعملون الصالحات أن لهم أجرا حسنا: الجنة، لا مكدر فيها.",
+      "en": "And give good news to believers who do good that theirs is a fine reward: Paradise, with nothing to spoil it.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2127,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:98",
+  "ayah_text_ar": "ذَٰلِكَ جَزَآؤُهُم بِأَنَّهُمْ كَفَرُوا۟ بِـَٔايَـٰتِنَا وَقَالُوٓا۟ أَءِذَا كُنَّا عِظَـٰمًا وَرُفَـٰتًا أَءِنَّا لَمَبْعُوثُونَ خَلْقًا جَدِيدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:98, retrieved 2026-12-10.",
+  "translation_en": "That is their recompense because they disbelieved in Our verses and said, \"When we are bones and crumbled particles, will we [truly] be resurrected [in] a new creation?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك جزاؤهم بأنهم كفروا بآياتنا | تفسير الإسراء (98)",
+  "title_en": "That is their recompense for denying Our signs | Tafsir of Al-Isra (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:98",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لا يكون هذا لأنه في غاية البعد عن عقولهم الفاسدة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:98, 17:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "This punishment, being resurrected blind, dumb and deaf, is what they deserve, because they disbelieved ... meaning, when we have disintegrated and our bodies have rotted away"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك جزاؤهم: بعثهم عميا بكما صما، لأنهم كفروا بآياتنا.",
+      "en": "That is their recompense: raised blind, dumb and deaf, because they disbelieved in Our signs.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقالوا أئذا كنا عظاما ورفاتا: إذا تفتتنا وبليت أجسادنا.",
+      "en": "And said: when we are bones and crumbs: when we have disintegrated and our bodies rotted away.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أئنا لمبعوثون خلقا جديدا: يرونه في غاية البعد عن عقولهم الفاسدة.",
+      "en": "Will we be raised as a new creation: they think it utterly remote from their corrupt minds.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

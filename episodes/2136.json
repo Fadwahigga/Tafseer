@@ -1,0 +1,68 @@
+{
+  "id": 2136,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:107",
+  "ayah_text_ar": "قُلْ ءَامِنُوا۟ بِهِۦٓ أَوْ لَا تُؤْمِنُوٓا۟ ۚ إِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ مِن قَبْلِهِۦٓ إِذَا يُتْلَىٰ عَلَيْهِمْ يَخِرُّونَ لِلْأَذْقَانِ سُجَّدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:107, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Believe in it or do not believe.\" Indeed, those who were given knowledge before it - when it is recited to them, they fall upon their faces in prostration,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يخرون للأذقان سجدا | تفسير الإسراء (107)",
+  "title_en": "They fall on their faces in prostration | Tafsir of Al-Isra (107)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "فليس لله حاجة فيكم ... أي: يتأثرون به غاية التأثر، ويخضعون له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:107, 17:108, 17:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "for it is true in and of itself ... meaning righteous people among the People of the Book, who adhered to their Books and appreciated them without distorting them ... in gratitude for the blessing He has bestowed on them by considering them fit to live until they met this Messenger"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل آمنوا به أو لا تؤمنوا: فهو حق في نفسه، وليس لله حاجة فيكم.",
+      "en": "Say: believe in it or do not: it is true in itself, and Allah has no need of you.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الذين أوتوا العلم من قبله: الصالحون من أهل الكتاب، المتمسكون بكتبهم دون تحريف.",
+      "en": "Those given knowledge before it: the righteous among the People of the Book, holding to their books without distortion.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إذا يتلى عليهم يخرون للأذقان سجدا: شكرا لله أن بلغهم هذا الرسول.",
+      "en": "When it is recited to them they fall on their faces in prostration: thanking Allah for letting them live to meet this Messenger.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يتأثرون به غاية التأثر، ويخضعون له.",
+      "en": "It moves them deeply, and they humble themselves before it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
