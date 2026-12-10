@@ -1,0 +1,61 @@
+{
+  "id": 654,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:161",
+  "ayah_text_ar": "وَأَخْذِهِمُ ٱلرِّبَوٰا۟ وَقَدْ نُهُوا۟ عَنْهُ وَأَكْلِهِمْ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَـٰطِلِ ۚ وَأَعْتَدْنَا لِلْكَـٰفِرِينَ مِنْهُمْ عَذَابًا أَلِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:161, retrieved 2026-12-10.",
+  "translation_en": "And [for] their taking of usury while they had been forbidden from it, and their consuming of the people's wealth unjustly. And We have prepared for the disbelievers among them a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأخذهم الربا وقد نهوا عنه وأكلهم أموال الناس بالباطل | تفسير النساء (161)",
+  "title_en": "Taking usury and devouring wealth unjustly | Tafsir of An-Nisa (161)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:161/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:161",
+      "retrieved": "2026-12-10",
+      "excerpt": "وبأخذهم الربا وقد نهوا عنه، فمنعوا المحتاجين ممن يبايعونه عن العدل ... فعاقبهم الله من جنس فعلهم فمنعهم من كثير من الطيبات التي كانوا بصدد حلها، لكونها طيبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:161/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:160, 4:161, 4:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah prohibited them from taking Riba', yet they did so using various kinds of tricks, ploys and cons, thus devouring people's property unjustly. ... (And We have prepared for the disbelievers among them a painful torment. ) Allah then said,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأخذهم الربا وقد نهوا عنه: نهاهم الله عن الربا فأخذوه بأنواع الحيل والمكر، فأكلوا أموال الناس بالباطل، ومنعوا المحتاجين ممن يبايعونه عن العدل.",
+      "en": "Their taking usury though forbidden it: Allah forbade them usury, yet they took it through all kinds of tricks and schemes, devouring people's wealth unjustly and denying fairness to the needy who dealt with them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعاقبهم الله من جنس فعلهم فمنعهم من كثير من الطيبات التي كانوا بصدد حلها لكونها طيبة، جزاء وفاقا.",
+      "en": "So Allah punished them in kind, denying them many of the good things that would have been lawful to them because they are good, a fitting recompense.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأعتدنا للكافرين منهم عذابا أليما: فمن استمر منهم على الكفر فله العذاب الأليم في الآخرة مع ما عوقب به في الدنيا، ثم استثنى الله الراسخين في العلم منهم.",
+      "en": "We have prepared for the disbelievers among them a painful punishment: whoever of them persists in disbelief has painful torment in the Hereafter besides what punished him in this life; then Allah excepts those among them firm in knowledge.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

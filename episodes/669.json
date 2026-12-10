@@ -1,0 +1,79 @@
+{
+  "id": 669,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:176",
+  "ayah_text_ar": "يَسْتَفْتُونَكَ قُلِ ٱللَّهُ يُفْتِيكُمْ فِى ٱلْكَلَـٰلَةِ ۚ إِنِ ٱمْرُؤٌا۟ هَلَكَ لَيْسَ لَهُۥ وَلَدٌ وَلَهُۥٓ أُخْتٌ فَلَهَا نِصْفُ مَا تَرَكَ ۚ وَهُوَ يَرِثُهَآ إِن لَّمْ يَكُن لَّهَا وَلَدٌ ۚ فَإِن كَانَتَا ٱثْنَتَيْنِ فَلَهُمَا ٱلثُّلُثَانِ مِمَّا تَرَكَ ۚ وَإِن كَانُوٓا۟ إِخْوَةً رِّجَالًا وَنِسَآءً فَلِلذَّكَرِ مِثْلُ حَظِّ ٱلْأُنثَيَيْنِ ۗ يُبَيِّنُ ٱللَّهُ لَكُمْ أَن تَضِلُّوا۟ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:176, retrieved 2026-12-10.",
+  "translation_en": "They request from you a [legal] ruling. Say, \"Allāh gives you a ruling concerning one having neither descendants nor ascendants [as heirs].\" If a man dies, leaving no child but [only] a sister, she will have half of what he left. And he inherits from her if she [dies and] has no child. But if there are two sisters [or more], they will have two thirds of what he left. If there are both brothers and sisters, the male will have the share of two females. Allāh makes clear to you [His law], lest you go astray. And Allāh is Knowing of all things.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يستفتونك قل الله يفتيكم في الكلالة | تفسير النساء (176)",
+  "title_en": "The last verse revealed: the ruling on kalalah | Tafsir of An-Nisa (176)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:176/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:176",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهي الميت يموت وليس له ولد صلب ولا ولد ابن، ولا أب، ولا جد ... ولم يقدر له إرثا لأنه عاصب فيأخذ مالها كله ... فيسقط فرض الإناث ويعصبهن إخوتهن ... ويعلم حاجتكم إلى بيانه وتعليمه، فيعلمكم من علمه الذي ينفعكم على الدوام في جميع الأزمنة والأمكنة ... آخر تفسير سورة النساء فلله الحمد والشكر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:176/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:176",
+      "retrieved": "2026-12-10",
+      "excerpt": "(The Ayah that is in the end of Surat An-Nisa' should suffice for you.)\" ... Had there been a surviving ascendant, the sister would not have inherited anything, and there is a consensus on this point. ... (Give the Farai'd to its people, and whatever is left is the share of the nearest male relative.) ... ((Thus) does Allah make clear to you...) His Law and set limits, clarifying His legislation, ... Abu Bakr used to say that the Kalalah is the person who has no descendants or ascendants.\" Abu Bakr's saying is what the majority of scholars among the Companions, their followers and the earlier and later Imams agree with."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال البراء: آخر آية نزلت يستفتونك؛ والكلالة من ليس له ولد ولا والد؛ وقال عمر: ما سألت النبي عن شيء أكثر من الكلالة حتى طعن بإصبعه في صدري وقال: يكفيك آية الصيف التي في آخر سورة النساء.",
+      "en": "Al-Bara said: the last verse revealed was \"they ask you for a ruling\". Kalalah is one who has neither child nor parent. Umar said: I asked the Prophet about nothing more than kalalah, until he poked my chest and said: the summer verse at the end of an-Nisa suffices you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن امرؤ هلك ليس له ولد ولا والد، بدليل أنه ورث فيه الإخوة والأخوات، وهم لا يرثون مع الوالد بالإجماع؛ وله أخت شقيقة أو لأب فلها نصف ما ترك، وهو يرثها إن لم يكن لها ولد، فيأخذ مالها كله لأنه عاصب.",
+      "en": "If a man dies leaving no child and no parent, since siblings inherit here and by consensus they do not inherit alongside a parent; and he has a full or paternal sister, she gets half of what he left, and he inherits from her if she has no child, taking all her wealth as residuary heir.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن كانتا اثنتين فما فوق فلهما الثلثان مما ترك، وإن كانوا إخوة رجالا ونساء فللذكر مثل حظ الأنثيين، فيسقط فرض الإناث ويعصبهن إخوتهن؛ وقال النبي: ألحقوا الفرائض بأهلها فما أبقت فلأولى رجل ذكر.",
+      "en": "Two sisters or more get two thirds; brothers and sisters together, the male gets the share of two females, so the women's fixed share lapses and their brothers make them residuary heirs. The Prophet said: give the fixed shares to their people, and what remains goes to the nearest male.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يبين الله لكم أن تضلوا: يبين لكم أحكامه التي تحتاجونها ويوضحها فضلا منه لكي تهتدوا وتعملوا بأحكامه، ولئلا تضلوا بسبب جهلكم؛ والله بكل شيء عليم، يعلم حاجتكم إلى بيانه فيعلمكم من علمه ما ينفعكم.",
+      "en": "Allah makes clear to you lest you go astray: He explains the rulings you need and clarifies them out of His bounty so you may be guided and act on them, and not stray through ignorance; and Allah knows all things, knowing your need for His explanation, so He teaches you of His knowledge what benefits you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال عمر: إني لأستحيي أن أخالف أبا بكر، كان يقول: الكلالة من لا ولد له ولا والد؛ وهذا الذي عليه جمهور الصحابة والتابعين والأئمة، وهو ما يدل عليه القرآن؛ آخر تفسير سورة النساء، فلله الحمد والشكر.",
+      "en": "Umar said: I am ashamed to differ from Abu Bakr, who used to say that kalalah is one who has neither child nor parent; this is the view of the majority of the Companions, their followers and the imams, and it is what the Quran indicates. Here ends the tafsir of Surah an-Nisa; to Allah be praise and thanks.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

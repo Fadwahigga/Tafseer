@@ -1,0 +1,77 @@
+{
+  "id": 670,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:1",
+  "ayah_text_ar": " يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ أُحِلَّتْ لَكُم بَهِيمَةُ ٱلْأَنْعَـٰمِ إِلَّا مَا يُتْلَىٰ عَلَيْكُمْ غَيْرَ مُحِلِّى ٱلصَّيْدِ وَأَنتُمْ حُرُمٌ ۗ إِنَّ ٱللَّهَ يَحْكُمُ مَا يُرِيدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:1, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, fulfill [all] contracts. Lawful for you are the animals of grazing livestock except for that which is recited to you [in this Qur’ān] - hunting not being permitted while you are in the state of iḥrām. Indeed, Allāh ordains what He intends.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أيها الذين آمنوا أوفوا بالعقود | تفسير المائدة (1)",
+  "title_en": "Fulfil your contracts: the opening of al-Maidah | Tafsir of Al-Ma'idah (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:1",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا شامل للعقود التي بين العبد وبين ربه، من التزام عبوديته، والقيام بها أتم قيام، وعدم الانتقاص من حقوقها شيئا، والتي بينه وبين الرسول بطاعته واتباعه ... فهذا الأمر شامل لأصول الدين وفروعه، فكلها داخلة في العقود التي أمر الله بالقيام بها ... واستدل بعض الصحابة بهذه الآية على إباحة الجنين الذي يموت في بطن أمه بعدما تذبح ... أي: فمهما أراده تعالى حكم به حكما موافقا لحكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:1, 5:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "She said, `It was the last Surah to be revealed. Therefore, whatever permissible matters you find in it, then consider (treat) them permissible. And whatever impermissible matters you find in it, then consider (treat) them impermissible.\" ... Ibn `Abbas, Mujahid and others said that `obligations' here means treaties. Ibn Jarir mentioned that there is a consensus for this view. ... (Proper slaughter of the fetus is fulfilled with the slaughter of its mother.) ... `Ali bin Abi Talhah reported that Ibn `Abbas said that it refers to, \"The flesh of dead animals, blood and the meat of swine.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت عائشة: المائدة آخر سورة نزلت، فما وجدتم فيها من حلال فاستحلوه وما وجدتم فيها من حرام فحرموه؛ وقال ابن مسعود: إذا سمعت الله يقول يا أيها الذين آمنوا فأرعها سمعك، فإنه خير يأمر به أو شر ينهى عنه.",
+      "en": "Aishah said: al-Maidah was the last surah revealed, so whatever you find lawful in it, treat as lawful, and whatever you find unlawful in it, treat as unlawful. Ibn Masud said: when you hear Allah say, O you who believe, give it your ear, for it is a good He commands or an evil He forbids.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هذا أمر من الله لعباده المؤمنين بالوفاء بالعقود: إكمالها وعدم نقضها، وهذا شامل للعقود التي بين العبد وربه من التزام عبوديته، والتي بينه وبين الرسول بطاعته، والتي بينه وبين الوالدين والأقارب والخلق.",
+      "en": "This is Allah's command to His believing servants to fulfil contracts: completing them and not breaking them; it covers the contracts between the servant and his Lord in his pledge of servitude, between him and the Messenger in obedience, and between him and parents, relatives and all people.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكذلك عقود المعاملات كالبيع والإجارة، وعقود التبرعات كالهبة، بل والقيام بحقوق المسلمين التي عقدها الله بينهم بقوله إنما المؤمنون إخوة؛ فهذا الأمر شامل لأصول الدين وفروعه، فكلها داخلة في العقود.",
+      "en": "Likewise the contracts of dealings such as sale and hire, and of gifts such as donation, and indeed the rights of Muslims which Allah bound between them in His words, the believers are but brothers; so this command covers the roots and branches of the religion, all of which fall under contracts.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أحلت لكم بهيمة الأنعام: الإبل والبقر والغنم، وربما دخل فيها الوحشي كالظباء؛ واستدل بعض الصحابة بها على إباحة الجنين الذي يموت في بطن أمه بعدما تذبح، وقال النبي: ذكاة الجنين ذكاة أمه.",
+      "en": "Lawful for you are the grazing animals: camels, cattle and sheep, and perhaps wild kinds like gazelles. Some Companions used it as proof that the foetus found dead in its slaughtered mother is permitted, and the Prophet said: the slaughter of the foetus is the slaughter of its mother.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا ما يتلى عليكم تحريمه كالميتة والدم ولحم الخنزير؛ ولما كانت إباحة الأنعام عامة استثنى منها الصيد في حال الإحرام: غير محلي الصيد وأنتم حرم؛ إن الله يحكم ما يريد حكما موافقا لحكمته.",
+      "en": "Except what is recited to you as forbidden, such as carrion, blood and swine; and since the permission of livestock is general, He excepted game while in ihram: not permitting game while you are in ihram. Allah ordains what He wills, in accordance with His wisdom.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 649,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:156",
+  "ayah_text_ar": "وَبِكُفْرِهِمْ وَقَوْلِهِمْ عَلَىٰ مَرْيَمَ بُهْتَـٰنًا عَظِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:156, retrieved 2026-12-10.",
+  "translation_en": "And [We cursed them] for their disbelief and their saying against Mary a great slander",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبكفرهم وقولهم على مريم بهتانا عظيما | تفسير النساء (156)",
+  "title_en": "Their disbelief and their slander against Maryam | Tafsir of An-Nisa (156)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:156/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:156",
+      "retrieved": "2026-12-10",
+      "excerpt": "وبصدهم الناس عن سبيل الله، فصدوهم عن الحق، ودعوهم إلى ما هم عليه من الضلال والغي. وبأخذهم السحت والربا مع نهي الله لهم عنه والتشديد فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:156/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:155, 4:156, 4:157, 4:158, 4:159",
+      "retrieved": "2026-12-10",
+      "excerpt": "as the Jews accused Maryam and her son of grave accusations: They accused her of fornication and claimed that `Isa was an illegitimate son. ... the Jews, may Allah's curses, anger, torment and punishment be upon them, envied him because of his prophethood and obvious miracles; curing the blind and leprous and bringing the dead back to life, by Allah's leave."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبكفرهم وقولهم على مريم بهتانا عظيما: قال ابن عباس: رموها بالزنا، فاتهموها هي وابنها بأعظم التهم، وزعموا أن عيسى ولد غير شرعي، مع ما رأوا من البينات على طهارتها.",
+      "en": "Their disbelief and their grave slander against Maryam: Ibn Abbas said they accused her of fornication, charging her and her son with the gravest accusations and claiming Isa was an illegitimate son, despite the clear proofs they saw of her purity.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن قبائحهم صدهم الناس عن سبيل الله، فصدوهم عن الحق ودعوهم إلى ما هم عليه من الضلال والغي، وأخذهم السحت والربا مع نهي الله لهم عنه والتشديد فيه.",
+      "en": "Among their ugly deeds is turning people from Allah's path, barring them from the truth and calling them to their own error and deviance, and taking illicit gain and usury though Allah forbade it to them and warned sternly against it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما أرسل الله عيسى بالبينات حسده اليهود على نبوته ومعجزاته الباهرة، من إبراء الأكمه والأبرص وإحياء الموتى بإذن الله، فكذبوه وسعوا في أذاه حتى لم يستقر في بلد، ثم سعوا إلى الملك ليقتله.",
+      "en": "When Allah sent Isa with clear proofs, the Jews envied him his prophethood and dazzling miracles, healing the blind and the leper and raising the dead by Allah's leave; they belied him and sought to harm him until he could settle in no city, then they went to the king to have him killed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

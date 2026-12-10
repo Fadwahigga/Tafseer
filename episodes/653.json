@@ -1,0 +1,62 @@
+{
+  "id": 653,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:160",
+  "ayah_text_ar": "فَبِظُلْمٍ مِّنَ ٱلَّذِينَ هَادُوا۟ حَرَّمْنَا عَلَيْهِمْ طَيِّبَـٰتٍ أُحِلَّتْ لَهُمْ وَبِصَدِّهِمْ عَن سَبِيلِ ٱللَّهِ كَثِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:160, retrieved 2026-12-10.",
+  "translation_en": "For wrongdoing on the part of the Jews, We made unlawful for them [certain] good foods which had been lawful to them, and for their averting from the way of Allāh many [people],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبظلم من الذين هادوا حرمنا عليهم طيبات أحلت لهم | تفسير النساء (160)",
+  "title_en": "Good things forbidden to them as a punishment | Tafsir of An-Nisa (160)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:160/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:160",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا تحريم عقوبة بسبب ظلمهم واعتدائهم، وصدهم الناس عن سبيل الله، ومنعهم إياهم من الهدى ... فعاقبهم الله من جنس فعلهم فمنعهم من كثير من الطيبات التي كانوا بصدد حلها، لكونها طيبة ... وأما التحريم الذي على هذه الأمة فإنه تحريم تنزيه لهم عن الخبائث التي تضرهم في دينهم ودنياهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:160/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:160, 4:161, 4:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that because of the injustice and transgression of the Jews, demonstrated by committing major sins, He prohibited some of the lawful, pure things which were previously allowed for them. ... This means, We prohibited these things for them because they deserved it due to their transgression, injustice, defying their Messenger and disputing with him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أخبر أنه حرم على أهل الكتاب كثيرا من الطيبات التي كانت حلالا عليهم، وهذا تحريم عقوبة بسبب ظلمهم واعتدائهم وصدهم الناس عن سبيل الله ومنعهم إياهم من الهدى.",
+      "en": "Then He tells that He forbade the People of the Book many good things that had been lawful to them, a prohibition by way of punishment for their wrongdoing, their aggression, their turning people from Allah's path and keeping them from guidance.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال في الأنعام: وعلى الذين هادوا حرمنا كل ذي ظفر ومن البقر والغنم حرمنا عليهم شحومهما، ذلك جزيناهم ببغيهم؛ فعاقبهم الله من جنس فعلهم فمنعهم من كثير من الطيبات.",
+      "en": "As He said in al-Anam: to the Jews We forbade every animal with claws, and of cattle and sheep We forbade them their fat; thus We repaid them for their rebellion. So Allah punished them in kind, denying them many good things.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأما التحريم الذي على هذه الأمة فإنه تحريم تنزيه لهم عن الخبائث التي تضرهم في دينهم ودنياهم، لا تحريم عقوبة.",
+      "en": "As for what is forbidden to this nation, it is a prohibition that keeps them clear of impure things that harm them in religion and worldly life, not a prohibition by way of punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

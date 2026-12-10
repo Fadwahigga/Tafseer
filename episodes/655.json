@@ -1,0 +1,69 @@
+{
+  "id": 655,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:162",
+  "ayah_text_ar": "لَّـٰكِنِ ٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ مِنْهُمْ وَٱلْمُؤْمِنُونَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ ۚ وَٱلْمُقِيمِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰةَ وَٱلْمُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ أُو۟لَـٰٓئِكَ سَنُؤْتِيهِمْ أَجْرًا عَظِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:162, retrieved 2026-12-10.",
+  "translation_en": "But those firm in knowledge among them and the believers believe in what has been revealed to you, [O Muḥammad], and what was revealed before you. And the establishers of prayer [especially] and the givers of zakāh and the believers in Allāh and the Last Day - those We will give a great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لكن الراسخون في العلم منهم والمؤمنون | تفسير النساء (162)",
+  "title_en": "Those firm in knowledge among them | Tafsir of An-Nisa (162)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:162/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: الذين ثبت العلم في قلوبهم ورسخ الإيقان في أفئدتهم فأثمر لهم الإيمان التام العام ... وأثمر لهم الأعمال الصالحة من إقامة الصلاة وإيتاء الزكاة اللذين هما أفضل الأعمال، وقد اشتملتا على الإخلاص للمعبود والإحسان إلى العبيد ... لأنهم جمعوا بين العلم والإيمان والعمل الصالح، والإيمان بالكتب والرسل السابقة واللاحقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:162/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:160, 4:161, 4:162",
+      "retrieved": "2026-12-10",
+      "excerpt": "(But those among them who are well-grounded in knowledge...) firm in the religion and full of beneficial knowledge. ... Ibn `Abbas said, \"This Ayah was revealed concerning `Abdullah bin Salam, Tha`labah bin Sa`yah, Zayd bin Sa`yah and Asad bin `Ubayd who embraced Islam and believed what Allah sent Muhammad ﷺ with. ... (To whom We shall give a great reward.) means Paradise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر معايب أهل الكتاب ذكر الممدوحين منهم: لكن الراسخون في العلم، الذين ثبت العلم في قلوبهم ورسخ الإيقان في أفئدتهم فأثمر لهم الإيمان التام بما أنزل إليك وما أنزل من قبلك.",
+      "en": "Having mentioned the faults of the People of the Book, He mentions the praiseworthy among them: those firm in knowledge, in whose hearts knowledge is settled and certainty rooted, bearing the fruit of complete faith in what was revealed to you and what was revealed before you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: نزلت في عبد الله بن سلام وثعلبة بن سعية وزيد بن سعية وأسد بن عبيد، الذين أسلموا وصدقوا بما بعث الله به محمدا.",
+      "en": "Ibn Abbas said: it came down about Abdullah ibn Salam, Thalabah ibn Sayah, Zayd ibn Sayah and Asad ibn Ubayd, who embraced Islam and believed in what Allah sent Muhammad with.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأثمر لهم الأعمال الصالحة من إقامة الصلاة وإيتاء الزكاة اللذين هما أفضل الأعمال، وقد اشتملتا على الإخلاص للمعبود والإحسان إلى العبيد، وآمنوا باليوم الآخر فخافوا الوعيد ورجوا الوعد.",
+      "en": "It bore the fruit of righteous deeds, establishing prayer and giving zakah, the best of deeds, which contain sincerity to the Worshipped and kindness to His servants; and they believed in the Last Day, fearing the threat and hoping for the promise.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك سنؤتيهم أجرا عظيما، وهو الجنة، لأنهم جمعوا بين العلم والإيمان والعمل الصالح، والإيمان بالكتب والرسل السابقة واللاحقة.",
+      "en": "Those, We will give them a great reward, which is Paradise, because they joined knowledge, faith and righteous deeds, and belief in the earlier and later books and messengers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

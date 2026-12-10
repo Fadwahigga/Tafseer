@@ -1,0 +1,61 @@
+{
+  "id": 650,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:157",
+  "ayah_text_ar": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَـٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:157, retrieved 2026-12-10.",
+  "translation_en": "And [for] their saying, \"Indeed, we have killed the Messiah, Jesus the son of Mary, the messenger of Allāh.\" And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them. And indeed, those who differ over it are in doubt about it. They have no knowledge of it except the following of assumption. And they did not kill him, for certain.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما قتلوه وما صلبوه ولكن شبه لهم | تفسير النساء (157)",
+  "title_en": "They did not kill him nor crucify him | Tafsir of An-Nisa (157)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:157/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:157",
+      "retrieved": "2026-12-10",
+      "excerpt": "ومن قولهم: إنهم قتلوا المسيح عيسى وصلبوه، والحال أنهم ما قتلوه وما صلبوه بل شُبِّه لهم غيره، فقتلوا غيره وصلبوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:157/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:155, 4:156, 4:157, 4:158, 4:159",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Jews only uttered these words in jest and mockery, just as the polytheists said, ... and the resemblance of `Isa was cast over that man while `Isa ascended to heaven from a hole in the house. When the Jews came looking for `Isa, they found that young man and crucified him. ... (For surely; they killed him not.) meaning they are not sure that `Isa was the one whom they killed. Rather, they are in doubt and confusion over this matter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن قولهم: إنا قتلنا المسيح عيسى ابن مريم رسول الله، قالوه على وجه الاستهزاء، والحال أنهم ما قتلوه وما صلبوه بل شبه لهم غيره، فقتلوا غيره وصلبوه.",
+      "en": "Among their sayings: we killed the Messiah, Isa son of Maryam, the Messenger of Allah, said in mockery; yet they neither killed him nor crucified him, but another was made to resemble him, so they killed and crucified someone else.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "روى ابن عباس: لما أراد الله أن يرفع عيسى قال لأصحابه: أيكم يلقى عليه شبهي فيقتل مكاني ويكون معي في الجنة؟ فقام شاب من أحدثهم سنا، فألقي عليه شبهه ورفع عيسى من روزنة في البيت، فصلب اليهود الشبيه.",
+      "en": "Ibn Abbas related: when Allah wished to raise Isa, he asked his companions, which of you will take my likeness, be killed in my place and be with me in Paradise? One of the youngest stood; his likeness was cast on him, Isa was raised through an opening in the house, and the Jews crucified the look-alike.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن الذين اختلفوا فيه لفي شك منه ما لهم به من علم إلا اتباع الظن: فاليهود الذين زعموا قتله والنصارى الجهلة الذين صدقوهم كلهم في حيرة وضلال؛ وما قتلوه يقينا: ليسوا على يقين أن الذي قتلوه عيسى، بل في شك.",
+      "en": "Those who differ over it are in doubt, with no knowledge but the following of conjecture: the Jews who claimed to kill him and the ignorant Christians who believed them are all in confusion and error; and they did not kill him for certain: they were not sure the one they killed was Isa, but in doubt.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
