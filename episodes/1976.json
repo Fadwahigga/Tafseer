@@ -1,0 +1,67 @@
+{
+  "id": 1976,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:75",
+  "ayah_text_ar": "۞ ضَرَبَ ٱللَّهُ مَثَلًا عَبْدًا مَّمْلُوكًا لَّا يَقْدِرُ عَلَىٰ شَىْءٍ وَمَن رَّزَقْنَـٰهُ مِنَّا رِزْقًا حَسَنًا فَهُوَ يُنفِقُ مِنْهُ سِرًّا وَجَهْرًا ۖ هَلْ يَسْتَوُۥنَ ۚ ٱلْحَمْدُ لِلَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:75, retrieved 2026-12-10.",
+  "translation_en": "Allāh presents an example: a slave [who is] owned and unable to do a thing and he to whom We have provided from Us good provision, so he spends from it secretly and publicly. Can they be equal? Praise to Allāh! But most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ضرب الله مثلا عبدا مملوكا | تفسير النحل (75)",
+  "title_en": "A slave who owns nothing, and a free man who gives | Tafsir of An-Nahl (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "أحدهما عبد مملوك أي: رقيق لا يملك نفسه ... فهو ينفق منه سرا وجهرا ... لا يستويان مع أنهما مخلوقان ... فلو علموا حقيقة العلم لم يتجرؤوا على الشرك العظيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is the example which Allah gives of the disbeliever and the believer. ... This is an example given of the idol and the True God"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ضرب الله مثلا: عبدا مملوكا لا يملك شيئا، وحرا غنيا ينفق مما رزقه الله سرا وجهرا.",
+      "en": "Allah gives an example: an owned slave who has nothing, and a rich free man who spends of Allah's provision openly and in secret.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هل يستويان؟ لا، وهما مخلوقان، فكيف يستوي المخلوق الفقير بالرب الخالق؟",
+      "en": "Are they equal? No, though both are created; so how can the needy creature equal the Lord, the Creator?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس وقتادة: هذا مثل الكافر والمؤمن، وقال مجاهد: مثل الصنم والإله الحق.",
+      "en": "Ibn Abbas and Qatadah said it is an example of the disbeliever and the believer; Mujahid said, of the idol and the True God.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل أكثرهم لا يعلمون: ولو علموا حقيقة العلم ما تجرؤوا على الشرك.",
+      "en": "But most of them do not know: had they truly known, they would not have dared to commit shirk.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

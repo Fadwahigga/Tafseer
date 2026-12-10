@@ -1,0 +1,67 @@
+{
+  "id": 1977,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:76",
+  "ayah_text_ar": "وَضَرَبَ ٱللَّهُ مَثَلًا رَّجُلَيْنِ أَحَدُهُمَآ أَبْكَمُ لَا يَقْدِرُ عَلَىٰ شَىْءٍ وَهُوَ كَلٌّ عَلَىٰ مَوْلَىٰهُ أَيْنَمَا يُوَجِّههُّ لَا يَأْتِ بِخَيْرٍ ۖ هَلْ يَسْتَوِى هُوَ وَمَن يَأْمُرُ بِٱلْعَدْلِ ۙ وَهُوَ عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:76, retrieved 2026-12-10.",
+  "translation_en": "And Allāh presents an example of two men, one of them dumb and unable to do a thing, while he is a burden to his guardian. Wherever he directs him, he brings no good. Is he equal to one who commands justice, while he is on a straight path?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رجلين أحدهما أبكم لا يقدر على شيء | تفسير النحل (76)",
+  "title_en": "Two men: one mute and helpless | Tafsir of An-Nahl (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يسمع ولا ينطق ... أي: يخدمه مولاه، ولا يستطيع هو أن يخدم نفسه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "one whose words are true and whose deeds are righteous ... This also refers to idols and the True God, may He be exalted. ... This is also an example of the disbeliever and the believer"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أحدهما أبكم: لا يسمع ولا ينطق، ولا يقدر على شيء، قليل ولا كثير.",
+      "en": "One of them is mute: he neither hears nor speaks, and can do nothing, little or much.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو كل على مولاه: يخدمه مولاه، ولا يستطيع أن يخدم نفسه.",
+      "en": "He is a burden to his guardian: his master serves him, and he cannot serve himself.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هل يستوي هو ومن يأمر بالعدل: من أقواله صدق وأفعاله صالحة.",
+      "en": "Is he equal to one who commands justice: whose words are true and deeds righteous?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: هذا مثل الأصنام والإله الحق، وقال ابن عباس: مثل الكافر والمؤمن.",
+      "en": "Mujahid said this too refers to idols and the True God; Ibn Abbas said, to the disbeliever and the believer.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

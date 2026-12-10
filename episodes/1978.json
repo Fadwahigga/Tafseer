@@ -1,0 +1,67 @@
+{
+  "id": 1978,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:77",
+  "ayah_text_ar": "وَلِلَّهِ غَيْبُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَمَآ أَمْرُ ٱلسَّاعَةِ إِلَّا كَلَمْحِ ٱلْبَصَرِ أَوْ هُوَ أَقْرَبُ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:77, retrieved 2026-12-10.",
+  "translation_en": "And to Allāh belongs the unseen [aspects] of the heavens and the earth. And the command for the Hour is not but as a glance of the eye or even nearer. Indeed, Allāh is over all things competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أمر الساعة إلا كلمح البصر | تفسير النحل (77)",
+  "title_en": "The Hour is but a blink of the eye | Tafsir of An-Nahl (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:77",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلا يعلم الخفايا والبواطن والأسرار إلا هو، ومن ذلك علم الساعة ... فيقوم الناس من قبورهم ... وتفوت الفرص لمن يريد الإمهال ... فلا يستغرب على قدرته الشاملة إحياؤه للموتى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:77, 16:78, 16:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, whatever He wills happens in blinking"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولله غيب السماوات والأرض: فلا يعلم الخفايا والأسرار إلا هو، ومنها علم الساعة.",
+      "en": "To Allah belongs the unseen of the heavens and earth: none but He knows hidden things, among them the knowledge of the Hour.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أمر الساعة إلا كلمح البصر أو هو أقرب: ما يريده يكون في طرفة عين.",
+      "en": "The matter of the Hour is but a blink of the eye or nearer: what He wills happens in a blink.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيقوم الناس من قبورهم، وتفوت الفرص لمن يريد الإمهال.",
+      "en": "People rise from their graves, and the chance is lost for anyone hoping for more time.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله على كل شيء قدير: فلا يستغرب على قدرته إحياء الموتى.",
+      "en": "Allah has power over all things: so raising the dead is no wonder for His power.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

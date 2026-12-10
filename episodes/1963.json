@@ -1,0 +1,67 @@
+{
+  "id": 1963,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:62",
+  "ayah_text_ar": "وَيَجْعَلُونَ لِلَّهِ مَا يَكْرَهُونَ وَتَصِفُ أَلْسِنَتُهُمُ ٱلْكَذِبَ أَنَّ لَهُمُ ٱلْحُسْنَىٰ ۖ لَا جَرَمَ أَنَّ لَهُمُ ٱلنَّارَ وَأَنَّهُم مُّفْرَطُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:62, retrieved 2026-12-10.",
+  "translation_en": "And they attribute to Allāh that which they dislike [i.e., daughters], and their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire, and they will be [therein] neglected.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويجعلون لله ما يكرهون | تفسير النحل (62)",
+  "title_en": "They ascribe to Allah what they themselves hate | Tafsir of An-Nahl (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "فكيف يجعلون له شركاء من عبيده ... أي: أن لهم الحالة الحسنة في الدنيا والآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:61, 16:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, daughters, and partners, who are merely His servants ... This means they will be forgotten and neglected there. ... they are hastened into the Fire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويجعلون لله ما يكرهون: البنات، والشركاء الذين هم عبيده.",
+      "en": "They assign to Allah what they dislike: daughters, and partners who are merely His servants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يرضى أحدهم أن يشاركه عبده في ماله، فكيف يجعلون لله شركاء من عبيده؟",
+      "en": "None of them would accept his own slave as a partner in his wealth, so how do they make Allah's servants His partners?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتصف ألسنتهم الكذب أن لهم الحسنى: الحال الحسنة في الدنيا والآخرة.",
+      "en": "Their tongues assert the lie that the best is theirs: a good state in this world and the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا جرم أن لهم النار وأنهم مفرطون: قال مجاهد وقتادة: منسيون فيها، وعن قتادة: معجلون إليها.",
+      "en": "Assuredly theirs is the Fire, and they will be forsaken: Mujahid and Qatadah said, forgotten in it; Qatadah also said, hastened into it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 1968,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:67",
+  "ayah_text_ar": "وَمِن ثَمَرَٰتِ ٱلنَّخِيلِ وَٱلْأَعْنَـٰبِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّقَوْمٍ يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:67, retrieved 2026-12-10.",
+  "translation_en": "And from the fruits of the palm trees and grapevines you take intoxicant and good provision. Indeed in that is a sign for a people who reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن ثمرات النخيل والأعناب | تفسير النحل (67)",
+  "title_en": "From palms and vines, drink and good provision | Tafsir of An-Nahl (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:67",
+      "retrieved": "2026-12-10",
+      "excerpt": "ومصالح من أنواع الرزق الحسن الذي يأكله العباد طريًّا ونضيجا وحاضرا ومدخرا ... ومن السكر الذي كان حلالا قبل ذلك، ثم إن الله نسخ حلَّ المسكرات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:66, 16:67",
+      "retrieved": "2026-12-10",
+      "excerpt": "Strong drink is the product of these two fruits that is forbidden, and the good provision is what is permitted of them. ... because it is the noblest feature of man. Hence Allah forbade this Ummah from drinking intoxicants, in order to protect their ability to reason"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعل الله من ثمرات النخيل والأعناب رزقا حسنا، يؤكل طريا ومدخرا.",
+      "en": "Allah made from the fruits of palms and vines good provision, eaten fresh and stored.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: السكر ما حرم من ثمرتيهما، والرزق الحسن ما أحل منهما.",
+      "en": "Ibn Abbas said: the intoxicant is what is forbidden of the two fruits, and the good provision is what is lawful of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان السكر حلالا قبل ذلك، ثم نسخ الله حل المسكرات.",
+      "en": "The intoxicant was lawful before that; then Allah abrogated the permission of intoxicants.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لقوم يعقلون: والعقل أشرف ما في الإنسان، ولذا حرم الله المسكر حفظا له.",
+      "en": "For people who reason: reason is man's noblest feature, which is why Allah forbade intoxicants, to protect it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 1966,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:65",
+  "ayah_text_ar": "وَٱللَّهُ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَحْيَا بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّقَوْمٍ يَسْمَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:65, retrieved 2026-12-10.",
+  "translation_en": "And Allāh has sent down rain from the sky and given life thereby to the earth after its lifelessness. Indeed in that is a sign for a people who listen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأحيا به الأرض بعد موتها | تفسير النحل (65)",
+  "title_en": "He revives the earth after its death | Tafsir of An-Nahl (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:65",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأنه المنعم بإنزال المطر وإنبات جميع أصناف النبات ... وأن الذي أحيا الأرض بعد موتها قادر على إحياء الأموات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:63, 16:64, 16:65",
+      "retrieved": "2026-12-10",
+      "excerpt": "Just as Allah causes the Qur'an to bring life to hearts that were dead from disbelief, so He brings the earth to life after it has died ... meaning those who understand the words and their meanings"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكما يحيي الله القلوب بالقرآن بعد موتها بالكفر، يحيي الأرض بالمطر بعد موتها.",
+      "en": "Just as Allah revives hearts with the Quran after their death in disbelief, He revives the earth with rain after its death.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو المنعم بإنزال المطر، وإنبات جميع أصناف النبات.",
+      "en": "He is the One who blesses with rain and makes every kind of plant grow.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذي أحيا الأرض بعد موتها، قادر على إحياء الموتى.",
+      "en": "The One who gave life to the earth after its death is able to give life to the dead.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن في ذلك لآية لقوم يسمعون: يفهمون الكلام ومعانيه.",
+      "en": "In that is a sign for people who listen: who understand the words and their meanings.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

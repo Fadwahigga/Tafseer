@@ -1,0 +1,67 @@
+{
+  "id": 1983,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:82",
+  "ayah_text_ar": "فَإِن تَوَلَّوْا۟ فَإِنَّمَا عَلَيْكَ ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:82, retrieved 2026-12-10.",
+  "translation_en": "But if they turn away, [O Muḥammad] - then only upon you is [responsibility for] clear notification.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنما عليك البلاغ المبين | تفسير النحل (82)",
+  "title_en": "Your duty is only to convey clearly | Tafsir of An-Nahl (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:82",
+      "retrieved": "2026-12-10",
+      "excerpt": "عن الله وعن طاعته بعد ما ذُكِّروا بنعمه وآياته ... أي: ليس عليك من هدايتهم وتوفيقهم شيء بل أنت مطالب بالوعظ والتذكير والإنذار والتحذير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:80, 16:81, 16:82, 16:83, 16:84, 16:85, 16:86, 16:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, after this declaration and reminder, do not worry about them ... and you have delivered the Message to them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن تولوا: عن الله وطاعته بعد ما ذكروا بنعمه وآياته.",
+      "en": "If they turn away: from Allah and His obedience, after being reminded of His blessings and signs.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا تهتم بهم بعد هذا البيان والتذكير.",
+      "en": "Do not worry about them after this declaration and reminder.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنما عليك البلاغ المبين: ليس عليك هدايتهم، بل أنت مطالب بالوعظ والتذكير والإنذار.",
+      "en": "Your duty is only clear conveying: their guidance is not upon you; you are charged to exhort, remind and warn.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد بلغتهم الرسالة.",
+      "en": "And you have delivered the message to them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

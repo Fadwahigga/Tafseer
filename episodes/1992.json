@@ -1,0 +1,74 @@
+{
+  "id": 1992,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:91",
+  "ayah_text_ar": "وَأَوْفُوا۟ بِعَهْدِ ٱللَّهِ إِذَا عَـٰهَدتُّمْ وَلَا تَنقُضُوا۟ ٱلْأَيْمَـٰنَ بَعْدَ تَوْكِيدِهَا وَقَدْ جَعَلْتُمُ ٱللَّهَ عَلَيْكُمْ كَفِيلًا ۚ إِنَّ ٱللَّهَ يَعْلَمُ مَا تَفْعَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:91, retrieved 2026-12-10.",
+  "translation_en": "And fulfill the covenant of Allāh when you have taken it, [O believers], and do not break oaths after their confirmation while you have made Allāh, over you, a security [i.e., witness]. Indeed, Allāh knows what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأوفوا بعهد الله إذا عاهدتم | تفسير النحل (91)",
+  "title_en": "Fulfil Allah's covenant when you pledge | Tafsir of An-Nahl (91)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:91/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:91",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا يشمل جميع ما عاهد العبد عليه ربه ... ويشمل أيضا ما تعاقد عليه هو وغيره ... فكما ائتمنك وأحسن ظنه فيك فلتف له بما قلته وأكدته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:91/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:91, 16:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "because these are the kinds of oaths that have to do with covenants and promises ... There is also no conflict between this Ayah ... and I offer penance for my oath ... This is a warning and a threat to those who break their oaths after confirming them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأوفوا بعهد الله: يشمل ما عاهد العبد عليه ربه، وما عاهد عليه غيره، والوعد الذي يؤكده.",
+      "en": "Fulfil Allah's covenant: it covers pledges made to one's Lord, pledges made to others, and promises one confirms.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تنقضوا الأيمان بعد توكيدها: أيمان العهود والمواثيق.",
+      "en": "Do not break oaths after confirming them: oaths of covenants and pledges.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا لا ينافي حديث الصحيحين: إلا أتيت الذي هو خير وكفرت عن يميني.",
+      "en": "This does not conflict with the hadith in the two Sahihs: I do what is better and expiate my oath.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد جعلتم الله عليكم كفيلا: فمن ائتمنك ورضي بيمينك، فلتف له بما أكدته.",
+      "en": "You have made Allah your surety: whoever trusted you and accepted your oath, keep faith with him in what you confirmed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله يعلم ما تفعلون: وعيد لمن ينقض أيمانه بعد توكيدها.",
+      "en": "Allah knows what you do: a warning to those who break their oaths after confirming them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

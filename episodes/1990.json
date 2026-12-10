@@ -1,0 +1,74 @@
+{
+  "id": 1990,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:89",
+  "ayah_text_ar": "وَيَوْمَ نَبْعَثُ فِى كُلِّ أُمَّةٍ شَهِيدًا عَلَيْهِم مِّنْ أَنفُسِهِمْ ۖ وَجِئْنَا بِكَ شَهِيدًا عَلَىٰ هَـٰٓؤُلَآءِ ۚ وَنَزَّلْنَا عَلَيْكَ ٱلْكِتَـٰبَ تِبْيَـٰنًا لِّكُلِّ شَىْءٍ وَهُدًى وَرَحْمَةً وَبُشْرَىٰ لِلْمُسْلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:89, retrieved 2026-12-10.",
+  "translation_en": "And [mention] the Day when We will resurrect among every nation a witness over them from themselves [i.e., their prophet]. And We will bring you, [O Muḥammad], as a witness over these [i.e., your nation]. And We have sent down to you the Book as clarification for all things and as guidance and mercy and good tidings for the Muslims.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجئنا بك شهيدا على هؤلاء | تفسير النحل (89)",
+  "title_en": "We will bring you as witness over these | Tafsir of An-Nahl (89)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:89/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:89",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على أمتك تشهد عليهم بالخير والشر ... في أصول الدين وفروعه، وفي أحكام الدارين وكل ما يحتاج إليه العباد ... فالهدى ما نالوه به من علم نافع وعمل صالح. والرحمة ما ترتب على ذلك من ثواب الدنيا والآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:89/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:89",
+      "retrieved": "2026-12-10",
+      "excerpt": "I turned to him and saw his eyes streaming with tears. ... Allah made it clear that in this Qur'an there is complete knowledge and about everything."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجئنا بك شهيدا على هؤلاء: على أمتك، تشهد عليهم بالخير والشر.",
+      "en": "We will bring you as a witness over these: over your nation, testifying to their good and evil.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما قرأ ابن مسعود على النبي حتى بلغ مثلها في سورة النساء، قال: حسبك، فإذا عيناه تذرفان.",
+      "en": "When Ibn Masud recited to the Prophet and reached a similar verse in an-Nisa, he said: enough; and his eyes were streaming with tears.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونزلنا عليك الكتاب تبيانا لكل شيء: في أصول الدين وفروعه، وكل ما يحتاجه العباد.",
+      "en": "We sent down the Book as clarification of all things: the roots and branches of religion, and all that people need.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: بين الله لنا في هذا القرآن كل علم وكل شيء.",
+      "en": "Ibn Masud said: Allah made clear that in this Quran there is complete knowledge, of everything.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهدى ورحمة وبشرى للمسلمين: هدى لعلم نافع وعمل صالح، ورحمة بثواب الدنيا والآخرة.",
+      "en": "Guidance, mercy and good news for the Muslims: guidance to useful knowledge and good deeds, mercy in the reward of both worlds.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

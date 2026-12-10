@@ -1,0 +1,67 @@
+{
+  "id": 1967,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:66",
+  "ayah_text_ar": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَـٰمِ لَعِبْرَةً ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهِۦ مِنۢ بَيْنِ فَرْثٍ وَدَمٍ لَّبَنًا خَالِصًا سَآئِغًا لِّلشَّـٰرِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:66, retrieved 2026-12-10.",
+  "translation_en": "And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نسقيكم مما في بطونه لبنا خالصا | تفسير النحل (66)",
+  "title_en": "Pure milk from between dung and blood | Tafsir of An-Nahl (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهل هذه إلا قدرة إلهية لا أمور طبيعية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:66, 16:67",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning a sign and an evidence of the wisdom, power, mercy and kindness of the Creator ... meaning it is free of blood, and is pure in its whiteness, taste and sweetness ... The blood goes to the veins, the milk goes to the udder ... None of them gets mixed with another after separating"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن لكم في الأنعام لعبرة: دليلا على حكمة الخالق وقدرته ورحمته.",
+      "en": "In livestock there is a lesson for you: a sign of the Creator's wisdom, power and mercy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "من بين فرث ودم لبنا خالصا: خالصا من الدم، صافيا في بياضه وطعمه وحلاوته.",
+      "en": "From between dung and blood, pure milk: free of blood, pure in its whiteness, taste and sweetness.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالدم يذهب إلى العروق، واللبن إلى الضرع، ولا يختلط أحدهما بالآخر.",
+      "en": "The blood goes to the veins and the milk to the udder, and neither mixes with the other.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأي شيء في الطبيعة يقلب العلف والماء لبنا خالصا؟ إنها قدرة إلهية.",
+      "en": "What in nature turns fodder and water into pure milk? It is divine power.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
