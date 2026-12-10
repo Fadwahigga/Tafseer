@@ -39,7 +39,7 @@ def check(path):
     ids = []
     for s in sources:
         for field in SOURCE_FIELDS:
-            if not str(s.get(field, "")).strip():
+            if not str(s.get(field) or "").strip():  # null is empty, not the text "None"
                 errors.append(f"source {s.get('id', '?')}: missing {field}")
         if s.get("url") and not s["url"].startswith("https://"):
             errors.append(f"source {s.get('id', '?')}: url must be https")
@@ -51,7 +51,7 @@ def check(path):
 
     used = set()
     for i, line in enumerate(ep["summary"], start=1):
-        if not str(line.get("ar", "")).strip() or not str(line.get("en", "")).strip():
+        if not str(line.get("ar") or "").strip() or not str(line.get("en") or "").strip():
             errors.append(f"summary line {i}: needs both ar and en")
         sids = line.get("source_ids") or []
         if not sids:
