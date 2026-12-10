@@ -1,0 +1,67 @@
+{
+  "id": 2593,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:110",
+  "ayah_text_ar": "إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ مِنَ ٱلْقَوْلِ وَيَعْلَمُ مَا تَكْتُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:110, retrieved 2026-12-11.",
+  "translation_en": "Indeed, He knows what is declared of speech, and He knows what you conceal.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه يعلم الجهر من القول | تفسير الأنبياء (110)",
+  "title_en": "He knows what is said openly | Tafsir of Al-Anbya (110)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/21:110/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 21:110",
+      "retrieved": "2026-12-11",
+      "excerpt": "إن الله يعلم ما تجهرون به من أقوالكم، وما تكتمونه في سرائركم ... وسيحاسبكم عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:110/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:108, 21:109, 21:110, 21:111, 21:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah knows the Unseen in its entirety; He knows what His creatures do openly and what they do secretly. ... and He will requite them for that, for both minor and major actions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله يعلم ما تجهرون به من أقوالكم، وما تكتمونه في سرائركم",
+      "en": "Allah knows what you say openly and what you hide in your hearts",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وسيحاسبكم عليه",
+      "en": "And He will hold you to account for it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعلم الغيب كله، ما يعمله الخلق في العلانية وما يعملونه في السر",
+      "en": "Ibn Kathir: He knows the unseen entirely, what creatures do openly and what they do in secret",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسيجزيهم على ذلك، صغيره وكبيره",
+      "en": "And He will repay them for it, the small and the great",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

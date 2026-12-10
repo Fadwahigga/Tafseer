@@ -1,0 +1,67 @@
+{
+  "id": 2595,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:112",
+  "ayah_text_ar": "قَـٰلَ رَبِّ ٱحْكُم بِٱلْحَقِّ ۗ وَرَبُّنَا ٱلرَّحْمَـٰنُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:112, retrieved 2026-12-11.",
+  "translation_en": "[The Prophet (ﷺ)] has said, \"My Lord, judge [between us] in truth. And our Lord is the Most Merciful, the one whose help is sought against that which you describe.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب احكم بالحق | تفسير الأنبياء (112)",
+  "title_en": "My Lord, judge in truth | Tafsir of Al-Anbya (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بيننا وبين القوم الكافرين، فاستجاب الله هذا الدعاء ... وحكم بينهم في الدنيا قبل الآخرة ... ولا نتكل على حولنا وقوتنا، وإنما نستعين بالرحمن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:108, 21:109, 21:110, 21:111, 21:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Prophets (peace be upon them) used to say: ... This is the end of the Tafsir of Surat Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال رب احكم بالحق بيننا وبين القوم الكافرين، فاستجاب الله وحكم بينهم يوم بدر وغيره",
+      "en": "He said: my Lord, judge in truth between us and the disbelievers; and Allah judged between them at Badr and after",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: كان الأنبياء يقولون: ربنا افتح بيننا وبين قومنا بالحق",
+      "en": "Qatadah said: the prophets used to say, our Lord, judge between us and our people in truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وربنا الرحمن المستعان على ما تصفون: لا نتكل على حولنا وقوتنا، بل نستعين بالرحمن",
+      "en": "Our Lord is the Most Merciful, whose help is sought against what you claim: we rely not on our own strength but on Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وبهذا تم تفسير سورة الأنبياء، ولله الحمد",
+      "en": "Ibn Kathir: this completes the commentary on Surah al Anbiya, praise be to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

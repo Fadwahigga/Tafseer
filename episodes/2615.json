@@ -1,0 +1,60 @@
+{
+  "id": 2615,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:20",
+  "ayah_text_ar": "يُصْهَرُ بِهِۦ مَا فِى بُطُونِهِمْ وَٱلْجُلُودُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:20, retrieved 2026-12-11.",
+  "translation_en": "By which is melted that within their bellies and [their] skins.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يصهر به ما في بطونهم والجلود | تفسير الحج (20)",
+  "title_en": "It melts what is in their bellies | Tafsir of Al-Hajj (20)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:20/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويُصبُّ على رؤوسهم الماء المتناهي في حره، ويَنزِل إلى أجوافهم فيذيب ما فيها ... حتى ينفُذ إلى جلودهم فيشويها فتسقط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "The boiling water will be poured over their heads and will penetrate their skulls until it reaches what is inside, ... then he will be restored to the state he was before."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يصب على رءوسهم الماء المتناهي في حره، فيذيب ما في أجوافهم",
+      "en": "Water of extreme heat is poured over their heads, reaching their insides and melting what is there",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "حتى ينفذ إلى جلودهم فيشويها فتسقط",
+      "en": "Until it reaches their skins, roasting them until they fall away",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وروى الترمذي وقال حسن صحيح: يصب الحميم على رءوسهم فينفذ حتى يخلص إلى جوفه، ثم يعاد كما كان",
+      "en": "At Tirmidhi recorded, calling it hasan sahih: the boiling water is poured on their heads, reaching their insides, then he is restored as before",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

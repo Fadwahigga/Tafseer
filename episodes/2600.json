@@ -1,0 +1,75 @@
+{
+  "id": 2600,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:5",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِن كُنتُمْ فِى رَيْبٍ مِّنَ ٱلْبَعْثِ فَإِنَّا خَلَقْنَـٰكُم مِّن تُرَابٍ ثُمَّ مِن نُّطْفَةٍ ثُمَّ مِنْ عَلَقَةٍ ثُمَّ مِن مُّضْغَةٍ مُّخَلَّقَةٍ وَغَيْرِ مُخَلَّقَةٍ لِّنُبَيِّنَ لَكُمْ ۚ وَنُقِرُّ فِى ٱلْأَرْحَامِ مَا نَشَآءُ إِلَىٰٓ أَجَلٍ مُّسَمًّى ثُمَّ نُخْرِجُكُمْ طِفْلًا ثُمَّ لِتَبْلُغُوٓا۟ أَشُدَّكُمْ ۖ وَمِنكُم مَّن يُتَوَفَّىٰ وَمِنكُم مَّن يُرَدُّ إِلَىٰٓ أَرْذَلِ ٱلْعُمُرِ لِكَيْلَا يَعْلَمَ مِنۢ بَعْدِ عِلْمٍ شَيْـًٔا ۚ وَتَرَى ٱلْأَرْضَ هَامِدَةً فَإِذَآ أَنزَلْنَا عَلَيْهَا ٱلْمَآءَ ٱهْتَزَّتْ وَرَبَتْ وَأَنۢبَتَتْ مِن كُلِّ زَوْجٍۭ بَهِيجٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:5, retrieved 2026-12-11.",
+  "translation_en": "O people, if you should be in doubt about the Resurrection, then [consider that] indeed, We created you from dust, then from a sperm-drop, then from a clinging clot, and then from a lump of flesh, formed and unformed - that We may show you. And We settle in the wombs whom We will for a specified term, then We bring you out as a child, and then [We develop you] that you may reach your [time of] maturity. And among you is he who is taken in [early] death, and among you is he who is returned to the most decrepit [old] age so that he knows, after [once having] knowledge, nothing. And you see the earth barren, but when We send down upon it rain, it quivers and swells and grows [something] of every beautiful kind.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كنتم في ريب من البعث | تفسير الحج (5)",
+  "title_en": "If you doubt the Resurrection | Tafsir of Al-Hajj (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهاكم دليلين عقليين تشاهدونهما ... والدليل الثاني، إحياء الأرض بعد موتها ... وذلك بخلق أبي البشر آدم عليه السلام ... فقوة الآدمي محفوفة بضعفين، ضعف الطفولية ونقصها، وضعف الهرم ونقصه ... أي: خاشعة مغبرة لا نبات فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:5, 22:6, 22:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "Every one of you is collected in the womb of his mother for the first forty days, and then he becomes a clot for another forty days, ... This is another sign of the power of Allah to bring the dead back to life,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كنتم في ريب من البعث، فهاكم دليلين تشاهدونهما: ابتداء خلق الإنسان، وإحياء الأرض",
+      "en": "If you doubt the Resurrection, here are two proofs you can see: the start of human creation, and the earth revived",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "خلقناكم من تراب، أي آدم، ثم من نطفة، ثم علقة، ثم مضغة",
+      "en": "We created you from dust, Adam, then a drop, then a clinging clot, then a lump of flesh, formed and unformed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: يجمع خلق أحدكم في بطن أمه أربعين يوما، ثم علقة مثل ذلك، ثم مضغة مثل ذلك",
+      "en": "In the Two Sahihs: each of you is gathered in his mother's womb forty days, then a clot for the same, then a lump of flesh for the same",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقوة الآدمي محفوفة بضعفين: ضعف الطفولة وضعف الهرم",
+      "en": "A person's strength is framed by two weaknesses: childhood and old age",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وترى الأرض هامدة، فإذا أنزلنا عليها الماء اهتزت وربت وأنبتت",
+      "en": "You see the earth lifeless, and when We send rain it stirs, swells and grows every lovely kind",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

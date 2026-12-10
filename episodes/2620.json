@@ -1,0 +1,74 @@
+{
+  "id": 2620,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:25",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ وَٱلْمَسْجِدِ ٱلْحَرَامِ ٱلَّذِى جَعَلْنَـٰهُ لِلنَّاسِ سَوَآءً ٱلْعَـٰكِفُ فِيهِ وَٱلْبَادِ ۚ وَمَن يُرِدْ فِيهِ بِإِلْحَادٍۭ بِظُلْمٍ نُّذِقْهُ مِنْ عَذَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:25, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who have disbelieved and avert [people] from the way of Allāh and [from] al-Masjid al-Ḥarām, which We made for the people - equal are the resident therein and one from outside - and [also] whoever intends [a deed] therein of deviation [in religion] by wrongdoing - We will make him taste of a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سواء العاكف فيه والباد | تفسير الحج (25)",
+  "title_en": "Equal for resident and visitor | Tafsir of Al-Hajj (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي ليس ملكا لهم ولا لآبائهم ... فمجرد إرادة الظلم والإلحاد في الحرم، موجب للعذاب ... وجوب احترام الحرم، وشدة تعظيمه، والتحذير من إرادة المعاصي فيه وفعلها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "The people of Makkah and others are equally allowed to stay there. ... This is one of the unique features of Al ... even if he has not yet commenced the action."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جمع المشركون بين الكفر والصد عن سبيل الله وعن المسجد الحرام، وليس ملكا لهم",
+      "en": "The idolaters combined disbelief with barring people from Allah's way and the Sacred Mosque, which was never theirs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سواء العاكف فيه والباد: قال مجاهد: أهل مكة وغيرهم فيه سواء",
+      "en": "Equal are the resident and the visitor: Mujahid said, the people of Makkah and others are equal there",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يرد فيه بإلحاد بظلم نذقه من عذاب أليم: فمجرد إرادة الظلم في الحرم موجب للعذاب",
+      "en": "Whoever intends deviation there by wrongdoing, We make taste painful punishment: merely intending wrong in the Sanctuary warrants it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: من خصائص الحرم أن يعاقب من هم بسيئة فيه، وإن لم يفعلها",
+      "en": "Mujahid said: a unique feature of the Sanctuary is that one who intends evil there is punished, even before doing it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية وجوب احترام الحرم وتعظيمه، والتحذير من المعاصي فيه",
+      "en": "The verse obliges honouring the Sanctuary and warns against sin within it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

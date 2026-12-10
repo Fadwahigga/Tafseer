@@ -1,0 +1,74 @@
+{
+  "id": 2597,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:2",
+  "ayah_text_ar": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَـٰرَىٰ وَمَا هُم بِسُكَـٰرَىٰ وَلَـٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:2, retrieved 2026-12-11.",
+  "translation_en": "On the Day you see it every nursing mother will be distracted from that [child] she was nursing, and every pregnant woman will abort her pregnancy, and you will see the people [appearing] intoxicated while they are not intoxicated; but the punishment of Allāh is severe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تذهل كل مرضعة عما أرضعت | تفسير الحج (2)",
+  "title_en": "Every nursing mother will forget her infant | Tafsir of Al-Hajj (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "مع أنها مجبولة على شدة محبتها لولدها ... من شدة الفزع والهول ... فلذلك أذهب عقولهم ... أن يعد له عدته، وأن لا يلهيه الأمل، فيترك العمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:1, 22:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "which will make her forget the one who is the dearest of all to her"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم ترونها تذهل كل مرضعة عما أرضعت، مع شدة محبتها لولدها",
+      "en": "On the Day you see it, every nursing mother will forget her infant, despite her great love for it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تشغلها الأهوال عن أحب الناس إليها، وهي في حال إرضاعه",
+      "en": "Ibn Kathir: the horror distracts her from the dearest person to her, even while nursing him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتضع كل ذات حمل حملها، من شدة الفزع والهول",
+      "en": "And every pregnant woman will drop her load, from the intensity of the terror",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وترى الناس سكارى وما هم بسكارى، ولكن عذاب الله شديد، أذهب عقولهم",
+      "en": "You will see people as if drunk though they are not, but Allah's punishment is severe and robs them of their minds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فحقيق بالعاقل أن يعد لذلك عدته، ولا يلهيه الأمل عن العمل",
+      "en": "So a wise person should prepare for it, and not let hope distract him from action",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

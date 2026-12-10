@@ -1,0 +1,74 @@
+{
+  "id": 2596,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:1",
+  "ayah_text_ar": " يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُوا۟ رَبَّكُمْ ۚ إِنَّ زَلْزَلَةَ ٱلسَّاعَةِ شَىْءٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:1, retrieved 2026-12-11.",
+  "translation_en": "O mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن زلزلة الساعة شيء عظيم | تفسير الحج (1)",
+  "title_en": "The quake of the Hour is tremendous | Tafsir of Al-Hajj (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي رباهم بالنعم الظاهرة والباطنة ... بترك الشرك والفسوق والعصيان ... لا يقدر قدره ... وتصدعت الجبال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:1, 22:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, a serious matter, a terrifying crisis, a horrendous event. ... Allah commands you to send forth from your progeny those who are destined for the Fire. ... One half of the people of Paradise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الناس اتقوا ربكم الذي رباكم بالنعم: بترك الشرك والمعاصي",
+      "en": "O people, fear your Lord: who raised you with His blessings, by leaving idolatry and sin and obeying Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن زلزلة الساعة شيء عظيم: لا يقدر قدره، ترجف الأرض وتتصدع الجبال",
+      "en": "The quake of the Hour is tremendous: beyond measure, the earth shaking and mountains crumbling",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمر جسيم، وخطب جليل، وهول مفزع",
+      "en": "Ibn Kathir: a grave matter, a terrifying crisis, an awful event",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: يقول الله يوم القيامة: يا آدم، أخرج بعث النار، من كل ألف تسعمئة وتسعة وتسعين",
+      "en": "In the Sahih: on Resurrection Day Allah will say, Adam, send forth those destined for the Fire, from every thousand nine hundred ninety nine",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قال ﷺ: أرجو أن تكونوا نصف أهل الجنة",
+      "en": "The Prophet said: I hope you will be half the people of Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

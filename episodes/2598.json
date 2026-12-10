@@ -1,0 +1,60 @@
+{
+  "id": 2598,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:3",
+  "ayah_text_ar": "وَمِنَ ٱلنَّاسِ مَن يُجَـٰدِلُ فِى ٱللَّهِ بِغَيْرِ عِلْمٍ وَيَتَّبِعُ كُلَّ شَيْطَـٰنٍ مَّرِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:3, retrieved 2026-12-11.",
+  "translation_en": "And of the people is he who disputes about Allāh without knowledge and follows every rebellious devil.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن الناس من يجادل في الله بغير علم | تفسير الحج (3)",
+  "title_en": "Some argue about Allah without knowledge | Tafsir of Al-Hajj (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "وجعلوا يجادلون بالباطل الحق ... والحال أنهم في غاية الجهل ... متمرد على الله وعلى رسله ... وصار من الأئمة الذين يدعون إلى النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:3, 22:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, without sound knowledge. ... following the words of the leaders of misguidance who call people to follow innovation and their own desires and opinions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الناس طائفة يجادلون بالباطل ليبطلوا الحق، وهم في غاية الجهل",
+      "en": "Among people are some who argue with falsehood to defeat the truth, though utterly ignorant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بغير علم صحيح، يتبعون أئمة الضلال الداعين إلى البدع والأهواء",
+      "en": "Ibn Kathir: without sound knowledge, following leaders of misguidance who call to innovation and desires",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويتبع كل شيطان مريد: متمرد على الله ورسله، يدعو إلى النار",
+      "en": "And follows every rebellious devil: defiant against Allah and His messengers, of the leaders who call to the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

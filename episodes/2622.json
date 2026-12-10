@@ -1,0 +1,74 @@
+{
+  "id": 2622,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:27",
+  "ayah_text_ar": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:27, retrieved 2026-12-11.",
+  "translation_en": "And proclaim to the people the ḥajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأذن في الناس بالحج | تفسير الحج (27)",
+  "title_en": "Proclaim the Hajj to people | Tafsir of Al-Hajj (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أعلمهم به، وادعهم إليه، وبلغ دانيهم وقاصيهم ... أي: مشاة على أرجلهم من الشوق ... أي: من كل بلد بعيد ... وقد حصل ما وعد الله به، أتاه الناس رجالا وركبانا من مشارق الأرض ومغاربها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:26, 22:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "But the majority are of the view that performing Hajj while riding is better, ... There is no one among the Muslims who does not long to see the Ka ... and perform Tawaf,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأذن في الناس بالحج: أعلمهم به وادعهم إليه، وبلغ دانيهم وقاصيهم",
+      "en": "Proclaim the Hajj to people: announce it, call them to it, and reach both near and far",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يأتوك رجالا: مشاة على أرجلهم من الشوق، وعلى كل ضامر من كل فج عميق: من كل بلد بعيد",
+      "en": "They will come to you on foot out of longing, and on every lean camel from every distant pass, every far land",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والجمهور على أن الحج راكبا أفضل، لأن النبي ﷺ حج راكبا",
+      "en": "Ibn Kathir: most scholars hold that Hajj riding is better, following the Prophet, who performed Hajj riding",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما من مسلم إلا وهو يشتاق إلى رؤية الكعبة والطواف بها",
+      "en": "Every Muslim longs to see the Kaaba and circle it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد حصل ما وعد الله به، أتاه الناس من مشارق الأرض ومغاربها",
+      "en": "And Allah's promise came true: people come to it from the east and west of the earth",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

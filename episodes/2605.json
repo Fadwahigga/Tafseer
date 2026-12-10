@@ -1,0 +1,60 @@
+{
+  "id": 2605,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:10",
+  "ayah_text_ar": "ذَٰلِكَ بِمَا قَدَّمَتْ يَدَاكَ وَأَنَّ ٱللَّهَ لَيْسَ بِظَلَّـٰمٍ لِّلْعَبِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:10, retrieved 2026-12-11.",
+  "translation_en": "\"That is for what your hands have put forth and because Allāh is not ever unjust to [His] servants.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأن الله ليس بظلام للعبيد | تفسير الحج (10)",
+  "title_en": "Allah is never unjust | Tafsir of Al-Hajj (10)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:10/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويقال له: ذلك العذاب بسبب ما فَعَلْتَ من المعاصي واكتسبت من الآثام ... والله لا يعذب أحدًا بغير ذنب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:10, 22:8, 22:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, this will be said to him by way of rebuke."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويقال له: ذلك العذاب بسبب ما فعلت من المعاصي واكتسبت من الآثام",
+      "en": "It is said to him: this punishment is for the sins you committed and the wrongs you earned",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقال له ذلك على وجه التقريع والتوبيخ",
+      "en": "Ibn Kathir: this is said to him by way of rebuke",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأن الله ليس بظلام للعبيد: لا يعذب أحدا بغير ذنب",
+      "en": "And Allah is never unjust to His servants: He punishes no one without sin",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

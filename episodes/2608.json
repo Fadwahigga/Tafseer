@@ -1,0 +1,67 @@
+{
+  "id": 2608,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:13",
+  "ayah_text_ar": "يَدْعُوا۟ لَمَن ضَرُّهُۥٓ أَقْرَبُ مِن نَّفْعِهِۦ ۚ لَبِئْسَ ٱلْمَوْلَىٰ وَلَبِئْسَ ٱلْعَشِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:13, retrieved 2026-12-11.",
+  "translation_en": "He invokes one whose harm is closer than his benefit - how wretched the protector and how wretched the associate.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لبئس المولى ولبئس العشير | تفسير الحج (13)",
+  "title_en": "An evil patron and an evil companion | Tafsir of Al-Hajj (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن ضرره في العقل والبدن والدنيا والآخرة معلوم ... فإن المقصود من المولى والعشير، حصول النفع، ودفع الضرر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:11, 22:12, 22:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, he is more likely to harm him than benefit him in this world, and in the Hereafter he will most certainly cause him harm. ... This means the idols."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يدعو لمن ضره أقرب من نفعه: ضرره في العقل والبدن والدنيا والآخرة",
+      "en": "He calls on one whose harm is nearer than its benefit: its harm to mind, body, this world and the next is known",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ضرره في الدنيا أقرب من نفعه، وفي الآخرة ضرره محقق",
+      "en": "Ibn Kathir: in this world it is likelier to harm than help, and in the next it will surely harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لبئس المولى ولبئس العشير: فالمقصود منهما جلب النفع ودفع الضر",
+      "en": "An evil patron and an evil companion: the whole point of a patron and companion is benefit and protection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: يعني الأصنام",
+      "en": "Mujahid said: this means the idols",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

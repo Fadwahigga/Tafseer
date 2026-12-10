@@ -1,0 +1,60 @@
+{
+  "id": 2617,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:22",
+  "ayah_text_ar": "كُلَّمَآ أَرَادُوٓا۟ أَن يَخْرُجُوا۟ مِنْهَا مِنْ غَمٍّ أُعِيدُوا۟ فِيهَا وَذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:22, retrieved 2026-12-11.",
+  "translation_en": "Every time they want to get out of it [i.e., Hellfire] from anguish, they will be returned to it, and [it will be said], \"Taste the punishment of the Burning Fire!\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذوقوا عذاب الحريق | تفسير الحج (22)",
+  "title_en": "Taste the punishment of burning | Tafsir of Al-Hajj (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلا يفتر عنهم العذاب، ولا هم ينظرون ... ويقال لهم توبيخا ... أي: المحرق للقلوب والأبدان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "The meaning is that they will be humiliated by words and actions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلما أرادوا أن يخرجوا منها من غم أعيدوا فيها، فلا يفتر عنهم العذاب",
+      "en": "Whenever they try to escape from anguish they are thrust back, the punishment never easing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويقال لهم توبيخا: ذوقوا عذاب الحريق، المحرق للقلوب والأبدان",
+      "en": "And they are told in rebuke: taste the punishment of burning, scorching hearts and bodies",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيهانون بالقول والفعل",
+      "en": "Ibn Kathir: they are humiliated by both word and deed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

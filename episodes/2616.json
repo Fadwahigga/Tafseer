@@ -1,0 +1,60 @@
+{
+  "id": 2616,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:21",
+  "ayah_text_ar": "وَلَهُم مَّقَـٰمِعُ مِنْ حَدِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:21, retrieved 2026-12-11.",
+  "translation_en": "And for [striking] them are maces of iron.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولهم مقامع من حديد | تفسير الحج (21)",
+  "title_en": "For them are iron hooks | Tafsir of Al-Hajj (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتضربهم الملائكة على رؤوسهم بمطارق من حديد ... يحيط بهم العذاب في هيئة ثياب جُعلت لهم من نار يَلْبَسونها، فتشوي أجسادهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will be struck with them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولهم مقامع من حديد: تضربهم الملائكة بها على رؤوسهم",
+      "en": "For them are iron rods: angels strike their heads with them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: يضربون بها",
+      "en": "Ibn Abbas said: they will be struck with them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيحيط بهم العذاب في هيئة ثياب من نار تشوي أجسادهم",
+      "en": "The punishment surrounds them like garments of fire, roasting their bodies",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

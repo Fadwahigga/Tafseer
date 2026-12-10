@@ -1,0 +1,74 @@
+{
+  "id": 2614,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:19",
+  "ayah_text_ar": "۞ هَـٰذَانِ خَصْمَانِ ٱخْتَصَمُوا۟ فِى رَبِّهِمْ ۖ فَٱلَّذِينَ كَفَرُوا۟ قُطِّعَتْ لَهُمْ ثِيَابٌ مِّن نَّارٍ يُصَبُّ مِن فَوْقِ رُءُوسِهِمُ ٱلْحَمِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:19, retrieved 2026-12-11.",
+  "translation_en": "These are two adversaries who have disputed over their Lord. But those who disbelieved will have cut out for them garments of fire. Poured upon their heads will be scalding water",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذان خصمان اختصموا في ربهم | تفسير الحج (19)",
+  "title_en": "Two opponents disputing about their Lord | Tafsir of Al-Hajj (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "كل يدعي أنه المحق ... ليعمهم العذاب من جميع جوانبهم ... الماء الحار جدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:19, 22:20, 22:21, 22:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "was revealed concerning Hamzah and his two companions, and ... This refers to the believers and the disbelievers. ... This was the view favored by Ibn Jarir, and it is good."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذان خصمان اختصموا في ربهم: كل يدعي أنه المحق",
+      "en": "These are two opponents who disputed about their Lord, each claiming to be right",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: أقسم أبو ذر أنها نزلت في حمزة وصاحبيه، وعتبة وصاحبيه يوم بدر",
+      "en": "In the Two Sahihs, Abu Dharr swore it was revealed about Hamzah and his two companions and Utbah and his two, at Badr",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد وعطاء: المؤمنون والكافرون، وهو يشمل الأقوال كلها، واختاره ابن جرير",
+      "en": "Mujahid and Ata said: the believers and disbelievers, which includes every view, and Ibn Jarir preferred it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالذين كفروا قطعت لهم ثياب من نار، ليعمهم العذاب من جميع جوانبهم",
+      "en": "As for the disbelievers, garments of fire are cut out for them, so the punishment covers them on every side",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يصب من فوق رءوسهم الحميم، الماء الحار جدا",
+      "en": "Over their heads is poured scalding water, of extreme heat",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
