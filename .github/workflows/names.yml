@@ -37,13 +37,17 @@ permissions:
 concurrency:
   group: tafseer-names   # own group: a shared group keeps one pending run and drops the rest
   cancel-in-progress: false
+  queue: max   # up to 100 pending runs; the default keeps one and cancels the rest
 
 jobs:
   render:
     runs-on: ubuntu-24.04
     steps:
+      # The branch tip, not the event SHA: a run that waited in the queue must read the state
+      # its predecessor pushed, or it picks the same item again.
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 0   # the save step rebases before pushing
 
       - uses: actions/setup-python@v5
@@ -111,15 +115,18 @@ jobs:
           retention-days: 30
 
       - name: Upload to YouTube
+        id: upload
         if: env.UPLOAD_TO_YOUTUBE == 'true' && steps.pick.outputs.done != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
+          echo "dry_run=${DRY_RUN:-}" >> "$GITHUB_OUTPUT"   # read by Save state: a dry run uploads nothing
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
-            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
-            exit 0
+            # Fail, not skip: a skipped upload would still advance state/names_next.txt and lose the name
+            echo "::error::UPLOAD_TO_YOUTUBE is true but a YouTube secret is missing. See docs/YOUTUBE_SETUP_AR.md"
+            exit 1
           fi
           python scripts/upload_youtube.py \
             "out/name_${{ steps.pick.outputs.num }}.mp4" \
@@ -127,7 +134,7 @@ jobs:
             "${{ steps.pick.outputs.n }}"
 
       - name: Save state (uploaded list, and next name on runs without a number that upload)
-        if: success() && steps.pick.outputs.done != 'true'
+        if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
           # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
           # "false" the crons would otherwise consume three names a day and the early names would

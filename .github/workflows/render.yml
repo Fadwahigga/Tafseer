@@ -29,19 +29,23 @@ permissions:
   contents: write   # to save state/next_episode.txt and state/uploaded.txt after a run
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
-# One group per workflow: a group keeps one running and one pending run, so a group shared by
-# all workflows silently dropped queued runs. The state files differ per workflow and the save
-# step rebases before pushing, so two workflows running at once do not conflict.
+# One group per workflow, and queue: max (up to 100 pending runs; the default keeps one and
+# cancels the rest). The state files differ per workflow and the save step rebases before
+# pushing, so two workflows running at once do not conflict.
 concurrency:
   group: tafseer-render
   cancel-in-progress: false
+  queue: max
 
 jobs:
   render:
     runs-on: ubuntu-24.04
     steps:
+      # The branch tip, not the event SHA: a run that waited in the queue must read the state
+      # its predecessor pushed, or it picks the same item again.
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 0   # the save step rebases before pushing
 
       - uses: actions/setup-python@v5
@@ -109,6 +113,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
+          echo "dry_run=${DRY_RUN:-}" >> "$GITHUB_OUTPUT"   # read by Save state: a dry run uploads nothing
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
             # Fail, not skip: a skipped upload would still advance state/next_episode.txt and lose the episode
             echo "::error::UPLOAD_TO_YOUTUBE is true but a YouTube secret is missing. See docs/YOUTUBE_SETUP_AR.md"
@@ -120,7 +125,9 @@ jobs:
             "${{ steps.pick.outputs.n }}"
 
       - name: Save state (uploaded list, and next episode on runs without a number)
-        if: success() && (env.UPLOAD_TO_YOUTUBE != 'true' || steps.upload.outcome == 'success')
+        # A run without a number moves the pointer, so it needs a real upload: not skipped
+        # (UPLOAD_TO_YOUTUBE "false") and not a dry run (DRY_RUN=1 exits 0 without uploading).
+        if: success() && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
           if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt

@@ -4,8 +4,7 @@ name: Render and upload Daily & Weekly Surahs
 # Surah al-Mulk, the last two ayat of al-Baqarah and Surah al-Kahf, uploaded once (round 1) on
 # 2026-12-10. No schedule since then (decided 2026-12-10): one video per surah, and the titles say
 # when each is read. This manual button re-renders or uploads a round by hand; the round picks the
-# reciter from surahs/reciters.json. Its concurrency group holds one pending run: start a manual
-# run only while no other surahs run is queued.
+# reciter from surahs/reciters.json. Its concurrency group queues up to 100 pending runs.
 # Order: pick item and round -> render -> save artifact -> upload to YouTube -> save state.
 # A failed run opens (or comments on) a "Scheduled run failed: surahs <item>" issue, closed on the next success.
 on:
@@ -37,13 +36,17 @@ permissions:
 concurrency:
   group: tafseer-surahs   # own group: a shared group keeps one pending run and drops the rest
   cancel-in-progress: false
+  queue: max   # up to 100 pending runs; the default keeps one and cancels the rest
 
 jobs:
   render:
     runs-on: ubuntu-24.04
     steps:
+      # The branch tip, not the event SHA: a run that waited in the queue must read the state
+      # its predecessor pushed, or it picks the same item again.
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 0   # the save step rebases before pushing
 
       - uses: actions/setup-python@v5
@@ -98,8 +101,9 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
-            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
-            exit 0
+            # Fail, not skip: a missing secret must not end in a green run
+            echo "::error::UPLOAD_TO_YOUTUBE is true but a YouTube secret is missing. See docs/YOUTUBE_SETUP_AR.md"
+            exit 1
           fi
           # The dedupe key is item-round (for example mulk-3), so each round uploads once.
           python scripts/upload_youtube.py \

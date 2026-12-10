@@ -138,10 +138,9 @@ references and the channel's translations live in `WHEN` in `scripts/render_sura
   (`out/surah_<item>_<round>.mp4`, `_thumb.jpg`: the title, the reciter, the series name, the
   lamp mark)
 - `.github/workflows/surahs.yml`: manual runs only (item and round), in its own concurrency
-  group, which holds one pending run, so start one only while no other surahs run is queued;
-  uploaded list in `state/surahs_uploaded.txt` (keys like `mulk-1`), so the
-  same round never uploads twice. A failed run opens a "Scheduled run failed: surahs <item>"
-  issue that closes itself on the next success.
+  group, which queues up to 100 pending runs; uploaded list in `state/surahs_uploaded.txt`
+  (keys like `mulk-1`), so the same round never uploads twice. A failed run opens a
+  "Scheduled run failed: surahs <item>" issue that closes itself on the next success.
 
 Left out of the reciter list on purpose: Warsh recordings (the text on screen is Hafs), mujawwad
 sets (al-Kahf would run for hours), Ali Jaber (his Bismillah file opens with the isti'adha, which
