@@ -1,0 +1,70 @@
+{
+  "id": 878,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:89",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ ءَاتَيْنَـٰهُمُ ٱلْكِتَـٰبَ وَٱلْحُكْمَ وَٱلنُّبُوَّةَ ۚ فَإِن يَكْفُرْ بِهَا هَـٰٓؤُلَآءِ فَقَدْ وَكَّلْنَا بِهَا قَوْمًا لَّيْسُوا۟ بِهَا بِكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:89, retrieved 2026-12-10.",
+  "translation_en": "Those are the ones to whom We gave the Scripture and authority and prophethood. But if they [i.e., the disbelievers] deny it, then We have entrusted it to a people who are not therein disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك الذين آتيناهم الكتاب والحكم والنبوة | تفسير الأنعام (89)",
+  "title_en": "Given the Book, judgement and prophethood | Tafsir of Al-An'am (89)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:89/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:89",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي لا هدى إلا هداه ... وممن شاء هدايته هؤلاء المذكورون ... فإن الشرك محبط للعمل، موجب للخلود في النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:89/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:84, 6:85, 6:86, 6:87, 6:88, 6:89, 6:90",
+      "retrieved": "2026-12-10",
+      "excerpt": "We bestowed these bounties on them, as a mercy for the servants, and out of our kindness for creation. ... (They...) refers to the people of Makkah, according to Ibn `Abbas, Sa`id bin Al-Musayyib, Ad-Dahhak, Qatadah, As-Suddi, and others. ... then We have entrusted them to another people, the Muhajirun and Ansar, and those who follow their lead until the Day of Resurrection, ... (who are not disbelievers therein.) They will not deny any of these favors, not even one letter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك الذين آتيناهم الكتاب والحكم والنبوة: أنعمنا عليهم بهذه النعم رحمة للعباد ولطفا بالخلق؛ فهم أهل الهدى، وهدى الله هو الذي لا هدى إلا هداه.",
+      "en": "Those are the ones We gave the Book, judgement and prophethood: We bestowed these blessings on them as a mercy for the servants and a kindness to creation; they are the people of guidance, and the guidance of Allah is that beside which there is none.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن يكفر بها هؤلاء، يعني أهل مكة كما قال ابن عباس وغيره، بالنبوة أو بالثلاثة: الكتاب والحكم والنبوة، فقد وكلنا بها قوما ليسوا بها بكافرين.",
+      "en": "If these people disbelieve in them, meaning the people of Makkah as Ibn Abbas and others said, in the prophethood or in all three, the Book, judgement and prophethood, We have entrusted them to a people who do not disbelieve in them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي إن كفر بها قريش وسائر أهل الأرض فقد وكلنا بها قوما آخرين، هم المهاجرون والأنصار وأتباعهم إلى يوم القيامة، لا يكفرون منها بحرف واحد بل يؤمنون بها كلها؛ نسأل الله أن يجعلنا منهم.",
+      "en": "That is, if Quraysh and the rest of the people of the earth disbelieve in them, We have entrusted them to another people, the Muhajirun and the Ansar and their followers until the Day of Resurrection, who deny not one letter of them but believe in them all; we ask Allah to make us among them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الشرك محبط للعمل موجب للخلود في النار، ومن كفر بما جاءت به هذه الصفوة من الكتاب والنبوة فقد حرم نفسه الهدى، ولن يضر الدين شيئا، فإن الله قد وكل به من يحمله.",
+      "en": "Idolatry nullifies deeds and brings eternity in the Fire, and whoever disbelieves in the Book and prophethood these elect brought has denied himself guidance and harms the religion not at all, for Allah has entrusted it to those who carry it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

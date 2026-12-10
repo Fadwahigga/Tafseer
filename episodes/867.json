@@ -1,0 +1,62 @@
+{
+  "id": 867,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:78",
+  "ayah_text_ar": "فَلَمَّا رَءَا ٱلشَّمْسَ بَازِغَةً قَالَ هَـٰذَا رَبِّى هَـٰذَآ أَكْبَرُ ۖ فَلَمَّآ أَفَلَتْ قَالَ يَـٰقَوْمِ إِنِّى بَرِىٓءٌ مِّمَّا تُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:78, retrieved 2026-12-10.",
+  "translation_en": "And when he saw the sun rising, he said, \"This is my lord; this is greater.\" But when it set, he said, \"O my people, indeed I am free from what you associate with Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلما رأى الشمس بازغة قال هذا ربي هذا أكبر | تفسير الأنعام (78)",
+  "title_en": "The sun sets, and he disowns their partners | Tafsir of Al-An'am (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "تقرر حينئذ الهدى، واضمحل الردى ... حيث قام البرهان الصادق الواضح، على بطلانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:74, 6:75, 6:76, 6:77, 6:78, 6:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "(This is greater) bigger than the star and the moon, and more radiant. ... Therefore, if they are indeed gods as you claim, then all of you bring your plot against me and do not give me respite. ... The brightest of these objects and the most honored to them was the Sun, the Moon then Venus."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما رأى الشمس بازغة قال هذا ربي هذا أكبر من الكوكب ومن القمر، وأشد إشراقا؛ فلما أفلت تقرر حينئذ الهدى واضمحل الردى، فقال: يا قوم إني بريء مما تشركون.",
+      "en": "When he saw the sun rising he said, this is my lord, this is greater than the star and the moon, and more radiant; and when it set, guidance was then settled and ruin faded away, and he said: O my people, I am free of what you associate.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حيث قام البرهان الصادق الواضح على بطلانه؛ فلما أبطل ألوهية هذه الأجرام الثلاثة وهي أضوأ ما تراه العيون قال: إني بريء من عبادتها واتخاذها أولياء، فإن كانت آلهة كما تزعمون فكيدوني جميعا ثم لا تنظرون.",
+      "en": "For the truthful, clear proof of its falsity had been established; having refuted the divinity of these three bodies, the brightest the eye can see, he said: I am free of worshipping them and taking them as protectors, so if they are gods as you claim, plot against me all together and give me no respite.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان قومه يعبدون الكواكب السبعة، وأعظمها عندهم الشمس ثم القمر ثم الزهرة، فبين لهم إبراهيم أن ما يأفل ويغيب ويجري على نظام مقدر لا يتعداه مخلوق مسخر لا يستحق العبادة.",
+      "en": "His people worshipped the seven planets, the greatest to them being the sun, then the moon, then Venus, and Ibrahim showed them that whatever sets and vanishes, running on a fixed order it cannot exceed, is a subjected creature that deserves no worship.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

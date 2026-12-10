@@ -1,0 +1,70 @@
+{
+  "id": 869,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:80",
+  "ayah_text_ar": "وَحَآجَّهُۥ قَوْمُهُۥ ۚ قَالَ أَتُحَـٰٓجُّوٓنِّى فِى ٱللَّهِ وَقَدْ هَدَىٰنِ ۚ وَلَآ أَخَافُ مَا تُشْرِكُونَ بِهِۦٓ إِلَّآ أَن يَشَآءَ رَبِّى شَيْـًٔا ۗ وَسِعَ رَبِّى كُلَّ شَىْءٍ عِلْمًا ۗ أَفَلَا تَتَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:80, retrieved 2026-12-10.",
+  "translation_en": "And his people argued with him. He said, \"Do you argue with me concerning Allāh while He has guided me? And I fear not what you associate with Him [and will not be harmed] unless my Lord should will something. My Lord encompasses all things in knowledge; then will you not remember?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وحاجه قومه قال أتحاجوني في الله وقد هدان | تفسير الأنعام (80)",
+  "title_en": "Do you argue with me about Allah when He has guided me? | Tafsir of Al-An'am (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:80",
+      "retrieved": "2026-12-10",
+      "excerpt": "فأما من هداه الله، ووصل إلى أعلى درجات اليقين، فإنه –هو بنفسه- يدعو الناس إلى ما هو عليه ... فإنها لن تضرني، ولن تمنع عني من النفع شيئا ... فتعلمون أنه وحده المعبود المستحق للعبودية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:80, 6:81, 6:82, 6:83",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, how can I ever consider your misguided statements and false doubts ... Ibrahim said, among the proofs to the falsehood of your creed, is that these false gods that you worship do not bring about any effect, and I do not fear them or care about them. ... (except when my Lord wills something.) means, only Allah causes benefit or harm. ... This reasoning from Prophet Ibrahim is similar to the argument that Prophet Hud used against his people, `Ad."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحاجه قومه، قال: أتحاجوني في الله وقد هدان؟ أي فائدة لمحاجة من لم يتبين له الهدى؟ فأما من هداه الله ووصل إلى أعلى درجات اليقين فإنه هو بنفسه يدعو الناس إلى ما هو عليه، فكيف أنظر في شبهاتكم الباطلة؟",
+      "en": "His people argued with him and he said: do you argue with me about Allah when He has guided me? What use is arguing with one to whom guidance is not yet clear? But one whom Allah has guided to the highest degrees of certainty himself calls people to what he holds, so how could I consider your false doubts?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا أخاف ما تشركون به، فإنها لن تضرني ولن تمنع عني من النفع شيئا؛ ومن أدلة بطلان دينكم أن هذه الآلهة لا تؤثر شيئا، فلا أخافها ولا أباليها، فإن كانت تقدر على الضر فكيدوني بها.",
+      "en": "And I do not fear what you associate with Him, for they cannot harm me nor keep any benefit from me. Among the proofs that your religion is false is that these gods produce no effect, so I neither fear nor heed them; if they can cause harm, use them against me.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا أن يشاء ربي شيئا: فالضر والنفع بيد الله وحده؛ وسع ربي كل شيء علما، فلا يخرج شيء عن علمه؛ أفلا تتذكرون فتعلمون أنه وحده المعبود المستحق للعبودية؟",
+      "en": "Unless my Lord wills something: harm and benefit are in Allah's hand alone; my Lord encompasses all things in knowledge, and nothing escapes it. Will you not then remember, and know that He alone is the One worshipped and deserving of worship?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا كاحتجاج هود على قومه عاد حين قالوا ما جئتنا ببينة، فقال: إني أشهد الله واشهدوا أني بريء مما تشركون من دونه فكيدوني جميعا ثم لا تنظرون، إني توكلت على الله ربي وربكم.",
+      "en": "This is like Hud's argument against his people Ad when they said, you have brought us no proof, and he said: I call Allah to witness, and bear witness yourselves, that I am free of what you associate besides Him; so plot against me all together and give me no respite; I trust in Allah, my Lord and yours.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
