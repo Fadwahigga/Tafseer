@@ -1,0 +1,63 @@
+{
+  "id": 1000,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:46",
+  "ayah_text_ar": "وَبَيْنَهُمَا حِجَابٌ ۚ وَعَلَى ٱلْأَعْرَافِ رِجَالٌ يَعْرِفُونَ كُلًّۢا بِسِيمَىٰهُمْ ۚ وَنَادَوْا۟ أَصْحَـٰبَ ٱلْجَنَّةِ أَن سَلَـٰمٌ عَلَيْكُمْ ۚ لَمْ يَدْخُلُوهَا وَهُمْ يَطْمَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:46, retrieved 2026-12-10.",
+  "translation_en": "And between them will be a partition [i.e., wall], and on [its] elevations are men who recognize all by their mark. And they call out to the companions of Paradise, \"Peace be upon you.\" They have not [yet] entered it, but they long intensely.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبينهما حجاب وعلى الأعراف رجال يعرفون كلا بسيماهم | تفسير الأعراف (46)",
+  "title_en": "The men on the Heights between the two abodes | Tafsir of Al-A'raf (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا من الجنة ولا من النار، يشرف على الدارين، وينظر مِنْ عليه حالُ الفريقين ... أي: علاماتهم، التي بها يعرفون ويميزون ... ولم يجعل اللّه الطمع في قلوبهم إلا لما يريد بهم من كرامته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:46, 7:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "Mujahid said, \"Al-A`raf is a barrier between Paradise and the Fire, a wall that has a gate.\" ... \"A people whose good and bad deeds are equal. Their evil deeds prevented them from qualifying to enter Paradise, and their good deeds qualified them to avoid the Fire. ... Then he said, \"By Allah! Allah did not put this hope in their hearts, except for an honor that He intends to bestow on them.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبين أصحاب الجنة وأصحاب النار حجاب يقال له الأعراف، لا من الجنة ولا من النار، يشرف على الدارين وينظر من عليه حال الفريقين؛ وهو السور الذي له باب باطنه فيه الرحمة وظاهره من قبله العذاب.",
+      "en": "Between the people of Paradise and the people of the Fire is a barrier called the Heights, neither of Paradise nor of the Fire, overlooking both abodes, from which those upon it see both parties; it is the wall with a gate, mercy within and punishment without.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعلى هذا الحجاب رجال يعرفون أهل الجنة والنار بسيماهم، أي علاماتهم؛ قال حذيفة وابن عباس وابن مسعود: هم قوم استوت حسناتهم وسيئاتهم، قصرت بهم سيئاتهم عن الجنة وتجاوزت بهم حسناتهم النار.",
+      "en": "On this barrier are men who know the people of Paradise and the Fire by their marks; Hudhayfah, Ibn Abbas and Ibn Masud said: people whose good and bad deeds were equal, their bad deeds kept them short of Paradise and their good deeds carried them past the Fire.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا نظروا إلى أهل الجنة نادوهم: أن سلام عليكم، يحيونهم ويسلمون عليهم، وهم إلى الآن لم يدخلوا الجنة ولكنهم يطمعون في دخولها؛ قال الحسن: والله ما جعل الله ذلك الطمع في قلوبهم إلا لكرامة يريدها بهم.",
+      "en": "When they look at the people of Paradise they call to them: peace be upon you, greeting them and saluting them, while they themselves have not yet entered Paradise but long to enter it; al-Hasan said: by Allah, Allah did not put that longing in their hearts except for an honour He intends for them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 975,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:21",
+  "ayah_text_ar": "وَقَاسَمَهُمَآ إِنِّى لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:21, retrieved 2026-12-10.",
+  "translation_en": "And he swore [by Allāh] to them, \"Indeed, I am to you from among the sincere advisors.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقاسمهما إني لكما لمن الناصحين | تفسير الأعراف (21)",
+  "title_en": "He swore by Allah that he was their well-wisher | Tafsir of Al-A'raf (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: من جملة الناصحين حيث قلت لكما ما قلت ... فاغترا بذلك، وغلبت الشهوة في تلك الحال على العقل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:19, 7:20, 7:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "for I was here before you and thus have better knowledge of this place. ... Qatadah commented on this Ayah, \"Shaytan swore by Allah, saying, `I was created before you, and I have better knowledge than you. Therefore, follow me and I will direct you.\"' ... It is a fact that the believer in Allah might sometimes become the victim of deceit."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومع قوله هذا أقسم لهما بالله: إني لكما لمن الناصحين، أي من جملة الناصحين حيث قلت لكما ما قلت؛ فإني كنت هنا قبلكما وأنا أعلم منكما بهذا المكان.",
+      "en": "Along with this he swore to them by Allah: I am one of your sincere well-wishers, among those who wish you well in telling you what I have told you; for I was here before you and know this place better than you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: حلف لهما بالله: إني خلقت قبلكما وأنا أعلم منكما، فاتبعاني أرشدكما؛ وقد يخدع المؤمن بالله، فإن المؤمن يغتر بالقسم.",
+      "en": "Qatadah said: he swore to them by Allah, I was created before you and I know more than you, so follow me and I will guide you; the believer in Allah may indeed be deceived, for the believer is taken in by an oath.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاغترا بذلك وغلبت الشهوة في تلك الحال على العقل، فأقدما على الأكل من الشجرة بعد أن حلف لهما بالله أنه ناصح لهما؛ فقد يخدع المؤمن بالله.",
+      "en": "So they were taken in by it, and in that state desire overcame reason, and they went ahead and ate from the tree after he swore to them by Allah that he wished them well; the believer in Allah may indeed be deceived.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

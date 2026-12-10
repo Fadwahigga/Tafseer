@@ -1,0 +1,69 @@
+{
+  "id": 977,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:23",
+  "ayah_text_ar": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:23, retrieved 2026-12-10.",
+  "translation_en": "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالا ربنا ظلمنا أنفسنا وإن لم تغفر لنا وترحمنا | تفسير الأعراف (23)",
+  "title_en": "Adam confesses; Iblis asks only for respite | Tafsir of Al-A'raf (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "فحينئذ، من اللّه عليهما بالتوبة وقبولها، فاعترفا بالذنب، وسألا من اللّه مغفرته ... وقد فعلنا سبب الخسار إن لم تغفر لنا، بمحو أثر الذنب وعقوبته، وترحمنا بقبول التوبة والمعافاة من أمثال هذه الخطايا ... فمن أشبه آدم بالاعتراف وسؤال المغفرة والندم والإقلاع - إذا صدرت منه الذنوب - اجتباه ربه وهداه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:22, 7:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"These are the words that Adam received from his Lord.\" ... Ad-Dahhak bin Muzahim commented, ... As for Shaytan, he did not ask for forgiveness, but for respite. Each one of them was given what he asked for.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فحينئذ من الله عليهما بالتوبة وقبولها، فاعترفا بالذنب وسألا من الله مغفرته: ربنا ظلمنا أنفسنا، أي قد فعلنا الذنب الذي نهيتنا عنه وضربنا بأنفسنا باقتراف الذنب.",
+      "en": "Then Allah favoured them with repentance and its acceptance, so they confessed the sin and asked Allah for forgiveness: our Lord, we have wronged ourselves, that is, we did the sin You forbade us and struck at ourselves by committing it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن لم تغفر لنا بمحو أثر الذنب وعقوبته، وترحمنا بقبول التوبة والمعافاة من أمثال هذه الخطايا، لنكونن من الخاسرين؛ فغفر الله لهما: ثم اجتباه ربه فتاب عليه وهدى.",
+      "en": "If You do not forgive us by erasing the sin's trace and penalty, and have mercy on us by accepting our repentance and sparing us such errors, we shall surely be among the losers; so Allah forgave them: then his Lord chose him, accepted his repentance and guided him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: قال آدم: يا رب أرأيت إن تبت واستغفرت؟ قال: إذا أدخلك الجنة؛ وأما إبليس فلم يسأل التوبة بل سأل النظرة، فأعطي كل منهما ما سأل؛ وقال الضحاك: هذه الكلمات التي تلقاها آدم من ربه.",
+      "en": "Qatadah said: Adam said, my Lord, what if I repent and seek forgiveness? He said, then I will admit you to Paradise; as for Shaytan, he did not ask forgiveness but respite, and each was given what he asked. Al-Dahhak said: these are the words Adam received from his Lord.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هذا وإبليس مستمر على طغيانه غير مقلع عن عصيانه؛ فمن أشبه آدم بالاعتراف وسؤال المغفرة والندم والإقلاع إذا صدرت منه الذنوب اجتباه ربه وهداه، ومن أشبه إبليس لا يزال يزداد من الله إلا بعدا.",
+      "en": "Meanwhile Iblis persisted in his transgression without ceasing his disobedience; whoever resembles Adam, confessing, seeking forgiveness, regretting and desisting when sins occur, his Lord chooses and guides him, and whoever resembles Iblis only grows further from Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

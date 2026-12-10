@@ -1,0 +1,62 @@
+{
+  "id": 1001,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:47",
+  "ayah_text_ar": "۞ وَإِذَا صُرِفَتْ أَبْصَـٰرُهُمْ تِلْقَآءَ أَصْحَـٰبِ ٱلنَّارِ قَالُوا۟ رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:47, retrieved 2026-12-10.",
+  "translation_en": "And when their eyes are turned toward the companions of the Fire, they say, \"Our Lord, do not place us with the wrongdoing people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا صرفت أبصارهم تلقاء أصحاب النار | تفسير الأعراف (47)",
+  "title_en": "Our Lord, place us not with the wrongdoers | Tafsir of Al-A'raf (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "ورأوا منظرا شنيعا، وهَوْلًا فظيعا ... وعند انصراف أبصارهم بغير اختيارهم لأهل النار، يستجيرون بالله من حالهم هذا على وجه العموم ... رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِمِين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:46, 7:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"When the people of Al-A`raf look at the people of the Fire and recognize them, they will supplicate, `O Lord! Do not place us with the people who are wrongdoers.\"' ... Therefore, they are stopped there on the wall until Allah judges them.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا صرفت أبصارهم تلقاء أصحاب النار ورأوا منظرا شنيعا وهولا فظيعا قالوا: ربنا لا تجعلنا مع القوم الظالمين؛ قال ابن عباس: إذا نظر أهل الأعراف إلى أهل النار وعرفوهم قالوا ذلك.",
+      "en": "When their eyes are turned toward the people of the Fire and they see a hideous sight and a dreadful terror, they say: our Lord, do not place us with the wrongdoing people; Ibn Abbas said: when the people of the Heights look at the people of the Fire and recognise them, they say this.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأهل الأعراف إذا رأوا أهل الجنة طمعوا أن يكونوا معهم فيها وحيوهم وسلموا عليهم، وعند انصراف أبصارهم بغير اختيارهم إلى أهل النار يستجيرون بالله من حالهم هذا على وجه العموم.",
+      "en": "When the people of the Heights see the people of Paradise they long to be with them in it and greet and salute them, and when their eyes turn, without their choosing, toward the people of the Fire, they seek Allah's protection from their state, speaking of them in general.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهم بين رجاء وخوف: يطمعون في الجنة التي يرونها ويخافون النار التي يرونها، حتى يقضي الله فيهم؛ قال حذيفة: فحبسوا هنالك على السور حتى يقضي الله فيهم.",
+      "en": "So they stand between hope and fear: longing for the Paradise they see and dreading the Fire they see, until Allah decides their case; Hudhayfah said: they are held there on the wall until Allah judges between them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
