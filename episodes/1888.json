@@ -1,0 +1,67 @@
+{
+  "id": 1888,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:86",
+  "ayah_text_ar": "إِنَّ رَبَّكَ هُوَ ٱلْخَلَّـٰقُ ٱلْعَلِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:86, retrieved 2026-12-10.",
+  "translation_en": "Indeed, your Lord - He is the Knowing Creator.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ربك هو الخلاق العليم | تفسير الحجر (86)",
+  "title_en": "Your Lord is the Knowing Creator | Tafsir of Al-Hijr (86)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:86/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:86",
+      "retrieved": "2026-12-10",
+      "excerpt": "لكل مخلوق ... بكل شيء، فلا يعجزه أحد ... فلا يعجزه أحد من جميع ما أحاط به علمه وجرى عليه خلقه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:86/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:85, 15:86",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is a confirmation of the Day of Resurrection and that Allah, may He be exalted, is able to bring the Hour to pass. ... Who knows what has been dispersed from people's bodies and scattered throughout the regions of the earth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن ربك هو الخلاق: لكل مخلوق، العليم: بكل شيء.",
+      "en": "Your Lord is the Creator of every created thing, the Knowing of everything.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا يعجزه أحد ممن أحاط به علمه وجرى عليه خلقه.",
+      "en": "None escapes Him of all that His knowledge encompasses and His creation covers.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي هذا تقرير ليوم القيامة، وأن الله قادر على إقامة الساعة.",
+      "en": "This confirms the Day of Resurrection, and that Allah is able to bring the Hour about.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "العليم بما تفرق من أبدان الناس في أقطار الأرض.",
+      "en": "He knows what has been scattered of people's bodies throughout the regions of the earth.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

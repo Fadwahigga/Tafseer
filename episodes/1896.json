@@ -1,0 +1,67 @@
+{
+  "id": 1896,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:94",
+  "ayah_text_ar": "فَٱصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ ٱلْمُشْرِكِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:94, retrieved 2026-12-10.",
+  "translation_en": "Then declare what you are commanded and turn away from the polytheists.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاصدع بما تؤمر وأعرض عن المشركين | تفسير الحجر (94)",
+  "title_en": "Proclaim what you are commanded | Tafsir of Al-Hijr (94)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:94/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:94",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأن يصدع بما أمر الله ويعلن بذلك لكل أحد ولا يعوقنه عن أمره عائق ... أي: لا تبال بهم واترك مشاتمتهم ومسابتهم مقبلا على شأنك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:94, 15:95, 15:96, 15:97, 15:98, 15:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Prophet was still practicing and preaching Islam secretly until this Ayah was revealed ... then he and his Companions came out into the open ... do not pay attention to the idolators who want to turn you away from the signs of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاصدع بما تؤمر: أعلن ما أمرك الله به لكل أحد، ولا يعقك عنه عائق.",
+      "en": "Declare what you are commanded: proclaim what Allah ordered you to everyone, and let nothing hold you back.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: كان النبي يستخفي حتى نزلت الآية، فخرج هو وأصحابه.",
+      "en": "Ibn Masud said: the Prophet kept practising Islam in secret until this verse came down; then he and his Companions came into the open.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأعرض عن المشركين: لا تبال بهم، واترك مشاتمتهم، مقبلا على شأنك.",
+      "en": "Turn away from the polytheists: pay them no heed and leave trading insults with them, attending to your mission.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تلتفت إلى المشركين الذين يريدون صدك عن آيات الله.",
+      "en": "Pay no attention to the idolaters who want to turn you away from the signs of Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

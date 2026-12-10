@@ -1,0 +1,60 @@
+{
+  "id": 1894,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:92",
+  "ayah_text_ar": "فَوَرَبِّكَ لَنَسْـَٔلَنَّهُمْ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:92, retrieved 2026-12-10.",
+  "translation_en": "So by your Lord, We will surely question them all",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فوربك لنسألنهم أجمعين | تفسير الحجر (92)",
+  "title_en": "By your Lord, We will question them all | Tafsir of Al-Hijr (92)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:92/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:92, 15:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "فوربك لنحاسبنَّهم يوم القيامة ولنجزينهم أجمعين ... وفي هذا ترهيب وزجر لهم من الإقامة على هذه الأفعال القبيحة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:89, 15:90, 15:91, 15:92, 15:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "All the people will be asked about two things on the Day of Resurrection: what they used to worship, and what their response was to the Messengers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فوربك لنسألنهم أجمعين: لنحاسبنهم يوم القيامة ولنجزينهم.",
+      "en": "By your Lord, We will question them all: We will call them to account on the Day of Resurrection and repay them.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال أبو العالية: يسأل الناس كلهم يوم القيامة عن خصلتين: ما كانوا يعبدون، وماذا أجابوا المرسلين.",
+      "en": "Abu al-Aliyah said: all people will be asked about two things on that Day: what they worshipped, and how they answered the messengers.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا ترهيب وزجر لهم عن الإقامة على هذه الأفعال القبيحة.",
+      "en": "This is a warning and a deterrent against persisting in these ugly deeds.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1895,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:93",
+  "ayah_text_ar": "عَمَّا كَانُوا۟ يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:93, retrieved 2026-12-10.",
+  "translation_en": "About what they used to do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عما كانوا يعملون | تفسير الحجر (93)",
+  "title_en": "About what they used to do | Tafsir of Al-Hijr (93)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:93/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:92, 15:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "عن تقسيمهم للقرآن بافتراءاتهم، وتحريفه وتبديله ... مما كانوا يعملونه من عبادة الأوثان، ومن المعاصي والآثام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:89, 15:90, 15:91, 15:92, 15:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "Because Allah knows better than they do about that. But He will say"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عما كانوا يعملون: من تقسيمهم القرآن بافتراءاتهم، وتحريفه وتبديله.",
+      "en": "About what they used to do: splitting the Quran with their fabrications, distorting and altering it.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ومن عبادة الأوثان، والمعاصي والآثام.",
+      "en": "And their idol worship, their sins and their wrongs.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: لا يسألهم هل عملتم كذا، لأنه أعلم بذلك منهم، ولكن يقول: لم عملتم كذا.",
+      "en": "Ibn Abbas said: they will not be asked whether they did such and such, for Allah knows it better than they; He will ask why they did it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

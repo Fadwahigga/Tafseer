@@ -1,0 +1,67 @@
+{
+  "id": 1878,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:76",
+  "ayah_text_ar": "وَإِنَّهَا لَبِسَبِيلٍ مُّقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:76, retrieved 2026-12-10.",
+  "translation_en": "And indeed, they [i.e., those cities] are [situated] on an established road.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنها لبسبيل مقيم | تفسير الحجر (76)",
+  "title_en": "It lies on a road still travelled | Tafsir of Al-Hijr (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: مدينة قوم لوط ... للسالكين، يعرفه كل من تردد في تلك الديار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:73, 15:74, 15:75, 15:76, 15:77",
+      "retrieved": "2026-12-10",
+      "excerpt": "pelted with stones until it became a foul smelling lake ... is on a route that is easily accessible until the present day ... Verily, you pass by them in the morning, and at night. Will you not then reflect"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنها لبسبيل مقيم: مدينة قوم لوط على طريق مسلوك، يعرفه كل من تردد في تلك الديار.",
+      "en": "It is on an established road: the city of Lut's people lies on a travelled way, known to all who pass through those lands.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد رجمت بالحجارة حتى صارت بحيرة منتنة.",
+      "en": "It was pelted with stones until it became a foul smelling lake.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي على طريق سهل الوصول إلى اليوم.",
+      "en": "And it lies on a route easy to reach to this day.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله تعالى: وإنكم لتمرون عليهم مصبحين، وبالليل أفلا تعقلون.",
+      "en": "As He says: you pass by them in the morning and at night; will you not then reflect.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

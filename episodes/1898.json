@@ -1,0 +1,67 @@
+{
+  "id": 1898,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:96",
+  "ayah_text_ar": "ٱلَّذِينَ يَجْعَلُونَ مَعَ ٱللَّهِ إِلَـٰهًا ءَاخَرَ ۚ فَسَوْفَ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:96, retrieved 2026-12-10.",
+  "translation_en": "Who make [equal] with Allāh another deity. But they are going to know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين يجعلون مع الله إلها آخر | تفسير الحجر (96)",
+  "title_en": "Who set up another god with Allah | Tafsir of Al-Hijr (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنهم أيضا يؤذون الله ويجعلون معه ... وهو ربهم وخالقهم ومدبرهم ... غب أفعالهم إذا وردوا القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:94, 15:95, 15:96, 15:97, 15:98, 15:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is a strong warning and grave threat against those who have other deities along with Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكما يؤذونك، يؤذون الله أيضا، ويجعلون معه إلها آخر.",
+      "en": "Just as they harm you, they also offend Allah, setting up another god with Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو ربهم وخالقهم ومدبرهم.",
+      "en": "Though He is their Lord, their Creator and the One who runs their affairs.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فسوف يعلمون: عاقبة أفعالهم إذا وردوا القيامة.",
+      "en": "They will come to know: the outcome of their deeds when they reach the Resurrection.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا تهديد شديد ووعيد أكيد لمن اتخذ مع الله إلها آخر.",
+      "en": "This is a strong warning and grave threat to those who take other gods besides Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

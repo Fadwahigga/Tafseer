@@ -1,0 +1,67 @@
+{
+  "id": 1885,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:83",
+  "ayah_text_ar": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُصْبِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:83, retrieved 2026-12-10.",
+  "translation_en": "But the shriek seized them at early morning,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأخذتهم الصيحة مصبحين | تفسير الحجر (83)",
+  "title_en": "The shriek seized them at morning | Tafsir of Al-Hijr (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:83",
+      "retrieved": "2026-12-10",
+      "excerpt": "فتقطعت قلوبهم في أجوافهم وأصبحوا في دارهم جاثمين هلكى ... مع ما يتبع ذلك من الخزي واللعنة المستمرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:80, 15:81, 15:82, 15:83, 15:84",
+      "retrieved": "2026-12-10",
+      "excerpt": "When they rebelled and killed it, he said to them ... Enjoy yourselves in your homes for three days. ... meaning in the morning of the fourth day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما عقروا الناقة قال لهم صالح: تمتعوا في داركم ثلاثة أيام.",
+      "en": "When they killed the she camel, Salih told them: enjoy yourselves in your homes for three days.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأخذتهم الصيحة مصبحين: في صباح اليوم الرابع.",
+      "en": "The shriek seized them in the early morning: the morning of the fourth day.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتقطعت قلوبهم في أجوافهم، وأصبحوا في دارهم جاثمين هلكى.",
+      "en": "Their hearts burst within them, and they lay dead, fallen prone in their homes.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مع ما يتبع ذلك من الخزي واللعنة المستمرة.",
+      "en": "Along with the lasting disgrace and curse that follow it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

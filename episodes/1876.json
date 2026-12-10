@@ -1,0 +1,60 @@
+{
+  "id": 1876,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:74",
+  "ayah_text_ar": "فَجَعَلْنَا عَـٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهِمْ حِجَارَةً مِّن سِجِّيلٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:74, retrieved 2026-12-10.",
+  "translation_en": "And We made the highest part [of the city] its lowest and rained upon them stones of hard clay.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فجعلنا عاليها سافلها | تفسير الحجر (74)",
+  "title_en": "We turned the city upside down | Tafsir of Al-Hijr (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:74",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: قلبنا عليهم مدينتهم ... تتبع فيها من شذ من البلد منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:73, 15:74, 15:75, 15:76, 15:77",
+      "retrieved": "2026-12-10",
+      "excerpt": "which was accompanied by the city being flipped upside down, and stones of baked clay"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجعلنا عاليها سافلها: أي قلبنا عليهم مدينتهم.",
+      "en": "We made its highest part its lowest: We overturned their city upon them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وصحب الصيحة قلب المدينة، وأمطار الحجارة من سجيل.",
+      "en": "The shriek came with the city being turned upside down and stones of baked clay raining down.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمطرنا عليهم حجارة من سجيل: تتبعت من خرج منهم عن البلد.",
+      "en": "We rained on them stones of hard clay: they pursued those of them who were outside the town.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

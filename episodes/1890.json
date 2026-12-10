@@ -1,0 +1,69 @@
+{
+  "id": 1890,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:88",
+  "ayah_text_ar": "لَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِۦٓ أَزْوَٰجًا مِّنْهُمْ وَلَا تَحْزَنْ عَلَيْهِمْ وَٱخْفِضْ جَنَاحَكَ لِلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:88, retrieved 2026-12-10.",
+  "translation_en": "Do not extend your eyes toward that by which We have given enjoyment to [certain] categories of them [i.e., the disbelievers], and do not grieve over them. And lower your wing [i.e., show kindness] to the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تمدن عينيك واخفض جناحك للمؤمنين | تفسير الحجر (88)",
+  "title_en": "Do not covet their luxury; be gentle with believers | Tafsir of Al-Hijr (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لا تعجب إعجابا يحملك على إشغال فكرك بشهوات الدنيا التي تمتع بها المترفون ... واستغن بما آتاك الله من المثاني والقرآن العظيم ... فإنهم لا خير فيهم يرجى، ولا نفع يرتقب ... أي: ألن لهم جانبك، وحسِّن لهم خلقك، محبة وإكراما وتودُّدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:87, 15:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "and do not long for the luxuries and transient delights that they have ... do not upset yourself with regret for their rejection of you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تمدن عينيك: لا تعجب بشهوات الدنيا التي تمتع بها المترفون، فتشغل بها فكرك.",
+      "en": "Do not extend your eyes: do not admire the worldly pleasures of the affluent so that they occupy your mind.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واستغن بما آتاك الله من المثاني والقرآن العظيم، ولا تتطلع إلى متاعهم الزائل.",
+      "en": "Be content with what Allah gave you of the oft repeated and the great Quran, and do not long for their passing luxuries.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تحزن عليهم: فلا خير فيهم يرجى، ولا نفع يرتقب.",
+      "en": "Do not grieve over them: no good is hoped from them and no benefit expected.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واخفض جناحك للمؤمنين: ألن لهم جانبك، وحسن لهم خلقك، محبة وإكراما وتوددا.",
+      "en": "Lower your wing to the believers: be gentle with them and kind in manner, out of love, honour and affection.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

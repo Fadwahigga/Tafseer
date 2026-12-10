@@ -1,0 +1,60 @@
+{
+  "id": 1873,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:71",
+  "ayah_text_ar": "قَالَ هَـٰٓؤُلَآءِ بَنَاتِىٓ إِن كُنتُمْ فَـٰعِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:71, retrieved 2026-12-10.",
+  "translation_en": "[Lot] said, \"These are my daughters - if you would be doers [of lawful marriage].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هؤلاء بناتي إن كنتم فاعلين | تفسير الحجر (71)",
+  "title_en": "These are my daughters, if you must act | Tafsir of Al-Hijr (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:71",
+      "retrieved": "2026-12-10",
+      "excerpt": "لهم لوط من شدة الأمر الذي أصابه ... فلم يبالوا بقوله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:67, 15:68, 15:69, 15:70, 15:71, 15:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "He reminded them about their womenfolk and what their Lord had created for them in the women of permissible sexual relationships."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال هؤلاء بناتي إن كنتم فاعلين: قالها لوط من شدة ما أصابه.",
+      "en": "He said, these are my daughters, if you would act: Lut said it out of the severity of what had befallen him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذكّرهم بنسائهم، وبما خلق لهم ربهم من الحلال.",
+      "en": "He reminded them of their own women, whom their Lord had created for them in lawful marriage.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم يبالوا بقوله.",
+      "en": "But they paid no heed to his words.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
