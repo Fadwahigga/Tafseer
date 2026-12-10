@@ -1,0 +1,62 @@
+{
+  "id": 1364,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:129",
+  "ayah_text_ar": "فَإِن تَوَلَّوْا۟ فَقُلْ حَسْبِىَ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:129, retrieved 2026-12-10.",
+  "translation_en": "But if they turn away, [O Muḥammad], say, \"Sufficient for me is Allāh; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حسبي الله: ماذا يقول الداعي إذا أعرض الناس؟ | تفسير التوبة (129)",
+  "title_en": "Allah suffices me: what to say when people turn away? | Tafsir of At-Tawbah (129)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:129/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:129",
+      "retrieved": "2026-12-10",
+      "excerpt": "فامض على سبيلك، ولا تزل في دعوتك ... في جلب ما ينفع، ودفع ما يضر ... كان ربا لما دونه من باب أولى وأحرى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:129/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:128, 9:129",
+      "retrieved": "2026-12-10",
+      "excerpt": "from the glorious, pure, perfect and encompassing Law that you -- O Muhammad -- brought them, ... I found the last Ayah in Surah Bara'ah with Khuzaymah bin Thabit."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن آمنوا فذلك حظهم وتوفيقهم، وإن تولوا عن الإيمان والعمل فامض على سبيلك ولا تزل في دعوتك، وقل حسبي الله أي الله كافيني في جميع ما أهمني.",
+      "en": "If they believe, that is their good fortune and success; if they turn away from faith and deeds, go on your way and keep calling, and say: Allah suffices me, sufficient for me in everything that concerns me.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن تولوا عن الشريعة العظيمة الكاملة التي جئتهم بها فقل: حسبي الله لا إله إلا هو أي لا معبود بحق سواه، عليه توكلت أي اعتمدت ووثقت به في جلب ما ينفع ودفع ما يضر.",
+      "en": "If they turn from the great, perfect Law you brought them, say: Allah suffices me, there is no god but He, none worthy of worship besides Him; in Him I trust, relying on Him to bring what benefits and repel what harms.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو رب العرش العظيم الذي هو أعظم المخلوقات وسقف لها، وإذا كان رب العرش كان ربا لما دونه من باب أولى؛ وقال زيد بن ثابت: وجدت آخر سورة براءة مع خزيمة بن ثابت.",
+      "en": "And He is the Lord of the Mighty Throne, the greatest of created things and a roof over them; being Lord of the Throne, He is all the more Lord of what lies beneath it; Zayd ibn Thabit said: I found the end of Surah Baraah with Khuzaymah ibn Thabit.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

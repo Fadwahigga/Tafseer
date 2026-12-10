@@ -1,0 +1,70 @@
+{
+  "id": 1367,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:3",
+  "ayah_text_ar": "إِنَّ رَبَّكُمُ ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ ۖ يُدَبِّرُ ٱلْأَمْرَ ۖ مَا مِن شَفِيعٍ إِلَّا مِنۢ بَعْدِ إِذْنِهِۦ ۚ ذَٰلِكُمُ ٱللَّهُ رَبُّكُمْ فَٱعْبُدُوهُ ۚ أَفَلَا تَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:3, retrieved 2026-12-10.",
+  "translation_en": "Indeed, your Lord is Allāh, who created the heavens and the earth in six days and then established Himself above the Throne, arranging the matter [of His creation]. There is no intercessor except after His permission. That is Allāh, your Lord, so worship Him. Then will you not remember?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الذي خلق السماوات والأرض ويدبر الأمر؟ | تفسير يونس (3)",
+  "title_en": "Who created the heavens and earth and governs all affairs? | Tafsir of Yunus (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "مع أنه قادر على خلقها في لحظة واحدة ... استواء يليق بعظمته ... ولو كان أفضل الخلق، حتى يأذن الله ... أفردوه بجميع ما تقدرون عليه من أنواع العبودية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "The Throne is the greatest of the creatures and is like a ceiling for them. ... The persistent requests of His creatures do not annoy Him. ... you worship gods with Allah while you know that He alone is the Creator"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن ربكم الله الذي خلق السماوات والأرض في ستة أيام مع أنه قادر على خلقها في لحظة، لما له في ذلك من الحكمة ولأنه رفيق في أفعاله؛ خلقها بالحق ليعرف بأسمائه وصفاته ويفرد بالعبادة.",
+      "en": "Your Lord is Allah, who created the heavens and the earth in six days though able to create them in an instant, for a wisdom He has in it and because He is gentle in His acts; He created them in truth, to be known by His names and attributes and worshipped alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم استوى على العرش استواء يليق بعظمته، والعرش أعظم المخلوقات وهو كالسقف لها؛ يدبر الأمر في العالم العلوي والسفلي من الإماتة والإحياء وإنزال الأرزاق وإجابة السائلين.",
+      "en": "Then He rose over the Throne in a way befitting His majesty, the Throne being the greatest of creatures, like a roof over them; He governs every affair above and below: death and life, sending provision and answering those who ask.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا يشغله شأن عن شأن، ولا تبرمه كثرة سؤال السائلين، يدبر الكبير كما يدبر الصغير؛ ما من شفيع إلا من بعد إذنه، فلا يتقدم أحد بالشفاعة ولو كان أفضل الخلق حتى يأذن الله.",
+      "en": "No affair distracts Him from another, nor do His creatures' many requests weary Him; He governs the great as He governs the small; there is no intercessor except after His permission, and none, even the best of creation, steps forward to intercede until Allah permits.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلكم الله ربكم الذي له وصف الإلهية والربوبية، فاعبدوه أي أفردوه بجميع أنواع العبودية؛ أفلا تذكرون أيها المشركون وأنتم تعلمون أنه وحده الخالق؟",
+      "en": "That is Allah your Lord, to whom belong divinity and lordship, so worship Him, devoting every kind of worship to Him alone; will you not remember, you idolaters, when you know He alone is the Creator?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

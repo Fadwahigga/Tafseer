@@ -1,0 +1,70 @@
+{
+  "id": 1363,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:128",
+  "ayah_text_ar": "لَقَدْ جَآءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُم بِٱلْمُؤْمِنِينَ رَءُوفٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:128, retrieved 2026-12-10.",
+  "translation_en": "There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; [he is] concerned over you [i.e., your guidance] and to the believers is kind and merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما صفات الرسول الذي جاءكم من أنفسكم؟ | تفسير التوبة (128)",
+  "title_en": "What are the traits of the Messenger sent from among you? | Tafsir of At-Tawbah (128)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:128/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:128",
+      "retrieved": "2026-12-10",
+      "excerpt": "يعرفون حاله، ويتمكنون من الأخذ عنه ... يشق عليه الأمر الذي يشق عليكم ويعنتكم ... أرحم بهم من والديهم ... ولهذا كان حقه مقدمًا على سائر حقوق الخلق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:128/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:128, 9:129",
+      "retrieved": "2026-12-10",
+      "excerpt": "Verily, this religion is easy ... I am indeed holding you by the waist so that you do not fall in the Fire ... The last Ayah revealed from the Qur'an was this Ayah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يمتن تعالى على عباده المؤمنين بما بعث فيهم النبي الأمي الذي من أنفسهم، يعرفون حاله ويتمكنون من الأخذ عنه ولا يأنفون عن الانقياد له، وهو في غاية النصح لهم والسعي في مصالحهم.",
+      "en": "Allah reminds His believing servants of His favour in sending among them the unlettered Prophet from themselves, whose state they knew, from whom they could learn, and whom they did not disdain to follow; he was utterly sincere to them and striving for their good.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عزيز عليه ما عنتم أي يشق عليه ما يشق عليكم، وقد بعث بالحنيفية السمحة، وقال: إن هذا الدين يسر؛ حريص عليكم يحب لكم الخير ويحرص على هدايتكم ويكره لكم الشر.",
+      "en": "Grievous to him is your suffering: what burdens you burdens him, and he was sent with the easy, upright way, saying: this religion is ease; he is eager for you, loving good for you, keen on your guidance, and hating harm for you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي: إني آخذ بحجزكم أن تهافتوا في النار كتهافت الفراش؛ بالمؤمنين رؤوف رحيم أي شديد الرأفة والرحمة بهم، أرحم بهم من والديهم.",
+      "en": "The Prophet said: I am holding you by the waist so you do not fall into the Fire as moths fall into flame; to the believers he is kind and merciful, intensely gentle and compassionate with them, more merciful to them than their own parents.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهذا كان حقه مقدما على سائر حقوق الخلق، وواجب على الأمة الإيمان به وتعظيمه وتعزيره وتوقيره؛ وقال أبي بن كعب: آخر آية نزلت من القرآن هذه الآية إلى آخر السورة.",
+      "en": "That is why his right comes before the rights of all creatures, and the nation must believe in him, honour, support and revere him; Ubayy ibn Kab said: the last verse of the Quran to come down was this one, to the end of the surah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1381,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:17",
+  "ayah_text_ar": "فَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَوْ كَذَّبَ بِـَٔايَـٰتِهِۦٓ ۚ إِنَّهُۥ لَا يُفْلِحُ ٱلْمُجْرِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:17, retrieved 2026-12-10.",
+  "translation_en": "So who is more unjust than he who invents a lie about Allāh or denies His signs? Indeed, the criminals will not succeed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من أظلم ممن افترى على الله كذبا؟ | تفسير يونس (17)",
+  "title_en": "Who does more wrong than one who lies about Allah? | Tafsir of Yunus (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:17",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلو كنت متقولا لكنت أظلم الناس ... ولكني جئتكم بآيات الله، فكذبتم بها ... هو عدم إيمانهم بلقاء الله وعدم رجائه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:15, 10:16, 10:17",
+      "retrieved": "2026-12-10",
+      "excerpt": "The proof of this was that he had not fabricated it himself and that they were incapable of refuting it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فمن أظلم ممن افترى على الله كذبا أو كذب بآياته؟ فلو كنت متقولا لكنت أظلم الناس وفاتني الفلاح ولم تخف عليكم حالي.",
+      "en": "Who does greater wrong than one who invents a lie about Allah or denies His signs? Had I been inventing it, I would be the most wrongful of people, success would have passed me by, and my state would not have been hidden from you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكني جئتكم بآيات الله فكذبتم بها، فتعين فيكم الظلم، ولا بد أن أمركم سيضمحل؛ إنه لا يفلح المجرمون، ولن تنالوا الفلاح ما دمتم كذلك.",
+      "en": "But I brought you Allah's signs and you denied them, so the wrong lies with you, and your cause must fade away; criminals do not succeed, and you will not prosper as long as you remain so.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودل قوله: قال الذين لا يرجون لقاءنا، أن الذي حملهم على هذا التعنت عدم إيمانهم بلقاء الله، وأن من آمن بلقاء الله لا بد أن ينقاد لهذا الكتاب ويؤمن به لأنه حسن القصد.",
+      "en": "His words, those who do not hope to meet Us said, show that what drove them to this obstinacy was their disbelief in meeting Allah, and that whoever believes in meeting Allah must submit to this Book and believe in it, being sound of intent.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

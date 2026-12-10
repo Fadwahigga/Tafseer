@@ -1,0 +1,70 @@
+{
+  "id": 1390,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:26",
+  "ayah_text_ar": "۞ لِّلَّذِينَ أَحْسَنُوا۟ ٱلْحُسْنَىٰ وَزِيَادَةٌ ۖ وَلَا يَرْهَقُ وُجُوهَهُمْ قَتَرٌ وَلَا ذِلَّةٌ ۚ أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْجَنَّةِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:26, retrieved 2026-12-10.",
+  "translation_en": "For them who have done good is the best [reward] - and extra. No darkness will cover their faces, nor humiliation. Those are companions of Paradise; they will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما الحسنى وما الزيادة للمحسنين؟ | تفسير يونس (26)",
+  "title_en": "What are the best reward and the extra for the good-doers? | Tafsir of Yunus (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهي الجنة الكاملة في حسنها ... وهي النظر إلى وجه الله الكريم ... لأن المكروه، إذا وقع بالإنسان، تبين ذلك في وجهه ... لا يحولون ولا يزولون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "they have not been given anything dearer to them and more delightful than looking at Him. ... no blackness or darkness will be on their faces ... they will receive it by the grace of Allah and His mercy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "للذين أحسنوا في عبادة الخالق بأن عبدوه على وجه المراقبة، وأحسنوا إلى عباد الله بالإحسان القولي والفعلي والمالي وتعليم الجاهلين، الحسنى وهي الجنة الكاملة في حسنها.",
+      "en": "For those who did good in worshipping the Creator, worshipping Him as though watched, and did good to His servants in word, deed and wealth, and by teaching the ignorant, is the best reward: Paradise, perfect in its beauty.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وزيادة وهي النظر إلى وجه الله الكريم، روي ذلك عن أبي بكر وحذيفة وابن عباس وجماعة من السلف؛ وقال النبي: فيكشف الحجاب فينظرون إليه، فما أعطاهم شيئا أحب إليهم من النظر إليه.",
+      "en": "And more: the sight of Allah's noble Face, as reported from Abu Bakr, Hudhayfah, Ibn Abbas and many of the early scholars; the Prophet said: He removes the veil and they look at Him, and they are given nothing dearer to them than looking at Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يرهق وجوههم قتر ولا ذلة، أي لا ينالهم مكروه بوجه من الوجوه، لأن المكروه إذا وقع بالإنسان تبين في وجهه؛ بل تعرف في وجوههم نضرة النعيم.",
+      "en": "Neither darkness nor humiliation will cover their faces: no harm reaches them in any way, for when harm befalls a person it shows on his face; rather you see in their faces the radiance of bliss.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولئك أصحاب الجنة الملازمون لها، هم فيها خالدون لا يحولون ولا يزولون؛ ولا يستحقون ذلك بأعمالهم، وإنما ينالونه بفضل الله ورحمته.",
+      "en": "Those are the companions of Paradise, never leaving it; they abide in it forever, never moving or fading; they do not earn this by their deeds but receive it by Allah's grace and mercy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

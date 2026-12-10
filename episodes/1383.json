@@ -1,0 +1,62 @@
+{
+  "id": 1383,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:19",
+  "ayah_text_ar": "وَمَا كَانَ ٱلنَّاسُ إِلَّآ أُمَّةً وَٰحِدَةً فَٱخْتَلَفُوا۟ ۚ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَقُضِىَ بَيْنَهُمْ فِيمَا فِيهِ يَخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:19, retrieved 2026-12-10.",
+  "translation_en": "And mankind was not but one community [united in religion], but [then] they differed. And if not for a word that preceded from your Lord, it would have been judged between them [immediately] concerning that over which they differ.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "متى بدأ الشرك في الناس؟ | تفسير يونس (19)",
+  "title_en": "When did idolatry first appear among people? | Tafsir of Yunus (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "متفقين على الدين الصحيح ... فبعث الله الرسل مبشرين ومنذرين ... ليتبين الصادق من الكاذب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:18, 10:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "There were ten centuries between Adam and Nuh. They were all on Islam. ... They worshipped idols and rivals."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما كان الناس إلا أمة واحدة متفقين على الدين الصحيح، فالشرك حادث في الناس لم يكن في أولهم؛ قال ابن عباس: كان بين آدم ونوح عشرة قرون كلهم على الإسلام.",
+      "en": "Mankind was but one community, united on the true religion; idolatry is a later thing, absent at the start; Ibn Abbas said: there were ten generations between Adam and Nuh, all of them on Islam.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاختلفوا فعبدوا الأصنام والأنداد، فبعث الله الرسل مبشرين ومنذرين وأنزل معهم الكتاب ليحكم بين الناس فيما اختلفوا فيه.",
+      "en": "Then they differed and worshipped idols and rivals, so Allah sent messengers bringing glad tidings and warnings, and sent down the Book with them to judge between people in what they differed over.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولولا كلمة سبقت من ربك بإمهال العاصين لقضي بينهم بأن ينجي المؤمنين ويهلك الكافرين، ولكنه أراد امتحانهم وابتلاء بعضهم ببعض ليتبين الصادق من الكاذب.",
+      "en": "Had it not been for a word already gone forth from your Lord, granting respite to the disobedient, judgment would have been passed between them, saving the believers and destroying the disbelievers; but He willed to test them and try some by others, so the truthful would be told from the liar.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

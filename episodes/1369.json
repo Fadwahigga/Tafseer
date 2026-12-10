@@ -1,0 +1,67 @@
+{
+  "id": 1369,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:5",
+  "ayah_text_ar": "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءً وَٱلْقَمَرَ نُورًا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ ۚ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ ۚ يُفَصِّلُ ٱلْـَٔايَـٰتِ لِقَوْمٍ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:5, retrieved 2026-12-10.",
+  "translation_en": "It is He who made the sun a shining light and the moon a derived light and determined for it phases - that you may know the number of years and account [of time]. Allāh has not created this except in truth. He details the signs for a people who know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا جعل الله الشمس ضياء والقمر نورا؟ | تفسير يونس (5)",
+  "title_en": "Why did Allah make the sun a radiance and the moon a light? | Tafsir of Yunus (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "يدل ذلك على رحمة الله تعالى واعتنائه بعباده ... الذي لا تنبغي الرغبة والرهبة إلا إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:5, 10:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "He made them of two different natures so they would not be confused with one another. ... The days are revealed by the action of the sun, and the months and the years by the moon."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي جعل الشمس ضياء والقمر نورا، جعلهما مختلفين لئلا يشتبها، وجعل سلطان الشمس بالنهار وسلطان القمر بالليل؛ وقدره منازل يبدو صغيرا ثم يتم بدرا ثم يتناقص.",
+      "en": "He made the sun a radiance and the moon a light, different in nature so they are not confused, giving the sun the day and the moon the night; He measured stages for the moon, small at first, then full, then waning again.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لتعلموا عدد السنين والحساب، فالأيام تعرف بسير الشمس والشهور والسنون بالقمر؛ ما خلق الله ذلك إلا بالحق، لم يخلقه عبثا بل لحكمة عظيمة.",
+      "en": "So that you may know the number of years and the reckoning: days are known by the sun's course, months and years by the moon; Allah did not create this except in truth, not in play but for a great wisdom.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومجرد خلق هذه المخلوقات دال على كمال قدرته وعلمه، وما فيها من الإتقان دال على كمال حكمته، وما فيها من المنافع كجعل الشمس ضياء والقمر نورا دال على رحمته واعتنائه بعباده.",
+      "en": "The very creation of these things shows His perfect power and knowledge; their precision shows His perfect wisdom; and their benefits, like the sun's radiance and the moon's light, show His mercy and care for His servants.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يفصل الآيات لقوم يعلمون، فإن العلم يهدي إلى معرفة الدلالة فيها؛ وذلك دال على أنه وحده المعبود الذي لا تنبغي الرغبة والرهبة إلا إليه، ولا يصرف خالص الدعاء إلا له.",
+      "en": "He details the signs for a people who know, for knowledge guides to what they point to; all this shows He alone is to be worshipped, the only one to be hoped in and feared, and to whom alone sincere prayer is directed.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

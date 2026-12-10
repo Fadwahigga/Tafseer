@@ -1,0 +1,68 @@
+{
+  "id": 1386,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:22",
+  "ayah_text_ar": "هُوَ ٱلَّذِى يُسَيِّرُكُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ ۖ حَتَّىٰٓ إِذَا كُنتُمْ فِى ٱلْفُلْكِ وَجَرَيْنَ بِهِم بِرِيحٍ طَيِّبَةٍ وَفَرِحُوا۟ بِهَا جَآءَتْهَا رِيحٌ عَاصِفٌ وَجَآءَهُمُ ٱلْمَوْجُ مِن كُلِّ مَكَانٍ وَظَنُّوٓا۟ أَنَّهُمْ أُحِيطَ بِهِمْ ۙ دَعَوُا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ لَئِنْ أَنجَيْتَنَا مِنْ هَـٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّـٰكِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:22, retrieved 2026-12-10.",
+  "translation_en": "It is He who enables you to travel on land and sea until, when you are in ships and they sail with them by a good wind and they rejoice therein, there comes a storm wind and the waves come upon them from every place and they expect to be engulfed, they supplicate Allāh, sincere to Him in religion, \"If You should save us from this, we will surely be among the thankful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا يخلص المشرك الدعاء في البحر؟ | تفسير يونس (22)",
+  "title_en": "Why does the idolater pray sincerely at sea? | Tafsir of Yunus (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "موافقة لما يهوونه، من غير انزعاج ولا مشقة ... فانقطع حينئذ تعلقهم بالمخلوقين ... ووعدوا من أنفسهم على وجه الإلزام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:21, 10:22, 10:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "in this situation they would not invoke an idol or statue besides Allah. ... We will later worship You alone as we are praying to You here and now."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي يسيركم في البر والبحر بما يسر لكم من الأسباب، حتى إذا كنتم في الفلك وجرين بهم بريح طيبة موافقة لما يهوون من غير انزعاج، وفرحوا بها واطمأنوا إليها.",
+      "en": "It is He who enables you to travel on land and sea, by the means He made easy for you, until when you are in ships and they sail with a fair wind, as they wish, without disturbance, they rejoice in it and feel at ease.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جاءتها ريح عاصف شديدة الهبوب، وجاءهم الموج من كل مكان، وظنوا أنهم أحيط بهم، أي عرفوا أنه الهلاك، فانقطع حينئذ تعلقهم بالمخلوقين.",
+      "en": "A stormy wind comes upon it, blowing hard, and waves come at them from every side, and they think they are encircled, knowing it is destruction; then their attachment to creatures is cut off.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "دعوا الله مخلصين له الدين، لا يدعون صنما ولا وثنا بل يفردونه بالدعاء، كقوله: وإذا مسكم الضر في البحر ضل من تدعون إلا إياه.",
+      "en": "They call on Allah, sincere to Him in religion, calling no idol or image but Him alone, as He said: when harm touches you at sea, those you call upon vanish except Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ووعدوا من أنفسهم على وجه الإلزام فقالوا: لئن أنجيتنا من هذه لنكونن من الشاكرين، أي لا نشرك بك ونعبدك وحدك كما ندعوك الآن.",
+      "en": "And they bound themselves with a promise: if You save us from this we will surely be among the thankful, meaning we will associate none with You and worship You alone as we call on You now.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

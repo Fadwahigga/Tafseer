@@ -1,0 +1,70 @@
+{
+  "id": 1368,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:4",
+  "ayah_text_ar": "إِلَيْهِ مَرْجِعُكُمْ جَمِيعًا ۖ وَعْدَ ٱللَّهِ حَقًّا ۚ إِنَّهُۥ يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ لِيَجْزِىَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ بِٱلْقِسْطِ ۚ وَٱلَّذِينَ كَفَرُوا۟ لَهُمْ شَرَابٌ مِّنْ حَمِيمٍ وَعَذَابٌ أَلِيمٌۢ بِمَا كَانُوا۟ يَكْفُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:4, retrieved 2026-12-10.",
+  "translation_en": "To Him is your return all together. [It is] the promise of Allāh [which is] truth. Indeed, He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice. But those who disbelieved will have a drink of scalding water and a painful punishment for what they used to deny.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما الدليل العقلي على البعث بعد الموت؟ | تفسير يونس (4)",
+  "title_en": "What is the rational proof of resurrection? | Tafsir of Yunus (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:4",
+      "retrieved": "2026-12-10",
+      "excerpt": "سيجمعكم بعد موتكم، لميقات يوم معلوم ... فهذا دليل عقلي واضح على المعاد ... وعده صادق لا بد من إتمامه ... ماء حار، يشوي الوجوه، ويقطع الأمعاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:4",
+      "retrieved": "2026-12-10",
+      "excerpt": "He will not leave anyone of them without bringing everyone into being as He brought them in the beginning. ... the reward will be with justice and complete recompense. ... such as fierce hot winds, boiling water, and the shadow of black smoke."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر حكمه القدري والديني ذكر حكمه الجزائي: إليه مرجعكم جميعا أي سيجمعكم بعد موتكم لميقات يوم معلوم، لا يترك أحدا إلا أعاده كما بدأه.",
+      "en": "Having spoken of His decree and His Law, He spoke of His recompense: to Him is your return, all together; He will gather you after death for an appointed day, leaving none without bringing him back as He began him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه يبدأ الخلق ثم يعيده، فالقادر على ابتداء الخلق قادر على إعادته، والذي يرى ابتداءه ثم ينكر إعادته منكر لأحد المثلين مع إثبات ما هو أولى منه؛ فهذا دليل عقلي واضح على المعاد.",
+      "en": "He begins creation, then repeats it; whoever could begin it can repeat it, and one who sees the beginning yet denies the repetition rejects one of two like things while affirming the harder; this is a clear rational proof of the return.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعد الله حقا لا بد من إتمامه، ليجزي الذين آمنوا بقلوبهم وعملوا الصالحات بجوارحهم بالقسط أي بالعدل والجزاء الأوفى.",
+      "en": "The promise of Allah is true and must be fulfilled, that He may reward with justice those who believed with their hearts and did righteous deeds with their limbs, a just and complete recompense.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين كفروا لهم شراب من حميم أي ماء حار يشوي الوجوه ويقطع الأمعاء، وعذاب أليم بما كانوا يكفرون، من سموم وحميم وظل من يحموم.",
+      "en": "And those who disbelieved will have a drink of scalding water that roasts faces and tears the bowels, and a painful punishment for their disbelief: scorching winds, boiling water and the shade of black smoke.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
