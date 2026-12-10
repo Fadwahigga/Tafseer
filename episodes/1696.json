@@ -1,0 +1,68 @@
+{
+  "id": 1696,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:100",
+  "ayah_text_ar": "وَرَفَعَ أَبَوَيْهِ عَلَى ٱلْعَرْشِ وَخَرُّوا۟ لَهُۥ سُجَّدًا ۖ وَقَالَ يَـٰٓأَبَتِ هَـٰذَا تَأْوِيلُ رُءْيَـٰىَ مِن قَبْلُ قَدْ جَعَلَهَا رَبِّى حَقًّا ۖ وَقَدْ أَحْسَنَ بِىٓ إِذْ أَخْرَجَنِى مِنَ ٱلسِّجْنِ وَجَآءَ بِكُم مِّنَ ٱلْبَدْوِ مِنۢ بَعْدِ أَن نَّزَغَ ٱلشَّيْطَـٰنُ بَيْنِى وَبَيْنَ إِخْوَتِىٓ ۚ إِنَّ رَبِّى لَطِيفٌ لِّمَا يَشَآءُ ۚ إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:100, retrieved 2026-12-10.",
+  "translation_en": "And he raised his parents upon the throne, and they bowed to him in prostration. And he said, \"O my father, this is the explanation of my vision of before. My Lord has made it reality. And He was certainly good to me when He took me out of prison and brought you [here] from bedouin life after Satan had induced [estrangement] between me and my brothers. Indeed, my Lord is Subtle in what He wills. Indeed, it is He who is the Knowing, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا تأويل رؤياي: كيف تحقق حلم يوسف؟ | تفسير يوسف (100)",
+  "title_en": "The meaning of my dream: how Yusuf's dream came true | Tafsir of Yusuf (100)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:100/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:100",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على سرير الملك ... فلم يجعلها أضغاث أحلام ... ولم يذكر حاله في الجب، لتمام عفوه عن إخوته ... ويوصله إلى المنازل الرفيعة من أمور يكرهها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:100/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:100, 12:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "but was later prohibited in our law"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ورفع أبويه على العرش، سرير الملك، وخروا له سجدا تحية وإكراما، وكان ذلك جائزا في شرائعهم ثم حرم في شريعتنا.",
+      "en": "He raised his parents onto the throne, the royal seat, and they fell down prostrate to him in greeting and honour; that was allowed in their laws but forbidden in ours.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال يا أبت هذا تأويل رؤياي من قبل، قد جعلها ربي حقا، فلم يجعلها أضغاث أحلام.",
+      "en": "He said: father, this is the fulfilment of my dream of old; my Lord has made it true, not a jumble of dreams.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد أحسن بي إذ أخرجني من السجن، ولم يذكر الجب لتمام عفوه عن إخوته، وقال: من بعد أن نزغ الشيطان بيني وبين إخوتي، كأن الجهل صدر من الطرفين.",
+      "en": "He was good to me when He brought me out of prison; he did not mention the well, out of complete pardon for his brothers, and said Satan had sown discord between me and my brothers, as though the fault lay on both sides.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن ربي لطيف لما يشاء، يوصل بره إلى العبد من حيث لا يشعر، ويبلغه المنازل الرفيعة من أمور يكرهها.",
+      "en": "My Lord is subtle in what He wills: He brings His kindness to a servant from where he does not perceive, raising him to high ranks through things he dislikes.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

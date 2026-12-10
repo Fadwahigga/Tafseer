@@ -1,0 +1,60 @@
+{
+  "id": 1697,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:101",
+  "ayah_text_ar": "۞ رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:101, retrieved 2026-12-10.",
+  "translation_en": "My Lord, You have given me [something] of sovereignty and taught me of the interpretation of dreams. Creator of the heavens and earth, You are my protector in this world and the Hereafter. Cause me to die a Muslim and join me with the righteous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "توفني مسلما: دعاء يوسف بعد التمكين | تفسير يوسف (101)",
+  "title_en": "Let me die a Muslim: Yusuf's prayer at his peak | Tafsir of Yusuf (101)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:101/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:101",
+      "retrieved": "2026-12-10",
+      "excerpt": "قال مقرا بنعمة الله شاكرا لها ... ولم يكن هذا دعاء باستعجال الموت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:101/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:101",
+      "retrieved": "2026-12-10",
+      "excerpt": "that as He has perfected His bounty on him in this life, to continue it until the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أتم الله ليوسف التمكين وأقر عينه بأهله قال شاكرا: رب قد آتيتني من الملك، وعلمتني من تأويل الأحاديث.",
+      "en": "When Allah had completed Yusuf's establishment and gladdened him with his family, he said in gratitude: my Lord, You have given me authority and taught me the interpretation of events.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاطر السماوات والأرض أنت وليي في الدنيا والآخرة، فكما أتممت نعمتك علي في الدنيا فأتمها في الآخرة.",
+      "en": "Creator of the heavens and earth, You are my protector in this world and the next; as You completed Your favour on me here, complete it in the Hereafter.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "توفني مسلما، أدم علي الإسلام حتى تتوفاني عليه، ولم يكن دعاء باستعجال الموت، وألحقني بالصالحين من الأنبياء الأبرار.",
+      "en": "Let me die a Muslim: keep me on Islam until You take me; this was not a prayer to hasten death; and join me with the righteous, the pious prophets.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

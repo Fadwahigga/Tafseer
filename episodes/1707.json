@@ -1,0 +1,61 @@
+{
+  "id": 1707,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:111",
+  "ayah_text_ar": "لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌ لِّأُو۟لِى ٱلْأَلْبَـٰبِ ۗ مَا كَانَ حَدِيثًا يُفْتَرَىٰ وَلَـٰكِن تَصْدِيقَ ٱلَّذِى بَيْنَ يَدَيْهِ وَتَفْصِيلَ كُلِّ شَىْءٍ وَهُدًى وَرَحْمَةً لِّقَوْمٍ يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:111, retrieved 2026-12-10.",
+  "translation_en": "There was certainly in their stories a lesson for those of understanding. Never was it [i.e., the Qur’ān] a narration invented, but a confirmation of what was before it and a detailed explanation of all things and guidance and mercy for a people who believe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لقد كان في قصصهم عبرة: كيف ختمت سورة يوسف؟ | تفسير يوسف (111)",
+  "title_en": "A lesson in their stories: how Surah Yusuf closes | Tafsir of Yusuf (111)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/12:111/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 12:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "عظة لأهل العقول السليمة ... ما كان هذا القرآن حديثًا مكذوبًا مختلَقًا ... ورحمة لأهل الإيمان تهتدي به قلوبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "and denies and refutes the forged parts that were added, changed and falsified by people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لقد كان في نبأ المرسلين وما حل بالمكذبين عظة لأهل العقول السليمة.",
+      "en": "In the stories of the messengers and what befell the deniers there is a lesson for people of sound minds.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ما كان هذا القرآن حديثا مختلقا، ولكن تصديق ما سبقه من الكتب، يشهد لما بقي فيها من الحق ويرد ما حرف منها.",
+      "en": "This Quran was never an invented tale, but a confirmation of the scriptures before it, testifying to the truth left in them and refuting what was altered.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتفصيل كل شيء يحتاج إليه العباد من حلال وحرام، وهدى ورحمة لقوم يؤمنون، تهتدي به قلوبهم فيعملون بما فيه.",
+      "en": "And a detailed account of all that people need, the lawful and the forbidden; and guidance and mercy for believers, whose hearts are guided by it so they act on it.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

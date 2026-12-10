@@ -1,0 +1,60 @@
+{
+  "id": 1719,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:12",
+  "ayah_text_ar": "هُوَ ٱلَّذِى يُرِيكُمُ ٱلْبَرْقَ خَوْفًا وَطَمَعًا وَيُنشِئُ ٱلسَّحَابَ ٱلثِّقَالَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:12, retrieved 2026-12-10.",
+  "translation_en": "It is He who shows you lightning, [causing] fear and aspiration, and generates the heavy clouds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريكم البرق خوفا وطمعا | تفسير الرعد (12)",
+  "title_en": "He shows you lightning, in fear and hope | Tafsir of Ar-Ra'd (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "يخاف منه الصواعق والهدم ... بالمطر الغزير الذي به نفع العباد والبلاد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:12, 13:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "Fear for travelers, for they feel afraid of its harm and hardship, and hope for residents"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي يريكم البرق خوفا وطمعا؛ قال قتادة: خوفا للمسافر يخاف أذاه، وطمعا للمقيم يرجو بركته.",
+      "en": "He shows you lightning in fear and hope; Qatadah said: fear for the traveller, afraid of its harm, and hope for the resident, awaiting its blessing.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يخاف منه الصواعق والهدم وأنواع الضرر، ويطمع في خيره ونفعه.",
+      "en": "One fears its thunderbolts, destruction and harm, and hopes for its good and benefit.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وينشئ السحاب الثقال، المثقلة بالمطر الغزير الذي به نفع العباد والبلاد.",
+      "en": "And He produces the heavy clouds, laden with abundant rain that benefits people and lands.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

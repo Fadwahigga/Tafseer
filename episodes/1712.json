@@ -1,0 +1,61 @@
+{
+  "id": 1712,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:5",
+  "ayah_text_ar": "۞ وَإِن تَعْجَبْ فَعَجَبٌ قَوْلُهُمْ أَءِذَا كُنَّا تُرَٰبًا أَءِنَّا لَفِى خَلْقٍ جَدِيدٍ ۗ أُو۟لَـٰٓئِكَ ٱلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ ۖ وَأُو۟لَـٰٓئِكَ ٱلْأَغْلَـٰلُ فِىٓ أَعْنَاقِهِمْ ۖ وَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:5, retrieved 2026-12-10.",
+  "translation_en": "And if you are astonished, [O Muḥammad] - then astonishing is their saying, \"When we are dust, will we indeed be [brought] into a new creation?\" Those are the ones who have disbelieved in their Lord, and those will have shackles upon their necks, and those are the companions of the Fire; they will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن تعجب فعجب قولهم: لماذا أنكروا البعث؟ | تفسير الرعد (5)",
+  "title_en": "If you wonder, wondrous is their saying: why deny rising? | Tafsir of Ar-Ra'd (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "قاسوا قدرة الخالق بقدرة المخلوق ... المانعة لهم من الهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "Yet, they admit that Allah originated the creation of all things ... They will be dragged in the Fire by these chains"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن تعجب فعجب قولهم: أإذا كنا ترابا أإنا لفي خلق جديد؟ يقرون بأن الله بدأ الخلق ثم ينكرون إعادته، وهي أهون.",
+      "en": "If you wonder, wondrous is their saying: when we are dust, will we be created anew? They admit Allah began creation yet deny He will repeat it, which is easier.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنهم من جهلهم قاسوا قدرة الخالق بقدرة المخلوق، ونسوا أن الله خلقهم أول مرة ولم يكونوا شيئا.",
+      "en": "For in their ignorance they measured the Creator's power by the creature's, forgetting that Allah created them the first time when they were nothing.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك الذين كفروا بربهم، وأولئك الأغلال في أعناقهم، المانعة لهم من الهدى، يسحبون بها في النار، وأولئك أصحاب النار هم فيها خالدون.",
+      "en": "Those are the ones who disbelieved in their Lord; those will have shackles on their necks, barring them from guidance, dragged by them in the Fire; those are the people of the Fire, abiding in it forever.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

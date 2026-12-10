@@ -1,0 +1,61 @@
+{
+  "id": 1710,
+  "surah": 13,
+  "surah_name_ar": "الرعد",
+  "surah_name_en": "Ar-Ra'd",
+  "ayahs": "13:3",
+  "ayah_text_ar": "وَهُوَ ٱلَّذِى مَدَّ ٱلْأَرْضَ وَجَعَلَ فِيهَا رَوَٰسِىَ وَأَنْهَـٰرًا ۖ وَمِن كُلِّ ٱلثَّمَرَٰتِ جَعَلَ فِيهَا زَوْجَيْنِ ٱثْنَيْنِ ۖ يُغْشِى ٱلَّيْلَ ٱلنَّهَارَ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 13:3, retrieved 2026-12-10.",
+  "translation_en": "And it is He who spread the earth and placed therein firmly set mountains and rivers; and from all of the fruits He made therein two mates; He causes the night to cover the day. Indeed in that are signs for a people who give thought.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "مد الأرض وجعل فيها رواسي وأنهارا | تفسير الرعد (3)",
+  "title_en": "He spread the earth and set in it mountains and rivers | Tafsir of Ar-Ra'd (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/13:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 13:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "ووسعها وبارك فيها ومهدها للعباد ... جبالا عظاما، لئلا تميد بالخلق ... فيسكن كل حيوان إلى مأواه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/13:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 13:3, 13:4",
+      "retrieved": "2026-12-10",
+      "excerpt": "made it spacious in length and width."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهو الذي مد الأرض، وسعها في الطول والعرض وبارك فيها ومهدها للعباد.",
+      "en": "It is He who spread out the earth, widening it in length and breadth, blessing it and making it ready for His servants.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعل فيها رواسي، جبالا عظاما لئلا تميد بالخلق، وأنهارا تسقي الناس وبهائمهم وحروثهم، ومن كل الثمرات جعل فيها زوجين اثنين.",
+      "en": "He set in it firm mountains so it would not sway with its people, and rivers watering people, livestock and crops; and of every fruit He made two kinds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يغشي الليل النهار، فيسكن كل حي إلى مأواه، ثم يغشى النهار الليل فينتشرون في مصالحهم، إن في ذلك لآيات لقوم يتفكرون.",
+      "en": "He covers the day with night, so every creature settles in its shelter, then day covers night and they spread out to their work; in that are signs for people who reflect.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
