@@ -1,0 +1,75 @@
+{
+  "id": 2401,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:53",
+  "ayah_text_ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ مَهْدًا وَسَلَكَ لَكُمْ فِيهَا سُبُلًا وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَأَخْرَجْنَا بِهِۦٓ أَزْوَٰجًا مِّن نَّبَاتٍ شَتَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:53, retrieved 2026-12-11.",
+  "translation_en": "[It is He] who has made for you the earth as a bed [spread out] and inserted therein for you roadways and sent down from the sky, rain and produced thereby categories of various plants.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل لكم الأرض مهدا | تفسير طه (53)",
+  "title_en": "He made the earth a bed for you | Tafsir of Taha (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فراشا بحالة تتمكنون من السكون فيها، والقرار، والبناء، والغراس، وإثارتها للازدراع وغيره ... أي: نفذ لكم الطرق الموصلة، من أرض إلى أرض، ومن قطر إلى قطر ... وأنبت بذلك جميع أصناف النوابت على اختلاف أنواعها، وتشتت أشكالها ... فساقه، وقدره، ويسره، رزقا لنا ولأنعامنا، ولولا ذلك لهلك من عليها من آدمي وحيوان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:53, 20:54, 20:55, 20:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is from the completion of Musa's speech concerning the description of His Lord when Fir ... Some are sour, some are sweet, some are bitter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي جعل لكم الأرض مهدا: فراشا تسكنون فيه وتستقرون، وتبنون وتغرسون وتزرعون",
+      "en": "Who made the earth a bed for you: a resting place where you settle, build, plant and farm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا من تمام كلام موسى في وصف ربه حين سأله فرعون عنه",
+      "en": "Ibn Kathir: this continues Musa's description of his Lord when Pharaoh asked about Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسلك لكم فيها سبلا: شق لكم الطرق الموصلة من أرض إلى أرض ومن قطر إلى قطر",
+      "en": "And made ways for you in it: He opened roads leading from land to land and region to region",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنزل من السماء ماء فأخرج به أصناف النبات على اختلاف أنواعها وأشكالها، منها الحلو والحامض والمر",
+      "en": "And sent down rain, bringing out plants of every kind and shape, some sweet, some sour and some bitter",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فساقه وقدره رزقا لنا ولأنعامنا، ولولا ذلك لهلك من عليها من إنسان وحيوان",
+      "en": "He drove it, measured it and made it provision for us and our livestock; without it every human and animal on earth would perish",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

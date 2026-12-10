@@ -1,0 +1,74 @@
+{
+  "id": 2390,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:42",
+  "ayah_text_ar": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَـٰتِى وَلَا تَنِيَا فِى ذِكْرِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:42, retrieved 2026-12-11.",
+  "translation_en": "Go, you and your brother, with My signs and do not slacken in My remembrance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تنيا في ذكري | تفسير طه (42)",
+  "title_en": "Do not slacken in My remembrance | Tafsir of Taha (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الآيات التي مني، الدالة على الحق وحسنه، وقبح الباطل، كاليد، والعصا ونحوها، في تسع آيات ... أي: لا تفترا، ولا تكسلا، عن مداومة ذكري بل استمرَّا عليه، والزماه ... فإن ذكر الله فيه معونة على جميع الأمور، يسهلها، ويخفف حملها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:40, 20:41, 20:42, 20:43, 20:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means do not be slow. ... This means do not be weak. ... so that the remembrance of Allah can be an aid for them against him. The remembrance of Allah would be their strength and their power that would defeat him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اذهب أنت وأخوك بآياتي: الآيات الدالة على الحق وقبح الباطل، كاليد والعصا، في تسع آيات",
+      "en": "Go, you and your brother, with My signs: signs showing the truth and the ugliness of falsehood, like the hand and the staff, nine in all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تنيا في ذكري: لا تفترا ولا تكسلا عن دوام ذكري، بل استمرا عليه والزماه",
+      "en": "Do not slacken in My remembrance: do not tire or grow lazy in it, but keep at it constantly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: لا تبطئا، وفي رواية: لا تضعفا",
+      "en": "Ibn Abbas said: do not be slow, and in another report, do not be weak",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليذكرا الله عند لقاء فرعون، فيكون ذكره عونا لهما عليه وقوة تغلبه",
+      "en": "Ibn Kathir: they should remember Allah when facing Pharaoh, so His remembrance would aid them and be the strength that overcomes him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فذكر الله معونة على جميع الأمور، يسهلها ويخفف حملها",
+      "en": "For remembering Allah helps in every matter, easing it and lightening its load",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

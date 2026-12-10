@@ -1,0 +1,74 @@
+{
+  "id": 2400,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:52",
+  "ayah_text_ar": "قَالَ عِلْمُهَا عِندَ رَبِّى فِى كِتَـٰبٍ ۖ لَّا يَضِلُّ رَبِّى وَلَا يَنسَى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:52, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"The knowledge thereof is with my Lord in a record. My Lord neither errs nor forgets.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يضل ربي ولا ينسى | تفسير طه (52)",
+  "title_en": "My Lord neither errs nor forgets | Tafsir of Taha (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد أحصى أعمالهم من خير وشر، وكتبه في كتاب، وهو اللوح المحفوظ، وأحاط به علما وخبرا ... ومضمون ذلك، أنهم قدموا إلى ما قدموا، ولاقوا أعمالهم، وسيجازون عليها، فلا معنى لسؤالك واستفهامك يا فرعون عنهم ... كيف وقد أخبر الله عنه، أنه جحدها مع استيقانها ... فعلم أنه ظالم في جداله، قصده العلو في الأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:49, 20:50, 20:51, 20:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that nothing eludes Him and He does not miss anything, whether it is small or great. He does not forget anything ... The knowledge that creatures have has two deficiencies. The first is that it does not completely encompass anything, and the second is that the creature is prone to forget after knowing. Therefore, Allah has declared Himself above such deficiencies."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "علمها عند ربي في كتاب: أحصى أعمالهم خيرها وشرها، وكتبها في اللوح المحفوظ، وأحاط بها علما",
+      "en": "Their knowledge is with my Lord in a record: He counted their deeds good and bad, wrote them in the Preserved Tablet and encompasses them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا يضل ربي ولا ينسى: لا يفوته شيء صغير ولا كبير، ولا ينسى شيئا",
+      "en": "My Lord neither errs nor forgets: nothing small or great escapes Him, and He forgets nothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: علم المخلوق فيه نقصان: لا يحيط بالشيء، وينسى بعد العلم، والله منزه عنهما",
+      "en": "Ibn Kathir: created knowledge has two flaws, it never fully encompasses and it forgets after knowing, and Allah is free of both",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقد قدموا على ما قدموا ولاقوا أعمالهم وسيجازون عليها، فلا معنى لسؤالك عنهم يا فرعون",
+      "en": "They have gone on to what they sent ahead, met their deeds and will be repaid, so there is no point in your asking about them, Pharaoh",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد أخبر الله أنه جحد الآيات مع يقينه بها، فهو ظالم في جداله يريد العلو في الأرض",
+      "en": "Allah told us he denied the signs though certain of them, so he was unjust in his arguing, seeking only dominance in the land",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

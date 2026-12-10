@@ -1,0 +1,60 @@
+{
+  "id": 2397,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:49",
+  "ayah_text_ar": "قَالَ فَمَن رَّبُّكُمَا يَـٰمُوسَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:49, retrieved 2026-12-11.",
+  "translation_en": "[Pharaoh] said, \"So who is the Lord of you two, O Moses?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن ربكما يا موسى | تفسير طه (49)",
+  "title_en": "Who is your Lord, Musa | Tafsir of Taha (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قال فرعون لموسى على وجه الإنكار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:49, 20:50, 20:51, 20:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "in his rejection of the existence of a Supreme Maker and Creator, Who is the God of everything and his own Lord and Owner: ... I do not know him and I have not given you any god other than myself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال فرعون لموسى منكرا: فمن ربكما يا موسى",
+      "en": "Pharaoh said to Musa in denial: then who is your Lord, Musa",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالها جحدا لوجود الصانع الخالق، إله كل شيء وربه ومليكه",
+      "en": "Ibn Kathir: he said it denying the existence of the Maker and Creator, the God, Lord and Owner of everything, himself included",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي من الذي بعثك وأرسلك، فإني لا أعرفه، وما علمت لكم من إله غيري",
+      "en": "Meaning: who sent you, for I do not know him, and I know of no god for you but me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

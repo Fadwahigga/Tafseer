@@ -1,0 +1,75 @@
+{
+  "id": 2402,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:54",
+  "ayah_text_ar": "كُلُوا۟ وَٱرْعَوْا۟ أَنْعَـٰمَكُمْ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلنُّهَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:54, retrieved 2026-12-11.",
+  "translation_en": "Eat [therefrom] and pasture your livestock. Indeed in that are signs for those of intelligence.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلوا وارعوا أنعامكم | تفسير طه (54)",
+  "title_en": "Eat and graze your livestock | Tafsir of Taha (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "وسياقها على وجه الامتنان، ليدل ذلك على أن الأصل في جميع النوابت الإباحة، فلا يحرم منهم إلا ما كان مضرا، كالسموم ونحوه ... أي: لذوي العقول الرزينة، والأفكار المستقيمة على فضل الله وإحسانه ... فكما أحيا الأرض بعد موتها، إن ذلك لمحيي الموتى ... وخص الله أولي النهى بذلك، لأنهم المنتفعون بها، الناظرون إليها نظر اعتبار، وأما من عداهم، فإنهم بمنزلة البهائم السارحة ... يأكلون ويشربون، وقلوبهم لاهية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:53, 20:54, 20:55, 20:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "something that is food for you and a palatable fruit for you, and something that is for your cattle as fodder for them, both green and dry. ... meaning those who possess correct and upright intelligence realizing that there is no god worthy of worship except Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلوا وارعوا أنعامكم: منها طعام لكم وثمار طيبة، ومنها علف لأنعامكم رطبا ويابسا",
+      "en": "Eat and graze your livestock: some of it food and good fruit for you, and some fodder for your animals, fresh and dry",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسياقها امتنان، فدل على أن الأصل في النباتات الإباحة، فلا يحرم منها إلا الضار كالسموم",
+      "en": "It is said as a favour, showing that plants are permitted by default, with only the harmful, like poisons, forbidden",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن في ذلك لآيات لأولي النهى: لذوي العقول الرزينة، يعلمون بها أنه لا إله إلا الله ولا رب سواه",
+      "en": "In that are signs for people of understanding: those of sound minds, who realize there is no god but Allah and no lord besides Him",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيها دليل على البعث، فالذي أحيا الأرض بعد موتها لمحيي الموتى",
+      "en": "It also proves the Resurrection: the One who revived the earth after its death will revive the dead",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وخص أولي النهى لأنهم ينتفعون بها نظر اعتبار، أما غيرهم فكالبهائم السارحة يأكلون وقلوبهم لاهية",
+      "en": "People of understanding are named because they look to learn; others are like grazing cattle, eating while their hearts are distracted",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

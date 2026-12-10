@@ -1,0 +1,74 @@
+{
+  "id": 2411,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:63",
+  "ayah_text_ar": "قَالُوٓا۟ إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ يُرِيدَانِ أَن يُخْرِجَاكُم مِّنْ أَرْضِكُم بِسِحْرِهِمَا وَيَذْهَبَا بِطَرِيقَتِكُمُ ٱلْمُثْلَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:63, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Indeed, these are two magicians who want to drive you out of your land with their magic and do away with your most exemplary way [i.e., religion or tradition].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هذان لساحران | تفسير طه (63)",
+  "title_en": "These two are magicians | Tafsir of Taha (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "كمقالة فرعون السابقة، فإما أن يكون ذلك توافقا من فرعون والسحرة على هذه المقالة من غير قصد، وإما أن يكون تلقينا منه لهم ... أي: طريقة السحر حسدكم عليها، وأراد أن يظهر عليكم ... ويذهب عنكم ما كنتم تأكلون بسببه، وما يتبع ذلك من الرياسة، وهذا حض من بعضهم على بعض على الاجتهاد في مغالبته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:60, 20:61, 20:62, 20:63, 20:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a way of speaking with some of the Arabs and this Ayah has been recited according to the grammar of their dialect. ... Which carries the same meaning, ... This means their kingdom, which they were in, and their livelihood."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والنجوى التي أسروها: إن هذان لساحران يريدان إخراجكم من أرضكم، كمقالة فرعون، إما توافقا وإما تلقينا منه",
+      "en": "Their secret counsel was: these two are magicians who want to drive you from your land, echoing Pharaoh, whether by coincidence or at his prompting",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قراءة إن هذان على لغة بعض العرب، وقرأ آخرون إن هذين، والمعنى واحد",
+      "en": "Ibn Kathir: reading in hadhan follows the dialect of some Arabs, while others read in hadhayn, with the same meaning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويذهبا بطريقتكم المثلى: أي بطريقة السحر، حسدكم عليها ويريد أن يعلو عليكم",
+      "en": "And do away with your exemplary way: your magic, which he envies you for and wants to surpass you in",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: الطريقة المثلى ملكهم الذي هم فيه وعيشهم",
+      "en": "Ibn Abbas said the exemplary way meant the rule they held and their livelihood",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويذهب عنكم ما تكسبونه به وما يتبعه من الرياسة، وهذا تحريض من بعضهم لبعض على مغالبته",
+      "en": "Taking away what you earn by it and the leadership that comes with it, words by which they urged one another to defeat him",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
