@@ -1,0 +1,62 @@
+{
+  "id": 1222,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:62",
+  "ayah_text_ar": "وَإِن يُرِيدُوٓا۟ أَن يَخْدَعُوكَ فَإِنَّ حَسْبَكَ ٱللَّهُ ۚ هُوَ ٱلَّذِىٓ أَيَّدَكَ بِنَصْرِهِۦ وَبِٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:62, retrieved 2026-12-10.",
+  "translation_en": "But if they intend to deceive you - then sufficient for you is Allāh. It is He who supported you with His help and with the believers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن يريدوا أن يخدعوك فإن حسبك الله | تفسير الأنفال (62)",
+  "title_en": "If they mean to deceive you, Allah suffices | Tafsir of Al-Anfal (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "فأخبرهم اللّه أنه حسبهم وكافيهم خداعهم، وأن ذلك يعود عليهم ضرره ... أعانك بمعونة سماوية، وهو النصر منه الذي لا يقاومه شيء، ومعونة بالمؤمنين بأن قيضهم لنصرك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:61, 8:62, 8:63",
+      "retrieved": "2026-12-10",
+      "excerpt": "Verily, Allah will suffice for you and aid you even if they resort to peace as a trick, so that they gather and reorganize their forces ... He aided him with believers, the Muhajirin and the Ansar ... it is Allah who gathered the believers' hearts, believing, obeying, aiding and supporting you -- O Muhammad"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا يخاف من السلم إلا خصلة واحدة: أن يكون قصد الكفار به خدع المسلمين وانتهاز الفرصة فيهم، فأخبرهم الله أنه حسبهم وكافيهم خداعهم وأن ضرره يعود عليهم؛ فإن حسبك الله: كافيك ما يؤذيك.",
+      "en": "Only one thing is to be feared in peace: that the disbelievers intend by it to deceive the Muslims and seize their chance; so Allah told them that He suffices them against their deceit and that its harm returns on them; Allah is sufficient for you, protecting you from what harms you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقد سبق لك من كفايته لك ونصره ما يطمئن به قلبك، فهو الذي أيدك بنصره وبالمؤمنين: أعانك بمعونة سماوية هي النصر منه الذي لا يقاومه شيء، ومعونة بالمؤمنين بأن قيضهم لنصرك، من المهاجرين والأنصار.",
+      "en": "You have already seen enough of His sufficiency and help to set your heart at rest: He it is who supported you with His help and with the believers, with a heavenly aid, His victory that nothing withstands, and with the aid of the believers whom He raised up to support you, the Emigrants and the Helpers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالذي أيدك بنصره على أعدائك وجمع لك قلوب المؤمنين تؤمن بك وتطيعك وتنصرك، هو كافيك مكر من أراد خديعتك.",
+      "en": "The One who supported you with His help against your enemies and gathered the believers' hearts to you, believing, obeying and supporting you, is enough for you against the scheming of whoever means to deceive you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

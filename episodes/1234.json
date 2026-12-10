@@ -1,0 +1,62 @@
+{
+  "id": 1234,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:74",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَـٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَـٰٓئِكَ هُمُ ٱلْمُؤْمِنُونَ حَقًّا ۚ لَّهُم مَّغْفِرَةٌ وَرِزْقٌ كَرِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:74, retrieved 2026-12-10.",
+  "translation_en": "But those who have believed and emigrated and fought in the cause of Allāh and those who gave shelter and aided - it is they who are the believers, truly. For them is forgiveness and noble provision.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك هم المؤمنون حقا لهم مغفرة ورزق كريم | تفسير الأنفال (74)",
+  "title_en": "The believers in truth: forgiveness and provision | Tafsir of Al-Anfal (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:74",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأنهم صدقوا إيمانهم بما قاموا به من الهجرة والنصرة والموالاة بعضهم لبعض ... وربما حصل لهم من الثواب المعجل ما تقر به أعينهم، وتطمئن به قلوبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:74, 8:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah also affirmed the faith of the believers, just as mentioned in the beginning of this Surah ... provisions that never end or run out, nor will they ever cause boredom, for they are delightful and come in great varieties. ... (One will be in the company of those whom he loves.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الآيات السابقة في عقد الموالاة بين المهاجرين والأنصار، وهذه في بيان مدحهم وثوابهم: أولئك هم المؤمنون حقا لأنهم صدقوا إيمانهم بما قاموا به من الهجرة والنصرة والموالاة وجهاد أعدائهم.",
+      "en": "The preceding verses forged the alliance between the Emigrants and Helpers; these declare their praise and reward: they are the believers in truth, because they proved their faith by emigrating, helping, allying with one another and striving against their enemies.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لهم مغفرة من الله تمحى بها سيئاتهم وتضمحل بها زلاتهم، ورزق كريم أي خير كثير من الرب الكريم في جنات النعيم، رزق واسع طيب دائم لا ينقطع ولا يمل؛ وربما حصل لهم من الثواب المعجل ما تقر به أعينهم.",
+      "en": "For them is forgiveness from Allah by which their misdeeds are wiped away and their slips vanish, and a noble provision, abundant good from the Generous Lord in the gardens of delight, ample, pure and everlasting, never ending and never wearying; and they may receive an early reward that gladdens their eyes.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم ذكر أن من اتبعهم في الإيمان والعمل الصالح فهو معهم في الآخرة، كقوله: والسابقون الأولون، وقوله: والذين جاؤوا من بعدهم؛ وفي الصحيحين: المرء مع من أحب، وفي حديث آخر: من أحب قوما فهو منهم.",
+      "en": "Then He mentioned that whoever follows them in faith and good deeds is with them in the Hereafter, as in: the foremost, the first, and: those who came after them; in the two Sahihs: a person is with those he loves, and in another hadith: whoever loves a people is one of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

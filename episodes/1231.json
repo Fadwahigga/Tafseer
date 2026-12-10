@@ -1,0 +1,62 @@
+{
+  "id": 1231,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:71",
+  "ayah_text_ar": "وَإِن يُرِيدُوا۟ خِيَانَتَكَ فَقَدْ خَانُوا۟ ٱللَّهَ مِن قَبْلُ فَأَمْكَنَ مِنْهُمْ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:71, retrieved 2026-12-10.",
+  "translation_en": "But if they intend to betray you - then they have already betrayed Allāh before, and He empowered [you] over them. And Allāh is Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن يريدوا خيانتك فقد خانوا الله من قبل | تفسير الأنفال (71)",
+  "title_en": "If they intend treachery, they betrayed Allah before | Tafsir of Al-Anfal (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:71",
+      "retrieved": "2026-12-10",
+      "excerpt": "فليحذروا خيانتك، فإنه تعالى قادر عليهم وهم تحت قبضته ... وأن تكفل بكفايتكم شأن الأسرى وشرهم إن أرادوا خيانة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:70, 8:71",
+      "retrieved": "2026-12-10",
+      "excerpt": "(So He gave (you) power over them), causing them to be captured in Badr ... He is Ever Aware of his actions and All-Wise in what He decides. ... (I heard the cries of pain from my uncle Al-`Abbas, because of his shackles, so untie him.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن يريدوا خيانتك في السعي لحربك ومنابذتك خلاف ما يظهرون لك، فقد خانوا الله من قبل بدر بالكفر به فأمكن منهم بالأسر يوم بدر، فليحذروا خيانتك فإنه تعالى قادر عليهم وهم تحت قبضته.",
+      "en": "If they intend to betray you by working for war against what they profess to you, they betrayed Allah before Badr by disbelieving in Him, and He gave you power over them by their capture at Badr; so let them beware of betraying you, for He has power over them and they are in His grip.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله عليم حكيم: عليم بكل شيء، حكيم يضع الأشياء مواضعها؛ ومن علمه وحكمته أن شرع لكم هذه الأحكام الجليلة الجميلة، وأن تكفل بكفايتكم شأن الأسرى وشرهم إن أرادوا خيانة.",
+      "en": "Allah is Knowing and Wise: knowing all things, and wise, placing everything in its place; part of His knowledge and wisdom is that He laid down for you these noble and beautiful rulings, and undertook to protect you in the matter of the captives and their harm should they intend treachery.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن رفقه بالأسرى أنه لما سمع ليلة بدر أنين عمه العباس في وثاقه لم ينم حتى قال: أطلقوه؛ ولما قال الأنصار: دعنا نترك لابن أختنا العباس فداءه، قال: لا والله لا تذرون منه درهما.",
+      "en": "Among his gentleness to the captives: on the night after Badr he heard his uncle al-Abbas groaning in his bonds and could not sleep until he said, untie him; yet when the Ansar said, let us waive the ransom of our maternal cousin al-Abbas, he said: no, by Allah, you will not leave him a single dirham.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

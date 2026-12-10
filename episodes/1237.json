@@ -1,0 +1,61 @@
+{
+  "id": 1237,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:2",
+  "ayah_text_ar": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:2, retrieved 2026-12-10.",
+  "translation_en": "So travel freely, [O disbelievers], throughout the land [during] four months but know that you cannot cause failure to Allāh and that Allāh will disgrace the disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسيحوا في الأرض أربعة أشهر | تفسير التوبة (2)",
+  "title_en": "Four months of safe passage, then no treaty | Tafsir of At-Tawbah (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "أنَّ لهم أربعة أشهر يسيحون في الأرض على اختيارهم، آمنين من المؤمنين ... فإنهم لن يعجزوا اللّه ولن يفوتوه، وأنه من استمر منهم على شركه فإنه لا بد أن يخزيه ... فكان هذا مما يجلبهم إلى الدخول في الإسلام، إلا من عاند وأصر ولم يبال بوعيد اللّه له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:1, 9:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "The idolators were given twenty more days (till the end) of Dhul-Hijjah, Muharram, Safar, Rabi` Al-Awwal and ten days from Rabi` Ath-Thani."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فسيحوا في الأرض أربعة أشهر: سيروا فيها على اختياركم آمنين من المؤمنين؛ وأجلهم في الأرض عشرين من ذي الحجة والمحرم وصفر وربيع الأول وعشرا من ربيع الآخر.",
+      "en": "So travel freely through the land for four months: move about as you choose, safe from the believers; their term in the land was twenty days of Dhul-Hijjah, then Muharram, Safar and Rabi al-Awwal, and ten days of Rabi al-Akhir.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أنذر المعاهدين في مدة عهدهم أنهم وإن كانوا آمنين فإنهم لن يعجزوا الله ولن يفوتوه، وأنه من استمر منهم على شركه فإنه لا بد أن يخزيه.",
+      "en": "Then He warned those under treaty, during its term, that although they were safe they could not thwart Allah or escape Him, and that whoever of them persisted in his idolatry would surely be disgraced by Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكان هذا مما يجلبهم إلى الدخول في الإسلام، إلا من عاند وأصر ولم يبال بوعيد الله له.",
+      "en": "This was among what drew them into Islam, all but those who were obstinate and persisted, caring nothing for Allah's threat against them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,70 @@
+{
+  "id": 1232,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:72",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ وَٱلَّذِينَ ءَاوَوا۟ وَّنَصَرُوٓا۟ أُو۟لَـٰٓئِكَ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ ۚ وَٱلَّذِينَ ءَامَنُوا۟ وَلَمْ يُهَاجِرُوا۟ مَا لَكُم مِّن وَلَـٰيَتِهِم مِّن شَىْءٍ حَتَّىٰ يُهَاجِرُوا۟ ۚ وَإِنِ ٱسْتَنصَرُوكُمْ فِى ٱلدِّينِ فَعَلَيْكُمُ ٱلنَّصْرُ إِلَّا عَلَىٰ قَوْمٍۭ بَيْنَكُمْ وَبَيْنَهُم مِّيثَـٰقٌ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:72, retrieved 2026-12-10.",
+  "translation_en": "Indeed, those who have believed and emigrated and fought with their wealth and lives in the cause of Allāh and those who gave shelter and aided - they are allies of one another. But those who believed and did not emigrate - for you there is no support of them until they emigrate. And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty. And Allāh is Seeing of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الذين آمنوا وهاجروا وجاهدوا والذين آووا ونصروا | تفسير الأنفال (72)",
+  "title_en": "Emigrants and Helpers: allies of one another | Tafsir of Al-Anfal (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهؤلاء بعضهم أولياء بعض، لكمال إيمانهم وتمام اتصال بعضهم ببعض ... فإنهم قطعوا ولايتكم بانفصالهم عنكم في وقت شدة الحاجة إلى الرجال ... عهد بترك القتال، فإنهم إذا أراد المؤمنون المتميزون الذين لم يهاجروا قتالهم، فلا تعينوهم عليهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "for each one of them has more right to the other than anyone else. ... These Ayat indicate that the Muhajirin are better in grade than the Ansar, and there is a consensus on this ruling among the scholars. ... They do not have any share in the war booty or in the fifth designated for Allah and His Messenger ... In that case, do not betray your treaties or break your promises with those whom you have treaties of peace. This was reported from Ibn `Abbas."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا عقد موالاة ومحبة عقده الله بين المهاجرين الذين آمنوا وهاجروا في سبيل الله وتركوا أوطانهم لأجل الجهاد، وبين الأنصار الذين آووا رسول الله وأصحابه وأعانوهم بديارهم وأموالهم؛ فهؤلاء بعضهم أولياء بعض.",
+      "en": "This is a bond of alliance and love that Allah forged between the Emigrants, who believed and emigrated in His cause and left their homelands to strive, and the Helpers, who sheltered the Messenger and his Companions and aided them with their homes and wealth; they are allies of one another.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولهذا آخى النبي بين المهاجرين والأنصار، فكانوا يتوارثون بذلك دون ذوي الأرحام حتى نسخه الله بآية الفرائض؛ ودلت الآيات على أن المهاجرين أفضل من الأنصار بإجماع العلماء.",
+      "en": "Hence the Prophet made the Emigrants and Helpers brothers, and they inherited from one another ahead of blood relatives until Allah abrogated that with the verse of fixed shares; and the verses show that the Emigrants rank above the Helpers, by the scholars' consensus.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين آمنوا ولم يهاجروا ما لكم من ولايتهم من شيء حتى يهاجروا، فإنهم قطعوا ولايتكم بانفصالهم عنكم في وقت شدة الحاجة إلى الرجال؛ فليس لهم نصيب في الغنيمة ولا في الخمس إلا أن يحضروا القتال.",
+      "en": "Those who believed but did not emigrate, you owe them no alliance until they emigrate, for they severed alliance with you by staying apart when men were most needed; they have no share in the spoils or the fifth unless they take part in the fighting.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لكن إن استنصروكم في الدين لأجل قتال من قاتلهم لأجل دينهم فعليكم النصر، إلا على قوم بينكم وبينهم ميثاق أي عهد بترك القتال، فلا تعينوهم عليهم ولا تنقضوا عهدكم، قاله ابن عباس؛ والله بما تعملون بصير.",
+      "en": "But if they seek your help in religion, against those who fight them for their religion, you must help, except against a people with whom you have a treaty of non-aggression; do not help them against those, nor break your treaty, as Ibn Abbas said; and Allah sees what you do.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

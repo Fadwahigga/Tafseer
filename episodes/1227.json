@@ -1,0 +1,67 @@
+{
+  "id": 1227,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:67",
+  "ayah_text_ar": "مَا كَانَ لِنَبِىٍّ أَن يَكُونَ لَهُۥٓ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ ۚ تُرِيدُونَ عَرَضَ ٱلدُّنْيَا وَٱللَّهُ يُرِيدُ ٱلْـَٔاخِرَةَ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:67, retrieved 2026-12-10.",
+  "translation_en": "It is not for a prophet to have captives [of war] until he inflicts a massacre [upon Allāh's enemies] in the land. You [i.e., some Muslims] desire the commodities of this world, but Allāh desires [for you] the Hereafter. And Allāh is Exalted in Might and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما كان لنبي أن يكون له أسرى حتى يثخن في الأرض | تفسير الأنفال (67)",
+  "title_en": "The captives of Badr: a gentle reproach | Tafsir of Al-Anfal (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:67",
+      "retrieved": "2026-12-10",
+      "excerpt": "أمير المؤمنين عمر بن الخطاب في هذه الحال، قتلهم واستئصالهم ... فما دام لهم شر وصولة، فالأوفق أن لا يؤسروا ... ولو شاء أن ينتصر من الكفار من دون قتال لفعل، لكنه حكيم، يبتلي بعضكم ببعض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:67, 8:68, 8:69",
+      "retrieved": "2026-12-10",
+      "excerpt": "I think you should pardon them and set them free in return for ransom."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه معاتبة من الله لرسوله وللمؤمنين يوم بدر إذ أسروا المشركين لأجل الفداء، وكان رأي عمر قتلهم؛ فما ينبغي لنبي يقاتل الكفار أن يتسرع إلى أسرهم لأجل الفداء، وهو عرض قليل بالنسبة إلى مصلحة إبادتهم.",
+      "en": "This is a reproach from Allah to His Messenger and the believers over Badr, when they took the idolaters captive for ransom, while Umar's view was to kill them; a prophet fighting disbelievers should not hurry to take captives for ransom, a small gain beside breaking their power.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما دام لهم شر وصولة فالأوفق أن لا يؤسروا، فإذا أثخنوا وبطل شرهم واضمحل أمرهم فحينئذ لا بأس بأخذ الأسرى منهم وإبقائهم.",
+      "en": "So long as they have harm and force in them, it is more fitting not to take captives; once they are subdued, their harm broken and their power gone, there is no objection to taking and keeping captives from them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "روى أحمد عن أنس: استشار النبي الناس في أسارى بدر فقال: إن الله قد أمكنكم منهم، فقام عمر فقال: اضرب أعناقهم، فأعرض عنه، ثم قام أبو بكر فقال: نرى أن تعفو عنهم وتقبل الفداء، فذهب ما بوجه النبي من الغم.",
+      "en": "Ahmad reports from Anas: the Prophet consulted the people about the captives of Badr, saying, Allah has given you power over them; Umar rose and said, cut off their necks, and he turned away; then Abu Bakr said, we think you should pardon them and accept ransom; and the grief left the Prophet's face.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تريدون بأخذكم الفداء عرض الدنيا لا مصلحة تعود إلى دينكم، والله يريد الآخرة بإعزاز دينه ونصر أوليائه؛ والله عزيز حكيم: ولو شاء أن ينتصر من الكفار من دون قتال لفعل، لكنه حكيم يبتلي بعضكم ببعض.",
+      "en": "By taking ransom you desire the goods of this world, not a benefit to your religion, while Allah desires the Hereafter, honouring His religion and aiding His allies; Allah is Mighty and Wise: He could have taken vengeance without fighting, but He tests some of you by others.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

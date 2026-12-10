@@ -1,0 +1,60 @@
+{
+  "id": 1215,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:55",
+  "ayah_text_ar": "إِنَّ شَرَّ ٱلدَّوَآبِّ عِندَ ٱللَّهِ ٱلَّذِينَ كَفَرُوا۟ فَهُمْ لَا يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:55, retrieved 2026-12-10.",
+  "translation_en": "Indeed, the worst of living creatures in the sight of Allāh are those who have disbelieved, and they will not [ever] believe-",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن شر الدواب عند الله الذين كفروا فهم لا يؤمنون | تفسير الأنفال (55)",
+  "title_en": "The worst of creatures: those who will never believe | Tafsir of Al-Anfal (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "الكفر، وعدم الإيمان، والخيانة، بحيث لا يثبتون على عهد عاهدوه ولا قول قالوه ... لأن الخير معدوم منهم، والشر متوقع فيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:55, 8:56, 8:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states here that the worst moving creatures on the face of the earth are those who disbelieve, who do not embrace the faith, and break promises whenever they make a covenant"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هؤلاء الذين جمعوا هذه الخصال الثلاث: الكفر وعدم الإيمان والخيانة، بحيث لا يثبتون على عهد عاهدوه ولا قول قالوه، هم شر الدواب عند الله.",
+      "en": "Those who combine these three traits, disbelief, refusal of faith and treachery, so that they hold neither to a pledge they made nor to a word they spoke, are the worst of creatures in Allah's sight.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يقول تعالى: إن شر ما يدب على وجه الأرض الذين كفروا فهم لا يؤمنون، الذين كلما عاهدوا عهدا نقضوه وكلما أكدوه بالأيمان نكثوه، وهم لا يتقون: لا يخافون الله في شيء من الذنوب.",
+      "en": "Allah says: the worst of what moves on the face of the earth are those who disbelieve and will not believe, who break every pledge they make and violate every oath they swear, and do not fear Allah in any of the sins they commit.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم شر من الحمير والكلاب وغيرها، لأن الخير معدوم منهم والشر متوقع فيهم.",
+      "en": "They are worse than donkeys, dogs and the rest, because good is absent from them and evil is to be expected of them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

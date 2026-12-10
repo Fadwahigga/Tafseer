@@ -1,0 +1,70 @@
+{
+  "id": 1238,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:3",
+  "ayah_text_ar": "وَأَذَٰنٌ مِّنَ ٱللَّهِ وَرَسُولِهِۦٓ إِلَى ٱلنَّاسِ يَوْمَ ٱلْحَجِّ ٱلْأَكْبَرِ أَنَّ ٱللَّهَ بَرِىٓءٌ مِّنَ ٱلْمُشْرِكِينَ ۙ وَرَسُولُهُۥ ۚ فَإِن تُبْتُمْ فَهُوَ خَيْرٌ لَّكُمْ ۖ وَإِن تَوَلَّيْتُمْ فَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۗ وَبَشِّرِ ٱلَّذِينَ كَفَرُوا۟ بِعَذَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:3, retrieved 2026-12-10.",
+  "translation_en": "And [it is] an announcement from Allāh and His Messenger to the people on the day of the greater pilgrimage that Allāh is disassociated from the disbelievers, and [so is] His Messenger. So if you repent, that is best for you; but if you turn away - then know that you will not cause failure to Allāh. And give tidings to those who disbelieve of a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأذان من الله ورسوله إلى الناس يوم الحج الأكبر | تفسير التوبة (3)",
+  "title_en": "The announcement on the greatest day of Hajj | Tafsir of At-Tawbah (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهو يوم النحر، وقت اجتماع الناس مسلمهم وكافرهم ... وحج بالناس أبو بكر الصديق رضي اللّه عنه ... مؤلم مفظع في الدنيا بالقتل والأسر، والجلاء، وفي الآخرة، بالنار، وبئس القرار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "(on the greatest day of Hajj), the day of Sacrifice, the best and most apparent day of the Hajj rituals ... Abu Bakr sent me during that Hajj with those dispatched on the day of Sacrifice to declare in Mina that no Mushrik will be allowed to attend Hajj after that year, nor will a naked person be allowed to perform Tawaf. ... (It will not be accepted to have been from me if it is not from a man from my family.) ... Rather, Allah is capable over you, and you are all in His grasp, under His power and will"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا ما وعد الله به المؤمنين من نصر دينه وخذلان أعدائهم؛ وأذان من الله ورسوله إلى الناس يوم الحج الأكبر وهو يوم النحر، وقت اجتماع الناس مسلمهم وكافرهم، أن الله بريء من المشركين ورسوله.",
+      "en": "This is what Allah promised the believers, victory for His religion and defeat for their enemies; and an announcement from Allah and His Messenger on the greatest day of Hajj, the day of sacrifice, when Muslim and disbeliever gather, that Allah and His Messenger are quit of the idolaters.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فليس لهم عنده عهد، وقيل لهم: لا تقربوا المسجد الحرام بعد عامكم هذا، سنة تسع؛ وحج بالناس أبو بكر، وأذن ببراءة يوم النحر علي؛ قال أبو هريرة: بعثني أبو بكر فيمن يؤذن بمنى أن لا يحج بعد العام مشرك.",
+      "en": "They have no treaty with Him, and were told: do not approach the Sacred Mosque after this year, the ninth; Abu Bakr led the Hajj, and Ali proclaimed Baraah on the day of sacrifice; Abu Hurayrah said: Abu Bakr sent me among those announcing at Mina that no idolater shall perform Hajj after this year.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما قيل للنبي: لم لا تبعث بهذا إلى أبي بكر؟ قال: لا يؤدي عني إلا رجل من أهل بيتي، فدعا عليا فقال: اخرج بهذه القصة من صدر براءة وأذن بها يوم النحر؛ فلحق علي أبا بكر فقال: أمير أم مأمور؟ قال: مأمور.",
+      "en": "Asked why he did not send this with Abu Bakr, the Prophet said: none shall convey it for me but a man of my household; he told Ali: go out with this passage of Baraah and proclaim it on the day of sacrifice; Ali caught up with Abu Bakr, who asked, commander or commanded? He said: commanded.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم رغب المشركين بالتوبة ورهبهم من الاستمرار على الشرك: فإن تبتم فهو خير لكم وإن توليتم فاعلموا أنكم غير معجزي الله بل أنتم في قبضته؛ وبشر الذين كفروا بعذاب أليم في الدنيا والآخرة.",
+      "en": "Then He urged the idolaters to repent and warned them against persisting: if you repent it is better for you, and if you turn away, know that you cannot escape Allah; you are in His grip; and give the disbelievers tidings of a painful punishment in this world and the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

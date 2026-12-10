@@ -1,0 +1,78 @@
+{
+  "id": 1240,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:5",
+  "ayah_text_ar": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:5, retrieved 2026-12-10.",
+  "translation_en": "And when the inviolable months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakāh, let them [go] on their way. Indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا انسلخ الأشهر الحرم فاقتلوا المشركين حيث وجدتموهم | تفسير التوبة (5)",
+  "title_en": "The verse of the sword, and its exception | Tafsir of At-Tawbah (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهي أشهر التسيير الأربعة، وتمام المدة لمن له مدة أكثر منها، فقد برئت منهم الذمة ... ورابطوا في جهادهم وابذلوا غاية مجهودكم في ذلك، ولا تزالوا على هذا الأمر حتى يتوبوا من شركهم ... وليكونوا مثلكم، لهم ما لكم، وعليهم ما عليكم ... كما استدل بذلك أبو بكر الصديق رضي اللّه عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "the four months mentioned in this Ayah are the four-month grace period mentioned in the earlier Ayah ... means, on the earth in general, except for the Sacred Area ... (I have been commanded to fight the people until they testify that there is no deity worthy of worship except Allah and that Muhammad ﷺ is the Messenger of Allah, establish the prayer and pay the Zakah.) ... Abu Bakr As-Siddiq used this and other honorable Ayat as proof for fighting those who refrained from paying the Zakah. ... This honorable Ayah (9:5) was called the Ayah of the Sword"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإذا انسلخ الأشهر الحرم التي حرم فيها قتال المشركين المعاهدين، وهي أشهر التسيير الأربعة وتمام المدة لمن له مدة أكثر منها، فقد برئت منهم الذمة؛ قال مجاهد: هي الأشهر المذكورة في قوله: فسيحوا في الأرض.",
+      "en": "When the sacred months have passed, in which fighting the idolaters under treaty was forbidden, the four months of free movement and the full term for longer treaties, all obligation toward them is ended; Mujahid said: they are the months of, travel freely through the land.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاقتلوا المشركين حيث وجدتموهم إلا عند المسجد الحرام، وخذوهم أسرى واحصروهم أي ضيقوا عليهم، واقعدوا لهم كل مرصد أي كل ثنية وموضع يمرون عليه، ولا تزالوا على هذا حتى يتوبوا من شركهم.",
+      "en": "Then fight the idolaters wherever you find them, save at the Sacred Mosque, take them captive, besiege them, closing in on them, and lie in wait for them at every pass and place they travel, and keep at this until they repent of their idolatry.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن تابوا من شركهم وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم وليكونوا مثلكم لهم ما لكم وعليهم ما عليكم؛ وفي الصحيحين: أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله ويقيموا الصلاة ويؤتوا الزكاة.",
+      "en": "But if they repent, establish prayer and pay zakah, let them go their way and be as you are, with the same rights and duties; in the two Sahihs: I was commanded to fight people until they testify that there is no god but Allah, establish prayer and pay zakah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله غفور رحيم يغفر الشرك فما دونه للتائبين ويرحمهم بتوفيقهم للتوبة ثم قبولها؛ وفي الآية دليل على أن من امتنع من أداء الصلاة أو الزكاة فإنه يقاتل حتى يؤديهما، كما استدل بذلك أبو بكر الصديق.",
+      "en": "Allah is Forgiving and Merciful, forgiving idolatry and all below it to those who repent, and showing them mercy by enabling their repentance and then accepting it; the verse is proof that whoever refuses prayer or zakah is fought until he performs them, as Abu Bakr argued.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتسمى هذه آية السيف؛ قال الضحاك: نسخت كل عهد بين النبي وبين أحد من المشركين وكل مدة؛ وقال ابن عباس: لم يبق لأحد من المشركين عهد ولا ذمة منذ نزلت براءة، وانسلخت الأشهر الأربعة لعشر من ربيع الآخر.",
+      "en": "This is called the verse of the sword; al-Dahhak said: it abrogated every treaty between the Prophet and any idolater and every term; Ibn Abbas said: no idolater retained a treaty or protection once Baraah came down, and the four months ran out on the tenth of Rabi al-Akhir.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

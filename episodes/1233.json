@@ -1,0 +1,62 @@
+{
+  "id": 1233,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:73",
+  "ayah_text_ar": "وَٱلَّذِينَ كَفَرُوا۟ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ ۚ إِلَّا تَفْعَلُوهُ تَكُن فِتْنَةٌ فِى ٱلْأَرْضِ وَفَسَادٌ كَبِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:73, retrieved 2026-12-10.",
+  "translation_en": "And those who disbelieved are allies of one another. If you do not do so [i.e., ally yourselves with other believers], there will be fitnah [i.e., disbelief and oppression] on earth and great corruption.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين كفروا بعضهم أولياء بعض إلا تفعلوه تكن فتنة | تفسير الأنفال (73)",
+  "title_en": "If you do not, there will be fitnah on earth | Tafsir of Al-Anfal (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:73",
+      "retrieved": "2026-12-10",
+      "excerpt": "فبعضهم أولياء لبعض فلا يواليهم إلا كافر مثلهم ... بأن واليتموهم كلهم أو عاديتموهم كلهم، أو واليتم الكافرين وعاديتم المؤمنين ... من اختلاط الحق بالباطل، والمؤمن بالكافر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:73",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Neither a Muslim inherits from a disbeliever nor a disbeliever inherits from a Muslim.) ... for the believers will be mixed with disbelievers, resulting in tremendous, widespread trials corruption and mischief between people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما عقد الولاية بين المؤمنين أخبر أن الكفار حيث جمعهم الكفر فبعضهم أولياء لبعض فلا يواليهم إلا كافر مثلهم؛ وقطع الموالاة بين المؤمنين والكافرين، وفي الصحيحين: لا يرث المسلم الكافر ولا الكافر المسلم.",
+      "en": "Having forged alliance among the believers, He declared that the disbelievers, joined by disbelief, are allies of one another, so none allies with them but a disbeliever like them; He cut alliance between the two, and in the two Sahihs: a Muslim does not inherit from a disbeliever, nor a disbeliever from a Muslim.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا تفعلوه، أي موالاة المؤمنين ومعاداة الكافرين، بأن واليتموهم كلهم أو عاديتموهم كلهم أو واليتم الكافرين وعاديتم المؤمنين، تكن فتنة في الأرض وفساد كبير.",
+      "en": "If you do not do this, allying with the believers and opposing the disbelievers, whether by allying with all of them, opposing all of them, or allying with the disbelievers and opposing the believers, there will be fitnah on earth and great corruption.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإنه يحصل بذلك من الشر ما لا ينحصر من اختلاط الحق بالباطل والمؤمن بالكافر، وعدم كثير من العبادات الكبار كالجهاد والهجرة التي تفوت إذا لم يتخذ المؤمنون وحدهم أولياء بعضهم لبعض.",
+      "en": "For from that comes boundless evil: truth mixed with falsehood and believer with disbeliever, and the loss of many great acts of worship, such as jihad and emigration, which are lost if the believers do not take one another alone as allies.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
