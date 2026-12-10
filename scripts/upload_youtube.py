@@ -26,10 +26,16 @@ each best-effort (a failure prints a warning and never fails the run, because th
 is already uploaded and recorded): <video>_thumb.jpg becomes the custom thumbnail
 (needs a phone-verified channel) and <video stem>.ar.srt / .en.srt become caption tracks
 (needs the youtube.force-ssl scope, the same one the playlist step needs).
+
+The upload itself is tried up to three times on network errors and YouTube 5xx/429/408
+answers, using the resumable protocol's status query between attempts so a video that did
+arrive is never sent twice. Auth, quota and bad-request errors fail at once. If all attempts
+fail, nothing is written to the dedupe list and the next scheduled run retries the episode.
 """
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,6 +53,9 @@ CHANNEL_URL = os.environ.get("YOUTUBE_CHANNEL_URL", "https://www.youtube.com/@Th
 UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/uploaded.txt")  # the names playlist keeps its own list
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
+UPLOAD_ATTEMPTS = 3
+RETRY_WAIT_SEC = 30  # times the attempt number
+TRANSIENT_CODES = (408, 429, 500, 502, 503, 504)
 
 
 def fail(msg):
@@ -120,6 +129,94 @@ def access_token():
         body = e.read().decode("utf-8", "replace")[:300]
         fail(f"token refresh failed ({e.code}): {body}. If this says invalid_grant, "
              "the refresh token expired or was revoked: create a new one (see docs).")
+
+
+def transient(e):
+    """Network trouble or a YouTube-side error, worth another attempt. Auth, quota and bad
+    request errors are not: they come back the same every time."""
+    if isinstance(e, urllib.error.HTTPError):
+        return e.code in TRANSIENT_CODES
+    return isinstance(e, (urllib.error.URLError, OSError))
+
+
+def start_session(token, body, size):
+    """Open a resumable upload session and return its URI."""
+    init = urllib.request.Request(
+        UPLOAD_URL,
+        data=json.dumps(body).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json; charset=UTF-8",
+            "X-Upload-Content-Length": str(size),
+            "X-Upload-Content-Type": "video/mp4",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(init, timeout=60) as r:
+        return r.headers["Location"]
+
+
+def send(session, data, offset):
+    """PUT the video bytes from `offset` to the session; returns the finished video resource."""
+    size = len(data)
+    headers = {"Content-Length": str(size - offset)}
+    if offset:
+        headers["Content-Range"] = f"bytes {offset}-{size - 1}/{size}"
+    else:
+        headers["Content-Type"] = "video/mp4"
+    req = urllib.request.Request(session, data=data[offset:], method="PUT", headers=headers)
+    with urllib.request.urlopen(req, timeout=900) as r:
+        return json.load(r)
+
+
+def session_status(session, size):
+    """Ask the session what it holds, the resumable protocol's status query. Returns
+    ("done", video resource) when the upload already completed, ("partial", offset) when
+    `offset` bytes arrived, ("gone", None) when the session expired or cannot be reached."""
+    req = urllib.request.Request(
+        session, data=b"", method="PUT",
+        headers={"Content-Length": "0", "Content-Range": f"bytes */{size}"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return "done", json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code == 308:  # Resume Incomplete; Range is "bytes=0-N", absent when nothing arrived
+            rng = e.headers.get("Range")
+            return "partial", (int(rng.split("-")[-1]) + 1) if rng else 0
+        return "gone", None
+    except (urllib.error.URLError, OSError):
+        return "gone", None
+
+
+def upload_video(token, body, video, size):
+    """The resumable upload, up to UPLOAD_ATTEMPTS tries. After a failed send the session is asked
+    what it received, so a video that did arrive is never sent twice (a duplicate on the channel is
+    worse than a lost slot) and a partial one continues from where it stopped. Errors that would
+    repeat (auth, quota, bad request) fail at once, as before."""
+    with open(video, "rb") as f:
+        data = f.read()
+    session, offset = None, 0
+    for attempt in range(1, UPLOAD_ATTEMPTS + 1):
+        try:
+            if session is None:
+                session, offset = start_session(token, body, size), 0
+            return send(session, data, offset)
+        except (urllib.error.URLError, OSError) as e:  # HTTPError is a URLError
+            if not transient(e):
+                detail = e.read().decode("utf-8", "replace")[:500] if isinstance(e, urllib.error.HTTPError) else str(e)
+                fail(f"upload failed ({getattr(e, 'code', type(e).__name__)}): {detail}")
+            print(f"::warning::upload attempt {attempt} of {UPLOAD_ATTEMPTS} failed: {e}")
+            if session is not None:
+                state, info = session_status(session, size)
+                if state == "done":
+                    return info
+                offset = info if state == "partial" else 0
+                if state == "gone":
+                    session = None
+            if attempt < UPLOAD_ATTEMPTS:
+                time.sleep(RETRY_WAIT_SEC * attempt)
+    fail(f"upload failed after {UPLOAD_ATTEMPTS} attempts; nothing was recorded, the next run retries this episode")
 
 
 def add_to_playlist(token, playlist_id, vid):
@@ -256,34 +353,7 @@ def main():
         return 0
 
     token = access_token()
-    init = urllib.request.Request(
-        UPLOAD_URL,
-        data=json.dumps(body).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json; charset=UTF-8",
-            "X-Upload-Content-Length": str(size),
-            "X-Upload-Content-Type": "video/mp4",
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(init, timeout=60) as r:
-            session = r.headers["Location"]
-    except urllib.error.HTTPError as e:
-        fail(f"could not start upload ({e.code}): {e.read().decode('utf-8', 'replace')[:500]}")
-
-    with open(video, "rb") as f:
-        data = f.read()
-    put = urllib.request.Request(
-        session, data=data, method="PUT",
-        headers={"Content-Type": "video/mp4", "Content-Length": str(size)},
-    )
-    try:
-        with urllib.request.urlopen(put, timeout=900) as r:
-            result = json.load(r)
-    except urllib.error.HTTPError as e:
-        fail(f"upload failed ({e.code}): {e.read().decode('utf-8', 'replace')[:500]}")
+    result = upload_video(token, body, video, size)
 
     vid = result.get("id")
     if not vid:

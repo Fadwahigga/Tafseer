@@ -32,6 +32,7 @@ env:
 
 permissions:
   contents: write   # to save state/names_next.txt and state/names_uploaded.txt after a run
+  issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
   group: tafseer-daily   # shared with render.yml on purpose: never two runs pushing to main at once
@@ -140,4 +141,35 @@ jobs:
             git commit -m "Update names state after name ${{ steps.pick.outputs.n }}"
             git pull --rebase origin main
             git push
+          fi
+
+      - name: Close the failure issue for this name, if one is open
+        if: success() && steps.pick.outputs.done != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Scheduled run failed: name $N"
+          for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
+            gh issue close "$NUM" --comment "A run for name $N succeeded: $RUN"
+          done
+
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          N="${N:-$(cat state/names_next.txt)}"
+          TITLE="Scheduled run failed: name $N"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "Failed again: $RUN"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+              "The run failed before its state was saved, so the next scheduled slot retries name $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this name until the cause is fixed." \
+              "Run: $RUN" \
+              "This issue closes itself when a run for name $N succeeds.")"
           fi

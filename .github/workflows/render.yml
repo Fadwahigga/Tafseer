@@ -27,6 +27,7 @@ env:
 
 permissions:
   contents: write   # to save state/next_episode.txt and state/uploaded.txt after a run
+  issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
   group: tafseer-daily
@@ -121,5 +122,37 @@ jobs:
             echo "No state changes."
           else
             git commit -m "Update state after episode ${{ steps.pick.outputs.n }}"
+            git pull --rebase origin main   # main may have moved during the run (a new batch of episodes)
             git push
+          fi
+
+      - name: Close the failure issue for this episode, if one is open
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Scheduled run failed: episode $N"
+          for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
+            gh issue close "$NUM" --comment "A run for episode $N succeeded: $RUN"
+          done
+
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          N="${N:-$(cat state/next_episode.txt)}"
+          TITLE="Scheduled run failed: episode $N"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "Failed again: $RUN"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+              "The run failed before its state was saved, so the next scheduled slot retries episode $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this episode until the cause is fixed." \
+              "Run: $RUN" \
+              "This issue closes itself when a run for episode $N succeeds.")"
           fi
