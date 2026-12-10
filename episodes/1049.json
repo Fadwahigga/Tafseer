@@ -1,0 +1,70 @@
+{
+  "id": 1049,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:95",
+  "ayah_text_ar": "ثُمَّ بَدَّلْنَا مَكَانَ ٱلسَّيِّئَةِ ٱلْحَسَنَةَ حَتَّىٰ عَفَوا۟ وَّقَالُوا۟ قَدْ مَسَّ ءَابَآءَنَا ٱلضَّرَّآءُ وَٱلسَّرَّآءُ فَأَخَذْنَـٰهُم بَغْتَةً وَهُمْ لَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:95, retrieved 2026-12-10.",
+  "translation_en": "Then We exchanged in place of the bad [condition], good, until they increased [and prospered] and said, \"Our fathers [also] were touched with hardship and ease.\" So We seized them suddenly while they did not perceive.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم بدلنا مكان السيئة الحسنة حتى عفوا | تفسير الأعراف (95)",
+  "title_en": "Ease after hardship, and the test failed twice | Tafsir of Al-A'raf (95)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:95/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: كثروا، وكثرت أرزاقهم وانبسطوا في نعمة اللّه وفضله، ونسوا ما مر عليهم من البلاء ... وحسبوا أنها ليست للموعظة والتذكير، ولا للاستدراج والنكير ... أي: لا يخطر لهم الهلاك على بال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:94, 7:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "(until they `Afaw) refers to increase in numbers, wealth and offspring. ... However, they did not comprehend Allah's wisdom, nor the fact that He is testing them in both cases. ... To the contrary, the believers are grateful to Allah in good times and practice patience in hard times. ... (Sudden death is a mercy for the believer, but a sorrowful punishment for the disbeliever.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم إذا لم يفد فيهم واستمر استكبارهم، بدلنا مكان السيئة الحسنة، فأدر عليهم الأرزاق وعافى أبدانهم ورفع عنهم البلاء، حتى عفوا: كثروا وكثرت أرزاقهم، وانبسطوا في نعمة الله ونسوا ما مر عليهم من البلاء.",
+      "en": "Then, when it availed nothing and their arrogance continued, We replaced the bad with the good, pouring provision on them, healing their bodies and lifting the trial, until they multiplied in number and wealth, basked in Allah's favour and forgot the affliction they had passed through.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقالوا قد مس آباءنا الضراء والسراء: هذه عادة جارية في الأولين واللاحقين، تارة سراء وتارة ضراء على حسب تقلبات الزمان، وحسبوا أنها ليست للموعظة والتذكير ولا للاستدراج والنكير؛ فلم يفهموا حكمة الله.",
+      "en": "They said: our fathers too were touched by adversity and ease: a running habit among the first and the last, now ease, now hardship, as time turns; and they supposed it was neither for admonition and reminder nor for drawing them on to punishment, grasping nothing of Allah's wisdom.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأما المؤمنون فيشكرون الله في السراء ويصبرون في الضراء؛ وفي الصحيح: عجبا للمؤمن، لا يقضي الله له قضاء إلا كان خيرا له، إن أصابته ضراء صبر فكان خيرا له، وإن أصابته سراء شكر فكان خيرا له.",
+      "en": "The believers, by contrast, thank Allah in ease and are patient in hardship; in the Sahih: amazing is the believer, for Allah decrees nothing for him but it is good for him; if harm strikes him he is patient and that is good for him, and if ease comes he gives thanks and that is good for him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حتى إذا اغتبطوا وفرحوا بما أوتوا وكانت الدنيا أسر ما كانت إليهم، أخذناهم بالعذاب بغتة وهم لا يشعرون: لا يخطر لهم الهلاك على بال؛ وفي الحديث: موت الفجأة رحمة للمؤمن وأخذة أسف للكافر.",
+      "en": "Until, when they rejoiced in what they were given and the world was at its sweetest to them, We seized them with punishment suddenly while they did not perceive: destruction never crossed their minds; and in the hadith: sudden death is a mercy for the believer and a seizure of wrath for the disbeliever.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

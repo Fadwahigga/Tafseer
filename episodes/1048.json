@@ -1,0 +1,62 @@
+{
+  "id": 1048,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:94",
+  "ayah_text_ar": "وَمَآ أَرْسَلْنَا فِى قَرْيَةٍ مِّن نَّبِىٍّ إِلَّآ أَخَذْنَآ أَهْلَهَا بِٱلْبَأْسَآءِ وَٱلضَّرَّآءِ لَعَلَّهُمْ يَضَّرَّعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:94, retrieved 2026-12-10.",
+  "translation_en": "And We sent to no city a prophet [who was denied] except that We seized its people with poverty and hardship that they might humble themselves [to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أرسلنا في قرية من نبي إلا أخذنا أهلها بالبأساء | تفسير الأعراف (94)",
+  "title_en": "Hardship sent so hearts might humble | Tafsir of Al-A'raf (94)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:94/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:94",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بالفقر والمرض وأنواع البلايا ... إذا أصابتهم، أخضعت نفوسهم فتضرعوا إلى الله واستكانوا للحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:94, 7:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah mentions the Ba'sa' and Darra' that struck the earlier nations to whom He sent Prophets. ... Ba'sa', refers to the physical sicknesses and ailments that they suffered, while Darra', refers to the poverty and humiliation that they experienced, ... This Ayah indicates that Allah sent down severe afflictions to them so that they might invoke Him, but they did not do what He ordered them. Therefore, He changed the affliction into prosperity to test them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى: وما أرسلنا في قرية من نبي يدعوهم إلى عبادة الله وينهاهم عما هم فيه من الشر، فلم ينقادوا له، إلا ابتلاهم الله بالبأساء والضراء: بالفقر والمرض وأنواع البلايا.",
+      "en": "Allah says: We sent no prophet to a town, calling them to worship Allah and forbidding the evil they were in, and they refused to follow him, but Allah tried them with hardship and adversity: poverty, illness and all kinds of afflictions.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالبأساء الأسقام والأمراض في الأبدان، والضراء الفقر والذل الذي أصابهم؛ لعلهم يضرعون: لعلهم إذا أصابتهم أخضعت نفوسهم فتضرعوا إلى الله واستكانوا للحق ودعوه أن يرفع عنهم ما أصابهم.",
+      "en": "Hardship is the sicknesses and ailments of the body, and adversity the poverty and humiliation that struck them; that they might humble themselves: that when struck, their souls might be subdued and they might plead with Allah, submit to the truth and ask Him to lift what befell them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فدلت الآية على أن الله أنزل بهم الشدائد ليدعوه، فلم يفعلوا ما أمرهم به، فبدل الشدة بالرخاء امتحانا لهم.",
+      "en": "The verse shows that Allah sent severe afflictions down upon them so that they would call on Him, but they did not do what He commanded, so He replaced hardship with ease to test them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

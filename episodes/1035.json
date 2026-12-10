@@ -1,0 +1,62 @@
+{
+  "id": 1035,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:81",
+  "ayah_text_ar": "إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:81, retrieved 2026-12-10.",
+  "translation_en": "Indeed, you approach men with desire, instead of women. Rather, you are a transgressing people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنكم لتأتون الرجال شهوة من دون النساء | تفسير الأعراف (81)",
+  "title_en": "Leaving what Allah created for them | Tafsir of Al-A'raf (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: كيف تذرون النساء اللاتي خلقهن اللّه لكم، وفيهن المستمتع الموافق للشهوة والفطرة ... أي: متجاوزون لما حده اللّه متجرئون على محارمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:80, 7:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, you left women whom Allah created for you and instead had sex with men Indeed, this behavior is evil and ignorant because you have placed things in their improper places. ... meaning, you know that we have no desire for women and you know what we desire with your guests. ... Indeed, this behavior is evil and ignorant because you have placed things in their improper places."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم بينها بقوله: إنكم لتأتون الرجال شهوة من دون النساء، أي كيف تذرون النساء اللاتي خلقهن الله لكم وفيهن المستمتع الموافق للشهوة والفطرة، وتقبلون على ما هو غاية ما يكون في الشناعة والخبث؟",
+      "en": "Then he spelt it out: you approach men with desire instead of women; how do you leave the women Allah created for you, in whom is the enjoyment that accords with desire and with nature, and turn to what is the utmost in hideousness and foulness?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال لهم لوط: هؤلاء بناتي إن كنتم فاعلين، فذكرهم بنسائهم، فأجابوه: لقد علمت ما لنا في بناتك من حق وإنك لتعلم ما نريد، أي لا رغبة لنا في النساء وأنت تعلم ما نريد من ضيفك.",
+      "en": "Lut said to them: these are my daughters, if you must act, reminding them of their women, and they answered: you know we have no need of your daughters, and you know well what we want, that is, we have no desire for women and you know what we want with your guests.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل أنتم قوم مسرفون: متجاوزون لما حده الله، متجرئون على محارمه؛ فإن هذا الفعل وضع للشيء في غير موضعه، شر وجهل معا.",
+      "en": "Rather, you are a people who transgress: overstepping what Allah has set as limits and daring to violate His prohibitions; this deed puts a thing in its wrong place, both evil and ignorant together.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

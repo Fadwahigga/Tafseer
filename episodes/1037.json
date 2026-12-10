@@ -1,0 +1,69 @@
+{
+  "id": 1037,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:83",
+  "ayah_text_ar": "فَأَنجَيْنَـٰهُ وَأَهْلَهُۥٓ إِلَّا ٱمْرَأَتَهُۥ كَانَتْ مِنَ ٱلْغَـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:83, retrieved 2026-12-10.",
+  "translation_en": "So We saved him and his family, except for his wife; she was of those who remained [with the evildoers].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأنجيناه وأهله إلا امرأته | تفسير الأعراف (83)",
+  "title_en": "Lut's family saved, his wife left behind | Tafsir of Al-A'raf (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:83",
+      "retrieved": "2026-12-10",
+      "excerpt": "أمره اللّه أن يسري بأهله ليلا، فإن العذاب مصبح قومه فسرى بهم ... أي: الباقين المعذبين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:83, 7:84",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah says, We saved Lut and his family, for only his household believed in him. ... She used to conspire with them against Lut and inform them of who came to visit him, using certain signals that they agreed on. ... However, it appears that she did not leave the town and that Lut did not tell her that they would depart. ... meaning, of those who remained, or they say: of those who were destroyed, and this is the more obvious explanation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأنجيناه وأهله: نجى الله لوطا وأهله، فإنه لم يؤمن به إلا أهل بيته، كما قال: فما وجدنا فيها غير بيت من المسلمين؛ أمره الله أن يسري بأهله ليلا فإن العذاب مصبح قومه، فسرى بهم.",
+      "en": "So We saved him and his family: Allah saved Lut and his household, for only his household believed in him, as He said: We found there only one house of Muslims; Allah commanded him to travel with his family by night, for the punishment would reach his people by morning, and he did.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا امرأته، فإنها لم تؤمن وبقيت على دين قومها، وكانت تمالئهم على لوط وتخبرهم بمن يأتيه من الضيفان بإشارات بينها وبينهم؛ فلهذا لما أمر بالخروج ليلا أمر ألا يعلمها ولا يخرجها معه.",
+      "en": "Except his wife, who did not believe and stayed on the religion of her people, conspiring with them against Lut and telling them who came to visit him by signals agreed between them; so when he was commanded to leave by night he was ordered not to inform her or take her with him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: إنها خرجت معهم فلما جاء العذاب التفتت فأصابها ما أصابهم؛ والأظهر أنها لم تخرج من البلد، وأن لوطا لم يعلمها بخروجهم، فبقيت مع قومها، كما قال: كانت من الغابرين.",
+      "en": "Some said she went out with them and, when the punishment came, looked back and suffered what they suffered; but the more apparent view is that she never left the town and that Lut did not tell her they were leaving, so she stayed with her people, as He said: she was of those who remained.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كانت من الغابرين، أي الباقين المعذبين؛ وقيل: من الهالكين، وهو الأظهر؛ فأصابها ما أصاب قومها.",
+      "en": "She was of those who remained, the ones left behind to be punished, or, as some say, of those destroyed, which is the more apparent; so what befell her people befell her.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

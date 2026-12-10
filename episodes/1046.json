@@ -1,0 +1,63 @@
+{
+  "id": 1046,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:92",
+  "ayah_text_ar": "ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَأَن لَّمْ يَغْنَوْا۟ فِيهَا ۚ ٱلَّذِينَ كَذَّبُوا۟ شُعَيْبًا كَانُوا۟ هُمُ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:92, retrieved 2026-12-10.",
+  "translation_en": "Those who denied Shuʿayb - it was as though they had never resided there. Those who denied Shuʿayb - it was they who were the losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين كذبوا شعيبا كأن لم يغنوا فيها | تفسير الأعراف (92)",
+  "title_en": "As if they had never lived there | Tafsir of Al-A'raf (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: كأنهم ما أقاموا في ديارهم، وكأنهم ما تمتعوا في عرصاتها، ولا تفيئوا في ظلالها ... حين فاجأهم العذاب، فنقلهم من مورد اللهو واللعب واللذات، إلى مستقر الحزن والشقاء والعقاب والدركات ... أي: الخسار محصور فيهم، لأنهم خسروا دينهم وأنفسهم وأهليهم يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:90, 7:91, 7:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, after the torment seized them, it looked as if they never dwelled in the land from which they wanted to expel their Messenger Shu`ayb and his followers. ... Here, Allah refuted their earlier statement, ... (Those who belied Shu`ayb, they were the losers.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال تعالى ناعيا حالهم: الذين كذبوا شعيبا كأن لم يغنوا فيها، أي كأنهم ما أقاموا في ديارهم ولا تمتعوا في عرصاتها ولا تفيئوا في ظلالها ولا أكلوا من ثمار أشجارها.",
+      "en": "Allah says, lamenting their state: those who denied Shuayb, as if they had never dwelt there; as though they had never lived in their homes, never enjoyed their courtyards, never rested in their shade, never eaten the fruit of their trees.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حين فاجأهم العذاب فنقلهم من مورد اللهو واللعب واللذات إلى مستقر الحزن والشقاء والعقاب؛ وهي الأرض التي أرادوا أن يخرجوا منها رسولهم شعيبا ومن اتبعه.",
+      "en": "When the punishment took them by surprise it moved them from the spring of amusement, play and pleasures to the abode of grief, misery and punishment; and this was the very land from which they had wanted to expel their messenger Shuayb and his followers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الذين كذبوا شعيبا كانوا هم الخاسرين: فالخسار محصور فيهم لأنهم خسروا دينهم وأنفسهم وأهليهم يوم القيامة، ألا ذلك هو الخسران المبين، لا من قالوا لهم: لئن اتبعتم شعيبا إنكم إذا لخاسرون.",
+      "en": "Those who denied Shuayb, they were the losers: loss is confined to them, for they lost their religion, themselves and their families on the Day of Resurrection, and that is the manifest loss; not those to whom they said: if you follow Shuayb you will be losers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

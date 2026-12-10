@@ -1,0 +1,62 @@
+{
+  "id": 1038,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:84",
+  "ayah_text_ar": "وَأَمْطَرْنَا عَلَيْهِم مَّطَرًا ۖ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُجْرِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:84, retrieved 2026-12-10.",
+  "translation_en": "And We rained upon them a rain [of stones]. Then see how was the end of the criminals.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأمطرنا عليهم مطرا فانظر كيف كان عاقبة المجرمين | تفسير الأعراف (84)",
+  "title_en": "A rain of stones on the people of Lut | Tafsir of Al-A'raf (84)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:84/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:84",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: حجارة حارة شديدة، من سجيل، وجعل اللّه عاليها سافلها ... الهلاك والخزي الدائم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:84/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:83, 7:84",
+      "retrieved": "2026-12-10",
+      "excerpt": "(And rained on them stones of baked clay, in a well-arranged manner one after another. Marked from your Lord; and they are not ever far from the wrongdoers.) 11:82-83. ... This Ayah means: `See, O Muhammad, the end of those who dared to disobey Allah and reject His Messengers.' ... (Whoever is found doing the act of the people of Lut, then kill them; the doer and the one it is done to.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأمطرنا عليهم مطرا، أي حجارة حارة شديدة من سجيل، وجعل الله عاليها سافلها؛ وفسره قوله تعالى: وأمطرنا عليها حجارة من سجيل منضود مسومة عند ربك وما هي من الظالمين ببعيد.",
+      "en": "And We rained down on them a rain, hot, hard stones of baked clay, and Allah turned their town upside down; this is explained by His words: We rained on them stones of baked clay, layered one on another, marked by your Lord, and they are never far from the wrongdoers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فانظر كيف كان عاقبة المجرمين: الهلاك والخزي الدائم؛ أي انظر يا محمد إلى عاقبة من تجرأ على معاصي الله وكذب رسله.",
+      "en": "So see what was the end of the criminals: destruction and lasting disgrace; that is, see, O Muhammad, the end of those who dared to disobey Allah and rejected His messengers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وروى أحمد وأبو داود والترمذي وابن ماجه عن ابن عباس أن رسول الله قال: من وجدتموه يعمل عمل قوم لوط فاقتلوا الفاعل والمفعول به.",
+      "en": "Ahmad, Abu Dawud, al-Tirmidhi and Ibn Majah recorded from Ibn Abbas that the Messenger of Allah said: whoever you find doing the deed of the people of Lut, kill the doer and the one it is done to.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

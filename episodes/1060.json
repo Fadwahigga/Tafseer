@@ -1,0 +1,62 @@
+{
+  "id": 1060,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:106",
+  "ayah_text_ar": "قَالَ إِن كُنتَ جِئْتَ بِـَٔايَةٍ فَأْتِ بِهَآ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:106, retrieved 2026-12-10.",
+  "translation_en": "[Pharaoh] said, \"If you have come with a sign, then bring it forth, if you should be of the truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قال إن كنت جئت بآية فأت بها | تفسير الأعراف (106)",
+  "title_en": "Pharaoh demands the sign | Tafsir of Al-A'raf (106)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/7:106/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 7:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "فأتني بها، وأحضرها عندي; لتصحَّ دعواك ويثبت صدقك ... إن كنت صادقًا فيما ادَّعيت أنك رسول رب العالمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:104, 7:105, 7:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, he said, `if you have proof, then produce it for us to see, so that we know if your claim is true.' ... Fir`awn said, `I will not believe in what you have said nor entertain your request'. ... (Fir`awn said: \"If you have come with a sign, show it forth, if you are one of those who tell the truth.\")"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال فرعون لموسى: إن كنت جئت بآية حسب زعمك فأتني بها وأحضرها عندي لتصح دعواك ويثبت صدقك، إن كنت صادقا فيما ادعيت أنك رسول رب العالمين.",
+      "en": "Pharaoh said to Musa: if you have come with a sign as you claim, bring it and produce it before me so that your claim may hold and your truthfulness be proven, if you are truthful in claiming to be a messenger from the Lord of the worlds.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومعنى قوله: إني لا أصدق ما قلت ولا أجيبك إلى ما طلبت، فإن كان معك برهان فأظهره لنا حتى ننظر، فنعلم أصدق ادعاؤك أم لا.",
+      "en": "The sense of his words: I will not believe what you have said nor grant what you ask, so if you have a proof, show it to us so that we may see and know whether your claim is true or not.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان موسى قد قال له: قد جئتكم ببينة من ربكم، أي بدليل قاطع أعطاني الله إياه يثبت أني أبلغكم الحق، فطلب فرعون إظهار هذه البينة: فأت بها إن كنت من الصادقين.",
+      "en": "Musa had said to him: I have come to you with a clear proof from your Lord, decisive evidence Allah gave me to establish that I bring you the truth; so Pharaoh demanded that this proof be shown: bring it, if you are one of the truthful.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

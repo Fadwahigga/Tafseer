@@ -1,0 +1,76 @@
+{
+  "id": 1033,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:79",
+  "ayah_text_ar": "فَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰقَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّى وَنَصَحْتُ لَكُمْ وَلَـٰكِن لَّا تُحِبُّونَ ٱلنَّـٰصِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:79, retrieved 2026-12-10.",
+  "translation_en": "And he [i.e., Ṣāliḥ] turned away from them and said, \"O my people, I had certainly conveyed to you the message of my Lord and advised you, but you do not like advisors.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتولى عنهم وقال يا قوم لقد أبلغتكم رسالة ربي | تفسير الأعراف (79)",
+  "title_en": "Salih turns away: I conveyed and advised you | Tafsir of Al-A'raf (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: جميع ما أرسلني اللّه به إليكم، قد أبلغتكم به وحرصت على هدايتكم ... بل رددتم قول النصحاء، وأطعتم كل شيطان رجيم ... وكل هذا من الإسرائيليات التي لا ينبغي نقلها في تفسير كتاب اللّه، وليس في القرآن ما يدل على شيء منها بوجه من الوجوه ... نعم لو صح شيء عن رسول اللّه صلى اللّه عليه وسلم مما لا يناقض كتاب اللّه، فعلى الرأس والعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:79",
+      "retrieved": "2026-12-10",
+      "excerpt": "Similarly, Prophet Salih, peace be upon him, said to his people, ... (By He in Whose Hand is my soul! You do not hear what I am saying better than they, but they cannot reply.) ... but you did not benefit from it because you do not like the Truth and do not follow those who give you sincere advice,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فتولى عنهم صالح حين أحل الله بهم العذاب، وقال مخاطبا لهم توبيخا وعتابا بعدما أهلكهم الله: يا قوم لقد أبلغتكم رسالة ربي ونصحت لكم، أي جميع ما أرسلني الله به إليكم قد أبلغتكم به وحرصت على هدايتكم.",
+      "en": "Salih turned away from them when Allah brought the punishment on them, and said, addressing them in rebuke and reproach after Allah had destroyed them: O my people, I conveyed to you the message of my Lord and advised you, all that Allah sent me with I conveyed, and I strove for your guidance.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا كما خاطب النبي قتلى بدر: يا أبا جهل بن هشام، يا عتبة بن ربيعة، هل وجدتم ما وعد ربكم حقا؟ فإني وجدت ما وعدني ربي حقا؛ فقال عمر: كيف تكلم قوما قد جيفوا؟ قال: ما أنتم بأسمع لما أقول منهم.",
+      "en": "This is like the Prophet addressing the slain of Badr: O Abu Jahl ibn Hisham, O Utbah ibn Rabiah, did you find what your Lord promised you true? I found what my Lord promised me true. Umar said: why speak to people who have rotted? He said: you do not hear me better than they.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن لا تحبون الناصحين: بل رددتم قول النصحاء وأطعتم كل شيطان رجيم، فلم تنتفعوا بالنصح لأنكم لا تحبون الحق ولا تتبعون من ينصحكم.",
+      "en": "But you do not love advisers: you rejected the word of the sincere and obeyed every accursed devil, so you gained nothing from the advice, because you do not love the truth and do not follow those who counsel you sincerely.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونبه السعدي على أن كثيرا من المفسرين يذكرون هنا خروج الناقة من صخرة وتلون وجوههم في الأيام الثلاثة، وقال: كل هذا من الإسرائيليات التي لا ينبغي نقلها في تفسير كتاب الله، وليس في القرآن ما يدل عليها.",
+      "en": "Al-Sa'di notes that many commentators relate here the camel coming out of a rock and the faces changing colour over three days, and says: all this is from the Israiliyyat that should not be transmitted in explaining the Book of Allah, and nothing in the Quran points to it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل القرآن يكذب بعضها، فإن صالحا قال لهم: تمتعوا في داركم ثلاثة أيام، وأي تمتع لمن تتلون وجوههم بالعذاب؟ نعم، لو صح شيء عن رسول الله مما لا يناقض كتاب الله فعلى الرأس والعين.",
+      "en": "Indeed the Quran contradicts some of it, for Salih told them: enjoy yourselves in your homes for three days, and what enjoyment is there for people whose faces change colour with punishment? But whatever is authentic from the Messenger and does not contradict the Book is accepted gladly.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

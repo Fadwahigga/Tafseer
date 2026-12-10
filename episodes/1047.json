@@ -1,0 +1,62 @@
+{
+  "id": 1047,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:93",
+  "ayah_text_ar": "فَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰقَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَـٰلَـٰتِ رَبِّى وَنَصَحْتُ لَكُمْ ۖ فَكَيْفَ ءَاسَىٰ عَلَىٰ قَوْمٍ كَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:93, retrieved 2026-12-10.",
+  "translation_en": "And he [i.e., Shuʿayb] turned away from them and said, \"O my people, I had certainly conveyed to you the messages of my Lord and advised you, so how could I grieve for a disbelieving people?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكيف آسى على قوم كافرين | تفسير الأعراف (93)",
+  "title_en": "How could I grieve for disbelievers? | Tafsir of Al-A'raf (93)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:93/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: أوصلتها إليكم، وبينتها حتى بلغت منكم أقصى ما يمكن أن تصل إليه، وخالطت أفئدتكم ... أي: فكيف أحزن على قوم لا خير فيهم، أتاهم الخير فردوه ولم يقبلوه ولا يليق بهم إلا الشر ... وأي: شقاء وعقوبة أبلغ من أن يصلوا إلى حالة يتبرأ منهم أنصح الخلق لهم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "Shu`ayb said, I have conveyed to you what I was sent with, so I will not feel any sorrow for you since you disbelieved in what I brought you, ... (\"Then how can I grieve over pepple who are disbelievers\")"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فحين هلكوا تولى عنهم نبيهم شعيب وقال معاتبا وموبخا ومخاطبا بعد موتهم: يا قوم لقد أبلغتكم رسالات ربي: أوصلتها إليكم وبينتها حتى بلغت منكم أقصى ما يمكن أن تصل إليه وخالطت أفئدتكم.",
+      "en": "When they perished their prophet Shuayb turned from them and said, reproaching, rebuking and addressing them after their death: O my people, I conveyed to you the messages of my Lord, delivering and explaining them until they reached as far into you as they could and mingled with your hearts.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونصحت لكم فلم تقبلوا نصحي ولا انقدتم لإرشادي بل فسقتم وطغيتم؛ فكيف آسى على قوم كافرين: كيف أحزن على قوم لا خير فيهم، أتاهم الخير فردوه ولم يقبلوه، ولا يليق بهم إلا الشر؟",
+      "en": "And I advised you, but you did not accept my advice nor follow my direction; you rebelled and transgressed; so how could I grieve for a disbelieving people, a people with no good in them, to whom good came and who rejected it and would not accept it, fit for nothing but evil?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهؤلاء غير حقيقين أن يحزن عليهم بل يفرح بإهلاكهم ومحقهم؛ فعياذا بك اللهم من الخزي والفضيحة، وأي شقاء وعقوبة أبلغ من أن يصلوا إلى حالة يتبرأ منهم أنصح الخلق لهم؟",
+      "en": "Such people do not deserve to be grieved over; rather their destruction and erasure is cause for gladness; we seek refuge in You, O Allah, from disgrace and shame, for what misery and punishment is greater than reaching a state where the most sincere of all people disowns them?",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

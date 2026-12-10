@@ -1,0 +1,61 @@
+{
+  "id": 1062,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:108",
+  "ayah_text_ar": "وَنَزَعَ يَدَهُۥ فَإِذَا هِىَ بَيْضَآءُ لِلنَّـٰظِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:108, retrieved 2026-12-10.",
+  "translation_en": "And he drew out his hand; thereupon it was white [with radiance] for the observers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونزع يده فإذا هي بيضاء للناظرين | تفسير الأعراف (108)",
+  "title_en": "The white hand: a second great sign | Tafsir of Al-A'raf (108)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:108/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "من غير سوء، فهاتان آيتان كبيرتان دالتان على صحة ما جاء به موسى وصدقه ... ولكن الذين لا يؤمنون لو جاءتهم كل آية لا يؤمنون حتى يروا العذاب الأليم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:108/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:107, 7:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "Musa took his hand out of his cloak after he inserted his hand in it and it was shining, not because of leprosy or sickness. ... Musa inserted his hand again in his sleeve and it returned back to its normal color.\" Mujahid and several others said similarly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونزع يده من جيبه فإذا هي بيضاء للناظرين من غير سوء: أدخل يده في جيبه ثم أخرجها فإذا هي تتلألأ بياضا، لا من برص ولا مرض، كما قال: وأدخل يدك في جيبك تخرج بيضاء من غير سوء.",
+      "en": "And he drew his hand from his bosom and it was white for the onlookers, without blemish: he put his hand into his garment and brought it out shining white, not from leprosy or sickness, as He said: put your hand into your bosom and it will come out white without harm.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: من غير سوء أي من غير برص؛ ثم أعاد يده في كمه فعادت إلى لونها الأول؛ وقال مجاهد وغير واحد نحو ذلك.",
+      "en": "Ibn Abbas said: without harm means not from leprosy; then he put his hand back into his sleeve and it returned to its former colour; Mujahid and more than one other said the like.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهاتان آيتان كبيرتان دالتان على صحة ما جاء به موسى وصدقه وأنه رسول رب العالمين، ولكن الذين لا يؤمنون لو جاءتهم كل آية لا يؤمنون حتى يروا العذاب الأليم.",
+      "en": "These are two great signs proving the truth of what Musa brought, his honesty, and that he is a messenger from the Lord of the worlds; but those who do not believe, even if every sign came to them, would not believe until they see the painful punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

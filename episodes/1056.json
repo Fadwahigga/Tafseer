@@ -1,0 +1,69 @@
+{
+  "id": 1056,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:102",
+  "ayah_text_ar": "وَمَا وَجَدْنَا لِأَكْثَرِهِم مِّنْ عَهْدٍ ۖ وَإِن وَجَدْنَآ أَكْثَرَهُمْ لَفَـٰسِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:102, retrieved 2026-12-10.",
+  "translation_en": "And We did not find for most of them any covenant; but indeed, We found most of them defiantly disobedient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما وجدنا لأكثرهم من عهد وإن وجدنا أكثرهم لفاسقين | تفسير الأعراف (102)",
+  "title_en": "The covenant of the Fitrah, broken by most | Tafsir of Al-A'raf (102)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:102/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:102",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: من ثبات والتزام لوصية اللّه التي أوصى بها جميع العالمين ... فلم يمتثل لأمره إلا القليل من الناس، الذين سبقت لهم من اللّه، سابقة السعادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:102/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:101, 7:102",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, We did not find most of the previous nations, ... The covenant mentioned here is the Fitrah that Allah instilled in them while still in their fathers' loins, and taking their covenant, that He is their Lord, King, and that there is no deity worthy of worship except Him,. ... (Every child is born upon the Fitrah, it is only his parents who turn him into a Jew, a Christian or a Zoroastrian.) ... This Ayah means, We found most of them to be rebellious, deviating away from obedience and compliance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما وجدنا لأكثرهم من عهد: ما وجدنا لأكثر الأمم الذين أرسل الله إليهم الرسل من ثبات والتزام لوصية الله التي أوصى بها جميع العالمين، ولا انقادوا لأوامره التي ساقها إليهم على ألسنة رسله.",
+      "en": "We found no covenant in most of them: We found in most of the nations to whom Allah sent messengers no steadiness or commitment to the charge Allah laid on all the worlds, nor did they submit to the commands He conveyed to them through the tongues of His messengers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والعهد المذكور هو الفطرة التي فطرهم الله عليها في أصلاب آبائهم، وأخذ عليهم العهد أنه ربهم ومليكهم وأنه لا إله إلا هو، فأقروا بذلك وشهدوا على أنفسهم، ثم خالفوه ونبذوه وراء ظهورهم وعبدوا مع الله غيره.",
+      "en": "The covenant meant is the Fitrah Allah instilled in them in their fathers' loins, taking their pledge that He is their Lord and King and there is no god but He; they affirmed it and bore witness against themselves, then broke it, threw it behind their backs and worshipped others with Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: يقول الله تعالى: إني خلقت عبادي حنفاء فجاءتهم الشياطين فاجتالتهم عن دينهم؛ وفي الصحيحين: كل مولود يولد على الفطرة فأبواه يهودانه وينصرانه ويمجسانه.",
+      "en": "In Sahih Muslim: Allah says, I created My servants as monotheists, then the devils came and turned them from their religion; and in the two Sahihs: every child is born upon the Fitrah, and his parents make him a Jew, a Christian or a Zoroastrian.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن وجدنا أكثرهم لفاسقين: خارجين عن طاعة الله متبعين لأهوائهم بغير هدى؛ فالله امتحن العباد بإرسال الرسل وإنزال الكتب فلم يمتثل إلا القليل، وأما أكثر الخلق فأعرضوا فأحل الله بهم من عقوباته ما أحل.",
+      "en": "And We found most of them defiantly disobedient: outside Allah's obedience, following their whims without guidance; Allah tested His servants by sending messengers and books, and only a few complied, while most turned away, so Allah brought down on them the punishments He brought.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
