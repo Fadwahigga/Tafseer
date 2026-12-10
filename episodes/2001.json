@@ -1,0 +1,67 @@
+{
+  "id": 2001,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:100",
+  "ayah_text_ar": "إِنَّمَا سُلْطَـٰنُهُۥ عَلَى ٱلَّذِينَ يَتَوَلَّوْنَهُۥ وَٱلَّذِينَ هُم بِهِۦ مُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:100, retrieved 2026-12-10.",
+  "translation_en": "His authority is only over those who take him as an ally and those who through him associate others with Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما سلطانه على الذين يتولونه | تفسير النحل (100)",
+  "title_en": "His power is only over those who take him as ally | Tafsir of An-Nahl (100)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:100/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:100",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يجعلونه لهم وليا، وذلك بتخليهم عن ولاية الله ... فهم الذين جعلوا له ولاية على أنفسهم، فأزَّهم إلى المعاصي أزًّا وقادهم إلى النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:100/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:100, 16:98, 16:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "Those who obey him. ... Those who take him as their protector instead of Allah. ... means, those who associate others in worship with Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما سلطانه على الذين يتولونه: يجعلونه لهم وليا، فيتخلون عن ولاية الله.",
+      "en": "His power is only over those who take him as an ally: who make him their patron, abandoning Allah's protection.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: الذين يطيعونه، وقال غيره: الذين يتخذونه وليا من دون الله.",
+      "en": "Mujahid said: those who obey him; others said: those who take him as protector instead of Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين هم به مشركون: الذين يشركون بالله في عبادته.",
+      "en": "And those who through him associate partners: those who join others with Allah in worship.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم جعلوا له ولاية على أنفسهم، فأزهم إلى المعاصي، وقادهم إلى النار.",
+      "en": "They gave him authority over themselves, so he drove them to sins and led them to the Fire.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

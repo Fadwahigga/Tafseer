@@ -1,0 +1,67 @@
+{
+  "id": 2015,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:114",
+  "ayah_text_ar": "فَكُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ حَلَـٰلًا طَيِّبًا وَٱشْكُرُوا۟ نِعْمَتَ ٱللَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:114, retrieved 2026-12-10.",
+  "translation_en": "Then eat of what Allāh has provided for you [which is] lawful and good. And be grateful for the favor of Allāh, if it is [indeed] Him that you worship.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكلوا مما رزقكم الله حلالا طيبا | تفسير النحل (114)",
+  "title_en": "Eat what is lawful and good, and give thanks | Tafsir of An-Nahl (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "بحيث لا تكون مما حرم الله أو أثرا عن غصب ونحوه ... فتمتعوا بما خلق الله لكم من غير إسراف ولا تَعَد ... بالاعتراف بها بالقلب والثناء على الله بها وصرفها في طاعة الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:114, 16:115, 16:116, 16:117",
+      "retrieved": "2026-12-10",
+      "excerpt": "for He is the Giver and Originator of all favors, Who alone deserves to be worshipped"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكلوا مما رزقكم الله حلالا طيبا: لا مما حرم الله، ولا من غصب ونحوه.",
+      "en": "Eat of what Allah provided, lawful and good: not what Allah forbade, nor what is taken by force and the like.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتمتعوا بما خلق الله لكم، من غير إسراف ولا تعد.",
+      "en": "Enjoy what Allah created for you, without excess or transgression.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واشكروا نعمة الله: فهو المنعم وحده، المستحق للعبادة وحده.",
+      "en": "Be grateful for Allah's favour: He alone is the Giver of all favours and alone deserves worship.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والشكر: الاعتراف بالنعمة بالقلب، والثناء على الله بها، وصرفها في طاعته.",
+      "en": "Gratitude is acknowledging the blessing in the heart, praising Allah for it, and using it in His obedience.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

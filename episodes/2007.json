@@ -1,0 +1,74 @@
+{
+  "id": 2007,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:106",
+  "ayah_text_ar": "مَن كَفَرَ بِٱللَّهِ مِنۢ بَعْدِ إِيمَـٰنِهِۦٓ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُۥ مُطْمَئِنٌّۢ بِٱلْإِيمَـٰنِ وَلَـٰكِن مَّن شَرَحَ بِٱلْكُفْرِ صَدْرًا فَعَلَيْهِمْ غَضَبٌ مِّنَ ٱللَّهِ وَلَهُمْ عَذَابٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:106, retrieved 2026-12-10.",
+  "translation_en": "Whoever disbelieves in [i.e., denies] Allāh after his belief... except for one who is forced [to renounce his religion] while his heart is secure in faith. But those who [willingly] open their breasts to disbelief, upon them is wrath from Allāh, and for them is a great punishment;",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا من أكره وقلبه مطمئن بالإيمان | تفسير النحل (106)",
+  "title_en": "Except one forced while his heart is firm in faith | Tafsir of An-Nahl (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "وشرح صدره بالكفر راضيا به مطمئنا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:106, 16:107, 16:108, 16:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "because he is forced to do so by the beatings and abuse to which he is subjected ... The scholars agreed that if a person is forced into disbelief, it is permissible for him to either go along with them in the interests of self-preservation, or to refuse ... as Bilal did when they were inflicting all sorts of torture on him, even placing a huge rock on his chest ... It is better and preferable for the Muslim to remain steadfast in his religion, even if that leads to him being killed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كفر بالله من بعد إيمانه، وشرح صدره بالكفر راضيا به، فعليهم غضب من الله.",
+      "en": "Whoever disbelieves after believing, opening his heart to disbelief and content with it, upon them is wrath from Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا من أكره: نطق بكلمة الكفر تحت الضرب والأذى، وقلبه مطمئن بالإيمان.",
+      "en": "Except one forced: who utters disbelief under beatings and abuse while his heart is at peace with faith.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واتفق العلماء أن المكره يجوز له أن يوافقهم حفظا لنفسه، أو يأبى.",
+      "en": "The scholars agree that one forced may go along with them to save himself, or refuse.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما أبى بلال وهم يعذبونه بالصخرة على صدره، وهو يقول: أحد أحد.",
+      "en": "As Bilal refused while they tortured him with a rock on his chest, saying: One, One.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والأفضل أن يثبت المسلم على دينه، ولو أدى ذلك إلى قتله.",
+      "en": "It is better for the Muslim to stand firm in his religion, even if it leads to his death.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

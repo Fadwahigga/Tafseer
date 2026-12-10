@@ -1,0 +1,60 @@
+{
+  "id": 2000,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:99",
+  "ayah_text_ar": "إِنَّهُۥ لَيْسَ لَهُۥ سُلْطَـٰنٌ عَلَى ٱلَّذِينَ ءَامَنُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:99, retrieved 2026-12-10.",
+  "translation_en": "Indeed, there is for him no authority over those who have believed and rely upon their Lord.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه ليس له سلطان على الذين آمنوا | تفسير النحل (99)",
+  "title_en": "Satan has no power over those who believe | Tafsir of An-Nahl (99)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:99/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: تسلط ... فيدفع الله عن المؤمنين المتوكلين عليه شر الشيطان ولا يبق له عليهم سبيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:99/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:100, 16:98, 16:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "He has no power to make them commit a sin they will not repent from."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنه ليس له سلطان: أي تسلط على الذين آمنوا، وعلى ربهم وحده يتوكلون.",
+      "en": "He has no authority: no power over those who believe and rely on their Lord alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الثوري: ليس له قوة أن يوقعهم في ذنب لا يتوبون منه.",
+      "en": "Ath-Thawri said: he has no power to make them commit a sin they will not repent from.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيدفع الله عن المؤمنين المتوكلين شر الشيطان، ولا يبقى له عليهم سبيل.",
+      "en": "Allah repels Satan's evil from the believers who rely on Him, leaving him no way to them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

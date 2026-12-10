@@ -1,0 +1,60 @@
+{
+  "id": 1996,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:95",
+  "ayah_text_ar": "وَلَا تَشْتَرُوا۟ بِعَهْدِ ٱللَّهِ ثَمَنًا قَلِيلًا ۚ إِنَّمَا عِندَ ٱللَّهِ هُوَ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:95, retrieved 2026-12-10.",
+  "translation_en": "And do not exchange the covenant of Allāh for a small price. Indeed, what is with Allāh is best for you, if only you could know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تشتروا بعهد الله ثمنا قليلا | تفسير النحل (95)",
+  "title_en": "Do not sell Allah's covenant for a small price | Tafsir of An-Nahl (95)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:95/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "يحذر تعالى عباده من نقض العهود والأيمان لأجل متاع الدنيا وحطامها ... من الثواب العاجل والآجل لمن آثر رضاه، وأوفى بما عاهد عليه الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:93, 16:94, 16:95, 16:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "even if the son of Adam were to gain this world and all that is in it, that which is with Allah is better for him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحذر الله عباده من نقض العهود لأجل متاع الدنيا وحطامها.",
+      "en": "Allah warns His servants against breaking covenants for the goods and trifles of this world.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالدنيا قليلة، ولو حاز ابن آدم الدنيا وما فيها، لكان ما عند الله خيرا له.",
+      "en": "The world is little; even if the son of Adam gained the world and all in it, what is with Allah would be better for him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنما عند الله هو خير لكم: من الثواب العاجل والآجل، لمن آثر رضاه ووفى بعهده.",
+      "en": "What is with Allah is better for you: the reward now and later, for whoever prefers His pleasure and keeps His covenant.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

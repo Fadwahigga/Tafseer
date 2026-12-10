@@ -1,0 +1,67 @@
+{
+  "id": 2002,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:101",
+  "ayah_text_ar": "وَإِذَا بَدَّلْنَآ ءَايَةً مَّكَانَ ءَايَةٍ ۙ وَٱللَّهُ أَعْلَمُ بِمَا يُنَزِّلُ قَالُوٓا۟ إِنَّمَآ أَنتَ مُفْتَرٍۭ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:101, retrieved 2026-12-10.",
+  "translation_en": "And when We substitute a verse in place of a verse - and Allāh is most knowing of what He sends down - they say, \"You, [O Muḥammad], are but an inventor [of lies].\" But most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا بدلنا آية مكان آية | تفسير النحل (101)",
+  "title_en": "When We replace one verse with another | Tafsir of An-Nahl (101)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:101/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:101",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويبدل حكما مكان آخر لحكمته ورحمته ... ومن المعلوم أن قدح الجاهل بلا علم لا عبرة به، فإن القدح في الشيء فرع عن العلم به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:101/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:101, 16:102",
+      "retrieved": "2026-12-10",
+      "excerpt": "When they saw that some rulings had been changed by being abrogated, they said to the Messenger of Allah ... We remove one and put another in its place."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما رأى المشركون بعض الأحكام تنسخ، قالوا للنبي: إنما أنت مفتر.",
+      "en": "When the idolaters saw some rulings abrogated, they said to the Prophet: you are but a forger.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: بدلنا آية مكان آية: رفعنا آية وجعلنا غيرها مكانها.",
+      "en": "Mujahid said: We change one verse for another means We remove one and put another in its place.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله الحاكم الحكيم، يبدل حكما مكان آخر لحكمته ورحمته.",
+      "en": "Allah is the Wise Ruler, replacing one ruling with another out of wisdom and mercy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل أكثرهم لا يعلمون: والقدح في الشيء فرع عن العلم به، وقدح الجاهل لا عبرة به.",
+      "en": "But most of them do not know: criticism must rest on knowledge, and an ignorant man's criticism counts for nothing.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

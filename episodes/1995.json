@@ -1,0 +1,67 @@
+{
+  "id": 1995,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:94",
+  "ayah_text_ar": "وَلَا تَتَّخِذُوٓا۟ أَيْمَـٰنَكُمْ دَخَلًۢا بَيْنَكُمْ فَتَزِلَّ قَدَمٌۢ بَعْدَ ثُبُوتِهَا وَتَذُوقُوا۟ ٱلسُّوٓءَ بِمَا صَدَدتُّمْ عَن سَبِيلِ ٱللَّهِ ۖ وَلَكُمْ عَذَابٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:94, retrieved 2026-12-10.",
+  "translation_en": "And do not take your oaths as [means of] deceit between you, lest a foot slip after it was [once] firm, and you would taste evil [in this world] for what [people] you diverted from the way of Allāh, and you would have [in the Hereafter] a great punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتزل قدم بعد ثبوتها | تفسير النحل (94)",
+  "title_en": "Lest a foot slip after standing firm | Tafsir of An-Nahl (94)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:94/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:94",
+      "retrieved": "2026-12-10",
+      "excerpt": "متى شئتم وفيتم بها، ومتى شئتم نقضتموها ... فإنكم إذا فعلتم ذلك تزل أقدامكم بعد ثبوتها على الصراط المستقيم ... حيث ضللتم وأضللتم غيركم ... مضاعف"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:93, 16:94, 16:95, 16:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "if a disbeliever were to find that after having agreed to a covenant, then the believer betrayed him, then the believer will have hindered him from entering Islam"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تتخذوا أيمانكم دخلا بينكم: تفون بها متى شئتم، وتنقضونها متى شئتم.",
+      "en": "Do not take your oaths as deceit: keeping them when you like and breaking them when you like.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتزل قدم بعد ثبوتها: تزل أقدامكم بعد ثبوتها على الصراط المستقيم.",
+      "en": "Lest a foot slip after being firm: your feet slip after standing firm on the straight path.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو غدر المؤمن بالكافر بعد عهده، لصده بذلك عن الدخول في الإسلام.",
+      "en": "If a believer betrays a disbeliever after a pledge, he turns him away from entering Islam.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتذوقوا السوء بما صددتم عن سبيل الله: إذ ضللتم وأضللتم غيركم، ولكم عذاب عظيم مضاعف.",
+      "en": "And taste evil for turning others from Allah's way: for you strayed and led others astray, and yours is a great, doubled punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

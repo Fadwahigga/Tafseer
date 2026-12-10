@@ -1,0 +1,67 @@
+{
+  "id": 2022,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:121",
+  "ayah_text_ar": "شَاكِرًا لِّأَنْعُمِهِ ۚ ٱجْتَبَىٰهُ وَهَدَىٰهُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:121, retrieved 2026-12-10.",
+  "translation_en": "[He was] grateful for His favors. He [i.e., Allāh] chose him and guided him to a straight path.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "شاكرا لأنعمه اجتباه وهداه | تفسير النحل (121)",
+  "title_en": "Grateful for His favours, He chose and guided him | Tafsir of An-Nahl (121)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:121/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:121",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأنعم عليه بنعم ظاهرة وباطنة، فقام بشكرها ... واختصه بخلته وجعله من صفوة خلقه ... فعلم بالحق وآثره على غيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:121/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:120, 16:121, 16:122, 16:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "which means to worship Allah alone, without partners or associate, in the manner that He prescribed and which pleases Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "شاكرا لأنعمه: أنعم الله عليه بنعم ظاهرة وباطنة، فقام بشكرها.",
+      "en": "Grateful for His favours: Allah blessed him outwardly and inwardly, and he gave thanks for it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "اجتباه: اختصه ربه بخلته، وجعله من صفوة خلقه.",
+      "en": "He chose him: his Lord singled him out as His close friend and made him among the elite of His creation.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهداه إلى صراط مستقيم: عبادة الله وحده لا شريك له، على ما شرعه ويرضاه.",
+      "en": "And guided him to a straight path: worshipping Allah alone without partner, in the way He prescribed and is pleased with.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعلم الحق، وآثره على غيره.",
+      "en": "He knew the truth and preferred it above all else.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

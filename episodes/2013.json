@@ -1,0 +1,74 @@
+{
+  "id": 2013,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:112",
+  "ayah_text_ar": "وَضَرَبَ ٱللَّهُ مَثَلًا قَرْيَةً كَانَتْ ءَامِنَةً مُّطْمَئِنَّةً يَأْتِيهَا رِزْقُهَا رَغَدًا مِّن كُلِّ مَكَانٍ فَكَفَرَتْ بِأَنْعُمِ ٱللَّهِ فَأَذَٰقَهَا ٱللَّهُ لِبَاسَ ٱلْجُوعِ وَٱلْخَوْفِ بِمَا كَانُوا۟ يَصْنَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:112, retrieved 2026-12-10.",
+  "translation_en": "And Allāh presents an example: a city [i.e., Makkah] which was safe and secure, its provision coming to it in abundance from every location, but it denied the favors of Allāh. So Allāh made it taste the envelopment of hunger and fear for what they had been doing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قرية كانت آمنة مطمئنة | تفسير النحل (112)",
+  "title_en": "A town that was safe and secure | Tafsir of An-Nahl (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:112",
+      "retrieved": "2026-12-10",
+      "excerpt": "كانت بلدة ليس فيها زرع ولا شجر، ولكن يسر الله لها الرزق يأتيها من كل مكان ... وألبسهم لباس الجوع الذي هو ضد الرغد، والخوف الذي هو ضد الأمن، وذلك بسبب صنيعهم وكفرهم وعدم شكرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:112, 16:113",
+      "retrieved": "2026-12-10",
+      "excerpt": "This example refers to the people of Makkah, which had been secure, peaceful and stable, a secure sanctuary while men were being snatched away from everywhere outside of it. ... the greatest of which was Muhammad ... so he supplicated against them, asking Allah to send them seven years like the seven years of Yusuf"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ضرب الله مثلا قرية: هي مكة، كانت آمنة مطمئنة، حرما آمنا والناس يتخطفون من حولها.",
+      "en": "Allah gives the example of a town: Makkah, safe and secure, a sanctuary while people were snatched away all around it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يأتيها رزقها رغدا من كل مكان: وهي بلد لا زرع فيه ولا شجر.",
+      "en": "Its provision came to it in plenty from every place: though it was a land with no crops or trees.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكفرت بأنعم الله: وأعظمها بعثة محمد صلى الله عليه وسلم إليهم.",
+      "en": "But it denied Allah's favours: the greatest being Muhammad, peace be upon him, sent to them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأذاقها الله لباس الجوع والخوف: دعا عليهم النبي بسنين كسني يوسف، فأكلوا العلهز.",
+      "en": "So Allah made it taste hunger and fear: the Prophet prayed for years like Yusuf's against them, and they ate camel hair mixed with blood.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فألبسهم الجوع ضد الرغد، والخوف ضد الأمن، بسبب كفرهم وعدم شكرهم.",
+      "en": "He clothed them in hunger, the opposite of plenty, and fear, the opposite of safety, because of their disbelief and ingratitude.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

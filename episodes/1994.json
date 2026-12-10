@@ -1,0 +1,68 @@
+{
+  "id": 1994,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:93",
+  "ayah_text_ar": "وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةً وَٰحِدَةً وَلَـٰكِن يُضِلُّ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَلَتُسْـَٔلُنَّ عَمَّا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:93, retrieved 2026-12-10.",
+  "translation_en": "And if Allāh had willed, He could have made you [of] one religion, but He sends astray whom He wills and guides whom He wills. And you will surely be questioned about what you used to do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو شاء الله لجعلكم أمة واحدة | تفسير النحل (93)",
+  "title_en": "Had Allah willed, He would have made you one nation | Tafsir of An-Nahl (93)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:93/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "لجمع الناس على الهدى ... ولكنه تعالى المنفرد بالهداية والإضلال ... يعطي الهداية من يستحقها فضلا، ويمنعها من لا يستحقها عدلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:93, 16:94, 16:95, 16:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "He could have created harmony among them, and there would not be any differences, conflicts or hatred between them ... Then on the Day of Resurrection, He will ask them all about their deeds ... will reward or punish them even equal to a scalish thread in the long slit of a date stone"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو شاء الله لجعلكم أمة واحدة: لجمع الناس على الهدى، فلا خلاف ولا تنازع.",
+      "en": "Had Allah willed, He would have made you one nation: gathered all on guidance, with no difference or conflict.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكنه المنفرد بالهداية والإضلال، يعطي الهداية من يستحقها فضلا، ويمنعها من لا يستحقها عدلا.",
+      "en": "But He alone guides and lets stray: He grants guidance to the deserving out of grace, and withholds it from the undeserving out of justice.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولتسألن عما كنتم تعملون: ثم يحاسبهم يوم القيامة على أعمالهم كلها.",
+      "en": "You will be questioned about what you did: on the Day of Resurrection He will ask them all about their deeds.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيجزيهم ولو على قدر الفتيل والنقير.",
+      "en": "And repay them, even for a thread in a date stone or a speck upon it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
