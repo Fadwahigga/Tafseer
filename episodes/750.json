@@ -1,0 +1,62 @@
+{
+  "id": 750,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:81",
+  "ayah_text_ar": "وَلَوْ كَانُوا۟ يُؤْمِنُونَ بِٱللَّهِ وَٱلنَّبِىِّ وَمَآ أُنزِلَ إِلَيْهِ مَا ٱتَّخَذُوهُمْ أَوْلِيَآءَ وَلَـٰكِنَّ كَثِيرًا مِّنْهُمْ فَـٰسِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:81, retrieved 2026-12-10.",
+  "translation_en": "And if they had believed in Allāh and the Prophet and in what was revealed to him, they would not have taken them as allies; but many of them are defiantly disobedient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو كانوا يؤمنون بالله والنبي ما اتخذوهم أولياء | تفسير المائدة (81)",
+  "title_en": "True faith leaves no room for allegiance to His enemies | Tafsir of Al-Ma'idah (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "يوجب على العبد موالاة ربه، وموالاة أوليائه، ومعاداة من كفر به وعاداه، وأوضع في معاصيه ... فشرط ولايةِ الله والإيمانِ به، أن لا يتخذ أعداء الله أولياء، وهؤلاء لم يوجد منهم الشرط، فدل على انتفاء المشروط ... ومن فسقهم موالاةُ أعداء الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:78, 5:79, 5:80, 5:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, had they sincerely believed in Allah, His Messenger and the Qur'an, they would not have committed the evil act of supporting the disbelievers in secret ... disobedient to Allah and His Messenger and defiant of the Ayat of His revelation that He sent down."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو كانوا يؤمنون بالله والنبي وما أنزل إليه ما اتخذوهم أولياء: فإن الإيمان بالله وبالنبي وما أنزل إليه يوجب على العبد موالاة ربه وموالاة أوليائه، ومعاداة من كفر به وعاداه وأوضع في معاصيه.",
+      "en": "Had they believed in Allah, the Prophet and what was revealed to him, they would not have taken them as allies: such faith obliges the servant to be loyal to his Lord and His allies, and to oppose whoever disbelieves in Him, opposes Him and hastens into His disobedience.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فشرط ولاية الله والإيمان به أن لا يتخذ أعداء الله أولياء، وهؤلاء لم يوجد منهم الشرط، فدل على انتفاء المشروط؛ فمن والى أعداء الله فقد نقض شرط إيمانه.",
+      "en": "The condition of Allah's allegiance and faith in Him is that one does not take Allah's enemies as allies; these people did not meet the condition, which shows that what it conditions is absent. Whoever allies with Allah's enemies has broken the condition of his faith.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن كثيرا منهم فاسقون: خارجون عن طاعة الله والإيمان به وبالنبي، متمردون على آيات تنزيله؛ ومن فسقهم موالاة أعداء الله.",
+      "en": "But many of them are defiantly disobedient: outside Allah's obedience and faith in Him and the Prophet, defiant of the signs He sent down; and part of their rebellion is allegiance to the enemies of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

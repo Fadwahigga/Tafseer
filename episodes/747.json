@@ -1,0 +1,63 @@
+{
+  "id": 747,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:78",
+  "ayah_text_ar": "لُعِنَ ٱلَّذِينَ كَفَرُوا۟ مِنۢ بَنِىٓ إِسْرَٰٓءِيلَ عَلَىٰ لِسَانِ دَاوُۥدَ وَعِيسَى ٱبْنِ مَرْيَمَ ۚ ذَٰلِكَ بِمَا عَصَوا۟ وَّكَانُوا۟ يَعْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:78, retrieved 2026-12-10.",
+  "translation_en": "Cursed were those who disbelieved among the Children of Israel by the tongue of David and of Jesus, the son of Mary. That was because they disobeyed and [habitually] transgressed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعن الذين كفروا من بني إسرائيل على لسان داود وعيسى | تفسير المائدة (78)",
+  "title_en": "Cursed by the tongue of Dawud and Isa | Tafsir of Al-Ma'idah (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بشهادتهما وإقرارهما، بأن الحجة قد قامت عليهم، وعاندوها ... أي: بعصيانهم لله، وظلمهم لعباد الله ... صار سببا لكفرهم وبعدهم عن رحمة الله، فإن للذنوب والظلم عقوبات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:78, 5:79, 5:80, 5:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that He has cursed the disbelievers among the Children of Israel long ago, and revealed this fact to His Prophets Dawud and `Isa, son of Maryam. ... \"They were cursed in the Tawrah, the Injil, the Zabur (Psalms) and the Furqan (Qur'an).\" ... They did not forbid each other from committing sins and the prohibitions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لعن الذين كفروا من بني إسرائيل: طردوا وأبعدوا عن رحمة الله، على لسان داود وعيسى ابن مريم: بشهادتهما وإقرارهما بأن الحجة قد قامت عليهم وعاندوها.",
+      "en": "Cursed were those who disbelieved among the Children of Israel: driven out and distanced from Allah's mercy, by the tongue of Dawud and Isa son of Maryam: by their testimony and affirmation that the proof had been established against them and they defied it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: لعنوا في التوراة والإنجيل والزبور والفرقان؛ ذلك الكفر واللعن بما عصوا وكانوا يعتدون: بعصيانهم لله وظلمهم لعباد الله.",
+      "en": "Ibn Abbas said: they were cursed in the Torah, the Gospel, the Psalms and the Quran. That disbelief and curse was because they disobeyed and transgressed: by their disobedience to Allah and their wrong against the servants of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "صار ذلك سببا لكفرهم وبعدهم عن رحمة الله، فإن للذنوب والظلم عقوبات؛ وأعظم ما كانوا عليه أنهم لا يتناهون عن منكر فعلوه، فلم يكونوا ينهى بعضهم بعضا عن المعاصي.",
+      "en": "That became the cause of their disbelief and their distance from Allah's mercy, for sins and wrongdoing carry punishments. The gravest of their habits was that they did not forbid one another the evil they did; none of them forbade another from sin.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

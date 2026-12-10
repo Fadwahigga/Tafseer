@@ -1,0 +1,71 @@
+{
+  "id": 741,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:72",
+  "ayah_text_ar": "لَقَدْ كَفَرَ ٱلَّذِينَ قَالُوٓا۟ إِنَّ ٱللَّهَ هُوَ ٱلْمَسِيحُ ٱبْنُ مَرْيَمَ ۖ وَقَالَ ٱلْمَسِيحُ يَـٰبَنِىٓ إِسْرَٰٓءِيلَ ٱعْبُدُوا۟ ٱللَّهَ رَبِّى وَرَبَّكُمْ ۖ إِنَّهُۥ مَن يُشْرِكْ بِٱللَّهِ فَقَدْ حَرَّمَ ٱللَّهُ عَلَيْهِ ٱلْجَنَّةَ وَمَأْوَىٰهُ ٱلنَّارُ ۖ وَمَا لِلظَّـٰلِمِينَ مِنْ أَنصَارٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:72, retrieved 2026-12-10.",
+  "translation_en": "They have certainly disbelieved who say, \"Allāh is the Messiah, the son of Mary\" while the Messiah has said, \"O Children of Israel, worship Allāh, my Lord and your Lord.\" Indeed, he who associates others with Allāh - Allāh has forbidden him Paradise, and his refuge is the Fire. And there are not for the wrongdoers any helpers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لقد كفر الذين قالوا إن الله هو المسيح ابن مريم | تفسير المائدة (72)",
+  "title_en": "The Messiah himself said: worship Allah, my Lord and yours | Tafsir of Al-Ma'idah (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "بشبهة أنه خرج من أم بلا أب، وخالف المعهود من الخلقة الإلهية ... فأثبت لنفسه العبودية التامة، ولربه الربوبية الشاملة لكل مخلوق ... وذلك لأنه سوى الخلق بالخالق، وصرف ما خلقه الله له - وهو العبادة الخالصة - لغير من هي له، فاستحق أن يخلد في النار ... ينقذونهم من عذاب الله، أو يدفعون عنهم بعض ما نزل بهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:72, 5:73, 5:74, 5:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "They made this claim in spite of the fact that `Isa made it known that he was the servant of Allah and His Messenger. ... He did not say, \"I am Allah,\" or, \"I am the son of Allah.\" ... as He will send him to the Fire and forbid Paradise for him. ... (Only a Muslim soul shall enter Paradise.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر تعالى عن كفر النصارى بقولهم إن الله هو المسيح ابن مريم، بشبهة أنه خرج من أم بلا أب وخالف المعهود من الخلقة؛ والحال أنه قد كذبهم في هذه الدعوى وقال: يا بني إسرائيل اعبدوا الله ربي وربكم.",
+      "en": "Allah tells of the disbelief of the Christians in saying that Allah is the Messiah son of Maryam, on the false ground that he came from a mother without a father, unlike the usual creation; yet he himself gave the lie to this claim, saying: O Children of Israel, worship Allah, my Lord and your Lord.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأثبت لنفسه العبودية التامة ولربه الربوبية الشاملة لكل مخلوق؛ وأول ما نطق به في المهد: إني عبد الله آتاني الكتاب وجعلني نبيا، ولم يقل: أنا الله ولا أنا ابن الله.",
+      "en": "He affirmed complete servanthood for himself and for his Lord a lordship encompassing every creature. The first words he spoke in the cradle were: I am the servant of Allah; He has given me the Scripture and made me a prophet. He did not say, I am Allah, nor, I am the son of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه من يشرك بالله أحدا من المخلوقين، لا عيسى ولا غيره، فقد حرم الله عليه الجنة ومأواه النار، لأنه سوى الخلق بالخالق وصرف العبادة الخالصة لغير من هي له، فاستحق أن يخلد في النار.",
+      "en": "Whoever associates any creature with Allah, Isa or anyone else, Allah has forbidden him Paradise and his refuge is the Fire, because he made creation equal to the Creator and directed pure worship to other than its owner, so he deserves to abide in the Fire forever.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد أمر النبي من ينادي في الناس: إن الجنة لا يدخلها إلا نفس مسلمة؛ وما للظالمين من أنصار ينقذونهم من عذاب الله أو يدفعون عنهم بعض ما نزل بهم.",
+      "en": "The Prophet had someone proclaim to the people: only a Muslim soul shall enter Paradise. And the wrongdoers have no helpers to rescue them from Allah's punishment or ward off part of what has befallen them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

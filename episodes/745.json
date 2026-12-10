@@ -1,0 +1,63 @@
+{
+  "id": 745,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:76",
+  "ayah_text_ar": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا ۚ وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:76, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Do you worship besides Allāh that which holds for you no [power of] harm or benefit while it is Allāh who is the Hearing, the Knowing?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أتعبدون من دون الله ما لا يملك لكم ضرا ولا نفعا | تفسير المائدة (76)",
+  "title_en": "Why worship what can neither harm nor benefit? | Tafsir of Al-Ma'idah (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "وتدعون من انفرد بالضر والنفع والعطاء والمنع ... لجميع الأصوات باختلاف اللغات، على تفنن الحاجات ... فالكامل تعالى الذي هذه أوصافه هو الذي يستحق أن يفرد بجميع أنواع العبادة، ويخلص له الدين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:76, 5:77",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, which cannot prevent harm for you nor bring about your benefit, ... Therefore, how did you worship inanimate objects that do not hear, see or know anything - having no power to bring harm or benefit to themselves let alone others - instead of worshipping Allah ... Allah states that such false deities do not deserve any degree of Divinity."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لهم أيها الرسول: أتعبدون من دون الله من المخلوقين الفقراء المحتاجين ما لا يملك لكم ضرا ولا نفعا، وتدعون من انفرد بالضر والنفع والعطاء والمنع؟",
+      "en": "Say to them, Messenger: do you worship besides Allah poor and needy creatures that hold for you neither harm nor benefit, and leave the One who alone holds harm and benefit, giving and withholding?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله هو السميع لجميع الأصوات باختلاف اللغات على تفنن الحاجات، العليم بالظواهر والبواطن والغيب والشهادة والأمور الماضية والمستقبلة؛ فكيف تعبدون ما لا يسمع ولا يبصر ولا يعلم شيئا؟",
+      "en": "And Allah is the Hearer of all voices in all their languages and varied needs, the Knower of the outward and the inward, the unseen and the seen, things past and to come. So how do you worship what neither hears, nor sees, nor knows anything?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالكامل تعالى الذي هذه أوصافه هو الذي يستحق أن يفرد بجميع أنواع العبادة ويخلص له الدين؛ والمعبودات الباطلة لا تستحق شيئا من الإلهية.",
+      "en": "The Perfect One whose attributes these are is the One who deserves to be singled out for every kind of worship and to have religion made sincerely His; false objects of worship deserve no share of divinity at all.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

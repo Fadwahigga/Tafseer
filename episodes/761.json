@@ -1,0 +1,61 @@
+{
+  "id": 761,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:92",
+  "ayah_text_ar": "وَأَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَٱحْذَرُوا۟ ۚ فَإِن تَوَلَّيْتُمْ فَٱعْلَمُوٓا۟ أَنَّمَا عَلَىٰ رَسُولِنَا ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:92, retrieved 2026-12-10.",
+  "translation_en": "And obey Allāh and obey the Messenger and beware. And if you turn away - then know that upon Our Messenger is only [the responsibility for] clear notification.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأطيعوا الله وأطيعوا الرسول واحذروا | تفسير المائدة (92)",
+  "title_en": "Obey Allah and the Messenger, and beware | Tafsir of Al-Ma'idah (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "طاعة الله وطاعة رسوله واحدة، فمن أطاع الله، فقد أطاع الرسول، ومن أطاع الرسول فقد أطاع الله ... وهذا الأمر أعم الأوامر، فإنه كما ترى يدخل فيه كل أمر ونهي، ظاهر وباطن ... فإن اهتديتم فلأنفسكم، وإن أسأتم فعليها، والله هو الذي يحاسبكم، والرسول قد أدى ما عليه وما حمل به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:90, 5:91, 5:92, 5:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is a threat and a warning."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "طاعة الله وطاعة رسوله واحدة، فمن أطاع الله فقد أطاع الرسول ومن أطاع الرسول فقد أطاع الله؛ وذلك شامل للقيام بما أمر الله به ورسوله من الأعمال والأقوال الظاهرة والباطنة، الواجبة والمستحبة.",
+      "en": "Obedience to Allah and obedience to His Messenger are one: whoever obeys Allah has obeyed the Messenger, and whoever obeys the Messenger has obeyed Allah. It covers carrying out what Allah and His Messenger commanded in deeds and words, outward and inward, obligatory and recommended.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا الأمر أعم الأوامر، فإنه يدخل فيه كل أمر ونهي ظاهر وباطن؛ واحذروا من معصية الله ومعصية رسوله، فإن في ذلك الشر والخسران المبين.",
+      "en": "This is the most comprehensive of commands, for every command and prohibition, outward and inward, falls under it. And beware of disobeying Allah and disobeying His Messenger, for in that lies evil and clear loss.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن توليتم عما أمرتم به ونهيتم عنه فاعلموا أنما على رسولنا البلاغ المبين، وقد أدى ذلك؛ فإن اهتديتم فلأنفسكم وإن أسأتم فعليها، والله هو الذي يحاسبكم، والرسول قد أدى ما عليه وما حمل به.",
+      "en": "If you turn away from what you were commanded and forbidden, know that upon Our Messenger is only clear conveying, and he has done it. If you are guided it is for yourselves, and if you do wrong it is against them; Allah is the One who will call you to account, and the Messenger has discharged what was laid on him.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

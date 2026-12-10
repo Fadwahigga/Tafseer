@@ -1,0 +1,70 @@
+{
+  "id": 756,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:87",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحَرِّمُوا۟ طَيِّبَـٰتِ مَآ أَحَلَّ ٱللَّهُ لَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:87, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, do not prohibit the good things which Allāh has made lawful to you and do not transgress. Indeed, Allāh does not like transgressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تحرموا طيبات ما أحل الله لكم ولا تعتدوا | تفسير المائدة (87)",
+  "title_en": "Do not forbid the good things Allah made lawful | Tafsir of Al-Ma'idah (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "فاحمدوه إذ أحلها لكم، واشكروه ولا تردوا نعمته بكفرها أو عدم قبولها، أو اعتقاد تحريمها ... فتجمعون بذلك بين القول على الله الكذب، وكفر النعمة، واعتقاد الحلال الطيب حراما خبيثا، فإن هذا من الاعتداء ... بل يبغضهم ويمقتهم ويعاقبهم على ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:87, 5:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, do not exaggerate and make it hard for yourselves by prohibiting the permissible things. ... (I fast and break my fast, pray and sleep, and marry women. Whoever follows my Sunnah is of me, and whoever abandons my Sunnah is not of me.) ... Do not transgress the limits by excessively indulging in the permissible matters; only use of it what satisfies your need; and do not fall into extravagance. ... So Allah legislated a medium way between those who are extreme and those who fall into shortcomings, and it does not allow excessive application, nor lack of application."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا لا تحرموا طيبات ما أحل الله لكم من المطاعم والمشارب، فإنها نعم أنعم الله بها عليكم، فاحمدوه إذ أحلها لكم واشكروه، ولا تردوا نعمته بكفرها أو عدم قبولها أو اعتقاد تحريمها.",
+      "en": "O you who believe, do not forbid the good things Allah made lawful for you of food and drink, for they are blessings Allah bestowed on you; praise Him for making them lawful and thank Him, and do not reject His blessing by denying it, refusing it, or believing it forbidden.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نزلت في بعض الصحابة قالوا: نقطع مذاكيرنا ونترك شهوات الدنيا ونسيح في الأرض كما يفعل الرهبان، فقال النبي: لكني أصوم وأفطر وأصلي وأنام وأنكح النساء، فمن أخذ بسنتي فهو مني ومن لم يأخذ بسنتي فليس مني.",
+      "en": "It was revealed about some Companions who said: we should cut off our organs, leave the desires of this life and wander the land as the monks do. The Prophet said: but I fast and break my fast, pray and sleep, and marry women; whoever follows my Sunnah is of me, and whoever abandons my Sunnah is not of me.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتجمعون بذلك بين القول على الله الكذب وكفر النعمة واعتقاد الحلال الطيب حراما خبيثا، فإن هذا من الاعتداء؛ ولا تعتدوا: لا تتجاوزوا الحد بالإسراف في المباح، بل خذوا منه ما يكفي الحاجة.",
+      "en": "By that you would combine speaking lies about Allah, denying His blessing, and believing the good lawful thing to be forbidden and impure, which is transgression. And do not transgress: do not exceed the limit by excess in permitted things, but take of them what meets the need.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فشرع الله طريقا وسطا بين الغالي والجافي، لا إفراط ولا تفريط؛ إن الله لا يحب المعتدين بل يبغضهم ويمقتهم ويعاقبهم على ذلك.",
+      "en": "So Allah legislated a middle way between the excessive and the negligent, neither overdoing nor falling short. Allah does not love the transgressors; rather He hates and detests them and punishes them for it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,63 @@
+{
+  "id": 735,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:66",
+  "ayah_text_ar": "وَلَوْ أَنَّهُمْ أَقَامُوا۟ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ وَمَآ أُنزِلَ إِلَيْهِم مِّن رَّبِّهِمْ لَأَكَلُوا۟ مِن فَوْقِهِمْ وَمِن تَحْتِ أَرْجُلِهِم ۚ مِّنْهُمْ أُمَّةٌ مُّقْتَصِدَةٌ ۖ وَكَثِيرٌ مِّنْهُمْ سَآءَ مَا يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:66, retrieved 2026-12-10.",
+  "translation_en": "And if only they had upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord [i.e., the Qur’ān], they would have consumed [provision] from above them and from beneath their feet. Among them are a moderate [i.e., acceptable] community, but many of them - evil is that which they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو أنهم أقاموا التوراة والإنجيل وما أنزل إليهم | تفسير المائدة (66)",
+  "title_en": "Upholding the books brings provision from above and below | Tafsir of Al-Ma'idah (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "ومن إقامتهما الإيمان بما دعيا إليه، من الإيمان بمحمد صلى الله عليه وسلم وبالقرآن ... أي: لأدر الله عليهم الرزق، ولأمطر عليهم السماء، وأنبت لهم الأرض ... أي: عاملة بالتوراة والإنجيل، عملا غير قوي ولا نشيط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:64, 5:65, 5:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "These Books testify to the Prophet's truth and command that he must be followed. ... refers to the tremendous provision that would have descended to them from the sky and grown for them on the earth. ... Therefore, Allah gave them the highest grade of Iqtisad, which is the middle course, given to this Ummah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو أنهم أقاموا التوراة والإنجيل وما أنزل إليهم من ربهم: قاموا بأوامرهما ونواهيهما كما ندبهم الله؛ ومن إقامتهما الإيمان بما دعيا إليه من الإيمان بمحمد وبالقرآن.",
+      "en": "Had they upheld the Torah, the Gospel, and what was sent down to them from their Lord: carrying out their commands and prohibitions as Allah urged them. Part of upholding them is believing in what they call to, faith in Muhammad and the Quran.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لأكلوا من فوقهم ومن تحت أرجلهم: لأدر الله عليهم الرزق ولأمطر عليهم السماء وأنبت لهم الأرض، كما قال: ولو أن أهل القرى آمنوا واتقوا لفتحنا عليهم بركات من السماء والأرض.",
+      "en": "They would have eaten from above them and from beneath their feet: Allah would have poured provision on them, sent rain from the sky and made the earth grow for them, as He said: had the people of the towns believed and feared Allah, We would have opened for them blessings from the heaven and the earth.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منهم أمة مقتصدة: عاملة بالتوراة والإنجيل عملا غير قوي ولا نشيط؛ وكثير منهم ساء ما يعملون، فالمسيء منهم الكثير، وأما السابقون منهم فقليل ما هم.",
+      "en": "Among them is a moderate community, acting on the Torah and the Gospel with a practice neither strong nor energetic; but many of them, evil is what they do, for the wrongdoers among them are many, while those who are foremost among them are very few.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
