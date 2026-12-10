@@ -1,0 +1,70 @@
+{
+  "id": 893,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:104",
+  "ayah_text_ar": "قَدْ جَآءَكُم بَصَآئِرُ مِن رَّبِّكُمْ ۖ فَمَنْ أَبْصَرَ فَلِنَفْسِهِۦ ۖ وَمَنْ عَمِىَ فَعَلَيْهَا ۚ وَمَآ أَنَا۠ عَلَيْكُم بِحَفِيظٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:104, retrieved 2026-12-10.",
+  "translation_en": "There has come to you enlightenment from your Lord. So whoever will see does so for [the benefit of] his soul, and whoever is blind [does harm] against it. And [say], \"I am not a guardian over you.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد جاءكم بصائر من ربكم فمن أبصر فلنفسه ومن عمي فعليها | تفسير الأنعام (104)",
+  "title_en": "Clear insights have come; seeing or blindness is yours | Tafsir of Al-An'am (104)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:104/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:104",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: آيات تبين الحق، وتجعله للقلب بمنزلة الشمس للأبصار ... التي من أفضلها وأجلها، تبيين الآيات، وتوضيح المشكلات ... بأن بُصِّر فلم يتبصر، وزُجِر فلم ينزجر، وبين له الحق، فما انقاد له ولا تواضع، فإنما عماه مضرته عليه ... فهذه وظيفتي، وما عدا ذلك فلست موظفا فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:104, 6:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "Basa'ir are the proofs and evidences in the Qur'an and the Message of Allah's Messenger ﷺ . ... (And whosoever blinds himself, will do so against himself,) meaning, he will only harm himself. ... neither responsible, nor a watcher over you. Rather, I only convey, Allah guides whom He wills and misguides whom He wills."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما بين تعالى الآيات البينات الدالة على الحق في جميع المطالب والمقاصد، نبه العباد عليها وأخبر أن هدايتهم وضدها لأنفسهم: قد جاءكم بصائر من ربكم، أي آيات تبين الحق وتجعله للقلب بمنزلة الشمس للأبصار.",
+      "en": "Having set out the clear signs pointing to the truth in every matter and aim, He alerted His servants to them and told them that their guidance, or its opposite, is for themselves: clear insights have come to you from your Lord, signs that make the truth plain and are to the heart what the sun is to the eyes.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لما اشتملت عليه من فصاحة اللفظ وبيانه ووضوحه ومطابقته للمعاني الجليلة والحقائق الجميلة، لأنها صادرة من الرب الذي ربى خلقه بصنوف نعمه الظاهرة والباطنة، التي من أفضلها تبيين الآيات وتوضيح المشكلات.",
+      "en": "For they hold eloquence of wording, clarity and plainness, and correspondence to lofty meanings and beautiful truths, since they come from the Lord who nurtured His creation with every kind of outward and inward blessing, among the best of which is making the signs clear and resolving difficulties.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن أبصر بتلك الآيات مواقع العبرة وعمل بمقتضاها فلنفسه، فإن الله هو الغني الحميد؛ ومن عمي بأن بصر فلم يتبصر وزجر فلم ينزجر وبين له الحق فما انقاد له، فإنما عماه مضرته عليه.",
+      "en": "Whoever sees by these signs the places of lesson and acts on them, it is for himself, for Allah is the Self-Sufficient, the Praiseworthy; and whoever is blind, shown but not seeing, warned but not deterred, given the truth but not yielding, his blindness harms only himself.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما أنا، أي الرسول، عليكم بحفيظ أحفظ أعمالكم وأرقبها على الدوام، إنما علي البلاغ المبين وقد أديته وبلغت ما أنزل الله إلي، فهذه وظيفتي وما عدا ذلك فلست موظفا فيه.",
+      "en": "And I, the Messenger, am not a keeper over you, to record your deeds and watch them constantly; my task is only the clear conveyance, which I have discharged, delivering what Allah sent down to me; that is my duty, and I am charged with nothing beyond it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,63 @@
+{
+  "id": 894,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:105",
+  "ayah_text_ar": "وَكَذَٰلِكَ نُصَرِّفُ ٱلْـَٔايَـٰتِ وَلِيَقُولُوا۟ دَرَسْتَ وَلِنُبَيِّنَهُۥ لِقَوْمٍ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:105, retrieved 2026-12-10.",
+  "translation_en": "And thus do We diversify the verses so they [i.e., the disbelievers] will say, \"You have studied,\" and so We may make it [i.e., the Qur’ān] clear for a people who know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكذلك نصرف الآيات وليقولوا درست ولنبينه لقوم يعلمون | تفسير الأنعام (105)",
+  "title_en": "Signs made plain, though they say: you have studied | Tafsir of Al-An'am (105)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/6:105/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 6:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "وكما بيَّنَّا في هذا القرآن للمشركين البراهين الظاهرة في أمر التوحيد والنبوة والمعاد نبيِّن لهم البراهين في كل ما جهلوه ... فيقولون عند ذلك كذبًا: تعلمت من أهل الكتاب ... وهم المؤمنون برسول الله محمد صلى الله عليه وسلم وما أنزل عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:105/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:104, 6:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is how We explain the Ayat and make them plain and clear in all circumstances, to suffice the ignorance of the ignorant; ... \"Darasta, means, `recited, argued and debated.\" ... Allah's wisdom is perfect, He allows the disbelievers to stray, and He guides the people who have knowledge."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكذلك نصرف الآيات: كما بينا في هذا القرآن للمشركين البراهين الظاهرة في أمر التوحيد والنبوة والمعاد، نبين لهم البراهين في كل ما جهلوه ونوضحها في كل حال، لتزول حجة الجاهلين.",
+      "en": "Thus do We diversify the signs: as We made plain to the idolaters in this Quran the manifest proofs on tawhid, prophethood and the return, We make plain the proofs on everything they are ignorant of, clarifying them in every case so that the excuse of the ignorant falls.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليقولوا درست: فيقولون عند ذلك كذبا: تعلمت من أهل الكتاب، أي دارست من قبلك منهم وقرأت عليهم؛ قال ابن عباس: درست أي قرأت وجادلت وناظرت؛ كما قالوا: أساطير الأولين اكتتبها فهي تملى عليه بكرة وأصيلا.",
+      "en": "So that they say, you have studied: they then say, lying, you learned from the People of the Book, you studied with those before you and read with them. Ibn Abbas said: it means recited, argued and debated; as they said, tales of the ancients he has written down, dictated to him morning and evening.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولنبينه لقوم يعلمون: لنبين بتصريفنا الآيات الحق لقوم يعلمونه فيقبلونه ويتبعونه، ويعلمون الباطل فيجتنبونه، وهم المؤمنون برسول الله وما أنزل عليه؛ فالله يضل بالقرآن الكافرين ويهدي به أهل العلم.",
+      "en": "And so that We make it clear to a people who know: to those who recognise the truth and so accept and follow it, and recognise falsehood and so avoid it, the believers in the Messenger of Allah and what was sent down to him. By the Quran Allah lets the disbelievers stray and guides the people of knowledge.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

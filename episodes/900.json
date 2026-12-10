@@ -1,0 +1,63 @@
+{
+  "id": 900,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:111",
+  "ayah_text_ar": "۞ وَلَوْ أَنَّنَا نَزَّلْنَآ إِلَيْهِمُ ٱلْمَلَـٰٓئِكَةَ وَكَلَّمَهُمُ ٱلْمَوْتَىٰ وَحَشَرْنَا عَلَيْهِمْ كُلَّ شَىْءٍ قُبُلًا مَّا كَانُوا۟ لِيُؤْمِنُوٓا۟ إِلَّآ أَن يَشَآءَ ٱللَّهُ وَلَـٰكِنَّ أَكْثَرَهُمْ يَجْهَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:111, retrieved 2026-12-10.",
+  "translation_en": "And even if We had sent down to them the angels [with the message] and the dead spoke to them [of it] and We gathered together every [created] thing in front of them, they would not believe unless Allāh should will. But most of them, [of that], are ignorant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو أننا نزلنا إليهم الملائكة وكلمهم الموتى | تفسير الأنعام (111)",
+  "title_en": "Even angels and the dead would not make them believe | Tafsir of Al-An'am (111)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:111/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "وكذلك تعليقهم الإيمان بإرادتهم، ومشيئتهم وحدهم، وعدم الاعتماد على الله من أكبر الغلط ... ومشاهدة، ومباشرة، بصدق ما جاء به الرسول ... ولا يتكل على نفسه وحوله وقوته، ولا يطلب من الآيات الاقتراحية ما لا فائدة فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "(and the dead had spoken unto them,) This is, to inform them of the truth of what the Messengers brought them; ... for guidance is with Allah not with them. Certainly, Allah guides whom He wills and misguides whom He wills, and He does what He wills, ... (Truly, those, against whom the Word (wrath) of your Lord has been justified, will not believe. Even if every sign should come to them, until they see the painful torment.) 10:96-97"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تعليقهم الإيمان بإرادتهم ومشيئتهم وحدهم وعدم الاعتماد على الله من أكبر الغلط، فإنهم لو جاءتهم الآيات العظيمة من تنزيل الملائكة يشهدون للرسول وتكليم الموتى، ما حصل منهم الإيمان إذا لم يشأ الله إيمانهم.",
+      "en": "Making their faith depend on their own will alone, without reliance on Allah, is among the gravest errors; for even if the great signs came, angels sent down to testify to the Messenger and the dead speaking, no faith would come from them if Allah did not will it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحشرنا عليهم كل شيء قبلا: مشاهدة ومباشرة أمام أعينهم، كما قال ابن عباس وقتادة؛ فلو حشرت عليهم الأمم كلها وشهدت بصدق ما جاءت به الرسل، ما كانوا ليؤمنوا إلا أن يشاء الله، فإن الهداية بيد الله لا بأيديهم.",
+      "en": "And We gathered everything before them face to face: seen directly before their eyes, as Ibn Abbas and Qatadah said; were all nations gathered before them, testifying to the truth the messengers brought, they would not believe unless Allah willed, for guidance is in Allah's hand, not theirs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن أكثرهم يجهلون، فلذلك رتبوا إيمانهم على مجرد إتيان الآيات؛ وإنما العقل والعلم أن يكون مقصود العبد اتباع الحق ويطلبه بالطرق التي بينها الله ويستعين ربه، ولا يطلب من الآيات ما لا فائدة فيه.",
+      "en": "But most of them are ignorant, which is why they made their faith hinge on the mere arrival of signs; reason and knowledge are that the servant aim at following the truth, seek it by the ways Allah has shown, seek his Lord's help, and not demand useless signs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

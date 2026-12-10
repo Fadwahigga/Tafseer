@@ -1,0 +1,69 @@
+{
+  "id": 886,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:97",
+  "ayah_text_ar": "وَهُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلنُّجُومَ لِتَهْتَدُوا۟ بِهَا فِى ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ ۗ قَدْ فَصَّلْنَا ٱلْـَٔايَـٰتِ لِقَوْمٍ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:97, retrieved 2026-12-10.",
+  "translation_en": "And it is He who placed for you the stars that you may be guided by them through the darknesses of the land and sea. We have detailed the signs for a people who know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهو الذي جعل لكم النجوم لتهتدوا بها في ظلمات البر والبحر | تفسير الأنعام (97)",
+  "title_en": "Stars to guide you through land and sea | Tafsir of Al-An'am (97)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:97/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:97",
+      "retrieved": "2026-12-10",
+      "excerpt": "حين تشتبه عليكم المسالك، ويتحير في سيره السالك ... ودلت هذه الآية ونحوها، على مشروعية تعلم سير الكواكب ومحالّها الذي يسمى علم التسيير ... فإن البيان لا يفيدهم شيئا، والتفصيل لا يزيل عنهم ملتبسا، والإيضاح لا يكشف لهم مشكلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:97/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:95, 6:96, 6:97",
+      "retrieved": "2026-12-10",
+      "excerpt": "(It is He Who has set the stars for you, so that you may guide your course with their help through the darkness of the land and the sea.) ... Some of the Salaf said; Whoever believes in other than three things about these stars, then he has made a mistake, and lied against Allah. ... who have sound minds and are able to recognize the truth and avoid falsehood."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهو الذي جعل لكم النجوم لتهتدوا بها في ظلمات البر والبحر حين تشتبه عليكم المسالك ويتحير في سيره السالك، فجعل الله النجوم هداية للخلق إلى السبل التي يحتاجون إلى سلوكها لمصالحهم وتجاراتهم وأسفارهم.",
+      "en": "It is He who set the stars for you to be guided by them through the darkness of land and sea, when the ways become confused and the traveller is lost on his road; Allah made the stars a guide for creation to the paths they need to travel for their interests, trade and journeys.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منها نجوم لا تزال ترى ولا تسير عن محلها، ومنها ما هو مستمر السير يعرف سيره أهل المعرفة ويعرفون به الجهات والأوقات؛ ودلت الآية على مشروعية تعلم سير الكواكب ومحالها الذي يسمى علم التسيير.",
+      "en": "Some stars are always seen and never move from their place, and some move continually, their course known to those with knowledge, who tell directions and times by them; the ayah shows the legitimacy of learning the courses and positions of the stars, the science of their motion.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال بعض السلف: من اعتقد في هذه النجوم غير ثلاث فقد أخطأ وكذب على الله: جعلها الله زينة للسماء، ورجوما للشياطين، وعلامات يهتدى بها في ظلمات البر والبحر.",
+      "en": "Some of the Salaf said: whoever believes anything about these stars beyond three things has erred and lied against Allah; Allah made them an adornment for the heaven, missiles against the devils, and signs for guidance through the darkness of land and sea.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قد فصلنا الآيات: بيناها ووضحناها وميزنا كل جنس ونوع منها عن الآخر، لقوم يعلمون: لأهل العلم والمعرفة فإنهم الذين يوجه إليهم الخطاب، بخلاف أهل الجهل المعرضين فإن البيان لا يفيدهم شيئا.",
+      "en": "We have detailed the signs: made them clear and plain and distinguished each kind and type from the other, for a people who know: the people of knowledge and understanding, for they are the ones addressed, unlike the ignorant who turn away, whom explanation does not benefit at all.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

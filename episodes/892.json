@@ -1,0 +1,70 @@
+{
+  "id": 892,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:103",
+  "ayah_text_ar": "لَّا تُدْرِكُهُ ٱلْأَبْصَـٰرُ وَهُوَ يُدْرِكُ ٱلْأَبْصَـٰرَ ۖ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:103, retrieved 2026-12-10.",
+  "translation_en": "Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Aware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تدركه الأبصار وهو يدرك الأبصار وهو اللطيف الخبير | تفسير الأنعام (103)",
+  "title_en": "Vision cannot grasp Him, yet He grasps all vision | Tafsir of Al-An'am (103)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:103/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:103",
+      "retrieved": "2026-12-10",
+      "excerpt": "فنفي الإدراك لا ينفي الرؤية، بل يثبتها بالمفهوم ... فعلم أنه ليس في الآية حجة لمذهب المعطلة، الذين ينفون رؤية ربهم في الآخرة ... ومن لطفه، أنه يسوق عبده إلى مصالح دينه، ويوصلها إليه بالطرق التي لا يشعر بها العبد، ولا يسعى فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:103/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:102, 6:103",
+      "retrieved": "2026-12-10",
+      "excerpt": "Her denial was a denial of the ability to encompass Him, meaning to perfectly see His grace and magnificance as He is, for that is not possible for any human, angel or anything created. ... \"Whoever claims that Muhammad has seen his Lord, will have uttered a lie against Allah, for Allah the Most Honored, says, ... (Verily, Allah does not sleep and it does not befit His majesty that He should sleep. He lowers the scale (of everything) and raises it. ... means, He encompasses all vision and He has full knowledge of them, for He created them all."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تدركه الأبصار لعظمته وجلاله وكماله: لا تحيط به الأبصار وإن كانت تراه وتفرح بالنظر إلى وجهه الكريم؛ فنفي الإدراك لا ينفي الرؤية بل يثبتها، لأن الإدراك أخص أوصاف الرؤية، فنفيه يدل على أن الرؤية ثابتة.",
+      "en": "Vision cannot grasp Him, for His greatness, majesty and perfection: sight does not encompass Him, though it will see Him and rejoice in gazing at His noble face; denying encompassment does not deny seeing but affirms it, for encompassment is the most specific feature of seeing.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلو أراد نفي الرؤية لقال: لا تراه الأبصار، فعلم أنه ليس في الآية حجة لمذهب المعطلة الذين ينفون رؤية ربهم في الآخرة؛ وأما في الدنيا فقالت عائشة: من زعم أن محمدا رأى ربه فقد كذب على الله.",
+      "en": "Had He meant to deny seeing He would have said, eyes do not see Him; so the ayah is no proof for those who deny seeing their Lord in the Hereafter. As for this world, Aishah said: whoever claims Muhammad saw his Lord has uttered a lie against Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: إن الله لا ينام ولا ينبغي له أن ينام، يخفض القسط ويرفعه، يرفع إليه عمل النهار قبل الليل وعمل الليل قبل النهار، حجابه النور لو كشفه لأحرقت سبحات وجهه ما انتهى إليه بصره من خلقه.",
+      "en": "In Sahih Muslim: Allah does not sleep and it does not befit Him to sleep; He lowers the scale and raises it; the deeds of day are raised to Him before night and those of night before day; His veil is light, and were He to remove it, the splendour of His face would burn every creature His sight reaches.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو يدرك الأبصار: أحاط علمه بالظواهر والبواطن وسمعه بجميع الأصوات وبصره بجميع المبصرات؛ وهو اللطيف الخبير الذي دق علمه حتى أدرك السرائر؛ ومن لطفه أنه يسوق عبده إلى مصالح دينه بطرق لا يشعر بها.",
+      "en": "He grasps all vision: His knowledge encompasses the outward and inward, His hearing every sound, His sight everything seen; He is the Subtle, the Aware, whose knowledge is so fine it reaches secrets. Of His subtlety, He leads His servant to what benefits his religion by ways he does not perceive.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

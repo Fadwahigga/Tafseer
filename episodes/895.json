@@ -1,0 +1,62 @@
+{
+  "id": 895,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:106",
+  "ayah_text_ar": "ٱتَّبِعْ مَآ أُوحِىَ إِلَيْكَ مِن رَّبِّكَ ۖ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ وَأَعْرِضْ عَنِ ٱلْمُشْرِكِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:106, retrieved 2026-12-10.",
+  "translation_en": "Follow, [O Muḥammad], what has been revealed to you from your Lord - there is no deity except Him - and turn away from those who associate others with Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اتبع ما أوحي إليك من ربك لا إله إلا هو وأعرض عن المشركين | تفسير الأنعام (106)",
+  "title_en": "Follow the revelation, turn from the idolaters | Tafsir of Al-An'am (106)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/6:106/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 6:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "اتبع -أيها الرسول- ما أوحيناه إليك من الأوامر والنواهي التي أعظمُها توحيد الله سبحانه والدعوة إليه ... ولا تُبال بعناد المشركين، وادعائهم الباطل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:106, 6:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, follow it, obey it and act according to it. What has been revealed to you from your Lord is the Truth, no doubt, and there is no deity worthy of worship except Him, ... meaning, forgive them, be forbearing and endure their harm until Allah brings relief to you, supports you and makes you triumphant over them. ... Know -- O Muhammad -- that there is a wisdom behind misleading the idolators, and that had Allah willed, He would have directed all people to guidance,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اتبع أيها الرسول ما أوحيناه إليك من الأوامر والنواهي التي أعظمها توحيد الله سبحانه والدعوة إليه؛ اتبعه وأطعه واعمل به، فما أوحي إليك من ربك هو الحق الذي لا شك فيه، ولا إله إلا هو.",
+      "en": "Follow, Messenger, what We have revealed to you of commands and prohibitions, the greatest of which is the oneness of Allah and calling to it; follow it, obey it and act by it, for what is revealed to you from your Lord is the truth beyond doubt, and there is no god but He.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأعرض عن المشركين: لا تبال بعنادهم وادعائهم الباطل؛ اعف عنهم واصفح واحتمل أذاهم حتى يفتح الله لك وينصرك ويظفرك عليهم؛ وهذا الأمر يشمل الرسول ومن اتبع طريقه من أمته.",
+      "en": "And turn away from the idolaters: pay no heed to their obstinacy and false claims; forgive them, be forbearing and bear their harm until Allah grants you relief, supports you and gives you victory over them. This command includes the Messenger and those of his Ummah who follow his path.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واعلم يا محمد أن لله حكمة في إضلال المشركين، وأنه لو شاء لهدى الناس جميعا؛ فله المشيئة التامة والحكمة في كل ما يقدر ويقضي، لا يسأل عما يفعل وهم يسألون.",
+      "en": "And know, Muhammad, that Allah has a wisdom in letting the idolaters stray, and that had He willed He would have guided all people; His is the complete will and wisdom in all He decrees and decides; He is not questioned about what He does, while they will be questioned.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

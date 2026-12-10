@@ -1,0 +1,70 @@
+{
+  "id": 901,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:112",
+  "ayah_text_ar": "وَكَذَٰلِكَ جَعَلْنَا لِكُلِّ نَبِىٍّ عَدُوًّا شَيَـٰطِينَ ٱلْإِنسِ وَٱلْجِنِّ يُوحِى بَعْضُهُمْ إِلَىٰ بَعْضٍ زُخْرُفَ ٱلْقَوْلِ غُرُورًا ۚ وَلَوْ شَآءَ رَبُّكَ مَا فَعَلُوهُ ۖ فَذَرْهُمْ وَمَا يَفْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:112, retrieved 2026-12-10.",
+  "translation_en": "And thus We have made for every prophet an enemy - devils from mankind and jinn, inspiring to one another decorative speech in delusion. But if your Lord had willed, they would not have done it, so leave them and that which they invent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكذلك جعلنا لكل نبي عدوا شياطين الإنس والجن | تفسير الأنعام (112)",
+  "title_en": "Every prophet has enemies among men and jinn | Tafsir of Al-An'am (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:112",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهذه سنتنا، أن نجعل لكل نبي نرسله إلى الخلق أعداء، من شياطين الإنس والجن، يقومون بضد ما جاءت به الرسل ... ليغتر به السفهاء، وينقاد له الأغبياء، الذين لا يفهمون الحقائق ... بل تعجبهم الألفاظ المزخرفة، والعبارات المموهة، فيعتقدون الحق باطلا والباطل حقا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:112, 6:113",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, do not be saddened by this fact. ... \"There are devils among the Jinns and devils among mankind who inspire each other.\" ... means, they inspire each other with beautified, adorned speech that deceives the ignorant who hear it, ... This Ayah orders patience in the face of the harm of the wicked and to trust in Allah against their enmity,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى مسليا لرسوله: كما جعلنا لك أعداء يردون دعوتك ويحاربونك ويحسدونك، فهذه سنتنا أن نجعل لكل نبي نرسله إلى الخلق أعداء من شياطين الإنس والجن يقومون بضد ما جاءت به الرسل؛ فلا يحزنك ذلك.",
+      "en": "Allah says, consoling His Messenger: as We made for you enemies who reject your call, fight you and envy you, so it is Our way to make for every prophet We send to creation enemies from the devils of men and jinn who oppose what the messengers brought; so do not let it grieve you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ورقة بن نوفل للنبي: لم يأت أحد بمثل ما جئت به إلا عودي؛ والشيطان هو المتمرد من جنسه على نظرائه لخبثه، فلا يعادي الرسل إلا الشياطين؛ قال قتادة: من الجن شياطين ومن الإنس شياطين يوحي بعضهم إلى بعض.",
+      "en": "Waraqah ibn Nawfal said to the Prophet: none ever brought what you have brought without being met with enmity. A shaytan is one who stands apart from his own kind by his wickedness, so none oppose the messengers but devils. Qatadah said: there are devils among the jinn and among men who inspire one another.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يوحي بعضهم إلى بعض زخرف القول غرورا: يزين بعضهم لبعض الأمر الذي يدعون إليه من الباطل ويزخرفون له العبارات حتى يجعلوه في أحسن صورة، ليغتر به السفهاء وينقاد له الأغبياء الذين لا يفهمون الحقائق.",
+      "en": "Inspiring one another with gilded speech as a delusion: they make the falsehood they call to seem fair to each other and dress it in ornate phrases until it appears in its finest form, so that the foolish are deceived by it and the dull-witted, who do not grasp realities, follow it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل تعجبهم الألفاظ المزخرفة والعبارات المموهة فيعتقدون الحق باطلا والباطل حقا؛ ولو شاء ربك ما فعلوه، فكل ذلك بقدر الله؛ فذرهم وما يفترون: أمر بالصبر على أذى الفجار والتوكل على الله في عداوتهم.",
+      "en": "They are taken instead with ornate words and gilded phrases, and so hold the truth false and falsehood true. Had your Lord willed, they would not have done it, for all is by Allah's decree; so leave them and what they invent: a command to bear the harm of the wicked and rely on Allah against their enmity.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

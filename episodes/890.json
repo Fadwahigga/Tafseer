@@ -1,0 +1,63 @@
+{
+  "id": 890,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:101",
+  "ayah_text_ar": "بَدِيعُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٌ وَلَمْ تَكُن لَّهُۥ صَـٰحِبَةٌ ۖ وَخَلَقَ كُلَّ شَىْءٍ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:101, retrieved 2026-12-10.",
+  "translation_en": "[He is] Originator of the heavens and the earth. How could He have a son when He does not have a companion [i.e., wife] and He created all things? And He is, of all things, Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بديع السماوات والأرض أنى يكون له ولد ولم تكن له صاحبة | تفسير الأنعام (101)",
+  "title_en": "How could He have a son, having no consort? | Tafsir of Al-An'am (101)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:101/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:101",
+      "retrieved": "2026-12-10",
+      "excerpt": "بأحسن خلق، ونظام وبهاء، لا تقترح عقول أولي الألباب مثله، وليس له في خلقهما مشارك ... والولد لا بد أن يكون من جنس والده؛ والله خالق كل شيء وليس شيء من المخلوقات مشابها لله بوجه من الوجوه ... وفي ذكر العلم بعد الخلق، إشارة إلى الدليل العقلي إلى ثبوت علمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:101/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:101",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is why the word for innovation - Bid`ah - comes from it, because it is something that did not have a precedence. ... for the child is the offspring of two compatible spouses. Allah does not have an equal, none of His creatures are similar to Him, for He alone created the entire creation. ... How can He have a wife from His creation who is suitable for His majesty, when there is none like Him How can He have a child then Verily, Allah is Glorified above having a son."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بديع السماوات والأرض: خالقهما ومتقن صنعتهما على غير مثال سبق بأحسن خلق ونظام وبهاء لا تقترح عقول أولي الألباب مثله، وليس له في خلقهما مشارك؛ ومن هذا اللفظ أخذت البدعة، لأنها ما لا سابق له.",
+      "en": "Originator of the heavens and the earth: He created them and perfected their making without precedent, in the finest form, order and beauty, such as the minds of the wise could never devise, with no partner in their creation; the word innovation, bid'ah, comes from this root, since it has no precedent.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أنى يكون له ولد ولم تكن له صاحبة: كيف يكون لله الولد وهو الإله السيد الصمد الذي لا زوجة له، الغني عن مخلوقاته وكلها فقيرة إليه؟ والولد لا بد أن يكون من جنس والده، وليس شيء من المخلوقات مشابها لله.",
+      "en": "How could He have a son when He has no consort: how could Allah have a child when He is the God, the Master, the Self-Sufficient, with no wife, independent of His creation while all of it depends on Him? A child must be of its parent's kind, and nothing in creation resembles Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وخلق كل شيء وهو بكل شيء عليم: وفي ذكر العلم بعد الخلق إشارة إلى الدليل العقلي على ثبوت علمه، وهو هذه المخلوقات وما اشتملت عليه من النظام التام والخلق الباهر، كما قال: ألا يعلم من خلق وهو اللطيف الخبير.",
+      "en": "He created all things and He knows all things: mentioning knowledge after creation points to the rational proof of His knowledge, namely these creations with their complete order and dazzling make, as He said: does He who created not know, when He is the Subtle, the Aware?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
