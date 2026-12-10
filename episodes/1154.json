@@ -1,0 +1,61 @@
+{
+  "id": 1154,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:200",
+  "ayah_text_ar": "وَإِمَّا يَنزَغَنَّكَ مِنَ ٱلشَّيْطَـٰنِ نَزْغٌ فَٱسْتَعِذْ بِٱللَّهِ ۚ إِنَّهُۥ سَمِيعٌ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:200, retrieved 2026-12-10.",
+  "translation_en": "And if an evil suggestion comes to you from Satan, then seek refuge in Allāh. Indeed, He is Hearing and Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإما ينزغنك من الشيطان نزغ فاستعذ بالله | تفسير الأعراف (200)",
+  "title_en": "When Satan stirs you, seek refuge in Allah | Tafsir of Al-A'raf (200)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:200/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:200",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: تحس منه بوسوسة، وتثبيط عن الخير، أو حث على الشر ... فسيحميك من فتنته، ويقيك من وسوسته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:200/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:199, 7:200",
+      "retrieved": "2026-12-10",
+      "excerpt": "The devil will not be deterred if one is lenient with him, because he seeks your destruction and total demise. ... These three instances in the Qur'an, in Surahs Al-A`raf, Al-Mu'minun and As-Sajdah, are uinque in the Qur'an."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما ما ينبغي أن يعامل به العبد شياطين الإنس والجن فقال: وإما ينزغنك من الشيطان نزغ، أي في أي حال تحس منه بوسوسة وتثبيط عن الخير أو حث على الشر، فاستعذ بالله: التجئ واعتصم بالله واحتم بحماه.",
+      "en": "As for how the servant should deal with the devils of men and jinn, He said: if an evil suggestion from Satan stirs you, whenever you sense from him a whisper, a holding back from good or an urging to evil, then seek refuge in Allah: turn to Him, hold fast to Him and shelter in His protection.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن جرير: إن استزلك الشيطان بالغضب فصرفك عن العفو عن الجاهل إلى عقوبته فاستعذ بالله؛ فالشيطان لا يرده اللين كما يرد الجاهل، لأنه يريد هلاكك وهو لك عدو مبين كما كان لأبيك من قبل.",
+      "en": "Ibn Jarir said: if the devil lures you into anger, turning you from forgiving the ignorant toward punishing him, seek refuge in Allah; leniency does not deter the devil as it deters the ignorant, for he seeks your destruction and is an open enemy to you, as he was to your father before you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنه سميع لما تقول، عليم بنيتك وضعفك وقوة التجائك إليه، فسيحميك من فتنته ويقيك من وسوسته؛ وهذه المواضع الثلاثة في الأعراف والمؤمنون والسجدة لا رابع لها في القرآن.",
+      "en": "He hears what you say and knows your intention, your weakness and the strength of your turning to Him, so He will shield you from his trial and guard you from his whispering; these three passages, in al-Araf, al-Muminun and as-Sajdah, have no fourth in the Quran.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

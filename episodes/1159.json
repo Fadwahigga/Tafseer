@@ -1,0 +1,68 @@
+{
+  "id": 1159,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:205",
+  "ayah_text_ar": "وَٱذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ ٱلْجَهْرِ مِنَ ٱلْقَوْلِ بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ وَلَا تَكُن مِّنَ ٱلْغَـٰفِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:205, retrieved 2026-12-10.",
+  "translation_en": "And remember your Lord within yourself in humility and in fear without being apparent in speech - in the mornings and the evenings. And do not be among the heedless.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واذكر ربك في نفسك تضرعا وخيفة | تفسير الأعراف (205)",
+  "title_en": "Remember your Lord, morning and evening | Tafsir of Al-A'raf (205)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:205/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:205",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذكر للّه تعالى يكون بالقلب، ويكون باللسان، ويكون بهما، وهو أكمل أنواع الذكر وأحواله ... كن متوسطا، لا تجهر بصلاتك، ولا تخافت بها ... فإن اللّه لا يستجيب دعاء من قلب غافل لاه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:205/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:205, 7:206",
+      "retrieved": "2026-12-10",
+      "excerpt": "it is recommended that remembering Allah in Dhikr is not performed in a loud voice ... for He Whom you are calling is not deaf or absent."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذكر لله يكون بالقلب ويكون باللسان ويكون بهما وهو أكمل أنواع الذكر؛ فأمر الله رسوله أصلا وغيره تبعا بذكر ربه في نفسه مخلصا، تضرعا بلسانه، وخيفة في قلبه خوفا أن يكون عمله غير مقبول.",
+      "en": "Remembrance of Allah is with the heart, with the tongue, or with both, which is the most complete kind; Allah commanded His Messenger first, and others after him, to remember his Lord within himself sincerely, pleading with his tongue, and with fear in his heart lest his deed be unaccepted.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودون الجهر من القول: كن متوسطا لا تجهر ولا تخافت؛ فيستحب ألا يكون الذكر بصوت عال، ولما سأل الصحابة: أقريب ربنا فنناجيه أم بعيد فنناديه؟ أنزل الله: وإذا سألك عبادي عني فإني قريب.",
+      "en": "Without loudness of speech: be moderate, neither loud nor silent; so it is recommended that remembrance not be in a raised voice, and when the Companions asked, is our Lord near, that we whisper to Him, or far, that we call out to Him, Allah sent down: when My servants ask you about Me, I am near.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين عن أبي موسى: رفع الناس أصواتهم بالدعاء في سفر، فقال النبي: يا أيها الناس اربعوا على أنفسكم، فإنكم لا تدعون أصم ولا غائبا، إن الذي تدعونه سميع قريب، أقرب إلى أحدكم من عنق راحلته.",
+      "en": "In the two Sahihs, Abu Musa said: people raised their voices in supplication on a journey, and the Prophet said: O people, go easy on yourselves, for you are not calling on one who is deaf or absent; the One you call on is All-Hearing and near, nearer to each of you than the neck of his mount.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بالغدو أول النهار والآصال آخره، ولهذين الوقتين مزية وفضيلة على غيرهما؛ ولا تكن من الغافلين الذين نسوا الله فأنساهم أنفسهم فحرموا خير الدنيا والآخرة؛ فإن الله لا يستجيب دعاء من قلب غافل لاه.",
+      "en": "In the mornings and the evenings, two times with a merit above others; and do not be among the heedless who forgot Allah, so He made them forget themselves and they lost the good of this world and the next; for Allah does not answer a supplication from a heedless, distracted heart.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

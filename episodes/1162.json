@@ -1,0 +1,69 @@
+{
+  "id": 1162,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:2",
+  "ayah_text_ar": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:2, retrieved 2026-12-10.",
+  "translation_en": "The believers are only those who, when Allāh is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith; and upon their Lord they rely -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم | تفسير الأنفال (2)",
+  "title_en": "True believers: hearts that tremble at His mention | Tafsir of Al-Anfal (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن خوف اللّه تعالى أكبر علاماته أن يحجز صاحبه عن الذنوب ... لأن التدبر من أعمال القلوب ... والتوكل هو الحامل للأعمال كلها، فلا توجد ولا تكمل إلا به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:2, 8:3, 8:4",
+      "retrieved": "2026-12-10",
+      "excerpt": "A man might be thinking of committing injustice or a sin. But he abstains when he is told, `Have Taqwa of Allah', and his heart becomes fearful. ... as evidence that faith increases and varies in strength from heart to heart. ... Tawakkul of Allah is the essence of faith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما كان الإيمان قسمين: إيمانا كاملا يترتب عليه المدح والفوز التام، وإيمانا دون ذلك، ذكر الإيمان الكامل: إنما المؤمنون الذين إذا ذكر الله وجلت قلوبهم، أي خافت ورهبت، فأوجبت لهم خشية الله ترك المحارم.",
+      "en": "Since faith is of two kinds, a complete faith that earns praise and full success, and a faith below it, He described the complete faith: the believers are only those whose hearts tremble when Allah is mentioned, in fear and awe, so that fear of Allah makes them leave what is forbidden.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: المنافقون لا يدخل قلوبهم شيء من ذكر الله عند أداء فرائضه، ولا يؤمنون بآياته ولا يتوكلون، فأخبر الله أنهم ليسوا بمؤمنين؛ وقال السدي: يهم الرجل بالظلم فيقال له اتق الله فيوجل قلبه.",
+      "en": "Ibn Abbas said: nothing of Allah's remembrance enters the hypocrites' hearts when performing His duties; they do not believe in His signs or trust in Him, so Allah declared they are not believers; al-Suddi said: a man intends an injustice, is told, fear Allah, and his heart trembles.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا تليت عليهم آياته زادتهم إيمانا، لأنهم يلقون لها السمع ويحضرون قلوبهم لتدبرها، فيبين لهم معنى كانوا يجهلونه أو يتذكرون ما نسوه؛ وبهذه الآية استدل البخاري على أن الإيمان يزيد ويتفاضل في القلوب.",
+      "en": "When His verses are recited to them they increase their faith, because they lend them their ears and bring their hearts to reflect, so a meaning they did not know is made clear or they recall what they forgot; from this verse al-Bukhari drew proof that faith increases and differs from heart to heart.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعلى ربهم وحده يتوكلون: يعتمدون بقلوبهم على ربهم في جلب مصالحهم ودفع مضارهم، والتوكل هو الحامل للأعمال كلها فلا توجد ولا تكمل إلا به؛ قال سعيد بن جبير: التوكل على الله جماع الإيمان.",
+      "en": "And upon their Lord alone they rely: their hearts depend on their Lord to bring their benefits and ward off their harms; reliance is what carries all deeds, which neither exist nor are completed without it; Said ibn Jubayr said: reliance on Allah is the sum of faith.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

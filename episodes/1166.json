@@ -1,0 +1,67 @@
+{
+  "id": 1166,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:6",
+  "ayah_text_ar": "يُجَـٰدِلُونَكَ فِى ٱلْحَقِّ بَعْدَ مَا تَبَيَّنَ كَأَنَّمَا يُسَاقُونَ إِلَى ٱلْمَوْتِ وَهُمْ يَنظُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:6, retrieved 2026-12-10.",
+  "translation_en": "Arguing with you concerning the truth after it had become clear, as if they were being driven toward death while they were looking on.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يجادلونك في الحق بعد ما تبين | تفسير الأنفال (6)",
+  "title_en": "Arguing after the truth was clear | Tafsir of Al-Anfal (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "والحال أن هذا لا ينبغي منهم، خصوصا بعد ما تبين لهم أن خروجهم بالحق ... لأن الجدال محله وفائدته عند اشتباه الحق والتباس الأمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:5, 8:6, 8:7, 8:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "You marched with us to confiscate the caravan. You did not inform us that there will be fighting and that we should prepare for it. ... wanting to hear from the Ansar."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فحين تبين لهم أن القتال واقع جعل فريق من المؤمنين يجادلون النبي ويكرهون لقاء عدوهم كأنما يساقون إلى الموت وهم ينظرون؛ وهذا لا ينبغي منهم، خصوصا بعد ما تبين لهم أن خروجهم بالحق ومما أمر الله به.",
+      "en": "When it became clear that fighting was at hand, a party of the believers began arguing with the Prophet and disliking the meeting with their enemy, as if driven to death with their eyes open; this was unbecoming of them, especially after it was clear that their going out was in truth, commanded by Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبهذه الحال ليس للجدال محل، لأن الجدال محله وفائدته عند اشتباه الحق والتباس الأمر، فأما إذا وضح وبان فليس إلا الانقياد والإذعان؛ والذين عاتبهم الله انقادوا للجهاد أشد الانقياد وثبتهم الله.",
+      "en": "In such a state there is no room for argument, for argument has its place and use when the truth is doubtful and the matter unclear; once it is plain, nothing remains but compliance and submission; those Allah reproached then submitted to jihad most fully, and Allah made them firm.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال بعضهم: يجادلونك في الأنفال كما جادلوك حين خرجت لبدر: إنما خرجت بنا للعير ولم تخبرنا أن قتالا فنستعد له؛ ولما استشار النبي الناس قام أبو بكر ثم عمر، ثم المقداد: امض لما أمرك الله فنحن معك.",
+      "en": "Some said: they argue with you about the spoils as they argued when you set out for Badr: you brought us out for the caravan and did not tell us of fighting so we might prepare; when the Prophet consulted the people, Abu Bakr spoke, then Umar, then al-Miqdad: go on with what Allah commanded, we are with you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قال: أشيروا علي أيها الناس، يريد الأنصار، فقال سعد بن معاذ: قد آمنا بك وصدقناك، فامض لما أمرك الله، فوالذي بعثك بالحق لو استعرضت بنا هذا البحر لخضناه معك، وما نكره أن نلقى عدونا غدا.",
+      "en": "Then he said: give me your counsel, O people, meaning the Ansar; Sad ibn Muadh said: we have believed in you and affirmed you, so go on with what Allah commanded you; were you to take us into this sea we would plunge in with you, and we do not mind meeting our enemy tomorrow.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

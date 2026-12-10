@@ -1,0 +1,62 @@
+{
+  "id": 1156,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:202",
+  "ayah_text_ar": "وَإِخْوَٰنُهُمْ يَمُدُّونَهُمْ فِى ٱلْغَىِّ ثُمَّ لَا يُقْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:202, retrieved 2026-12-10.",
+  "translation_en": "But their brothers - they [i.e., the devils] increase them in error; then they do not stop short.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإخوانهم يمدونهم في الغي ثم لا يقصرون | تفسير الأعراف (202)",
+  "title_en": "The devils' brothers, drawn deeper into error | Tafsir of Al-A'raf (202)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:202/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:202",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يزالون يمدونهم في الغي ذنبا بعد ذنب ... لأنها طمعت فيهم، حين رأتهم سلسي القياد لها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:202/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:201, 7:202",
+      "retrieved": "2026-12-10",
+      "excerpt": "the devils help them commit sins, making this path easy and appealing to them ... Neither mankind stop short of the evil that they are doing nor the devils stop short of luring them. ... persistently luring the disbelievers to commit evil, according to Ibn `Abbas and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما إخوان الشياطين وأولياؤهم فإنهم إذا وقعوا في الذنوب لا تزال الشياطين تمدهم في الغي ذنبا بعد ذنب، تعينهم على المعاصي وتسهلها وتزينها لهم؛ كقوله: إن المبذرين كانوا إخوان الشياطين.",
+      "en": "As for the brothers and allies of the devils, when they fall into sins the devils keep drawing them deeper into error, sin after sin, helping them to disobedience and making it easy and attractive; as in: the squanderers are brothers of the devils.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم لا يقصرون: فالشياطين لا تقصر عنهم بالإغواء لأنها طمعت فيهم حين رأتهم سلسي القياد لها، وهم لا يقصرون عن فعل الشر؛ قال ابن عباس: لا الإنس يقصرون عما يعملون من السيئات ولا الشياطين تمسك عنهم.",
+      "en": "Then they do not stop short: the devils never cease luring them, having set their hopes on them when they saw how easily they were led, and they never cease doing evil; Ibn Abbas said: neither do the humans stop short of the evil they do, nor do the devils hold back from them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو كقوله: ألم تر أنا أرسلنا الشياطين على الكافرين تؤزهم أزا، أي تزعجهم إلى المعاصي إزعاجا وتحثهم على الشر حثا، كما قال ابن عباس وغيره.",
+      "en": "It is like His words: do you not see that We have sent the devils against the disbelievers, inciting them persistently, that is, driving them hard to disobedience and spurring them on to evil, as Ibn Abbas and others said.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

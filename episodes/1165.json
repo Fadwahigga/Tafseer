@@ -1,0 +1,68 @@
+{
+  "id": 1165,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:5",
+  "ayah_text_ar": "كَمَآ أَخْرَجَكَ رَبُّكَ مِنۢ بَيْتِكَ بِٱلْحَقِّ وَإِنَّ فَرِيقًا مِّنَ ٱلْمُؤْمِنِينَ لَكَـٰرِهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:5, retrieved 2026-12-10.",
+  "translation_en": "[It is] just as when your Lord brought you out of your home [for the battle of Badr] in truth, while indeed, a party among the believers were unwilling,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كما أخرجك ربك من بيتك بالحق | تفسير الأنفال (5)",
+  "title_en": "As your Lord brought you out of your home in truth | Tafsir of Al-Anfal (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأن من قام بها استقامت أحواله وصلحت أعماله، التي من أكبرها الجهاد في سبيله ... وإن كان المؤمنون لم يخطر ببالهم في ذلك الخروج أنه يكون بينهم وبين عدوهم قتال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:5, 8:6, 8:7, 8:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "This incident carried guidance, light, victory and triumph. ... to meet the armed idolators. ... (This is the caravan of Quraysh carrying their property, so march forth to intercept it, Allah might make it as war spoils for you.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قدم تعالى أمام هذه الغزوة المباركة الصفات التي على المؤمنين أن يقوموا بها، لأن من قام بها استقامت أحواله وصلحت أعماله التي من أكبرها الجهاد؛ فكما أن إيمانهم حق، كذلك أخرج الله رسوله إلى بدر بالحق.",
+      "en": "Before this blessed battle Allah set out the qualities the believers must have, for whoever has them, his affairs go straight and his deeds are sound, the greatest of them being jihad; just as their faith is true, so Allah brought His Messenger out to Badr in truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي كما تنازعتم في الغنائم فنزعها الله منكم وقسمها هو ورسوله بالحق لصلاحكم، كذلك كرهتم لقاء العدو ذي الشوكة فقدر الله الملحمة وجمعكم بعدوكم على غير ميعاد، وكان في ذلك هدى ونصر وفتح.",
+      "en": "That is: just as you disputed over the spoils and Allah took them from you and divided them in truth for your good, so you disliked meeting the armed enemy, and Allah decreed the battle and brought you together with your enemy unplanned, and in that was guidance, victory and triumph.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن فريقا من المؤمنين لكارهون: كرهوا لقاء المشركين، قاله السدي؛ وإن كان المؤمنون لم يخطر ببالهم في ذلك الخروج أنه يكون بينهم وبين عدوهم قتال، إنما خرجوا للعير.",
+      "en": "While a party of the believers were unwilling: they disliked meeting the idolaters, as al-Suddi said; for it had not crossed the believers' minds when they set out that there would be fighting between them and their enemy; they had set out for the caravan.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن ابن عباس: لما بلغ النبي أن أبا سفيان مقبل من الشام بعير قريش ندب المسلمين: هذه عير قريش فيها أموالهم فاخرجوا إليها لعل الله ينفلكموها، فثقل بعضهم إذ لم يظنوا أن النبي يلقى حربا.",
+      "en": "From Ibn Abbas: when the Prophet heard that Abu Sufyan was coming from Syria with the Quraysh caravan, he called the Muslims out: this is the caravan of Quraysh with their property, go out to it, perhaps Allah will make it spoils for you; some hung back, not thinking the Prophet would meet with war.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

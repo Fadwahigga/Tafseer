@@ -1,0 +1,67 @@
+{
+  "id": 1169,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:9",
+  "ayah_text_ar": "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَٱسْتَجَابَ لَكُمْ أَنِّى مُمِدُّكُم بِأَلْفٍ مِّنَ ٱلْمَلَـٰٓئِكَةِ مُرْدِفِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:9, retrieved 2026-12-10.",
+  "translation_en": "[Remember] when you were asking help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ تستغيثون ربكم فاستجاب لكم | تفسير الأنفال (9)",
+  "title_en": "You called for help, and a thousand angels came | Tafsir of Al-Anfal (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يردف بعضهم بعضا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:10, 8:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "(O Allah! I invoke You for Your covenant and promise (victory). O Allah! If You decide so (cause our defeat), You will not be worshipped.) ... five hundred under the leadership of Jibril on one side and five hundred under the leadership of Mika'il on another side. ... (You have said the truth, that was from the reinforcements from the third heaven.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اذكروا نعمة الله عليكم لما قارب التقاؤكم بعدوكم: استغثتم بربكم وطلبتم منه أن يعينكم وينصركم، فاستجاب لكم وأغاثكم بعدة أمور، منها أن أمدكم بألف من الملائكة مردفين، أي يردف بعضهم بعضا.",
+      "en": "Remember Allah's favour upon you when your meeting with the enemy drew near: you cried to your Lord for help and asked Him to aid you and grant you victory, and He answered and relieved you in several ways, among them reinforcing you with a thousand angels in succession, one following another.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري عن ابن عباس أن النبي قال يوم بدر: اللهم أنشدك عهدك ووعدك، اللهم إن شئت لم تعبد، فأخذ أبو بكر بيده وقال: حسبك، فخرج وهو يقول: سيهزم الجمع ويولون الدبر.",
+      "en": "In al-Bukhari, from Ibn Abbas, the Prophet said on the day of Badr: O Allah, I call on You for Your covenant and Your promise; O Allah, if You so will, You will not be worshipped; Abu Bakr took his hand and said, enough; and he went out saying: their host will be routed and they will turn their backs.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: أمد الله نبيه بألف من الملائكة، جبريل في خمسمائة وميكائيل في خمسمائة؛ وفي مسلم عن عمر: بينما رجل من المسلمين يشتد في أثر مشرك إذ سمع فارسا فوقه يقول: أقدم حيزوم، فخر المشرك مستلقيا.",
+      "en": "Ibn Abbas said: Allah reinforced His Prophet with a thousand angels, Jibril with five hundred and Mikail with five hundred; in Muslim, from Umar: while a Muslim was chasing an idolater he heard a rider above him saying, forward, Hayzum, and the idolater fell flat.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجاء الأنصاري فأخبر النبي فقال: صدقت، ذلك من مدد السماء الثالثة؛ وفي البخاري أن جبريل قال للنبي: ما تعدون أهل بدر فيكم؟ قال: من أفضل المسلمين، قال: وكذلك من شهد بدرا من الملائكة.",
+      "en": "The Ansari came and told the Prophet, who said: you have spoken truly, that was from the reinforcements of the third heaven; and in al-Bukhari, Jibril asked the Prophet: how do you regard the people of Badr among you? He said: among the best of the Muslims; Jibril said: so too are the angels who were at Badr.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
