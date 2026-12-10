@@ -31,6 +31,11 @@ The upload itself is tried up to three times on network errors and YouTube 5xx/4
 answers, using the resumable protocol's status query between attempts so a video that did
 arrive is never sent twice. Auth, quota and bad-request errors fail at once. If all attempts
 fail, nothing is written to the dedupe list and the next scheduled run retries the episode.
+
+Before uploading, the channel's 100 newest uploads are checked for a video with the same
+title. That covers the case where an earlier run uploaded the video but died before the dedupe
+list was committed: the video is recorded and not uploaded again. To re-upload an episode on
+purpose, delete or rename the old video first.
 """
 import json
 import os
@@ -53,9 +58,11 @@ CHANNEL_URL = os.environ.get("YOUTUBE_CHANNEL_URL", "https://www.youtube.com/@Th
 UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/uploaded.txt")  # the names playlist keeps its own list
 CATEGORY_EDUCATION = "27"
 VALID_PRIVACY = ("private", "unlisted", "public")
+CHANNELS_URL = "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true"
+UPLOADS_LIST_URL = "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId="
 UPLOAD_ATTEMPTS = 3
 RETRY_WAIT_SEC = 30  # times the attempt number
-TRANSIENT_CODES = (408, 429, 500, 502, 503, 504)
+TRANSIENT_CODES = (308, 408, 429, 500, 502, 503, 504)  # 308 = Resume Incomplete: ask the session, then resume
 
 
 def fail(msg):
@@ -159,11 +166,9 @@ def start_session(token, body, size):
 def send(session, data, offset):
     """PUT the video bytes from `offset` to the session; returns the finished video resource."""
     size = len(data)
-    headers = {"Content-Length": str(size - offset)}
+    headers = {"Content-Type": "video/mp4", "Content-Length": str(size - offset)}
     if offset:
         headers["Content-Range"] = f"bytes {offset}-{size - 1}/{size}"
-    else:
-        headers["Content-Type"] = "video/mp4"
     req = urllib.request.Request(session, data=data[offset:], method="PUT", headers=headers)
     with urllib.request.urlopen(req, timeout=900) as r:
         return json.load(r)
@@ -175,7 +180,7 @@ def session_status(session, size):
     `offset` bytes arrived, ("gone", None) when the session expired or cannot be reached."""
     req = urllib.request.Request(
         session, data=b"", method="PUT",
-        headers={"Content-Length": "0", "Content-Range": f"bytes */{size}"},
+        headers={"Content-Type": "video/mp4", "Content-Length": "0", "Content-Range": f"bytes */{size}"},
     )
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -217,6 +222,42 @@ def upload_video(token, body, video, size):
             if attempt < UPLOAD_ATTEMPTS:
                 time.sleep(RETRY_WAIT_SEC * attempt)
     fail(f"upload failed after {UPLOAD_ATTEMPTS} attempts; nothing was recorded, the next run retries this episode")
+
+
+def api_get(token, url):
+    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def already_on_channel(token, title):
+    """Video id of a video with exactly this title among the channel's 100 newest uploads, or
+    None. The dedupe list misses a video when a run died after the upload and before the list
+    was committed (a rejected push, a killed runner); this catches that before a second upload.
+    Costs 2 or 3 quota units. Best-effort: on any error it returns None and the upload goes
+    ahead, which is no worse than before this check existed."""
+    try:
+        uploads = api_get(token, CHANNELS_URL)["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        page = ""
+        for _ in range(2):
+            d = api_get(token, UPLOADS_LIST_URL + uploads + (f"&pageToken={page}" if page else ""))
+            for item in d.get("items", []):
+                if item["snippet"]["title"] == title:
+                    return item["snippet"]["resourceId"]["videoId"]
+            page = d.get("nextPageToken")
+            if not page:
+                break
+    except (urllib.error.URLError, OSError, KeyError, IndexError, ValueError) as e:
+        print(f"::warning::could not check the channel for an earlier upload of this title: {e}")
+    return None
+
+
+def record(episode, vid, privacy):
+    """Append the episode to the dedupe list. Done before the best-effort extras so a failure
+    there can never cause a second upload."""
+    os.makedirs(os.path.dirname(UPLOADED_FILE), exist_ok=True)
+    with open(UPLOADED_FILE, "a") as f:
+        f.write(f"{episode} {vid} {privacy}\n")
 
 
 def add_to_playlist(token, playlist_id, vid):
@@ -353,14 +394,18 @@ def main():
         return 0
 
     token = access_token()
+    earlier = already_on_channel(token, title)
+    if earlier:
+        record(episode, earlier, privacy)
+        print(f"Episode {episode} is already on the channel as https://www.youtube.com/watch?v={earlier} "
+              "(same title); recorded it, not uploading again.")
+        return 0
     result = upload_video(token, body, video, size)
 
     vid = result.get("id")
     if not vid:
         fail(f"upload response had no video id: {result}")
-    os.makedirs(os.path.dirname(UPLOADED_FILE), exist_ok=True)
-    with open(UPLOADED_FILE, "a") as f:
-        f.write(f"{episode} {vid} {privacy}\n")
+    record(episode, vid, privacy)
     print(f"Uploaded: https://www.youtube.com/watch?v={vid} (privacy: {privacy})")
     if thumb and set_thumbnail(token, vid, thumb):
         print("Thumbnail set.")

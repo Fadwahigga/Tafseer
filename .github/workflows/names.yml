@@ -139,8 +139,13 @@ jobs:
             echo "No state changes."
           else
             git commit -m "Update names state after name ${{ steps.pick.outputs.n }}"
-            git pull --rebase origin main
-            git push
+            # main may have moved during the run; rebase and push, three tries
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$attempt" = 3 ]; then echo "could not push the state files after 3 attempts" >&2; exit 1; fi
+              sleep 15
+            done
           fi
 
       - name: Close the failure issue for this name, if one is open
@@ -159,10 +164,11 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
           N: ${{ steps.pick.outputs.n }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          N="${N:-$(cat state/names_next.txt)}"
+          N="${N:-$(cat state/names_next.txt 2>/dev/null || echo unknown)}"
           TITLE="Scheduled run failed: name $N"
           NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
           if [ -n "$NUM" ]; then

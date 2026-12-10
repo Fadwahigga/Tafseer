@@ -38,6 +38,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the save step rebases before pushing
 
       - uses: actions/setup-python@v5
         with:
@@ -122,8 +124,13 @@ jobs:
             echo "No state changes."
           else
             git commit -m "Update state after episode ${{ steps.pick.outputs.n }}"
-            git pull --rebase origin main   # main may have moved during the run (a new batch of episodes)
-            git push
+            # main may have moved during the run (a new batch of episodes); rebase and push, three tries
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$attempt" = 3 ]; then echo "could not push the state files after 3 attempts" >&2; exit 1; fi
+              sleep 15
+            done
           fi
 
       - name: Close the failure issue for this episode, if one is open
@@ -142,10 +149,11 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
           N: ${{ steps.pick.outputs.n }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          N="${N:-$(cat state/next_episode.txt)}"
+          N="${N:-$(cat state/next_episode.txt 2>/dev/null || echo unknown)}"
           TITLE="Scheduled run failed: episode $N"
           NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
           if [ -n "$NUM" ]; then
