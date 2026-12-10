@@ -1,0 +1,70 @@
+{
+  "id": 1432,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:68",
+  "ayah_text_ar": "قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًا ۗ سُبْحَـٰنَهُۥ ۖ هُوَ ٱلْغَنِىُّ ۖ لَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ إِنْ عِندَكُم مِّن سُلْطَـٰنٍۭ بِهَـٰذَآ ۚ أَتَقُولُونَ عَلَى ٱللَّهِ مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:68, retrieved 2026-12-10.",
+  "translation_en": "They have said, \"Allāh has taken a son.\" Exalted is He; He is the [one] Free of need. To Him belongs whatever is in the heavens and whatever is in the earth. You have no authority for this [claim]. Do you say about Allāh that which you do not know?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا لا يتخذ الله ولدا؟ | تفسير يونس (68)",
+  "title_en": "Why would Allah never take a son? | Tafsir of Yunus (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإذا كان غنيًا من كل وجه، فلأي شيء يتخذ الولد ... فلا يتخذ أحد ولدًا إلا لنقص في غناه ... فملكيته لما في السماوات والأرض عمومًا، تنافي الولادة ... فإن هذا من أعظم المحرمات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:68, 10:69, 10:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "Everything else is in desperate need of Him ... So how can He have a son from what He has created ... This is a severe threat and a firm warning."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا اتخذ الله ولدا، سبحانه، تنزه عما يقول الظالمون علوا كبيرا؛ ثم برهن على ذلك بعدة براهين: أحدها قوله هو الغني، فالغنى منحصر فيه، فلأي شيء يتخذ الولد؟",
+      "en": "They say Allah has taken a son; glory be to Him, far above what the wrongdoers say; then He proved it with several proofs, the first: He is the Self-Sufficient, all sufficiency is His, so for what would He take a son?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا يتخذ أحد ولدا إلا لنقص في غناه، والله غني عن كل شيء وكل شيء مفتقر إليه.",
+      "en": "No one takes a child except out of some lack in his sufficiency, and Allah is free of need of everything, while everything is in desperate need of Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والثاني: له ما في السماوات وما في الأرض، فالجميع مخلوقون عبيد مماليك، والولد من جنس والده لا يكون مخلوقا ولا مملوكا، فملكيته لكل شيء تنافي الولادة.",
+      "en": "The second: His is all in the heavens and on earth, all created, servants and owned, while a child is of its father's kind, neither created nor owned by him; His ownership of all things rules out having offspring.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والثالث: إن عندكم من سلطان بهذا، فلو كان لهم دليل لأبدوه؛ أتقولون على الله ما لا تعلمون؟ وهذا تهديد شديد، فإن القول على الله بلا علم من أعظم المحرمات.",
+      "en": "The third: you have no authority for this; had they any proof they would have shown it; do you say about Allah what you do not know? A severe threat, for speaking about Allah without knowledge is among the gravest of sins.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

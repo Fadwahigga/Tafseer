@@ -1,0 +1,61 @@
+{
+  "id": 1451,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:87",
+  "ayah_text_ar": "وَأَوْحَيْنَآ إِلَىٰ مُوسَىٰ وَأَخِيهِ أَن تَبَوَّءَا لِقَوْمِكُمَا بِمِصْرَ بُيُوتًا وَٱجْعَلُوا۟ بُيُوتَكُمْ قِبْلَةً وَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۗ وَبَشِّرِ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:87, retrieved 2026-12-10.",
+  "translation_en": "And We inspired to Moses and his brother, \"Settle your people in Egypt in houses and make your houses [facing the] qiblah and establish prayer and give good tidings to the believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا أمر بنو إسرائيل أن يجعلوا بيوتهم قبلة؟ | تفسير يونس (87)",
+  "title_en": "Why were their homes made into places of prayer? | Tafsir of Yunus (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "يتمكنون به من الاستخفاء فيها ... حيث عجزتم عن إقامة الصلاة ... فإنها معونة على جميع الأمور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "We cannot offer our prayers in public in front of Fir`awn's people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأوحينا إلى موسى وأخيه حين اشتد الأمر على قومهما من فرعون وقومه: أن تبوآ لقومكما بمصر بيوتا يتمكنون من الاستخفاء فيها.",
+      "en": "We inspired Musa and his brother, when the pressure on their people from Pharaoh and his people grew severe: settle your people in houses in Egypt where they can keep themselves hidden.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واجعلوا بيوتكم قبلة، أي محلا تصلون فيه حيث عجزتم عن إقامة الصلاة في المعابد العامة؛ قال ابن عباس: قالوا لموسى: لا نستطيع أن نصلي علانية أمام قوم فرعون، فأذن لهم أن يصلوا في بيوتهم.",
+      "en": "And make your houses places of prayer, since you cannot pray in the public temples; Ibn Abbas said: they told Musa, we cannot pray openly before Pharaoh's people, so they were allowed to pray in their houses.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأقيموا الصلاة فإنها معونة على جميع الأمور، وبشر المؤمنين بالنصر والتأييد، فإن مع العسر يسرا، وحين اشتد الكرب فرجه الله.",
+      "en": "And establish prayer, for it is a help in every matter, and give the believers glad tidings of victory and support, for with hardship comes ease, and when the distress was at its worst Allah relieved it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

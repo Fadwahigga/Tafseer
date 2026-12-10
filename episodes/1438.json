@@ -1,0 +1,61 @@
+{
+  "id": 1438,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:74",
+  "ayah_text_ar": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِۦ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَـٰتِ فَمَا كَانُوا۟ لِيُؤْمِنُوا۟ بِمَا كَذَّبُوا۟ بِهِۦ مِن قَبْلُ ۚ كَذَٰلِكَ نَطْبَعُ عَلَىٰ قُلُوبِ ٱلْمُعْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:74, retrieved 2026-12-10.",
+  "translation_en": "Then We sent after him messengers to their peoples, and they came to them with clear proofs. But they were not to believe in that which they had denied before. Thus We seal over the hearts of the transgressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا لم يؤمن الأقوام بما كذبوا به من قبل؟ | تفسير يونس (74)",
+  "title_en": "Why did nations not believe what they had already denied? | Tafsir of Yunus (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:74",
+      "retrieved": "2026-12-10",
+      "excerpt": "يدعونهم إلى الهدى، ويحذرونهم من أسباب الردى ... وحال بينهم وبين الإيمان بعد أن كانوا متمكنين منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:74",
+      "retrieved": "2026-12-10",
+      "excerpt": "because they already rejected it from the beginning. ... He would also set seals on the hearts of the people that are like them, who will come after them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم بعثنا من بعد نوح رسلا إلى قومهم المكذبين، يدعونهم إلى الهدى ويحذرونهم من أسباب الردى، فجاؤوهم بالبينات، كل نبي أيد دعوته بالآيات الدالة على صدقه.",
+      "en": "Then after Nuh We sent messengers to their denying peoples, calling them to guidance and warning them of the causes of ruin; they came with clear proofs, every prophet supporting his call with signs of his truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما كانوا ليؤمنوا بما كذبوا به من قبل، عاقبهم الله لما بادروا بتكذيب الرسول فطبع على قلوبهم وحال بينهم وبين الإيمان بعد أن كانوا متمكنين منه.",
+      "en": "But they would not believe what they had denied before; Allah punished them for rushing to deny the messenger, sealing their hearts and barring them from faith after it had been within their reach.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كذلك نطبع على قلوب المعتدين، فكما طبع على قلوب أولئك يطبع على قلوب من يشبههم ممن يأتي بعدهم؛ وهذا تهديد للمكذبين بخاتم الرسل، فقد أهلك الله قرونا كثيرة من بعد نوح.",
+      "en": "Thus We seal the hearts of the transgressors: as He sealed theirs, He seals the hearts of those like them who come after; a warning to those who deny the last of the messengers, for Allah destroyed many generations after Nuh.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1444,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:80",
+  "ayah_text_ar": "فَلَمَّا جَآءَ ٱلسَّحَرَةُ قَالَ لَهُم مُّوسَىٰٓ أَلْقُوا۟ مَآ أَنتُم مُّلْقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:80, retrieved 2026-12-10.",
+  "translation_en": "So when the magicians came, Moses said to them, \"Throw down whatever you will throw.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا بدأ موسى بالسحرة؟ | تفسير يونس (80)",
+  "title_en": "Why did Musa let the magicians cast first? | Tafsir of Yunus (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:80",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا أعين لكم شيئًا ... وذلك لأنه جازم بغلبته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:79, 10:80, 10:81, 10:82",
+      "retrieved": "2026-12-10",
+      "excerpt": "They stood in line after they received the promise of Fir`awn ... He wanted the people to see what the magicians had made"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاء السحرة للمغالبة مع موسى، قال لهم موسى: ألقوا ما أنتم ملقون، أي شيء أردتم، لا أعين لكم شيئا.",
+      "en": "When the magicians came to contend with Musa, he said to them: throw whatever you will throw, anything you like; I set you no limit.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذلك لأنه جازم بغلبته غير مبال بهم وبما جاؤوا به، وقد وقفوا صفوفا بعد أن وعدهم فرعون بالتقريب والأجر الجزيل.",
+      "en": "That was because he was certain of victory and cared nothing for them or what they brought; they stood in rows after Pharaoh had promised them nearness to him and a generous reward.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأراد موسى أن يبدؤوا ليرى الناس ما صنعوا، ثم يأتي بالحق بعد ذلك فيدمغ باطلهم.",
+      "en": "Musa wanted them to go first so the people would see what they had made, then he would bring the truth afterwards to strike down their falsehood.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

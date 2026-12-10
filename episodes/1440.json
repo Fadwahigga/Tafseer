@@ -1,0 +1,60 @@
+{
+  "id": 1440,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:76",
+  "ayah_text_ar": "فَلَمَّا جَآءَهُمُ ٱلْحَقُّ مِنْ عِندِنَا قَالُوٓا۟ إِنَّ هَـٰذَا لَسِحْرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:76, retrieved 2026-12-10.",
+  "translation_en": "So when there came to them the truth from Us, they said, \"Indeed, this is obvious magic.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا سموا الحق سحرا مبينا؟ | تفسير يونس (76)",
+  "title_en": "Why did they call the truth plain magic? | Tafsir of Yunus (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي هو أكبر أنواع الحق وأعظمها ... الذي حقيقته التمويه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:75, 10:76, 10:77, 10:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "But they knew that what they were saying was a mere lie."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاءهم الحق من عندنا، الذي هو أكبر أنواع الحق وأعظمها، من عند الله رب العالمين على يد موسى، ردوه فلم يقبلوه.",
+      "en": "When the truth came to them from Us, the greatest and mightiest truth, from Allah, Lord of the worlds, through Musa, they rejected it and would not accept it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقالوا إن هذا لسحر مبين، لم يكفهم إعراضهم ولا ردهم حتى جعلوه أبطل الباطل وهو السحر الذي حقيقته التمويه، وهو الحق المبين.",
+      "en": "And they said: this is plain magic; turning away and rejecting it was not enough for them, until they called it the falsest of falsehoods, magic, whose reality is illusion, when it was the plain truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكأنهم يقسمون على صدق ما قالوا، وهم يعلمون أنه كذب، كقوله: وجحدوا بها واستيقنتها أنفسهم ظلما وعلوا.",
+      "en": "They spoke as if swearing to the truth of what they said, while knowing it was a lie, as He said: they denied them wrongfully and arrogantly, though their own souls were certain of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

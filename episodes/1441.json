@@ -1,0 +1,61 @@
+{
+  "id": 1441,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:77",
+  "ayah_text_ar": "قَالَ مُوسَىٰٓ أَتَقُولُونَ لِلْحَقِّ لَمَّا جَآءَكُمْ ۖ أَسِحْرٌ هَـٰذَا وَلَا يُفْلِحُ ٱلسَّـٰحِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:77, retrieved 2026-12-10.",
+  "translation_en": "Moses said, \"Do you say [thus] about the truth when it has come to you? Is this magic? But magicians will not succeed.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أسحر هذا؟ كيف رد موسى عليهم؟ | تفسير يونس (77)",
+  "title_en": "Is this magic? How did Musa answer them? | Tafsir of Yunus (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:77",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي لا يرده إلا أظلم الناس ... فبمجرد ذلك يجزم بأنه الحق ... أن موسى عليه السلام هو الذي أفلح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:75, 10:76, 10:77, 10:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "Musa criticized them saying"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال موسى موبخا لهم على ردهم الحق الذي لا يرده إلا أظلم الناس: أتقولون للحق لما جاءكم إنه سحر مبين؟",
+      "en": "Musa said, rebuking them for rejecting the truth, which only the most unjust reject: do you say of the truth when it has come to you that it is plain magic?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أسحر هذا؟ فانظروا وصفه وما اشتمل عليه، فبمجرد ذلك يجزم بأنه الحق؛ ولا يفلح الساحرون لا في الدنيا ولا في الآخرة.",
+      "en": "Is this magic? Look at its nature and what it contains, and that alone makes it certain that it is the truth; magicians do not succeed, neither in this world nor the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فانظروا لمن تكون العاقبة ولمن الفلاح، وقد ظهر لكل أحد بعد ذلك أن موسى هو الذي أفلح وفاز بظفر الدنيا والآخرة.",
+      "en": "So see to whom the outcome and success belong; it later became clear to everyone that Musa was the one who succeeded, winning in this world and the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

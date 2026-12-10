@@ -1,0 +1,67 @@
+{
+  "id": 1423,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:59",
+  "ayah_text_ar": "قُلْ أَرَءَيْتُم مَّآ أَنزَلَ ٱللَّهُ لَكُم مِّن رِّزْقٍ فَجَعَلْتُم مِّنْهُ حَرَامًا وَحَلَـٰلًا قُلْ ءَآللَّهُ أَذِنَ لَكُمْ ۖ أَمْ عَلَى ٱللَّهِ تَفْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:59, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Have you seen what Allāh has sent down to you of provision of which you have made [some] lawful and [some] unlawful?\" Say, \"Has Allāh permitted you [to do so], or do you invent [something] about Allāh?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من أذن لهم أن يحلوا ويحرموا؟ | تفسير يونس (59)",
+  "title_en": "Who permitted them to declare things lawful and unlawful? | Tafsir of Yunus (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "يعني أنواع الحيوانات المحللة ... ومن المعلوم أن الله لم يأذن لهم، فعلم أنهم مفترون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:57, 10:58, 10:59, 10:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "Like the Bahirah, Sa'ibah and Wasilah. ... What Allah has given you is lawful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينكر تعالى على المشركين الذين ابتدعوا تحريم ما أحل الله وتحليل ما حرمه: قل أرأيتم ما أنزل الله لكم من رزق، يعني أنواع الحيوانات المحللة التي جعلها الله رزقا لهم، فجعلتم منه حراما وحلالا.",
+      "en": "Allah rebukes the idolaters who invented the forbidding of what He allowed and the allowing of what He forbade: say, have you seen the provision Allah sent down for you, the lawful animals He made provision for you, and you made some of it unlawful and some lawful?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس ومجاهد والضحاك وقتادة: نزلت تنكر على المشركين ما كانوا يحلون ويحرمون كالبحيرة والسائبة والوصيلة، وهي أحكام بنيت على الأهواء والآراء الفاسدة بلا دليل.",
+      "en": "Ibn Abbas, Mujahid, al-Dahhak and Qatadah said: it came down to censure what the idolaters made lawful and unlawful, like the Bahirah, Saibah and Wasilah, rulings built on desires and false opinions with no proof.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي لمالك بن نضلة: هل تنتج إبلك صحاحا آذانها فتعمد إلى الموسى فتقطع آذانها وتحرمها عليك وعلى أهلك؟ فإن ما آتاك الله لك حل، وموسى الله أحد من موساك.",
+      "en": "The Prophet said to Malik ibn Nadlah: are your camels born with sound ears, then you take a blade, cut their ears and forbid them to yourself and your family? What Allah gave you is lawful for you, and Allah's blade is sharper than your blade.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل لهم موبخا: آلله أذن لكم أم على الله تفترون؟ ومن المعلوم أن الله لم يأذن لهم، فعلم أنهم مفترون.",
+      "en": "Say to them in rebuke: has Allah permitted you, or do you invent lies about Allah? It is known that Allah gave them no permission, so it is known that they are inventing.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
