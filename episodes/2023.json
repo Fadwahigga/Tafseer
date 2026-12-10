@@ -1,0 +1,67 @@
+{
+  "id": 2023,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:122",
+  "ayah_text_ar": "وَءَاتَيْنَـٰهُ فِى ٱلدُّنْيَا حَسَنَةً ۖ وَإِنَّهُۥ فِى ٱلْـَٔاخِرَةِ لَمِنَ ٱلصَّـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:122, retrieved 2026-12-10.",
+  "translation_en": "And We gave him good in this world, and indeed, in the Hereafter he will be among the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وآتيناه في الدنيا حسنة | تفسير النحل (122)",
+  "title_en": "We gave him good in this world | Tafsir of An-Nahl (122)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:122/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:122",
+      "retrieved": "2026-12-10",
+      "excerpt": "رزقا واسعا، وزوجة حسناء، وذرية صالحين، وأخلاقا مرضية ... الذين لهم المنازل العالية والقرب العظيم من الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:122/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:120, 16:121, 16:122, 16:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "We granted him all that a believer may require for a good and complete life in this world. ... This means a truthful tongue."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وآتيناه في الدنيا حسنة: رزقا واسعا، وزوجة حسناء، وذرية صالحين، وأخلاقا مرضية.",
+      "en": "We gave him good in this world: ample provision, a fine wife, righteous offspring and pleasing character.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أعطيناه كل ما يحتاجه المؤمن لحياة طيبة كاملة في الدنيا.",
+      "en": "We granted him all a believer needs for a good and complete life in this world.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: الحسنة هنا لسان الصدق.",
+      "en": "Mujahid said: the good here means a truthful tongue.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنه في الآخرة لمن الصالحين: الذين لهم المنازل العالية والقرب العظيم من الله.",
+      "en": "In the Hereafter he is among the righteous: those with the high ranks and great nearness to Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

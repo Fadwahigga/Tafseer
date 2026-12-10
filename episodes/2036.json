@@ -1,0 +1,67 @@
+{
+  "id": 2036,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:7",
+  "ayah_text_ar": "إِنْ أَحْسَنتُمْ أَحْسَنتُمْ لِأَنفُسِكُمْ ۖ وَإِنْ أَسَأْتُمْ فَلَهَا ۚ فَإِذَا جَآءَ وَعْدُ ٱلْـَٔاخِرَةِ لِيَسُـۥٓـُٔوا۟ وُجُوهَكُمْ وَلِيَدْخُلُوا۟ ٱلْمَسْجِدَ كَمَا دَخَلُوهُ أَوَّلَ مَرَّةٍ وَلِيُتَبِّرُوا۟ مَا عَلَوْا۟ تَتْبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:7, retrieved 2026-12-10.",
+  "translation_en": "[And said], \"If you do good, you do good for yourselves; and if you do evil, [you do it] to them [i.e., yourselves].\" Then when the final [i.e., second] promise came, [We sent your enemies] to sadden your faces and to enter the masjid [i.e., the temple in Jerusalem], as they entered it the first time, and to destroy what they had taken over with [total] destruction.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن أحسنتم أحسنتم لأنفسكم | تفسير الإسراء (7)",
+  "title_en": "If you do good, you do it for yourselves | Tafsir of Al-Isra (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأن النفع عائد إليكم حتى في الدنيا ... أي: فلأنفسكم يعود الضرر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:4, 17:5, 17:6, 17:7, 17:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, the second episode of mischief ... meaning, to humiliate you and subdue you ... meaning, Bayt Al-Maqdis (Jerusalem). ... everything they could get their hands on"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن أحسنتم أحسنتم لأنفسكم: فالنفع عائد إليكم، حتى في الدنيا.",
+      "en": "If you do good, you do good for yourselves: the benefit returns to you, even in this world.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن أسأتم فلها: فعلى أنفسكم يعود الضرر.",
+      "en": "If you do evil, it is against yourselves: the harm returns to you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا جاء وعد الآخرة: المرة الثانية، ليسوؤوا وجوهكم: ليذلوكم ويقهروكم.",
+      "en": "When the final promise came: the second time, to sadden your faces: to humiliate and subdue you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليدخلوا المسجد: بيت المقدس، وليتبروا ما علوا تتبيرا: يدمروا كل ما وقع في أيديهم.",
+      "en": "And enter the masjid: Bayt al-Maqdis, and destroy all they took over: wrecking everything that fell into their hands.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

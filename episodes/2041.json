@@ -1,0 +1,74 @@
+{
+  "id": 2041,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:12",
+  "ayah_text_ar": "وَجَعَلْنَا ٱلَّيْلَ وَٱلنَّهَارَ ءَايَتَيْنِ ۖ فَمَحَوْنَآ ءَايَةَ ٱلَّيْلِ وَجَعَلْنَآ ءَايَةَ ٱلنَّهَارِ مُبْصِرَةً لِّتَبْتَغُوا۟ فَضْلًا مِّن رَّبِّكُمْ وَلِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ ۚ وَكُلَّ شَىْءٍ فَصَّلْنَـٰهُ تَفْصِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:12, retrieved 2026-12-10.",
+  "translation_en": "And We have made the night and day two signs, and We erased the sign of the night and made the sign of the day visible that you may seek bounty from your Lord and may know the number of years and the account [of time]. And everything We have set out in detail.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلنا الليل والنهار آيتين | تفسير الإسراء (12)",
+  "title_en": "We made night and day two signs | Tafsir of Al-Isra (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: دالتين على كمال قدرة الله وسعة رحمته ... أي: جعلناه مظلما للسكون فيه والراحة ... أي: مضيئة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, in your living and travels etc. ... so they will know the appointed times for paying debts, doing acts of worship, dealing with transactions ... If time stood still and never changed, we would not know any of these things"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجعلنا الليل والنهار آيتين: دالتين على كمال قدرة الله وسعة رحمته.",
+      "en": "We made night and day two signs: pointing to Allah's perfect power and vast mercy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمحونا آية الليل: جعلناه مظلما للسكون والراحة، وجعلنا آية النهار مبصرة: مضيئة.",
+      "en": "We erased the sign of night: made it dark for rest and repose; and made the sign of day visible: bright.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لتبتغوا فضلا من ربكم: في معايشكم وأسفاركم.",
+      "en": "That you may seek bounty from your Lord: in your livelihood and travels.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولتعلموا عدد السنين والحساب: فتعرفوا آجال الديون والعبادات والمعاملات.",
+      "en": "And know the number of years and the reckoning: so you know the due times of debts, worship and dealings.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو كان الزمان واحدا لا يتغير، ما عرفنا شيئا من ذلك.",
+      "en": "If time stood still and never changed, we would know none of this.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

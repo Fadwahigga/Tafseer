@@ -1,0 +1,67 @@
+{
+  "id": 2048,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:19",
+  "ayah_text_ar": "وَمَنْ أَرَادَ ٱلْـَٔاخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا وَهُوَ مُؤْمِنٌ فَأُو۟لَـٰٓئِكَ كَانَ سَعْيُهُم مَّشْكُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:19, retrieved 2026-12-10.",
+  "translation_en": "But whoever desires the Hereafter and exerts the effort due to it while he is a believer - it is those whose effort is ever appreciated [by Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن أراد الآخرة وسعى لها سعيها | تفسير الإسراء (19)",
+  "title_en": "Whoever wants the Hereafter and strives for it | Tafsir of Al-Isra (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "فرضيها وآثرها على الدنيا ... بالله وملائكته وكتبه ورسله واليوم الآخر ... أي: مقبولا منمى مدخرا لهم أجرهم وثوابهم عند ربهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:18, 17:19",
+      "retrieved": "2026-12-10",
+      "excerpt": "seeking it in the right way, which is following the Messenger"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن أراد الآخرة: فرضيها وآثرها على الدنيا.",
+      "en": "Whoever desires the Hereafter: content with it and preferring it to this world.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسعى لها سعيها: طلبها من طريقها الصحيح، وهو اتباع الرسول.",
+      "en": "And strives for it as it deserves: seeking it the right way, which is following the Messenger.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو مؤمن: بالله وملائكته وكتبه ورسله واليوم الآخر.",
+      "en": "While a believer: in Allah, His angels, books, messengers and the Last Day.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأولئك كان سعيهم مشكورا: مقبولا، مدخرا لهم أجره عند ربهم.",
+      "en": "Those, their striving is appreciated: accepted, its reward stored for them with their Lord.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

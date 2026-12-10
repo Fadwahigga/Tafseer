@@ -1,0 +1,67 @@
+{
+  "id": 2035,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:6",
+  "ayah_text_ar": "ثُمَّ رَدَدْنَا لَكُمُ ٱلْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْنَـٰكُم بِأَمْوَٰلٍ وَبَنِينَ وَجَعَلْنَـٰكُمْ أَكْثَرَ نَفِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:6, retrieved 2026-12-10.",
+  "translation_en": "Then We gave back to you a return victory over them. And We reinforced you with wealth and sons and made you more numerous in manpower.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم رددنا لكم الكرة عليهم | تفسير الإسراء (6)",
+  "title_en": "Then We gave you victory over them again | Tafsir of Al-Isra (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على هؤلاء الذين سلطوا عليكم فأجليتموهم من دياركم ... أي: أكثرنا أرزاقكم وكثرناكم وقويناكم عليهم ... وذلك بسبب إحسانكم وخضوعكم لله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:4, 17:5, 17:6, 17:7, 17:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "Their humiliation and subjugation was a befitting punishment, and your Lord is never unfair or unjust to His servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم رددنا لكم الكرة عليهم: على الذين سلطوا عليكم، فأجليتموهم من دياركم.",
+      "en": "Then We gave you the turn against them: against those set over you, so you drove them from your land.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأمددناكم بأموال وبنين: أكثرنا أرزاقكم وعددكم، وقويناكم عليهم.",
+      "en": "We reinforced you with wealth and sons: We increased your provision and numbers and strengthened you over them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجعلناكم أكثر نفيرا: بسبب إحسانكم وخضوعكم لله.",
+      "en": "We made you more numerous: because of your doing good and your humility before Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما ربك بظلام للعبيد: كان ذلهم جزاء وفاقا لطغيانهم.",
+      "en": "Your Lord is never unjust: their humiliation was a fitting punishment for their transgression.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

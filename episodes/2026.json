@@ -1,0 +1,74 @@
+{
+  "id": 2026,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:125",
+  "ayah_text_ar": "ٱدْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِٱلْحِكْمَةِ وَٱلْمَوْعِظَةِ ٱلْحَسَنَةِ ۖ وَجَـٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ ۚ إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِۦ ۖ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:125, retrieved 2026-12-10.",
+  "translation_en": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ادع إلى سبيل ربك بالحكمة | تفسير النحل (125)",
+  "title_en": "Call to your Lord's way with wisdom | Tafsir of An-Nahl (125)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:125/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: كل أحد على حسب حاله وفهمه وقوله وانقياده ... وبالرفق واللين ... وهو الأمر والنهي المقرون بالترغيب والترهيب ... بل يكون القصد منها هداية الخلق إلى الحق لا المغالبة ونحوها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:125/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "with kindness, gentleness and good speech ... as He commanded Musa and Harun to do when he sent them to Pharaoh ... but do not exhaust yourself with regret over those who go astray, for it is not your task to guide them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ادع إلى سبيل ربك بالحكمة: كل أحد على حسب حاله وفهمه، بالعلم، والبدء بالأهم، وبالرفق واللين.",
+      "en": "Call to your Lord's way with wisdom: each person by his state and understanding, with knowledge, starting with what matters most, gently and kindly.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والموعظة الحسنة: الأمر والنهي المقرون بالترغيب والترهيب.",
+      "en": "And good instruction: commands and prohibitions joined with encouragement and warning.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجادلهم بالتي هي أحسن: بالرفق واللين وحسن الخطاب، كما أمر موسى وهارون مع فرعون.",
+      "en": "And argue in the best way: with kindness, gentleness and good speech, as Musa and Harun were told to speak with Pharaoh.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويكون القصد هداية الخلق إلى الحق، لا المغالبة.",
+      "en": "The aim must be guiding people to the truth, not winning the argument.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن ربك هو أعلم بمن ضل: فلا تهلك نفسك أسفا عليهم، فليس عليك هداهم.",
+      "en": "Your Lord best knows who has strayed: so do not exhaust yourself with regret over them; their guidance is not your task.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

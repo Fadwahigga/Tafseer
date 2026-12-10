@@ -1,0 +1,67 @@
+{
+  "id": 2024,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:123",
+  "ayah_text_ar": "ثُمَّ أَوْحَيْنَآ إِلَيْكَ أَنِ ٱتَّبِعْ مِلَّةَ إِبْرَٰهِيمَ حَنِيفًا ۖ وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:123, retrieved 2026-12-10.",
+  "translation_en": "Then We revealed to you, [O Muḥammad], to follow the religion of Abraham, inclining toward truth; and he was not of those who associate with Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن اتبع ملة إبراهيم حنيفا | تفسير النحل (123)",
+  "title_en": "Follow the way of Ibrahim, the upright | Tafsir of An-Nahl (123)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/16:123/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 16:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن اتبع دين الإسلام كما اتبعه إبراهيم، وأن استقم عليه، ولا تَحِدْ عنه ... فإن إبراهيم لم يكن من المشركين مع الله غيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:123/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:120, 16:121, 16:122, 16:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "because of his perfection, greatness, and the soundness of his Tawhid and his way ... We revealed to you, O Seal of the Messengers and Leader of the Prophets"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أوحينا إليك أن اتبع ملة إبراهيم: لكماله وعظمته وصحة توحيده ومنهجه.",
+      "en": "Then We revealed to you to follow the way of Ibrahim: because of his perfection, greatness and the soundness of his Tawhid and way.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي: اتبع دين الإسلام كما اتبعه إبراهيم، واستقم عليه ولا تحد عنه.",
+      "en": "That is: follow the religion of Islam as Ibrahim followed it, stand firm on it and do not stray from it.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أوحينا إليك يا خاتم الرسل وسيد الأنبياء.",
+      "en": "We revealed it to you, O Seal of the Messengers and Leader of the Prophets.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما كان من المشركين: لم يكن إبراهيم يشرك مع الله غيره.",
+      "en": "He was not of the idolaters: Ibrahim never associated anyone with Allah.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

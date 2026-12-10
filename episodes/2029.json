@@ -1,0 +1,67 @@
+{
+  "id": 2029,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:128",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟ وَّٱلَّذِينَ هُم مُّحْسِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:128, retrieved 2026-12-10.",
+  "translation_en": "Indeed, Allāh is with those who fear Him and those who are doers of good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله مع الذين اتقوا والذين هم محسنون | تفسير النحل (128)",
+  "title_en": "Allah is with the mindful and the doers of good | Tafsir of An-Nahl (128)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:128/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:128",
+      "retrieved": "2026-12-10",
+      "excerpt": "والله مع المتقين المحسنين، بعونه وتوفيقه وتسديده ... بأن عبدوا الله كأنهم يرونه ... والإحسان إلى الخلق ببذل النفع لهم من كل وجه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:128/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:126, 16:127, 16:128",
+      "retrieved": "2026-12-10",
+      "excerpt": "He is with them in the sense of supporting them, helping them and guiding them ... Do not worry, Allah is with us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله مع الذين اتقوا والذين هم محسنون: معهم بعونه وتوفيقه وتسديده.",
+      "en": "Allah is with those who are mindful and those who do good: with them by His help, success and guidance.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذه معية خاصة، بالتأييد والنصر والهداية.",
+      "en": "This is a special kind of being with: support, help and guidance.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقول النبي لأبي بكر في الغار: لا تحزن إن الله معنا.",
+      "en": "As the Prophet said to Abu Bakr in the cave: do not grieve, Allah is with us.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمحسنون: الذين عبدوا الله كأنهم يرونه، وأحسنوا إلى الخلق.",
+      "en": "The doers of good: those who worship Allah as if they see Him, and are good to people.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
