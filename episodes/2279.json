@@ -1,0 +1,60 @@
+{
+  "id": 2279,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:29",
+  "ayah_text_ar": "فَأَشَارَتْ إِلَيْهِ ۖ قَالُوا۟ كَيْفَ نُكَلِّمُ مَن كَانَ فِى ٱلْمَهْدِ صَبِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:29, retrieved 2026-12-11.",
+  "translation_en": "So she pointed to him. They said, \"How can we speak to one who is in the cradle a child?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأشارت إليه | تفسير مريم (29)",
+  "title_en": "She pointed to him | Tafsir of Maryam (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأشارت لهم إليه، أي: كلموه ... لأن ذلك لم تجر به عادة، ولا حصل من أحد في ذلك السن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:27, 19:28, 19:29, 19:30, 19:31, 19:32, 19:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "Therefore, she referred all speech to him (the child) and she directed them to his address and speech to them. They scoffed at her because they thought that she was mocking at them and playing with them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأشارت إليه، أي كلموه هو، لأنها أمرت ألا تكلم اليوم إنسيا",
+      "en": "She pointed to him, meaning: speak to him, since she had been told not to speak to anyone that day",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أحالت الكلام عليه، فظنوا أنها تسخر منهم وتلعب بهم",
+      "en": "Ibn Kathir: she referred them to him, and they thought she was mocking them and playing with them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا كيف نكلم من كان في المهد صبيا، لأن ذلك لم تجر به العادة، ولم يحصل من أحد في تلك السن",
+      "en": "They said how can we speak to a baby in the cradle, since that never happens and no one that age had ever spoken",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

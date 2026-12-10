@@ -1,0 +1,75 @@
+{
+  "id": 2271,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:21",
+  "ayah_text_ar": "قَالَ كَذَٰلِكِ قَالَ رَبُّكِ هُوَ عَلَىَّ هَيِّنٌ ۖ وَلِنَجْعَلَهُۥٓ ءَايَةً لِّلنَّاسِ وَرَحْمَةً مِّنَّا ۚ وَكَانَ أَمْرًا مَّقْضِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:21, retrieved 2026-12-11.",
+  "translation_en": "He said, \"Thus [it will be]; your Lord says, 'It is easy for Me, and We will make him a sign to the people and a mercy from Us. And it is a matter [already] decreed.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آية للناس ورحمة منا | تفسير مريم (21)",
+  "title_en": "A sign for people and a mercy | Tafsir of Maryam (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "تدل على كمال قدرة الله تعالى، وعلى أن الأسباب جميعها، لا تستقل بالتأثير، وإنما تأثيرها بتقدير الله ... أي: ولنجعله رحمة منا به، وبوالدته، وبالناس ... فإن أكبر نعمه عليهم، أن بعث فيهم رسولا ... قضاء سابقا، فلا بد من نفوذ هذا التقدير والقضاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:16, 19:17, 19:18, 19:19, 19:20, 19:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, Allah has said that a boy will be born from you even though you do not have a husband and you have not committed any lewdness. Verily, He is Most Able to do whatever He wills. ... He created their father, Adam, without a male (father) or female (mother). ... to be born from a female without a male. Thus, Allah completed the four types of creation ... This means that Allah determined to do this, so there is no avoiding it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال كذلك: قال الله إنه سيولد لك غلام وإن لم يكن لك زوج، فهو قادر على ما يشاء",
+      "en": "He said thus it will be: Allah has said a boy will be born to you though you have no husband, for He is able to do whatever He wills",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولنجعله آية للناس تدل على كمال قدرة الله، وأن الأسباب لا تؤثر بنفسها بل بتقدير الله",
+      "en": "To make him a sign for people of Allah's perfect power, showing that causes have no effect of their own but only by His decree",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق آدم بلا ذكر ولا أنثى، وحواء من ذكر بلا أنثى، وسائر الناس منهما، وعيسى من أنثى بلا ذكر",
+      "en": "Ibn Kathir: He made Adam with neither male nor female, Hawwa from a male without a female, the rest from both, and Isa from a female without a male",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورحمة منا: رحمة به وبأمه وبالناس، وأكبر نعم الله على الناس أن يبعث فيهم رسولا",
+      "en": "And a mercy from Us: for him, his mother and mankind, and Allah's greatest blessing on people is sending them a messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان أمرا مقضيا: قضاء سابقا لا بد من نفاذه، وقال ابن إسحاق: عزم الله عليه فلا بد منه",
+      "en": "It is a matter decreed: settled beforehand and bound to happen; Ibn Ishaq said Allah determined it, so there is no avoiding it",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

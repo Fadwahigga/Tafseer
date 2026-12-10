@@ -1,0 +1,74 @@
+{
+  "id": 2291,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:41",
+  "ayah_text_ar": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِبْرَٰهِيمَ ۚ إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:41, retrieved 2026-12-11.",
+  "translation_en": "And mention in the Book [the story of] Abraham. Indeed, he was a man of truth and a prophet.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه كان صديقا نبيا | تفسير مريم (41)",
+  "title_en": "A man of truth and a prophet | Tafsir of Maryam (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "فذكر الله في هذه السورة جملة من الأنبياء، يأمر الله رسوله أن يذكرهم، لأن في ذكرهم إظهار الثناء على الله وعليهم ... وفيه الحث على الإيمان بهم ومحبتهم، والاقتداء بهم ... جمع الله له بين الصديقية والنبوة. فالصديق: كثير الصدق، فهو الصادق في أقواله وأفعاله وأحواله، المصدق بكل ما أمر بالتصديق به ... وإبراهيم عليه السلام، هو أفضل الأنبياء كلهم بعد محمد صلى الله عليه وسلم ... وهو الذي جعل الله في ذريته النبوة والكتاب ... وهو الذي دعا الخلق إلى الله، وصبر على ما ناله من العذاب العظيم، فدعا القريب والبعيد، واجتهد في دعوة أبيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:41, 19:42, 19:43, 19:44, 19:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Recite this to your people who are worshipping idols and mention to them what happened with Ibrahim, ... are his descendants and they claim to follow his religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: اذكر لقومك عبدة الأوثان قصة إبراهيم، فهم ذريته ويزعمون أنهم على ملته",
+      "en": "Ibn Kathir: tell your idol worshipping people about Ibrahim, since they are his descendants and claim to follow his religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذكر الله في هذه السورة جملة من الأنبياء، ففي ذكرهم ثناء على الله وعليهم، وحث على الإيمان بهم ومحبتهم والاقتداء بهم",
+      "en": "This surah mentions a number of prophets, and mentioning them praises Allah and them, and calls us to believe in, love and follow them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جمع الله له بين الصديقية والنبوة، والصديق كثير الصدق في أقواله وأفعاله وأحواله، المصدق بكل ما أمر بتصديقه",
+      "en": "Allah made him both a man of truth and a prophet; such a man is truthful in word, deed and state, believing all he is told to believe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإبراهيم أفضل الأنبياء بعد محمد ﷺ، وجعل الله في ذريته النبوة والكتاب",
+      "en": "Ibrahim is the best of the prophets after Muhammad, and Allah placed prophethood and Scripture among his descendants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "دعا الخلق إلى الله وصبر على ما ناله من الأذى العظيم، ودعا القريب والبعيد، واجتهد في دعوة أبيه",
+      "en": "He called people to Allah, bore great suffering patiently, called near and far, and strove hard to call his own father",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

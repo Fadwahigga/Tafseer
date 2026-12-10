@@ -1,0 +1,67 @@
+{
+  "id": 2264,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:14",
+  "ayah_text_ar": "وَبَرًّۢا بِوَٰلِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:14, retrieved 2026-12-11.",
+  "translation_en": "And dutiful to his parents, and he was not a disobedient tyrant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبرا بوالديه | تفسير مريم (14)",
+  "title_en": "Dutiful to his parents | Tafsir of Maryam (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لم يكن عاقا، ولا مسيئا إلى أبويه، بل كان محسنا إليهما بالقول والفعل ... أي: لم يكن متجبرا متكبرا عن عبادة الله، ولا مترفعا على عباد الله، ولا على والديه، بل كان متواضعا ... فجمع بين القيام بحق الله، وحق خلقه، ولهذا حصلت له السلامة من الله، في جميع أحواله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:12, 19:13, 19:14, 19:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "After Allah mentioned Yahya's obedience to his Lord and that Allah created him full of mercy, purity and piety, He attached to it his obedience to his parents and his good treatment of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبرا بوالديه: لم يكن عاقا ولا مسيئا إليهما، بل محسنا إليهما بالقول والفعل",
+      "en": "Dutiful to his parents: never disobedient or unkind to them, but good to them in word and deed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما ذكر طاعته لربه ورحمته وطهارته وتقواه، عطف عليه بره بوالديه وإحسانه إليهما",
+      "en": "Ibn Kathir: after mentioning his obedience to his Lord, his mercy, purity and piety, Allah joined to it his duty and kindness to his parents",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم يكن جبارا عصيا: لم يتكبر عن عبادة الله، ولم يترفع على الناس ولا على والديه، بل كان متواضعا",
+      "en": "He was not a disobedient tyrant: never too proud to worship Allah or above people or his parents, but humble",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فجمع بين حق الله وحق خلقه، ولهذا نال السلامة من الله في جميع أحواله",
+      "en": "He combined Allah's right and the right of His creation, and so won peace from Allah in all his states",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

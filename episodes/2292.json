@@ -1,0 +1,74 @@
+{
+  "id": 2292,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:42",
+  "ayah_text_ar": "إِذْ قَالَ لِأَبِيهِ يَـٰٓأَبَتِ لِمَ تَعْبُدُ مَا لَا يَسْمَعُ وَلَا يُبْصِرُ وَلَا يُغْنِى عَنكَ شَيْـًٔا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:42, retrieved 2026-12-11.",
+  "translation_en": "[Mention] when he said to his father, \"O my father, why do you worship that which does not hear and does not see and will not benefit you at all?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أبت لم تعبد ما لا يسمع | تفسير مريم (42)",
+  "title_en": "Father, why worship what cannot hear | Tafsir of Maryam (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "مهجنا له عبادة الأوثان ... أي: لم تعبد أصناما، ناقصة في ذاتها، وفي أفعالها، فلا تسمع، ولا تبصر، ولا تملك لعابدها نفعا ولا ضرا ... فهذا برهان جلي دال على أن عبادة الناقص في ذاته وأفعاله مستقبح عقلا وشرعا ... ودل بتنبيهه وإشارته، أن الذي يجب ويحسن عبادة من له الكمال، الذي لا ينال العباد نعمة إلا منه، ولا يدفع عنهم نقمة إلا هو، وهو الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:41, 19:42, 19:43, 19:44, 19:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Meaning that these idols will not benefit you, nor can they protect you from any harm."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ قال لأبيه مقبحا له عبادة الأوثان: يا أبت لم تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئا",
+      "en": "He said to his father, showing him the ugliness of idol worship: father, why worship what neither hears nor sees nor helps you at all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي لم تعبد أصناما ناقصة في ذاتها وأفعالها، لا تسمع ولا تبصر ولا تملك لعابدها نفعا ولا ضرا",
+      "en": "Why worship idols deficient in themselves and their acts, that cannot hear or see or bring their worshipper benefit or harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فهذه الأصنام لا تنفعك ولا تدفع عنك ضرا",
+      "en": "Ibn Kathir: these idols will neither benefit you nor protect you from any harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا برهان جلي على أن عبادة الناقص في ذاته وأفعاله قبيحة عقلا وشرعا",
+      "en": "This is a clear proof that worshipping what is deficient in itself and its acts is ugly by both reason and revelation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودل بإشارته على أن المستحق للعبادة من له الكمال، الذي لا نعمة إلا منه ولا يدفع النقم إلا هو، وهو الله",
+      "en": "He pointed to the One who truly deserves worship: perfect, the only source of blessing and of protection from harm, Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

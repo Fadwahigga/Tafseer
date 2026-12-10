@@ -1,0 +1,68 @@
+{
+  "id": 2282,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:32",
+  "ayah_text_ar": "وَبَرًّۢا بِوَٰلِدَتِى وَلَمْ يَجْعَلْنِى جَبَّارًا شَقِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:32, retrieved 2026-12-11.",
+  "translation_en": "And [made me] dutiful to my mother, and He has not made me a wretched tyrant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وبرا بوالدتي | تفسير مريم (32)",
+  "title_en": "Dutiful to my mother | Tafsir of Maryam (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "ووصاني أيضا، أن أبر والدتي فأحسن إليها غاية الإحسان ... لشرفها وفضلها، ولكونها والدة لها حق الولادة وتوابعها ... أي: متكبرا على الله، مترفعا على عباده ... بل جعلني مطيعا له خاضعا خاشعا متذللا، متواضعا لعباد الله، سعيدا في الدنيا والآخرة، أنا ومن اتبعني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:27, 19:28, 19:29, 19:30, 19:31, 19:32, 19:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "He mentioned this after mentioning obedience to his Lord, Allah. This is because Allah often combines the command to worship Him with obedience to the parents. ... He (Allah) has not made me too proud or arrogant to worship Him, obey Him and be dutiful to my mother, and thus be unblessed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأوصاني أن أبر والدتي فأحسن إليها غاية الإحسان، لشرفها وفضلها وحق ولادتها",
+      "en": "He enjoined me to honour my mother and treat her with utmost kindness, for her honour, her virtue and her right as a mother",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكره بعد طاعة ربه، لأن الله كثيرا ما يقرن الأمر بعبادته ببر الوالدين",
+      "en": "Ibn Kathir: he mentioned it after obedience to his Lord, since Allah often pairs the command to worship Him with duty to parents",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم يجعلني جبارا شقيا: لم يجعلني متكبرا عن عبادته وطاعته وبر أمي، فأشقى بذلك",
+      "en": "He did not make me a wretched tyrant: not too proud to worship Him, obey Him and honour my mother, and so be wretched",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل جعلني مطيعا له خاشعا، متواضعا لعباده، سعيدا في الدنيا والآخرة، أنا ومن اتبعني",
+      "en": "Rather He made me obedient and humble before Him and His servants, happy in this world and the next, I and those who follow me",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

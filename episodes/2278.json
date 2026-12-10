@@ -1,0 +1,68 @@
+{
+  "id": 2278,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:28",
+  "ayah_text_ar": "يَـٰٓأُخْتَ هَـٰرُونَ مَا كَانَ أَبُوكِ ٱمْرَأَ سَوْءٍ وَمَا كَانَتْ أُمُّكِ بَغِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:28, retrieved 2026-12-11.",
+  "translation_en": "O sister [i.e., descendant] of Aaron, your father was not a man of evil, nor was your mother unchaste.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أخت هارون | تفسير مريم (28)",
+  "title_en": "O sister of Harun | Tafsir of Maryam (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "الظاهر، أنه أخ لها حقيقي، فنسبوها إليه، وكانوا يسمون بأسماء الأنبياء وليس هو هارون بن عمران أخا موسى، لأن بينهما قرونا كثيرة ... أي: لم يكن أبواك إلا صالحين سالمين من الشر، وخصوصا هذا الشر، الذي يشيرون إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:27, 19:28, 19:29, 19:30, 19:31, 19:32, 19:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "O one resembling Harun (Aaron) in worship. ... It has also been said that she was related to a righteous man among them whose name was Harun and she was comparable to him in her abstinence and worship. ... referring to the brother of Musa, because she was of his descendants. ... You are from a good, pure family,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أخت هارون: الظاهر عند السعدي أنه أخ لها حقيقي، وكانوا يتسمون بأسماء الأنبياء، وليس هارون أخا موسى، فبينهما قرون",
+      "en": "O sister of Harun: al Sa'di holds he was her real brother, as they named children after prophets, not Harun brother of Musa, centuries earlier",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: يا شبيهة هارون في العبادة، أو نسبة إلى رجل صالح فيهم اسمه هارون، كانت تشبهه في الزهد والعبادة",
+      "en": "It was also said: O you who resemble Harun in worship, or that she was likened to a righteous man among them named Harun in her devotion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال علي بن أبي طلحة والسدي: هارون أخو موسى، لأنها من ذريته، كما يقال: يا أخا تميم",
+      "en": "Ali bin Abi Talhah and as Suddi said it was Harun brother of Musa, as she was of his descendants, like saying O brother of Tamim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ما كان أبوك امرأ سوء وما كانت أمك بغيا: كان أبواك صالحين سالمين من الشر، خصوصا هذا الشر",
+      "en": "Your father was not evil nor your mother unchaste: your parents were righteous and free of evil, especially this one",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

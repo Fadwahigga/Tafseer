@@ -1,0 +1,67 @@
+{
+  "id": 2270,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:20",
+  "ayah_text_ar": "قَالَتْ أَنَّىٰ يَكُونُ لِى غُلَـٰمٌ وَلَمْ يَمْسَسْنِى بَشَرٌ وَلَمْ أَكُ بَغِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:20, retrieved 2026-12-11.",
+  "translation_en": "She said, \"How can I have a boy while no man has touched me and I have not been unchaste?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنى يكون لي غلام | تفسير مريم (20)",
+  "title_en": "How can I have a boy | Tafsir of Maryam (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "فتعجبت من وجود الولد من غير أب ... والولد لا يوجد إلا بذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:16, 19:17, 19:18, 19:19, 19:20, 19:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "In what way would a son be born to me when I do not have a husband and I do not commit any wicked acts ... The Baghiyy is a female fornicator."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فتعجبت من وجود ولد بلا أب، فقالت: أنى يكون لي غلام ولم يمسسني بشر ولم أك بغيا",
+      "en": "She wondered at a child with no father and said: how can I have a boy when no man has touched me and I have not been unchaste",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي كيف يولد لي ولد ولا زوج لي، ولست ممن يقع في الفاحشة",
+      "en": "Ibn Kathir: meaning, how would a son be born to me when I have no husband and commit no indecency",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والولد في العادة لا يوجد إلا بذلك",
+      "en": "For in the normal course a child comes only that way",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والبغي: الزانية",
+      "en": "Baghiyy means an unchaste woman",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

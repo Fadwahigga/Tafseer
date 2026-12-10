@@ -1,0 +1,67 @@
+{
+  "id": 2265,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:15",
+  "ayah_text_ar": "وَسَلَـٰمٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:15, retrieved 2026-12-11.",
+  "translation_en": "And peace be upon him the day he was born and the day he dies and the day he is raised alive.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وسلام عليه يوم ولد | تفسير مريم (15)",
+  "title_en": "Peace on him the day he was born | Tafsir of Maryam (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك يقتضي سلامته من الشيطان، والشر، والعقاب في هذه الأحوال الثلاثة وما بينها ... وأنه سالم من النار والأهوال، ومن أهل دار السلام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:12, 19:13, 19:14, 19:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that he had security and safety in these three circumstances. ... The loneliest that a man will ever feel is in three situations. ... by granting him peace in these situations."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وسلام عليه يوم ولد ويوم يموت ويوم يبعث حيا: سلامة من الشيطان والشر والعقاب في هذه الأحوال الثلاثة وما بينها",
+      "en": "Peace on him the day he was born, dies and is raised: safety from Satan, evil and punishment in these three states and all between",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان له الأمن والسلامة في هذه المواطن الثلاثة",
+      "en": "Ibn Kathir: he had security and safety in these three moments",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال سفيان بن عيينة: أوحش ما يكون الإنسان في ثلاثة مواطن: يوم يولد ويوم يموت ويوم يبعث، فخص الله يحيى بالسلام فيها",
+      "en": "Sufyan bin Uyaynah said man is loneliest at three moments, birth, death and resurrection, and Allah honoured Yahya with peace in each",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو سالم من النار والأهوال، ومن أهل دار السلام",
+      "en": "He is safe from the Fire and the terrors, and among the people of the Home of Peace",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2273,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:23",
+  "ayah_text_ar": "فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ قَالَتْ يَـٰلَيْتَنِى مِتُّ قَبْلَ هَـٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:23, retrieved 2026-12-11.",
+  "translation_en": "And the pains of childbirth drove her to the trunk of a palm tree. She said, \"Oh, I wish I had died before this and was in oblivion, forgotten.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ليتني مت قبل هذا | تفسير مريم (23)",
+  "title_en": "Would that I had died before this | Tafsir of Maryam (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلما قرب ولادها، ألجأها المخاض إلى جذع نخلة ... فلما آلمها وجع الولادة، ووجع الانفراد عن الطعام والشراب، ووجع قلبها من قالة الناس، وخافت عدم صبرها، تمنت أنها ماتت قبل هذا الحادث ... وهذا التمني بناء على ذلك المزعج، وليس في هذه الأمنية خير لها ولا مصلحة، وإنما الخير والمصلحة بتقدير ما حصل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:22, 19:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "She knew that she was going to be tested with the birth, the people would not assist her, and they would not believe her story. ... I wish I had not been created and I was nothing. ... This means something unknown, forgotten and no one knew who I was."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما قرب ولادها ألجأها المخاض إلى جذع نخلة",
+      "en": "When her delivery drew near, labour pains drove her to the trunk of a palm tree",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما آلمها وجع الولادة والانفراد عن الطعام والشراب، ووجع قلبها من كلام الناس، تمنت أنها ماتت قبل ذلك",
+      "en": "Pained by labour, by being alone without food or drink, and by her heart's ache at what people would say, she wished she had died before this",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: علمت أنها ستبتلى بالولادة، وأن الناس لن يعينوها ولن يصدقوا قصتها",
+      "en": "Ibn Kathir: she knew she would be tried by this birth, that people would not help her or believe her story",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكنت نسيا منسيا: قال ابن عباس: ليتني لم أخلق ولم أك شيئا، وقال قتادة: لا يعرف أحد من أنا",
+      "en": "And was in oblivion: Ibn Abbas said, would that I had not been created and were nothing; Qatadah said, unknown, with no one knowing who I was",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا تمن دفعها إليه الكرب، ولم يكن فيه خير لها، وإنما الخير فيما قدره الله",
+      "en": "She wished this out of distress, but there was no good in it for her; the good lay in what Allah had decreed",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

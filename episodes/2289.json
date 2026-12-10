@@ -1,0 +1,75 @@
+{
+  "id": 2289,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:39",
+  "ayah_text_ar": "وَأَنذِرْهُمْ يَوْمَ ٱلْحَسْرَةِ إِذْ قُضِىَ ٱلْأَمْرُ وَهُمْ فِى غَفْلَةٍ وَهُمْ لَا يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:39, retrieved 2026-12-11.",
+  "translation_en": "And warn them, [O Muḥammad], of the Day of Regret, when the matter will be concluded; and [yet], they are in [a state of] heedlessness, and they do not believe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم الحسرة | تفسير مريم (39)",
+  "title_en": "The Day of Regret | Tafsir of Maryam (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "الإنذار هو: الإعلام بالمخوف على وجه الترهيب ... وأحق ما ينذر به ويخوف به العباد، يوم الحسرة حين يقضى الأمر ... حسرة أعظم من فوات رضا الله وجنته، واستحقاق سخطه والنار، على وجه لا يتمكن من الرجوع ... والحال أنهم في الدنيا في غفلة عن هذا الأمر العظيم لا يخطر بقلوبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:38, 19:39, 19:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "death will be brought in the form of a handsome ram and it will be placed between Paradise and the Hellfire. ... O people of Paradise, eternity and no more death, O people of Hellfire, eternity and no more death. ... when the people of Paradise and the people of Hell will be sorted out, and everyone will reach his final abode which he was destined to remain in forever. ... The people of this life are in the state of heedlessness of this life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الإنذار إعلام بالمخوف تحذيرا، وأحق ما ينذر به العباد يوم الحسرة حين يقضى الأمر",
+      "en": "Warning means telling of something feared to deter, and the most fitting thing to warn people of is the Day of Regret when the matter is settled",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: يؤتى بالموت في صورة كبش فيذبح بين الجنة والنار، ويقال: يا أهل الجنة خلود فلا موت، ويا أهل النار خلود فلا موت",
+      "en": "In the Two Sahihs: death is brought as a ram and slaughtered between Paradise and Hell, and it is said: people of Paradise, eternity and no death; people of the Fire, eternity and no death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إذ قضي الأمر: فُصل بين أهل الجنة وأهل النار، وصار كل إلى منزله الذي يخلد فيه",
+      "en": "When the matter is settled: the people of Paradise and of Hell are separated, and each goes to the home where he will remain forever",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا حسرة أعظم من فوات رضا الله وجنته واستحقاق سخطه والنار، حيث لا رجوع ولا استئناف للعمل",
+      "en": "No regret is greater than losing Allah's pleasure and Paradise and earning His anger and the Fire, with no return and no second chance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم في غفلة: قد شغلتهم الدنيا عن هذا الأمر العظيم، وفي الحديث: أهل الدنيا في غفلة الدنيا",
+      "en": "Yet they are heedless: the world keeps this tremendous matter from their hearts; the hadith says the people of this world are in its heedlessness",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
