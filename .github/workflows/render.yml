@@ -70,6 +70,11 @@ jobs:
           else
             N="$(cat state/next_episode.txt)"
           fi
+          # Digits only, no leading zero: printf reads 010 as octal (008) and 'x as a character code,
+          # and the number is pasted into later steps
+          case "$N" in
+            ""|*[!0-9]*|0*) echo "Episode number must be a whole number from 1 (no leading zero), got '$N'." >&2; exit 1 ;;
+          esac
           F="$(printf 'episodes/%03d.json' "$N")"
           if [ ! -f "$F" ]; then
             echo "No episode file $F. Add more episodes to the repo." >&2

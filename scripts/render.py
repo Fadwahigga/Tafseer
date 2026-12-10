@@ -14,6 +14,7 @@ import os
 import subprocess
 import sys
 import textwrap
+import time
 import urllib.error
 import urllib.request
 
@@ -30,6 +31,10 @@ CREDIT_AR = "بيانات القرآن مقدمة من مؤسسة القرآن."
 RECITER_ID = "Alafasy_128kbps"  # folder name on EveryAyah.com
 RECITATION_CREDIT_EN = "Recitation: Mishary Rashid Alafasy (EveryAyah.com)"
 TITLE_SEC = 3.0
+DOWNLOAD_ATTEMPTS = 3
+# upload_youtube.py adds a footer of up to about 250 bytes and then cuts the end of the
+# description at 4900, which would take the sources and credits; stay under it here
+MAX_DESCRIPTION_BYTES = 4600
 
 ARABIC_FONTS = [
     "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf",
@@ -207,16 +212,30 @@ def ayah_keys(ayahs):
     return [(int(surah), a) for a in range(int(first), int(last or first) + 1)]
 
 
+def download(url, path):
+    """One file, with a timeout and three tries (as in render_surahs.py): a stalled connection
+    must not hold the queue until the six-hour job limit."""
+    for attempt in range(1, DOWNLOAD_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r, open(path, "wb") as f:
+                f.write(r.read())
+            if os.path.getsize(path) > 0:
+                return
+            err = "empty file"
+        except (urllib.error.URLError, OSError) as e:
+            err = e
+        if attempt < DOWNLOAD_ATTEMPTS:
+            time.sleep(5 * attempt)
+    raise SystemExit(f"Could not download recitation {url} after {DOWNLOAD_ATTEMPTS} tries: {err}")
+
+
 def fetch_recitation(ayahs, dest_dir):
     """Download the per-ayah MP3s from EveryAyah.com, join them, return (path, seconds)."""
     parts = []
     for surah, ayah in ayah_keys(ayahs):
         url = f"https://everyayah.com/data/{RECITER_ID}/{surah:03d}{ayah:03d}.mp3"
         path = os.path.join(dest_dir, f"{surah:03d}{ayah:03d}.mp3")
-        try:
-            urllib.request.urlretrieve(url, path)
-        except (urllib.error.URLError, OSError) as e:
-            raise SystemExit(f"Could not download recitation {url}: {e}")
+        download(url, path)
         parts.append(path)
     audio = parts[0]
     if len(parts) > 1:
@@ -337,6 +356,16 @@ def build_metadata(ep):
     body.append("This is a condensed summary of the cited tafsirs, not a fatwa. Please read the full sources.")
     body.append("")
     body.append("#Quran #Tafsir #" + "".join(c for c in ep["surah_name_en"] if c.isalnum()))
+
+    def size(lines):  # the first line is the title; the description is the rest
+        return len("\n".join(lines[1:]).encode("utf-8"))
+
+    if size(body) > MAX_DESCRIPTION_BYTES:
+        # A long ayah (2:282 and others): leave its text out of the description, since the video
+        # shows it and the reference line stays, so nothing at the end is cut
+        body.remove(ep["ayah_text_ar"])
+    if size(body) > MAX_DESCRIPTION_BYTES:
+        raise SystemExit(f"Description is {size(body)} bytes, over {MAX_DESCRIPTION_BYTES}")
     return "\n".join(body)
 
 

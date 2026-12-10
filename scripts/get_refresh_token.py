@@ -2,7 +2,7 @@
 """Run this ONCE on your own computer to get a YouTube refresh token.
 
 It opens your browser, you sign in to the Google account that owns the YouTube
-channel and approve upload access, and it prints a refresh token.
+channel and approve upload and manage access, and it prints a refresh token.
 Copy the token into the GitHub secret YT_REFRESH_TOKEN. Do not send it to anyone
 and do not paste it into a chat.
 
@@ -24,7 +24,9 @@ import webbrowser
 
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
-SCOPE = "https://www.googleapis.com/auth/youtube.upload"
+# Both scopes, space separated: upload alone cannot read the channel (the duplicate check in
+# upload_youtube.py), add to the playlist or upload captions
+SCOPE = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
 PORT = 8765
 REDIRECT = f"http://127.0.0.1:{PORT}"
 
