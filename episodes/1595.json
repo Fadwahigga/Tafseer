@@ -1,0 +1,60 @@
+{
+  "id": 1595,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:122",
+  "ayah_text_ar": "وَٱنتَظِرُوٓا۟ إِنَّا مُنتَظِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:122, retrieved 2026-12-10.",
+  "translation_en": "And wait; indeed, we are waiting.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وانتظروا إنا منتظرون | تفسير هود (122)",
+  "title_en": "Wait; we too are waiting | Tafsir of Hud (122)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/11:122/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 11:121, 11:122",
+      "retrieved": "2026-12-10",
+      "excerpt": "وفي هذا تهديد ووعيد لهم ... من الثبات على ديننا وتنفيذ أمر الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:122/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:121, 11:122",
+      "retrieved": "2026-12-10",
+      "excerpt": "Certainly the wrongdoers will not be successful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وانتظروا عاقبة أمرنا، فإنا منتظرون عاقبة أمركم، وفي هذا تهديد ووعيد لهم.",
+      "en": "Wait for how our matter ends, for we are waiting for how yours ends; this is a threat and a warning to them.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فسوف تعلمون من تكون له عاقبة الدار، إنه لا يفلح الظالمون.",
+      "en": "You will come to know whose will be the final home; the wrongdoers will never succeed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "اعملوا على طريقتكم في مقاومة الدعوة وإيذاء الرسول، فإنا عاملون على الثبات على ديننا وتنفيذ أمر الله.",
+      "en": "Go on with your way of resisting the call and harming the Messenger; we go on holding firm to our religion and carrying out Allah's command.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

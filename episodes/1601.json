@@ -1,0 +1,68 @@
+{
+  "id": 1601,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:5",
+  "ayah_text_ar": "قَالَ يَـٰبُنَىَّ لَا تَقْصُصْ رُءْيَاكَ عَلَىٰٓ إِخْوَتِكَ فَيَكِيدُوا۟ لَكَ كَيْدًا ۖ إِنَّ ٱلشَّيْطَـٰنَ لِلْإِنسَـٰنِ عَدُوٌّ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:5, retrieved 2026-12-10.",
+  "translation_en": "He said, \"O my son, do not relate your vision to your brothers or they will contrive against you a plan. Indeed Satan, to man, is a manifest enemy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا قال يعقوب: لا تقصص رؤياك على إخوتك؟ | تفسير يوسف (5)",
+  "title_en": "Why did Yaqub say: do not tell your brothers your dream? | Tafsir of Yusuf (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويسجدون له إكراما وإعظاما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "Ya`qub feared that if Yusuf narrated his vision to any of his brothers, they would envy him ... They might arrange a plot against you that causes your demise. ... seek refuge with Allah from its evil and not tell it to anyone ... for every owner of a blessing is envied."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهم يعقوب من الرؤيا أن إخوته سيخضعون له ويسجدون إكراما وإعظاما، فخشي إن أخبرهم أن يحسدوه.",
+      "en": "Yaqub understood from the dream that his brothers would one day submit to Yusuf and bow to him in honour and esteem, and he feared that if Yusuf told them, they would envy him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال يا بني لا تقصص رؤياك على إخوتك فيكيدوا لك كيدا، أي يدبروا لك مكيدة يكون فيها هلاكك؛ إن الشيطان للإنسان عدو مبين.",
+      "en": "He said: my son, do not tell your dream to your brothers, lest they plot a plot against you, a scheme that brings your ruin; Satan is to man a clear enemy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: إذا رأى أحدكم ما يحب فليحدث به، وإذا رأى ما يكره فليستعذ بالله من شرها ولا يحدث بها أحدا فإنها لن تضره.",
+      "en": "In the hadith: when one of you sees a dream he likes, let him speak of it; if he sees what he dislikes, let him seek refuge in Allah from its evil and tell no one, and it will not harm him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي: استعينوا على قضاء الحوائج بكتمانها، فإن كل ذي نعمة محسود.",
+      "en": "The Prophet said: seek help in fulfilling your needs by keeping them discreet, for every owner of a blessing is envied.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

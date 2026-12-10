@@ -1,0 +1,62 @@
+{
+  "id": 1593,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:120",
+  "ayah_text_ar": "وَكُلًّا نَّقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ ٱلرُّسُلِ مَا نُثَبِّتُ بِهِۦ فُؤَادَكَ ۚ وَجَآءَكَ فِى هَـٰذِهِ ٱلْحَقُّ وَمَوْعِظَةٌ وَذِكْرَىٰ لِلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:120, retrieved 2026-12-10.",
+  "translation_en": "And each [story] We relate to you from the news of the messengers is that by which We make firm your heart. And there has come to you, in this, the truth and an instruction and a reminder for the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا قص الله على نبيه أنباء الرسل؟ | تفسير هود (120)",
+  "title_en": "Why did Allah tell His Prophet the messengers' stories? | Tafsir of Hud (120)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:120/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:120",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويصبر كما صبر أولو العزم من الرسل ... فإن النفوس تأنس بالاقتداء ... ويتذكرون الأمور المحبوبة لله فيفعلونها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:120/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:120",
+      "retrieved": "2026-12-10",
+      "excerpt": "so that you may take an example from your brothers who passed before you of the Messengers. ... This is referring to this Surah itself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكلا نقص عليك من أنباء الرسل ما نثبت به فؤادك، ليطمئن قلبك ويصبر كما صبر أولو العزم من الرسل.",
+      "en": "All that We relate to you of the messengers' news is to make firm your heart, so that it is at peace and endures as the resolute messengers endured.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن النفوس تأنس بالاقتداء وتنشط على الأعمال، ولتأخذ أسوة بإخوانك من الرسل قبلك.",
+      "en": "For souls find comfort in following an example and grow eager for deeds, and so you take your brothers among the earlier messengers as a model.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجاءك في هذه السورة الحق، قاله ابن عباس ومجاهد، وموعظة وذكرى للمؤمنين، يتعظون فيرتدعون عن المكروه ويتذكرون ما يحبه الله فيفعلونه.",
+      "en": "And in this Surah, as Ibn Abbas and Mujahid said, the truth has come to you, and an admonition and reminder for believers, who take heed, refrain from what He dislikes and remember what Allah loves and do it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1598,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:2",
+  "ayah_text_ar": "إِنَّآ أَنزَلْنَـٰهُ قُرْءَٰنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:2, retrieved 2026-12-10.",
+  "translation_en": "Indeed, We have sent it down as an Arabic Qur’ān that you might understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا نزل القرآن بالعربية؟ | تفسير يوسف (2)",
+  "title_en": "Why was the Quran revealed in Arabic? | Tafsir of Yusuf (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:2",
+      "retrieved": "2026-12-10",
+      "excerpt": "أشرف الألسنة، وأبينها ... لتعقلوا حدوده وأصوله وفروعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:1, 12:2, 12:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, the Qur'an is perfect in every respect."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنا أنزلناه قرآنا عربيا، باللسان العربي أشرف الألسنة وأبينها.",
+      "en": "We have sent it down as an Arabic Quran, in the Arabic tongue, the noblest and clearest of languages.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فنزل أشرف الكتب بأشرف اللغات على أشرف الرسل، بسفارة أشرف الملائكة، في أشرف بقاع الأرض، وابتدئ إنزاله في أشرف الشهور وهو رمضان، فكمل من كل الوجوه.",
+      "en": "So the noblest Book came in the noblest language to the noblest Messenger, through the noblest angel, in the noblest land on earth, beginning in the noblest month, Ramadan; it is perfect in every respect.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لعلكم تعقلون حدوده وأصوله وفروعه وأوامره ونواهيه، فتزداد عقولكم بتكرر المعاني الشريفة عليها، فتنتقلون إلى أحوال أعلى وأكمل.",
+      "en": "So that you understand its limits, roots, branches, commands and prohibitions, and your minds grow as noble meanings recur to them, and you rise to higher, more complete states.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

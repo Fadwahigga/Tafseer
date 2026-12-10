@@ -1,0 +1,61 @@
+{
+  "id": 1579,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:106",
+  "ayah_text_ar": "فَأَمَّا ٱلَّذِينَ شَقُوا۟ فَفِى ٱلنَّارِ لَهُمْ فِيهَا زَفِيرٌ وَشَهِيقٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:106, retrieved 2026-12-10.",
+  "translation_en": "As for those who were [destined to be] wretched, they will be in the Fire. For them therein is [violent] exhaling and inhaling.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لهم فيها زفير وشهيق: ما معناهما؟ | تفسير هود (106)",
+  "title_en": "Sighing and wailing in the Fire: what do they mean? | Tafsir of Hud (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "منغمسون في عذابها، مشتد عليهم عقابها ... وهو أشنع الأصوات وأقبحها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:106, 11:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "Az-Zafir is a sound in the throat and Ash-Shahiq is a sound in the chest. ... We seek refuge with Allah from such evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأما الذين شقوا، حصلت لهم الشقاوة والخزي والفضيحة، ففي النار منغمسون في عذابها مشتد عليهم عقابها.",
+      "en": "As for those who are wretched, who earned misery, disgrace and shame, they will be in the Fire, plunged in its torment, its punishment hard upon them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لهم فيها زفير وشهيق؛ قال ابن عباس: الزفير صوت في الحلق والشهيق صوت في الصدر، فزفيرهم إخراج نفسهم وشهيقهم إدخاله، من شدة العذاب.",
+      "en": "Theirs in it is sighing and wailing; Ibn Abbas said: the zafir is a sound in the throat and the shahiq a sound in the chest, their breathing out and breathing in, from the severity of the torment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو أشنع الأصوات وأقبحها، نعوذ بالله من ذلك.",
+      "en": "These are the most hideous and ugly of sounds; we seek refuge in Allah from it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

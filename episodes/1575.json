@@ -1,0 +1,60 @@
+{
+  "id": 1575,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:102",
+  "ayah_text_ar": "وَكَذَٰلِكَ أَخْذُ رَبِّكَ إِذَآ أَخَذَ ٱلْقُرَىٰ وَهِىَ ظَـٰلِمَةٌ ۚ إِنَّ أَخْذَهُۥٓ أَلِيمٌ شَدِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:102, retrieved 2026-12-10.",
+  "translation_en": "And thus is the seizure of your Lord when He seizes the cities while they are committing wrong. Indeed, His seizure is painful and severe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله ليملي للظالم حتى إذا أخذه لم يفلته | تفسير هود (102)",
+  "title_en": "Allah gives the wrongdoer respite, then does not let go | Tafsir of Hud (102)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/11:102/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 11:102",
+      "retrieved": "2026-12-10",
+      "excerpt": "لمخالفتهم أمري وتكذيبهم برسلي ... إنَّ أَخْذه بالعقوبة لأليم موجع شديد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:102/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:102",
+      "retrieved": "2026-12-10",
+      "excerpt": "Verily, Allah gives respite to a wrongdoer until He seizes him and he cannot escape."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكما أخذ الله أهل القرى الظالمة بالعذاب لمخالفتهم أمره وتكذيبهم رسله، يأخذ غيرهم من أهل القرى إذا ظلموا أنفسهم بالكفر والمعصية.",
+      "en": "Just as Allah seized the wrongdoing towns with punishment for defying His command and denying His messengers, He seizes other towns when they wrong themselves by disbelief and sin.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إن أخذه أليم شديد، موجع شديد.",
+      "en": "His seizure is painful and severe, agonising and hard.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين قال النبي: إن الله ليملي للظالم حتى إذا أخذه لم يفلته، ثم قرأ: وكذلك أخذ ربك إذا أخذ القرى وهي ظالمة.",
+      "en": "In the two Sahihs the Prophet said: Allah gives the wrongdoer respite until, when He seizes him, He does not let him escape; then he recited: and such is the seizure of your Lord when He seizes the towns while they do wrong.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

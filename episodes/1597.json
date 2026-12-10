@@ -1,0 +1,60 @@
+{
+  "id": 1597,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:1",
+  "ayah_text_ar": " الٓر ۚ تِلْكَ ءَايَـٰتُ ٱلْكِتَـٰبِ ٱلْمُبِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:1, retrieved 2026-12-10.",
+  "translation_en": "Alif, Lām, Rā. These are the verses of the clear Book.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الر: كيف افتتحت سورة يوسف؟ | تفسير يوسف (1)",
+  "title_en": "Alif Lam Ra: how does Surah Yusuf open? | Tafsir of Yusuf (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:1",
+      "retrieved": "2026-12-10",
+      "excerpt": "البين الواضحة ألفاظه ومعانيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:1, 12:2, 12:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "In the beginning of Surat Al-Baqarah we talked about the separate letters ... explains, clarifies and makes known the unclear matters."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الر، الحروف المقطعة سبق الكلام عليها في أول سورة البقرة.",
+      "en": "Alif Lam Ra: the separate letters were discussed at the start of Surah al-Baqarah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تلك آيات الكتاب المبين، أي البين الواضحة ألفاظه ومعانيه.",
+      "en": "These are the verses of the clear Book, plain and evident in its words and meanings.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهو القرآن الظاهر الواضح الذي يبين ما أشكل ويوضحه ويكشفه.",
+      "en": "It is the clear and manifest Quran, which explains, clarifies and makes known unclear matters.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

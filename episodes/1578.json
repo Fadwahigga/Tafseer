@@ -1,0 +1,61 @@
+{
+  "id": 1578,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:105",
+  "ayah_text_ar": "يَوْمَ يَأْتِ لَا تَكَلَّمُ نَفْسٌ إِلَّا بِإِذْنِهِۦ ۚ فَمِنْهُمْ شَقِىٌّ وَسَعِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:105, retrieved 2026-12-10.",
+  "translation_en": "The Day it comes no soul will speak except by His permission. And among them will be the wretched and the prosperous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمنهم شقي وسعيد: هل نعمل أم الأمر مكتوب؟ | تفسير هود (105)",
+  "title_en": "Some wretched, some happy: do we act, or is it written? | Tafsir of Hud (105)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:105/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "حتى الأنبياء، والملائكة الكرام، لا يشفعون إلا بإذنه ... والسعداء، هم: المؤمنون المتقون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:105/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:103, 11:104, 11:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "and the call of the Messengers will be, \"O Allah, save us, save us. ... But every easy deed was created for its purpose"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم يأت ذلك اليوم لا تكلم نفس إلا بإذنه، حتى الأنبياء والملائكة لا يشفعون إلا بإذنه، ودعوى الرسل يومئذ: اللهم سلم سلم.",
+      "en": "The Day it comes no soul will speak except by His leave; even the prophets and angels intercede only by His leave, and the call of the messengers that Day is: O Allah, save, save.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمنهم شقي وسعيد، فالأشقياء الذين كفروا بالله وكذبوا رسله وعصوا أمره، والسعداء هم المؤمنون المتقون.",
+      "en": "Among them will be the wretched and the happy: the wretched are those who disbelieved in Allah, denied His messengers and disobeyed Him; the happy are the believers who fear Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سأل عمر النبي لما نزلت: أنعمل على شيء قد فرغ منه؟ فقال: على شيء قد فرغ منه يا عمر وجرت به الأقلام، ولكن كل ميسر لما خلق له.",
+      "en": "When it was revealed, Umar asked the Prophet whether it rests on something already settled; he said: on something already settled, Umar, and the pens have written it, but each is eased towards what he was created for.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 1599,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:3",
+  "ayah_text_ar": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ ٱلْقَصَصِ بِمَآ أَوْحَيْنَآ إِلَيْكَ هَـٰذَا ٱلْقُرْءَانَ وَإِن كُنتَ مِن قَبْلِهِۦ لَمِنَ ٱلْغَـٰفِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:3, retrieved 2026-12-10.",
+  "translation_en": "We relate to you, [O Muḥammad], the best of stories in what We have revealed to you of this Qur’ān although you were, before it, among the unaware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا كانت قصص القرآن أحسن القصص؟ | تفسير يوسف (3)",
+  "title_en": "Why are the Quran's stories the best of stories? | Tafsir of Yusuf (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "لصدقها وسلاسة عبارتها ورونق معانيها ... ما كنت تدري ما الكتاب ولا الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:1, 12:2, 12:3",
+      "retrieved": "2026-12-10",
+      "excerpt": "Why not narrate to us stories ... If Musa were living, he would have no choice but to follow me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ابن عباس: قالوا: يا رسول الله لو قصصت علينا، فنزلت: نحن نقص عليك أحسن القصص.",
+      "en": "Ibn Abbas said: they said, Messenger of Allah, if only you would tell us stories; and then this was revealed: We relate to you the best of stories.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أحسن القصص لصدقها وسلاسة عبارتها ورونق معانيها، بما أوحينا إليك هذا القرآن الذي فضلناك به على سائر الأنبياء.",
+      "en": "The best of stories, for their truth, smooth expression and splendid meanings, through Our revealing to you this Quran, by which We favoured you over all the prophets.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن كنت من قبله لمن الغافلين، ما كنت تدري ما الكتاب ولا الإيمان قبل أن يوحي الله إليك.",
+      "en": "And before it you were among the unaware; you did not know what the Book or faith was before Allah revealed to you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما رأى النبي عمر يقرأ كتابا من أهل الكتاب غضب وقال: لقد جئتكم بها بيضاء نقية، ولو كان موسى حيا ما وسعه إلا أن يتبعني.",
+      "en": "When the Prophet saw Umar reading a writing from the People of the Book he grew angry and said: I have brought it to you white and pure; were Musa alive, he would have no choice but to follow me.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

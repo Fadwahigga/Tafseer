@@ -1,0 +1,63 @@
+{
+  "id": 1576,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:103",
+  "ayah_text_ar": "إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّمَنْ خَافَ عَذَابَ ٱلْـَٔاخِرَةِ ۚ ذَٰلِكَ يَوْمٌ مَّجْمُوعٌ لَّهُ ٱلنَّاسُ وَذَٰلِكَ يَوْمٌ مَّشْهُودٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:103, retrieved 2026-12-10.",
+  "translation_en": "Indeed in that is a sign for those who fear the punishment of the Hereafter. That is a Day for which the people will be collected, and that is a Day [which will be] witnessed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك يوم مجموع له الناس وذلك يوم مشهود | تفسير هود (103)",
+  "title_en": "A Day for which mankind is gathered, a Day witnessed | Tafsir of Hud (103)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:103/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:103",
+      "retrieved": "2026-12-10",
+      "excerpt": "لهم العقوبة الدنيوية، والعقوبة الأخروية ... جمعوا لأجل ذلك اليوم، للمجازاة ... يشهده الله وملائكته، وجميع المخلوقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:103/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:103, 11:104, 11:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "This means an admonition and lesson concerning the truthfulness of that which We are promised in the Hereafter. ... This means the first of them and the last of them. ... Who does not wrong anyone even an atom's weight, will judge between them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن في ذلك من أخذه للظالمين لآية لمن خاف عذاب الآخرة، عبرة ودليلا على أن لأهل الظلم عقوبة في الدنيا وعقوبة في الآخرة.",
+      "en": "In His seizing of the wrongdoers is a sign for whoever fears the punishment of the Hereafter: a lesson and proof that wrongdoers face punishment in this world and in the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذلك يوم مجموع له الناس، أولهم وآخرهم، جمعوا للمجازاة وليظهر لهم من عظمة الله وعدله ما يعرفونه به حق المعرفة.",
+      "en": "That is a Day for which mankind is gathered, the first and last of them, gathered for recompense, so that Allah's greatness and justice appear to them and they know Him as He truly is.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك يوم مشهود، يشهده الله وملائكته وجميع المخلوقين، حتى الوحوش والطير والدواب، ثم يحكم بينهم العدل الذي لا يظلم مثقال ذرة.",
+      "en": "And that is a Day witnessed by Allah, His angels and all creation, even wild beasts, birds and livestock; then the Most Just, who wrongs no one an atom's weight, judges between them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

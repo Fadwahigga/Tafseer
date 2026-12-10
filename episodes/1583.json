@@ -1,0 +1,67 @@
+{
+  "id": 1583,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:110",
+  "ayah_text_ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ فَٱخْتُلِفَ فِيهِ ۚ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَقُضِىَ بَيْنَهُمْ ۚ وَإِنَّهُمْ لَفِى شَكٍّ مِّنْهُ مُرِيبٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:110, retrieved 2026-12-10.",
+  "translation_en": "And We had certainly given Moses the Scripture, but it came under disagreement. And if not for a word that preceded from your Lord, it would have been judged between them. And indeed they are, concerning it [i.e., the Qur’ān], in disquieting doubt.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا ذكر اختلاف قوم موسى في كتابهم؟ | تفسير هود (110)",
+  "title_en": "Why mention how Musa's people differed over their Book? | Tafsir of Hud (110)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:110/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:110",
+      "retrieved": "2026-12-10",
+      "excerpt": "اختلفوا فيه اختلافا، أضر بعقائدهم ... وأن يكونوا في شك منه مريب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:110/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:109, 11:110, 11:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, you, Muhammad, have an example in the Prophets who came before you. ... Allah will not punish anyone until the proof has been established against him and a Messenger has been sent to him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد آتينا موسى الكتاب، التوراة الموجبة للاتفاق والاجتماع، فاختلف فيه المنتسبون إليه اختلافا أضر بعقائدهم.",
+      "en": "We gave Musa the Book, the Tawrah, which called for unity and agreement, yet those who claimed it differed over it in a way that harmed their beliefs.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلك يا محمد أسوة بالأنبياء قبلك، فلا تحزن لتكذيبهم.",
+      "en": "So you, Muhammad, have an example in the prophets before you; do not grieve at their denial.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولولا كلمة سبقت من ربك بتأخير العذاب إلى أجل لقضي بينهم؛ ومن الكلمة ألا يعذب أحدا حتى تقوم عليه الحجة ويبعث إليه رسول.",
+      "en": "Were it not for a word that went before from your Lord, delaying the punishment to a set time, it would have been judged between them; part of that word is that He punishes no one until the proof is established and a messenger sent.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا كانت هذه حالهم مع كتابهم، فغير مستغرب أن يكونوا من القرآن في شك مريب.",
+      "en": "If this was how they treated their own Book, it is no surprise that they are in disquieting doubt about the Quran.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

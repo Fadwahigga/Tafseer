@@ -1,0 +1,62 @@
+{
+  "id": 1585,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:112",
+  "ayah_text_ar": "فَٱسْتَقِمْ كَمَآ أُمِرْتَ وَمَن تَابَ مَعَكَ وَلَا تَطْغَوْا۟ ۚ إِنَّهُۥ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:112, retrieved 2026-12-10.",
+  "translation_en": "So remain on a right course as you have been commanded, [you] and those who have turned back with you [to Allāh], and do not transgress. Indeed, He is Seeing of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاستقم كما أمرت: ما الاستقامة وما الطغيان؟ | تفسير هود (112)",
+  "title_en": "Stand firm as commanded: what is steadfastness? | Tafsir of Hud (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:112",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن يستقيموا كما أمروا ... ولا يزيغوا عن ذلك يمنة ولا يسرة ... ففيه ترغيب لسلوك الاستقامة، وترهيب من ضدها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:112, 11:113",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is of the greatest aid for gaining victory over the enemy and confronting the opposition. ... Verily, transgression causes destruction to its practitioner, even if the transgression was directed against a polytheist."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أخبر بعدم استقامة من قبله التي أوجبت اختلافهم، أمر نبيه ومن معه من المؤمنين أن يستقيموا كما أمروا.",
+      "en": "Having told of how earlier peoples failed to stay upright, which led to their division, He commanded His Prophet and the believers with him to stand firm as they were commanded.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيسلكوا ما شرعه الله ويعتقدوا ما أخبر به، ولا يزيغوا عن ذلك يمنة ولا يسرة، وهذا من أعظم العون على النصر على الأعداء.",
+      "en": "Following what Allah legislated and believing what He told, swerving neither right nor left; and this is among the greatest aids to victory over the enemy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تطغوا بمجاوزة ما حده الله، فإن الطغيان يهلك صاحبه ولو كان على مشرك؛ إنه بما تعملون بصير، ففيه ترغيب في الاستقامة وترهيب من ضدها.",
+      "en": "And do not transgress the limits Allah set, for transgression ruins its doer even against an idolater; He sees what you do, an encouragement to steadfastness and a warning against its opposite.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1584,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:111",
+  "ayah_text_ar": "وَإِنَّ كُلًّا لَّمَّا لَيُوَفِّيَنَّهُمْ رَبُّكَ أَعْمَـٰلَهُمْ ۚ إِنَّهُۥ بِمَا يَعْمَلُونَ خَبِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:111, retrieved 2026-12-10.",
+  "translation_en": "And indeed, each [of the believers and disbelievers] - your Lord will fully compensate them for their deeds. Indeed, He is Aware of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن كلا لما ليوفينهم ربك أعمالهم | تفسير هود (111)",
+  "title_en": "Your Lord will repay each of them their deeds in full | Tafsir of Hud (111)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:111/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "فيجازي كلا بما يستحقه ... فلا يخفى عليه شيء من أعمالهم، دقيقها وجليلها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:109, 11:110, 11:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "If they did good deeds, their reward will be good, and if they did evil deeds, their reward will be bad. ... their small deeds and their great deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن كلا لما ليوفينهم ربك أعمالهم، لا بد أن يقضي الله بينهم يوم القيامة بحكمه العدل، فيجازي كلا بما يستحقه.",
+      "en": "Each of them your Lord will repay their deeds in full; Allah will surely judge between them on the Day of Resurrection with His just ruling, rewarding each as he deserves.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يجمع الأولين والآخرين من جميع الأمم، فإن كانت أعمالهم خيرا فجزاؤهم خير، وإن كانت شرا فجزاؤهم شر.",
+      "en": "He will gather the first and last of all nations; if their deeds were good their reward is good, and if evil their reward is evil.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه بما يعملون من خير وشر خبير، لا يخفى عليه شيء من أعمالهم، دقيقها وجليلها.",
+      "en": "He is fully aware of the good and evil they do; nothing of their deeds is hidden from Him, small or great.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

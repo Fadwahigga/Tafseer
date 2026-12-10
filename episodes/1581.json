@@ -1,0 +1,68 @@
+{
+  "id": 1581,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:108",
+  "ayah_text_ar": "۞ وَأَمَّا ٱلَّذِينَ سُعِدُوا۟ فَفِى ٱلْجَنَّةِ خَـٰلِدِينَ فِيهَا مَا دَامَتِ ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ إِلَّا مَا شَآءَ رَبُّكَ ۖ عَطَآءً غَيْرَ مَجْذُوذٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:108, retrieved 2026-12-10.",
+  "translation_en": "And as for those who were [destined to be] prosperous, they will be in Paradise, abiding therein as long as the heavens and the earth endure, except what your Lord should will - a bestowal uninterrupted.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عطاء غير مجذوذ: لماذا ختمت الآية بهذا؟ | تفسير هود (108)",
+  "title_en": "A gift never cut off: why does the verse end so? | Tafsir of Hud (108)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:108/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنه دائم مستمر، غير منقطع بوقت من الأوقات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:108/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "These are the followers of the Messengers. ... Rather, it is something that is dependent upon the will of Allah. ... Someone may think that the mention of Allah's will here means that the pleasure of Paradise may end or change. ... You will remain young and you will never grow old."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الذين سعدوا، أتباع الرسل، ففي الجنة خالدين فيها ما دامت السماوات والأرض إلا ما شاء ربك.",
+      "en": "As for those who are happy, the followers of the messengers, they will be in Paradise, abiding in it as long as heaven and earth endure, except as your Lord wills.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومعنى الاستثناء أن دوام نعيمهم ليس أمرا واجبا بذاته، بل هو موكول إلى مشيئة الله، فله المنة عليهم بالخلود.",
+      "en": "The exception means their everlasting bliss is not necessary in itself but rests on Allah's will; the favour of eternity over them is His.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أكد ذلك بقوله: عطاء غير مجذوذ، أي دائم غير منقطع، لئلا يتوهم أحد بعد ذكر المشيئة أن النعيم ينقطع.",
+      "en": "Then He confirmed it: a gift never cut off, lasting and unbroken, so that no one imagines, after the mention of His will, that the bliss might end.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح يقال: يا أهل الجنة إن لكم أن تحيوا فلا تموتوا أبدا، وأن تشبوا فلا تهرموا أبدا، وأن تصحوا فلا تسقموا أبدا.",
+      "en": "In the Sahih it will be said: people of Paradise, you will live and never die, stay young and never grow old, stay healthy and never fall ill.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
