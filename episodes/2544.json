@@ -1,0 +1,67 @@
+{
+  "id": 2544,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:61",
+  "ayah_text_ar": "قَالُوا۟ فَأْتُوا۟ بِهِۦ عَلَىٰٓ أَعْيُنِ ٱلنَّاسِ لَعَلَّهُمْ يَشْهَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:61, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Then bring him before the eyes of the people that they may testify.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأتوا به على أعين الناس | تفسير الأنبياء (61)",
+  "title_en": "Bring him before the people | Tafsir of Al-Anbya (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي بمرأى منهم ومسمع ... وهذا الذي أراد إبراهيم وقصد أن يكون بيان الحق بمشهد من الناس ... كما قال موسى حين واعد فرعون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:57, 21:58, 21:59, 21:60, 21:61, 21:62, 21:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "so that he could tell this great gathering about the extent of their ignorance ... which could not defend themselves from harm"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا فأتوا به على أعين الناس: بمرأى منهم ومسمع، لعلهم يشهدون عقوبته",
+      "en": "They said: bring him before the eyes of the people, in full view, so they may witness his punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا ما أراده إبراهيم: أن يبين الحق بمشهد من الناس، فتقوم عليهم الحجة",
+      "en": "This is what Ibrahim wanted: to show the truth before everyone, so the proof would stand against them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليبين للجمع جهلهم بعبادة أصنام لا تدفع عن نفسها",
+      "en": "Ibn Kathir: to show the great gathering their ignorance in worshipping idols that cannot defend themselves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال موسى لفرعون: موعدكم يوم الزينة وأن يحشر الناس ضحى",
+      "en": "As Musa told Pharaoh: your appointment is the day of the festival, with people gathered at mid morning",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

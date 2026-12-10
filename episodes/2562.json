@@ -1,0 +1,74 @@
+{
+  "id": 2562,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:79",
+  "ayah_text_ar": "فَفَهَّمْنَـٰهَا سُلَيْمَـٰنَ ۚ وَكُلًّا ءَاتَيْنَا حُكْمًا وَعِلْمًا ۚ وَسَخَّرْنَا مَعَ دَاوُۥدَ ٱلْجِبَالَ يُسَبِّحْنَ وَٱلطَّيْرَ ۚ وَكُنَّا فَـٰعِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:79, retrieved 2026-12-11.",
+  "translation_en": "And We gave understanding of it [i.e., the case] to Solomon, and to each [of them] We gave judgement and knowledge. And We subjected the mountains to exalt [Us], along with David and [also] the birds. And We were doing [that].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ففهمناها سليمان | تفسير الأنبياء (79)",
+  "title_en": "We gave Sulayman understanding | Tafsir of Al-Anbya (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولا يدل ذلك، أن داود لم يفهمه الله في غيرها ... فكان إذا سبح وأثنى على الله، جاوبته الجبال الصم والطيور البهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:78, 21:79, 21:80, 21:81, 21:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah praised Sulayman but He did not condemn Dawud. ... If the judge does his best, studies the case and reaches the right conclusion, he will have two rewards. ... This man has been given one of the wind instruments (nice voices) of the family of Dawud."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكلا آتينا حكما وعلما: فلا يدل على أن داود لم يفهم غيرها",
+      "en": "We made Sulayman understand it, and gave each judgement and knowledge; Dawud was not lacking in other cases",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الحسن البصري: حمد الله سليمان ولم يذم داود",
+      "en": "Al Hasan al Basri: Allah praised Sulayman without blaming Dawud",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: إذا اجتهد الحاكم فأصاب فله أجران، وإن أخطأ فله أجر",
+      "en": "In al Bukhari: a judge who strives and is right gets two rewards, and one who strives and errs gets one",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسخرنا مع داود الجبال يسبحن والطير: لحسن صوته، إذا سبح جاوبته الجبال والطيور",
+      "en": "We made the mountains and birds glorify with Dawud: for his beautiful voice, when he praised, mountains and birds answered",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال النبي ﷺ لأبي موسى: لقد أوتي مزمارا من مزامير آل داود",
+      "en": "The Prophet said of Abu Musa: he has been given one of the sweet voices of the family of Dawud",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

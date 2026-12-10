@@ -1,0 +1,60 @@
+{
+  "id": 2548,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:65",
+  "ayah_text_ar": "ثُمَّ نُكِسُوا۟ عَلَىٰ رُءُوسِهِمْ لَقَدْ عَلِمْتَ مَا هَـٰٓؤُلَآءِ يَنطِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:65, retrieved 2026-12-11.",
+  "translation_en": "Then they reversed themselves, [saying], \"You have already known that these do not speak!\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم نكسوا على رءوسهم | تفسير الأنبياء (65)",
+  "title_en": "Then they relapsed | Tafsir of Al-Anbya (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: انقلب الأمر عليهم، وانتكست عقولهم ... وتأمرنا أن نسألها وأنت تعلم أنها لا تنطق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:64, 21:65, 21:66, 21:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "The people admitted their guilt and confusion,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم نكسوا على رءوسهم: انقلب الأمر عليهم وانتكست عقولهم",
+      "en": "Then they were turned on their heads: things reversed on them and their minds relapsed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقالوا لإبراهيم: لقد علمت ما هؤلاء ينطقون، فكيف تأمرنا أن نسألها",
+      "en": "They told Ibrahim: you know they do not speak, so why tell us to ask them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: أدركت القوم حيرة سوء، فاعترفوا بعجزها",
+      "en": "Qatadah said: the people admitted their guilt and confusion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

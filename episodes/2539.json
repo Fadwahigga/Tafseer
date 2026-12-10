@@ -1,0 +1,67 @@
+{
+  "id": 2539,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:56",
+  "ayah_text_ar": "قَالَ بَل رَّبُّكُمْ رَبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ٱلَّذِى فَطَرَهُنَّ وَأَنَا۠ عَلَىٰ ذَٰلِكُم مِّنَ ٱلشَّـٰهِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:56, retrieved 2026-12-11.",
+  "translation_en": "He said, \"[No], rather, your Lord is the Lord of the heavens and the earth who created them, and I, to that, am of those who testify.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل ربكم رب السماوات والأرض | تفسير الأنبياء (56)",
+  "title_en": "Your Lord is Lord of the heavens and earth | Tafsir of Al-Anbya (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجمع لهم بين الدليل العقلي، والدليل السمعي ... أن الله وحده، الخالق لجميع المخلوقات ... لا يملك نفعا، ولا ضرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:51, 21:52, 21:53, 21:54, 21:55, 21:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, your Lord, beside Whom there is no other god, is the One Who created the heavens and the earth and all that they contain; ... means, and I bear witness that there is no God other than Him and no Lord except Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل ربكم رب السماوات والأرض الذي فطرهن، فجمع الدليل العقلي والسمعي",
+      "en": "Rather your Lord is Lord of the heavens and earth who created them; he gave them both rational and revealed proof",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكل أحد يعلم أن الله وحده الخالق المدبر، فكيف يعبد مخلوق لا يملك نفعا ولا ضرا",
+      "en": "All know Allah alone creates and governs, so how can a creature with no power to benefit or harm be worshipped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ربكم الذي لا إله غيره، خالق السماوات والأرض وما فيهن",
+      "en": "Ibn Kathir: your Lord, besides whom there is no god, created the heavens and earth and all they contain",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنا على ذلكم من الشاهدين: أشهد أنه لا إله غيره ولا رب سواه",
+      "en": "And I am of those who testify to it: I bear witness there is no god and no lord but Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

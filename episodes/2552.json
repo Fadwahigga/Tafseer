@@ -1,0 +1,60 @@
+{
+  "id": 2552,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:69",
+  "ayah_text_ar": "قُلْنَا يَـٰنَارُ كُونِى بَرْدًا وَسَلَـٰمًا عَلَىٰٓ إِبْرَٰهِيمَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:69, retrieved 2026-12-11.",
+  "translation_en": "We [i.e., Allāh] said, \"O fire, be coolness and safety upon Abraham.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا نار كوني بردا وسلاما | تفسير الأنبياء (69)",
+  "title_en": "O fire, be cool and safe | Tafsir of Al-Anbya (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "فانتصر الله لخليله لما ألقوه في النار ... فكانت عليه بردا وسلاما، لم ينله فيها أذى، ولا أحس بمكروه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:68, 21:69, 21:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "Ibrahim would have been harmed by its coldness."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فانتصر الله لخليله، فقال: يا نار كوني بردا وسلاما على إبراهيم",
+      "en": "Allah came to His friend's aid when they threw him into the fire, saying: O fire, be coolness and safety for Ibrahim",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكانت عليه بردا وسلاما، لم ينله فيها أذى ولا أحس بمكروه",
+      "en": "It was cool and safe for him; no harm touched him and he felt nothing unpleasant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس وأبو العالية: لولا قوله وسلاما لآذاه بردها",
+      "en": "Ibn Abbas and Abu al Aliyah said: were it not for and safety, its coldness would have harmed him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

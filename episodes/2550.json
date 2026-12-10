@@ -1,0 +1,60 @@
+{
+  "id": 2550,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:67",
+  "ayah_text_ar": "أُفٍّ لَّكُمْ وَلِمَا تَعْبُدُونَ مِن دُونِ ٱللَّهِ ۖ أَفَلَا تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:67, retrieved 2026-12-11.",
+  "translation_en": "Uff to you and to what you worship instead of Allāh. Then will you not use reason?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أف لكم ولما تعبدون | تفسير الأنبياء (67)",
+  "title_en": "Fie on you and what you worship | Tafsir of Al-Anbya (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ما أضلكم وأخسر صفقتكم ... فلما عدمتم العقل، وارتكبتم الجهل والضلال على بصيرة، صارت البهائم، أحسن حالا منكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:64, 21:65, 21:66, 21:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "He defeated them in argument and left them with no way out."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أف لكم ولما تعبدون من دون الله: ما أضلكم وأخسر صفقتكم",
+      "en": "Fie on you and on what you worship besides Allah: how lost you are, and how losing your bargain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفلا تعقلون: فلما عدمتم العقل وارتكبتم الضلال على بصيرة، صارت البهائم أحسن حالا منكم",
+      "en": "Will you not reason: having lost reason and chosen error knowingly, even beasts are better off than you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فأقام عليهم الحجة وقطع عذرهم",
+      "en": "Ibn Kathir: he beat them in argument and left them no way out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

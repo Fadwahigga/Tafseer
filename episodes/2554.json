@@ -1,0 +1,67 @@
+{
+  "id": 2554,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:71",
+  "ayah_text_ar": "وَنَجَّيْنَـٰهُ وَلُوطًا إِلَى ٱلْأَرْضِ ٱلَّتِى بَـٰرَكْنَا فِيهَا لِلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:71, retrieved 2026-12-11.",
+  "translation_en": "And We delivered him and Lot to the land which We had blessed for the worlds [i.e., peoples].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونجيناه ولوطا | تفسير الأنبياء (71)",
+  "title_en": "We saved him and Lut | Tafsir of Al-Anbya (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك أنه لم يؤمن به من قومه إلا لوط عليه السلام قيل: إنه ابن أخيه ... أي: الشام، فغادر قومه في ... من أرض العراق ... ومن بركة الشام، أن كثيرا من الأنبياء كانوا فيها ... وهو بيت المقدس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:71, 21:72, 21:73, 21:74, 21:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us that He saved Ibrahim from the fire lit by his people, and brought him out from among them, migrating to the land of Ash"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونجيناه ولوطا، ولم يؤمن به من قومه غيره، وقيل هو ابن أخيه",
+      "en": "We saved him and Lut, the only one of his people to believe in him, said to be his nephew",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلى الأرض التي باركنا فيها: الشام، فغادر قومه في بابل من أرض العراق",
+      "en": "To the land We blessed: Greater Syria, leaving his people in Babylon in Iraq",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن بركتها أن كثيرا من الأنبياء كانوا فيها، وفيها بيت المقدس",
+      "en": "Among its blessings: many prophets lived there, and it holds Bayt al Maqdis",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنجاه من النار وأخرجه من بينهم مهاجرا إلى الشام",
+      "en": "Ibn Kathir: He saved him from the fire and took him from among them, emigrating to Greater Syria",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

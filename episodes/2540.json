@@ -1,0 +1,67 @@
+{
+  "id": 2540,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:57",
+  "ayah_text_ar": "وَتَٱللَّهِ لَأَكِيدَنَّ أَصْنَـٰمَكُم بَعْدَ أَن تُوَلُّوا۟ مُدْبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:57, retrieved 2026-12-11.",
+  "translation_en": "And [I swear] by Allāh, I will surely plan against your idols after you have turned and gone away.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتالله لأكيدن أصنامكم | تفسير الأنبياء (57)",
+  "title_en": "By Allah, I will plot against your idols | Tafsir of Al-Anbya (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "أراد أن يريهم بالفعل عجزها ... أي أكسرها على وجه الكيد ... عنها إلى عيد من أعيادهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:57, 21:58, 21:59, 21:60, 21:61, 21:62, 21:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then Ibrahim swore an oath, which some of his people heard, ... when they went out to their festival. ... are you not coming out with us ... I am sick."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أراد أن يريهم عجز أصنامهم، فقال: وتالله لأكيدن أصنامكم، أي أكسرها",
+      "en": "He wanted to show them by action how helpless their idols were, so he said: by Allah, I will plot against your idols, meaning break them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بعد أن تولوا مدبرين عنها إلى عيد من أعيادهم",
+      "en": "After you turn and leave them for one of your festivals",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أقسم وسمعه بعض قومه، أن يكسرها بعد خروجهم إلى عيدهم",
+      "en": "Ibn Kathir: he swore an oath, which some heard, to break them once they went out to their festival",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: لما خرجوا إلى عيدهم قالوا: يا إبراهيم ألا تخرج معنا، قال: إني سقيم",
+      "en": "Ibn Masud said: as they went to their festival they asked, Ibrahim, will you not come; he said: I am sick",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

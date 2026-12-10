@@ -1,0 +1,67 @@
+{
+  "id": 2542,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:59",
+  "ayah_text_ar": "قَالُوا۟ مَن فَعَلَ هَـٰذَا بِـَٔالِهَتِنَآ إِنَّهُۥ لَمِنَ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:59, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Who has done this to our gods? Indeed, he is of the wrongdoers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من فعل هذا بآلهتنا | تفسير الأنبياء (59)",
+  "title_en": "Who did this to our gods | Tafsir of Al-Anbya (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "فحين رأوا ما حل بأصنامهم من الإهانة والخزي ... فرموا إبراهيم بالظلم الذي هم أولى به ... من أفضل مناقبه ومن عدله وتوحيده ... وإنما الظالم من اتخذها آلهة، وقد رأى ما يفعل بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:57, 21:58, 21:59, 21:60, 21:61, 21:62, 21:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "proving that they were not divine and that those who worshipped them were fools,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رأوا إهانة أصنامهم، فقالوا: من فعل هذا بآلهتنا، إنه لمن الظالمين",
+      "en": "They saw the humiliation of their idols and said: who did this to our gods? He is surely a wrongdoer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي ذلك برهان أنها ليست آلهة، وأن عابديها سفهاء",
+      "en": "Ibn Kathir: this proved they were no gods and that those worshipping them were fools",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فرموه بالظلم وهم أولى به، وتكسيره لها من أفضل مناقبه وتوحيده",
+      "en": "They accused him of wrongdoing, though it was theirs; breaking them was among his finest deeds and true monotheism",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما الظالم من اتخذها آلهة وقد رأى ما يفعل بها",
+      "en": "The true wrongdoer is whoever takes them as gods after seeing what was done to them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 2561,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:78",
+  "ayah_text_ar": "وَدَاوُۥدَ وَسُلَيْمَـٰنَ إِذْ يَحْكُمَانِ فِى ٱلْحَرْثِ إِذْ نَفَشَتْ فِيهِ غَنَمُ ٱلْقَوْمِ وَكُنَّا لِحُكْمِهِمْ شَـٰهِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:78, retrieved 2026-12-11.",
+  "translation_en": "And [mention] David and Solomon, when they judged concerning the field - when the sheep of a people overran it [at night], and We were witness to their judgement.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ يحكمان في الحرث | تفسير الأنبياء (78)",
+  "title_en": "When they judged about the field | Tafsir of Al-Anbya (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذ آتاهما الله العلم الواسع والحكم بين العباد ... أي: رعت ليلا ... فقضى فيه داود عليه السلام، بأن الغنم تكون لصاحب الحرث، نظرا إلى تفريط أصحابها ... فينتفع بدرها وصوفها ويقومون على بستان صاحب الحرث، حتى يعود إلى حاله الأولى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:78, 21:79, 21:80, 21:81, 21:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "That crop was grapes, bunches of which were dangling."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكر داود وسليمان، إذ آتاهما الله العلم الواسع والحكم بين العباد",
+      "en": "Remember Dawud and Sulayman, whom Allah gave vast knowledge and judgement among people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "نفشت فيه الغنم ليلا، قال ابن مسعود: كان كرما تدلت عناقيده",
+      "en": "When the people's sheep grazed in it by night; Ibn Masud said it was a vineyard heavy with grapes",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقضى داود بأن الغنم لصاحب الحرث، نظرا إلى تفريط أصحابها",
+      "en": "Dawud ruled the sheep go to the field's owner, given their owners' negligence",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقضى سليمان أن ينتفع صاحب الحرث بالغنم، ويقوم أهلها على الحرث حتى يعود، ثم يترادان",
+      "en": "Sulayman ruled the field's owner uses the sheep while their owners restore the field, then each takes back his own",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2533,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:50",
+  "ayah_text_ar": "وَهَـٰذَا ذِكْرٌ مُّبَارَكٌ أَنزَلْنَـٰهُ ۚ أَفَأَنتُمْ لَهُۥ مُنكِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:50, retrieved 2026-12-11.",
+  "translation_en": "And this [Qur’ān] is a blessed message which We have sent down. Then are you with it unacquainted?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهذا ذكر مبارك أنزلناه | تفسير الأنبياء (50)",
+  "title_en": "A blessed Reminder We sent down | Tafsir of Al-Anbya (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "كونه ذكرا يتذكر به جميع المطالب، من معرفة الله بأسمائه وصفاته وأفعاله ... يقتضي كثرة خيراته ونمائها وزيادتها ... فإن كل خير ونعمة، وزيادة دينية أو دنيوية، أو أخروية، فإنها بسببه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:48, 21:49, 21:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, the Magnificent Qur'an, which falsehood cannot approach, from before it or behind it, ... means, will you deny it when it is the utmost in clarity and truth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذا ذكر مبارك: القرآن، ذكر يتذكر به كل مطلب، من معرفة الله بأسمائه وصفاته وأفعاله",
+      "en": "This is a blessed Reminder: the Quran, recalling every aim, from knowing Allah by His names, attributes and acts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومبارك لكثرة خيراته، فكل خير ونعمة في الدين والدنيا والآخرة فبسببه",
+      "en": "And blessed for its abundant good: every good and blessing in faith, this world and the next comes through it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو القرآن العظيم الذي لا يأتيه الباطل من بين يديه ولا من خلفه",
+      "en": "Ibn Kathir: it is the Magnificent Quran, which falsehood cannot approach from before it or behind it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفأنتم له منكرون: أتنكرونه وهو في غاية الجلاء والصدق",
+      "en": "Will you then deny it: how can you deny it, when it is utterly clear and true",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

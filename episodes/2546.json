@@ -1,0 +1,67 @@
+{
+  "id": 2546,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:63",
+  "ayah_text_ar": "قَالَ بَلْ فَعَلَهُۥ كَبِيرُهُمْ هَـٰذَا فَسْـَٔلُوهُمْ إِن كَانُوا۟ يَنطِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:63, retrieved 2026-12-11.",
+  "translation_en": "He said, \"Rather, this - the largest of them - did it, so ask them, if they should [be able to] speak.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل فعله كبيرهم هذا | تفسير الأنبياء (63)",
+  "title_en": "Rather, this chief of theirs did it | Tafsir of Al-Anbya (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقال إبراهيم والناس شاهدون ... المقصد منه إلزام الخصم وإقامة الحجة عليه ... وكل أحد يدري أنها لا تنطق ولا تتكلم، ولا تنفع ولا تضر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:57, 21:58, 21:59, 21:60, 21:61, 21:62, 21:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "He was hoping that they would admit of their own volition that these idols could not speak ... did not tell lies except on three occasions, two for the sake of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل فعله كبيرهم هذا: قاله والناس شاهدون، ليقيم الحجة عليهم",
+      "en": "Rather, this biggest one did it: he said it before witnesses, to corner them and establish the proof",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاسألوهم إن كانوا ينطقون: وكل أحد يدري أنها لا تنطق ولا تنفع ولا تضر",
+      "en": "Ask them, if they can speak: everyone knows they cannot speak, benefit or harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أراد أن يعترفوا من تلقاء أنفسهم بأنها لا تنطق",
+      "en": "Ibn Kathir: he wanted them to admit of their own accord that the idols cannot speak",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: لم يكذب إبراهيم إلا ثلاثا، اثنتان في ذات الله، منها: بل فعله كبيرهم هذا",
+      "en": "In the Two Sahihs: Ibrahim never lied except three times, two for Allah's sake, one being: rather, this biggest one did it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
