@@ -1,0 +1,67 @@
+{
+  "id": 2591,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:108",
+  "ayah_text_ar": "قُلْ إِنَّمَا يُوحَىٰٓ إِلَىَّ أَنَّمَآ إِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ فَهَلْ أَنتُم مُّسْلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:108, retrieved 2026-12-11.",
+  "translation_en": "Say, \"It is only revealed to me that your god is but one God; so will you be Muslims [in submission to Him]?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فهل أنتم مسلمون | تفسير الأنبياء (108)",
+  "title_en": "Will you then submit | Tafsir of Al-Anbya (108)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:108/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:108",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي لا يستحق العبادة إلا هو ... أي: منقادون لعبوديته مستسلمون لألوهيته ... فإن فعلوا فليحمدوا ربهم على ما منَّ عليهم بهذه النعمة التي فاقت المنن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:108/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:108, 21:109, 21:110, 21:111, 21:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, will you then follow that and submit to it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل إنما يوحى إلي أنما إلهكم إله واحد، لا يستحق العبادة إلا هو",
+      "en": "Say: it is revealed to me that your God is one God; none but He deserves worship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل أنتم مسلمون: منقادون لعبوديته مستسلمون لألوهيته",
+      "en": "So will you submit: yielding to His worship and surrendering to His divinity",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أفتتبعون ذلك وتنقادون له",
+      "en": "Ibn Kathir: will you then follow this and submit to it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن فعلوا فليحمدوا ربهم على هذه النعمة التي فاقت المنن",
+      "en": "If they do, let them praise their Lord for this blessing above all others",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

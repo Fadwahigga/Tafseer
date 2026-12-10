@@ -1,0 +1,67 @@
+{
+  "id": 2564,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:81",
+  "ayah_text_ar": "وَلِسُلَيْمَـٰنَ ٱلرِّيحَ عَاصِفَةً تَجْرِى بِأَمْرِهِۦٓ إِلَى ٱلْأَرْضِ ٱلَّتِى بَـٰرَكْنَا فِيهَا ۚ وَكُنَّا بِكُلِّ شَىْءٍ عَـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:81, retrieved 2026-12-11.",
+  "translation_en": "And to Solomon [We subjected] the wind, blowing forcefully, proceeding by his command toward the land which We had blessed. And We are ever, of all things, Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولسليمان الريح عاصفة | تفسير الأنبياء (81)",
+  "title_en": "And for Sulayman, the strong wind | Tafsir of Al-Anbya (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: سخرناها ... أي: سريعة في مرورها ... غدوها شهر ورواحها شهر ... وهي أرض الشام، حيث كان مقره ... قد أحاط علمنا بجميع الأشياء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:78, 21:79, 21:80, 21:81, 21:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "So, We subjected to him the wind; it blew gently by his order whithersoever he willed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولسليمان الريح عاصفة: سخرناها سريعة في مرورها، تجري بأمره",
+      "en": "And to Sulayman the strong wind: We subjected it, swift in its course, blowing by his command",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "غدوها شهر ورواحها شهر، إلى الأرض المباركة، وهي الشام حيث كان مقره",
+      "en": "A month's journey by morning and a month's by evening, to the land We blessed, Greater Syria, where he lived",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما قال: فسخرنا له الريح تجري بأمره رخاء حيث أصاب",
+      "en": "Ibn Kathir: as He said, We subjected the wind to him, blowing gently by his order wherever he willed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكنا بكل شيء عالمين: أحاط علمنا بكل شيء",
+      "en": "And We know all things: Our knowledge encompasses everything",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

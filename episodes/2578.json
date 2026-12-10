@@ -1,0 +1,60 @@
+{
+  "id": 2578,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:95",
+  "ayah_text_ar": "وَحَرَٰمٌ عَلَىٰ قَرْيَةٍ أَهْلَكْنَـٰهَآ أَنَّهُمْ لَا يَرْجِعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:95, retrieved 2026-12-11.",
+  "translation_en": "And it is prohibited to [the people of] a city which We have destroyed that they will [ever] return",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنهم لا يرجعون | تفسير الأنبياء (95)",
+  "title_en": "They will not return | Tafsir of Al-Anbya (95)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:95/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:95",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يمتنع على القرى المهلكة المعذبة، الرجوع إلى الدنيا، ليستدركوا ما فرطوا فيه ... فليحذر المخاطبون، أن يستمروا على ما يوجب الإهلاك ... وليقلعوا وقت الإمكان والإدراك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:95, 21:96, 21:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "it has been decreed that the people of each township that has been destroyed will never return to this world before the Day of Resurrection,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحرام على قرية أهلكناها: يمتنع على القرى المهلكة الرجوع إلى الدنيا لتستدرك ما فرطت",
+      "en": "It is forbidden for a town We destroyed: destroyed towns can never return to this world to make up what they lost",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: حرام أي واجب، قضي ألا يرجعوا قبل يوم القيامة",
+      "en": "Ibn Abbas said: forbidden means decreed; it is ruled they will not return to this world before Resurrection Day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فليحذر المخاطبون ما يوجب الهلاك، وليقلعوا وقت الإمكان",
+      "en": "So let those addressed beware of persisting in what brings destruction, and stop while they still can",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

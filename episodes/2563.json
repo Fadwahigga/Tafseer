@@ -1,0 +1,74 @@
+{
+  "id": 2563,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:80",
+  "ayah_text_ar": "وَعَلَّمْنَـٰهُ صَنْعَةَ لَبُوسٍ لَّكُمْ لِتُحْصِنَكُم مِّنۢ بَأْسِكُمْ ۖ فَهَلْ أَنتُمْ شَـٰكِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:80, retrieved 2026-12-11.",
+  "translation_en": "And We taught him the fashioning of coats of armor to protect you from your [enemy in] battle. So will you then be grateful?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وعلمناه صنعة لبوس لكم | تفسير الأنبياء (80)",
+  "title_en": "We taught him to make armour | Tafsir of Al-Anbya (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: علم الله داود عليه السلام، صنعة الدروع، فهو أول من صنعها وعلمها ... أي: هي وقاية لكم، وحفظ عند الحرب، واشتداد البأس ... نعمة الله عليكم، حيث أجراها على يد عبده داود ... ويحتمل أن تعليم الله له، على جاري العادة ... لأن الله امتن بذلك على العباد وأمرهم بشكرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:78, 21:79, 21:80, 21:81, 21:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "Qatadah said that before that, they used to wear plated armor; he was the first one to make rings of chain"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "علم الله داود صنعة الدروع، فهو أول من صنعها وعلمها",
+      "en": "Allah taught Dawud to make coats of armour; he was the first to make them and teach the craft",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: كانوا قبله يلبسون الصفائح، فهو أول من صنع الدروع من الحلق",
+      "en": "Qatadah said: before him they wore plated armour; he was the first to make armour of rings",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لتحصنكم من بأسكم: وقاية لكم وحفظ عند الحرب واشتداد البأس",
+      "en": "To protect you in your battles: a shield and safeguard in war and fierce fighting",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل أنتم شاكرون نعمة الله التي أجراها على يد عبده داود",
+      "en": "So will you be grateful for Allah's favour, which He brought about through His servant Dawud",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ورجح السعدي أن تعليمه كان بأسباب معروفة كإذابة الحديد، لأن الله امتن به على العباد",
+      "en": "Al Sa'di favoured that he was taught through known means like melting iron, since Allah counts it as a favour to all people",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

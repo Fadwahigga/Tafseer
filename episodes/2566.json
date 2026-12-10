@@ -1,0 +1,74 @@
+{
+  "id": 2566,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:83",
+  "ayah_text_ar": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:83, retrieved 2026-12-11.",
+  "translation_en": "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and You are the most merciful of the merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أني مسني الضر | تفسير الأنبياء (83)",
+  "title_en": "Harm has touched me | Tafsir of Al-Anbya (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "حين ابتلاه، ببلاء شديد، فوجده صابرا راضيا عنه ... واشتد به البلاء، ومات أهله، وذهب ماله، فنادى ربه ... فتوسل إلى الله بالإخبار عن حال نفسه، وأنه بلغ الضر منه كل مبلغ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:83, 21:84, 21:85, 21:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "and the trials that struck him, affecting his wealth, children and physical health. ... losing every thing he had. ... The people who are tested the most severely are the Prophets, then the righteous, then the next best and the next best"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكر أيوب حين ابتلاه الله ببلاء شديد، فوجده صابرا راضيا",
+      "en": "Remember Ayyub, whom Allah tested with severe affliction and found patient and content",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ابتلي في ماله وولده وجسده، فذهب كل ما كان له",
+      "en": "Ibn Kathir: he was tested in his wealth, children and body, losing everything he had",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومات أهله وذهب ماله، فنادى: أني مسني الضر وأنت أرحم الراحمين",
+      "en": "As the trial grew, his family died and wealth vanished, and he called: harm has touched me, and You are the Most Merciful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: أشد الناس بلاء الأنبياء، ثم الصالحون، ثم الأمثل فالأمثل",
+      "en": "In the hadith: the most severely tested people are the prophets, then the righteous, then the next best and so on",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتوسل إلى الله بذكر حاله، وأن الضر بلغ منه كل مبلغ",
+      "en": "He sought Allah's help by describing his state, and how harm had reached its limit in him",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

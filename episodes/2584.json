@@ -1,0 +1,67 @@
+{
+  "id": 2584,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:101",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ سَبَقَتْ لَهُم مِّنَّا ٱلْحُسْنَىٰٓ أُو۟لَـٰٓئِكَ عَنْهَا مُبْعَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:101, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those for whom the best [reward] has preceded from Us - they are from it far removed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبقت لهم منا الحسنى | تفسير الأنبياء (101)",
+  "title_en": "The best has gone before for them | Tafsir of Al-Anbya (101)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:101/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:101",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأما المسيح، وعزير، والملائكة ونحوهم، ممن عبد من الأولياء، فإنهم لا يعذبون فيها ... أي: سبقت لهم سابقة السعادة في علم الله ... وفي تيسيرهم في الدنيا لليسرى والأعمال الصالحة ... فلا يدخلونها، ولا يكونون قريبا منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:101/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:100, 21:101, 21:102, 21:103, 21:98, 21:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "How could this be applied to Al ... and others who did righteous deeds and did not accept the worship of those who worshipped them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أما المسيح وعزير والملائكة ونحوهم ممن عبد من الأولياء، فلا يعذبون",
+      "en": "As for the Messiah, Uzayr, the angels and other righteous ones who were worshipped, they are not punished",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الذين سبقت لهم منا الحسنى: سبقت لهم السعادة في علم الله، فيسروا للأعمال الصالحة",
+      "en": "Those for whom the best has gone before from Us: happiness was decreed in Allah's knowledge, and good deeds made easy for them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك عنها مبعدون: لا يدخلونها ولا يقربون منها",
+      "en": "They are kept far from it: never entering it or coming near",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كيف تتناول الآية المسيح وعزيرا، وقد عملوا صالحا ولم يرضوا عبادة من عبدهم",
+      "en": "Ibn Kathir: how could the verse include the Messiah and Uzayr, who did good and never accepted being worshipped",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,75 @@
+{
+  "id": 2570,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:87",
+  "ayah_text_ar": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:87, retrieved 2026-12-11.",
+  "translation_en": "And [mention] the man of the fish [i.e., Jonah], when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا إله إلا أنت سبحانك | تفسير الأنبياء (87)",
+  "title_en": "None has the right to be worshipped but You | Tafsir of Al-Anbya (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "ذا النون وهو: يونس، أي: صاحب النون، وهي الحوت ... والظاهر أن عجلته ومغاضبته لقومه وخروجه من بين أظهرهم قبل أن يأمره الله بذلك ... فأقر لله تعالى بكمال الألوهية، ونزهه عن كل نقص ... واعترف بظلم نفسه وجنايته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:87, 21:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "was sent by Allah to the people of Nineveh, which was a town in the area of Mawsil in northern Iraq. ... meaning, constrict him in the belly of the fish. Something similar to this was reported from Ibn ... Mujahid, ... The darkness of the belly of the fish, the darkness of the sea and the darkness of the night."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذو النون يونس صاحب الحوت، أرسله الله إلى أهل نينوى من أرض الموصل",
+      "en": "Remember Dhul Nun, Yunus of the whale, whom Allah sent to the people of Nineveh near Mosul",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم يؤمنوا، فذهب مغاضبا لقومه، وخرج من بينهم قبل أن يأمره الله",
+      "en": "They did not believe, so he left in anger at his people, departing before Allah commanded him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فظن أن لن نقدر عليه: لن نضيق عليه في بطن الحوت، قاله ابن عباس",
+      "en": "He thought We would not constrain him: not confine him in the whale's belly, as Ibn Abbas and Mujahid said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنادى في الظلمات: ظلمة الحوت وظلمة البحر وظلمة الليل، قاله ابن مسعود",
+      "en": "He called out in the darknesses: Ibn Masud said, of the whale's belly, of the sea and of the night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا إله إلا أنت سبحانك إني كنت من الظالمين: أقر بكمال الألوهية، ونزهه، واعترف بظلم نفسه",
+      "en": "None is worshipped but You, glory be to You, I was a wrongdoer: affirming His divinity, exalting Him and confessing his wrong",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

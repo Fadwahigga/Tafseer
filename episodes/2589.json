@@ -1,0 +1,67 @@
+{
+  "id": 2589,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:106",
+  "ayah_text_ar": "إِنَّ فِى هَـٰذَا لَبَلَـٰغًا لِّقَوْمٍ عَـٰبِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:106, retrieved 2026-12-11.",
+  "translation_en": "Indeed, in this [Qur’ān] is notification for a worshipping people.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لبلاغا لقوم عابدين | تفسير الأنبياء (106)",
+  "title_en": "A message for a worshipping people | Tafsir of Al-Anbya (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:106",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يتبلغون به في الوصول إلى ربهم، وإلى دار كرامته ... لأنه الكفيل بمعرفة ربهم، بأسمائه، وصفاته ... فمن لم يغنه القرآن، فلا أغناه الله، ومن لا يكفيه، فلا كفاه الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:105, 21:106, 21:107",
+      "retrieved": "2026-12-11",
+      "excerpt": "there is a plain Message which is beneficial and is sufficient for a people who worship Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن في هذا لبلاغا لقوم عابدين: يتبلغون به إلى ربهم وإلى دار كرامته",
+      "en": "In this is a message for a worshipping people: by it they reach their Lord and His home of honour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيه بلاغ نافع كاف لمن عبد الله بما شرع ويحب ويرضى",
+      "en": "Ibn Kathir: it holds a beneficial, sufficient message for those who worship Allah as He prescribed, loves and accepts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو الكفيل بمعرفة ربهم بأسمائه وصفاته، المبين للمأمورات والمنهيات",
+      "en": "It guarantees knowing their Lord by His names and attributes, and makes clear what is commanded and forbidden",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن لم يغنه القرآن فلا أغناه الله، ومن لا يكفيه فلا كفاه الله",
+      "en": "Whoever the Quran does not enrich, Allah will not enrich; whoever it does not suffice, Allah will not suffice",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

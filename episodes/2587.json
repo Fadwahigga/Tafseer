@@ -1,0 +1,67 @@
+{
+  "id": 2587,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:104",
+  "ayah_text_ar": "يَوْمَ نَطْوِى ٱلسَّمَآءَ كَطَىِّ ٱلسِّجِلِّ لِلْكُتُبِ ۚ كَمَا بَدَأْنَآ أَوَّلَ خَلْقٍ نُّعِيدُهُۥ ۚ وَعْدًا عَلَيْنَآ ۚ إِنَّا كُنَّا فَـٰعِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:104, retrieved 2026-12-11.",
+  "translation_en": "The Day when We will fold the heaven like the folding of a [written] sheet for the records. As We began the first creation, We will repeat it. [That is] a promise binding upon Us. Indeed, We will do it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم نطوي السماء | تفسير الأنبياء (104)",
+  "title_en": "The Day We fold up the heaven | Tafsir of Al-Anbya (104)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:104/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "كما يطوي الكاتب للسجل أي: الورقة المكتوب فيها ... فكما ابتدأنا خلقهم، ولم يكونوا شيئا، كذلك نعيدهم بعد موتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "But the correct view as narrated from Ibn ... is that As ... You will be gathered before Allah barefoot, naked and uncircumcised."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم نطوي السماء كطي السجل للكتب: يطوي السماوات على عظمها كما يطوي الكاتب الورقة",
+      "en": "The Day We fold the heaven like a scroll folded for writings: rolling up the vast heavens as a scribe rolls a page",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الصحيح عن ابن عباس أن السجل هو الكتاب، وقول من قال إنه ملك ليس بصحيح",
+      "en": "Ibn Kathir: the sound view from Ibn Abbas is that sijill means the written record, not an angel as some said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما بدأنا أول خلق نعيده: فكما خلقناهم من عدم، نعيدهم بعد موتهم",
+      "en": "As We began the first creation, We will repeat it: as We created them from nothing, We will bring them back after death",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: إنكم محشورون إلى الله حفاة عراة غرلا، كما بدأنا أول خلق نعيده",
+      "en": "In the Two Sahihs: you will be gathered to Allah barefoot, naked and uncircumcised; as We began the first creation, We repeat it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
