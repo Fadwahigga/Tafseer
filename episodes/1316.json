@@ -1,0 +1,68 @@
+{
+  "id": 1316,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:81",
+  "ayah_text_ar": "فَرِحَ ٱلْمُخَلَّفُونَ بِمَقْعَدِهِمْ خِلَـٰفَ رَسُولِ ٱللَّهِ وَكَرِهُوٓا۟ أَن يُجَـٰهِدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ وَقَالُوا۟ لَا تَنفِرُوا۟ فِى ٱلْحَرِّ ۗ قُلْ نَارُ جَهَنَّمَ أَشَدُّ حَرًّا ۚ لَّوْ كَانُوا۟ يَفْقَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:81, retrieved 2026-12-10.",
+  "translation_en": "Those who remained behind rejoiced in their staying [at home] after [the departure of] the Messenger of Allāh and disliked to strive with their wealth and their lives in the cause of Allāh and said, \"Do not go forth in the heat.\" Say, \"The fire of Hell is more intense in heat\" - if they would but understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أي حر أشد: حر الصيف أم نار جهنم؟ | تفسير التوبة (81)",
+  "title_en": "Which heat is worse: summer or the fire of Hell? | Tafsir of At-Tawbah (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا قدر زائد على مجرد التخلف ... حزنوا على تخلفهم وتأسفوا غاية الأسف ... فقدموا راحة قصيرة منقضية على الراحة الأبدية التامة ... لما آثروا ما يفنى على ما يبقى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:81, 9:82",
+      "retrieved": "2026-12-10",
+      "excerpt": "The fire that the son of Adam kindles is but one part of seventy parts of the Fire of Jahannam."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى مبينا تبجح المنافقين بتخلفهم وعدم مبالاتهم بذلك: فرح المخلفون بمقعدهم خلاف رسول الله، وهذا قدر زائد على مجرد التخلف، فإنه تخلف محرم وزيادة رضا بالمعصية وتبجح بها.",
+      "en": "Allah exposes the hypocrites' gloating over staying behind and their indifference to it: those left behind rejoiced at sitting at home after the Messenger left, which goes beyond mere absence: a forbidden absence, plus contentment with the sin and boasting of it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكرهوا أن يجاهدوا بأموالهم وأنفسهم، بخلاف المؤمنين الذين إذا تخلفوا ولو لعذر حزنوا وتأسفوا غاية الأسف، ويحبون أن يجاهدوا لما في قلوبهم من الإيمان.",
+      "en": "They hated to strive with their wealth and lives, unlike the believers, who, if they stay behind even with an excuse, grieve and regret it to the utmost, and long to strive for the faith in their hearts.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقالوا لا تنفروا في الحر، فقدموا راحة قصيرة منقضية على الراحة الأبدية التامة، وحذروا من الحر الذي يقي منه الظلال ويذهبه البكر والآصال على الحر الشديد الذي لا يقادر قدره وهو النار الحامية.",
+      "en": "They said: do not march in the heat; so they preferred a brief passing comfort to perfect everlasting rest, and shrank from a heat that shade wards off and morning and evening dispel, rather than from the fierce heat beyond all measure, the blazing Fire.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل نار جهنم أشد حرا لو كانوا يفقهون، لما آثروا ما يفنى على ما يبقى ولما فروا من المشقة الخفيفة المنقضية إلى المشقة الشديدة الدائمة؛ وقال النبي: نار بني آدم التي توقدونها جزء من سبعين جزءا من نار جهنم.",
+      "en": "Say: the fire of Hell is fiercer in heat, if only they understood; had they understood they would not have preferred what perishes to what endures, nor fled a light passing hardship into a severe, lasting one; the Prophet said: the fire the sons of Adam kindle is one part of seventy parts of the Fire of Hell.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

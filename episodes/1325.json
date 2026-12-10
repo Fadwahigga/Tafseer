@@ -1,0 +1,62 @@
+{
+  "id": 1325,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:90",
+  "ayah_text_ar": "وَجَآءَ ٱلْمُعَذِّرُونَ مِنَ ٱلْأَعْرَابِ لِيُؤْذَنَ لَهُمْ وَقَعَدَ ٱلَّذِينَ كَذَبُوا۟ ٱللَّهَ وَرَسُولَهُۥ ۚ سَيُصِيبُ ٱلَّذِينَ كَفَرُوا۟ مِنْهُمْ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:90, retrieved 2026-12-10.",
+  "translation_en": "And those with excuses among the bedouins came to be permitted [to remain], and they who had lied to Allāh and His Messenger sat [at home]. There will strike those who disbelieved among them a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من المعذرون من الأعراب ومن القاعدون؟ | تفسير التوبة (90)",
+  "title_en": "Who were the bedouins with excuses, and who simply sat? | Tafsir of At-Tawbah (90)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:90/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:90",
+      "retrieved": "2026-12-10",
+      "excerpt": "غير مبالين في الاعتذار لجفائهم وعدم حيائهم ... ومن عادته أن يعذر من له عذر ... ثم توعدهم بقوله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:90",
+      "retrieved": "2026-12-10",
+      "excerpt": "and did not ask for permission for it ... and Allah warned them of painful punishment"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجاء المعذرون من الأعراب ليؤذن لهم أي جاء الذين تهاونوا وقصروا منهم في الخروج لأجل أن يؤذن لهم في ترك الجهاد، غير مبالين في الاعتذار لجفائهم وعدم حيائهم.",
+      "en": "Those with excuses among the bedouins came to be given leave: those of them who were slack and fell short in going out came so they might be excused from jihad, careless in their excuses for their coarseness and lack of shame.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويحتمل أن معنى المعذرين الذين لهم عذر، أتوا إلى رسول الله ليعذرهم، ومن عادته أن يعذر من له عذر؛ وقعد الذين كذبوا الله ورسوله في دعواهم الإيمان فلم يأتوا ولم يستأذنوا أصلا.",
+      "en": "Or the ones with excuses may mean those who had a real excuse and came to the Messenger to be excused, and it was his way to excuse whoever had one; while those who lied to Allah and His Messenger in claiming faith simply sat, neither coming nor asking leave at all.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "سيصيب الذين كفروا منهم عذاب أليم في الدنيا والآخرة؛ فالأعراب فيهم من اعتذر بعذر ومن قعد بلا عذر، والوعيد نازل بمن كفر منهم.",
+      "en": "A painful punishment will strike those of them who disbelieved, in this world and the next; among the bedouins some came with excuses and some sat with none, and the threat falls on those of them who disbelieved.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

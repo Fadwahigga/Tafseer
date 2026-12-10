@@ -1,0 +1,61 @@
+{
+  "id": 1315,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:80",
+  "ayah_text_ar": "ٱسْتَغْفِرْ لَهُمْ أَوْ لَا تَسْتَغْفِرْ لَهُمْ إِن تَسْتَغْفِرْ لَهُمْ سَبْعِينَ مَرَّةً فَلَن يَغْفِرَ ٱللَّهُ لَهُمْ ۚ ذَٰلِكَ بِأَنَّهُمْ كَفَرُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْفَـٰسِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:80, retrieved 2026-12-10.",
+  "translation_en": "Ask forgiveness for them, [O Muḥammad], or do not ask forgiveness for them. If you should ask forgiveness for them seventy times - never will Allāh forgive them. That is because they disbelieved in Allāh and His Messenger, and Allāh does not guide the defiantly disobedient people.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا لا يغفر الله للمنافقين ولو استغفر لهم سبعين مرة؟ | تفسير التوبة (80)",
+  "title_en": "Why no forgiveness even after seventy pleas? | Tafsir of At-Tawbah (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:80",
+      "retrieved": "2026-12-10",
+      "excerpt": "على وجه المبالغة، وإلا، فلا مفهوم لها ... والكافر لا ينفعه الاستغفار ولا العمل ما دام كافرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:80",
+      "retrieved": "2026-12-10",
+      "excerpt": "for Arabs use this number when they exaggerate, not that they actually mean seventy or more than seventy. ... Verily, I will ask Allah to forgive them seventy times and seventy more and seventy more."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استغفر لهم أو لا تستغفر لهم إن تستغفر لهم سبعين مرة فلن يغفر الله لهم؛ والسبعون على وجه المبالغة وإلا فلا مفهوم لها، فالعرب تذكر هذا العدد للمبالغة لا لإرادة سبعين بعينها.",
+      "en": "Ask forgiveness for them or do not: if you asked forgiveness for them seventy times Allah would never forgive them; seventy is said for emphasis and has no literal bound, for the Arabs use this number when they exaggerate, not meaning exactly seventy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم ذكر السبب المانع: ذلك بأنهم كفروا بالله ورسوله، والكافر لا ينفعه الاستغفار ولا العمل ما دام كافرا؛ والله لا يهدي القوم الفاسقين الذين يأتيهم الحق فيردونه.",
+      "en": "Then He gave the reason that bars it: they disbelieved in Allah and His Messenger, and no plea or deed avails a disbeliever while he remains one; Allah does not guide the corrupt, who meet the truth and reject it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الشعبي: لما مات عبد الله بن أبي جاء ابنه إلى النبي فصلى عليه، فقيل: أتصلي عليه وهو منافق؟ فقال: إن الله قال: إن تستغفر لهم سبعين مرة، ولأستغفرن لهم سبعين وسبعين وسبعين.",
+      "en": "Al-Shabi said: when Abdullah ibn Ubayy died his son came to the Prophet, who prayed over him and was asked: do you pray over him when he is a hypocrite? He said: Allah said, if you ask seventy times; I will ask forgiveness for them seventy, and seventy, and seventy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

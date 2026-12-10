@@ -1,0 +1,68 @@
+{
+  "id": 1308,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:73",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ جَـٰهِدِ ٱلْكُفَّارَ وَٱلْمُنَـٰفِقِينَ وَٱغْلُظْ عَلَيْهِمْ ۚ وَمَأْوَىٰهُمْ جَهَنَّمُ ۖ وَبِئْسَ ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:73, retrieved 2026-12-10.",
+  "translation_en": "O Prophet, fight against the disbelievers and the hypocrites and be harsh upon them. And their refuge is Hell, and wretched is the destination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف يجاهد الكفار والمنافقون؟ | تفسير التوبة (73)",
+  "title_en": "How are disbelievers and hypocrites striven against? | Tafsir of At-Tawbah (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:73",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا الجهاد يدخل فيه الجهاد باليد، والجهاد بالحجة واللسان ... فإنه يجاهد بالحجة والبرهان ويبين له محاسن الإسلام، ومساوئ الشرك والكفر ... مقرهم الذي لا يخرجون منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:73, 9:74",
+      "retrieved": "2026-12-10",
+      "excerpt": "to strive against the hypocrites with the tongue and annulled lenient treatment of them. ... With the hand, or at least have a stern face with them. ... Allah causes punishment of the disbelievers and hypocrites with all of these methods in various conditions and situations"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى لنبيه: يا أيها النبي جاهد الكفار والمنافقين أي بالغ في جهادهم والغلظة عليهم حيث اقتضت الحال الغلظة؛ وهذا الجهاد يدخل فيه الجهاد باليد والجهاد بالحجة واللسان.",
+      "en": "Allah says to His Prophet: O Prophet, strive against the disbelievers and the hypocrites, exerting yourself against them and being harsh where the situation calls for harshness; this striving includes jihad by hand and jihad by argument and tongue.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن بارز منهم بالمحاربة فيجاهد باليد واللسان والسيف والبيان، ومن كان مذعنا للإسلام بذمة أو عهد فإنه يجاهد بالحجة والبرهان ويبين له محاسن الإسلام ومساوئ الشرك والكفر.",
+      "en": "Whoever openly makes war is fought by hand and tongue, sword and clear speech; whoever submits to Islam under protection or treaty is striven against with proof and argument, shown the beauties of Islam and the ugliness of idolatry and disbelief.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: أمر الله نبيه بجهاد الكفار بالسيف والمنافقين باللسان وأذهب الرفق عنهم؛ وقال ابن مسعود: باليد، فإن لم يستطع فليكفهر في وجوههم.",
+      "en": "Ibn Abbas said: Allah commanded His Prophet to fight the disbelievers with the sword, to strive against the hypocrites with the tongue, and removed lenience toward them; Ibn Masud said: with the hand, or at least a stern face.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهذا ما لهم في الدنيا، وأما في الآخرة فمأواهم جهنم أي مقرهم الذي لا يخرجون منها، وبئس المصير؛ فالله يعاقب الكفار والمنافقين بجميع هذه الطرق على اختلاف الأحوال.",
+      "en": "That is their lot in this world; in the Hereafter their refuge is Hell, the abode from which they never leave, and wretched is the destination; Allah brings punishment on disbelievers and hypocrites by all these means as conditions vary.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

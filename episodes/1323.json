@@ -1,0 +1,62 @@
+{
+  "id": 1323,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:88",
+  "ayah_text_ar": "لَـٰكِنِ ٱلرَّسُولُ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ جَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ ۚ وَأُو۟لَـٰٓئِكَ لَهُمُ ٱلْخَيْرَٰتُ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:88, retrieved 2026-12-10.",
+  "translation_en": "But the Messenger and those who believed with him fought with their wealth and their lives. Those will have [all that is] good and it is those who are the successful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الذين لهم الخيرات وهم المفلحون؟ | تفسير التوبة (88)",
+  "title_en": "Who are those with all good things, the successful? | Tafsir of At-Tawbah (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "فاللّه سيغني عنهم ... غير متثاقلين ولا كسلين، بل هم فرحون مستبشرون ... الذين ظفروا بأعلى المطالب وأكمل الرغائب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:88, 9:89",
+      "retrieved": "2026-12-10",
+      "excerpt": "He praised the faithful believers and described their reward in the Hereafter ... in the gardens of Al-Firdaws and the high grades."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا تخلف هؤلاء المنافقون عن الجهاد فالله سيغني عنهم، ولله عباد وخواص من خلقه اختصهم بفضله يقومون بهذا الأمر، وهم الرسول محمد والذين آمنوا معه.",
+      "en": "If these hypocrites stay away from jihad, Allah will do without them; He has servants, chosen ones of His creation singled out by His favour, who take up this task: the Messenger Muhammad and those who believe with him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لكن الرسول والذين آمنوا معه جاهدوا بأموالهم وأنفسهم غير متثاقلين ولا كسلين بل هم فرحون مستبشرون؛ فبعد أن ذكر ذنوب المنافقين أثنى على المؤمنين وذكر ثوابهم في الآخرة.",
+      "en": "But the Messenger and those who believed with him strove with their wealth and lives, neither sluggish nor lazy but glad and rejoicing; having listed the hypocrites' sins, He praised the believers and told of their reward in the Hereafter.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأولئك لهم الخيرات الكثيرة في الدنيا والآخرة، في جنات الفردوس والدرجات العالية، وأولئك هم المفلحون الذين ظفروا بأعلى المطالب وأكمل الرغائب.",
+      "en": "Those will have abundant good in this world and the next, in the gardens of Firdaws and the high ranks, and they are the successful, who won the highest aims and the most perfect desires.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

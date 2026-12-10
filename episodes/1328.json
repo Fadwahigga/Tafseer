@@ -1,0 +1,60 @@
+{
+  "id": 1328,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:93",
+  "ayah_text_ar": "۞ إِنَّمَا ٱلسَّبِيلُ عَلَى ٱلَّذِينَ يَسْتَـْٔذِنُونَكَ وَهُمْ أَغْنِيَآءُ ۚ رَضُوا۟ بِأَن يَكُونُوا۟ مَعَ ٱلْخَوَالِفِ وَطَبَعَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:93, retrieved 2026-12-10.",
+  "translation_en": "The cause [for blame] is only upon those who ask permission of you while they are rich. They are satisfied to be with those who stay behind, and Allāh has sealed over their hearts, so they do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على من يقع اللوم في ترك الجهاد؟ | تفسير التوبة (93)",
+  "title_en": "On whom does the blame for staying behind fall? | Tafsir of At-Tawbah (93)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:93/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهم أغنياء قادرون على الخروج لا عذر لهم ... ختم عليها، فلا يدخلها خير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:91, 9:92, 9:93",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah criticized those who seek permission to remain behind while they are rich"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما السبيل يتوجه واللوم يتناول الذين يستأذنونك وهم أغنياء قادرون على الخروج لا عذر لهم، فهؤلاء رضوا لأنفسهم ومن دينهم بأن يكونوا مع الخوالف كالنساء والأطفال.",
+      "en": "The blame falls only on those who ask your leave while rich, able to go out and with no excuse; these were content, for themselves and their religion, to be with those who stay behind, like women and children.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما رضوا بهذه الحال لأن الله طبع على قلوبهم أي ختم عليها فلا يدخلها خير، ولا يحسون بمصالحهم الدينية والدنيوية، فهم لا يعلمون عقوبة لهم على ما اقترفوا.",
+      "en": "They accepted this state only because Allah sealed their hearts, closing them so no good enters and they sense nothing of their religious or worldly interests; so they do not know, a punishment for what they committed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فذم الله من استأذن في القعود وهو غني، ولامهم على رضاهم بالبقاء مع النساء في البيوت؛ فالقدرة تقطع العذر، ومن أعطاه الله القوة والمال فقد قامت عليه الحجة.",
+      "en": "Allah censured those who asked leave to sit while rich, blaming them for being content to remain at home with the women; ability removes the excuse, and whoever Allah has given strength and wealth has the proof established against him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
