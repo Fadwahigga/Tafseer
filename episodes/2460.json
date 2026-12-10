@@ -1,0 +1,67 @@
+{
+  "id": 2460,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:112",
+  "ayah_text_ar": "وَمَن يَعْمَلْ مِنَ ٱلصَّـٰلِحَـٰتِ وَهُوَ مُؤْمِنٌ فَلَا يَخَافُ ظُلْمًا وَلَا هَضْمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:112, retrieved 2026-12-11.",
+  "translation_en": "But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا يخاف ظلما ولا هضما | تفسير طه (112)",
+  "title_en": "No fear of injustice or loss | Tafsir of Taha (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "والقسم الثاني: من آمن الإيمان المأمور به، وعمل صالحا من واجب ومسنون ... أي: زيادة في سيئاته ... أي: نقصا من حسناته ... بل تغفر ذنوبه، وتطهر عيوبه، وتضاعف حسناته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:109, 20:110, 20:111, 20:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "Zulm means an increase that comes from the sins of others being placed upon the person, and Hadm means a decrease."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يعمل من الصالحات وهو مؤمن: من آمن الإيمان المأمور به وعمل الصالح من واجب ومسنون",
+      "en": "Whoever does righteous deeds as a believer: who believes as commanded and does good, obligatory and recommended",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا يخاف ظلما، أي زيادة في سيئاته، ولا هضما، أي نقصا من حسناته",
+      "en": "He fears no injustice, an increase in his bad deeds, nor loss, a decrease in his good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الظلم أن يحمل عليه من سيئات غيره، والهضم أن ينقص من حسناته",
+      "en": "Ibn Kathir: injustice means bearing others' sins, and loss means having his good deeds reduced",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بل تغفر ذنوبه وتطهر عيوبه وتضاعف حسناته",
+      "en": "Rather his sins are forgiven, his faults cleansed and his good deeds multiplied",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

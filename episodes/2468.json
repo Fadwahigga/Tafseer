@@ -1,0 +1,67 @@
+{
+  "id": 2468,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:120",
+  "ayah_text_ar": "فَوَسْوَسَ إِلَيْهِ ٱلشَّيْطَـٰنُ قَالَ يَـٰٓـَٔادَمُ هَلْ أَدُلُّكَ عَلَىٰ شَجَرَةِ ٱلْخُلْدِ وَمُلْكٍ لَّا يَبْلَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:120, retrieved 2026-12-11.",
+  "translation_en": "Then Satan whispered to him; he said, \"O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل أدلك على شجرة الخلد | تفسير طه (120)",
+  "title_en": "Shall I show you the tree of eternity | Tafsir of Taha (120)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:120/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:120",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولكنه نهاه عن أكل شجرة معينة فقال ... فلم يزل الشيطان يسول لهما، ويزين أكل الشجرة ... أي: الشجرة التي من أكل منها خلد في الجنة ... أي: لا ينقطع إذا أكلت منها ... فأتاه بصورة ناصح، وتلطف له في الكلام، فاغتر به آدم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:120/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:115, 20:116, 20:117, 20:118, 20:119, 20:120, 20:121, 20:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "It has already been mentioned that he caused them to fall through deception."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونهاه الله عن أكل شجرة معينة، فلم يزل الشيطان يوسوس لهما ويزين لهما الأكل منها",
+      "en": "Allah forbade him one particular tree, and Satan kept whispering to them and making eating from it attractive",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هل أدلك على شجرة الخلد: من أكل منها خلد في الجنة، وملك لا يبلى: لا ينقطع إذا أكلت منها",
+      "en": "Shall I show you the tree of eternity: whoever eats from it stays in Paradise forever, and a kingdom that never decays",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: دلاهما بغرور، وأقسم لهما إني لكما لمن الناصحين",
+      "en": "Ibn Kathir: he brought them down by deception, swearing he was their sincere adviser",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأتاه في صورة الناصح وتلطف له في الكلام، فاغتر به آدم",
+      "en": "He came to him in the guise of an adviser and spoke gently, and Adam was deceived",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

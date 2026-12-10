@@ -1,0 +1,74 @@
+{
+  "id": 2447,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:99",
+  "ayah_text_ar": "كَذَٰلِكَ نَقُصُّ عَلَيْكَ مِنْ أَنۢبَآءِ مَا قَدْ سَبَقَ ۚ وَقَدْ ءَاتَيْنَـٰكَ مِن لَّدُنَّا ذِكْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:99, retrieved 2026-12-11.",
+  "translation_en": "Thus, [O Muḥammad], We relate to you from the news of what has preceded. And We have certainly given you from Us a message [i.e., the Qur’ān].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقد آتيناك من لدنا ذكرا | تفسير طه (99)",
+  "title_en": "We have given you a Reminder from Us | Tafsir of Taha (99)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:99/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "يمتن الله تعالى على نبيه صلى الله عليه وسلم بما قصه عليه من أنباء السابقين ... فأنت لم تدرس أخبار الأولين، ولم تتعلم ممن دراها، فإخبارك بالحق اليقين من أخبارهم، دليل على أنك رسول الله حقا ... وهو هذا القرآن الكريم، ذكر للأخبار السابقة واللاحقة، وذكر يتذكر به ما لله تعالى من الأسماء والصفات الكاملة ... فيجب تلقيه بالقبول والتسليم والانقياد والتعظيم، وأن يهتدى بنوره إلى الصراط المستقيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:99/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:100, 20:101, 20:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "Likewise, We relate to you the information of the past just as it happened, without any increase or decrease. ... No Prophet was given any Book like it or more complete than it, ... No Prophet was given any Book containing as much information than the Qur'an about what has past and what would be."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يمتن الله على نبيه ﷺ بما قصه عليه من أنباء السابقين، وهو لم يدرس أخبارهم، فإخباره بها حقا دليل على رسالته",
+      "en": "Allah reminds His Prophet of the favour of relating past nations' news to him; he never studied them, so his true account proves his messengership",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما قصصنا عليك قصة موسى، نقص عليك أخبار الماضين كما كانت بلا زيادة ولا نقص",
+      "en": "Ibn Kathir: as We told you Musa's story, We relate the news of the past exactly, with nothing added or lost",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد آتيناك من لدنا ذكرا: هذا القرآن، ذكر لأخبار السابقين واللاحقين، وتذكير بأسماء الله وصفاته الكاملة",
+      "en": "We have given you a Reminder from Us: this Quran, recalling past and future events and reminding of Allah's perfect names and attributes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يعط نبي كتابا مثله ولا أكمل منه، ولا أجمع لأخبار ما مضى وما سيكون",
+      "en": "Ibn Kathir: no prophet was given a Book like it or more complete, or richer in news of what was and what will be",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيجب تلقيه بالقبول والتسليم والتعظيم، والاهتداء بنوره إلى الصراط المستقيم",
+      "en": "So it must be received with acceptance, submission and reverence, and followed as a light to the straight path",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2444,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:96",
+  "ayah_text_ar": "قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوا۟ بِهِۦ فَقَبَضْتُ قَبْضَةً مِّنْ أَثَرِ ٱلرَّسُولِ فَنَبَذْتُهَا وَكَذَٰلِكَ سَوَّلَتْ لِى نَفْسِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:96, retrieved 2026-12-11.",
+  "translation_en": "He said, \"I saw what they did not see, so I took a handful [of dust] from the track of the messenger and threw it, and thus did my soul entice me.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بصرت بما لم يبصروا به | تفسير طه (96)",
+  "title_en": "I saw what they did not see | Tafsir of Taha (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو جبريل عليه السلام على فرس رآه وقت خروجهم من البحر، وغرق فرعون وجنوده على ما قاله المفسرون ... فقبضت قبضة من أثر حافر فرسه، فنبذتها على العجل ... أن أقبضها، ثم أنبذها، فكان ما كان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:95, 20:96, 20:97, 20:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means from the hoof print of his ... This is what is well-known with many of the scholars of Tafsir, rather most of them. ... The word Qabdah means a palmful, and it is also that which is grasped by the tips of the fingers. ... This means that his soul considered it something good and it was pleasing to his self."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بصرت بما لم يبصروا به: رأى جبريل على فرس وقت خروجهم من البحر وغرق فرعون، على ما قاله المفسرون",
+      "en": "I saw what they did not see: he saw Jibril on a horse as they came out of the sea and Pharaoh drowned, as the commentators say",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فقبضت قبضة من أثر الرسول، أي من أثر حافر فرسه، وهو المشهور عند أكثر المفسرين",
+      "en": "Ibn Kathir: I took a handful from the messenger's trace, from his horse's hoof print, the view of most commentators",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: القبضة ملء الكف، وقيل ما يقبض بأطراف الأصابع",
+      "en": "Mujahid said a handful is a palmful, or what the fingertips can grasp",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنبذتها على العجل، وكذلك سولت لي نفسي أن أقبضها ثم أنبذها، فكان ما كان",
+      "en": "And I cast it on the calf; thus my soul enticed me to take it and throw it, and what happened happened",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي حسنت له نفسه ذلك وأعجبها",
+      "en": "Ibn Kathir: his soul made it seem good and was pleased with it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

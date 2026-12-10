@@ -1,0 +1,75 @@
+{
+  "id": 2462,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:114",
+  "ayah_text_ar": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:114, retrieved 2026-12-11.",
+  "translation_en": "So high [above all] is Allāh, the Sovereign, the Truth. And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقل رب زدني علما | تفسير طه (114)",
+  "title_en": "My Lord, increase me in knowledge | Tafsir of Taha (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:114",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: جل وارتفع وتقدس عن كل نقص وآفة ... أي: لا تبادر بتلقف القرآن حين يتلوه عليك جبريل، واصبر حتى يفرغ منه، فإذا فرغ منه فاقرأه ... تدل على محبته التامة للعلم وحرصه عليه، أمره الله تعالى أن يسأله زيادة العلم ... ويؤخذ من هذه الآية الكريمة، الأدب في تلقي العلم، وأن المستمع للعلم ينبغي له أن يتأنى ويصبر حتى يفرغ المملي والمعلم من كلامه ... فإذا فرغ منه سأل إن كان عنده سؤال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:113, 20:114",
+      "retrieved": "2026-12-11",
+      "excerpt": "Most Holy and Majestic is He, the True King, Who is Himself the Truth and His promise is true. ... used to go through great pains to retain the revelation. In doing so he used to move his tongue rapidly with its recital."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فتعالى الله الملك الحق: جل وتقدس عن كل نقص، وهو الملك الحق، ووعده حق",
+      "en": "Exalted is Allah, the True King: majestic and free of every flaw, the King who is the Truth, whose promise is true",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تعجل بالقرآن: لا تبادر بتلقفه حين يتلوه جبريل، واصبر حتى يفرغ، ثم اقرأه",
+      "en": "Do not hasten with the Quran: do not rush to repeat it while Jibril recites, wait until he finishes, then recite it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح عن ابن عباس: كان النبي ﷺ يعالج من التنزيل شدة، يحرك لسانه حرصا على حفظه",
+      "en": "In the Sahih, Ibn Abbas said the Prophet strained to retain the revelation, moving his tongue quickly in his eagerness to keep it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما دلت عجلته على حبه للعلم وحرصه عليه، أمره الله أن يسأله الزيادة منه: رب زدني علما",
+      "en": "As his haste showed his love and eagerness for knowledge, Allah told him to ask for more: my Lord, increase me in knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الآية أدب طلب العلم: أن يتأنى المتعلم ويصبر حتى يفرغ المعلم من كلامه، ثم يسأل",
+      "en": "The verse teaches manners in learning: the student should be patient and let the teacher finish before asking",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

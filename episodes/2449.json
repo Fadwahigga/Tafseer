@@ -1,0 +1,67 @@
+{
+  "id": 2449,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:101",
+  "ayah_text_ar": "خَـٰلِدِينَ فِيهِ ۖ وَسَآءَ لَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ حِمْلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:101, retrieved 2026-12-11.",
+  "translation_en": "[Abiding] eternally therein, and evil it is for them on the Day of Resurrection as a load -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وساء لهم يوم القيامة حملا | تفسير طه (101)",
+  "title_en": "Evil is the load they carry | Tafsir of Taha (101)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:101/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:101",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: في وزرهم، لأن العذاب هو نفس الأعمال، تنقلب عذابا على أصحابها، بحسب صغرها وكبرها ... أي: بئس الحمل الذي يحملونه، والعذاب الذي يعذبونه يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:101/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:100, 20:101, 20:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will not be able to avoid this or escape it. ... He will be wretched in this life, and he is promised that on the Day of Resurrection his abode will be the Hellfire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خالدين فيه، أي في وزرهم، فالعذاب هو نفس الأعمال، تنقلب عذابا على أصحابها بقدر صغرها وكبرها",
+      "en": "Abiding in it, in their burden, for the punishment is their own deeds turned into torment, in proportion to how small or great they were",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا محيد لهم عنه ولا انفكاك",
+      "en": "Ibn Kathir: they cannot avoid it or escape it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وساء لهم يوم القيامة حملا: بئس الحمل الذي يحملونه والعذاب الذي يعذبون به",
+      "en": "Evil for them on Resurrection Day is that load: wretched is the burden they carry and the torment they suffer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فالمعرض عنه شقي في الدنيا، وموعده يوم القيامة النار",
+      "en": "Ibn Kathir: the one who turns from it is wretched in this life, and his promised abode on Resurrection Day is the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

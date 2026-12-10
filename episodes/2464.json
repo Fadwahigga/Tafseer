@@ -1,0 +1,67 @@
+{
+  "id": 2464,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:116",
+  "ayah_text_ar": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ أَبَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:116, retrieved 2026-12-11.",
+  "translation_en": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except Iblees; he refused.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسجدوا إلا إبليس أبى | تفسير طه (116)",
+  "title_en": "They bowed, except Iblis | Tafsir of Taha (116)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:116/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:116",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لما أكمل خلق آدم بيده، وعلمه الأسماء، وفضله، وكرمه، أمر الملائكة بالسجود له، إكراما وتعظيما وإجلالا ... فبادروا بالسجود ممتثلين، وكان بينهم إبليس، فاستكبر عن أمر ربه، وامتنع من السجود لآدم ... فتبينت حينئذ، عداوته البليغة لآدم وزوجه، لما كان عدوا لله، وظهر من حسده، ما كان سبب العداوة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:116/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:115, 20:116, 20:117, 20:118, 20:119, 20:120, 20:121, 20:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "He, Allah mentions how Adam was honored and what respect was given to him. He mentions how He favored him over many of those whom He created."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أكمل الله خلق آدم بيده وعلمه الأسماء وفضله وكرمه، أمر الملائكة بالسجود له إكراما وتعظيما",
+      "en": "Having completed Adam's creation with His hand, taught him the names and honoured him, Allah commanded the angels to bow to him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكر الله تشريف آدم وإكرامه وتفضيله على كثير ممن خلق",
+      "en": "Ibn Kathir: Allah recounts how Adam was honoured, respected and preferred over much of His creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبادروا بالسجود ممتثلين، وكان بينهم إبليس فاستكبر عن أمر ربه وأبى السجود",
+      "en": "They hastened to bow in obedience, but Iblis among them grew arrogant toward his Lord's command and refused",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتبينت حينئذ عداوته الشديدة لآدم وزوجه، وظهر من حسده ما كان سبب العداوة",
+      "en": "Then his intense enmity toward Adam and his wife became clear, and the envy behind it came to light",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

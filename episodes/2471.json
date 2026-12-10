@@ -1,0 +1,67 @@
+{
+  "id": 2471,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:123",
+  "ayah_text_ar": "قَالَ ٱهْبِطَا مِنْهَا جَمِيعًۢا ۖ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًى فَمَنِ ٱتَّبَعَ هُدَاىَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:123, retrieved 2026-12-11.",
+  "translation_en": "[Allāh] said, \"Descend from it [i.e., Paradise] - all, [your descendants] being enemies to one another. And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن اتبع هداي فلا يضل ولا يشقى | تفسير طه (123)",
+  "title_en": "Whoever follows My guidance will not stray | Tafsir of Taha (123)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:123/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:123",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى، أنه أمر آدم وإبليس أن يهبطا إلى الأرض ... الشيطان عدوا لهم، فيأخذوا الحذر منه ... واتباع الهدى، بتصديق الخبر، وعدم معارضته بالشبه، وامتثال الأمر بأن لا يعارضه بشهوة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:123/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:123, 20:124, 20:125, 20:126",
+      "retrieved": "2026-12-11",
+      "excerpt": "He (Allah) was saying this to Adam and his progeny and Iblis and his progeny. ... This (guidance) means the Prophets, the Messengers and the evidence. ... He will not be misguided in this life and he will not be distressed in the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمر الله آدم وإبليس أن يهبطا إلى الأرض، وأن يتخذ آدم وبنوه الشيطان عدوا فيحذروه",
+      "en": "Allah commanded Adam and Iblis to go down to earth, and Adam and his children to take Satan as an enemy and beware of him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بعضكم لبعض عدو: آدم وذريته وإبليس وذريته، فإما يأتينكم مني هدى، قال أبو العالية: الأنبياء والرسل والبيان",
+      "en": "Enemies to one another: Adam and his line and Iblis and his; if guidance comes from Me, Abu al Aliyah said: prophets, messengers and clear proof",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن اتبع هداي فلا يضل ولا يشقى: قال ابن عباس: لا يضل في الدنيا، ولا يشقى في الآخرة",
+      "en": "Whoever follows My guidance will not stray or suffer: Ibn Abbas said, not stray in this world nor suffer in the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واتباع الهدى بتصديق الخبر دون معارضته بالشبهات، وامتثال الأمر دون معارضته بالشهوات",
+      "en": "Following guidance means believing its news without countering it with doubts, and obeying its commands without countering them with desires",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

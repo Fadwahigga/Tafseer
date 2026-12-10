@@ -1,0 +1,60 @@
+{
+  "id": 2443,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:95",
+  "ayah_text_ar": "قَالَ فَمَا خَطْبُكَ يَـٰسَـٰمِرِىُّ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:95, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"And what is your case, O Sāmirī?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فما خطبك يا سامري | تفسير طه (95)",
+  "title_en": "What is your case, Samiri | Tafsir of Taha (95)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/20:95/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 20:95",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال موسى للسامري: فما شأنك يا سامري ... وما الذي دعاك إلى ما فعلته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:95, 20:96, 20:97, 20:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "What caused you to do what you did What presented such an idea to you causing you to do this"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال موسى للسامري: فما خطبك، أي ما شأنك يا سامري",
+      "en": "Musa said to the Samiri: what is your case, meaning what is your affair, Samiri",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وما الذي دعاك إلى ما فعلت من صنع العجل وإضلال القوم",
+      "en": "And what drove you to do what you did, making the calf and leading the people astray",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي ما الذي حملك على ما صنعت، وما الذي زينه لك حتى فعلته",
+      "en": "Ibn Kathir: meaning, what made you do it, and what put the idea into your head",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2459,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:111",
+  "ayah_text_ar": "۞ وَعَنَتِ ٱلْوُجُوهُ لِلْحَىِّ ٱلْقَيُّومِ ۖ وَقَدْ خَابَ مَنْ حَمَلَ ظُلْمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:111, retrieved 2026-12-11.",
+  "translation_en": "And [all] faces will be humbled before the Ever-Living, the Self-Sustaining. And he will have failed who carries injustice.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وعنت الوجوه للحي القيوم | تفسير طه (111)",
+  "title_en": "Faces humbled before the Ever Living | Tafsir of Taha (111)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:111/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:111",
+      "retrieved": "2026-12-11",
+      "excerpt": "ظالمين بكفرهم وشرهم، فهؤلاء لا ينالهم إلا الخيبة والحرمان، والعذاب الأليم في جهنم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:109, 20:110, 20:111, 20:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that the creatures will be humbled, submissive and compliant to their Compeller, the Ever Living, Who does not die, the Sustainer of all, Who does not sleep. ... Beware of wrongdoing (or oppression), for verily, wrongdoing will be darknesses on the Day of Resurrection. ... And the true failure is for whoever meets Allah while associating partners with Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ابن عباس وغيره: خضعت الخلائق وذلت لجبارها، الحي الذي لا يموت، القيوم الذي لا ينام",
+      "en": "Ibn Abbas and others said: all creatures are humbled before their Compeller, the Living who never dies, the Sustainer who never sleeps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد خاب من حمل ظلما، وفي الصحيح: اتقوا الظلم فإن الظلم ظلمات يوم القيامة",
+      "en": "He has failed who carries wrongdoing; in the Sahih: beware of oppression, for oppression will be darkness on the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والخيبة كل الخيبة لمن لقي الله وهو مشرك به",
+      "en": "Ibn Kathir: the true failure is for whoever meets Allah associating partners with Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالظالمون بكفرهم وشرهم لا ينالهم إلا الخيبة والحرمان والعذاب الأليم",
+      "en": "The wrongdoers, in their disbelief and evil, meet only failure, loss and painful punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

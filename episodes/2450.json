@@ -1,0 +1,67 @@
+{
+  "id": 2450,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:102",
+  "ayah_text_ar": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ ۚ وَنَحْشُرُ ٱلْمُجْرِمِينَ يَوْمَئِذٍ زُرْقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:102, retrieved 2026-12-11.",
+  "translation_en": "The Day the Horn will be blown. And We will gather the criminals, that Day, blue-eyed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم ينفخ في الصور | تفسير طه (102)",
+  "title_en": "The Day the Horn is blown | Tafsir of Taha (102)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:102/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:102",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إذا نفخ في الصور وخرج الناس من قبورهم، كل على حسب حاله ... فالمتقون يحشرون إلى الرحمن وفدا، والمجرمون يحشرون زرقا ألوانهم من الخوف والقلق والعطش"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:102/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:102, 20:103, 20:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "It is a horn that will be blown into. ... It has been said that this means having blue eyes due to the severity of their horrifying situation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم ينفخ في الصور: فيخرج الناس من قبورهم، كل على حسب حاله",
+      "en": "The Day the Horn is blown: people come out of their graves, each according to his state",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسئل النبي ﷺ عن الصور فقال: قرن ينفخ فيه",
+      "en": "The Prophet was asked about the Horn and said: a horn that will be blown",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالمتقون يحشرون إلى الرحمن وفدا، والمجرمون يحشرون زرقا، قد تغيرت ألوانهم من الخوف والقلق والعطش",
+      "en": "The God fearing are gathered to the Most Merciful as honoured guests, and the criminals gathered blue, their colour changed by fear, dread and thirst",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قيل: زرق العيون من شدة ما هم فيه من الهول",
+      "en": "Ibn Kathir: it was said blue eyed, from the severity of the terror they face",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
