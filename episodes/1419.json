@@ -1,0 +1,60 @@
+{
+  "id": 1419,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:55",
+  "ayah_text_ar": "أَلَآ إِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۗ أَلَآ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:55, retrieved 2026-12-10.",
+  "translation_en": "Unquestionably, to Allāh belongs whatever is in the heavens and the earth. Unquestionably, the promise of Allāh is truth, but most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لمن ما في السماوات والأرض؟ | تفسير يونس (55)",
+  "title_en": "To whom belongs all in the heavens and the earth? | Tafsir of Yunus (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "يحكم فيهم بحكمه الديني والقدري ... فلذلك لا يستعدون للقاء الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:53, 10:54, 10:55, 10:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "Verily, His command, when He intends a thing, is only that He says to it, `Be!' - and it is!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألا إن لله ما في السماوات والأرض، يحكم فيهم بحكمه الديني والقدري، وسيحكم فيهم بحكمه الجزائي يوم القيامة.",
+      "en": "To Allah belongs all in the heavens and the earth; He rules over them by His Law and His decree, and will rule over them by His recompense on the Day of Resurrection.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ألا إن وعد الله حق، فإنما أمره إذا أراد شيئا أن يقول له كن فيكون، فلا يعجزه إعادة الخلق.",
+      "en": "Indeed the promise of Allah is true: when He wills a thing, His command is only to say to it, be, and it is; bringing creation back is no difficulty for Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن أكثرهم لا يعلمون، فلذلك لا يستعدون للقاء الله، بل ربما لم يؤمنوا به وقد تواترت عليه الأدلة القطعية والبراهين النقلية والعقلية.",
+      "en": "But most of them do not know, so they do not prepare to meet Allah, and may not even believe in it, though decisive proofs from revelation and reason have come one after another.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

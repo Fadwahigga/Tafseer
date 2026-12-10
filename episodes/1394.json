@@ -1,0 +1,61 @@
+{
+  "id": 1394,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:30",
+  "ayah_text_ar": "هُنَالِكَ تَبْلُوا۟ كُلُّ نَفْسٍ مَّآ أَسْلَفَتْ ۚ وَرُدُّوٓا۟ إِلَى ٱللَّهِ مَوْلَىٰهُمُ ٱلْحَقِّ ۖ وَضَلَّ عَنْهُم مَّا كَانُوا۟ يَفْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:30, retrieved 2026-12-10.",
+  "translation_en": "There, [on that Day], every soul will be put to trial for what it did previously, and they will be returned to Allāh, their master, the Truth, and lost from them is whatever they used to invent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا تجد كل نفس يوم القيامة؟ | تفسير يونس (30)",
+  "title_en": "What does every soul face on the Day of Resurrection? | Tafsir of Yunus (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "إن خيرًا فخير، وإن شرًا فشر ... وأن ما يعبدون من دون الله تنفعهم وتدفع عنهم العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:28, 10:29, 10:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "Every soul shall know all that it had sent forth, both good and evil. ... He will judge everyone, and then admit the people of Paradise in Paradise and the people of Hell to Hell."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هنالك أي في ذلك اليوم تبلو كل نفس ما أسلفت، تتفقد أعمالها وكسبها وتجازى بحسبه، إن خيرا فخير وإن شرا فشر.",
+      "en": "There, on that Day, every soul will be tested by what it sent before; it examines its deeds and earnings and is repaid accordingly, good for good and evil for evil.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهذا مقام الحساب، تعلم كل نفس ما قدمت من خير وشر، كقوله: يوم تبلى السرائر، وقوله: اقرأ كتابك كفى بنفسك اليوم عليك حسيبا.",
+      "en": "This is the station of reckoning, where every soul knows the good and evil it sent ahead, as He said: the Day secrets are laid bare, and: read your book; today you suffice as reckoner against yourself.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وردوا إلى الله مولاهم الحق، يحكم بينهم بعدله فيدخل أهل الجنة الجنة وأهل النار النار، وضل عنهم ما كانوا يفترون من زعمهم أن معبوداتهم تنفعهم وتدفع عنهم العذاب.",
+      "en": "They are returned to Allah, their true Master, who judges between them by His justice, admitting the people of Paradise to Paradise and the people of the Fire to the Fire; and all they invented, their claim that their gods would help and shield them, vanishes from them.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

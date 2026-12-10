@@ -1,0 +1,60 @@
+{
+  "id": 1415,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:51",
+  "ayah_text_ar": "أَثُمَّ إِذَا مَا وَقَعَ ءَامَنتُم بِهِۦٓ ۚ ءَآلْـَٔـٰنَ وَقَدْ كُنتُم بِهِۦ تَسْتَعْجِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:51, retrieved 2026-12-10.",
+  "translation_en": "Then is it that when it has [actually] occurred you will believe in it? Now? And you were [once] for it impatient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل ينفع الإيمان حين يقع العذاب؟ | تفسير يونس (51)",
+  "title_en": "Does faith help once the punishment has fallen? | Tafsir of Yunus (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:51",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنه لا ينفع الإيمان حين حلول عذاب الله ... فإذا وقع العذاب لا ينفع نفسًا إيمانها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:48, 10:49, 10:50, 10:51, 10:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "Then their faith could not avail them when they saw Our punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أثم إذا ما وقع آمنتم به؟ فإنه لا ينفع الإيمان حين حلول عذاب الله، ويقال لهم توبيخا: الآن تؤمنون في حال الشدة، وقد كنتم به تستعجلون؟",
+      "en": "Will you believe in it only once it has happened? Faith does not help when Allah's punishment has fallen, and they will be told in rebuke: now you believe, in the grip of hardship, when you used to hasten it?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن سنة الله في عباده أنه يعتبهم إذا استعتبوه قبل وقوع العذاب، فإذا وقع العذاب لا ينفع نفسا إيمانها، كما قال عن فرعون لما أدركه الغرق: آلآن وقد عصيت قبل.",
+      "en": "Allah's way with His servants is to accept their turning back if they turn before the punishment falls; once it falls, no soul's faith benefits it, as He said of Pharaoh when drowning overtook him: now? when you disobeyed before?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكقوله: فلما رأوا بأسنا قالوا آمنا بالله وحده، فلم يك ينفعهم إيمانهم لما رأوا بأسنا، سنة الله التي قد خلت في عباده.",
+      "en": "And as He said: when they saw Our might they said, we believe in Allah alone; but their faith did not benefit them once they saw Our might, the way of Allah that has passed among His servants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

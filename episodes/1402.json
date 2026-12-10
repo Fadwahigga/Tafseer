@@ -1,0 +1,60 @@
+{
+  "id": 1402,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:38",
+  "ayah_text_ar": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ ۖ قُلْ فَأْتُوا۟ بِسُورَةٍ مِّثْلِهِۦ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:38, retrieved 2026-12-10.",
+  "translation_en": "Or do they say [about the Prophet (ﷺ)], \"He invented it?\" Say, \"Then bring forth a sūrah like it and call upon [for assistance] whomever you can besides Allāh, if you should be truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأتوا بسورة مثله: ما الذي عجزوا عنه؟ | تفسير يونس (38)",
+  "title_en": "Bring a surah like it: what were they unable to do? | Tafsir of Yunus (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا محال، ولو كان ممكنًا لادعوا قدرتهم على ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:37, 10:38, 10:39, 10:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "In this Surah He went even further to challenge them to produce only one Surah like unto the Qur'an. ... It should be noted here that eloquence was a part of the nature and character of the Arabs. ... that which I was given is revelation that Allah revealed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم يقولون افتراه محمد على الله واختلقه؟ قل لهم ملزما لهم: فأتوا بسورة مثله وادعوا من استطعتم من دون الله يعاونكم إن كنتم صادقين؛ وهذا محال، ولو أمكن لأتوا بمثله.",
+      "en": "Or do they say Muhammad invented it about Allah? Say to them, binding them: then bring one surah like it and call on whomever you can besides Allah to help you, if you are truthful; that is impossible, for had it been possible they would have produced one.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد تحداهم أولا أن يأتوا بمثل هذا القرآن، ثم بعشر سور مثله في أول سورة هود، ثم بسورة واحدة في هذه السورة وفي البقرة، وأخبر أنهم لن يفعلوا.",
+      "en": "He first challenged them to bring the like of this Quran, then ten surahs like it at the start of Surah Hud, then a single surah here and in al-Baqarah, telling them they never would.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانت الفصاحة من طباع العرب، فجاءهم ما لا عهد لهم به، فآمن من آمن منهم لما عرفوا من بلاغته؛ وقال النبي: ما من نبي إلا أعطي من الآيات ما آمن على مثله البشر، وإنما كان الذي أوتيته وحيا.",
+      "en": "Eloquence was in the Arabs' very nature, yet there came to them something beyond anything they knew, and those who believed did so from what they knew of its eloquence; the Prophet said: every prophet was given signs by which people believed, and what I was given is revelation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

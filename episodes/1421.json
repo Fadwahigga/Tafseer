@@ -1,0 +1,67 @@
+{
+  "id": 1421,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:57",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَآءٌ لِّمَا فِى ٱلصُّدُورِ وَهُدًى وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:57, retrieved 2026-12-10.",
+  "translation_en": "O mankind, there has come to you instruction from your Lord and healing for what is in the breasts and guidance and mercy for the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف يكون القرآن شفاء لما في الصدور؟ | تفسير يونس (57)",
+  "title_en": "How is the Quran a healing for what is in the hearts? | Tafsir of Yunus (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "ببيان آثارها ومفاسدها ... فإنها تصلح بصلاحه، وتفسد بفساده ... فالهدى هو العلم بالحق والعمل به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:57, 10:58, 10:59, 10:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah criticized those who make lawful what Allah has made unlawful or vice verse."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الناس قد جاءتكم موعظة من ربكم، تعظكم وتنذركم عن الأعمال الموجبة لسخط الله، وتحذركم عنها ببيان آثارها ومفاسدها.",
+      "en": "O people, an admonition has come to you from your Lord, warning you against deeds that bring Allah's anger and cautioning you by showing their effects and harms.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وشفاء لما في الصدور من أمراض الشهوات الصادة عن الانقياد للشرع وأمراض الشبهات القادحة في العلم اليقيني؛ وإذا صح القلب تبعته الجوارح كلها، فإنها تصلح بصلاحه وتفسد بفساده.",
+      "en": "And a healing for what is in the breasts: the diseases of desire that block submission to the Law and the diseases of doubt that undermine certain knowledge; when the heart is healthy all the limbs follow it, sound when it is sound and corrupt when it is corrupt.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهدى ورحمة للمؤمنين، فالهدى العلم بالحق والعمل به، والرحمة ما يحصل من الخير والثواب لمن اهتدى به؛ ولا يكون هدى ورحمة إلا في حق المؤمنين.",
+      "en": "And guidance and mercy for the believers: guidance is knowing the truth and acting on it, and mercy is the good and reward that come to whoever is guided by it; it is guidance and mercy only for the believers.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما جاء من ربكم هو الميزان في الحلال والحرام، وقد ذم الله من أحل ما حرمه أو حرم ما أحله بالأهواء والآراء الفاسدة بلا دليل.",
+      "en": "What came from your Lord is the scale of the lawful and unlawful; Allah censured those who made lawful what He forbade or forbade what He allowed, by desires and false opinions with no proof.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

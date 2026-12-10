@@ -1,0 +1,60 @@
+{
+  "id": 1393,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:29",
+  "ayah_text_ar": "فَكَفَىٰ بِٱللَّهِ شَهِيدًۢا بَيْنَنَا وَبَيْنَكُمْ إِن كُنَّا عَنْ عِبَادَتِكُمْ لَغَـٰفِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:29, retrieved 2026-12-10.",
+  "translation_en": "And sufficient is Allāh as a witness between us and you that we were of your worship unaware.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل يعلم المعبودون بمن عبدهم؟ | تفسير يونس (29)",
+  "title_en": "Do the false gods even know who worshipped them? | Tafsir of Yunus (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإنما عبدتم من دعاكم إلى ذلك، وهو الشيطان ... فحينئذ يتحسر المشركون حسرة لا يمكن وصفها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:28, 10:29, 10:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "They say that we did not know or think that you were worshipping us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكفى بالله شهيدا بيننا وبينكم إن كنا عن عبادتكم لغافلين، ما أمرناكم بها ولا دعوناكم لذلك، وإنما عبدتم من دعاكم إليه وهو الشيطان.",
+      "en": "Allah suffices as witness between us and you that we were unaware of your worship; we never ordered it or called you to it; you worshipped only the one who called you to it, Satan.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يقولون: ما علمنا ولا ظننا أنكم تعبدوننا، والله شهيد بيننا وبينكم أنا ما دعوناكم إلى عبادتنا ولا أمرناكم بها ولا رضيناها منكم.",
+      "en": "They say: we never knew or thought that you were worshipping us; Allah is witness between us and you that we never called you to worship us, never ordered it, and never accepted it from you.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالملائكة والأنبياء والأولياء يتبرؤون ممن عبدهم يوم القيامة، فحينئذ يتحسر المشركون حسرة لا يمكن وصفها، ويتبين لهم أنهم كانوا كاذبين وتقطعت بهم الأسباب.",
+      "en": "The angels, prophets and righteous disown those who worshipped them on the Day of Resurrection; then the idolaters feel a regret beyond description, it becomes clear they were liars, and every tie and means is cut off from them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

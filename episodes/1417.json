@@ -1,0 +1,63 @@
+{
+  "id": 1417,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:53",
+  "ayah_text_ar": "۞ وَيَسْتَنۢبِـُٔونَكَ أَحَقٌّ هُوَ ۖ قُلْ إِى وَرَبِّىٓ إِنَّهُۥ لَحَقٌّ ۖ وَمَآ أَنتُم بِمُعْجِزِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:53, retrieved 2026-12-10.",
+  "translation_en": "And they ask information of you, [O Muḥammad], \"Is it true?\" Say, \"Yes, by my Lord. Indeed, it is truth; and you will not cause failure [to Allāh].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أحق البعث؟ بماذا أقسم النبي؟ | تفسير يونس (53)",
+  "title_en": "Is the resurrection true? What did the Prophet swear by? | Tafsir of Yunus (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "على وجه التعنت والعناد، لا على وجه التبين والرشاد ... لا مرية فيه ولا شبهة تعتريه ... فكما ابتدأ خلقكم ولم تكونوا شيئًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:53, 10:54, 10:55, 10:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "after the bodies become sand. ... There are only two other Ayat in the Qur'an similar to this. ... since He originated you from nothing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويستنبئونك أحق هو؟ يستخبرك المكذبون على وجه التعنت والعناد لا على وجه التبين: أصحيح حشر العباد وبعثهم بعد أن صارت أجسادهم ترابا؟",
+      "en": "They ask you: is it true? The deniers ask in obstinacy and defiance, not to understand: is it really so that people will be gathered and raised after their bodies have turned to dust?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل لهم مقسما على صحته: إي وربي إنه لحق لا مرية فيه؛ وهذه إحدى ثلاث آيات أمر الله فيها رسوله أن يقسم به على المعاد، والأخريان في سبأ والتغابن.",
+      "en": "Say to them, swearing to its truth: yes, by my Lord, it is surely true, beyond any doubt; this is one of three verses in which Allah commands His Messenger to swear by Him to the return, the others being in Saba and al-Taghabun.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما أنتم بمعجزين لله أن يبعثكم، فكما ابتدأ خلقكم ولم تكونوا شيئا كذلك يعيدكم مرة أخرى، فصيرورتكم ترابا لا تعجزه.",
+      "en": "And you cannot escape Allah raising you: just as He began your creation when you were nothing, so He will bring you back again; your turning to dust does not defeat Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

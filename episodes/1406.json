@@ -1,0 +1,60 @@
+{
+  "id": 1406,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:42",
+  "ayah_text_ar": "وَمِنْهُم مَّن يَسْتَمِعُونَ إِلَيْكَ ۚ أَفَأَنتَ تُسْمِعُ ٱلصُّمَّ وَلَوْ كَانُوا۟ لَا يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:42, retrieved 2026-12-10.",
+  "translation_en": "And among them are those who listen to you. But can you cause the deaf to hear [i.e., benefit from this hearing], although they will not use reason?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفأنت تسمع الصم ولو كانوا لا يعقلون؟ | تفسير يونس (42)",
+  "title_en": "Can you make the deaf hear when they will not reason? | Tafsir of Yunus (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "بل على وجه التفرج والتكذيب وتطلب العثرات ... فقد سمعوا ما تقوم عليهم به حجة الله البالغة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:41, 10:42, 10:43, 10:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "But guiding the people to the truth is not up to you or to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومنهم من يستمعون إليك وقت قراءتك للوحي، لا على وجه الاسترشاد بل على وجه التفرج والتكذيب وتطلب العثرات، وهذا استماع غير نافع.",
+      "en": "Among them are some who listen to you while you recite the revelation, not seeking guidance but as spectators, denying and hunting for slips; such listening brings no benefit.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يسمعون كلامك الحسن والقرآن العظيم وأحاديثك الصادقة النافعة للقلوب، وهذا كاف، ولكن الهداية ليست إليك ولا إليهم، فإنك لا تقدر على إسماع الأصم.",
+      "en": "They hear your fine speech, the great Quran and your truthful sayings that benefit hearts, and that is sufficient; but guidance is up to neither you nor them, for you cannot make the deaf hear.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفأنت تسمع الصم ولو كانوا لا يعقلون؟ أي لا تسمعهم إسماعا ينتفعون به، وأما سماع الحجة فقد سمعوا ما تقوم به عليهم حجة الله البالغة.",
+      "en": "Can you make the deaf hear when they will not reason? You cannot make them hear in a way that benefits them; but as for hearing the proof, they have heard enough for Allah's conclusive argument to stand against them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

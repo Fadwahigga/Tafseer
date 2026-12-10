@@ -1,0 +1,62 @@
+{
+  "id": 1400,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:36",
+  "ayah_text_ar": "وَمَا يَتَّبِعُ أَكْثَرُهُمْ إِلَّا ظَنًّا ۚ إِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا ۚ إِنَّ ٱللَّهَ عَلِيمٌۢ بِمَا يَفْعَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:36, retrieved 2026-12-10.",
+  "translation_en": "And most of them follow not except assumption. Indeed, assumption avails not against the truth at all. Indeed, Allāh is Knowing of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل يغني الظن من الحق شيئا؟ | تفسير يونس (36)",
+  "title_en": "Can conjecture ever stand in for the truth? | Tafsir of Yunus (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن هذا من تزيين الشيطان للإنسان ... فسموها آلهة، وعبدوها مع الله ... وسيجازيهم على ذلك بالعقوبة البليغة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:34, 10:35, 10:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "they were following mere conjecture and imagination. ... This is both a threat and a promise of severe punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإذا لم يكن في آلهتهم ما يقتضي أن تعبد مع الله فلأي شيء جعلوها آلهة؟ فالجواب: أن هذا من تزيين الشيطان، حتى اعتقد ذلك وألفه وظنه حقا وهو لا شيء.",
+      "en": "If their gods have nothing that would warrant worshipping them alongside Allah, why did they make them gods? The answer: it is Satan's adorning, until a man believes it, grows used to it and thinks it true, when it is nothing.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما يتبع أكثرهم إلا ظنا، فلم يتبعوا دينهم عن دليل وحجة وإنما عن ظن وخيال، إن الظن لا يغني من الحق شيئا، فسموها آلهة وعبدوها وما هي إلا أسماء سموها.",
+      "en": "Most of them follow nothing but conjecture, not following their religion from evidence or proof but from guess and fancy; conjecture avails nothing against the truth; they named them gods and worshipped them, and they are mere names they gave.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله عليم بما يفعلون، وهذا تهديد ووعيد شديد، فسيجازيهم على ذلك بالعقوبة البليغة.",
+      "en": "Allah knows what they do: a threat and a stern warning, for He will repay them for it with a severe punishment.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

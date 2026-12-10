@@ -1,0 +1,61 @@
+{
+  "id": 1399,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:35",
+  "ayah_text_ar": "قُلْ هَلْ مِن شُرَكَآئِكُم مَّن يَهْدِىٓ إِلَى ٱلْحَقِّ ۚ قُلِ ٱللَّهُ يَهْدِى لِلْحَقِّ ۗ أَفَمَن يَهْدِىٓ إِلَى ٱلْحَقِّ أَحَقُّ أَن يُتَّبَعَ أَمَّن لَّا يَهِدِّىٓ إِلَّآ أَن يُهْدَىٰ ۖ فَمَا لَكُمْ كَيْفَ تَحْكُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:35, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Are there of your 'partners' any who guides to the truth?\" Say, \"Allāh guides to the truth. So is He who guides to the truth more worthy to be followed or he who guides not unless he is guided? Then what is [wrong] with you - how do you judge?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيهما أحق أن يتبع: من يهدي أم من لا يهتدي؟ | تفسير يونس (35)",
+  "title_en": "Who deserves following: one who guides, or one who cannot? | Tafsir of Yunus (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "بالأدلة والبراهين، وبالإلهام والتوفيق ... التي لا تهدي ولا تهتدي إلا أن تهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:34, 10:35, 10:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "or follow one who doesn't guide to anything except towards blindness and muteness ... Why do you worship that which hears not, sees not and cannot avail you in anything"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل هل من شركائكم من يهدي إلى الحق ببيانه وإرشاده أو بإلهامه وتوفيقه؟ قل الله وحده يهدي للحق بالأدلة والبراهين وبالإلهام والتوفيق والإعانة إلى سلوك أقوم طريق.",
+      "en": "Say: can any of your partners guide to the truth, by explaining and directing or by inspiring and granting success? Say: Allah alone guides to the truth, by proofs and evidence, by inspiration and success, and by helping one tread the straightest way.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفمن يهدي إلى الحق أحق أن يتبع أمن لا يهدي إلا أن يهدى؟ أيتبع العبد من يهديه فيبصر بعد العمى، أم من لا يهدي إلا إلى العمى والبكم؟",
+      "en": "Is the one who guides to the truth more worthy to be followed, or one who cannot find the way unless guided? Will a servant follow the one who guides him to sight after blindness, or the one who leads only to blindness and dumbness?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي شركاؤهم التي لا تهدي ولا تهتدي لعدم علمها، كما قال إبراهيم: يا أبت لم تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئا؟ فما لكم كيف تحكمون هذا الحكم الباطل؟",
+      "en": "Such are their partners, neither guiding nor guided, for they have no knowledge, as Ibrahim said: father, why worship what neither hears nor sees nor avails you at all? So what is wrong with you, how do you judge with such a false verdict?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

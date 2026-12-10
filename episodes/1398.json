@@ -1,0 +1,61 @@
+{
+  "id": 1398,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:34",
+  "ayah_text_ar": "قُلْ هَلْ مِن شُرَكَآئِكُم مَّن يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ ۚ قُلِ ٱللَّهُ يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ ۖ فَأَنَّىٰ تُؤْفَكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:34, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Are there of your 'partners' any who begins creation and then repeats it?\" Say, \"Allāh begins creation and then repeats it, so how are you deluded?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل من شركائهم من يبدأ الخلق ثم يعيده؟ | تفسير يونس (34)",
+  "title_en": "Can any of their partners begin creation and repeat it? | Tafsir of Yunus (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:34",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا استفهام بمعنى النفي والتقرير ... من غير مشارك ولا معاون له على ذلك ... إلى عبادة من لا يخلق شيئًا وهم يخلقون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:34, 10:35, 10:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "Who can place the planets and the stars in their positions"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يبين تعالى عجز آلهة المشركين وعدم اتصافها بما يوجب اتخاذها آلهة: قل هل من شركائكم من يبدأ الخلق ثم يعيده؟ استفهام بمعنى النفي، أي ما منهم أحد يفعل ذلك.",
+      "en": "Allah shows the helplessness of the idolaters' gods and that they have nothing that would make them gods: say, can any of your partners begin creation and then repeat it? A question meaning denial: none of them can.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من الذي بدأ خلق السماوات والأرض ومن فيهن، ووضع الكواكب في مواضعها، ثم يعيد الخلق؟ قل الله يبدأ الخلق ثم يعيده، وحده من غير مشارك ولا معاون.",
+      "en": "Who began the creation of the heavens and the earth and all in them, set the planets and stars in their places, and will then repeat creation? Say: Allah begins creation and repeats it, alone, with no partner or helper.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأنى تؤفكون، أي تصرفون عن عبادة المنفرد بالابتداء والإعادة إلى عبادة من لا يخلق شيئا وهم يخلقون؟",
+      "en": "So how are you deluded, turned from worshipping the One alone in beginning and repeating creation to worshipping things that create nothing and are themselves created?",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

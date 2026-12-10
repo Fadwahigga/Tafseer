@@ -1,0 +1,60 @@
+{
+  "id": 1396,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:32",
+  "ayah_text_ar": "فَذَٰلِكُمُ ٱللَّهُ رَبُّكُمُ ٱلْحَقُّ ۖ فَمَاذَا بَعْدَ ٱلْحَقِّ إِلَّا ٱلضَّلَـٰلُ ۖ فَأَنَّىٰ تُصْرَفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:32, retrieved 2026-12-10.",
+  "translation_en": "For that is Allāh, your Lord, the Truth. And what can be beyond truth except error? So how are you averted?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فماذا بعد الحق إلا الضلال؟ | تفسير يونس (32)",
+  "title_en": "What is there beyond the truth but error? | Tafsir of Yunus (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:32",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولا يأتي بالحسنات إلا هو، ولا يدفع السيئات إلا هو ... لقد عدموا عقولهم، بعد أن عدموا أديانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:31, 10:32, 10:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "any one worshipped other than Him is false, for there is no God but Allah ... while you know that He is the Lord that has created everything"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فذلكم الله ربكم الحق، المنفرد بالخلق والتدبير، الذي ما بالعباد من نعمة إلا منه، ولا يأتي بالحسنات إلا هو ولا يدفع السيئات إلا هو.",
+      "en": "That is Allah, your Lord, the Truth, alone in creating and governing, from whom alone comes every blessing His servants have, who alone brings good and alone wards off evil.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فماذا بعد الحق إلا الضلال؟ فكل معبود سواه باطل لا إله إلا هو؛ فأنى تصرفون عن عبادته إلى عبادة غيره وأنتم تعلمون أنه الرب الخالق المدبر لكل شيء؟",
+      "en": "What is there beyond the truth but error? Everything worshipped besides Him is false, there is no god but He; so how are you turned from His worship to another's, when you know He is the Lord who creates and governs all things?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلى عبادة من ليس له من وجوده إلا العدم، لا يملك لنفسه نفعا ولا ضرا ولا موتا ولا حياة ولا نشورا؛ فتبا لمن أشرك به، لقد عدموا عقولهم بعد أن عدموا أديانهم.",
+      "en": "To the worship of what has no existence of its own, owning for itself neither benefit nor harm, nor death, life or resurrection; ruin to whoever associates with Him; they lost their minds after losing their religion.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1409,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:45",
+  "ayah_text_ar": "وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ يَتَعَارَفُونَ بَيْنَهُمْ ۚ قَدْ خَسِرَ ٱلَّذِينَ كَذَّبُوا۟ بِلِقَآءِ ٱللَّهِ وَمَا كَانُوا۟ مُهْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:45, retrieved 2026-12-10.",
+  "translation_en": "And on the Day when He will gather them, [it will be] as if they had not remained [in the world] but an hour of the day, [and] they will know each other. Those will have lost who denied the meeting with Allāh and were not guided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كم لبثوا في الدنيا حين يحشرون؟ | تفسير يونس (45)",
+  "title_en": "How long will this life seem on the Day of Gathering? | Tafsir of Yunus (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "وكأنه ما مر عليهم نعيم ولا بؤس ... حيث فاتهم النعيم، واستحقوا دخول النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "These all are evidence of the brevity of the worldly life compared to the Hereafter. ... However, on that Day everyone will be busy with himself. ... There is no loss greater than the loss of one who will be taken away from his dear ones on the Day of Grief and Regret."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم يحشرهم كأن لم يلبثوا إلا ساعة من النهار، يخبر تعالى عن سرعة انقضاء الدنيا، وكأنه ما مر عليهم نعيم ولا بؤس؛ كقوله: كأنهم يوم يرونها لم يلبثوا إلا عشية أو ضحاها.",
+      "en": "On the Day He gathers them it will be as if they had stayed but an hour of the day: Allah tells how quickly this world ends, as if neither bliss nor misery had passed over them; as He said: the Day they see it, it will be as if they stayed but an evening or its morning.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يتعارفون بينهم، يعرف الأبناء الآباء والأقارب بعضهم بعضا كما كانوا في الدنيا، ولكن كل امرئ مشغول بنفسه، كقوله: فإذا نفخ في الصور فلا أنساب بينهم.",
+      "en": "They will recognize one another: children know their parents and relatives know each other as they did in this world, yet each will be busy with himself, as He said: when the Trumpet is blown there will be no kinship between them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قد خسر الذين كذبوا بلقاء الله وما كانوا مهتدين إلى الصراط المستقيم، حيث فاتهم النعيم واستحقوا النار، فخسروا أنفسهم وأهليهم، ولا خسارة أعظم من خسارة من فرق بينه وبين أحبته يوم الحسرة.",
+      "en": "Lost indeed are those who denied the meeting with Allah and were not guided to the straight path, missing the bliss and earning the Fire; they lose themselves and their families, and no loss is greater than being parted from one's loved ones on the Day of Regret.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
