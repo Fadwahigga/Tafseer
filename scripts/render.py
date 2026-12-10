@@ -138,13 +138,19 @@ def slide_title(ep):
 AYAH_TOP, AYAH_BOTTOM = 120, H - 200  # the block of the ayah slide between the frame and the surah label
 
 
+def ayah_translation(ep):
+    """The translation as drawn: the Latin fonts have no glyph for ﷺ, which drew as an empty box."""
+    tr = ep.get("translation_en")
+    return tr.replace("ﷺ", "peace be upon him") if tr else tr
+
+
 def ayah_layout(d, ep):
     """Largest sizes at which verse plus translation fit the ayah slide.
 
     Returns (size, tr_size, tr_chars, height, fits). When even the smallest sizes do not
     fit, fits is False and the episode is rendered on two ayah slides instead.
     """
-    tr = ep.get("translation_en")
+    tr = ayah_translation(ep)
     for size in range(96, 39, -4):
         tr_size = max(28, min(44, int(size * 0.46)))
         tr_chars = int(1560 / (tr_size * 0.5))  # characters per line at this size, about 64 at 44 px
@@ -163,7 +169,7 @@ def slide_ayah(ep):
     long that both cannot share a frame even at 40 px Arabic and 28 px translation.
     """
     img, d = new_frame()
-    tr = ep.get("translation_en")
+    tr = ayah_translation(ep)
     label = f"{ep['surah_name_en']} {ep['ayahs']}"
     ed = ", ".join(dict.fromkeys(v for v in (ep.get("translation_edition"), ep.get("translation_translator")) if v))
     size, tr_size, tr_chars, h, fits = ayah_layout(d, ep)
