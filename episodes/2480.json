@@ -1,0 +1,74 @@
+{
+  "id": 2480,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:132",
+  "ayah_text_ar": "وَأْمُرْ أَهْلَكَ بِٱلصَّلَوٰةِ وَٱصْطَبِرْ عَلَيْهَا ۖ لَا نَسْـَٔلُكَ رِزْقًا ۖ نَّحْنُ نَرْزُقُكَ ۗ وَٱلْعَـٰقِبَةُ لِلتَّقْوَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:132, retrieved 2026-12-11.",
+  "translation_en": "And enjoin prayer upon your family [and people] and be steadfast therein. We ask you not for provision; We provide for you, and the [best] outcome is for [those of] righteousness.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأمر أهلك بالصلاة واصطبر عليها | تفسير طه (132)",
+  "title_en": "Enjoin prayer on your family | Tafsir of Taha (132)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:132/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:132",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حث أهلك على الصلاة، وأزعجهم إليها من فرض ونفل ... فيكون أمرا بتعليمهم، ما يصلح الصلاة ويفسدها ويكملها ... فإن العبد إذا أقام صلاته على الوجه المأمور به، كان لما سواها من دينه أحفظ وأقوم، وإذا ضيعها كان لما سواها أضيع ... التي هي فعل المأمور وترك المنهي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:132/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:131, 20:132, 20:133, 20:134, 20:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that if you establish the prayer, your sustenance will come to you from where you did not expect. ... O son of Adam, perform My worship and I will fill your chest with wealth and fulfill your needs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأمر أهلك بالصلاة: حثهم عليها فرضا ونفلا، والأمر بها أمر بتعليمهم ما يصلحها ويفسدها",
+      "en": "Enjoin prayer on your family: urge them to it, obligatory and voluntary, and teach them what makes it sound or void",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واصطبر عليها: أقمها بحدودها وخشوعها، فمن حفظ صلاته كان لما سواها أحفظ، ومن ضيعها كان لما سواها أضيع",
+      "en": "And be steadfast in it: keep it with its limits and humility; whoever guards his prayer guards the rest better, and whoever neglects it neglects the rest more",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "نحن نرزقك: قال ابن كثير: إذا أقمت الصلاة أتاك الرزق من حيث لا تحتسب",
+      "en": "We ask you for no provision, We provide for you: Ibn Kathir said, keep up prayer and provision comes unexpectedly",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث القدسي: يا ابن آدم تفرغ لعبادتي أملأ صدرك غنى وأسد فقرك",
+      "en": "In a hadith qudsi: son of Adam, devote yourself to My worship and I will fill your chest with wealth and meet your needs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والعاقبة للتقوى في الدنيا والآخرة، وهي فعل المأمور وترك المنهي",
+      "en": "The good outcome, in this world and the next, belongs to piety: doing what is commanded and leaving what is forbidden",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

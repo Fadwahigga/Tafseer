@@ -1,0 +1,67 @@
+{
+  "id": 2485,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:2",
+  "ayah_text_ar": "مَا يَأْتِيهِم مِّن ذِكْرٍ مِّن رَّبِّهِم مُّحْدَثٍ إِلَّا ٱسْتَمَعُوهُ وَهُمْ يَلْعَبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:2, retrieved 2026-12-11.",
+  "translation_en": "No mention [i.e., revelation] comes to them anew from their Lord except that they listen to it while they are at play",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا استمعوه وهم يلعبون | تفسير الأنبياء (2)",
+  "title_en": "They listen while at play | Tafsir of Al-Anbya (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأن الله تعالى لا يزال يجدد لهم التذكير والوعظ، ولا يزالون في غفلتهم وإعراضهم ... سماعا، تقوم عليهم به الحجة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:1, 21:2, 21:3, 21:4, 21:5, 21:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "which is addressed to the Quraysh and all disbelievers like them. ... meaning, newly ... when your Book is the most recently revealed from Allah, and you read it pure and unadulterated"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما يأتيهم من ذكر من ربهم محدث: يجدد الله لهم التذكير والوعظ، وهم باقون على غفلتهم",
+      "en": "No new reminder comes to them from their Lord: Allah keeps renewing His reminders, yet they stay heedless",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: محدث أي جديد النزول، والخطاب لقريش ومن كان مثلهم",
+      "en": "Ibn Kathir: new means freshly revealed, addressed to Quraysh and every disbeliever like them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا استمعوه سماعا تقوم به عليهم الحجة، وهم يلعبون",
+      "en": "Yet they listen to it only enough to establish the proof against them, while they play",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: كيف تسألون أهل الكتاب عما بأيديهم وقد حرفوه، وكتابكم أحدث الكتب عهدا بالله، تقرؤونه محضا لم يشب",
+      "en": "Ibn Abbas said: why ask the People of the Book about their altered texts, when your Book is the latest from Allah and you read it pure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2499,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:16",
+  "ayah_text_ar": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَـٰعِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:16, retrieved 2026-12-11.",
+  "translation_en": "And We did not create the heaven and earth and that between them in play.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما خلقنا السماء والأرض لاعبين | تفسير الأنبياء (16)",
+  "title_en": "We did not create them in play | Tafsir of Al-Anbya (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى أنه ما خلق السماوات والأرض عبثا، ولا لعبا من غير فائدة، بل خلقها بالحق وللحق ... ليستدل بها العباد على أنه الخالق العظيم، المدبر الحكيم ... وأن القادر على خلقهما مع سعتهما وعظمهما، قادر على إعادة الأجساد بعد موتها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:16, 21:17, 21:18, 21:19, 21:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us that He created the heavens and the earth in truth, i.e. with justice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما خلق الله السماوات والأرض عبثا ولا لعبا، بل خلقها بالحق وللحق",
+      "en": "Allah did not create the heavens and earth in vain or in play, but with truth and for truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلقها بالحق، أي بالعدل، ليجزي الذين أساؤوا بما عملوا ويجزي الذين أحسنوا بالحسنى",
+      "en": "Ibn Kathir: He created them with truth, with justice, to repay evildoers for their deeds and reward the good with the best",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليستدل بها العباد على أنه الخالق العظيم المدبر الحكيم",
+      "en": "So that people take them as proof that He is the Mighty Creator, the Wise Disposer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والقادر على خلقهما مع عظمهما قادر على إعادة الأجساد بعد موتها",
+      "en": "And whoever can create them in all their vastness can restore bodies after death",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

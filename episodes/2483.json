@@ -1,0 +1,67 @@
+{
+  "id": 2483,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:135",
+  "ayah_text_ar": "قُلْ كُلٌّ مُّتَرَبِّصٌ فَتَرَبَّصُوا۟ ۖ فَسَتَعْلَمُونَ مَنْ أَصْحَـٰبُ ٱلصِّرَٰطِ ٱلسَّوِىِّ وَمَنِ ٱهْتَدَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:135, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Each [of us] is waiting; so wait. For you will know who are the companions of the sound path and who is guided.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل كل متربص فتربصوا | تفسير طه (135)",
+  "title_en": "Each of us is waiting, so wait | Tafsir of Taha (135)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:135/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "فتربصوا بي الموت، وأنا أتربص بكم العذاب ... أي: المستقيم ... بسلوكه، أنا أم أنتم ... فإن صاحبه هو الفائز الراشد، الناجي المفلح، ومن حاد عنه خاسر خائب معذب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:135/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:131, 20:132, 20:133, 20:134, 20:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the end of the Tafsir of Surah Ta Ha, and all praise and gratitude is due to Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يا محمد للمكذبين: كل منا ومنكم متربص، فتربصوا بي الموت، وأنا أتربص بكم العذاب",
+      "en": "Say, O Muhammad, to the deniers: each of us is waiting; you wait for my death, and I wait for your punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فستعلمون من أصحاب الصراط السوي، أي المستقيم، ومن اهتدى بسلوكه، أنا أم أنتم",
+      "en": "You will know who are the people of the even path, the straight one, and who is guided by walking it, I or you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فصاحبه هو الفائز الراشد الناجي، ومن حاد عنه خاسر خائب معذب",
+      "en": "Its follower is the winner, rightly guided and saved, and whoever turns from it is the failing, losing one in torment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وبهذا يتم تفسير سورة طه، ولله الحمد والمنة",
+      "en": "Ibn Kathir: with this the commentary on Surah Ta Ha is complete, and all praise belongs to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

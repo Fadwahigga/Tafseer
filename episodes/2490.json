@@ -1,0 +1,75 @@
+{
+  "id": 2490,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:7",
+  "ayah_text_ar": "وَمَآ أَرْسَلْنَا قَبْلَكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ ۖ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:7, retrieved 2026-12-11.",
+  "translation_en": "And We sent not before you, [O Muḥammad], except men to whom We revealed [the message], so ask the people of the message [i.e., former scriptures] if you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاسألوا أهل الذكر | تفسير الأنبياء (7)",
+  "title_en": "Ask the people of the Reminder | Tafsir of Al-Anbya (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا جواب لشبه المكذبين للرسول القائلين: هلا كان ملكا، لا يحتاج إلى طعام وشراب، وتصرف في الأسواق ... من الكتب السالفة، كأهل التوراة والإنجيل ... فإنها عامة في كل مسألة من مسائل الدين ... نهي عن سؤال المعروف بالجهل وعدم العلم ... وفي هذه الآية دليل على أن النساء ليس منهن نبية، لا مريم ولا غيرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:7, 21:8, 21:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, all the Messengers who came before you were men, human beings. There were no angels among them. ... were the Messengers who came to you human beings or angels"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أرسلنا قبلك إلا رجالا: كل الرسل قبلك بشر، لم يكن فيهم ملك",
+      "en": "We sent before you only men: every messenger before you was human, none were angels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا جواب لشبهة المكذبين: هلا كان ملكا لا يأكل ولا يمشي في الأسواق",
+      "en": "This answers the deniers' objection: why was he not an angel, who neither eats nor walks in the markets",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاسألوا أهل الذكر من أهل التوراة والإنجيل: أكانت رسلكم بشرا أم ملائكة",
+      "en": "So ask the people of the Reminder, those of the Torah and Gospel: were your messengers human or angels",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والآية عامة في كل مسألة من الدين: من لا يعلم يسأل من يعلم، وفيها نهي عن سؤال المعروف بالجهل",
+      "en": "The verse covers every religious question: whoever does not know asks one who knows, never one known for ignorance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفيها دليل على أنه ليس في النساء نبية، لا مريم ولا غيرها، لقوله: إلا رجالا",
+      "en": "It also shows there was no woman prophet, neither Maryam nor any other, since He said: only men",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

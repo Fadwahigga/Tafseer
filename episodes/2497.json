@@ -1,0 +1,60 @@
+{
+  "id": 2497,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:14",
+  "ayah_text_ar": "قَالُوا۟ يَـٰوَيْلَنَآ إِنَّا كُنَّا ظَـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:14, retrieved 2026-12-11.",
+  "translation_en": "They said, \"O woe to us! Indeed, we were wrongdoers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ويلنا إنا كنا ظالمين | تفسير الأنبياء (14)",
+  "title_en": "Woe to us, we were wrongdoers | Tafsir of Al-Anbya (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "وقد فات الوقت، وحل بهم العقاب والمقت، وذهب عنهم عزهم، وشرفهم ودنياهم، وحضرهم ندمهم وتحسرهم ... قَالُوا يَا وَيْلَنَا إِنَّا كُنَّا ظَالِمِين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:10, 21:11, 21:12, 21:13, 21:14, 21:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will confess their sins when it will be of no benefit to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فات الوقت وحل بهم العقاب، وذهب عزهم ودنياهم، وحضرهم ندمهم",
+      "en": "The time had passed and punishment struck; their might, honour and world were gone, and only regret remained",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقالوا: يا ويلنا إنا كنا ظالمين",
+      "en": "So they said: woe to us, we were indeed wrongdoers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اعترفوا بذنوبهم حين لا ينفعهم الاعتراف",
+      "en": "Ibn Kathir: they confessed their sins when confession no longer helped them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

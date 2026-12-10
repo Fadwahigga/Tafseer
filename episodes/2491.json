@@ -1,0 +1,67 @@
+{
+  "id": 2491,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:8",
+  "ayah_text_ar": "وَمَا جَعَلْنَـٰهُمْ جَسَدًا لَّا يَأْكُلُونَ ٱلطَّعَامَ وَمَا كَانُوا۟ خَـٰلِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:8, retrieved 2026-12-11.",
+  "translation_en": "And We did not make them [i.e., the prophets] forms not eating food, nor were they immortal [on earth].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما كانوا خالدين | تفسير الأنبياء (8)",
+  "title_en": "Nor were they immortal | Tafsir of Al-Anbya (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتطرأ عليهم العوارض البشرية، من الموت وغيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:7, 21:8, 21:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, they were human beings who ate and drank like all other people, ... that did not affect them adversely or reduce their status in any way, as the idolators imagined. ... But what distinguished them from others was that they received revelation from Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما جعلناهم جسدا لا يأكلون الطعام: بل يأكلون ويشربون كالناس",
+      "en": "We did not make them bodies that ate no food: they ate and drank like all people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويمشون في الأسواق للتكسب والتجارة، ولم يضرهم ذلك ولم ينقص من منزلتهم كما توهم المشركون",
+      "en": "They went to markets to earn and trade, which did not harm or lower them as the idolaters imagined",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما كانوا خالدين: بل تطرأ عليهم العوارض البشرية من الموت وغيره",
+      "en": "Nor were they immortal: human conditions, death and others, befell them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما امتازوا بالوحي، تنزل عليهم الملائكة بأحكام الله وأمره ونهيه",
+      "en": "What set them apart was revelation, the angels bringing them Allah's rulings, commands and prohibitions",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2484,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:1",
+  "ayah_text_ar": " ٱقْتَرَبَ لِلنَّاسِ حِسَابُهُمْ وَهُمْ فِى غَفْلَةٍ مُّعْرِضُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:1, retrieved 2026-12-11.",
+  "translation_en": "[The time of] their account has approached for the people, while they are in heedlessness turning away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اقترب للناس حسابهم | تفسير الأنبياء (1)",
+  "title_en": "Their reckoning has drawn near | Tafsir of Al-Anbya (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا تعجب من حالة الناس ... أي: غفلة عما خلقوا له، وإعراض عما زجروا به ... كأنهم للدنيا خلقوا، وللتمتع بها ولدوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:1, 21:2, 21:3, 21:4, 21:5, 21:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a warning from Allah of the approach of the Hour, and that people are heedless of it, i.e., they are not working for it or preparing for it. ... they are among the earliest and most beautiful Surahs and they are my treasure."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: هذا تنبيه من الله على اقتراب الساعة، والناس في غفلة عنها، لا يعملون لها ولا يستعدون",
+      "en": "Ibn Kathir: this is Allah's warning that the Hour is near while people are heedless, neither working nor preparing for it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "عجب من حال الناس: قرب حسابهم وجزاؤهم، وهم في غفلة عما خلقوا له، معرضون عما زجروا به",
+      "en": "A wonder at people: their reckoning is near, yet they forget why they were created and ignore every warning",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كأنهم للدنيا خلقوا، وللتمتع بها ولدوا",
+      "en": "As if they were created for this world, born only to enjoy it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: بنو إسرائيل والكهف ومريم وطه والأنبياء من العتاق الأول، وهن من تلادي",
+      "en": "Ibn Masud said: Bani Israil, al Kahf, Maryam, Ta Ha and al Anbiya are among the earliest and finest surahs, and my treasure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 2501,
+  "surah": 21,
+  "surah_name_ar": "الأنبياء",
+  "surah_name_en": "Al-Anbya",
+  "ayahs": "21:18",
+  "ayah_text_ar": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَـٰطِلِ فَيَدْمَغُهُۥ فَإِذَا هُوَ زَاهِقٌ ۚ وَلَكُمُ ٱلْوَيْلُ مِمَّا تَصِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 21:18, retrieved 2026-12-11.",
+  "translation_en": "Rather, We dash the truth upon falsehood, and it destroys it, and thereupon it departs. And for you is destruction from that which you describe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل نقذف بالحق على الباطل | تفسير الأنبياء (18)",
+  "title_en": "We hurl truth against falsehood | Tafsir of Al-Anbya (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/21:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 21:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى، أنه تكفل بإحقاق الحق وإبطال الباطل ... لا يورد مبطل، شبهة، عقلية ولا نقلية ... ما يذهب ذلك القول الباطل ويقمعه ... وهو الخيبة والحرمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/21:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:16, 21:17, 21:18, 21:19, 21:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "We explain the truth and thus defeat falsehood. ... it is fading and vanishing. ... O you who say that Allah has offspring."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل نقذف بالحق على الباطل فيدمغه: تكفل الله بإحقاق الحق وإبطال الباطل",
+      "en": "We hurl the truth against falsehood and it smashes it: Allah has taken it on Himself to establish truth and void falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نبين الحق فيدحض الباطل، فإذا هو زاهق، أي ذاهب مضمحل",
+      "en": "Ibn Kathir: We make the truth clear and it defeats falsehood, which then vanishes and fades",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يورد مبطل شبهة إلا وفي أدلة الله العقلية والنقلية ما يذهبها ويقمعها",
+      "en": "No falsifier raises a doubt but that Allah's proofs, rational and textual, sweep it away and crush it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكم الويل مما تصفون: أيها القائلون إن لله ولدا، ونصيبكم الخيبة والحرمان",
+      "en": "And woe to you for what you ascribe: you who say Allah has offspring; your share is failure and loss",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

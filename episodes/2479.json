@@ -1,0 +1,75 @@
+{
+  "id": 2479,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:131",
+  "ayah_text_ar": "وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَىٰ مَا مَتَّعْنَا بِهِۦٓ أَزْوَٰجًا مِّنْهُمْ زَهْرَةَ ٱلْحَيَوٰةِ ٱلدُّنْيَا لِنَفْتِنَهُمْ فِيهِ ۚ وَرِزْقُ رَبِّكَ خَيْرٌ وَأَبْقَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:131, retrieved 2026-12-11.",
+  "translation_en": "And do not extend your eyes toward that by which We have given enjoyment to [some] categories of them, [its being but] the splendor of worldly life by which We test them. And the provision of your Lord is better and more enduring.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تمدن عينيك | تفسير طه (131)",
+  "title_en": "Do not strain your eyes toward it | Tafsir of Taha (131)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:131/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:131",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا تمد عينيك معجبا، ولا تكرر النظر مستحسنا إلى أحوال الدنيا والممتعين بها ... والبيوت المزخرفة ... ثم تذهب سريعا ... وإنما جعلها الله فتنة واختبارا ... العاجل من العلم والإيمان ... والآجل من النعيم المقيم ... أن العبد إذا رأى من نفسه طموحا إلى زينة الدنيا، وإقبالا عليها، أن يذكرها ما أمامها من رزق ربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:131/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:131, 20:132, 20:133, 20:134, 20:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "For verily, it is only short ... Those people have had their good hastened for them in the life of this world."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تمدن عينيك معجبا إلى ما متع به المترفون من المآكل والملابس والبيوت",
+      "en": "Do not gaze in admiration at what the wealthy enjoy of fine food, clothing and decorated homes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "زهرة الحياة الدنيا، تذهب سريعا، وإنما جعلها الله فتنة واختبارا",
+      "en": "The splendor of worldly life passes quickly; Allah made it only a trial and a test",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورزق ربك خير وأبقى: العلم والإيمان في الدنيا، والنعيم المقيم في الآخرة، لا ينقطع",
+      "en": "Your Lord's provision is better and more lasting: knowledge and faith now, and lasting bliss in the Hereafter that never ends",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: بكى عمر لما رأى النبي ﷺ على حصير، فقال: أولئك قوم عجلت لهم طيباتهم في الحياة الدنيا",
+      "en": "In the Sahih: Umar wept seeing the Prophet lying on a straw mat, and he said: those people have had their good things hastened in this world",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا رأى العبد من نفسه تطلعا إلى زينة الدنيا، ذكرها ما أمامها من رزق ربه",
+      "en": "So when a servant feels his soul reaching for worldly glitter, he should remind it of his Lord's provision ahead",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
