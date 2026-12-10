@@ -1,0 +1,69 @@
+{
+  "id": 1144,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:190",
+  "ayah_text_ar": "فَلَمَّآ ءَاتَىٰهُمَا صَـٰلِحًا جَعَلَا لَهُۥ شُرَكَآءَ فِيمَآ ءَاتَىٰهُمَا ۚ فَتَعَـٰلَى ٱللَّهُ عَمَّا يُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:190, retrieved 2026-12-10.",
+  "translation_en": "But when He gives them a good [child], they ascribe partners to Him concerning that which He has given them. Exalted is Allāh above what they associate with Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلما آتاهما صالحا جعلا له شركاء فيما آتاهما | تفسير الأعراف (190)",
+  "title_en": "Partners ascribed in what He gave | Tafsir of Al-A'raf (190)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:190/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:190",
+      "retrieved": "2026-12-10",
+      "excerpt": "إما أن يسمياه بعبد غير اللّه ... وهذا انتقال من النوع إلى الجنس، فإن أول الكلام في آدم وحواء، ثم انتقل إلى الكلام في الجنس ... أفلا يستحق أن يعبدوه، ولا يشركوا به في عبادته أحدا، ويخلصوا له الدين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:190/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:189, 7:190",
+      "retrieved": "2026-12-10",
+      "excerpt": "This occurred by followers of some religion, not from Adam or Hawwa'. ... The explanations from Al-Hasan have authentic chains of narration leading to him, and certainly, it is one of the best interpretations. ... It is well-known that the stars that were made as lamps in the sky are not the same as the shooting missiles that are thrown at the devils mentioned later in the Ayah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما آتاهما صالحا على وفق ما طلبا، جعلا له شركاء فيما آتاهما: جعلا لله شركاء في ذلك الولد الذي انفرد الله بإيجاده، إما بتسميته عبدا لغير الله، وإما بالشرك في العبادة.",
+      "en": "When He gave them a sound child as they asked, they ascribed partners to Him in what He gave: partners to Allah in a child whom Allah alone brought into being, by naming it a servant of other than Allah, or by associating others in worship.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا انتقال من النوع إلى الجنس: فأول الكلام في آدم وحواء ثم انتقل إلى الكلام في الجنس؛ قال الحسن: هم من أشرك من ذريتهما، كاليهود والنصارى رزقهم الله أولادا فهودوهم ونصروهم، وأسانيد ذلك عنه صحيحة.",
+      "en": "This moves from the individual to the kind: the speech began with Adam and Hawwa and then passed to mankind; al-Hasan said: it is those of their offspring who associated partners, like the Jews and Christians whom Allah gave children and who made them Jews and Christians; the chains to him are sound.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلذلك قررهم الله على بطلان الشرك وأنهم فيه ظالمون أشد الظلم، فإن الخالق لهم من نفس واحدة، الذي أوجد الذرية في بطون الأمهات وأجاب دعاءهم، أفلا يستحق أن يعبدوه ولا يشركوا به أحدا؟",
+      "en": "So Allah has them concede the falsity of shirk and that in it they are the gravest of wrongdoers: the One who created them from a single soul, brought the offspring into being in the wombs and answered their prayer, does He not deserve to be worshipped with no partner?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتعالى الله عما يشركون؛ ونظير هذا الانتقال في القرآن قوله: ولقد زينا السماء الدنيا بمصابيح وجعلناها رجوما للشياطين، فالمصابيح التي زينت بها السماء غير الشهب التي يرمى بها، والله أعلم.",
+      "en": "Exalted is Allah above what they associate; a parallel shift occurs in the Quran in: We adorned the lowest heaven with lamps and made them missiles against the devils, where the lamps that adorn the sky are not the same as the shooting flames that are thrown, and Allah knows best.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

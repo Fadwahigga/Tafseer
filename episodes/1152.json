@@ -1,0 +1,69 @@
+{
+  "id": 1152,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:198",
+  "ayah_text_ar": "وَإِن تَدْعُوهُمْ إِلَى ٱلْهُدَىٰ لَا يَسْمَعُوا۟ ۖ وَتَرَىٰهُمْ يَنظُرُونَ إِلَيْكَ وَهُمْ لَا يُبْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:198, retrieved 2026-12-10.",
+  "translation_en": "And if you invite them to guidance, they do not hear; and you see them looking at you while they do not see.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن تدعوهم إلى الهدى لا يسمعوا وتراهم ينظرون إليك | تفسير الأعراف (198)",
+  "title_en": "Eyes that look but do not see | Tafsir of Al-A'raf (198)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:198/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:198",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإذا رأيتها قلت: هذه حية، فإذا تأملتها عرفت أنها جمادات لا حراك بها، ولا حياة ... فبأي رأي اتخذها المشركون آلهة مع اللّه؟ ... لم يقدروا على كيده بمثقال ذرة من الشر، لكمال عجزهم وعجزها ... ولكنهم لا يبصرون حقيقتك وما يتوسمه المتوسمون فيك من الجمال والكمال والصدق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:198/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:191, 7:192, 7:193, 7:194, 7:195, 7:196, 7:197, 7:198",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, they have eyes that stare as if they see, although they are solid. ... Therefore, the Ayah treated them as if they had a mind saying, Tarahum, instead of Taraha, since they are made in the shape of humans with eyes drawn on them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلو دعوتها إلى الهدى لم تهتد، وهي صور لا حياة فيها، فتراهم ينظرون إليك وهم لا يبصرون حقيقة، لأنهم صوروها على صور الحيوانات، فإذا رأيتها قلت: هذه حية، فإذا تأملتها عرفت أنها جمادات لا حراك بها.",
+      "en": "Were you to call them to guidance they would not be guided; they are lifeless images that seem to look at you while in truth they do not see, for they were shaped like living beings, so that at first sight you say, this is alive, and on reflection you know it is an inert thing that cannot move.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبأي رأي اتخذها المشركون آلهة مع الله؟ ولأي مصلحة عكفوا عندها وتقربوا لها بأنواع العبادات؟ ولهذا جاء الضمير ضمير العقلاء: وتراهم، لأنها مصورة على صور الآدميين ولها أعين منقوشة.",
+      "en": "By what judgement did the idolaters take them as gods alongside Allah? For what benefit did they devote themselves to them and draw near with every kind of worship? The pronoun used is that of rational beings, \"you see them\", because they are shaped like humans with eyes drawn on them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا عرف هذا عرف أن المشركين وآلهتهم لو اجتمعوا على كيد من تولاه فاطر الأرض والسماوات لم يقدروا على كيده بمثقال ذرة من الشر، لكمال عجزهم وكمال قوة الله وقوة من توكل عليه.",
+      "en": "Once this is known, were the idolaters and their gods to join together to plot against one whom the Creator of earth and heavens protects, they could not harm him by an atom's weight of evil, for their utter weakness and the perfect power of Allah and of whoever trusts in Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: إن الضمير في: وتراهم ينظرون إليك، يعود إلى المشركين المكذبين، فتحسبهم ينظرون إليك نظر اعتبار يتبين به الصادق من الكاذب، ولكنهم لا يبصرون حقيقتك.",
+      "en": "It was also said that \"you see them looking at you\" refers to the denying idolaters: you would think they look at you with the look of reflection that tells the truthful from the liar, but they do not see your reality.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

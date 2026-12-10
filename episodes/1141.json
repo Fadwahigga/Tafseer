@@ -1,0 +1,79 @@
+{
+  "id": 1141,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:187",
+  "ayah_text_ar": "يَسْـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرْسَىٰهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّى ۖ لَا يُجَلِّيهَا لِوَقْتِهَآ إِلَّا هُوَ ۚ ثَقُلَتْ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ لَا تَأْتِيكُمْ إِلَّا بَغْتَةً ۗ يَسْـَٔلُونَكَ كَأَنَّكَ حَفِىٌّ عَنْهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ ٱللَّهِ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:187, retrieved 2026-12-10.",
+  "translation_en": "They ask you, [O Muḥammad], about the Hour: when is its arrival? Say, \"Its knowledge is only with my Lord. None will reveal its time except Him. It lays heavily upon the heavens and the earth. It will not come upon you except unexpectedly.\" They ask you as if you are familiar with it. Say, \"Its knowledge is only with Allāh, but most of the people do not know.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يسألونك عن الساعة أيان مرساها | تفسير الأعراف (187)",
+  "title_en": "The Hour: its knowledge is with my Lord alone | Tafsir of Al-A'raf (187)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:187/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:187",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: إنه تعالى مختص بعلمها ... أي: خفي علمها على أهل السماوات والأرض، واشتد أمرها أيضا عليهم، فهم من الساعة مشفقون ... أي: فجأة من حيث لا تشعرون، لم يستعدوا لها، ولم يتهيأوا لقيامها ... فلم لا يقتدون بك، ويكفون عن الاستحفاء عن هذا السؤال الخالي من المصلحة المتعذر علمه ... فلذلك حرصوا على ما لا ينبغي الحرص عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:187/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:187",
+      "retrieved": "2026-12-10",
+      "excerpt": "It was said that this Ayah was revealed about the Quraysh or the Jews, although it appears that it was about the Quraysh, because this Ayah was revealed in Makkah. ... means, its knowledge is hidden in the heavens and earth, and none, not even a close angel or a sent Messenger has knowledge of its appointed time. ... And the Hour will commence while a man has raised his hand with a bite to his mouth, but will not eat it.) ... means, `as if you had asked about its time and so its knowledge is with you. ... (He who is asked about it has no more knowledge of it than the questioner.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى لرسوله: يسألونك، أي المكذبون المتعنتون، عن الساعة أيان مرساها: متى وقتها؟ قل إنما علمها عند ربي، فهو مختص بعلمها لا يجليها لوقتها إلا هو؛ والسائلون قريش على الأظهر، لأنها آية مكية.",
+      "en": "Allah says to His Messenger: the obstinate deniers ask you about the Hour, when is its arrival? Say: its knowledge is only with my Lord; He alone has it, and none reveals its time but He; the askers were most likely Quraysh, since the verse is Makkan.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثقلت في السماوات والأرض: خفي علمها على أهل السماوات والأرض واشتد أمرها عليهم فهم منها مشفقون؛ قال قتادة: ثقل علمها على أهل السماوات والأرض فلا يعلمونها؛ وقال السدي: لا يعلم وقتها ملك مقرب ولا نبي مرسل.",
+      "en": "It weighs heavily on the heavens and the earth: its knowledge is hidden from their inhabitants and its matter is grave to them, so they fear it; Qatadah said: its knowledge weighs on the people of the heavens and earth, who do not know it; al-Suddi said: no near angel and no sent prophet knows its time.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا تأتيكم إلا بغتة: فجأة من حيث لا تشعرون؛ وفي البخاري: لتقومن الساعة وقد نشر الرجلان ثوبهما بينهما فلا يتبايعانه ولا يطويانه، ولتقومن الساعة والرجل قد رفع أكلته إلى فيه فلا يطعمها.",
+      "en": "It will come upon you only suddenly, unexpectedly, from where you do not perceive; in al-Bukhari: the Hour will come while two men have spread a cloth between them and will neither sell it nor fold it, and the Hour will come while a man has raised a morsel to his mouth and will not eat it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يسألونك كأنك حفي عنها: حريصون على سؤالك كأنك مستحف عن السؤال عنها، ولم يعلموا أنك لكمال علمك بربك غير مبال بالسؤال عنها، فلم لا يقتدون بك؛ وقال مجاهد: كأنك قد سألت عنها فعندك علمها.",
+      "en": "They ask you as if you were eager about it: they press you as though you yourself were keen to ask about it, not knowing that in your full knowledge of your Lord you do not concern yourself with asking it, so why do they not follow your example; Mujahid said: as if you had asked about it and had its knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل إنما علمها عند الله ولكن أكثر الناس لا يعلمون، فلذلك حرصوا على ما لا ينبغي الحرص عليه وتركوا السؤال عن الأهم؛ ولما سأل جبريل النبي عن الساعة قال: ما المسؤول عنها بأعلم من السائل.",
+      "en": "Say: its knowledge is only with Allah, but most people do not know, which is why they are eager for what should not be sought and leave off asking about what matters most; when Jibril asked the Prophet about the Hour he said: the one asked knows no more of it than the asker.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1149,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:195",
+  "ayah_text_ar": "أَلَهُمْ أَرْجُلٌ يَمْشُونَ بِهَآ ۖ أَمْ لَهُمْ أَيْدٍ يَبْطِشُونَ بِهَآ ۖ أَمْ لَهُمْ أَعْيُنٌ يُبْصِرُونَ بِهَآ ۖ أَمْ لَهُمْ ءَاذَانٌ يَسْمَعُونَ بِهَا ۗ قُلِ ٱدْعُوا۟ شُرَكَآءَكُمْ ثُمَّ كِيدُونِ فَلَا تُنظِرُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:195, retrieved 2026-12-10.",
+  "translation_en": "Do they have feet by which they walk? Or do they have hands by which they strike? Or do they have eyes by which they see? Or do they have ears by which they hear? Say, [O Muḥammad], \"Call your 'partners' and then conspire against me and give me no respite.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألهم أرجل يمشون بها أم لهم أيد يبطشون بها | تفسير الأعراف (195)",
+  "title_en": "Feet, hands, eyes, ears: the idols have none | Tafsir of Al-A'raf (195)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:195/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:195",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهي عادمة لجميع الآلات والقوى الموجودة في الإنسان ... بل أنتم أكمل منها وأقوى على كثير من الأشياء، فلأي شيء عبدتموها ... فإنكم غير بالغين لشيء من المكروه بي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:195/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:191, 7:192, 7:193, 7:194, 7:195, 7:196, 7:197, 7:198",
+      "retrieved": "2026-12-10",
+      "excerpt": "They are inanimate objects that neither move, hear, or see. Those who worship these objects are better than they are, for they hear see and have strength of their own. ... invoke the idols for aid against me and do not give me respite, even for an instant, and give it your best effort,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذا لا يحتاج إلى تبيين، فإنكم إذا نظرتم إليها وجدتم صورتها دالة على أنه ليس لديها من النفع شيء: فليس لها أرجل تمشي بها ولا أيد تبطش بها ولا أعين ولا آذان، فهي عادمة لجميع الآلات والقوى الموجودة في الإنسان.",
+      "en": "This needs no explaining: when you look at them, their very form shows they hold no benefit at all; they have no feet to walk with, no hands to strike with, no eyes and no ears; they lack every faculty and power found in a human being.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا كانت لا تجيبكم إذا دعوتموها وهي عباد أمثالكم، بل أنتم أكمل منها وأقوى على كثير من الأشياء، فلأي شيء عبدتموها؟",
+      "en": "If they do not answer you when you call them, being servants like you, and indeed you are more complete than they and more capable in many things, then for what did you worship them?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل ادعوا شركاءكم ثم كيدون فلا تنظرون: اجتمعوا أنتم وشركاؤكم على إيقاع السوء والمكروه بي من غير إمهال ولا إنظار، فإنكم غير بالغين لشيء من المكروه بي؛ وهذا كقول هود لقومه: فكيدوني جميعا ثم لا تنظرون.",
+      "en": "Say: call your partners, then plot against me and give me no respite: join together, you and your partners, to bring harm and hurt on me without delay or reprieve, for you will reach me with no harm at all; this is like Hud's words to his people: plot against me, all of you, and give me no respite.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

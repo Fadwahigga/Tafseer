@@ -1,0 +1,61 @@
+{
+  "id": 1140,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:186",
+  "ayah_text_ar": "مَن يُضْلِلِ ٱللَّهُ فَلَا هَادِىَ لَهُۥ ۚ وَيَذَرُهُمْ فِى طُغْيَـٰنِهِمْ يَعْمَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:186, retrieved 2026-12-10.",
+  "translation_en": "Whoever Allāh sends astray - there is no guide for him. And He leaves them in their transgression, wandering blindly.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يضلل الله فلا هادي له ويذرهم في طغيانهم يعمهون | تفسير الأعراف (186)",
+  "title_en": "No guide for whom Allah leaves astray | Tafsir of Al-A'raf (186)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:186/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:186",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: متحيرين يترددون، لا يخرجون منه ولا يهتدون إلى حق ... ولكن الضال لا حيلة فيه، ولا سبيل إلى هدايته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:186/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:186",
+      "retrieved": "2026-12-10",
+      "excerpt": "(And whomsoever Allah wants to put in Fitnah (error, because of his rejecting of Faith, or trial), you can do nothing for him against Allah) 5:41, ... but neither Ayat nor warners benefit those who believe not) 10:101."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولكن الضال لا حيلة فيه ولا سبيل إلى هدايته، ولهذا قال: من يضلل الله فلا هادي له ويذرهم في طغيانهم يعمهون، أي متحيرين يترددون، لا يخرجون منه ولا يهتدون إلى حق.",
+      "en": "But for the one astray there is no remedy and no way to guide him, so He said: whomever Allah leads astray has no guide, and He leaves them wandering blindly in their transgression, bewildered and faltering, never leaving it and never finding the truth.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا كقوله: ومن يرد الله فتنته فلن تملك له من الله شيئا، وقوله: قل انظروا ماذا في السماوات والأرض وما تغني الآيات والنذر عن قوم لا يؤمنون.",
+      "en": "This is like His words: whomever Allah wills to put to trial, you can do nothing for him against Allah; and: say, look at what is in the heavens and the earth, but signs and warners avail nothing to a people who do not believe.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالآيات والنذر تنفع من قبلها، وأما الضال الذي أضله الله فلا حيلة فيه ولا سبيل إلى هدايته.",
+      "en": "Signs and warners benefit those who accept them; as for the one Allah has left astray, there is no remedy for him and no way to guide him.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

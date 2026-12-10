@@ -1,0 +1,69 @@
+{
+  "id": 1124,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:170",
+  "ayah_text_ar": "وَٱلَّذِينَ يُمَسِّكُونَ بِٱلْكِتَـٰبِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ إِنَّا لَا نُضِيعُ أَجْرَ ٱلْمُصْلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:170, retrieved 2026-12-10.",
+  "translation_en": "But those who hold fast to the Book [i.e., the Qur’ān] and establish prayer - indeed, We will not allow to be lost the reward of the reformers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين يمسكون بالكتاب وأقاموا الصلاة | تفسير الأعراف (170)",
+  "title_en": "Holding fast to the Book: the reward is not lost | Tafsir of Al-A'raf (170)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:170/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:170",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يتمسكون به علما وعملا ... ولهذا خصها الله بالذكر لفضلها، وشرفها، وكونها ميزان الإيمان ... في أقوالهم وأعمالهم ونياتهم، مصلحين لأنفسهم ولغيرهم ... فكل من كان أصلح، كان أقرب إلى اتباعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:170/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:168, 7:169, 7:170",
+      "retrieved": "2026-12-10",
+      "excerpt": "adhere to it, implement its commands and refrain from its prohibitions, ... Allah then praises those who adhere to His Book, which directs them to follow His Messenger Muhammad ,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنما العقلاء حقيقة من وصفهم الله: والذين يمسكون بالكتاب، أي يتمسكون به علما وعملا، فيعلمون ما فيه من الأحكام والأخبار ويعملون بأوامره التي هي قرة العيون وصلاح الدنيا والآخرة.",
+      "en": "The truly reasonable are those Allah describes: those who hold fast to the Book, in knowledge and in deed, learning the rulings and the tidings it holds and acting on its commands, which are the delight of the eyes and the good of this world and the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن أعظم ما يجب التمسك به إقامة الصلاة ظاهرا وباطنا، ولهذا خصها الله بالذكر لفضلها وشرفها وكونها ميزان الإيمان، وإقامتها داعية لإقامة غيرها من العبادات.",
+      "en": "Among the greatest of what must be held to is establishing prayer, outwardly and inwardly, which is why Allah singled it out for mention: for its merit and honour, because it is the measure of faith, and because establishing it leads to establishing the other acts of worship.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما كان عملهم كله إصلاحا قال: إنا لا نضيع أجر المصلحين في أقوالهم وأعمالهم ونياتهم، مصلحين لأنفسهم ولغيرهم؛ وهو ثناء على من تمسك بكتابه الذي يدل على اتباع رسوله محمد.",
+      "en": "Since all their work is reform, He said: We do not let the reward of the reformers be lost, reformers in their words, deeds and intentions, setting right themselves and others; it is praise of those who hold to His Book, which directs them to follow His Messenger Muhammad.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ودلت هذه الآية على أن الله بعث رسله بالصلاح لا بالفساد، وبالمنافع لا بالمضار، وأنهم بعثوا بصلاح الدارين، فكل من كان أصلح كان أقرب إلى اتباعهم.",
+      "en": "This verse shows that Allah sent His messengers with reform, not corruption, with benefits, not harms, and with the good of both worlds; so the more upright a person is, the closer he is to following them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

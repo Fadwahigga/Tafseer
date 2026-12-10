@@ -1,0 +1,70 @@
+{
+  "id": 1133,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:179",
+  "ayah_text_ar": "وَلَقَدْ ذَرَأْنَا لِجَهَنَّمَ كَثِيرًا مِّنَ ٱلْجِنِّ وَٱلْإِنسِ ۖ لَهُمْ قُلُوبٌ لَّا يَفْقَهُونَ بِهَا وَلَهُمْ أَعْيُنٌ لَّا يُبْصِرُونَ بِهَا وَلَهُمْ ءَاذَانٌ لَّا يَسْمَعُونَ بِهَآ ۚ أُو۟لَـٰٓئِكَ كَٱلْأَنْعَـٰمِ بَلْ هُمْ أَضَلُّ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلْغَـٰفِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:179, retrieved 2026-12-10.",
+  "translation_en": "And We have certainly created for Hell many of the jinn and mankind. They have hearts with which they do not understand, they have eyes with which they do not see, and they have ears with which they do not hear. Those are like livestock; rather, they are more astray. It is they who are the heedless.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد ذرأنا لجهنم كثيرا من الجن والإنس | تفسير الأعراف (179)",
+  "title_en": "Hearts, eyes and ears that do not serve them | Tafsir of Al-A'raf (179)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:179/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:179",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: أنشأنا وبثثنا ... أي: لا يصل إليها فقه ولا علم، إلا مجرد قيام الحجة ... فإن الأنعام مستعملة فيما خلقت له، ولها أذهان، تدرك بها، مضرتها من منفعتها ... خلقت لهم الأفئدة والأسماع والأبصار، لتكون عونا لهم على القيام بأوامر اللّه وحقوقه، فاستعانوا بها على ضد هذا المقصود"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:179/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:179",
+      "retrieved": "2026-12-10",
+      "excerpt": "He wrote all this in a Book, kept with Him, fifty thousand years before He created the heavens and earth. ... meaning, they do not benefit from these senses that Allah made for them as a means of gaining guidance. ... As for the people described here, they are unlike cattle, which fulfill the purpose and service they were created for."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد ذرأنا، أي أنشأنا وبثثنا، لجهنم كثيرا من الجن والإنس؛ أعدهم لها بأعمال أهلها، فإن الله علم ما يعملون قبل أن يخلقهم وكتبه عنده قبل خلق السماوات والأرض بخمسين ألف سنة.",
+      "en": "We have created and spread for Hell many of the jinn and mankind; He prepared them for it through the deeds of its people, for Allah knew what they would do before He created them and wrote it fifty thousand years before creating the heavens and the earth.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لهم قلوب لا يفقهون بها: لا يصل إليها فقه ولا علم إلا مجرد قيام الحجة، ولهم أعين لا يبصرون بها ما ينفعهم، ولهم آذان لا يسمعون بها سماعا يصل معناه إلى قلوبهم؛ فلم ينتفعوا بهذه الحواس.",
+      "en": "They have hearts with which they do not understand, reached by no understanding beyond what establishes the proof, eyes that do not see what benefits them, and ears whose hearing never carries meaning to their hearts; they gained nothing from these senses.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولئك كالأنعام التي فقدت العقول، بل هم أضل: فإن الأنعام مستعملة فيما خلقت له ولها أذهان تدرك بها مضرتها من منفعتها، وهؤلاء خلقوا لعبادة الله وحده فكفروا به وأشركوا.",
+      "en": "They are like cattle, which have no reason, indeed further astray: cattle serve what they were created for and have sense enough to tell harm from benefit, while these were created to worship Allah alone and disbelieved in Him and associated others.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولئك هم الغافلون عن أنفع الأشياء: الإيمان بالله وطاعته وذكره؛ خلقت لهم الأفئدة والأسماع والأبصار لتكون عونا على القيام بأوامر الله، فاستعانوا بها على ضد ذلك.",
+      "en": "They are the heedless, heedless of the most beneficial things: faith in Allah, obedience and remembrance of Him; hearts, ears and eyes were created for them as aids to carrying out Allah's commands, and they used them for the opposite.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

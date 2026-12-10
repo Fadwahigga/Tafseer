@@ -1,0 +1,61 @@
+{
+  "id": 1128,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:174",
+  "ayah_text_ar": "وَكَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَـٰتِ وَلَعَلَّهُمْ يَرْجِعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:174, retrieved 2026-12-10.",
+  "translation_en": "And thus do We [explain in] detail the verses, and perhaps they will return.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكذلك نفصل الآيات ولعلهم يرجعون | تفسير الأعراف (174)",
+  "title_en": "Signs made clear, that they may return | Tafsir of Al-A'raf (174)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:174/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:174",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: نبينها ونوضحها ... فيرتدعون عن القبائح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:174/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:172, 7:173, 7:174",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, Allah made them testify with themselves by circumstance and words. ... Testimony is sometimes given in words, such as,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكذلك نفصل الآيات، أي نبينها ونوضحها، ولعلهم يرجعون إلى ما أودع الله في فطرهم وإلى ما عاهدوا الله عليه، فيرتدعون عن القبائح.",
+      "en": "Thus We detail the signs, making them plain and clear, that perhaps they may return to what Allah placed in their nature and to what they pledged to Allah, and so be restrained from ugly deeds.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والشهادة تكون تارة بالقول كقولهم: شهدنا على أنفسنا، وتارة بالحال كقوله عن المشركين: شاهدين على أنفسهم بالكفر، أي كفرهم شاهد عليهم؛ وكذلك السؤال يكون بالقول وبالحال.",
+      "en": "Testimony is sometimes in words, as in their saying, we bear witness against ourselves, and sometimes by one's state, as in His words about the idolaters, witnesses against themselves of disbelief, their disbelief testifying against them; asking is likewise by word or by state.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فغاية تفصيل الآيات رجوع العباد إلى فطرتهم وعهدهم، وهو الذي يردعهم عن القبائح إذا تذكروه.",
+      "en": "The aim of detailing the signs is that the servants return to their nature and their pledge, which restrains them from ugly deeds once they remember it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

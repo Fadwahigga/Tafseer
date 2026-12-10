@@ -1,0 +1,62 @@
+{
+  "id": 1137,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:183",
+  "ayah_text_ar": "وَأُمْلِى لَهُمْ ۚ إِنَّ كَيْدِى مَتِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:183, retrieved 2026-12-10.",
+  "translation_en": "And I will give them time. Indeed, My plan is firm.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأملي لهم إن كيدي متين | تفسير الأعراف (183)",
+  "title_en": "Respite, and a firm plan | Tafsir of Al-A'raf (183)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:183/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:183",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: أُمْهِلُهُم حتى يظنوا أنهم لا يؤخذون ولا يعاقبون ... أي: قوي بليغ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:183/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:182, 7:183",
+      "retrieved": "2026-12-10",
+      "excerpt": "(And I respite them) prolong what they are in, ... (certainly My plan is strong) and perfect. ... (So, when they forgot (the warning) with which they had been reminded, We opened for them the gates of every (pleasant) thing,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأملي لهم، أي أمهلهم حتى يظنوا أنهم لا يؤخذون ولا يعاقبون، فيزدادون كفرا وطغيانا وشرا إلى شرهم، وبذلك تزيد عقوبتهم ويتضاعف عذابهم، فيضرون أنفسهم من حيث لا يشعرون.",
+      "en": "I give them respite, granting them time until they think they will not be seized or punished, so they grow in disbelief, insolence and evil upon evil, and their punishment grows and their torment doubles; thus they harm themselves without perceiving it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولهذا قال: إن كيدي متين، أي قوي بليغ محكم.",
+      "en": "Hence He said: My plan is firm, that is, strong, far-reaching and sure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو كقوله: فلما نسوا ما ذكروا به فتحنا عليهم أبواب كل شيء حتى إذا فرحوا بما أوتوا أخذناهم بغتة فإذا هم مبلسون.",
+      "en": "It is like His words: when they forgot what they had been reminded of, We opened to them the gates of all things, until, rejoicing in what they were given, We seized them suddenly, and they were in despair.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
