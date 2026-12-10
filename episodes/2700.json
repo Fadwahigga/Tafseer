@@ -1,0 +1,74 @@
+{
+  "id": 2700,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:27",
+  "ayah_text_ar": "فَأَوْحَيْنَآ إِلَيْهِ أَنِ ٱصْنَعِ ٱلْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا فَإِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ ۙ فَٱسْلُكْ فِيهَا مِن كُلٍّ زَوْجَيْنِ ٱثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ ٱلْقَوْلُ مِنْهُمْ ۖ وَلَا تُخَـٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟ ۖ إِنَّهُم مُّغْرَقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:27, retrieved 2026-12-11.",
+  "translation_en": "So We inspired to him, \"Construct the ship under Our observation and Our inspiration, and when Our command comes and the oven overflows, put into it [i.e., the ship] from each [creature] two mates and your family, except him for whom the decree [of destruction] has proceeded. And do not address Me concerning those who have wronged; indeed, they are to be drowned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن اصنع الفلك بأعيننا ووحينا | تفسير المؤمنون (27)",
+  "title_en": "Build the ship under Our eyes | Tafsir of Al-Mu'minun (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بأمرنا لك ومعونتنا، وأنت في حفظنا وكلاءتنا ... أي: فارت الأرض، وتفجرت عيونا، حتى محل النار ... ذكرا وأنثى، تبقى مادة النسل لسائر الحيوانات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:26, 23:27, 23:28, 23:29, 23:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "These were the members of his family who did not believe in him, such as his son and his wife. ... do not let yourself be overcome with compassion and pity for your people,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأوحينا إليه أن اصنع الفلك بأعيننا ووحينا: بأمرنا ومعونتنا، وأنت في حفظنا",
+      "en": "We inspired him: build the ship under Our eyes and inspiration: by Our command and help, under Our protection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا جاء أمرنا وفار التنور: تفجرت الأرض عيونا حتى محل النار البعيد عن الماء",
+      "en": "When Our command comes and the oven gushes: the earth bursts with springs, even where fire burns, far from water",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاسلك فيها من كل زوجين اثنين، ذكرا وأنثى، لتبقى مادة النسل",
+      "en": "Load into it two of every kind, male and female, so that life continues",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأهلك إلا من سبق عليه القول، قال ابن كثير: كابنه وامرأته",
+      "en": "And your family, except those against whom the word has gone forth: Ibn Kathir said, such as his son and his wife",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تخاطبني في الذين ظلموا إنهم مغرقون: لا تأخذك بهم رأفة",
+      "en": "Do not address Me about the wrongdoers, they will be drowned: do not let pity for them overcome you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

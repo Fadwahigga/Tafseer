@@ -1,0 +1,60 @@
+{
+  "id": 2711,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:38",
+  "ayah_text_ar": "إِنْ هُوَ إِلَّا رَجُلٌ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا وَمَا نَحْنُ لَهُۥ بِمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:38, retrieved 2026-12-11.",
+  "translation_en": "He is not but a man who has invented a lie about Allāh, and we will not believe him.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "افترى على الله كذبا | تفسير المؤمنون (38)",
+  "title_en": "He has invented a lie | Tafsir of Al-Mu'minun (38)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/23:38/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 23:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "وما هذا الداعي لكم إلى الإيمان إلا رجل اختلق على الله كذبًا ... ولسنا بمصدقين ما قاله لنا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:31, 23:32, 23:33, 23:34, 23:35, 23:36, 23:37, 23:38, 23:39, 23:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "in the Message he has brought to you, and his warnings and promise of resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما هذا الداعي لكم إلى الإيمان إلا رجل اختلق على الله كذبا",
+      "en": "This one calling you to faith is only a man who invented a lie about Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ولسنا بمصدقين ما قاله لنا",
+      "en": "And we will not believe what he told us",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في رسالته وإنذاره ووعده بالبعث",
+      "en": "Ibn Kathir: in his message, his warnings and his promise of resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

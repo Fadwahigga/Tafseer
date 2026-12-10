@@ -1,0 +1,60 @@
+{
+  "id": 2692,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:19",
+  "ayah_text_ar": "فَأَنشَأْنَا لَكُم بِهِۦ جَنَّـٰتٍ مِّن نَّخِيلٍ وَأَعْنَـٰبٍ لَّكُمْ فِيهَا فَوَٰكِهُ كَثِيرَةٌ وَمِنْهَا تَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:19, retrieved 2026-12-11.",
+  "translation_en": "And We brought forth for you thereby gardens of palm trees and grapevines in which for you are abundant fruits and from which you eat.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنات من نخيل وأعناب | تفسير المؤمنون (19)",
+  "title_en": "Gardens of palms and vines | Tafsir of Al-Mu'minun (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "خص تعالى هذين النوعين، مع أنه ينشئ منه غيرهما من الأشجار، لفضلهما ومنافعهما ... من تين، وأترج، ورمان، وتفاح وغيرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:18, 23:19, 23:20, 23:21, 23:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "These were the kinds of gardens that were known to the people of the Hijaz, ... The people of each region have fruits which are the blessing of Allah given to them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأنشأنا لكم به جنات من نخيل وأعناب، خصهما لفضلهما ومنافعهما",
+      "en": "With it We produced for you gardens of palms and vines, named for their excellence and benefits",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهي جنات أهل الحجاز، ولكل قوم من الثمار ما أنعم الله به عليهم",
+      "en": "Ibn Kathir: these were the gardens known in the Hijaz; every region has fruits by which Allah blesses it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لكم فيها فواكه كثيرة ومنها تأكلون، من تين ورمان وتفاح وغيرها",
+      "en": "In them are many fruits for you and from them you eat: figs, pomegranates, apples and more",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

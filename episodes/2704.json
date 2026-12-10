@@ -1,0 +1,60 @@
+{
+  "id": 2704,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:31",
+  "ayah_text_ar": "ثُمَّ أَنشَأْنَا مِنۢ بَعْدِهِمْ قَرْنًا ءَاخَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:31, retrieved 2026-12-11.",
+  "translation_en": "Then We produced after them a generation of others.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم أنشأنا من بعدهم قرنا آخرين | تفسير المؤمنون (31)",
+  "title_en": "Then We raised another generation | Tafsir of Al-Mu'minun (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثُمَّ أَنْشَأْنَا مِنْ بَعْدِهِمْ قَرْنًا آخَرِين ... لأن هذه القصة تشبه قصتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:31, 23:32, 23:33, 23:34, 23:35, 23:36, 23:37, 23:38, 23:39, 23:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was said that this was ... because they were the successors of the people of Nuh."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أنشأنا من بعدهم قرنا آخرين، قال السعدي: الظاهر أنهم ثمود قوم صالح",
+      "en": "Then after them We raised another generation; al Sa'di said they appear to be Thamud, the people of Salih",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قيل هم عاد لأنهم خلفاء قوم نوح، وقيل ثمود لقوله: فأخذتهم الصيحة",
+      "en": "Ibn Kathir: some say Ad, successors of Nuh's people; others say Thamud, since a blast seized them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لأن هذه القصة تشبه قصتهم",
+      "en": "Since this story resembles theirs",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

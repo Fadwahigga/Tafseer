@@ -1,0 +1,67 @@
+{
+  "id": 2685,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:12",
+  "ayah_text_ar": "وَلَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ مِن سُلَـٰلَةٍ مِّن طِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:12, retrieved 2026-12-11.",
+  "translation_en": "And certainly did We create man from an extract of clay.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من سلالة من طين | تفسير المؤمنون (12)",
+  "title_en": "From an extract of clay | Tafsir of Al-Mu'minun (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد سلت، وأخذت من جميع الأرض ... والسهل والحزن، وبين ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:12, 23:13, 23:14, 23:15, 23:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah created Adam from a handful which He picked up from throughout the earth, so the sons of Adam came forth accordingly, ... red and white and black and in between, evil and good and in between."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد خلقنا الإنسان من سلالة من طين: آدم، سلت طينته من جميع الأرض",
+      "en": "We created man from an extract of clay: Adam, whose clay was drawn from all over the earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: إن الله خلق آدم من قبضة قبضها من جميع الأرض، فجاء بنو آدم على قدر الأرض",
+      "en": "In the hadith: Allah created Adam from a handful taken from all over the earth, so his children came forth accordingly",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منهم الأحمر والأبيض والأسود، والطيب والخبيث، وبين ذلك، رواه الترمذي وقال حسن صحيح",
+      "en": "Red, white and black, good and evil and in between; at Tirmidhi called it hasan sahih",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والسهل والحزن، وبين ذلك",
+      "en": "The gentle and the harsh, and those in between",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

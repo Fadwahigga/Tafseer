@@ -1,0 +1,67 @@
+{
+  "id": 2683,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:10",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ هُمُ ٱلْوَٰرِثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:10, retrieved 2026-12-11.",
+  "translation_en": "Those are the inheritors",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك هم الوارثون | تفسير المؤمنون (10)",
+  "title_en": "They are the inheritors | Tafsir of Al-Mu'minun (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "الموصوفون بتلك الصفات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:1, 23:10, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "Having described them with these praiseworthy characteristics and righteous deeds, Allah then says: ... The believers will inherit the homes of the disbelievers because they were created to worship Allah Alone with no partner or associate. ... Such is the Paradise which We shall give as an inheritance to those of Our servants who have had Taqwa."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك الموصوفون بتلك الصفات هم الوارثون",
+      "en": "Those described with these qualities are the inheritors",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما وصفهم بهذه الصفات الحميدة والأعمال الصالحة قال: أولئك هم الوارثون",
+      "en": "Ibn Kathir: having described them with these praiseworthy qualities and good deeds, Allah said: they are the inheritors",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: يرث المؤمنون منازل الكفار، لأنهم عبدوا الله كما أمروا وترك أولئك ما خلقوا له",
+      "en": "Mujahid said: the believers inherit the disbelievers' places, for they worshipped Allah as commanded while the others neglected their purpose",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: تلك الجنة التي نورث من عبادنا من كان تقيا",
+      "en": "As He says: that is the Paradise We give as inheritance to Our God fearing servants",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

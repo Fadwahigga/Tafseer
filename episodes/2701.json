@@ -1,0 +1,60 @@
+{
+  "id": 2701,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:28",
+  "ayah_text_ar": "فَإِذَا ٱسْتَوَيْتَ أَنتَ وَمَن مَّعَكَ عَلَى ٱلْفُلْكِ فَقُلِ ٱلْحَمْدُ لِلَّهِ ٱلَّذِى نَجَّىٰنَا مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:28, retrieved 2026-12-11.",
+  "translation_en": "And when you have boarded the ship, you and those with you, then say, 'Praise to Allāh who has saved us from the wrongdoing people.'",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحمد لله الذي نجانا | تفسير المؤمنون (28)",
+  "title_en": "Praise Allah who saved us | Tafsir of Al-Mu'minun (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاحمدوا الله على النجاة والسلامة ... وهذا تعليم منه له ولمن معه، أن يقولوا هذا شكرا له وحمدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:26, 23:27, 23:28, 23:29, 23:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "Glory to Him Who has subjected this to us, and we could never have it (by our efforts)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإذا استويت أنت ومن معك على الفلك، فاحمدوا الله على النجاة",
+      "en": "When you and those with you are settled on the ship, praise Allah for your rescue",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقل الحمد لله الذي نجانا من القوم الظالمين، تعليما له ولمن معه شكرا وحمدا",
+      "en": "Say: praise be to Allah who saved us from the wrongdoing people; taught to him and those with him in thanks",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: سبحان الذي سخر لنا هذا وما كنا له مقرنين",
+      "en": "Ibn Kathir: like the words: glory be to Him who subjected this to us, which we could not have done ourselves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

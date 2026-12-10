@@ -1,0 +1,61 @@
+{
+  "id": 2698,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:25",
+  "ayah_text_ar": "إِنْ هُوَ إِلَّا رَجُلٌۢ بِهِۦ جِنَّةٌ فَتَرَبَّصُوا۟ بِهِۦ حَتَّىٰ حِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:25, retrieved 2026-12-11.",
+  "translation_en": "He is not but a man possessed with madness, so wait concerning him for a time.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هو إلا رجل به جنة | تفسير المؤمنون (25)",
+  "title_en": "He is only a madman | Tafsir of Al-Mu'minun (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "إلى أن يأتيه الموت ... بل هي في نفسها متناقضة متعارضة ... أثبتوا أن له عقلا يكيدهم به ... فكيف يلتئم مع قولهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:23, 23:24, 23:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "wait until he dies, put up with him until you are rid of him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هو إلا رجل به جنة فتربصوا به حتى حين: انتظروا به إلى أن يموت",
+      "en": "He is only a man possessed, so wait with him a while: wait until he dies",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وشبههم متناقضة: قالوا يريد أن يتفضل عليكم، فأثبتوا له عقلا يكيد به",
+      "en": "Their objections contradict each other: they said he seeks superiority, granting him a scheming mind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم قالوا به جنة، فكيف يلتئم هذا مع ذاك",
+      "en": "Then they called him mad; how can the two fit together",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
