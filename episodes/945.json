@@ -1,0 +1,63 @@
+{
+  "id": 945,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:156",
+  "ayah_text_ar": "أَن تَقُولُوٓا۟ إِنَّمَآ أُنزِلَ ٱلْكِتَـٰبُ عَلَىٰ طَآئِفَتَيْنِ مِن قَبْلِنَا وَإِن كُنَّا عَن دِرَاسَتِهِمْ لَغَـٰفِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:156, retrieved 2026-12-10.",
+  "translation_en": "[We revealed it] lest you say, \"The Scripture was only sent down to two groups before us, but we were of their study unaware,\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن تقولوا إنما أنزل الكتاب على طائفتين من قبلنا | تفسير الأنعام (156)",
+  "title_en": "No excuse: the Book came to you too | Tafsir of Al-An'am (156)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:156/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:156",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: أنزلنا إليكم هذا الكتاب المبارك قطعا لحجتكم، وخشية أن تقولوا إنما أنزل الكتاب على طائفتين من قبلنا، أي: اليهود والنصارى ... أي: تقولون لَمْ تنزل علينا كتابا، والكتب التي أنزلتها على الطائفتين ليس لنا بها علم ولا معرفة ... فأنزلنا إليكم كتابا، لم ينزل من السماء كتاب أجمع ولا أوضح ولا أبين منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:156/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:156, 6:157",
+      "retrieved": "2026-12-10",
+      "excerpt": "(to two sects before us) refers to the Jews and Christians, according to `Ali bin Abi Talhah who narrated it from Ibn `Abbas. ... meaning: `we did not understand what they said because the revelation was not in our tongue. We, indeed, were busy and unaware of their message,' so they said. ... (Otherwise, they would have suffered a calamity because of what their hands sent forth, and said: \"Our Lord! Why did You not send us a Messenger We would then have followed Your Ayat.\")28:47.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنزلنا إليكم هذا الكتاب المبارك قطعا لحجتكم وخشية أن تقولوا: إنما أنزل الكتاب على طائفتين من قبلنا، أي اليهود والنصارى، كما قال ابن عباس ومجاهد وقتادة؛ فلا يبقى لكم عذر.",
+      "en": "We sent down this blessed Book to you to cut off your excuse, lest you say: the Book was only sent down to two groups before us, the Jews and the Christians, as Ibn Abbas, Mujahid and Qatadah said; so no excuse remains for you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن كنا عن دراستهم لغافلين: تقولون لم تنزل علينا كتابا، والكتب التي أنزلتها على الطائفتين ليس لنا بها علم ولا معرفة، فلم نفهم ما قالوا لأن الوحي لم يكن بلساننا وكنا عنه مشغولين غافلين.",
+      "en": "And we were unaware of their study: you would say, You sent down no Book to us, and the Books You sent to the two groups we have no knowledge of; we did not understand what they said because the revelation was not in our tongue, and we were busy and heedless of it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأنزلنا إليكم كتابا لم ينزل من السماء كتاب أجمع ولا أوضح ولا أبين منه؛ كما قال: ولولا أن تصيبهم مصيبة بما قدمت أيديهم فيقولوا ربنا لولا أرسلت إلينا رسولا فنتبع آياتك.",
+      "en": "So We sent down to you a Book than which no more comprehensive, clearer or plainer Book ever came from heaven; as He said: lest a calamity strike them for what their hands sent forth and they say, our Lord, if only You had sent us a messenger, we would have followed Your signs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

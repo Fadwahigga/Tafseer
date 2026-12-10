@@ -1,0 +1,63 @@
+{
+  "id": 959,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:5",
+  "ayah_text_ar": "فَمَا كَانَ دَعْوَىٰهُمْ إِذْ جَآءَهُم بَأْسُنَآ إِلَّآ أَن قَالُوٓا۟ إِنَّا كُنَّا ظَـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:5, retrieved 2026-12-10.",
+  "translation_en": "And their declaration when Our punishment came to them was only that they said, \"Indeed, we were wrongdoers!\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فما كان دعواهم إذ جاءهم بأسنا إلا أن قالوا إنا كنا ظالمين | تفسير الأعراف (5)",
+  "title_en": "Their only cry: we were wrongdoers | Tafsir of Al-A'raf (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "فَمَا كَانَ دَعْوَاهُمْ إِذْ جَاءَهُمْ بَأْسُنَا إِلَّا أَنْ قَالُوا إِنَّا كُنَّا ظَالِمِين ... فَلَمَّا أَحَسُّوا بَأْسَنَا إِذَا هُمْ مِنْهَا يَرْكُضُون ... فَمَا زَالَتْ تِلْكَ دَعْوَاهُمْ حَتَّى جَعَلْنَاهُمْ حَصِيدًا خَامِدِين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:4, 7:5, 7:6, 7:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "This means, when the torment came to them, their cry was that they admitted their sins and that they deserved to be punished. ... (How many a town given to wrongdoing, have We destroyed)21:11, until, ... (Extinct)21:15."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فما كان دعواهم إذ جاءهم بأسنا إلا أن قالوا إنا كنا ظالمين: لما جاءهم العذاب لم يكن لهم قول إلا الاعتراف بذنوبهم وأنهم مستحقون للعقوبة.",
+      "en": "Their only cry when Our wrath came was to say: we were wrongdoers; when the punishment came they had nothing to say but to confess their sins and that they deserved the penalty.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال تعالى: وكم قصمنا من قرية كانت ظالمة وأنشأنا بعدها قوما آخرين، فلما أحسوا بأسنا إذا هم منها يركضون، لا تركضوا وارجعوا إلى ما أترفتم فيه ومساكنكم لعلكم تسألون.",
+      "en": "As Allah said: how many a town that did wrong We crushed and raised after it another people; when they sensed Our wrath they fled from it: do not flee, return to the luxury you enjoyed and to your homes, that you may be questioned.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا يا ويلنا إنا كنا ظالمين، فما زالت تلك دعواهم حتى جعلناهم حصيدا خامدين؛ فالاعتراف عند نزول العذاب لا يرفعه، وإنما ينفع الاعتراف والتوبة قبل حلوله.",
+      "en": "They said: woe to us, we were wrongdoers, and that remained their cry until We made them a mown field, extinguished; confession when the punishment descends does not lift it, for confession and repentance avail only before it falls.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

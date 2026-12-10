@@ -1,0 +1,62 @@
+{
+  "id": 961,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:7",
+  "ayah_text_ar": "فَلَنَقُصَّنَّ عَلَيْهِم بِعِلْمٍ ۖ وَمَا كُنَّا غَآئِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:7, retrieved 2026-12-10.",
+  "translation_en": "Then We will surely relate [their deeds] to them with knowledge, and We were not [at all] absent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلنقصن عليهم بعلم وما كنا غائبين | تفسير الأعراف (7)",
+  "title_en": "We will recount their deeds with knowledge | Tafsir of Al-A'raf (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على الخلق كلهم ما عملوا { بِعِلْمٍ } منه تعالى لأعمالهم ... في وقت من الأوقات، كما قال تعالى: { أَحْصَاهُ اللَّهُ وَنَسُوهُ }"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:4, 7:5, 7:6, 7:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"The Book will be brought forth on the Day of Resurrection and it will speak, disclosing what they used to do.\" ... (and indeed We have not been absent) meaning, On the Day of Resurrection, Allah will inform His servants about what they said and did, whether substantial or minor. ... Certainly, He witnesses to everything, nothing escapes His observation, and He is never unaware of anything."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلنقصن عليهم، أي على الخلق كلهم، ما عملوا بعلم منه تعالى لأعمالهم؛ قال ابن عباس: يوضع الكتاب يوم القيامة فيتكلم بما كانوا يعملون.",
+      "en": "We will surely recount to them, to all creation, what they did, with His knowledge of their deeds; Ibn Abbas said: the Book will be brought forth on the Day of Resurrection and it will speak of what they used to do.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما كنا غائبين في وقت من الأوقات، كما قال تعالى: أحصاه الله ونسوه، وقال: ولقد خلقنا فوقكم سبع طرائق وما كنا عن الخلق غافلين.",
+      "en": "And We were never absent at any moment, as Allah said: Allah has kept count of it while they forgot it; and: We created above you seven heavens, and We were never heedless of creation.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو شاهد على كل شيء لا يغيب عنه شيء ولا يغفل عن شيء، بل يعلم ما تخطئه الأبصار وما تخفي الصدور؛ وما تسقط من ورقة إلا يعلمها ولا حبة في ظلمات الأرض ولا رطب ولا يابس إلا في كتاب مبين.",
+      "en": "He is witness over everything, nothing escapes Him and He is heedless of nothing, knowing what eyes miss and what breasts conceal; not a leaf falls but He knows it, nor a grain in the darkness of the earth, nor anything fresh or dry, but it is in a clear record.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

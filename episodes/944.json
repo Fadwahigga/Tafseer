@@ -1,0 +1,62 @@
+{
+  "id": 944,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:155",
+  "ayah_text_ar": "وَهَـٰذَا كِتَـٰبٌ أَنزَلْنَـٰهُ مُبَارَكٌ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:155, retrieved 2026-12-10.",
+  "translation_en": "And this [Qur’ān] is a Book We have revealed [which is] blessed, so follow it and fear Allāh that you may receive mercy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهذا كتاب أنزلناه مبارك فاتبعوه واتقوا لعلكم ترحمون | تفسير الأنعام (155)",
+  "title_en": "A blessed Book: follow it and be shown mercy | Tafsir of Al-An'am (155)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:155/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:155",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: فيه الخير الكثير والعلم الغزير، وهو الذي تستمد منه سائر العلوم، وتستخرج منه البركات ... فما من خير إلا وقد دعا إليه ورغب فيه، وذكر الحكم والمصالح التي تحث عليه ... فأكبر سبب لنيل رحمة الله اتباع هذا الكتاب، علما وعملا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:155/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:154, 6:155",
+      "retrieved": "2026-12-10",
+      "excerpt": "He also describes it as being blessed, for those who follow and implement it in this life and the Hereafter, because it is the Firm Rope of Allah. ... Allah encourages His servants to follow His Book (the Qur'an) and orders them to understand it, adhere to it and call to it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذا القرآن العظيم كتاب أنزلناه مبارك: فيه الخير الكثير والعلم الغزير، وهو الذي تستمد منه سائر العلوم وتستخرج منه البركات؛ وهو مبارك على من اتبعه في الدنيا والآخرة لأنه حبل الله المتين.",
+      "en": "This mighty Quran is a Book We sent down, blessed: full of abundant good and plentiful knowledge, the source from which all sciences draw and blessings are drawn; blessed for whoever follows it in this world and the Hereafter, for it is Allah's firm rope.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما من خير إلا وقد دعا إليه ورغب فيه وذكر الحكم والمصالح التي تحث عليه، وما من شر إلا وقد نهى عنه وحذر منه وذكر الأسباب المنفرة عن فعله وعواقبه الوخيمة.",
+      "en": "There is no good it does not call to and encourage, mentioning the wisdoms and benefits that urge it, and no evil it does not forbid and warn against, mentioning the causes that repel from it and its dire consequences.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاتبعوه فيما يأمر به وينهى، وابنوا أصول دينكم وفروعه عليه، واتقوا الله أن تخالفوا له أمرا، لعلكم إن اتبعتموه ترحمون؛ فأكبر سبب لنيل رحمة الله اتباع هذا الكتاب علما وعملا.",
+      "en": "So follow it in what it commands and forbids, build the roots and branches of your religion on it, and fear Allah lest you disobey a command of His, that you may, if you follow it, be shown mercy; the greatest means to Allah's mercy is following this Book in knowledge and deed.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
