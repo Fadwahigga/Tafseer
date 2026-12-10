@@ -79,6 +79,9 @@ jobs:
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "file=$F" >> "$GITHUB_OUTPUT"
           echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
+          # auto: no number given (a scheduled run, or a timed run started through the API), so this
+          # run takes the next item and moves the pointer; a number given is a one-off re-run.
+          echo "auto=$([ -z "$INPUT_EPISODE" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
       - name: Check sources (gate; fails if fewer than 2 sources or a line has no source)
         run: python scripts/check_sources.py "${{ steps.pick.outputs.file }}"
@@ -116,10 +119,10 @@ jobs:
             "out/episode_${{ steps.pick.outputs.num }}_metadata.txt" \
             "${{ steps.pick.outputs.n }}"
 
-      - name: Save state (uploaded list, and next episode on scheduled runs)
+      - name: Save state (uploaded list, and next episode on runs without a number)
         if: success() && (env.UPLOAD_TO_YOUTUBE != 'true' || steps.upload.outcome == 'success')
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
           fi
           git config user.name "github-actions"

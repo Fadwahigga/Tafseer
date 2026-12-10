@@ -87,6 +87,9 @@ jobs:
           echo "n=$N" >> "$GITHUB_OUTPUT"
           echo "file=$F" >> "$GITHUB_OUTPUT"
           echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
+          # auto: no number given (a scheduled run, or a timed run started through the API), so this
+          # run takes the next item and moves the pointer; a number given is a one-off re-run.
+          echo "auto=$([ -z "$INPUT_NUMBER" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
       - name: Check names file (gate)
         if: steps.pick.outputs.done != 'true'
@@ -123,13 +126,13 @@ jobs:
             "out/name_${{ steps.pick.outputs.num }}_metadata.txt" \
             "${{ steps.pick.outputs.n }}"
 
-      - name: Save state (uploaded list, and next name on scheduled runs that upload)
+      - name: Save state (uploaded list, and next name on runs without a number that upload)
         if: success() && steps.pick.outputs.done != 'true'
         run: |
-          # The pointer moves only when a scheduled run actually uploads. With UPLOAD_TO_YOUTUBE
+          # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
           # "false" the crons would otherwise consume three names a day and the early names would
           # never be uploaded once the flag is flipped.
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
+          if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
           fi
           git config user.name "github-actions"
