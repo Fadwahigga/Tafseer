@@ -1,0 +1,61 @@
+{
+  "id": 1607,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:11",
+  "ayah_text_ar": "قَالُوا۟ يَـٰٓأَبَانَا مَا لَكَ لَا تَأْمَ۫نَّا عَلَىٰ يُوسُفَ وَإِنَّا لَهُۥ لَنَـٰصِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:11, retrieved 2026-12-10.",
+  "translation_en": "They said, \"O our father, why do you not entrust us with Joseph while indeed, we are to him sincere counselors?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما لك لا تأمنا على يوسف؟ | تفسير يوسف (11)",
+  "title_en": "Why do you not trust us with Yusuf? | Tafsir of Yusuf (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:11",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأي شيء يدخلك الخوف منا على يوسف ... نود له ما نود لأنفسنا ... لا يترك يوسف يذهب مع إخوته للبرية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:11, 12:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "even though they really intended its opposite"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا لأبيهم متوصلين إلى مقصدهم: يا أبانا ما لك لا تأمنا على يوسف؟ لأي شيء يدخلك الخوف منا عليه من غير سبب؟",
+      "en": "Working toward their aim, they said to their father: why do you not trust us with Yusuf? Why should you fear us for him without cause?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنا له لناصحون، مشفقون عليه نود له ما نود لأنفسنا، وهم يريدون ضد ذلك حسدا له.",
+      "en": "We are his sincere well-wishers, caring for him and wanting for him what we want for ourselves; yet they meant the opposite, out of envy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا يدل على أن يعقوب كان لا يترك يوسف يذهب مع إخوته إلى البرية.",
+      "en": "This shows that Yaqub would not let Yusuf go out with his brothers into the open country.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

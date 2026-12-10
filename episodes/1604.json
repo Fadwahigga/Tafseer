@@ -1,0 +1,61 @@
+{
+  "id": 1604,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:8",
+  "ayah_text_ar": "إِذْ قَالُوا۟ لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَىٰٓ أَبِينَا مِنَّا وَنَحْنُ عُصْبَةٌ إِنَّ أَبَانَا لَفِى ضَلَـٰلٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:8, retrieved 2026-12-10.",
+  "translation_en": "When they said, \"Joseph and his brother are more beloved to our father than we, while we are a clan. Indeed, our father is in clear error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا حسد إخوة يوسف أخاهم؟ | تفسير يوسف (8)",
+  "title_en": "Why did Yusuf's brothers envy him? | Tafsir of Yusuf (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإلا فكلهم إخوة ... فكيف يفضلهما علينا بالمحبة والشفقة ... حيث فضلهما علينا من غير موجب نراه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:10, 12:7, 12:8, 12:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "Yusuf and his brother Binyamin (Benjamin), Yusuf's full brother"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ قالوا فيما بينهم: ليوسف وأخوه بنيامين، شقيقه، أحب إلى أبينا منا، وإلا فكلهم إخوة.",
+      "en": "When they said among themselves: Yusuf and his brother Binyamin, his full brother, are dearer to our father than we are; though all of them were brothers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونحن عصبة، أي جماعة، فكيف يفضلهما علينا بالمحبة والشفقة؟",
+      "en": "While we are a strong group: how can he prefer those two over us in love and tenderness?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن أبانا لفي ضلال مبين، لفي خطأ بين حيث فضلهما علينا من غير موجب نراه.",
+      "en": "Our father is in clear error, plainly mistaken in favouring them over us without any reason we can see.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

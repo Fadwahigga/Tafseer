@@ -1,0 +1,60 @@
+{
+  "id": 1612,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:16",
+  "ayah_text_ar": "وَجَآءُوٓ أَبَاهُمْ عِشَآءً يَبْكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:16, retrieved 2026-12-10.",
+  "translation_en": "And they came to their father at night, weeping.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا جاءوا أباهم عشاء يبكون؟ | تفسير يوسف (16)",
+  "title_en": "Why did they come to their father at night, weeping? | Tafsir of Yusuf (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "وبكاؤهم دليلا لهم، وقرينة على صدقهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:16, 12:17, 12:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "crying and showing sorrow and grief for losing Yusuf. ... They started giving excuses to their father for what happened to Yusuf"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجاءوا أباهم عشاء يبكون، في ظلمة الليل يظهرون الحزن والأسف على يوسف.",
+      "en": "They came to their father at nightfall weeping, in the darkness of night, showing grief and sorrow for Yusuf.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليكون إتيانهم متأخرا عن عادتهم، وبكاؤهم دليلا لهم وقرينة على صدقهم.",
+      "en": "So that their arrival late, unlike their custom, and their weeping would serve as evidence for them and a sign of their truthfulness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا بعدما ألقوه في الجب، فأخذوا يعتذرون لأبيهم بالكذب عما جرى ليوسف.",
+      "en": "This was after they had thrown him into the well, and they began offering their father false excuses for what had happened to Yusuf.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1605,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:9",
+  "ayah_text_ar": "ٱقْتُلُوا۟ يُوسُفَ أَوِ ٱطْرَحُوهُ أَرْضًا يَخْلُ لَكُمْ وَجْهُ أَبِيكُمْ وَتَكُونُوا۟ مِنۢ بَعْدِهِۦ قَوْمًا صَـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:9, retrieved 2026-12-10.",
+  "translation_en": "Kill Joseph or cast him out to [another] land; the countenance [i.e., attention] of your father will [then] be only for you, and you will be after that a righteous people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتكونوا من بعده قوما صالحين: توبة قبل الذنب؟ | تفسير يوسف (9)",
+  "title_en": "Then you will be righteous: repenting before the sin? | Tafsir of Yusuf (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "غيبوه عن أبيه في أرض بعيدة ... فإنه قد اشتغل قلبه بيوسف ... فقدموا العزم على التوبة قبل صدور الذنب منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:10, 12:7, 12:8, 12:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "so that you are rid of his trouble and you alone enjoy the love of your father. ... thus intending repentance before committing the sin"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اقتلوا يوسف أو اطرحوه أرضا، غيبوه عن أبيه في أرض بعيدة لا يتمكن من رؤيته فيها.",
+      "en": "Kill Yusuf or cast him out to some land: hide him from his father in a far land where he can never see him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يخل لكم وجه أبيكم، يتفرغ لكم ويقبل عليكم بالشفقة والمحبة، فإن قلبه قد اشتغل بيوسف.",
+      "en": "Then your father's face will be yours alone: he will turn to you with tenderness and love, for his heart is taken up with Yusuf.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتكونوا من بعده قوما صالحين، فقدموا العزم على التوبة قبل صدور الذنب، تسهيلا لفعله وإزالة لشناعته.",
+      "en": "And after that you will be righteous people: they resolved on repentance before committing the sin, to make it easier to do and to soften its ugliness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

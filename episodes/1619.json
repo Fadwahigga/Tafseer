@@ -1,0 +1,69 @@
+{
+  "id": 1619,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:23",
+  "ayah_text_ar": "وَرَٰوَدَتْهُ ٱلَّتِى هُوَ فِى بَيْتِهَا عَن نَّفْسِهِۦ وَغَلَّقَتِ ٱلْأَبْوَٰبَ وَقَالَتْ هَيْتَ لَكَ ۚ قَالَ مَعَاذَ ٱللَّهِ ۖ إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:23, retrieved 2026-12-10.",
+  "translation_en": "And she, in whose house he was, sought to seduce him. She closed the doors and said, \"Come, you.\" He said, \"[I seek] the refuge of Allāh. Indeed, he is my master, who has made good my residence. Indeed, wrongdoers will not succeed.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "معاذ الله: لماذا كانت هذه المحنة أعظم؟ | تفسير يوسف (23)",
+  "title_en": "I seek refuge in Allah: why was this test the hardest? | Tafsir of Yusuf (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأنه صبر اختيار مع وجود الدواعي الكثيرة ... وقد توعدته، إن لم يفعل ما تأمره به بالسجن ... أعوذ بالله أن أفعل هذا الفعل القبيح ... وصيانة نفسه عن الظلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "She beautified herself for him, closed the doors and called him ... so I will never betray him by committing immoral sins with his wife"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه المحنة أعظم على يوسف من محنة إخوته، لأن صبره عليها صبر اختيار مع قوة الدواعي، وأما محنة إخوته فصبر اضطرار.",
+      "en": "This trial was greater for Yusuf than his brothers' trial, for here his patience was by choice despite strong temptation, while with his brothers it was patience under compulsion.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وراودته التي هو في بيتها عن نفسه وغلقت الأبواب وقالت هيت لك، وهو غريب شاب أسير تحت يدها، وقد توعدته بالسجن.",
+      "en": "She in whose house he lived sought to seduce him, closed the doors and said: come to me; he was a young stranger under her control, and she threatened him with prison.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال معاذ الله، أعوذ بالله أن أفعل هذا القبيح، إنه ربي أحسن مثواي، أي سيدي الذي أكرمني، فلا أخونه في أهله.",
+      "en": "He said: I seek refuge in Allah from doing this foul thing; he is my master who made my stay good, the one who honoured me, so I will never betray him in his family.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه لا يفلح الظالمون، فجعل موانعه تقوى الله، ومراعاة حق سيده، وصيانة نفسه عن الظلم.",
+      "en": "The wrongdoers never succeed; so what held him back was fear of Allah, regard for his master's right, and guarding himself from wrongdoing.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

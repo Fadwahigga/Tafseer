@@ -1,0 +1,61 @@
+{
+  "id": 1632,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:36",
+  "ayah_text_ar": "وَدَخَلَ مَعَهُ ٱلسِّجْنَ فَتَيَانِ ۖ قَالَ أَحَدُهُمَآ إِنِّىٓ أَرَىٰنِىٓ أَعْصِرُ خَمْرًا ۖ وَقَالَ ٱلْـَٔاخَرُ إِنِّىٓ أَرَىٰنِىٓ أَحْمِلُ فَوْقَ رَأْسِى خُبْزًا تَأْكُلُ ٱلطَّيْرُ مِنْهُ ۖ نَبِّئْنَا بِتَأْوِيلِهِۦٓ ۖ إِنَّا نَرَىٰكَ مِنَ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:36, retrieved 2026-12-10.",
+  "translation_en": "And there entered the prison with him two young men. One of them said, \"Indeed, I have seen myself [in a dream] pressing [grapes for] wine.\" The other said, \"Indeed, I have seen myself carrying upon my head [some] bread, from which the birds were eating. Inform us of its interpretation; indeed, we see you to be of those who do good.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا نراك من المحسنين: لماذا سأله صاحبا السجن؟ | تفسير يوسف (36)",
+  "title_en": "We see you are of those who do good: why they asked | Tafsir of Yusuf (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: شابان ... بتفسيره، وما يؤول إليه أمرهما ... فتوسلا ليوسف بإحسانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "One of them was the king's distiller and the other was his baker."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ودخل معه السجن فتيان، شابان؛ قال قتادة: كان أحدهما ساقي الملك والآخر خبازه.",
+      "en": "Two young men entered the prison with him; Qatadah said: one was the king's cupbearer and the other his baker.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أحدهما إني أراني أعصر خمرا، وقال الآخر إني أراني أحمل فوق رأسي خبزا تأكل الطير منه، نبئنا بتأويله، بتفسيره وما يؤول إليه أمرهما.",
+      "en": "One said: I saw myself pressing wine; the other said: I saw myself carrying bread on my head with birds eating from it; tell us its interpretation, what it means and where it leads.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنا نراك من المحسنين، من أهل الإحسان إلى الخلق، فأحسن إلينا في تعبير رؤيانا كما أحسنت إلى غيرنا، فتوسلا إليه بإحسانه.",
+      "en": "We see you are among those who do good to people, so be good to us in reading our dreams as you were to others; they appealed to him through his own goodness.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

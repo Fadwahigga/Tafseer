@@ -1,0 +1,61 @@
+{
+  "id": 1616,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:20",
+  "ayah_text_ar": "وَشَرَوْهُ بِثَمَنٍۭ بَخْسٍ دَرَٰهِمَ مَعْدُودَةٍ وَكَانُوا۟ فِيهِ مِنَ ٱلزَّٰهِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:20, retrieved 2026-12-10.",
+  "translation_en": "And they sold him for a reduced price - a few dirhams - and they were, concerning him, of those content with little.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وشروه بثمن بخس دراهم معدودة | تفسير يوسف (20)",
+  "title_en": "They sold him for a paltry price, a few dirhams | Tafsir of Yusuf (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: قليل جدا ... لأنه لم يكن لهم قصد إلا تغييبه وإبعاده عن أبيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:19, 12:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "twenty Dirhams, according to `Abdullah bin Mas`ud. ... Because they had no knowledge of his prophethood and glorious rank with Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وشروه بثمن بخس، قليل جدا، دراهم معدودة؛ قال ابن مسعود: عشرين درهما.",
+      "en": "And they sold him for a paltry price, very little, a few counted dirhams; Ibn Masud said: twenty dirhams.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا فيه من الزاهدين، لأنه لم يكن لهم قصد إلا تغييبه وإبعاده عن أبيه، لا أخذ ثمنه.",
+      "en": "And they thought little of him, for their only aim was to remove him far from his father, not to gain a price for him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولم يعرفوا نبوته ومنزلته عند الله، فلو طلبه أهل القافلة بلا ثمن لأعطوهم إياه.",
+      "en": "They did not know of his prophethood and his rank with Allah; had the caravan wanted him for nothing, they would have handed him over.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
