@@ -1,0 +1,63 @@
+{
+  "id": 837,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:48",
+  "ayah_text_ar": "وَمَا نُرْسِلُ ٱلْمُرْسَلِينَ إِلَّا مُبَشِّرِينَ وَمُنذِرِينَ ۖ فَمَنْ ءَامَنَ وَأَصْلَحَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:48, retrieved 2026-12-10.",
+  "translation_en": "And We send not the messengers except as bringers of good tidings and warners. So whoever believes and reforms - there will be no fear concerning them, nor will they grieve.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما نرسل المرسلين إلا مبشرين ومنذرين | تفسير الأنعام (48)",
+  "title_en": "Messengers bring good news and warning | Tafsir of Al-An'am (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:48",
+      "retrieved": "2026-12-10",
+      "excerpt": "يذكر تعالى، زبدة ما أرسل به المرسلين؛ أنه البشارة والنذارة ... وأصلح إيمانه وأعماله ونيته ... فيما يستقبل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:46, 6:47, 6:48, 6:49",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, the Messengers ﷺ bring good news to Allah's servants, as well as, command all that is good and righteous. They also warn those who disbelieve in Allah of His anger and of all types of torment. ... meaning, whoever believes in his heart with what the Messengers were sent with and makes his works righteous by imitating them; ... (nor shall they grieve.) about what they missed in the past and left behind them in this world. Certainly, Allah will be the Wali and Protector over what they left behind."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يذكر تعالى زبدة ما أرسل به المرسلين؛ أنه البشارة والنذارة، وذلك مستلزم لبيان المبشر والمبشر به والأعمال التي إذا عملها العبد حصلت له البشارة، والمنذر والمنذر به والأعمال التي من عملها حقت عليه النذارة.",
+      "en": "Allah mentions the essence of what the messengers were sent with: good news and warning. This entails explaining who is given good news and of what, and the deeds by which the servant earns it, and who is warned and of what, and the deeds by which the warning falls due on him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن الناس انقسموا بحسب إجابتهم لدعوتهم وعدمها إلى قسمين: فمن آمن وأصلح، أي آمن بالله وملائكته وكتبه ورسله واليوم الآخر، وأصلح إيمانه وأعماله ونيته.",
+      "en": "But people divided, according to whether they answered their call or not, into two groups: whoever believes and reforms, that is, believes in Allah, His angels, His books, His messengers and the Last Day, and sets right his faith, his deeds and his intention.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا خوف عليهم فيما يستقبل من أمر الآخرة، ولا هم يحزنون على ما مضى وما خلفوه وراءهم في الدنيا، فإن الله هو الولي الحافظ لما تركوه.",
+      "en": "There is no fear for them concerning what lies ahead in the Hereafter, nor do they grieve over what has passed and what they left behind in this world, for Allah is the Guardian and Protector over what they left.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

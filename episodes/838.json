@@ -1,0 +1,61 @@
+{
+  "id": 838,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:49",
+  "ayah_text_ar": "وَٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا يَمَسُّهُمُ ٱلْعَذَابُ بِمَا كَانُوا۟ يَفْسُقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:49, retrieved 2026-12-10.",
+  "translation_en": "But those who deny Our verses - the punishment will touch them for their defiant disobedience.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين كذبوا بآياتنا يمسهم العذاب بما كانوا يفسقون | تفسير الأنعام (49)",
+  "title_en": "Punishment touches those who deny and rebel | Tafsir of Al-An'am (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:49",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ينالهم، ويذوقونه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:46, 6:47, 6:48, 6:49",
+      "retrieved": "2026-12-10",
+      "excerpt": "(But those who reject Our Ayat, the torment will strike them for their rebelling.) ... The torment will strike them because of disbelieving in the Message of the Messengers, defying Allah's commands, committing what He prohibited and transgressing His set limits. ... defying Allah's commands, committing what He prohibited and transgressing His set limits."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين كذبوا بآياتنا يمسهم العذاب: ينالهم ويذوقونه بما كانوا يفسقون؛ فهذا القسم الثاني من الناس، المقابل لمن آمن وأصلح.",
+      "en": "Those who deny Our signs, the punishment will touch them: it reaches them and they taste it for their rebellion. This is the second group of people, the counterpart of those who believed and reformed.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يمسهم العذاب بسبب كفرهم بما جاءت به الرسل، ومخالفتهم أوامر الله، وارتكابهم ما حرم عليهم، وتعديهم حدوده.",
+      "en": "The punishment touches them because they disbelieved in what the messengers brought, defied Allah's commands, committed what He forbade them, and transgressed His limits.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالنذارة التي جاءت بها الرسل تحققت فيهم، لأنهم عملوا الأعمال التي من عملها حقت عليه النذارة؛ والفسق الخروج عن طاعة الله، وهو سبب كل عذاب.",
+      "en": "The warning the messengers brought came true in them, because they did the deeds for which the warning falls due; rebellion is departing from Allah's obedience, and it is the cause of every punishment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

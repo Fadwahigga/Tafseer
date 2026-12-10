@@ -1,0 +1,71 @@
+{
+  "id": 846,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:57",
+  "ayah_text_ar": "قُلْ إِنِّى عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَكَذَّبْتُم بِهِۦ ۚ مَا عِندِى مَا تَسْتَعْجِلُونَ بِهِۦٓ ۚ إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ ۖ يَقُصُّ ٱلْحَقَّ ۖ وَهُوَ خَيْرُ ٱلْفَـٰصِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:57, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Indeed, I am on clear evidence from my Lord, and you have denied it. I do not have that for which you are impatient. The decision is only for Allāh. He relates the truth, and He is the best of deciders.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل إني على بينة من ربي وكذبتم به | تفسير الأنعام (57)",
+  "title_en": "On clear proof from my Lord, which you deny | Tafsir of Al-An'am (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذه شهادة من الرسول جازمة، لا تقبل التردد، وهو أعدل الشهود على الإطلاق ... وهو لا يستحق هذا منكم، ولا يليق به إلا التصديق ... وإن استعجلتم به، فليس بيدي من الأمر شيء ... فيفصل بينهم فصلا، يحمده عليه، حتى من قضى عليه، ووجه الحق نحوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:55, 6:56, 6:57, 6:58, 6:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "means: I have a clear understanding of the Law of Allah that He has revealed to me, ... (but you deny it.) meaning, but you disbelieve in the truth that came to me from Allah. ... If He wills, He will punish you soon in response to your wish! If He wills, He will give you respite, out of His great wisdom. ... (He declares the truth, and He is the best of judges.) and the best in reckoning between His servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما ما أنا عليه من توحيد الله وإخلاص العمل له فإنه الحق الذي تقوم عليه البراهين القاطعة، وأنا على بينة من ربي: على يقين مبين بصحته وبطلان ما عداه؛ وهذه شهادة جازمة من أعدل الشهود على الإطلاق.",
+      "en": "As for what I hold, the oneness of Allah and devoting deeds to Him, it is the truth upheld by decisive proofs, and I am on clear proof from my Lord: on manifest certainty of its truth and the falsity of all else. This is a firm testimony from the most just of all witnesses.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فصدق بها المؤمنون وتبين لهم من صحتها وصدقها بحسب ما من الله به عليهم؛ ولكنكم أيها المشركون كذبتم به، وهو لا يستحق هذا منكم ولا يليق به إلا التصديق.",
+      "en": "The believers accepted it and its truth and soundness became clear to them according to what Allah granted them; but you, idolaters, denied it, though it deserves no such thing from you and nothing befits it but acceptance.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا استمررتم على تكذيبكم فاعلموا أن العذاب واقع بكم لا محالة، وهو عند الله ينزله عليكم إذا شاء وكيف شاء، وإن استعجلتم به فليس بيدي من الأمر شيء: ما عندي ما تستعجلون به، إن الحكم إلا لله.",
+      "en": "If you persist in your denial, know that the punishment will surely befall you; it is with Allah, who sends it down on you when He wills and how He wills, and if you seek to hasten it, none of the matter is in my hand: I do not have what you seek to hasten; the decision is only Allah's.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكما أنه هو الذي حكم بالحكم الشرعي فأمر ونهى، فإنه سيحكم بالحكم الجزائي فيثيب ويعاقب بحسب حكمته؛ يقص الحق وهو خير الفاصلين بين عباده، فيفصل بينهم فصلا يحمده عليه حتى من قضى عليه.",
+      "en": "Just as He gave the ruling of law, commanding and forbidding, He will give the ruling of recompense, rewarding and punishing by His wisdom; He relates the truth and is the best of deciders between His servants, deciding so that even the one ruled against praises Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
