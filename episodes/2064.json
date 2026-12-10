@@ -1,0 +1,67 @@
+{
+  "id": 2064,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:35",
+  "ayah_text_ar": "وَأَوْفُوا۟ ٱلْكَيْلَ إِذَا كِلْتُمْ وَزِنُوا۟ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:35, retrieved 2026-12-10.",
+  "translation_en": "And give full measure when you measure, and weigh with an even [i.e., honest] balance. That is the best [way] and best in result.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأوفوا الكيل إذا كلتم | تفسير الإسراء (35)",
+  "title_en": "Give full measure and weigh with a true balance | Tafsir of Al-Isra (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهذا أمر بالعدل وإيفاء المكاييل والموازين بالقسط من غير بخس ولا نقص ... ويؤخذ من عموم المعنى النهي عن كل غش ... والأمر بالنصح والصدق في المعاملة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:34, 17:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "Better in reward and a better end. ... O people, you are entrusted with two things for which the people who came before you were destroyed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأوفوا الكيل إذا كلتم وزنوا بالقسطاس المستقيم: من غير بخس ولا نقص.",
+      "en": "Give full measure when you measure, and weigh with an even balance: with no shortfall or reduction.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويدخل فيه النهي عن كل غش، والأمر بالنصح والصدق في المعاملة.",
+      "en": "It includes forbidding all cheating, and commands sincerity and honesty in dealings.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك خير وأحسن تأويلا: قال قتادة: خير ثوابا وأحسن عاقبة.",
+      "en": "That is best and finest in result: Qatadah said, better in reward and a better end.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان ابن عباس يقول: إنكم وليتم أمرين، هلكت فيهما الأمم قبلكم: هذا المكيال وهذا الميزان.",
+      "en": "Ibn Abbas used to say: you are entrusted with two things for which nations before you were destroyed: these measures and weights.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

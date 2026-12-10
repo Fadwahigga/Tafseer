@@ -1,0 +1,68 @@
+{
+  "id": 2059,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:30",
+  "ayah_text_ar": "إِنَّ رَبَّكَ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ إِنَّهُۥ كَانَ بِعِبَادِهِۦ خَبِيرًۢا بَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:30, retrieved 2026-12-10.",
+  "translation_en": "Indeed, your Lord extends provision for whom He wills and restricts [it]. Indeed He is ever, concerning His servants, Aware and Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ربك يبسط الرزق لمن يشاء ويقدر | تفسير الإسراء (30)",
+  "title_en": "Your Lord extends and restricts provision | Tafsir of Al-Isra (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويقدره ويضيقه على من يشاء حكمة منه ... فيجزيهم على ما يعلمه صالحا لهم ويدبرهم بلطفه وكرمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:29, 17:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "He makes rich whomever He wills, and He makes poor whomever He wills, by the wisdom that is His. ... He knows and sees who deserves to be rich and who deserves to be poor ... In some cases, richness may be decreed so that a person gets carried away, leading to his own doom. In other cases, poverty may be a punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن ربك يبسط الرزق لمن يشاء ويقدر: يغني من يشاء، ويفقر من يشاء، لحكمة.",
+      "en": "Your Lord extends provision for whom He wills and restricts it: making rich and poor whom He wills, out of wisdom.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه كان بعباده خبيرا بصيرا: يعلم من يستحق الغنى، ومن يستحق الفقر.",
+      "en": "He is ever Aware and Seeing of His servants: He knows who deserves wealth and who deserves poverty.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيجزيهم بما يعلمه صالحا لهم، ويدبرهم بلطفه وكرمه.",
+      "en": "He gives them what He knows is good for them, and runs their affairs with kindness and generosity.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقد يكون الغنى استدراجا يهلك صاحبه، وقد يكون الفقر عقوبة، نعوذ بالله منهما.",
+      "en": "Wealth may lead a person on to his ruin, and poverty may be a punishment; we seek refuge with Allah from both.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

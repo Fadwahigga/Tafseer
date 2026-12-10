@@ -1,0 +1,67 @@
+{
+  "id": 2072,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:43",
+  "ayah_text_ar": "سُبْحَـٰنَهُۥ وَتَعَـٰلَىٰ عَمَّا يَقُولُونَ عُلُوًّا كَبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:43, retrieved 2026-12-10.",
+  "translation_en": "Exalted is He and high above what they say by great sublimity.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبحانه وتعالى عما يقولون علوا كبيرا | تفسير الإسراء (43)",
+  "title_en": "Exalted is He far above what they say | Tafsir of Al-Isra (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:43",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: تقدس وتنزه وعلت أوصافه ... من الشرك به واتخاذ الأنداد معه ... لقد تضاءلت لعظمته المخلوقات العظيمة وصغرت لدى كبريائه السماوات السبع ... وافتقر إليه العالم العلوي والسفلي فقرا ذاتيا لا ينفك عن أحد منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:42, 17:43",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning these idolators who transgress and do wrong when they claim that there are other gods besides Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سبحانه وتعالى عما يقولون: تقدس وتنزه عن الشرك واتخاذ الأنداد.",
+      "en": "Exalted is He above what they say: holy and far above shirk and the taking of rivals.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عما يقول المشركون المعتدون، حين زعموا أن معه آلهة.",
+      "en": "Above what the transgressing idolaters say when they claim there are gods besides Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "علوا كبيرا: تضاءلت لعظمته المخلوقات، وصغرت لكبريائه السماوات السبع.",
+      "en": "By great sublimity: all creation shrinks before His greatness, and the seven heavens are small before His majesty.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وافتقر إليه العالم العلوي والسفلي فقرا ذاتيا، لا ينفك عن أحد.",
+      "en": "The upper and lower worlds depend on Him in their very being, a need that leaves no one.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

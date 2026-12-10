@@ -1,0 +1,67 @@
+{
+  "id": 2066,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:37",
+  "ayah_text_ar": "وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّكَ لَن تَخْرِقَ ٱلْأَرْضَ وَلَن تَبْلُغَ ٱلْجِبَالَ طُولًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:37, retrieved 2026-12-10.",
+  "translation_en": "And do not walk upon the earth exultantly. Indeed, you will never tear the earth [apart], and you will never reach the mountains in height.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تمش في الأرض مرحا | تفسير الإسراء (37)",
+  "title_en": "Do not walk the earth in arrogance | Tafsir of Al-Isra (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:37",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: كبرا وتيها وبطرا متكبرا على الحق ومتعاظما على الخلق ... بل تكون حقيرا عند الله ومحتقرا عند الخلق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:37, 17:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "like those who are arrogant oppressors ... means, you cannot penetrate the earth with your walking. This was the opinion of Ibn Jarir."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تمش في الأرض مرحا: كبرا وتيها وبطرا، متعاظما على الخلق.",
+      "en": "Do not walk the earth exultantly: in pride, conceit and insolence, looking down on people.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كمشية الجبابرة المتكبرين.",
+      "en": "Like the walk of arrogant tyrants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنك لن تخرق الأرض: لن تقطعها بمشيك، كما قال ابن جرير.",
+      "en": "You will never tear the earth: you cannot pierce it with your walking, as Ibn Jarir said.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولن تبلغ الجبال طولا: بل تكون حقيرا عند الله، محتقرا عند الخلق.",
+      "en": "Nor reach the mountains in height: rather you become lowly before Allah and despised by people.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

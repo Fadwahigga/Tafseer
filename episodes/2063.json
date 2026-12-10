@@ -1,0 +1,67 @@
+{
+  "id": 2063,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:34",
+  "ayah_text_ar": "وَلَا تَقْرَبُوا۟ مَالَ ٱلْيَتِيمِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُۥ ۚ وَأَوْفُوا۟ بِٱلْعَهْدِ ۖ إِنَّ ٱلْعَهْدَ كَانَ مَسْـُٔولًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:34, retrieved 2026-12-10.",
+  "translation_en": "And do not approach the property of an orphan, except in the way that is best, until he reaches maturity. And fulfill [every] commitment. Indeed, the commitment is ever [that about which one will be] questioned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تقربوا مال اليتيم إلا بالتي هي أحسن | تفسير الإسراء (34)",
+  "title_en": "Do not touch the orphan's wealth except to improve it | Tafsir of Al-Isra (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:34",
+      "retrieved": "2026-12-10",
+      "excerpt": "من التجارة فيه وعدم تعريضه للأخطار، والحرص على تنميته ... أي: بلوغه وعقله ورشده ... ودفع إليه ماله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:34, 17:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "Do not let yourself be appointed as Amir over two people, and do not let yourself be appointed as guardian of an orphan ... because the person who makes a covenant or a promise will be asked about it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تقربوا مال اليتيم إلا بالتي هي أحسن: من التجارة فيه، والحرص على تنميته، وعدم تعريضه للأخطار.",
+      "en": "Do not approach the orphan's wealth except in the best way: trading with it, growing it carefully, and not exposing it to risk.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حتى يبلغ أشده: بلوغه وعقله ورشده، فيدفع إليه ماله.",
+      "en": "Until he reaches maturity: his coming of age, reason and sound judgment, when his wealth is handed to him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم قال النبي لأبي ذر: إني أراك ضعيفا، فلا تأمرن على اثنين، ولا تولين مال يتيم.",
+      "en": "In Sahih Muslim the Prophet told Abu Dharr: I see you are weak; do not lead even two people, nor take charge of an orphan's wealth.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأوفوا بالعهد إن العهد كان مسؤولا: من عاهد أو وعد سئل عن ذلك.",
+      "en": "Fulfil every covenant; the covenant will be asked about: whoever makes a pledge or a promise will be questioned about it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

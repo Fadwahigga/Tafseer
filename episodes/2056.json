@@ -1,0 +1,67 @@
+{
+  "id": 2056,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:27",
+  "ayah_text_ar": "إِنَّ ٱلْمُبَذِّرِينَ كَانُوٓا۟ إِخْوَٰنَ ٱلشَّيَـٰطِينِ ۖ وَكَانَ ٱلشَّيْطَـٰنُ لِرَبِّهِۦ كَفُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:27, retrieved 2026-12-10.",
+  "translation_en": "Indeed, the wasteful are brothers of the devils, and ever has Satan been to his Lord ungrateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن المبذرين كانوا إخوان الشياطين | تفسير الإسراء (27)",
+  "title_en": "The wasteful are brothers of the devils | Tafsir of Al-Isra (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأن الشيطان لا يدعو إلا إلى كل خصلة ذميمة فيدعو الإنسان إلى البخل والإمساك فإذا عصاه، دعاه إلى الإسراف والتبذير ... والله تعالى إنما يأمر بأعدل الأمور وأقسطها ويمدح عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:26, 17:27, 17:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "they are their brothers in extravagance, foolishness, failing to obey Allah and committing sin ... because he denied the blessings of Allah and did not obey Him, turning instead to disobedience and rebellion"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن المبذرين كانوا إخوان الشياطين: إخوانهم في الإسراف والسفه وترك الطاعة.",
+      "en": "The wasteful are brothers of the devils: their brothers in extravagance, foolishness and disobedience.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالشيطان يدعو إلى كل خصلة ذميمة: إلى البخل، فإن عصي دعا إلى الإسراف.",
+      "en": "Satan calls to every vile trait: to miserliness, and if disobeyed, to extravagance.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والله يأمر بأعدل الأمور وأقسطها، ويمدح عليه.",
+      "en": "Allah commands the most balanced and just of ways, and praises it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان الشيطان لربه كفورا: جحد نعم الله، ولم يطعه، بل عصاه وتمرد.",
+      "en": "And Satan is ever ungrateful to his Lord: he denied Allah's blessings, did not obey Him, and rebelled.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

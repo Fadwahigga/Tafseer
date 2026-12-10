@@ -1,0 +1,60 @@
+{
+  "id": 2067,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:38",
+  "ayah_text_ar": "كُلُّ ذَٰلِكَ كَانَ سَيِّئُهُۥ عِندَ رَبِّكَ مَكْرُوهًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:38, retrieved 2026-12-10.",
+  "translation_en": "All that [i.e., the aforementioned] - its evil is ever, in the sight of your Lord, detested.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كل ذلك كان سيئه عند ربك مكروها | تفسير الإسراء (38)",
+  "title_en": "All of that is evil and hateful to your Lord | Tafsir of Al-Isra (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "المذكور الذي نهى الله عنه فيما تقدم ... والنهي عن عقوق الوالدين وما عطف على ذلك ... أي: كل ذلك يسوء العاملين ويضرهم والله تعالى يكرهه ويأباه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:37, 17:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "walking in boastful manner and acting proud, like those who are arrogant oppressors"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل ذلك: المذكور مما نهى الله عنه، من الشرك وعقوق الوالدين وما عطف عليه.",
+      "en": "All of that: everything forbidden above, from shirk and undutifulness to parents onward.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان سيئه عند ربك مكروها: يسوء العاملين ويضرهم، والله يكرهه ويأباه.",
+      "en": "Its evil is hateful to your Lord: it harms those who do it, and Allah detests and refuses it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومنه المشي مرحا، كمشية الجبابرة المتكبرين.",
+      "en": "Among it is walking in arrogance, like the walk of arrogant tyrants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

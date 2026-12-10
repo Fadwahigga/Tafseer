@@ -1,0 +1,74 @@
+{
+  "id": 2053,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:24",
+  "ayah_text_ar": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:24, retrieved 2026-12-10.",
+  "translation_en": "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واخفض لهما جناح الذل من الرحمة | تفسير الإسراء (24)",
+  "title_en": "Lower to them the wing of humility, out of mercy | Tafsir of Al-Isra (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:24",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: تواضع لهما ذلا لهما ورحمة واحتسابا للأجر ... لا لأجل الخوف منهما أو الرجاء لما لهما ... أي: ادع لهما بالرحمة أحياء وأمواتا ... وفهم من هذا أنه كلما ازدادت التربية ازداد الحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:23, 17:24",
+      "retrieved": "2026-12-10",
+      "excerpt": "the man whose parents, one or both of them, reach old age while he is alive and he does not enter Paradise"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واخفض لهما جناح الذل من الرحمة: تواضع لهما ذلا ورحمة، احتسابا للأجر.",
+      "en": "Lower to them the wing of humility out of mercy: be humble to them in mercy, hoping for the reward.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا خوفا منهما، ولا طمعا فيما عندهما.",
+      "en": "Not out of fear of them, nor out of hope for what they own.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقل رب ارحمهما كما ربياني صغيرا: ادع لهما بالرحمة، أحياء وأمواتا.",
+      "en": "And say, my Lord, have mercy on them as they raised me when small: pray for mercy on them, alive and dead.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: رغم أنف من أدرك أبويه عند الكبر، أحدهما أو كليهما، فلم يدخل الجنة.",
+      "en": "In the hadith: doomed is he whose parents, one or both, reach old age while he is alive and he does not enter Paradise.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكلما ازدادت التربية ازداد الحق، وكذلك لكل من رباك تربية صالحة.",
+      "en": "The greater the upbringing, the greater the right, and so too for anyone who raised you well.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

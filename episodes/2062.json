@@ -1,0 +1,74 @@
+{
+  "id": 2062,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:33",
+  "ayah_text_ar": "وَلَا تَقْتُلُوا۟ ٱلنَّفْسَ ٱلَّتِى حَرَّمَ ٱللَّهُ إِلَّا بِٱلْحَقِّ ۗ وَمَن قُتِلَ مَظْلُومًا فَقَدْ جَعَلْنَا لِوَلِيِّهِۦ سُلْطَـٰنًا فَلَا يُسْرِف فِّى ٱلْقَتْلِ ۖ إِنَّهُۥ كَانَ مَنصُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:33, retrieved 2026-12-10.",
+  "translation_en": "And do not kill the soul [i.e., person] which Allāh has forbidden, except by right. And whoever is killed unjustly - We have given his heir authority, but let him not exceed limits in [the matter of] taking life. Indeed, he has been supported [by the law].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تقتلوا النفس التي حرم الله إلا بالحق | تفسير الإسراء (33)",
+  "title_en": "Do not kill the soul Allah made sacred | Tafsir of Al-Isra (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "من صغير وكبير وذكر وأنثى وحر وعبد ومسلم وكافر له عهد ... والإسراف مجاوزة الحد إما أن يمثل بالقاتل أو يقتله بغير ما قتل به أو يقتل غير القاتل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "a soul for a soul (i.e., in the case of murder), an adulterer who is married, and a person who leaves his religion and deserts the Jama ... if he wishes, he may have him killed in retaliation, or he may forgive him in return for the payment of the Diyah (blood money), or he may forgive him with no payment ... means, the heir is helped against the killer by the Shari"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تقتلوا النفس التي حرم الله: صغيرا وكبيرا، ذكرا وأنثى، ومسلما ومعاهدا.",
+      "en": "Do not kill the soul Allah made sacred: young or old, male or female, Muslim or one under covenant.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا بالحق: كالنفس بالنفس، والزاني المحصن، والتارك لدينه المفارق للجماعة.",
+      "en": "Except by right: a life for a life, the married adulterer, and one who leaves his religion and the community.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن قتل مظلوما فقد جعلنا لوليه سلطانا: يختار القصاص، أو الدية، أو العفو.",
+      "en": "Whoever is killed unjustly, We have given his heir authority: he may choose retaliation, blood money or pardon.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يسرف في القتل: لا يمثل بالقاتل، ولا يقتل غيره.",
+      "en": "Let him not exceed limits in killing: no mutilating the killer, and no killing anyone else.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه كان منصورا: الولي منصور على القاتل بالشرع والقدر.",
+      "en": "He is supported: the heir is helped against the killer by the Law and by decree.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2076,
+  "surah": 17,
+  "surah_name_ar": "الإسراء",
+  "surah_name_en": "Al-Isra",
+  "ayahs": "17:47",
+  "ayah_text_ar": "نَّحْنُ أَعْلَمُ بِمَا يَسْتَمِعُونَ بِهِۦٓ إِذْ يَسْتَمِعُونَ إِلَيْكَ وَإِذْ هُمْ نَجْوَىٰٓ إِذْ يَقُولُ ٱلظَّـٰلِمُونَ إِن تَتَّبِعُونَ إِلَّا رَجُلًا مَّسْحُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 17:47, retrieved 2026-12-10.",
+  "translation_en": "We are most knowing of how they listen to it when they listen to you and [of] when they are in private conversation, when the wrongdoers say, \"You follow not but a man affected by magic.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نحن أعلم بما يستمعون به | تفسير الإسراء (47)",
+  "title_en": "We know best how they listen | Tafsir of Al-Isra (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/17:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 17:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأننا نعلم أن مقاصدهم سيئة يريدون أن يعثروا على أقل شيء ليقدحوا به ... وليس استماعهم لأجل الاسترشاد وقبول الحق ... ومن كان بهذه الحالة لم يفده الاستماع شيئا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/17:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 17:47, 17:48",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah tells His Prophet about what the leaders of Quraysh discussed when they came and listened to him reciting Qur ... which according to the better-known view means someone affected by magic"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نحن أعلم بما يستمعون به: نعلم أن مقاصدهم سيئة، يريدون أن يجدوا شيئا يقدحون به.",
+      "en": "We know best how they listen: We know their intentions are evil, looking for something to attack.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فليس استماعهم للاسترشاد وقبول الحق، فلم يفدهم شيئا.",
+      "en": "Their listening is not to seek guidance or accept the truth, so it avails them nothing.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا ما تناجى به أشراف قريش، حين استمعوا إليه سرا.",
+      "en": "This was what the leaders of Quraysh whispered when they listened to him in secret.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن تتبعون إلا رجلا مسحورا: مصابا بالسحر، على المشهور.",
+      "en": "You follow none but a man bewitched: affected by magic, according to the better known view.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
