@@ -1,0 +1,67 @@
+{
+  "id": 1954,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:53",
+  "ayah_text_ar": "وَمَا بِكُم مِّن نِّعْمَةٍ فَمِنَ ٱللَّهِ ۖ ثُمَّ إِذَا مَسَّكُمُ ٱلضُّرُّ فَإِلَيْهِ تَجْـَٔرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:53, retrieved 2026-12-10.",
+  "translation_en": "And whatever you have of favor - it is from Allāh. Then when adversity touches you, to Him you cry for help.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما بكم من نعمة فمن الله | تفسير النحل (53)",
+  "title_en": "Every blessing you have is from Allah | Tafsir of An-Nahl (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "ظاهرة وباطنة ... لا أحد يشركه فيها ... من فقر ومرض وشدة ... أي: تضجون بالدعاء والتضرع ... لعلمكم أنه لا يدفع الضر والشدة إلا هو ... هو الذي لا تنبغي العبادة إلا له وحده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:51, 16:52, 16:53, 16:54, 16:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "the provisions, blessings, good health and help, His servants enjoy are from His bounty and graciousness towards them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما بكم من نعمة: ظاهرة وباطنة، فمن الله، لا يشركه فيها أحد.",
+      "en": "Whatever blessing you have, outward and inward, is from Allah; no one shares it with Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالرزق والنعم والعافية والنصر من فضله وإحسانه إلى عباده.",
+      "en": "Provision, blessings, good health and help are from His bounty and kindness to His servants.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم إذا مسكم الضر: من فقر ومرض وشدة، فإليه تجأرون: تضجون بالدعاء والتضرع.",
+      "en": "When harm touches you, poverty, sickness or hardship, to Him you cry out: you raise your voices in prayer and pleading.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لعلمكم أنه لا يدفع الضر إلا هو، فهو الذي لا تنبغي العبادة إلا له.",
+      "en": "Because you know none but He can remove harm, so He alone deserves worship.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

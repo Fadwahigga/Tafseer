@@ -1,0 +1,74 @@
+{
+  "id": 1944,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:43",
+  "ayah_text_ar": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:43, retrieved 2026-12-10.",
+  "translation_en": "And We sent not before you except men to whom We revealed [Our message]. So ask the people of the message [i.e., former scriptures] if you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاسألوا أهل الذكر إن كنتم لا تعلمون | تفسير النحل (43)",
+  "title_en": "Ask the people of knowledge if you do not know | Tafsir of An-Nahl (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:43",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لست ببدع من الرسل، فلم نرسل قبلك ملائكة ... وعموم هذه الآية فيها مدح أهل العلم، وأن أعلى أنواعه العلم بكتاب الله المنزل ... وأفضل أهل الذكر أهل هذا القرآن العظيم، فإنهم أهل الذكر على الحقيقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:43, 16:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "When Allah sent Muhammad as a Messenger, the Arabs, or some of them, denied him ... the people of the previous Books, were the Messengers that were sent to them humans or angels"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ابن عباس: لما بعث محمد أنكر بعض العرب أن يرسل الله بشرا، فنزلت هذه الآية.",
+      "en": "Ibn Abbas said: when Muhammad was sent, some Arabs denied that Allah would send a human messenger, so this verse came down.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما أرسلنا من قبلك إلا رجالا: فلست بدعا من الرسل، ولم نرسل قبلك ملائكة.",
+      "en": "We sent only men before you: you are nothing new among the messengers; We did not send angels before you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاسألوا أهل الذكر: أهل الكتب السابقة، هل كانت رسلهم بشرا أم ملائكة؟",
+      "en": "Ask the people of the Reminder: the people of earlier scriptures, whether their messengers were human or angels.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية مدح أهل العلم، وأعلاه العلم بكتاب الله.",
+      "en": "The verse praises people of knowledge, and the highest knowledge is that of Allah's Book.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأفضل أهل الذكر أهل هذا القرآن، فهم أهل الذكر على الحقيقة.",
+      "en": "The best people of the Reminder are the people of this Quran: they are truly the people of the Reminder.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

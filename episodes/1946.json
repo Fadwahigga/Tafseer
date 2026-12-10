@@ -1,0 +1,67 @@
+{
+  "id": 1946,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:45",
+  "ayah_text_ar": "أَفَأَمِنَ ٱلَّذِينَ مَكَرُوا۟ ٱلسَّيِّـَٔاتِ أَن يَخْسِفَ ٱللَّهُ بِهِمُ ٱلْأَرْضَ أَوْ يَأْتِيَهُمُ ٱلْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:45, retrieved 2026-12-10.",
+  "translation_en": "Then, do those who have planned evil deeds feel secure that Allāh will not cause the earth to swallow them or that the punishment will not come upon them from where they do not perceive?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفأمن الذين مكروا السيئات | تفسير النحل (45)",
+  "title_en": "Do the plotters of evil feel secure | Tafsir of An-Nahl (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "هذا تخويف من الله تعالى لأهل الكفر والتكذيب وأنواع المعاصي، من أن يأخذهم بالعذاب على غرَّة ... إما أن يأخذهم العذاب من فوقهم، أو من أسفل منهم بالخسف وغيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:45, 16:46, 16:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "how He delays the punishment for the sinners who do evil things ... even though He is able to make the earth swallow them ... meaning in such a way that they do not know where it comes from"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا تخويف من الله لأهل الكفر والمعاصي، أن يأخذهم بالعذاب على غرة.",
+      "en": "This is Allah's warning to the people of disbelief and sin, that He may seize them with punishment unawares.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يمهل الله الذين يمكرون السيئات، مع قدرته أن يخسف بهم الأرض.",
+      "en": "Allah delays the punishment of those who plot evil, though He is able to make the earth swallow them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أو يأتيهم العذاب من حيث لا يشعرون: من حيث لا يدرون من أين جاءهم.",
+      "en": "Or the punishment comes from where they do not perceive: in a way they cannot tell where it came from.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "من فوقهم، أو من أسفل منهم بالخسف وغيره.",
+      "en": "From above them, or from beneath them by the earth caving in and the like.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

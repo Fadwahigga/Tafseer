@@ -1,0 +1,67 @@
+{
+  "id": 1953,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:52",
+  "ayah_text_ar": "وَلَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَلَهُ ٱلدِّينُ وَاصِبًا ۚ أَفَغَيْرَ ٱللَّهِ تَتَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:52, retrieved 2026-12-10.",
+  "translation_en": "And to Him belongs whatever is in the heavens and the earth, and to Him is [due] worship constantly. Then is it other than Allāh that you fear?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وله الدين واصبا | تفسير النحل (52)",
+  "title_en": "His is the religion, constantly | Tafsir of An-Nahl (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: الدين والعبادة والذل في جميع الأوقات لله وحده على الخلق أن يخلصوه لله ... من أهل الأرض أو أهل السماوات فإنهم لا يملكون لكم ضرا ولا نفعا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:51, 16:52, 16:53, 16:54, 16:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "Qatadah and others said that this means forever ... It means obligatory. ... It means purely for Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وله ما في السماوات والأرض وله الدين واصبا: قال ابن عباس ومجاهد وقتادة: دائما.",
+      "en": "His is all in the heavens and earth, and His is the religion constantly: Ibn Abbas, Mujahid and Qatadah said, forever.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن ابن عباس: واجبا، وقال مجاهد: خالصا له.",
+      "en": "Ibn Abbas is also reported as saying, obligatory; Mujahid said, purely for Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالدين والعبادة والذل في جميع الأوقات لله وحده، وعلى الخلق أن يخلصوه له.",
+      "en": "Religion, worship and humility at all times are Allah's alone, and creation must devote them purely to Him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفغير الله تتقون: من أهل الأرض أو السماء، وهم لا يملكون لكم ضرا ولا نفعا.",
+      "en": "Is it other than Allah you fear: of the people of earth or heaven, who have no power to harm or benefit you.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

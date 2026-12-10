@@ -1,0 +1,67 @@
+{
+  "id": 1937,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:36",
+  "ayah_text_ar": "وَلَقَدْ بَعَثْنَا فِى كُلِّ أُمَّةٍ رَّسُولًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱجْتَنِبُوا۟ ٱلطَّـٰغُوتَ ۖ فَمِنْهُم مَّنْ هَدَى ٱللَّهُ وَمِنْهُم مَّنْ حَقَّتْ عَلَيْهِ ٱلضَّلَـٰلَةُ ۚ فَسِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:36, retrieved 2026-12-10.",
+  "translation_en": "And We certainly sent into every nation a messenger, [saying], \"Worship Allāh and avoid ṭāghūt.\" And among them were those whom Allāh guided, and among them were those upon whom error was [deservedly] decreed. So proceed [i.e., travel] through the earth and observe how was the end of the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد بعثنا في كل أمة رسولا | تفسير النحل (36)",
+  "title_en": "We sent a messenger to every nation | Tafsir of An-Nahl (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "وأنه ما من أمة متقدمة أو متأخرة إلا وبعث الله فيها رسولا ... وهو عبادة الله وحده لا شريك له ... فاتبعوا المرسلين علما وعملا ... بأبدانكم وقلوبكم ... فلا تجدون مكذبا إلا كان عاقبته الهلاك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:35, 16:36, 16:37",
+      "retrieved": "2026-12-10",
+      "excerpt": "from the first incidence of Shirk that appeared among the Children of Adam, in the people to whom Nuh was sent ... whose call was addressed to both men and Jinn"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما من أمة إلا بعث الله فيها رسولا، وكلهم على دعوة واحدة: عبادة الله وحده.",
+      "en": "There is no nation to which Allah did not send a messenger, and all called to one thing: worship of Allah alone.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من أول شرك ظهر في قوم نوح، إلى محمد صلى الله عليه وسلم، المبعوث إلى الإنس والجن.",
+      "en": "From the first shirk among the people of Nuh, to Muhammad, peace be upon him, sent to both humans and jinn.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمنهم من هدى الله فاتبع الرسل علما وعملا، ومنهم من حقت عليه الضلالة.",
+      "en": "Some were guided by Allah and followed the messengers in knowledge and deed, and some deserved to stray.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فسيروا في الأرض بأبدانكم وقلوبكم، فلن تجدوا مكذبا إلا كانت عاقبته الهلاك.",
+      "en": "So travel the land with your bodies and hearts: you will find no denier whose end was not ruin.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

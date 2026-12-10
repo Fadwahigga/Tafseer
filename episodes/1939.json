@@ -1,0 +1,67 @@
+{
+  "id": 1939,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:38",
+  "ayah_text_ar": "وَأَقْسَمُوا۟ بِٱللَّهِ جَهْدَ أَيْمَـٰنِهِمْ ۙ لَا يَبْعَثُ ٱللَّهُ مَن يَمُوتُ ۚ بَلَىٰ وَعْدًا عَلَيْهِ حَقًّا وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:38, retrieved 2026-12-10.",
+  "translation_en": "And they swear by Allāh their strongest oaths [that] Allāh will not resurrect one who dies. But yes - [it is] a true promise [binding] upon Him, but most of the people do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأقسموا بالله جهد أيمانهم | تفسير النحل (38)",
+  "title_en": "They swore their strongest oaths | Tafsir of An-Nahl (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: حلفوا أيمانا مؤكدة مغلظة على تكذيب الله، وأن الله لا يبعث الأموات ... سيبعثهم ويجمعهم ليوم لا ريب فيه ... لا يخلفه ولا يغيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:38, 16:39, 16:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "They considered that to be improbable, and did not believe the Messengers when they told them about that ... because of their ignorance they oppose the Messengers and fall into disbelief"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأقسموا بالله جهد أيمانهم: حلفوا أيمانا مغلظة أن الله لا يبعث الأموات.",
+      "en": "They swore by Allah their strongest oaths: solemn oaths that Allah would not raise the dead.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "استبعدوا ذلك، ولم يصدقوا الرسل حين أخبروهم به.",
+      "en": "They thought it unlikely and did not believe the messengers when they told them of it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بلى وعدا عليه حقا: سيبعثهم ويجمعهم ليوم لا ريب فيه، لا يخلف وعده.",
+      "en": "Yes indeed, a true promise binding on Him: He will raise them and gather them for a Day without doubt, and He does not break His promise.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن أكثر الناس لا يعلمون: فبجهلهم يخالفون الرسل ويقعون في الكفر.",
+      "en": "But most people do not know: in their ignorance they oppose the messengers and fall into disbelief.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

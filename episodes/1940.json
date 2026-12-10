@@ -1,0 +1,67 @@
+{
+  "id": 1940,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:39",
+  "ayah_text_ar": "لِيُبَيِّنَ لَهُمُ ٱلَّذِى يَخْتَلِفُونَ فِيهِ وَلِيَعْلَمَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّهُمْ كَانُوا۟ كَـٰذِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:39, retrieved 2026-12-10.",
+  "translation_en": "[It is] so He will make clear to them [the truth of] that wherein they differ and so those who have disbelieved may know that they were liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليبين لهم الذي يختلفون فيه | تفسير النحل (39)",
+  "title_en": "To make clear what they differed about | Tafsir of An-Nahl (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "من المسائل الكبار والصغار، فيبين حقائقها ويوضحها ... حين يرون أعمالهم حسرات عليهم ... وحين يرون ما يعبدون حطبا لجهنم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:38, 16:39, 16:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "that He may requite those who do evil with that which they have done ... meaning that they lied in their oaths and their swearing that Allah would not resurrect those who die"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليبين لهم الذي يختلفون فيه: من المسائل الكبار والصغار، فيوضح حقائقها.",
+      "en": "To make clear to them what they differed over: matters great and small, making their truth plain.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيجزي الذين أساؤوا بما عملوا، ويجزي الذين أحسنوا بالحسنى.",
+      "en": "So He requites those who did evil for what they did, and rewards those who did good with the best.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليعلم الذين كفروا أنهم كانوا كاذبين: في أيمانهم أن الله لا يبعث من يموت.",
+      "en": "And so the disbelievers may know they were liars: in their oaths that Allah would not raise the dead.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حين يرون أعمالهم حسرات عليهم، وما عبدوا حطبا لجهنم.",
+      "en": "When they see their deeds turned to regrets, and what they worshipped become fuel for Hell.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

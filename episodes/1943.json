@@ -1,0 +1,67 @@
+{
+  "id": 1943,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:42",
+  "ayah_text_ar": "ٱلَّذِينَ صَبَرُوا۟ وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:42, retrieved 2026-12-10.",
+  "translation_en": "[They are] those who endured patiently and upon their Lord relied.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين صبروا وعلى ربهم يتوكلون | تفسير النحل (42)",
+  "title_en": "Those who were patient and relied on their Lord | Tafsir of An-Nahl (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "على أوامر الله وعن نواهيه، وعلى أقدار الله المؤلمة، وعلى الأذية فيه والمحن ... أي: يعتمدون عليه في تنفيذ محابّه، لا على أنفسهم ... فإن الصبر والتوكل ملاك الأمور كلها ... فما فات أحدا شيء من الخير إلا لعدم صبره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:41, 16:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "they bore their people's persecution with patience, putting their trust in Allah Who made their end good in this world and the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين صبروا: على أوامر الله وعن نواهيه، وعلى أقداره المؤلمة، وعلى الأذى فيه.",
+      "en": "Those who were patient: in obeying Allah, in avoiding what He forbade, under His painful decrees, and under harm for His sake.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "صبروا على أذى قومهم، متوكلين على الله، فأحسن لهم العاقبة في الدنيا والآخرة.",
+      "en": "They bore their people's persecution patiently, trusting in Allah, who made their end good in this world and the next.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعلى ربهم يتوكلون: يعتمدون عليه، لا على أنفسهم.",
+      "en": "And upon their Lord they rely: they depend on Him, not on themselves.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالصبر والتوكل ملاك الأمور كلها، وما فات أحدا خير إلا لعدم صبره، أو لعدم توكله.",
+      "en": "Patience and reliance are the key to every matter; no one misses any good except for lack of patience or lack of reliance.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
