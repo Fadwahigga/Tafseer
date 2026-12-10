@@ -1,0 +1,68 @@
+{
+  "id": 2199,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:59",
+  "ayah_text_ar": "وَتِلْكَ ٱلْقُرَىٰٓ أَهْلَكْنَـٰهُمْ لَمَّا ظَلَمُوا۟ وَجَعَلْنَا لِمَهْلِكِهِم مَّوْعِدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:59, retrieved 2026-12-10.",
+  "translation_en": "And those cities - We destroyed them when they wronged, and We made for their destruction an appointed time.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أهلكناهم لما ظلموا | تفسير الكهف (59)",
+  "title_en": "Destroyed when they did wrong | Tafsir of Al-Kahf (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بظلمهم، لا بظلم منا ... أي: وقتا مقدرا، لا يتقدمون عنه ولا يتأخرون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:57, 18:58, 18:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "This refers to earlier nations in times past; ... We destroyed them because of their stubborn disbelief. ... We appointed for them a set time limit, not to be increased or decreased. ... so beware or what happened to them will happen to you too, for you have rejected the noblest Messenger and greatest Prophet, and you are not dearer to Us than them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتلك القرى أهلكناهم لما ظلموا، أي بسبب ظلمهم، لا بظلم من الله",
+      "en": "Those towns We destroyed when they did wrong: because of their own wrongdoing, not any wrong from Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي الأمم السابقة، أهلكها الله بكفرها وعنادها",
+      "en": "Ibn Kathir: these are the earlier nations, destroyed for their stubborn disbelief",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعلنا لمهلكهم موعدا: وقتا مقدرا لا يتقدمون عنه ولا يتأخرون",
+      "en": "And We set an appointed time for their destruction: a fixed time they could neither bring forward nor delay",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فاحذروا أيها المشركون أن يصيبكم ما أصابهم، فقد كذبتم أشرف الرسل، ولستم أعز على الله منهم",
+      "en": "Ibn Kathir: so beware, idolaters, lest what befell them befall you, for you have rejected the noblest Messenger, and you are no dearer to Allah than they were",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

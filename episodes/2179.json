@@ -1,0 +1,67 @@
+{
+  "id": 2179,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:39",
+  "ayah_text_ar": "وَلَوْلَآ إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ ۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالًا وَوَلَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:39, retrieved 2026-12-10.",
+  "translation_en": "And why did you, when you entered your garden, not say, 'What Allāh willed [has occurred]; there is no power except in Allāh'? Although you see me less than you in wealth and children,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما شاء الله لا قوة إلا بالله | تفسير الكهف (39)",
+  "title_en": "What Allah wills, no power but with Allah | Tafsir of Al-Kahf (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإن فخرت علي بكثرة مالك وولدك، ورأيتني أقل منك مالا وولدا ... فإن ما عند الله، خير وأبقى، وما يرجى من خيره وإحسانه، أفضل من جميع الدنيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:37, 18:38, 18:39, 18:40, 18:41",
+      "retrieved": "2026-12-10",
+      "excerpt": "When you entered your garden and looked at it and liked it, ... praise Allah for the blessings He gave you and the wealth and children that He has given to you and not to others ... Whoever is delighted with something in his circumstances or his wealth or his children, let him say, ... Shall I not tell you about some of the treasure of Paradise"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هلا إذ دخلت جنتك وأعجبتك حمدت الله على ما أعطاك من مال وولد دون غيرك، فقلت ما شاء الله لا قوة إلا بالله",
+      "en": "When you entered your garden and admired it, why did you not praise Allah for the wealth and children He gave you and not others, saying what Allah wills, no power but with Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال بعض السلف: من أعجبه شيء من حاله أو ماله أو ولده فليقل: ما شاء الله لا قوة إلا بالله",
+      "en": "One of the Salaf said: whoever is pleased with something in his circumstances, wealth or children, let him say what Allah wills, no power but with Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح عن أبي موسى أن النبي ﷺ قال: ألا أدلك على كنز من كنوز الجنة، لا حول ولا قوة إلا بالله",
+      "en": "In the Sahih, from Abu Musa, the Prophet said: shall I not tell you of a treasure of Paradise, there is no power or might except with Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن رأيتني أقل منك مالا وولدا، فما عند الله خير وأبقى، وما يرجى من إحسانه أفضل من الدنيا كلها",
+      "en": "Even if you see me with less wealth and fewer children, what is with Allah is better and more lasting, and His hoped for kindness is worth more than the whole world",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

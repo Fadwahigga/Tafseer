@@ -1,0 +1,74 @@
+{
+  "id": 2190,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:50",
+  "ayah_text_ar": "وَإِذْ قُلْنَا لِلْمَلَـٰٓئِكَةِ ٱسْجُدُوا۟ لِـَٔادَمَ فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ كَانَ مِنَ ٱلْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِۦٓ ۗ أَفَتَتَّخِذُونَهُۥ وَذُرِّيَّتَهُۥٓ أَوْلِيَآءَ مِن دُونِى وَهُمْ لَكُمْ عَدُوٌّۢ ۚ بِئْسَ لِلظَّـٰلِمِينَ بَدَلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:50, retrieved 2026-12-10.",
+  "translation_en": "And [mention] when We said to the angels, \"Prostrate to Adam,\" and they prostrated, except for Iblees. He was of the jinn and departed from [i.e., disobeyed] the command of his Lord. Then will you take him and his descendants as allies other than Me while they are enemies to you? Wretched it is for the wrongdoers as an exchange.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إبليس كان من الجن | تفسير الكهف (50)",
+  "title_en": "Iblis was one of the jinn | Tafsir of Al-Kahf (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:50",
+      "retrieved": "2026-12-10",
+      "excerpt": "يخبر تعالى، عن عداوة إبليس لآدم وذريته، وأن الله أمر الملائكة بالسجود لآدم، إكراما وتعظيما ... أي: بئس ما اختاروا لأنفسهم من ولاية الشيطان ... ظلم أعظم من ظلم من اتخذ عدوه الحقيقي وليا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:50",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, his original nature betrayed him. He had been created from smokeless fire, whereas the angels had been created from light, as is stated in Sahih Muslim ... Iblis was not one of the angels, not even for a second. He was the origin of the Jinn just as Adam, upon him be peace, was the origin of mankind. ... This was narrated by Ibn Jarir with a Sahih chain. ... meaning by stepping beyond the bounds of obedience to Allah. ... When the date emerges from its flower, the verb used in Arabic is Fasaqat;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن عداوة إبليس لآدم وذريته، فقد أمر الملائكة بالسجود لآدم إكراما وتعظيما فامتثلوا إلا إبليس",
+      "en": "Allah tells of Iblis's enmity to Adam and his offspring: He commanded the angels to prostrate to Adam in honour, and all obeyed except Iblis",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان من الجن: خانه أصله، فقد خلق من نار، والملائكة من نور، كما في صحيح مسلم عن عائشة",
+      "en": "He was one of the jinn: his origin betrayed him, for he was created from smokeless fire and the angels from light, as in Sahih Muslim from Aishah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال الحسن البصري: لم يكن إبليس من الملائكة طرفة عين، وهو أصل الجن كما أن آدم أصل الإنس، رواه ابن جرير بإسناد صحيح",
+      "en": "Al Hasan al Basri said: Iblis was never one of the angels, not for a moment; he is the origin of the jinn as Adam is of mankind, reported by Ibn Jarir with a sound chain",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ففسق عن أمر ربه: خرج عن طاعته، والفسق الخروج، يقال فسقت الرطبة إذا خرجت من أكمامها",
+      "en": "He defied his Lord's command: he stepped out of obedience; fisq means going out, said of a date emerging from its flower",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفتتخذونه وذريته أولياء وهم لكم عدو، بئس ما اختاروا ولاية الشيطان على ولاية الرحمن، وأي ظلم أعظم من اتخاذ العدو وليا",
+      "en": "Would you take him and his offspring as allies though they are your enemies: evil is choosing Satan's friendship over the Most Merciful's, and no wrong is greater than befriending one's enemy",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

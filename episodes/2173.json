@@ -1,0 +1,68 @@
+{
+  "id": 2173,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:33",
+  "ayah_text_ar": "كِلْتَا ٱلْجَنَّتَيْنِ ءَاتَتْ أُكُلَهَا وَلَمْ تَظْلِم مِّنْهُ شَيْـًٔا ۚ وَفَجَّرْنَا خِلَـٰلَهُمَا نَهَرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:33, retrieved 2026-12-10.",
+  "translation_en": "Each of the two gardens produced its fruit and did not fall short thereof in anything. And We caused to gush forth within them a river.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنتان آتت أكلها ولم تظلم منه شيئا | تفسير الكهف (33)",
+  "title_en": "Two gardens that yielded in full | Tafsir of Al-Kahf (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "فأخبر تعالى أن كلا من الجنتين آتت أكلها، أي: ثمرها وزرعها ضعفين، أي: متضاعفا ... أي: لم تنقص من أكلها أدنى شيء ... فالأنهار في جوانبهما سارحة، كثيرة غزيرة ... فهذا غاية منتهى زينة الدنيا في الحرث، ولهذا اغتر هذا الرجل بهما، وتبجح وافتخر، ونسي آخرته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:32, 18:33, 18:34, 18:35, 18:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, rivers were flowing through them here and there. ... It was said that what was meant here was wealth, and it was said that what was meant were fruits, which is the more apparent meaning here."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلتا الجنتين آتت أكلها، أي ثمرها وزرعها، متضاعفا، ولم تنقص منه أدنى شيء",
+      "en": "Each garden brought forth its produce, fruit and crops in abundance, and failed in nothing at all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفجّر الله خلالهما نهرا، فالأنهار تجري في جوانبهما هنا وهناك، كثيرة غزيرة",
+      "en": "Allah made a river gush between them, with streams flowing here and there on every side, plentiful and abundant",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان له ثمر: قيل المراد المال، وقيل الثمار، قال ابن كثير: وهو الأظهر هنا",
+      "en": "And he had thamar: it was said this means wealth, and it was said fruit, which Ibn Kathir says is the more apparent meaning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا منتهى زينة الدنيا في الزرع، ولهذا اغتر الرجل بجنتيه وتبجح وافتخر، ونسي آخرته",
+      "en": "This is the very height of worldly adornment in farming, which is why the man was deluded by his gardens, boasted and bragged, and forgot his Hereafter",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

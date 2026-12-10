@@ -1,0 +1,69 @@
+{
+  "id": 2180,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:40",
+  "ayah_text_ar": "فَعَسَىٰ رَبِّىٓ أَن يُؤْتِيَنِ خَيْرًا مِّن جَنَّتِكَ وَيُرْسِلَ عَلَيْهَا حُسْبَانًا مِّنَ ٱلسَّمَآءِ فَتُصْبِحَ صَعِيدًا زَلَقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:40, retrieved 2026-12-10.",
+  "translation_en": "It may be that my Lord will give me [something] better than your garden and will send upon it a [disastrous] penalty from the sky, and it will become a smooth, dusty ground,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فعسى ربي أن يؤتين خيرا من جنتك | تفسير الكهف (40)",
+  "title_en": "Perhaps my Lord will give me better than your garden | Tafsir of Al-Kahf (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: على جنتك التي طغيت بها وغرتك ... أي: عذابا، بمطر عظيم أو غيره ... أي: قد اقتلعت أشجارها، وتلفت ثمارها، وغرق زرعها، وزال نفعها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:37, 18:38, 18:39, 18:40, 18:41",
+      "retrieved": "2026-12-10",
+      "excerpt": "on your garden in this world, which you think will never come to an end or cease to be, ... a punishment from heaven. The apparent meaning is that it is a mighty rain which would disrupt his garden and uproot its plants and trees. ... meaning, smooth mud in which one cannot get a foothold. ... Like land without vegetation, where nothing grows."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويرسل على جنتك التي طغيت بها واغتررت، وظننت أنها لا تزول، حسبانا من السماء",
+      "en": "And send upon your garden, the one that made you arrogant and deceived you and that you thought would never end, a reckoning from the sky",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حسبانا: قال ابن عباس وقتادة والضحاك: عذابا من السماء، والظاهر أنه مطر عظيم يقتلع زرعها وأشجارها",
+      "en": "Husban: Ibn Abbas, Qatadah and ad Dahhak said a punishment from the sky; the apparent meaning is a mighty rain uprooting its plants and trees",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتصبح صعيدا زلقا: قد اقتلعت أشجارها وتلفت ثمارها وغرق زرعها وزال نفعها",
+      "en": "So it becomes slippery barren ground: its trees uprooted, its fruit ruined, its crops drowned and its benefit gone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الزلق الطين الأملس الذي لا تثبت عليه قدم، وقال ابن عباس: كالأرض الجرداء التي لا تنبت شيئا",
+      "en": "Ibn Kathir: slippery means smooth mud where no foot can stand, and Ibn Abbas said, like bare land where nothing grows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2200,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:60",
+  "ayah_text_ar": "وَإِذْ قَالَ مُوسَىٰ لِفَتَىٰهُ لَآ أَبْرَحُ حَتَّىٰٓ أَبْلُغَ مَجْمَعَ ٱلْبَحْرَيْنِ أَوْ أَمْضِىَ حُقُبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:60, retrieved 2026-12-10.",
+  "translation_en": "And [mention] when Moses said to his boy [i.e., servant], \"I will not cease [traveling] until I reach the junction of the two seas or continue for a long period.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا أبرح حتى أبلغ مجمع البحرين | تفسير الكهف (60)",
+  "title_en": "I will not stop until I reach the two seas | Tafsir of Al-Kahf (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "يخبر تعالى عن نبيه موسى عليه السلام، وشدة رغبته في الخير وطلب العلم ... أي: خادمه الذي يلازمه في حضره وسفره ... أي: لا أزال مسافرا وإن طالت علي الشقة، ولحقتني المشقة، حتى أصل إلى مجمع البحرين ... وهو المكان الذي أوحي إليه أنك ستجد فيه عبدا من عباد الله العالمين ... المعنى: أن الشوق والرغبة، حمل موسى أن قال لفتاه هذه المقالة، وهذا عزم منه جازم، فلذلك أمضاه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:60, 18:61, 18:62, 18:63, 18:64, 18:65",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah rebuked him because he did not refer the knowledge to Allah. ... At the junction of the two seas there is a servant of Ours who is more learned than you. ... meaning, even if I have to travel for a very long time. ... said that it means a lifetime. ... Seventy years."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله عن نبيه موسى عليه السلام وشدة رغبته في الخير وطلب العلم، إذ قال لفتاه الذي يلازمه، يوشع بن نون",
+      "en": "Allah tells of His Prophet Musa and his great eagerness for good and for knowledge, when he spoke to his young attendant, Yusha bin Nun",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: سئل موسى أي الناس أعلم، فقال أنا، فعتب الله عليه إذ لم يرد العلم إليه، وأوحى إليه أن عبدا بمجمع البحرين أعلم منه",
+      "en": "In al Bukhari: Musa was asked who was most learned and said I am, so Allah rebuked him for not referring knowledge to Him and told him of a servant at the junction of the seas more learned than him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا أبرح: لا أزال مسافرا وإن طال الطريق ولحقتني المشقة، حتى أصل إلى مجمع البحرين حيث ذلك العبد العالم",
+      "en": "I will not stop: I will keep travelling, however long the road and hard the toil, until I reach the junction of the two seas where that learned servant is",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أو أمضي حقبا: ولو سافرت زمنا طويلا، قال ابن عباس: دهرا، وقال مجاهد: سبعين سنة",
+      "en": "Or continue for ages: even if the journey takes very long; Ibn Abbas said a lifetime, and Mujahid said seventy years",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالشوق والرغبة في العلم حملا موسى على هذه المقالة، وكان عزما جازما فأمضاه",
+      "en": "Longing and eagerness for knowledge moved Musa to say this, and it was a firm resolve that he carried through",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
