@@ -1,0 +1,74 @@
+{
+  "id": 2802,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:11",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ جَآءُو بِٱلْإِفْكِ عُصْبَةٌ مِّنكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَّكُم ۖ بَلْ هُوَ خَيْرٌ لَّكُمْ ۚ لِكُلِّ ٱمْرِئٍ مِّنْهُم مَّا ٱكْتَسَبَ مِنَ ٱلْإِثْمِ ۚ وَٱلَّذِى تَوَلَّىٰ كِبْرَهُۥ مِنْهُمْ لَهُۥ عَذَابٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:11, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather, it is good for you. For every person among them is what [punishment] he has earned from the sin, and he who took upon himself the greater portion thereof - for him is a great punishment [i.e., Hellfire].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الذين جاءوا بالإفك | تفسير النور (11)",
+  "title_en": "Those who brought the slander | Tafsir of An-Nur (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذه الآيات، نزلت في قصة الإفك المشهورة، الثابتة في الصحاح والسنن والمسانيد ... لما تضمن ذلك تبرئة أم المؤمنين ونزاهتها، والتنويه بذكرها ... فكما أنه يكره أن يقدح أحد في عرضه، فليكره من كل أحد، أن يقدح في أخيه المؤمن ... وهو المنافق الخبيث، عبد الله بن أبي بن سلول ... ألا وهو الخلود في الدرك الأسفل من النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "the leader of the hypocrites, who fabricated the lie and whispered it to others,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نزلت هذه الآيات في قصة الإفك الثابتة في الصحاح، براءة لأم المؤمنين عائشة رضي الله عنها",
+      "en": "These verses came down about the slander affair, established in the Sahih collections, declaring the innocence of the Mother of the Believers, Aishah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان على رأسهم عبد الله بن أبي بن سلول رأس المنافقين، اختلقه وأشاعه",
+      "en": "Ibn Kathir: at their head was Abdullah bin Ubayy bin Salul, chief of the hypocrites, who fabricated it and spread it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا تحسبوه شرا لكم بل هو خير لكم: لما فيه من تبرئتها والتنويه بذكرها",
+      "en": "Do not think it bad for you; rather it is good for you: for it declared her innocence and raised her mention",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والمؤمنون كالجسد الواحد، فكما يكره أحدهم القدح في عرضه، فليكرهه لأخيه",
+      "en": "Believers are like one body: as one hates his own honour attacked, let him hate it for his brother",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذي تولى كبره، عبد الله بن أبي، له عذاب عظيم: الخلود في الدرك الأسفل من النار",
+      "en": "And the one who took the greater part of it, Abdullah bin Ubayy, will have a great punishment: the lowest depth of the Fire forever",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

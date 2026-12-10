@@ -1,0 +1,67 @@
+{
+  "id": 2782,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:109",
+  "ayah_text_ar": "إِنَّهُۥ كَانَ فَرِيقٌ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:109, retrieved 2026-12-11.",
+  "translation_en": "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربنا آمنا فاغفر لنا وارحمنا | تفسير المؤمنون (109)",
+  "title_en": "Our Lord, we believe, forgive us | Tafsir of Al-Mu'minun (109)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:109/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:109",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم ذكر الحال التي أوصلتهم إلى العذاب، وقطعت عنهم الرحمة فقال ... فجمعوا بين الإيمان المقتضي لأعماله الصالحة، والدعاء لربهم بالمغفرة والرحمة، والتوسل إليه بربوبيته ... وفي ضمنه، ما يدل على خضوعهم وخشوعهم، وانكسارهم لربهم، وخوفهم ورجائهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:108, 23:109, 23:110, 23:111",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then Allah will remind them of their sins in this world and how they used to make fun of His believing servants and close friends:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنه كان فريق من عبادي يقولون: ربنا آمنا فاغفر لنا وارحمنا وأنت خير الراحمين",
+      "en": "There was a group of My servants who said: our Lord, we believe, so forgive us and have mercy, You are the best of the merciful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فجمعوا بين الإيمان والدعاء بالمغفرة والرحمة، والتوسل إليه بربوبيته",
+      "en": "They combined faith with praying for forgiveness and mercy, seeking Him through His lordship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يذكرهم الله بذنوبهم في الدنيا، واستهزائهم بعباده المؤمنين",
+      "en": "Ibn Kathir: Allah reminds them of their sins in the world and how they mocked His believing servants",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي دعائهم ما يدل على خضوعهم وخوفهم ورجائهم",
+      "en": "Their prayer reveals their humility, fear and hope",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

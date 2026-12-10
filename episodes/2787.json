@@ -1,0 +1,60 @@
+{
+  "id": 2787,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:114",
+  "ayah_text_ar": "قَـٰلَ إِن لَّبِثْتُمْ إِلَّا قَلِيلًا ۖ لَّوْ أَنَّكُمْ كُنتُمْ تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:114, retrieved 2026-12-11.",
+  "translation_en": "He will say, \"You stayed not but a little - if only you had known.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن لبثتم إلا قليلا | تفسير المؤمنون (114)",
+  "title_en": "You stayed only a little | Tafsir of Al-Mu'minun (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:114",
+      "retrieved": "2026-12-11",
+      "excerpt": "سواء عينتم عدده، أم لا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:112, 23:113, 23:114, 23:115, 23:116",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, it was only a short time, no matter how you look at it. ... you would not have preferred the transient to the eternal, ... If you had patiently obeyed Allah and worshipped Him as the believers did, you would have attained victory just as they did."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال إن لبثتم إلا قليلا، سواء عينتم عدده أم لا",
+      "en": "He will say: you stayed only a little, whether or not you could tell how long",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانت مدة يسيرة على أي تقدير",
+      "en": "Ibn Kathir: it was only a short time, however you look at it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لو أنكم كنتم تعلمون لما آثرتم الفاني على الباقي، ولصبرتم على طاعة الله ففزتم",
+      "en": "Had you known, you would not have preferred the fleeting to the lasting, but obeyed Allah patiently and won",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2785,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:112",
+  "ayah_text_ar": "قَـٰلَ كَمْ لَبِثْتُمْ فِى ٱلْأَرْضِ عَدَدَ سِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:112, retrieved 2026-12-11.",
+  "translation_en": "[Allāh] will say, \"How long did you remain on earth in number of years?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كم لبثتم في الأرض | تفسير المؤمنون (112)",
+  "title_en": "How long did you stay on earth | Tafsir of Al-Mu'minun (112)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:112/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "حيث اكتسبوا في هذه المدة اليسيرة كل شر أوصلهم إلى غضبه وعقوبته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:112, 23:113, 23:114, 23:115, 23:116",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells them how much they wasted in their short lives in this world by failing to obey Allah and worship Him Alone. ... If they had been patient during their short stay in this world, they would have attained victory just like His pious close friends."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال كم لبثتم في الأرض عدد سنين: لوما لهم، إذ اكتسبوا في هذه المدة اليسيرة كل شر",
+      "en": "He will say: how many years did you stay on earth? Blaming them for earning every evil in so short a time",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يخبرهم كم أضاعوا في أعمارهم القصيرة بترك طاعة الله",
+      "en": "Ibn Kathir: He tells them how much they wasted of their short lives by not obeying Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو صبروا في تلك المدة القصيرة لفازوا كما فاز أولياؤه",
+      "en": "Had they been patient in that short stay, they would have won like His friends",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

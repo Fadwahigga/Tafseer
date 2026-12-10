@@ -1,0 +1,60 @@
+{
+  "id": 2798,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:7",
+  "ayah_text_ar": "وَٱلْخَـٰمِسَةُ أَنَّ لَعْنَتَ ٱللَّهِ عَلَيْهِ إِن كَانَ مِنَ ٱلْكَـٰذِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:7, retrieved 2026-12-11.",
+  "translation_en": "And the fifth [oath will be] that the curse of Allāh be upon him if he should be of the liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والخامسة أن لعنة الله عليه | تفسير النور (7)",
+  "title_en": "And the fifth, the curse of Allah | Tafsir of An-Nur (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "مؤكدا تلك الشهادات، بأن يدعو على نفسه، باللعنة إن كان كاذبا ... فإذا تم لعانه، سقط عنه حد القذف"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:10, 24:6, 24:7, 24:8, 24:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "and reminded them that the punishment of the Hereafter is more severe than the punishment in this world."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والخامسة أن لعنة الله عليه إن كان من الكاذبين: يؤكد شهاداته بالدعاء على نفسه باللعنة",
+      "en": "And the fifth, that Allah's curse be on him if he is lying: confirming his oaths by calling a curse on himself",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا تم لعانه سقط عنه حد القذف",
+      "en": "Once his oath is complete, the penalty for false accusation is lifted from him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكان النبي ﷺ يعظهما ويذكرهما أن عذاب الدنيا أهون من عذاب الآخرة",
+      "en": "Ibn Kathir: the Prophet admonished them both, reminding them the punishment of this world is lighter than that of the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

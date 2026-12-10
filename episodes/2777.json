@@ -1,0 +1,60 @@
+{
+  "id": 2777,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:104",
+  "ayah_text_ar": "تَلْفَحُ وُجُوهَهُمُ ٱلنَّارُ وَهُمْ فِيهَا كَـٰلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:104, retrieved 2026-12-11.",
+  "translation_en": "The Fire will sear their faces, and they therein will have taut smiles.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تلفح وجوههم النار | تفسير المؤمنون (104)",
+  "title_en": "The Fire scorches their faces | Tafsir of Al-Mu'minun (104)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:104/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تغشاهم من جميع جوانبهم، حتى تصيب أعضاءهم الشريفة ... قد عبست وجوههم، وقلصت شفاههم، من شدة ما هم فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:101, 23:102, 23:103, 23:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "Frowning."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تلفح وجوههم النار: تغشاهم من جميع جوانبهم حتى تصيب أعضاءهم الشريفة",
+      "en": "The Fire scorches their faces: covering them from every side, reaching their noblest parts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم فيها كالحون: عبست وجوههم وقلصت شفاههم من شدة ما هم فيه",
+      "en": "And they are grim faced in it: faces frowning and lips drawn back from the severity of their state",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: كالحون، أي عابسون",
+      "en": "Ibn Abbas said: grim faced means frowning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
