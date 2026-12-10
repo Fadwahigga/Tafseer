@@ -1,0 +1,78 @@
+{
+  "id": 714,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:45",
+  "ayah_text_ar": "وَكَتَبْنَا عَلَيْهِمْ فِيهَآ أَنَّ ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ وَٱلْأَنفَ بِٱلْأَنفِ وَٱلْأُذُنَ بِٱلْأُذُنِ وَٱلسِّنَّ بِٱلسِّنِّ وَٱلْجُرُوحَ قِصَاصٌ ۚ فَمَن تَصَدَّقَ بِهِۦ فَهُوَ كَفَّارَةٌ لَّهُۥ ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:45, retrieved 2026-12-10.",
+  "translation_en": "And We ordained for them therein a life for a life, an eye for an eye, a nose for a nose, an ear for an ear, a tooth for a tooth, and for wounds is legal retribution. But whoever gives [up his right as] charity, it is an expiation for him. And whoever does not judge by what Allāh has revealed - then it is those who are the wrongdoers [i.e., the unjust].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكتبنا عليهم فيها أن النفس بالنفس والعين بالعين | تفسير المائدة (45)",
+  "title_en": "Retaliation, and the expiation of pardon | Tafsir of Al-Ma'idah (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "ومثل هذه ما أشبهها من الأطراف التي يمكن الاقتصاص منها بدون حيف ... وليعلم أن شرع من قبلنا شرع لنا، ما لم يرد شرعنا بخلافه ... فإنه كما عفا عمن جنى عليه، أو على من يتعلق به، فإن الله يعفو عن زلاته وجناياته ... قال ابن عباس: كفر دون كفر، وظلم دون ظلم، وفسق دون فسق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"Life for life, an eye for an eye, a nose, if cut off, for a nose, a tooth broken for a tooth and wounds equal for wound.\" ... (The man is killed for the woman (whom he kills).) ... (I had asked you to wait, but you disobeyed me. Therefore, Allah cast you away and your limp has no compensation.) ... (Any man who suffers a wound on his body and forfeits his right of retaliation as way of charity, then Allah will pardon him that which is similar to what he forfeited.) ... because they did not exact the oppressed his due rights from the oppressor in a matter which Allah ordered that all be treated equally and fairly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه الأحكام من جملة أحكام التوراة: أوجب عليهم فيها أن النفس إذا قتلت تقتل بالنفس بشرط العمد والمكافأة، والعين تقلع بالعين، والأذن تؤخذ بالأذن، والسن ينزع بالسن، ومثلها ما أشبهها من الأطراف التي يمكن الاقتصاص منها بدون حيف.",
+      "en": "These rulings are among those in the Torah: a life taken is paid with a life, given intent and equivalence, an eye for an eye, an ear for an ear, a tooth for a tooth, and likewise the limbs for which retaliation is possible without injustice.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والجروح قصاص: أن يفعل به كما فعل، فمن جرح غيره عمدا اقتص من الجارح جرحا مثل جرحه حدا وموضعا وطولا وعرضا وعمقا؛ وليعلم أن شرع من قبلنا شرع لنا ما لم يرد شرعنا بخلافه؛ والرجل يقتل بالمرأة.",
+      "en": "And for wounds is retaliation: he is done to as he did, so whoever wounds another on purpose is retaliated against with a wound like his in edge, place, length, width and depth. Know that the law of those before us is law for us unless our law says otherwise; and a man is killed for a woman he kills.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يقتص من الجرح حتى يبرأ المجروح؛ طعن رجل رجلا بقرن في رجله فطلب القصاص فقال النبي: حتى تبرأ، فأبى فأقاده، ثم عرج، فقال: قد نهيتك فعصيتني فأبعدك الله وبطل عرجك.",
+      "en": "Retaliation for a wound waits until the victim heals. A man stabbed another in the leg with a horn; the victim asked for retaliation and the Prophet said: not until you heal. He insisted, was granted it, then became lame. He said: I forbade you and you disobeyed me; your limp has no compensation.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن تصدق به، بالقصاص في النفس وما دونها، بأن عفا عمن جنى وثبت له الحق قبله، فهو كفارة له: كفارة للجاني لأن الآدمي عفا عن حقه، والله أحق بالعفو عن حقه، وكفارة عن العافي أيضا، فإن الله يعفو عن زلاته.",
+      "en": "Whoever gives it up as charity, the retaliation for life or less, pardoning the offender though he had the right against him, it is an expiation: for the offender, since the human waived his right and Allah is worthier to waive His, and for the pardoner too, for Allah pardons his slips.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن لم يحكم بما أنزل الله فأولئك هم الظالمون، لأنهم لم ينصفوا المظلوم من الظالم فيما أمر الله فيه بالعدل؛ قال ابن عباس: كفر دون كفر وظلم دون ظلم وفسق دون فسق، فهو ظلم أكبر عند استحلاله وكبيرة عند فعله.",
+      "en": "Whoever does not judge by what Allah revealed, those are the wrongdoers, for they did not give the oppressed his due where Allah ordered justice. Ibn Abbas said: a kufr less than kufr, a wrong less than wrong, a rebellion less than rebellion; the greater wrong when held lawful, a major sin when not.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 725,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:56",
+  "ayah_text_ar": "وَمَن يَتَوَلَّ ٱللَّهَ وَرَسُولَهُۥ وَٱلَّذِينَ ءَامَنُوا۟ فَإِنَّ حِزْبَ ٱللَّهِ هُمُ ٱلْغَـٰلِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:56, retrieved 2026-12-10.",
+  "translation_en": "And whoever is an ally of Allāh and His Messenger and those who have believed - indeed, the party of Allāh - they will be the predominant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن يتول الله ورسوله والذين آمنوا فإن حزب الله هم الغالبون | تفسير المائدة (56)",
+  "title_en": "The party of Allah will prevail | Tafsir of Al-Ma'idah (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "وحزبه هم الغالبون الذين لهم العاقبة في الدنيا والآخرة ... وإن أديل عليه في بعض الأحيان لحكمة يريدها الله تعالى، فآخر أمره الغلبة والانتصار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:54, 5:55, 5:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, those who accept the allegiance of Allah - His Messenger and the faithful believers - will gain success in this life and the Hereafter. ... They are the party of Allah. Verily, it is the party of Allah that will be the successful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يتول الله ورسوله والذين آمنوا فإن حزب الله هم الغالبون: فإنه من الحزب المضافين إلى الله إضافة عبودية وولاية، وحزبه هم الغالبون الذين لهم العاقبة في الدنيا والآخرة، كما قال: وإن جندنا لهم الغالبون.",
+      "en": "Whoever allies with Allah, His Messenger and the believers, the party of Allah will prevail: he belongs to the party attributed to Allah by servitude and allegiance, and His party are the victors who have the final outcome in this world and the Hereafter, as He said: Our soldiers will be the victors.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه بشارة عظيمة لمن قام بأمر الله وصار من حزبه وجنده أن له الغلبة، وإن أديل عليه في بعض الأحيان لحكمة يريدها الله، فآخر أمره الغلبة والانتصار، ومن أصدق من الله قيلا.",
+      "en": "This is a great promise to whoever carries out Allah's command and joins His party and His army: victory is his, and though he may at times be overcome for a wisdom Allah intends, his final end is victory and triumph, and who is truer in word than Allah?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال تعالى: كتب الله لأغلبن أنا ورسلي؛ ولا تجد قوما يؤمنون بالله واليوم الآخر يوادون من حاد الله ورسوله ولو كانوا آباءهم أو أبناءهم؛ أولئك حزب الله ألا إن حزب الله هم المفلحون.",
+      "en": "Allah said: Allah has decreed, I and My messengers will surely prevail; and you will not find a people who believe in Allah and the Last Day loving those who oppose Allah and His Messenger, even their fathers or sons. They are the party of Allah, and the party of Allah are the successful.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,71 @@
+{
+  "id": 724,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:55",
+  "ayah_text_ar": "إِنَّمَا وَلِيُّكُمُ ٱللَّهُ وَرَسُولُهُۥ وَٱلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُمْ رَٰكِعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:55, retrieved 2026-12-10.",
+  "translation_en": "Your ally is none but Allāh and [therefore] His Messenger and those who have believed - those who establish prayer and give zakāh, and they bow [in worship].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما وليكم الله ورسوله والذين آمنوا | تفسير المائدة (55)",
+  "title_en": "Your only allies: Allah, His Messenger, and the believers | Tafsir of Al-Ma'idah (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "فولاية الله تدرك بالإيمان والتقوى. فكل من كان مؤمنا تقيا كان لله وليا ... ومن كان وليا لله فهو ولي لرسوله، ومن تولى الله ورسوله كان تمام ذلك تولي من تولاه ... أي: خاضعون لله ذليلون ... تدل على أنه يجب قصر الولاية على المذكورين، والتبري من ولاية غيرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:54, 5:55, 5:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "means, the Jews are not your friends. Rather, your allegiance is to Allah, His Messenger and the faithful believers. ... referring to the believers who have these qualities and establish the prayer, which is one of the most important pillars of Islam, for it includes worshipping Allah alone without partners. ... means, they attend the prayer in congregation in Allah's Masjids and spend by way of charity on the various needs of Muslims. ... They pay Zakah, which is the right of the creation and a type of help extended to the needy and the poor."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما نهى عن ولاية الكفار وذكر مآل توليهم أنه الخسران المبين، أخبر تعالى من يجب ويتعين توليه فقال: إنما وليكم الله ورسوله؛ فولاية الله تدرك بالإيمان والتقوى، فكل من كان مؤمنا تقيا كان لله وليا.",
+      "en": "Having forbidden allegiance to the disbelievers and shown that its end is clear loss, Allah tells whom one must ally with: your ally is none but Allah and His Messenger. Allah's allegiance is reached by faith and taqwa, so whoever is a believer and God-fearing is an ally of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن كان وليا لله فهو ولي لرسوله، ومن تولى الله ورسوله كان تمام ذلك تولي من تولاه، وهم المؤمنون الذين قاموا بالإيمان ظاهرا وباطنا، وأخلصوا للمعبود بإقامتهم الصلاة بشروطها وفروضها ومكملاتها.",
+      "en": "Whoever is an ally of Allah is an ally of His Messenger, and whoever allies with Allah and His Messenger completes that by allying with those He allies with: the believers who uphold faith outwardly and inwardly, sincere to Him, establishing prayer with its conditions, duties and perfections.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبذلوا الزكاة من أموالهم لمستحقيها؛ وهم راكعون: خاضعون لله ذليلون؛ وقيل إنهم يؤتون الزكاة في حال الركوع، ولم يقل بذلك أحد من علماء الفتوى، فالمراد حضور الجماعة والإنفاق على حوائج المسلمين.",
+      "en": "They give zakah from their wealth to those entitled; and they bow: humble and lowly before Allah. Some thought it meant giving zakah while bowing, but no scholar of fatwa said so; it means attending the congregation and spending on the needs of the Muslims.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأداة الحصر في قوله إنما وليكم الله ورسوله والذين آمنوا تدل على أنه يجب قصر الولاية على المذكورين والتبري من ولاية غيرهم؛ فالزكاة حق المخلوق وإعانة للمحتاج، والصلاة توحيد لله لا شريك له.",
+      "en": "The restriction in your ally is none but Allah, His Messenger and the believers shows that allegiance must be confined to those named and allegiance to others disowned. Zakah is the right of creation and help for the needy, and prayer is the worship of Allah alone without partner.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

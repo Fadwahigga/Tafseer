@@ -1,0 +1,63 @@
+{
+  "id": 722,
+  "surah": 5,
+  "surah_name_ar": "المائدة",
+  "surah_name_en": "Al-Ma'idah",
+  "ayahs": "5:53",
+  "ayah_text_ar": "وَيَقُولُ ٱلَّذِينَ ءَامَنُوٓا۟ أَهَـٰٓؤُلَآءِ ٱلَّذِينَ أَقْسَمُوا۟ بِٱللَّهِ جَهْدَ أَيْمَـٰنِهِمْ ۙ إِنَّهُمْ لَمَعَكُمْ ۚ حَبِطَتْ أَعْمَـٰلُهُمْ فَأَصْبَحُوا۟ خَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 5:53, retrieved 2026-12-10.",
+  "translation_en": "And those who believe will say, \"Are these the ones who swore by Allāh their strongest oaths that indeed they were with you?\" Their deeds have become worthless, and they have become losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أهؤلاء الذين أقسموا بالله جهد أيمانهم إنهم لمعكم | تفسير المائدة (53)",
+  "title_en": "Their oaths exposed, their deeds in vain | Tafsir of Al-Ma'idah (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/5:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 5:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: حلفوا وأكدوا حلفهم، وغلظوه بأنواع التأكيدات ... ظهر ما أضمروه، وتبين ما أسروه، وصار كيدهم الذي كادوه، وظنهم الذي ظنوه بالإسلام وأهله -باطلا ... حيث فاتهم مقصودهم، وحضرهم الشقاء والعذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/5:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 5:51, 5:52, 5:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "So the believers were amazed at these hypocrites who pretended to be believers, swearing to their faithfulness, yet their claims were all lies and deceit. ... as Allah exposed their true reality to His faithful servants in this life, although they tried to conceal it. ... Rather, it was nothing but harm"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويقول الذين آمنوا متعجبين من حال هؤلاء الذين في قلوبهم مرض: أهؤلاء الذين أقسموا بالله جهد أيمانهم إنهم لمعكم؟ أي حلفوا وأكدوا حلفهم وغلظوه بأنواع التأكيدات: إنهم لمعكم في الإيمان والنصرة.",
+      "en": "The believers say, amazed at the state of those with disease in their hearts: are these the ones who swore by Allah their strongest oaths that they were with you? They swore and stressed their oath with every kind of emphasis: that they were with you in faith and support.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ظهر ما أضمروه وتبين ما أسروه، وصار كيدهم الذي كادوه وظنهم الذي ظنوه بالإسلام وأهله باطلا، فبطل كيدهم وبطلت أعمالهم في الدنيا؛ فقد أظهر الله حقيقتهم لعباده المؤمنين مع تسترهم.",
+      "en": "What they concealed appeared and what they hid became clear; the plot they plotted and the thought they held about Islam and its people came to nothing, so their scheme failed and their deeds in this world were void. Allah exposed their reality to His faithful servants despite their concealment.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأصبحوا خاسرين حيث فاتهم مقصودهم وحضرهم الشقاء والعذاب؛ فولاية الكافرين لم تنفعهم ولم تدفع عنهم ضرا، بل كانت ضررا محضا، كشفت نفاقهم في الدنيا وأعقبتهم الخسران في الآخرة.",
+      "en": "So they became losers, missing their aim while misery and torment came to them. Allegiance to the disbelievers did not benefit them or ward off any harm; it was pure harm, exposing their hypocrisy in this world and bringing them loss in the Hereafter.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
