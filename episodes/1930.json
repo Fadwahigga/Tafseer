@@ -1,0 +1,67 @@
+{
+  "id": 1930,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:29",
+  "ayah_text_ar": "فَٱدْخُلُوٓا۟ أَبْوَٰبَ جَهَنَّمَ خَـٰلِدِينَ فِيهَا ۖ فَلَبِئْسَ مَثْوَى ٱلْمُتَكَبِّرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:29, retrieved 2026-12-10.",
+  "translation_en": "So enter the gates of Hell to abide eternally therein, and how wretched is the residence of the arrogant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فادخلوا أبواب جهنم خالدين فيها | تفسير النحل (29)",
+  "title_en": "Enter the gates of Hell, to abide in it | Tafsir of An-Nahl (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "كلُّ أهل عمل يدخلون من الباب اللائق بحالهم ... فإنها مثوى الحسرة والندم، ومنزل الشقاء والألم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:28, 16:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "a miserable position in the abode of humiliation for those who were too arrogant ... They will enter Hell from the day they die with their souls"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فادخلوا أبواب جهنم: كل أهل عمل يدخلون من الباب اللائق بحالهم.",
+      "en": "Enter the gates of Hell: each group enters by the gate that fits its deeds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلبئس مثوى المتكبرين: منزلة بائسة في دار الهوان، لمن استكبر عن آيات الله.",
+      "en": "How wretched the abode of the arrogant: a miserable place in the home of humiliation, for those too proud to heed Allah's signs.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهي مثوى الحسرة والندم، ومنزل الشقاء والألم.",
+      "en": "It is the abode of regret and remorse, the home of misery and pain.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يدخلونها بأرواحهم من يوم موتهم.",
+      "en": "They enter it with their souls from the day they die.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

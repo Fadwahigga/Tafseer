@@ -1,0 +1,75 @@
+{
+  "id": 1915,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:14",
+  "ayah_text_ar": "وَهُوَ ٱلَّذِى سَخَّرَ ٱلْبَحْرَ لِتَأْكُلُوا۟ مِنْهُ لَحْمًا طَرِيًّا وَتَسْتَخْرِجُوا۟ مِنْهُ حِلْيَةً تَلْبَسُونَهَا وَتَرَى ٱلْفُلْكَ مَوَاخِرَ فِيهِ وَلِتَبْتَغُوا۟ مِن فَضْلِهِۦ وَلَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:14, retrieved 2026-12-10.",
+  "translation_en": "And it is He who subjected the sea for you to eat from it tender meat and to extract from it ornaments which you wear. And you see the ships plowing through it, and [He subjected it] that you may seek of His bounty; and perhaps you will be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهو الذي سخر البحر | تفسير النحل (14)",
+  "title_en": "He subjected the sea for you | Tafsir of An-Nahl (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:14",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهو السمك والحوت الذي يصطادونه منه ... أي: تمخر في البحر العجاج الهائل بمقدمها حتى تسلك فيه من قطر إلى آخر ... الذي يسر لكم هذه الأشياء وهيأها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:14, 16:15, 16:16, 16:17, 16:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "at all times, including when people are in a state of Ihram ... He has created pearls and precious jewels in the oceans ... He is the One Who taught mankind to make ships, which is the inheritance of their forefather Nuh."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لتأكلوا منه لحما طريا: السمك والحوت، أحل الله أكله في كل وقت، حتى للمحرم.",
+      "en": "To eat tender meat from it: fish and whales, which Allah made lawful at all times, even in ihram.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتستخرجوا منه حلية تلبسونها: اللؤلؤ والجواهر.",
+      "en": "And extract ornaments to wear: pearls and precious jewels.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وترى الفلك مواخر فيه: تشق البحر الهائل بمقدمها، من قطر إلى آخر.",
+      "en": "You see the ships ploughing through it: cleaving the vast sea with their bows, from one land to another.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والله هو الذي علم الناس صنع السفن، ميراثا عن أبيهم نوح.",
+      "en": "Allah is the One who taught people to build ships, an inheritance from their forefather Nuh.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولعلكم تشكرون: الذي يسر لكم هذه الأشياء وهيأها.",
+      "en": "That you may be grateful: to the One who made all this easy and ready for you.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

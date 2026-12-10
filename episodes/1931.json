@@ -1,0 +1,68 @@
+{
+  "id": 1931,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:30",
+  "ayah_text_ar": "۞ وَقِيلَ لِلَّذِينَ ٱتَّقَوْا۟ مَاذَآ أَنزَلَ رَبُّكُمْ ۚ قَالُوا۟ خَيْرًا ۗ لِّلَّذِينَ أَحْسَنُوا۟ فِى هَـٰذِهِ ٱلدُّنْيَا حَسَنَةٌ ۚ وَلَدَارُ ٱلْـَٔاخِرَةِ خَيْرٌ ۚ وَلَنِعْمَ دَارُ ٱلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:30, retrieved 2026-12-10.",
+  "translation_en": "And it will be said to those who feared Allāh, \"What did your Lord send down?\" They will say, \"[That which is] good.\" For those who do good in this world is good; and the home of the Hereafter is better. And how excellent is the home of the righteous -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقيل للذين اتقوا ماذا أنزل ربكم قالوا خيرا | تفسير النحل (30)",
+  "title_en": "The righteous are asked, and they answer: good | Tafsir of An-Nahl (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "لما ذكر الله قيل المكذبين بما أنزل الله، ذكر ما قاله المتقون ... رزق واسع، وعيشه هنية، وطمأنينة قلب، وأمن وسرور ... فإن هذه نعيمها قليل محشو بالآفات منقطع، بخلاف نعيم الآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:30, 16:31, 16:32",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning mercy and blessings for those who followed it and believed in it ... the reward in the Hereafter will be more complete than the reward in this life"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر قول المكذبين بما أنزل الله، ذكر ما قاله المتقون.",
+      "en": "Having told what the deniers said of Allah's revelation, He tells what the righteous said.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا خيرا: أنزل رحمة وبركة لمن اتبعه وآمن به.",
+      "en": "They said, good: He sent down mercy and blessing for those who follow it and believe in it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "للذين أحسنوا في هذه الدنيا حسنة: رزق واسع، وعيشة هنية، وطمأنينة قلب، وأمن وسرور.",
+      "en": "For those who do good in this world is good: ample provision, a pleasant life, peace of heart, safety and joy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولدار الآخرة خير: فنعيم الدنيا قليل منقطع محشو بالآفات، بخلاف نعيم الآخرة.",
+      "en": "The home of the Hereafter is better: worldly delight is little, fleeting and full of flaws, unlike the delight of the Hereafter.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

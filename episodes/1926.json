@@ -1,0 +1,67 @@
+{
+  "id": 1926,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:25",
+  "ayah_text_ar": "لِيَحْمِلُوٓا۟ أَوْزَارَهُمْ كَامِلَةً يَوْمَ ٱلْقِيَـٰمَةِ ۙ وَمِنْ أَوْزَارِ ٱلَّذِينَ يُضِلُّونَهُم بِغَيْرِ عِلْمٍ ۗ أَلَا سَآءَ مَا يَزِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:25, retrieved 2026-12-10.",
+  "translation_en": "That they may bear their own burdens [i.e., sins] in full on the Day of Resurrection and some of the burdens of those whom they misguide without [i.e., by lack of] knowledge. Unquestionably, evil is that which they bear.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليحملوا أوزارهم كاملة يوم القيامة | تفسير النحل (25)",
+  "title_en": "They will bear their burdens in full | Tafsir of An-Nahl (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:25",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: من أوزار المقلدين الذين لا علم عندهم إلا ما دعوهم إليه ... وأما الذين يعلمون فكلٌّ مستقلٌّ بجرمه، لأنه عرف ما عرفوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:24, 16:25",
+      "retrieved": "2026-12-10",
+      "excerpt": "they will be held guilty not only for going astray themselves, but also for tempting others ... whoever invites people to misguidance, he will bear a burden of sin like that of those who follow him, without diminishing their burden in the least"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليحملوا أوزارهم كاملة: يؤاخذون بضلالهم، وبإضلالهم غيرهم.",
+      "en": "That they may bear their own burdens in full: held guilty for going astray, and for leading others astray.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن أوزار الذين يضلونهم: من المقلدين الذين لا علم عندهم إلا ما دعوهم إليه.",
+      "en": "And some burdens of those they misguide: the blind followers who know nothing but what they were called to.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أما من يعلم، فكل مستقل بجرمه، لأنه عرف ما عرفوا.",
+      "en": "But whoever knows bears his crime himself, for he knew what they knew.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: من دعا إلى ضلالة كان عليه من الإثم مثل آثام من تبعه، لا ينقص ذلك من آثامهم شيئا.",
+      "en": "In the hadith: whoever calls to misguidance bears sin like that of those who follow him, without lessening theirs at all.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

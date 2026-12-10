@@ -1,0 +1,67 @@
+{
+  "id": 1907,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:6",
+  "ayah_text_ar": "وَلَكُمْ فِيهَا جَمَالٌ حِينَ تُرِيحُونَ وَحِينَ تَسْرَحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:6, retrieved 2026-12-10.",
+  "translation_en": "And for you in them is [the enjoyment of] beauty when you bring them in [for the evening] and when you send them out [to pasture].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولكم فيها جمال حين تريحون وحين تسرحون | تفسير النحل (6)",
+  "title_en": "Beauty in them, morning and evening | Tafsir of An-Nahl (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "وذلك أن جمالها لا يعود إليها منه شيء فإنكم أنتم الذين تتجملون بها ... كما تتجملون بثيابكم وأولادكم وأموالكم، وتعجبون بذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:5, 16:6, 16:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "which is when they are brought back from the pasture in the evening ... meaning when you send them out to the pasture in the morning ... This is a reference to how their flanks become fat, their udders fill with milk and their humps become bigger."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حين تريحون: حين تردونها من المرعى مساء، وحين تسرحون: حين تخرجونها إليه صباحا.",
+      "en": "When you bring them in: from the pasture in the evening; and when you send them out: to the pasture in the morning.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتعود وقد عظمت جنوبها، وامتلأت ضروعها، وارتفعت أسنمتها.",
+      "en": "They come back with fattened flanks, udders full of milk and humps grown large.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجمالها لا يعود إليها منه شيء، فأنتم الذين تتجملون بها.",
+      "en": "Their beauty brings them nothing; it is you who are adorned by them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كما تتجملون بثيابكم وأولادكم وأموالكم، وتعجبون بذلك.",
+      "en": "Just as you take pride in your clothes, your children and your wealth, and delight in them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

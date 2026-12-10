@@ -1,0 +1,68 @@
+{
+  "id": 1923,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:22",
+  "ayah_text_ar": "إِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۚ فَٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ قُلُوبُهُم مُّنكِرَةٌ وَهُم مُّسْتَكْبِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:22, retrieved 2026-12-10.",
+  "translation_en": "Your god is one God. But those who do not believe in the Hereafter - their hearts are disapproving, and they are arrogant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلهكم إله واحد | تفسير النحل (22)",
+  "title_en": "Your God is One God | Tafsir of An-Nahl (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهو الله الأحد الفرد الصمد ... لهذا الأمر العظيم الذي لا ينكره إلا أعظم الخلق جهلا وعنادا ... عن عبادته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:22, 16:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "He tells us that the hearts of the disbelievers deny that and are astonished by that ... they are too proud to worship Allah, and their hearts reject the idea of singling Him out"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلهكم إله واحد: هو الله الأحد الفرد الصمد.",
+      "en": "Your God is One God: Allah, the One, the Unique, the Self Sufficient.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالذين لا يؤمنون بالآخرة قلوبهم منكرة: تنكر توحيده، وتتعجب منه.",
+      "en": "Those who do not believe in the Hereafter, their hearts deny: they reject His oneness and are astonished by it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا أمر عظيم لا ينكره إلا أعظم الخلق جهلا وعنادا.",
+      "en": "A matter so great that only the most ignorant and stubborn of creation deny it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم مستكبرون: عن عبادته، وتأبى قلوبهم إفراده بها.",
+      "en": "And they are arrogant: too proud to worship Him, their hearts refusing to single Him out.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

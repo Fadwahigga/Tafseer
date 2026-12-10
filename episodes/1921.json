@@ -1,0 +1,60 @@
+{
+  "id": 1921,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:20",
+  "ayah_text_ar": "وَٱلَّذِينَ يَدْعُونَ مِن دُونِ ٱللَّهِ لَا يَخْلُقُونَ شَيْـًٔا وَهُمْ يُخْلَقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:20, retrieved 2026-12-10.",
+  "translation_en": "And those they invoke other than Allāh create nothing, and they [themselves] are created.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يخلقون شيئا وهم يخلقون | تفسير النحل (20)",
+  "title_en": "They create nothing and are themselves created | Tafsir of An-Nahl (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:20",
+      "retrieved": "2026-12-10",
+      "excerpt": "فكيف يخلقون شيئا مع افتقارهم في إيجادهم إلى الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:19, 16:20, 16:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "the idols which people call on instead of Him cannot create anything, they are themselves created ... Do you worship that which you (yourselves) carve While Allah has created you and what you make!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين يدعون من دون الله: الأصنام لا تخلق شيئا، وهي مخلوقة.",
+      "en": "Those they call on besides Allah: the idols create nothing and are themselves created.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكيف يخلقون شيئا، وهم مفتقرون في إيجادهم إلى الله تعالى.",
+      "en": "How could they create anything, when they depend on Allah for their very existence.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كما قال الخليل: أتعبدون ما تنحتون، والله خلقكم وما تعملون.",
+      "en": "As Ibrahim said: do you worship what you carve, while Allah created you and what you make.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

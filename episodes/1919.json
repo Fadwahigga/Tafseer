@@ -1,0 +1,68 @@
+{
+  "id": 1919,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:18",
+  "ayah_text_ar": "وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:18, retrieved 2026-12-10.",
+  "translation_en": "And if you should count the favors of Allāh, you could not enumerate them. Indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن تعدوا نعمة الله لا تحصوها | تفسير النحل (18)",
+  "title_en": "You could never count Allah's blessings | Tafsir of An-Nahl (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "عددا مجردا عن الشكر ... فضلا عن كونكم تشكرونها ... فإن نعمه الظاهرة والباطنة على العباد بعدد الأنفاس واللحظات ... يرضى منكم باليسير من الشكر مع إنعامه الكثير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:14, 16:15, 16:16, 16:17, 16:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "If He were to ask you to thank Him for all of His blessings, you would not be able to do so ... He forgives much and rewards for little"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن تعدوا نعمة الله لا تحصوها: مجرد عدها لا تقدرون عليه، فضلا عن شكرها.",
+      "en": "If you count Allah's blessings you could not number them: merely counting them is beyond you, let alone thanking Him for them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فنعمه الظاهرة والباطنة على العباد بعدد الأنفاس واللحظات.",
+      "en": "His blessings on people, outward and inward, are as many as their breaths and moments.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو طالبكم بشكر نعمه كلها لما استطعتم.",
+      "en": "Were He to ask you to thank Him for all His blessings, you would not be able to.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله لغفور رحيم: يرضى منكم باليسير من الشكر، مع إنعامه الكثير.",
+      "en": "Allah is Forgiving and Merciful: He accepts a little thanks from you for His many blessings.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

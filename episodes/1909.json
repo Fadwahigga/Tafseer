@@ -1,0 +1,75 @@
+{
+  "id": 1909,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:8",
+  "ayah_text_ar": "وَٱلْخَيْلَ وَٱلْبِغَالَ وَٱلْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً ۚ وَيَخْلُقُ مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:8, retrieved 2026-12-10.",
+  "translation_en": "And [He created] the horses, mules and donkeys for you to ride and [as] adornment. And He creates that which you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والخيل والبغال والحمير لتركبوها وزينة | تفسير النحل (8)",
+  "title_en": "Horses, mules and donkeys to ride and adorn | Tafsir of An-Nahl (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: تارة تستعملونها للضرورة في الركوب وتارة لأجل الجمال والزينة ... ولم يذكر الأكل لأن البغال والحمر محرم أكلها ... مما يكون بعد نزول القرآن من الأشياء، التي يركبها الخلق في البر والبحر والجو ... لأن الله تعالى لا يذكر في كتابه إلا ما يعرفه العباد، أو يعرفون نظيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:8",
+      "retrieved": "2026-12-10",
+      "excerpt": "horses, mules and donkeys, all of which He made for riding and adornment ... forbade us to eat the meat of domestic donkeys, but he allowed us to eat the meat of horses"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والخيل والبغال والحمير لتركبوها وزينة: تستعملونها تارة للركوب، وتارة للجمال والزينة.",
+      "en": "Horses, mules and donkeys for you to ride and as adornment: used at times for riding, and at times for beauty and display.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولم يذكر الأكل، لأن البغال والحمير محرم أكلها.",
+      "en": "Eating is not mentioned, because eating mules and donkeys is forbidden.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين عن جابر: نهى النبي عن لحوم الحمر الأهلية، وأذن في لحوم الخيل.",
+      "en": "In the two Sahihs, Jabir said: the Prophet forbade the meat of domestic donkeys and allowed the meat of horses.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويخلق ما لا تعلمون: مما يكون بعد نزول القرآن، من مراكب في البر والبحر والجو.",
+      "en": "And He creates what you do not know: things that came after the Quran was revealed, ridden on land, sea and air.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم يسمها، لأن الله لا يذكر في كتابه إلا ما يعرفه العباد أو يعرفون نظيره.",
+      "en": "He did not name them, for Allah mentions in His Book only what people know or know the like of.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

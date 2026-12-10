@@ -1,0 +1,67 @@
+{
+  "id": 1913,
+  "surah": 16,
+  "surah_name_ar": "النحل",
+  "surah_name_en": "An-Nahl",
+  "ayahs": "16:12",
+  "ayah_text_ar": "وَسَخَّرَ لَكُمُ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ ۖ وَٱلنُّجُومُ مُسَخَّرَٰتٌۢ بِأَمْرِهِۦٓ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 16:12, retrieved 2026-12-10.",
+  "translation_en": "And He has subjected for you the night and day and the sun and moon, and the stars are subjected by His command. Indeed in that are signs for a people who reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وسخر لكم الليل والنهار والشمس والقمر | تفسير النحل (12)",
+  "title_en": "He subjected night, day, sun and moon for you | Tafsir of An-Nahl (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/16:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 16:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "فبالليل تسكنون وتنامون وتستريحون، وبالنهار تنتشرون في معايشكم ... وبالشمس والقمر من الضياء والنور والإشراق، وإصلاح الأشجار والثمار والنبات ... أي: لمن لهم عقول يستعملونها في التدبر والتفكر ... لا كنظر الغافلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/16:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:12, 16:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "travels in its own orbit, which Allah has ordained for it, and travels in the manner prescribed for it, without deviating in any way"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبالليل تسكنون وتنامون وتستريحون، وبالنهار تنتشرون في معايشكم.",
+      "en": "By night you rest, sleep and relax, and by day you go out for your living.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبالشمس والقمر الضياء والنور، وصلاح الأشجار والثمار والنبات.",
+      "en": "The sun and moon bring light and brightness, and the health of trees, fruits and plants.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكل منها يجري في فلكه الذي قدره الله له، لا يحيد عنه.",
+      "en": "Each runs in the orbit Allah decreed for it, never straying from it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لقوم يعقلون: يستعملون عقولهم في التدبر، لا كنظر الغافلين.",
+      "en": "For people who reason: who use their minds to reflect, unlike the gaze of the heedless.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
