@@ -1,0 +1,60 @@
+{
+  "id": 2766,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:93",
+  "ayah_text_ar": "قُل رَّبِّ إِمَّا تُرِيَنِّى مَا يُوعَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:93, retrieved 2026-12-11.",
+  "translation_en": "Say, [O Muḥammad], \"My Lord, if You should show me that which they are promised,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب إما تريني ما يوعدون | تفسير المؤمنون (93)",
+  "title_en": "My Lord, if You show me | Tafsir of Al-Mu'minun (93)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:93/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:93",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أي وقت أريتني عذابهم، وأحضرتني ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:93/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:93, 23:94, 23:95, 23:96, 23:97, 23:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "if You punish them while I am witnessing that, then do not cause me to be one of them. ... If You want to test people, then take me to You cause me to die without having to undergo the test."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل رب إما تريني ما يوعدون: أي وقت أريتني عذابهم",
+      "en": "Say: my Lord, if You show me what they are promised: whenever You let me see their punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إن عاقبتهم وأنا أشهد ذلك فلا تجعلني منهم",
+      "en": "Ibn Kathir: if You punish them while I witness it, do not make me one of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: وإذا أردت بقوم فتنة فتوفني غير مفتون",
+      "en": "In the hadith: and if You intend a trial for people, take me without being tried",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

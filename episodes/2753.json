@@ -1,0 +1,60 @@
+{
+  "id": 2753,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:80",
+  "ayah_text_ar": "وَهُوَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ وَلَهُ ٱخْتِلَـٰفُ ٱلَّيْلِ وَٱلنَّهَارِ ۚ أَفَلَا تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:80, retrieved 2026-12-11.",
+  "translation_en": "And it is He who gives life and causes death, and His is the alternation of the night and the day. Then will you not reason?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وله اختلاف الليل والنهار | تفسير المؤمنون (80)",
+  "title_en": "His is the alternation of night and day | Tafsir of Al-Mu'minun (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: المتصرف في الحياة والموت، هو الله وحده ... أن ذلك موجب لكم، أن تخلصوا له العبادة وحده لا شريك له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:76, 23:77, 23:78, 23:79, 23:80, 23:81, 23:82, 23:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, by His command night and day are subjugated, each of them following the other ... It is not for the sun to overtake the moon,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهو الذي يحيي ويميت: المتصرف في الحياة والموت هو الله وحده",
+      "en": "He gives life and causes death: Allah alone controls life and death",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وله اختلاف الليل والنهار: بأمره يتعاقبان، لا الشمس ينبغي لها أن تدرك القمر",
+      "en": "His is the alternation of night and day: by His command they follow each other; the sun may not overtake the moon",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفلا تعقلون، فتخلصوا العبادة لمن وهب لكم هذه النعم وحده",
+      "en": "Will you not reason, and devote your worship to the One who alone gave you these blessings",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

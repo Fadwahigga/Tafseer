@@ -1,0 +1,60 @@
+{
+  "id": 2755,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:82",
+  "ayah_text_ar": "قَالُوٓا۟ أَءِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:82, retrieved 2026-12-11.",
+  "translation_en": "They said, \"When we have died and become dust and bones, are we indeed to be resurrected?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أئذا متنا وكنا ترابا | تفسير المؤمنون (82)",
+  "title_en": "When we are dead and dust | Tafsir of Al-Mu'minun (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هذا لا يتصور، ولا يدخل العقل، بزعمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:76, 23:77, 23:78, 23:79, 23:80, 23:81, 23:82, 23:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "They thought it very unlikely that this would happen after they had disintegrated into nothing. ... Does not man see that We have created him from Nutfah. Yet behold he (stands forth) as an open opponent."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا أئذا متنا وكنا ترابا وعظاما أئنا لمبعوثون، أي هذا لا يتصور بزعمهم",
+      "en": "They said: when we are dead, dust and bones, shall we be raised? Unthinkable, they claimed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استبعدوا وقوع ذلك بعد صيرورتهم إلى البلى",
+      "en": "Ibn Kathir: they thought it very unlikely after they had disintegrated into nothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد قال: أولم ير الإنسان أنا خلقناه من نطفة فإذا هو خصيم مبين",
+      "en": "Yet He said: does man not see We created him from a drop, and he is now an open opponent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

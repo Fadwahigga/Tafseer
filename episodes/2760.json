@@ -1,0 +1,67 @@
+{
+  "id": 2760,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:87",
+  "ayah_text_ar": "سَيَقُولُونَ لِلَّهِ ۚ قُلْ أَفَلَا تَتَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:87, retrieved 2026-12-11.",
+  "translation_en": "They will say, \"[They belong] to Allāh.\" Say, \"Then will you not fear Him?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفلا تتقون | تفسير المؤمنون (87)",
+  "title_en": "Will you not fear Him | Tafsir of Al-Mu'minun (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: سيقرون بأن الله رب ذلك كله ... عبادة المخلوقات العاجزة، وتتقون الرب العظيم ... والوعظ بأداة العرض الجاذبة للقلوب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:84, 23:85, 23:86, 23:87, 23:88, 23:89, 23:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "will you not fear His punishment for worshipping others besides Him and associating others with Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سيقولون لله: سيقرون أن الله رب ذلك كله",
+      "en": "They will say: Allah; they will admit Allah is Lord of it all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل أفلا تتقون عبادة المخلوقات العاجزة، وتتقون الرب العظيم",
+      "en": "Say: will you not then fear worshipping helpless creatures, and fear the Mighty Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذ أقررتم بأنه رب السماوات والعرش، أفلا تخافون عقابه على الشرك به",
+      "en": "Ibn Kathir: since you admit He is Lord of the heavens and the Throne, will you not fear His punishment for associating others with Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي قوله أفلا تذكرون وأفلا تتقون لطف الخطاب، والوعظ بأداة العرض الجاذبة للقلوب",
+      "en": "In will you not remember and will you not fear is gentle address, inviting hearts with a soft question",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

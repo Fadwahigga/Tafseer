@@ -1,0 +1,67 @@
+{
+  "id": 2746,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:73",
+  "ayah_text_ar": "وَإِنَّكَ لَتَدْعُوهُمْ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:73, retrieved 2026-12-11.",
+  "translation_en": "And indeed, you invite them to a straight path.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنك لتدعوهم إلى صراط مستقيم | تفسير المؤمنون (73)",
+  "title_en": "You call them to a straight path | Tafsir of Al-Mu'minun (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "سهل على العاملين لاستقامته ... حنيفية في التوحيد، سمحة في العمل ... ذكر الله تعالى في هذه الآيات الكريمات، كل سبب موجب للإيمان، وذكر الموانع، وبين فسادها ... لأنه مما تشهد العقول والفطر بحسنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:68, 23:69, 23:70, 23:71, 23:72, 23:73, 23:74, 23:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "Whatever wage I might have asked of you is yours. My wage is from Allah only."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنك لتدعوهم إلى صراط مستقيم، سهل على العاملين، حنيفية في التوحيد، سمحة في العمل",
+      "en": "You call them to a straight path, easy for those who walk it: pure in monotheism, generous in practice",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذكر الله في هذه الآيات كل سبب موجب للإيمان، وذكر الموانع وبين فسادها",
+      "en": "In these verses Allah named every cause that leads to faith, and every obstacle, showing it to be false",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فدعوتك إياهم موجب لمن يريد الحق أن يتبعك، لأن العقول والفطر تشهد بحسنه",
+      "en": "Your call obliges anyone who wants the truth to follow you, for minds and natures testify to its goodness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: قل ما سألتكم من أجر فهو لكم، إن أجري إلا على الله",
+      "en": "Ibn Kathir: as in: whatever wage I asked of you is yours; my wage is only from Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

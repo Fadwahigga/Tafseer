@@ -1,0 +1,60 @@
+{
+  "id": 2765,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:92",
+  "ayah_text_ar": "عَـٰلِمِ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ فَتَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:92, retrieved 2026-12-11.",
+  "translation_en": "[He is] Knower of the unseen and the witnessed, so high is He above what they associate [with Him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عالم الغيب والشهادة | تفسير المؤمنون (92)",
+  "title_en": "Knower of the unseen and seen | Tafsir of Al-Mu'minun (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:92",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الذي غاب عن أبصارنا وعلمنا ... وهو ما نشاهد من ذلك ... به، من لا علم عنده، إلا ما علمه الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:91, 23:92",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, He knows what is hidden from His creatures and what they see."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عالم الغيب: ما غاب عن أبصارنا وعلمنا، والشهادة: ما نشاهده",
+      "en": "Knower of the unseen: what is hidden from our sight and knowledge, and of the seen: what we witness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعلم ما غاب عن خلقه وما يشاهدونه",
+      "en": "Ibn Kathir: He knows what is hidden from His creatures and what they see",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتعالى عما يشركون به من لا علم عنده إلا ما علمه الله",
+      "en": "So exalted is He above what they associate with Him, which knows nothing except what Allah taught it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

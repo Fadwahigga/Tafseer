@@ -1,0 +1,60 @@
+{
+  "id": 2770,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:97",
+  "ayah_text_ar": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:97, retrieved 2026-12-11.",
+  "translation_en": "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أعوذ بك من همزات الشياطين | تفسير المؤمنون (97)",
+  "title_en": "I seek refuge from the devils' whispers | Tafsir of Al-Mu'minun (97)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:97/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي اعتصم بحولك وقوتك متبرئا من حولي وقوتي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:97/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:93, 23:94, 23:95, 23:96, 23:97, 23:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "because no trick could help you against them and you cannot protect yourself by being kind to them. ... from his whisperings, evil suggestions and insinuations."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقل رب أعوذ بك: أعتصم بحولك وقوتك، متبرئا من حولي وقوتي",
+      "en": "And say: my Lord, I seek refuge in You: holding fast to Your power and strength, disowning my own",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من همزات الشياطين: ابن كثير: لا تنفع معهم حيلة ولا يدفعهم الإحسان، فلا يفيد إلا الاستعاذة",
+      "en": "From the devils' whispers: Ibn Kathir said no trick works against them and kindness does not repel them, so only seeking refuge helps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان ﷺ يقول: أعوذ بالله السميع العليم من الشيطان الرجيم، من همزه ونفخه ونفثه",
+      "en": "The Prophet used to say: I seek refuge in Allah, All Hearing, All Knowing, from the accursed Satan, his whispers and insinuations",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
