@@ -1,0 +1,74 @@
+{
+  "id": 2311,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:61",
+  "ayah_text_ar": "جَنَّـٰتِ عَدْنٍ ٱلَّتِى وَعَدَ ٱلرَّحْمَـٰنُ عِبَادَهُۥ بِٱلْغَيْبِ ۚ إِنَّهُۥ كَانَ وَعْدُهُۥ مَأْتِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:61, retrieved 2026-12-11.",
+  "translation_en": "[Therein are] gardens of perpetual residence which the Most Merciful has promised His servants in the unseen. Indeed, His promise has ever been eminent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنات عدن وعدها الرحمن بالغيب | تفسير مريم (61)",
+  "title_en": "Gardens of Eden promised in the unseen | Tafsir of Maryam (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "ليست كسائر الجنات، وإنما هي جنات عدن، أي: جنات إقامة، لا ظعن فيها، ولا حول ولا زوال ... لأن فيها من الرحمة والإحسان، ما لا عين رأت، ولا أذن سمعت، ولا خطر على قلب ... فآمنوا بها، وصدقوا غيبها، وسعوا لها سعيها، مع أنهم لم يروها، فكيف لو رأوها، لكانوا أشد لها طلبا، وأعظم فيها رغبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:61, 19:62, 19:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that these Gardens are from the unseen things that they believe in, even though they have never witnessed them. They believe in the unseen out of their strong conviction and the strength of their faith. ... This affirms the fact that this will occur, and that it is a settled matter. Allah does not break His promise, nor does He change it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الجنة التي وعدهم ليست كسائر البساتين، بل جنات عدن، أي إقامة دائمة لا رحيل فيها ولا زوال",
+      "en": "The Garden promised them is unlike any garden: Gardens of Eden, of permanent residence, with no departure or end",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وعدها الرحمن عباده بالغيب، فآمنوا بها ولم يروها، لقوة يقينهم وإيمانهم",
+      "en": "Ibn Kathir: the Most Merciful promised them to His servants in the unseen, and they believed without seeing, from the strength of their certainty and faith",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأضافها إلى اسمه الرحمن لأن فيها من الرحمة ما لا عين رأت ولا أذن سمعت ولا خطر على قلب بشر",
+      "en": "Linked to His name the Most Merciful, for in it is mercy no eye has seen, no ear has heard and no heart has imagined",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "آمنوا بها وسعوا لها ولم يروها، فكيف لو رأوها لكانوا أشد لها طلبا وأعظم فيها رغبة",
+      "en": "They believed in it and strove for it without seeing it; had they seen it, they would have sought it all the more eagerly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه كان وعده مأتيا: واقع لا محالة، والله لا يخلف وعده ولا يبدله",
+      "en": "His promise will surely come: it will happen beyond doubt, for Allah neither breaks nor changes His promise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

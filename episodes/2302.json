@@ -1,0 +1,68 @@
+{
+  "id": 2302,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:52",
+  "ayah_text_ar": "وَنَـٰدَيْنَـٰهُ مِن جَانِبِ ٱلطُّورِ ٱلْأَيْمَنِ وَقَرَّبْنَـٰهُ نَجِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:52, retrieved 2026-12-11.",
+  "translation_en": "And We called him from the side of the mount at [his] right and brought him near, confiding [to him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وناديناه من جانب الطور الأيمن | تفسير مريم (52)",
+  "title_en": "We called him from the side of the mount | Tafsir of Maryam (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "أو الأيمن: أي: الأبرك من اليمن والبركة ... والفرق بين النداء والنجاء، أن النداء هو الصوت الرفيع، والنجاء ما دون ذلك ... وفي هذه إثبات الكلام لله تعالى وأنواعه، من النداء، والنجاء، كما هو مذهب أهل السنة والجماعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:51, 19:52, 19:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was on the right side of Musa when he went seeking a burning wood from that fire. ... This is when Allah, the Exalted, spoke to him and called out to him. Allah summoned him to come near"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من جانب الطور الأيمن: عن يمين موسى وهو يسير نحو النار يطلب جذوة، وقيل: الأيمن أي الأبرك",
+      "en": "From the right side of the mount: to Musa's right as he went toward the fire for a burning brand; it was also said right means most blessed",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هناك كلمه الله وناداه، وقربه فناجاه",
+      "en": "Ibn Kathir: there Allah spoke to him and called him, drew him near and spoke with him intimately",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والفرق بين النداء والنجاء أن النداء الصوت الرفيع، والنجاء ما دونه",
+      "en": "The difference between calling and confiding: a call is a raised voice, confiding is quieter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الآية إثبات صفة الكلام لله وأنواعه من النداء والنجاء، كما هو مذهب أهل السنة والجماعة",
+      "en": "The verse affirms that Allah speaks, in both calling and confiding, as is the creed of Ahl as Sunnah wal Jamaah",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

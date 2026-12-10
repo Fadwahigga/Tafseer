@@ -1,0 +1,74 @@
+{
+  "id": 2293,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:43",
+  "ayah_text_ar": "يَـٰٓأَبَتِ إِنِّى قَدْ جَآءَنِى مِنَ ٱلْعِلْمِ مَا لَمْ يَأْتِكَ فَٱتَّبِعْنِىٓ أَهْدِكَ صِرَٰطًا سَوِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:43, retrieved 2026-12-11.",
+  "translation_en": "O my father, indeed there has come to me of knowledge that which has not come to you, so follow me; I will guide you to an even path.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاتبعني أهدك صراطا سويا | تفسير مريم (43)",
+  "title_en": "Follow me and I will guide you | Tafsir of Maryam (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يا أبت لا تحقرني وتقول: إني ابنك، وإن عندك ما ليس عندي، بل قد أعطاني الله من العلم ما لم يعطك ... أي: مستقيما معتدلا، وهو: عبادة الله وحده لا شريك له، وطاعته في جميع الأحوال ... وفي هذا من لطف الخطاب ولينه، ما لا يخفى، فإنه لم يقل ... وإنما أتى بصيغة تقتضي أن عندي وعندك علما، وأن الذي وصل إلي لم يصل إليك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:41, 19:42, 19:43, 19:44, 19:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Even though I am from your loins and you see me as inferior to you because I am your son, know that I have received knowledge from Allah that you do not know and it has not reached you. ... a straight path that will carry you to the desired objective and save you from that which is dreaded (Hell)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أبت لا تحقرني لأني ابنك، فقد أعطاني الله من العلم ما لم يعطك",
+      "en": "Father, do not look down on me as your son, for Allah has given me knowledge He has not given you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وإن كنت من صلبك وتراني دونك، فقد جاءني من الله علم لم يصل إليك",
+      "en": "Ibn Kathir: though I come from you and you see me as lesser, I have received knowledge from Allah that has not reached you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاتبعني أهدك صراطا سويا: مستقيما معتدلا، وهو عبادة الله وحده وطاعته في كل حال",
+      "en": "So follow me and I will guide you to an even path: straight and balanced, the worship of Allah alone and obedience to Him always",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: طريقا مستقيما يوصلك إلى المطلوب وينجيك من المرهوب",
+      "en": "Ibn Kathir: a straight road that brings you to what you seek and saves you from what you dread",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا لطف ولين ظاهر، فلم يقل أنا عالم وأنت جاهل، بل جعل لكل منهما علما، وما وصله لم يصل أباه",
+      "en": "Note the gentleness: he did not say I am learned and you are ignorant, but that each had knowledge and what reached him had not reached his father",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

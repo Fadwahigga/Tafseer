@@ -1,0 +1,75 @@
+{
+  "id": 2297,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:47",
+  "ayah_text_ar": "قَالَ سَلَـٰمٌ عَلَيْكَ ۖ سَأَسْتَغْفِرُ لَكَ رَبِّىٓ ۖ إِنَّهُۥ كَانَ بِى حَفِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:47, retrieved 2026-12-11.",
+  "translation_en": "[Abraham] said, \"Peace [i.e., safety] will be upon you. I will ask forgiveness for you of my Lord. Indeed, He is ever gracious to me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سلام عليك سأستغفر لك ربي | تفسير مريم (47)",
+  "title_en": "Peace be upon you, I will seek forgiveness | Tafsir of Maryam (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأجابه الخليل جواب عباد الرحمن عند خطاب الجاهلين، ولم يشتمه، بل صبر، ولم يقابل أباه بما يكره ... أي: لا أزال أدعو الله لك بالهداية والمغفرة ... أي: رحيما رءوفا بحالي، معتنيا بي ... فلما تبين له أنه عدو لله، وأنه لا يفيد فيه شيئا، ترك الاستغفار له، وتبرأ منه ... فمن اتباع ملته، سلوك طريقه في الدعوة إلى الله، بطريق العلم والحكمة واللين والسهولة ... والصبر على ما ينال الداعي من أذى الخلق بالقول والفعل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:46, 19:47, 19:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "You will not receive any insult or harm from me. ... This is due to the respect and honor of fatherhood. ... Then Allah explains that Ibrahim abandoned this statement and retracted it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأجابه الخليل جواب عباد الرحمن عند خطاب الجاهلين، فلم يشتمه، بل صبر ولم يقابله بما يكره",
+      "en": "Ibrahim answered as the servants of the Most Merciful answer the ignorant: no insult, only patience, never repaying his father with what he disliked",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سلام عليك: لن ينالك مني أذى ولا سوء، وذلك لحرمة الأبوة",
+      "en": "Peace be upon you: you will receive no insult or harm from me, out of respect for fatherhood",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "سأستغفر لك ربي: أدعو الله أن يهديك فيغفر لك، إنه كان بي حفيا، أي رحيما رؤوفا معتنيا بي",
+      "en": "I will ask my Lord to forgive you: praying for your guidance and forgiveness, for He has ever been gracious to me, kind and caring",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما تبين له أنه عدو لله ترك الاستغفار له وتبرأ منه، كما في سورة التوبة",
+      "en": "When it became clear to him that his father was an enemy of Allah, he stopped seeking forgiveness for him and disowned him, as Surat at Tawbah says",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن اتباع ملة إبراهيم سلوك طريقه في الدعوة إلى الله بالعلم والحكمة واللين، والصبر على أذى الناس",
+      "en": "Following Ibrahim's way means calling to Allah as he did, with knowledge, wisdom and gentleness, and patience with people's harm",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

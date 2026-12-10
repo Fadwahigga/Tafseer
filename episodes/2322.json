@@ -1,0 +1,67 @@
+{
+  "id": 2322,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:72",
+  "ayah_text_ar": "ثُمَّ نُنَجِّى ٱلَّذِينَ ٱتَّقَوا۟ وَّنَذَرُ ٱلظَّـٰلِمِينَ فِيهَا جِثِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:72, retrieved 2026-12-11.",
+  "translation_en": "Then We will save those who feared Allāh and leave the wrongdoers within it, on their knees.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم ننجي الذين اتقوا | تفسير مريم (72)",
+  "title_en": "Then We save the God fearing | Tafsir of Maryam (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "الله تعالى بفعل المأمور، واجتناب المحظور ... أنفسهم بالكفر والمعاصي ... وهذا بسبب ظلمهم وكفرهم، وجب لهم الخلود، وحق عليهم العذاب، وتقطعت بهم الأسباب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:71, 19:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah will save the believers and the righteous people from it because of their deeds. Therefore, their passing over the bridge and their speed will be based upon their deeds that they did in this life. ... Then, the believers who performed major sins will be allowed intercession. ... Their removal from the Hellfire will be due to the faith in their hearts."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ننجي الذين اتقوا الله بفعل المأمور واجتناب المحظور",
+      "en": "Then We save those who feared Allah by doing what He commanded and avoiding what He forbade",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ينجي الله المؤمنين والصالحين بأعمالهم، فيكون مرورهم وسرعتهم على الصراط بقدر أعمالهم",
+      "en": "Ibn Kathir: Allah saves the believers and righteous by their deeds, their speed over the bridge matching what they did in this life",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم يشفع في أهل الكبائر من المؤمنين، فيخرجون من النار بما في قلوبهم من الإيمان",
+      "en": "Then intercession is granted for believers guilty of major sins, and they come out of the Fire by the faith in their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونذر الظالمين لأنفسهم بالكفر فيها جثيا، فبظلمهم وكفرهم وجب لهم الخلود وتقطعت بهم الأسباب",
+      "en": "And We leave the wrongdoers, who wronged themselves by disbelief, kneeling there; their wrong and disbelief earned them eternity in it, cut off from every means",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

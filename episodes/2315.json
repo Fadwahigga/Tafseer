@@ -1,0 +1,74 @@
+{
+  "id": 2315,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:65",
+  "ayah_text_ar": "رَّبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا فَٱعْبُدْهُ وَٱصْطَبِرْ لِعِبَـٰدَتِهِۦ ۚ هَلْ تَعْلَمُ لَهُۥ سَمِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:65, retrieved 2026-12-11.",
+  "translation_en": "Lord of the heavens and the earth and whatever is between them - so worship Him and have patience for His worship. Do you know of any similarity to Him?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاعبده واصطبر لعبادته | تفسير مريم (65)",
+  "title_en": "Worship Him and persevere in it | Tafsir of Maryam (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "فربوبيته للسماوات والأرض، وكونهما على أحسن نظام وأكمله، ليس فيه غفلة ولا إهمال ... برهان قاطع على علمه الشامل ... أي: اصبر نفسك عليها وجاهدها، وقم عليها أتم القيام وأكملها بحسب قدرتك ... وفي الاشتغال بعبادة الله تسلية للعابد عن جميع التعلقات والمشتهيات ... وهذا استفهام بمعنى النفي، المعلوم بالعقل. أي: لا تعلم له مساميا ولا مشابها، لأنه الرب، وغيره مربوب، الخالق، وغيره مخلوق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:64, 19:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "Do you know any comparison or some ... other than Him, Blessed and Exalted is He. Most Holy is His Name."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رب السماوات والأرض: وانتظامهما على أكمل وجه بلا غفلة ولا إهمال برهان قاطع على علمه الشامل",
+      "en": "Lord of the heavens and earth: their perfect order, with no neglect or carelessness, is decisive proof of His all encompassing knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاعبده واصطبر لعبادته: احمل نفسك عليها وجاهدها، وقم بها أتم القيام بحسب قدرتك",
+      "en": "So worship Him and persevere in it: hold yourself to it, strive with yourself, and fulfil it as fully as you can",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الانشغال بعبادة الله سلوة للعابد عن كل التعلقات والشهوات",
+      "en": "Being occupied with Allah's worship consoles the worshipper for every attachment and desire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هل تعلم له سميا: قال ابن عباس: هل تعلم للرب مثيلا أو شبيها، وقال أيضا: لا أحد يسمى الرحمن غيره",
+      "en": "Do you know any equal to Him: Ibn Abbas said, do you know any like the Lord, and also that no one but He is named ar Rahman",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو استفهام بمعنى النفي: لا تعلم له مثيلا، فهو الرب وغيره مربوب، والخالق وغيره مخلوق",
+      "en": "The question means no: you know none like Him, for He is the Lord and all else is ruled, the Creator and all else created",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,69 @@
+{
+  "id": 2304,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:54",
+  "ayah_text_ar": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِسْمَـٰعِيلَ ۚ إِنَّهُۥ كَانَ صَادِقَ ٱلْوَعْدِ وَكَانَ رَسُولًا نَّبِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:54, retrieved 2026-12-11.",
+  "translation_en": "And mention in the Book, Ishmael. Indeed, he was true to his promise, and he was a messenger and a prophet.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه كان صادق الوعد | تفسير مريم (54)",
+  "title_en": "Ismail, true to his promise | Tafsir of Maryam (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا النبي العظيم، الذي خرج منه الشعب العربي، أفضل الشعوب وأجلها، الذي منهم سيد ولد آدم ... أي: لا يعد وعدا إلا وفى به. وهذا شامل للوعد الذي يعقده مع الله أو مع العباد ... وفى بذلك ومكن أباه من الذبح، الذي هو أكبر مصيبة تصيب الإنسان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:54, 19:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "is the father of all of the Arabs of the Hijaz ... He did not make any promise to his Lord, except that he fulfilled it. ... The sign of the hypocrite is three things. When he speaks, he lies; when he promises, he breaks his promise; ... then behaving contrary to these is a characteristic of the true believer."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكر إسماعيل، النبي العظيم الذي خرج منه العرب، ومنهم سيد ولد آدم ﷺ",
+      "en": "Mention Ismail, the great prophet from whom the Arabs descend, among them the master of the children of Adam",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه كان صادق الوعد: لا يعد وعدا إلا وفى به، مع الله أو مع الناس، قال ابن جريج: ما وعد ربه شيئا إلا وفى به",
+      "en": "True to his promise: he never promised without fulfilling it, to Allah or to people; Ibn Jurayj said he never promised his Lord anything without keeping it",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما وعد أباه بالصبر على الذبح فقال: ستجدني إن شاء الله من الصابرين، وفى ومكنه من ذبحه",
+      "en": "When he promised his father patience on being sacrificed, saying you will find me patient if Allah wills, he kept his word and submitted",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان، فالوفاء من صفات المؤمن",
+      "en": "The hadith says the hypocrite's signs are three: lying when he speaks, breaking promises and betraying trust, so keeping promises marks a believer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2307,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:57",
+  "ayah_text_ar": "وَرَفَعْنَـٰهُ مَكَانًا عَلِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:57, retrieved 2026-12-11.",
+  "translation_en": "And We raised him to a high station.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ورفعناه مكانا عليا | تفسير مريم (57)",
+  "title_en": "We raised him to a high station | Tafsir of Maryam (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: رفع الله ذكره في العالمين، ومنزلته بين المقربين، فكان عالي الذكر، عالي المنزلة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:56, 19:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "passed by Idris on the night of the Isra (Night Journey) and he (Idris) was in the fourth heaven. ... This means the fourth heaven. ... This means Paradise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رفع الله ذكره في العالمين ومنزلته بين المقربين، فكان عالي الذكر عالي المنزلة",
+      "en": "Allah raised his renown among the worlds and his rank among those brought near, high in mention and high in standing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح أن النبي ﷺ مر بإدريس ليلة الإسراء وهو في السماء الرابعة",
+      "en": "In the Sahih, the Prophet passed by Idris on the night of the Night Journey, and he was in the fourth heaven",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: المكان العلي السماء الرابعة، وقال الحسن وغيره: الجنة",
+      "en": "Mujahid said the high station is the fourth heaven, and al Hasan and others said Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 2305,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:55",
+  "ayah_text_ar": "وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:55, retrieved 2026-12-11.",
+  "translation_en": "And he used to enjoin on his people prayer and zakāh and was to his Lord pleasing [i.e., accepted by Him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكان يأمر أهله بالصلاة والزكاة | تفسير مريم (55)",
+  "title_en": "He enjoined prayer and zakah on his family | Tafsir of Maryam (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كان مقيما لأمر الله على أهله، فيأمرهم بالصلاة المتضمنة للإخلاص للمعبود، وبالزكاة المتضمنة للإحسان إلى العبيد ... فكمل نفسه، وكمل غيره، وخصوصا أخص الناس عنده وهم أهله، لأنهم أحق بدعوته من غيرهم ... وذلك بسبب امتثاله لمراضي ربه واجتهاده فيما يرضيه، ارتضاه الله ... فرضي الله عنه، ورضي هو عن ربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:54, 19:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means to command them to do good, forbid them from evil and do not neglect them. ... May Allah have mercy upon a man who gets up at night to pray and he wakes his wife. ... May Allah have mercy upon a woman who gets up at night to pray and she wakes her husband."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كان يقيم أمر الله على أهله، فيأمرهم بالصلاة وفيها الإخلاص للمعبود، وبالزكاة وفيها الإحسان إلى العبيد",
+      "en": "He upheld Allah's command in his household, enjoining prayer, sincerity to the One worshipped, and zakah, kindness to His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكمّل نفسه وكمّل غيره، وبدأ بأقرب الناس إليه وهم أهله، لأنهم أحق بدعوته",
+      "en": "He perfected himself and others, starting with those closest to him, his family, who had most right to his call",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: قوا أنفسكم وأهليكم نارا، أي مروهم بالخير وانهوهم عن الشر ولا تهملوهم",
+      "en": "Ibn Kathir: like protect yourselves and your families from a Fire: command them to good, forbid them evil and do not neglect them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: رحم الله رجلا قام من الليل فصلى وأيقظ امرأته، ورحم الله امرأة قامت من الليل فصلت وأيقظت زوجها",
+      "en": "In the hadith: may Allah have mercy on a man who rises at night to pray and wakes his wife, and on a woman who rises to pray and wakes her husband",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان عند ربه مرضيا: لامتثاله ما يرضي ربه واجتهاده فيه، فرضي الله عنه ورضي هو عن ربه",
+      "en": "And his Lord was pleased with him: for doing and striving in what pleases Him, so Allah was pleased with him and he with his Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

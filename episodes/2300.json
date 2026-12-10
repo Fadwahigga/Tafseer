@@ -1,0 +1,74 @@
+{
+  "id": 2300,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:50",
+  "ayah_text_ar": "وَوَهَبْنَا لَهُم مِّن رَّحْمَتِنَا وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:50, retrieved 2026-12-11.",
+  "translation_en": "And We gave them of Our mercy, and We made for them a mention [i.e., reputation] of high honor.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لسان صدق عليا | تفسير مريم (50)",
+  "title_en": "A lofty and true renown | Tafsir of Maryam (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا يشمل جميع ما وهب الله لهم من الرحمة، من العلوم النافعة، والأعمال الصالحة، والذرية الكثيرة المنتشرة ... الذين قد كثر فيهم الأنبياء والصالحون ... لأن الله وعد كل محسن، أن ينشر له ثناء صادقا بحسب إحسانه، وهؤلاء من أئمة المحسنين ... فذكرهم ملأ الخافقين، والثناء عليهم ومحبتهم، امتلأت بها القلوب، وفاضت بها الألسنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:49, 19:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "means the good praise. ... because all of the religions commend them and mention them with praises,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووهبنا لهم من رحمتنا: العلوم النافعة والأعمال الصالحة والذرية الكثيرة التي كثر فيها الأنبياء والصالحون",
+      "en": "We gave them of Our mercy: beneficial knowledge, righteous deeds and many descendants, among whom were many prophets and righteous people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجعلنا لهم لسان صدق عليا: قال ابن عباس: الثناء الحسن",
+      "en": "We gave them a lofty, true renown: Ibn Abbas said, good praise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن جرير: وصفه بالعلو لأن أهل الأديان كلها يثنون عليهم ويذكرونهم بخير",
+      "en": "Ibn Jarir said it is called lofty because the followers of every religion praise them and speak well of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالله وعد كل محسن أن ينشر له ثناء صادقا بقدر إحسانه، وهؤلاء أئمة المحسنين",
+      "en": "Allah promised every doer of good true praise in proportion to his good, and these are the leaders of the good",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فملأ ذكرهم المشرق والمغرب، وامتلأت القلوب بمحبتهم، وفاضت الألسنة بالثناء عليهم",
+      "en": "Their mention filled east and west, hearts filled with love for them, and tongues overflowed with their praise",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2303,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:53",
+  "ayah_text_ar": "وَوَهَبْنَا لَهُۥ مِن رَّحْمَتِنَآ أَخَاهُ هَـٰرُونَ نَبِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:53, retrieved 2026-12-11.",
+  "translation_en": "And We gave him out of Our mercy his brother Aaron as a prophet.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووهبنا له أخاه هارون نبيا | تفسير مريم (53)",
+  "title_en": "We gave him his brother Harun as a prophet | Tafsir of Maryam (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا من أكبر فضائل موسى وإحسانه، ونصحه لأخيه هارون، أنه سأل ربه أن يشركه في أمره، وأن يجعله رسولا مثله ... فنبوة هارون تابعة لنبوة موسى عليهما السلام، فساعده على أمره، وأعانه عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:51, 19:52, 19:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "We responded to his request and his plea on behalf of his brother and We made him a Prophet as well. ... No one in this life pleaded on behalf of someone else more than Musa pleaded for his brother to be a Prophet."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من أعظم فضائل موسى ونصحه لأخيه أنه سأل ربه أن يشركه في أمره ويجعله رسولا مثله",
+      "en": "Among Musa's greatest virtues and his care for his brother: he asked his Lord to share his mission with him and make him a messenger too",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أجاب الله سؤاله وشفاعته في أخيه فجعله نبيا",
+      "en": "Ibn Kathir: Allah granted his request and plea for his brother and made him a prophet as well",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال بعض السلف: ما شفع أحد في الدنيا لأحد أعظم من شفاعة موسى لأخيه أن يكون نبيا",
+      "en": "One of the Salaf said: no one ever pleaded for another in this world more than Musa did for his brother to be a prophet",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنبوة هارون تابعة لنبوة موسى، فساعده على أمره وأعانه عليه",
+      "en": "Harun's prophethood followed Musa's, helping and supporting him in his mission",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
