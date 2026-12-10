@@ -1,0 +1,67 @@
+{
+  "id": 2854,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:63",
+  "ayah_text_ar": "لَّا تَجْعَلُوا۟ دُعَآءَ ٱلرَّسُولِ بَيْنَكُمْ كَدُعَآءِ بَعْضِكُم بَعْضًا ۚ قَدْ يَعْلَمُ ٱللَّهُ ٱلَّذِينَ يَتَسَلَّلُونَ مِنكُمْ لِوَاذًا ۚ فَلْيَحْذَرِ ٱلَّذِينَ يُخَالِفُونَ عَنْ أَمْرِهِۦٓ أَن تُصِيبَهُمْ فِتْنَةٌ أَوْ يُصِيبَهُمْ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:63, retrieved 2026-12-11.",
+  "translation_en": "Do not make [your] calling of the Messenger among yourselves as the call of one of you to another. Already Allāh knows those of you who slip away, concealed by others. So let those beware who dissent from his [i.e., the Prophet's] order, lest fitnah strike them or a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تجعلوا دعاء الرسول بينكم | تفسير النور (63)",
+  "title_en": "Do not call the Messenger as you call each other | Tafsir of An-Nur (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإذا دعاكم فأجيبوه وجوبا ... إلا الرسول، لعصمته ... أي: يلوذون وقت تسللهم وانطلاقهم بشيء يحجبهم عن العيون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "but Allah forbade them to do that, as a sign of respect towards His Prophet ... Whoever does a deed that is not in accordance with this matter of ours will have it rejected."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تجعلوا دعاء الرسول بينكم كدعاء بعضكم بعضا: قال ابن عباس: كانوا يقولون يا محمد، فأمروا أن يقولوا يا رسول الله",
+      "en": "Do not make your calling of the Messenger like calling one another: Ibn Abbas said they used to say O Muhammad, and were told to say O Messenger of Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا دعاكم فأجيبوه وجوبا، فلا يجب قبول قول أحد على الأمة إلا الرسول لعصمته",
+      "en": "When he calls you, answering is a duty; no one's word binds the nation except the Messenger's, for he is protected from error",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قد يعلم الله الذين يتسللون منكم لواذا: يتسترون بغيرهم عند انسلالهم",
+      "en": "Allah knows those of you who slip away, using others as cover",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فليحذر الذين يخالفون عن أمره أن تصيبهم فتنة أو عذاب أليم، وفي الصحيحين: من عمل عملا ليس عليه أمرنا فهو رد",
+      "en": "Let those who defy his command beware of trial or painful punishment; in the Two Sahihs: whoever does a deed not in line with our affair, it is rejected",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

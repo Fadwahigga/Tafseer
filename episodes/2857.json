@@ -1,0 +1,67 @@
+{
+  "id": 2857,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:2",
+  "ayah_text_ar": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَلَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُن لَّهُۥ شَرِيكٌ فِى ٱلْمُلْكِ وَخَلَقَ كُلَّ شَىْءٍ فَقَدَّرَهُۥ تَقْدِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:2, retrieved 2026-12-11.",
+  "translation_en": "He to whom belongs the dominion of the heavens and the earth and who has not taken a son and has not had a partner in dominion and has created each thing and determined it with [precise] determination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وخلق كل شيء فقدره تقديرا | تفسير الفرقان (2)",
+  "title_en": "He created all things and measured them | Tafsir of Al-Furqan (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكيف يكون له ولد أو شريك وهو المالك وغيره مملوك ... أي: أعطى كل مخلوق منها ما يليق به ويناسبه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:1, 25:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah states that He is above having any offspring or partner. ... meaning, everything apart from Him is created and subject to Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي له ملك السماوات والأرض، ولم يتخذ ولدا ولم يكن له شريك في الملك",
+      "en": "To Him belongs the dominion of the heavens and earth; He has taken no son and has no partner in dominion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكيف يكون له ولد أو شريك، وهو المالك وغيره مملوك، والغني وغيره فقير إليه",
+      "en": "How could He have a son or partner, when He owns and all else is owned, He is rich and all else needs Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وخلق كل شيء فقدره تقديرا: أعطى كل مخلوق ما يليق به ويناسبه",
+      "en": "He created all things and measured them precisely: giving each created thing what suits and fits it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فكل ما سواه مخلوق مربوب، وهو خالق كل شيء وربه ومليكه",
+      "en": "Ibn Kathir: everything besides Him is created and ruled; He is the Creator, Lord and Master of all",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

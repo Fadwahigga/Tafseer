@@ -1,0 +1,67 @@
+{
+  "id": 2855,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:64",
+  "ayah_text_ar": "أَلَآ إِنَّ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ قَدْ يَعْلَمُ مَآ أَنتُمْ عَلَيْهِ وَيَوْمَ يُرْجَعُونَ إِلَيْهِ فَيُنَبِّئُهُم بِمَا عَمِلُوا۟ ۗ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۢ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:64, retrieved 2026-12-11.",
+  "translation_en": "Unquestionably, to Allāh belongs whatever is in the heavens and earth. Already He knows that upon which you [stand] and [knows] the Day when they will be returned to Him and He will inform them of what they have done. And Allāh is Knowing of all things.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد يعلم ما أنتم عليه | تفسير النور (64)",
+  "title_en": "He knows what you are upon | Tafsir of An-Nur (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "ملكا وعبيدا، يتصرف فيهم بحكمه القدري، وحكمه الشرعي ... وكتبتها عليكم الحفظة الكرام الكاتبون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, He will tell them everything they did in this life, major and minor, ... The end of the Tafsir of Surat An"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألا إن لله ما في السماوات والأرض، ملكا وعبيدا، يتصرف فيهم بحكمه",
+      "en": "To Allah belongs all in the heavens and earth, as His dominion and servants, governed by His rule",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قد يعلم ما أنتم عليه: أحاط علمه بأعمالكم، وكتبتها الحفظة الكرام الكاتبون",
+      "en": "He knows what you are upon: His knowledge covers your deeds, recorded by the noble guardian scribes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ويوم يرجعون إليه فينبئهم بما عملوا، صغيره وكبيره",
+      "en": "Ibn Kathir: on the Day they return to Him He will tell them all they did, small and great",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وبهذا تم تفسير سورة النور، ولله الحمد",
+      "en": "Ibn Kathir: this completes the commentary on Surah an Nur, praise be to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

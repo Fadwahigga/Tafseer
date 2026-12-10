@@ -1,0 +1,67 @@
+{
+  "id": 2847,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:56",
+  "ayah_text_ar": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَطِيعُوا۟ ٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:56, retrieved 2026-12-11.",
+  "translation_en": "And establish prayer and give zakāh and obey the Messenger - that you may receive mercy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعلكم ترحمون | تفسير النور (56)",
+  "title_en": "That you may receive mercy | Tafsir of An-Nur (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهذان أكبر الطاعات وأجلهما، جامعتان لحقه وحق خلقه ... وذلك بامتثال أوامره واجتناب نواهيه ... ومن رجاها من دون إقامة الصلاة، وإيتاء الزكاة، وإطاعة الرسول، فهو متمن كاذب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:56, 24:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "No doubt, whoever does that, Allah will have mercy on him,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأقيموا الصلاة وآتوا الزكاة: أكبر الطاعات، جامعتان لحق الله وحق خلقه",
+      "en": "Establish prayer and give zakah: the greatest acts of obedience, uniting the right of Allah and the right of His creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأطيعوا الرسول بامتثال أوامره واجتناب نواهيه",
+      "en": "And obey the Messenger by following his commands and avoiding his prohibitions",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فمن فعل ذلك رحمه الله لا محالة",
+      "en": "Ibn Kathir: whoever does that, Allah will surely have mercy on him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن رجا الرحمة بدون ذلك فهو متمن كاذب",
+      "en": "Whoever hopes for mercy without this is only indulging false wishes",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

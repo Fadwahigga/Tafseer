@@ -1,0 +1,67 @@
+{
+  "id": 2849,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:58",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لِيَسْتَـْٔذِنكُمُ ٱلَّذِينَ مَلَكَتْ أَيْمَـٰنُكُمْ وَٱلَّذِينَ لَمْ يَبْلُغُوا۟ ٱلْحُلُمَ مِنكُمْ ثَلَـٰثَ مَرَّٰتٍ ۚ مِّن قَبْلِ صَلَوٰةِ ٱلْفَجْرِ وَحِينَ تَضَعُونَ ثِيَابَكُم مِّنَ ٱلظَّهِيرَةِ وَمِنۢ بَعْدِ صَلَوٰةِ ٱلْعِشَآءِ ۚ ثَلَـٰثُ عَوْرَٰتٍ لَّكُمْ ۚ لَيْسَ عَلَيْكُمْ وَلَا عَلَيْهِمْ جُنَاحٌۢ بَعْدَهُنَّ ۚ طَوَّٰفُونَ عَلَيْكُم بَعْضُكُمْ عَلَىٰ بَعْضٍ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْـَٔايَـٰتِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:58, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, let those whom your right hands possess and those who have not [yet] reached puberty among you ask permission of you [before entering] at three times: before the dawn prayer and when you put aside your clothing [for rest] at noon and after the night prayer. [These are] three times of privacy for you. There is no blame upon you nor upon them beyond these [periods], for they continually circulate among you - some of you, among others. Thus does Allāh make clear to you the verses [i.e., His ordinances]; and Allāh is Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثلاث عورات لكم | تفسير النور (58)",
+  "title_en": "Three times of privacy | Tafsir of An-Nur (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن النائم يستعمل للنوم في الليل ثوبا غير ثوبه المعتاد ... فإنهم يحتاج إليهم دائما، فيشق الاستئذان منهم في كل وقت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:58, 24:59, 24:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah commanded the believers to ensure that their servants and their children who have not yet reached puberty should seek permission at three times: ... Most of the people do not follow it, the Ayah that speaks about asking permission, but I tell my servant woman to seek permission to enter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليستأذنكم الذين ملكت أيمانكم والذين لم يبلغوا الحلم منكم ثلاث مرات: قبل الفجر، وعند القائلة، وبعد العشاء",
+      "en": "Let your servants and children not yet mature ask permission at three times: before dawn prayer, at midday rest, and after the night prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثلاث عورات لكم: لأن النائم يلبس للنوم غالبا ثوبا غير ثوبه المعتاد، وقيد نوم النهار بوضع الثياب للقائلة",
+      "en": "Three times of privacy for you: a sleeper usually wears other than his usual clothes, and the daytime nap is tied to setting clothes aside",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ليس عليكم ولا عليهم جناح بعدهن، طوافون عليكم: يترددون في قضاء الحوائج، فيشق الاستئذان كل وقت",
+      "en": "No blame on you or them beyond these; they move among you serving you, so asking leave every time would be hard",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: لا يعمل بها أكثر الناس، وإني لآمر جاريتي أن تستأذن",
+      "en": "Ibn Abbas said: most people do not act on it, but I tell my servant to ask permission",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

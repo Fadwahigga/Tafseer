@@ -1,0 +1,67 @@
+{
+  "id": 2850,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:59",
+  "ayah_text_ar": "وَإِذَا بَلَغَ ٱلْأَطْفَـٰلُ مِنكُمُ ٱلْحُلُمَ فَلْيَسْتَـْٔذِنُوا۟ كَمَا ٱسْتَـْٔذَنَ ٱلَّذِينَ مِن قَبْلِهِمْ ۚ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمْ ءَايَـٰتِهِۦ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:59, retrieved 2026-12-11.",
+  "translation_en": "And when the children among you reach puberty, let them ask permission [at all times] as those before them have done. Thus does Allāh make clear to you His verses; and Allāh is Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا بلغ الأطفال منكم الحلم | تفسير النور (59)",
+  "title_en": "When children reach maturity | Tafsir of An-Nur (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: في سائر الأوقات ... مخاطبان بتعليم عبيدهم ومن تحت ولايتهم من الأولاد، العلم والآداب الشرعية ... أن يقرن بالحكم، بيان مأخذه ووجهه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:58, 24:59, 24:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "then they have to seek permission at all times,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا بلغ الأطفال منكم الحلم فليستأذنوا في جميع الأوقات، كما استأذن الذين من قبلهم",
+      "en": "When your children reach maturity, let them ask permission at all times, as those before them did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا بلغ الأطفال الذين كانوا يستأذنون في العورات الثلاث، وجب عليهم الاستئذان على كل حال",
+      "en": "Ibn Kathir: once children who asked leave at the three times reach maturity, they must ask at all times",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيه أن الولي مخاطب بتعليم من تحت ولايته العلم والآداب الشرعية",
+      "en": "It shows guardians are charged with teaching those in their care knowledge and Islamic manners",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأن المعلم ينبغي أن يقرن الحكم ببيان مأخذه وعلته",
+      "en": "And that a teacher should give a ruling together with its basis and reason",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

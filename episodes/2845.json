@@ -1,0 +1,67 @@
+{
+  "id": 2845,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:54",
+  "ayah_text_ar": "قُلْ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ ۖ فَإِن تَوَلَّوْا۟ فَإِنَّمَا عَلَيْهِ مَا حُمِّلَ وَعَلَيْكُم مَّا حُمِّلْتُمْ ۖ وَإِن تُطِيعُوهُ تَهْتَدُوا۟ ۚ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:54, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Obey Allāh and obey the Messenger; but if you turn away - then upon him is only that [duty] with which he has been charged, and upon you is that with which you have been charged. And if you obey him, you will be [rightly] guided. And there is not upon the Messenger except the [responsibility for] clear notification.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما على الرسول إلا البلاغ المبين | تفسير النور (54)",
+  "title_en": "The Messenger only has to convey | Tafsir of An-Nur (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "من الرسالة، وقد أداها ... فلا سبيل لكم إلى الهداية إلا بطاعته ... وإنما الذي يحاسبكم ويجازيكم هو الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:53, 24:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "accepting that, and venerating it and doing as it commanded."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل أطيعوا الله وأطيعوا الرسول، فإن تولوا فإنما عليه ما حمل من الرسالة وقد أداها",
+      "en": "Say: obey Allah and the Messenger; if you turn away, he is responsible only for the message he carried, which he delivered",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعليكم ما حملتم: قبول ذلك وتعظيمه والعمل به",
+      "en": "And you for what you were charged with: accepting it, honouring it and acting on it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن تطيعوه تهتدوا: فلا سبيل إلى الهداية إلا بطاعته",
+      "en": "If you obey him you will be guided: there is no path to guidance except obeying him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما على الرسول إلا البلاغ المبين، وقد بلغ، والله هو الذي يحاسب",
+      "en": "The Messenger has only to convey clearly, and he did; it is Allah who will call you to account",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

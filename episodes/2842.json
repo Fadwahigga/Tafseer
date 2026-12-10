@@ -1,0 +1,67 @@
+{
+  "id": 2842,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:51",
+  "ayah_text_ar": "إِنَّمَا كَانَ قَوْلَ ٱلْمُؤْمِنِينَ إِذَا دُعُوٓا۟ إِلَى ٱللَّهِ وَرَسُولِهِۦ لِيَحْكُمَ بَيْنَهُمْ أَن يَقُولُوا۟ سَمِعْنَا وَأَطَعْنَا ۚ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:51, retrieved 2026-12-11.",
+  "translation_en": "The only statement of the [true] believers when they are called to Allāh and His Messenger to judge between them is that they say, \"We hear and we obey.\" And those are the successful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سمعنا وأطعنا | تفسير النور (51)",
+  "title_en": "We hear and we obey | Tafsir of An-Nur (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "سواء وافق أهواءهم أو خالفها ... وأطعنا طاعة تامة، سالمة من الحرج"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:47, 24:48, 24:49, 24:50, 24:51, 24:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah describes them as having attained success, which is achieving what one wants and being saved from what one fears. ... You have to listen and obey when times are easy and when they are hard,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما كان قول المؤمنين إذا دعوا إلى الله ورسوله ليحكم بينهم أن يقولوا سمعنا وأطعنا",
+      "en": "The only saying of the believers, when called to Allah and His Messenger to judge between them, is: we hear and we obey",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأطعنا طاعة تامة سالمة من الحرج",
+      "en": "Obeying completely, without any reluctance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأولئك هم المفلحون: الفوز بالمطلوب والنجاة من المرهوب",
+      "en": "They are the successful: winning what is sought and saved from what is feared",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال عبادة بن الصامت عند موته: عليك السمع والطاعة في عسرك ويسرك ومنشطك ومكرهك",
+      "en": "Ubadah bin as Samit said as he was dying: you must hear and obey in hardship and ease, eagerness and reluctance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

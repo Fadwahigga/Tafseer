@@ -1,0 +1,67 @@
+{
+  "id": 2834,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:43",
+  "ayah_text_ar": "أَلَمْ تَرَ أَنَّ ٱللَّهَ يُزْجِى سَحَابًا ثُمَّ يُؤَلِّفُ بَيْنَهُۥ ثُمَّ يَجْعَلُهُۥ رُكَامًا فَتَرَى ٱلْوَدْقَ يَخْرُجُ مِنْ خِلَـٰلِهِۦ وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مِن جِبَالٍ فِيهَا مِنۢ بَرَدٍ فَيُصِيبُ بِهِۦ مَن يَشَآءُ وَيَصْرِفُهُۥ عَن مَّن يَشَآءُ ۖ يَكَادُ سَنَا بَرْقِهِۦ يَذْهَبُ بِٱلْأَبْصَـٰرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:43, retrieved 2026-12-11.",
+  "translation_en": "Do you not see that Allāh drives clouds? Then He brings them together; then He makes them into a mass, and you see the rain emerge from within it. And He sends down from the sky, mountains [of clouds] within which is hail, and He strikes with it whom He wills and averts it from whom He wills. The flash of its lightning almost takes away the eyesight.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألم تر أن الله يزجي سحابا | تفسير النور (43)",
+  "title_en": "Allah drives the clouds | Tafsir of An-Nur (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يسوق ... فيجعله سحابا متراكما، مثل الجبال ... نقطا متفرقة، ليحصل بها الانتفاع من دون ضرر ... أي: يكاد ضوء برق ذلك السحاب، من شدته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:43, 24:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "with hail, as a punishment towards whomever He wills, striking their fruits and destroying their crops and trees. And He averts it from whomever He wills as a mercy towards them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم تر أن الله يزجي سحابا: يسوقه قطعا متفرقة، ثم يؤلف بينه فيجعله ركاما كالجبال",
+      "en": "Do you not see that Allah drives clouds: scattered pieces, then joins them and piles them up like mountains",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فترى الودق يخرج من خلاله: المطر، نقطا متفرقة ليحصل بها النفع من دون ضرر",
+      "en": "And you see the rain come out from within: in separate drops, so it benefits without harming",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيصيب بالبرد من يشاء عقوبة يتلف به ثماره وزروعه، ويصرفه عمن يشاء رحمة",
+      "en": "Ibn Kathir: He strikes with hail whom He wills as punishment, ruining their crops, and turns it from whom He wills in mercy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يكاد سنا برقه يذهب بالأبصار، من شدة ضوئه",
+      "en": "The flash of its lightning almost takes away sight, so intense is its light",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

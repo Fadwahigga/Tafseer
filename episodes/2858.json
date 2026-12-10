@@ -1,0 +1,67 @@
+{
+  "id": 2858,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:3",
+  "ayah_text_ar": "وَٱتَّخَذُوا۟ مِن دُونِهِۦٓ ءَالِهَةً لَّا يَخْلُقُونَ شَيْـًٔا وَهُمْ يُخْلَقُونَ وَلَا يَمْلِكُونَ لِأَنفُسِهِمْ ضَرًّا وَلَا نَفْعًا وَلَا يَمْلِكُونَ مَوْتًا وَلَا حَيَوٰةً وَلَا نُشُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:3, retrieved 2026-12-11.",
+  "translation_en": "But they have taken besides Him gods which create nothing, while they are created, and possess not for themselves any harm or benefit and possess not [power to cause] death or life or resurrection.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يخلقون شيئا وهم يخلقون | تفسير الفرقان (3)",
+  "title_en": "They create nothing and are created | Tafsir of Al-Furqan (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل بعضهم مما عملته أيديهم ... فأعظم أحكام العقل بطلان إلهيتها وفسادها وفساد عقل من اتخذها آلهة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "idols who could not even create the wing of a gnat, but were themselves created. ... that power belongs only to Allah, Who is the One Who gives life and death,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واتخذوا من دونه آلهة لا يخلقون شيئا وهم يخلقون، بل بعضها مما عملته أيديهم",
+      "en": "They took gods besides Him who create nothing and are themselves created, some made by their own hands",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تقدر على خلق جناح بعوضة",
+      "en": "Ibn Kathir: they cannot even create the wing of a gnat",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يملكون لأنفسهم ضرا ولا نفعا، ولا موتا ولا حياة ولا نشورا",
+      "en": "They have no power to harm or benefit themselves, nor over death, life or resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأعظم أحكام العقل بطلان إلهيتها وفساد عقل من اتخذها آلهة",
+      "en": "Reason's clearest verdict is that their divinity is false, and the minds that took them as gods corrupt",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

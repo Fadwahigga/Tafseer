@@ -1,0 +1,67 @@
+{
+  "id": 2844,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:53",
+  "ayah_text_ar": "۞ وَأَقْسَمُوا۟ بِٱللَّهِ جَهْدَ أَيْمَـٰنِهِمْ لَئِنْ أَمَرْتَهُمْ لَيَخْرُجُنَّ ۖ قُل لَّا تُقْسِمُوا۟ ۖ طَاعَةٌ مَّعْرُوفَةٌ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:53, retrieved 2026-12-11.",
+  "translation_en": "And they swear by Allāh their strongest oaths that if you ordered them, they would go forth [in Allāh's cause]. Say, \"Do not swear. [Such] obedience is known. Indeed, Allāh is [fully] Aware of that which you do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "طاعة معروفة | تفسير النور (53)",
+  "title_en": "Obedience is known | Tafsir of An-Nur (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى عن حالة المتخلفين عن الرسول صلى الله عليه وسلم في الجهاد من المنافقين ... أي: لا نحتاج إلى إقسامكم ولا إلى أعذاركم ... قد كنا نعرف منكم التثاقل والكسل من غير عذر ... فيجازيكم عليها أتم الجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:53, 24:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "it is known that your obedience is merely verbal and is not accompanied by action."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأقسموا بالله جهد أيمانهم لئن أمرتهم ليخرجن: المنافقون المتخلفون عن الجهاد",
+      "en": "They swore by Allah their strongest oaths that if you ordered them, they would go out: the hypocrites who stayed behind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل لا تقسموا طاعة معروفة: قيل: طاعتكم معلومة، قول بلا عمل",
+      "en": "Say: do not swear; obedience is known: it was said, your obedience is known to be words without action",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا نحتاج إلى أقسامكم وأعذاركم، قد عرفنا منكم التثاقل والكسل",
+      "en": "We need neither your oaths nor your excuses; your sluggishness and laziness are known",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله خبير بما تعملون فيجازيكم عليها",
+      "en": "Allah is aware of what you do and will repay you for it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

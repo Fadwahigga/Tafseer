@@ -1,0 +1,60 @@
+{
+  "id": 2836,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:45",
+  "ayah_text_ar": "وَٱللَّهُ خَلَقَ كُلَّ دَآبَّةٍ مِّن مَّآءٍ ۖ فَمِنْهُم مَّن يَمْشِى عَلَىٰ بَطْنِهِۦ وَمِنْهُم مَّن يَمْشِى عَلَىٰ رِجْلَيْنِ وَمِنْهُم مَّن يَمْشِى عَلَىٰٓ أَرْبَعٍ ۚ يَخْلُقُ ٱللَّهُ مَا يَشَآءُ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:45, retrieved 2026-12-11.",
+  "translation_en": "Allāh has created every [living] creature from water. And of them are those that move on their bellies, and of them are those that walk on two legs, and of them are those that walk on four. Allāh creates what He wills. Indeed, Allāh is over all things competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والله خلق كل دابة من ماء | تفسير النور (45)",
+  "title_en": "Every creature from water | Tafsir of An-Nur (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: مادتها كلها الماء ... فالمادة واحدة، ولكن الخلقة مختلفة ... فاختلافها -مع أن الأصل واحد- يدل على نفوذ مشيئة الله، وعموم قدرته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "like snakes and so on; ... like humans and birds; ... like cattle and all kinds of animals."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والله خلق كل دابة من ماء: فمادتها كلها الماء، والخلقة مختلفة",
+      "en": "Allah created every creature from water: water is the substance of all, while their forms differ",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمنهم من يمشي على بطنه كالحية، ومنهم من يمشي على رجلين كالإنسان والطير، ومنهم من يمشي على أربع كالأنعام",
+      "en": "Some move on their bellies like snakes, some on two legs like humans and birds, and some on four like cattle",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاختلافها مع أن الأصل واحد يدل على نفوذ مشيئة الله وعموم قدرته",
+      "en": "Their variety from a single origin shows Allah's will prevails and His power is total",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
