@@ -43,7 +43,7 @@ TAFSIRS = {
     "muyassar": dict(api_id=16, slug="ar-tafsir-muyassar", name_ar="التفسير الميسر",
                      name_en="Al-Tafsir al-Muyassar", author="King Fahd Complex"),
 }
-MIN_SOURCE_CHARS = 100
+MIN_SOURCE_CHARS = 90
 
 LINES_EXAMPLE = {
     "hook_ar": "طلب الهداية", "hook_en": "Asking for guidance",
