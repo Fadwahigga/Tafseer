@@ -30,13 +30,13 @@ DIR = os.path.join(ROOT, "surahs")
 # key: (surah, first ayah, last ayah, whole surah (so it opens with the Bismillah), titles)
 ITEMS = {
     "kahf": dict(surah=18, first=1, last=110, basmala=True,
-                 title_ar="سورة الكهف", title_en="Surah Al-Kahf", every="Friday"),
+                 title_ar="سورة الكهف", title_en="Surah Al-Kahf"),
     "mulk": dict(surah=67, first=1, last=30, basmala=True,
-                 title_ar="سورة الملك", title_en="Surah Al-Mulk", every="night"),
+                 title_ar="سورة الملك", title_en="Surah Al-Mulk"),
     "kursi": dict(surah=2, first=255, last=255, basmala=False,
-                  title_ar="آية الكرسي", title_en="Ayat al-Kursi", every="night"),
+                  title_ar="آية الكرسي", title_en="Ayat al-Kursi"),
     "baqarah_end": dict(surah=2, first=285, last=286, basmala=False,
-                        title_ar="خواتيم سورة البقرة", title_en="Last Two Ayat of Al-Baqarah", every="night"),
+                        title_ar="خواتيم سورة البقرة", title_en="Last Two Ayat of Al-Baqarah"),
 }
 
 

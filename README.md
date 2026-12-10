@@ -113,46 +113,37 @@ in the workflow so every description carries the CC BY-SA 4.0 statement.
 
 ## The Daily & Weekly Surahs playlist
 
-A third playlist, "سور يومية وأسبوعية | Daily & Weekly Surahs": a surah or passage recited in
-full, one slide per ayah (Uthmani text and the Saheeh International translation of the
-meanings) shown for exactly as long as its recitation, with the Bismillah first for a whole
-surah. No tafsir, so no writing and no gate: the text is fetched once from the Quran Foundation
-API and committed.
+A third playlist, "سور يومية وأسبوعية | Daily & Weekly Surahs" (`PLWs68PqCcLwE`): one video
+each of four surahs or passages, recited in full, one slide per ayah (Uthmani text and the
+Saheeh International translation of the meanings) shown for exactly as long as its
+recitation, with the Bismillah first for a whole surah. No tafsir, so no writing and no gate:
+the text is fetched once from the Quran Foundation API and committed.
 
-| Item | Ayat | When (Riyadh) |
-|---|---|---|
-| `kursi`, Ayat al-Kursi | 2:255 | every night, 7:30 PM |
-| `mulk`, Surah al-Mulk | 67:1-30 | every night, 10:30 PM |
-| `baqarah_end`, last two ayat of al-Baqarah | 2:285-286 | every night, midnight |
-| `kahf`, Surah al-Kahf | 18:1-110 | every Friday, 6 AM |
+| Item | Ayat | Title says | Source in the description |
+|---|---|---|---|
+| `kursi`, Ayat al-Kursi | 2:255 | before sleep | Sahih al-Bukhari 5010 |
+| `mulk`, Surah al-Mulk | 67:1-30 | read every night | an-Nasa'i, al-Kubra (6/179), hasan (al-Albani, Sahih at-Targhib 1475) |
+| `baqarah_end`, last two ayat of al-Baqarah | 2:285-286 | read at night | Sahih al-Bukhari 5009 |
+| `kahf`, Surah al-Kahf | 18:1-110 | read every Friday | al-Hakim, al-Bayhaqi, sahih (al-Albani, Sahih al-Jami' 6470) |
 
-Each upload of an item is recited by the next reciter in `surahs/reciters.json` (round N uses
-entry N - 1, wrapping), so each upload of an item differs from the ones before it until the list
-wraps: with 32 reciters that is after 32 nights for the nightly items and 32 weeks for al-Kahf.
-Every reciter in the list has every ayah on EveryAyah.com, checked with `make_surahs.py
-reciters`.
+The four were uploaded once, as round 1 (Abdul Rahman Al-Sudais), on 2026-12-10. The playlist
+first had nightly and Friday schedules with a new reciter each time; they were removed the
+same day in favour of one video per surah whose title says when it is read. The hadith texts,
+references and the channel's translations live in `WHEN` in `scripts/render_surahs.py`.
 
 - `surahs/<item>.json`: the text, written by `python scripts/make_surahs.py fetch`
-- `surahs/reciters.json`: the rotation (EveryAyah folder, Arabic and English name), edited by
-  hand; run `python scripts/make_surahs.py reciters` after any change
+- `surahs/reciters.json`: the reciters a round can pick (round N uses entry N - 1, wrapping);
+  every one has every ayah on EveryAyah.com, checked with `python scripts/make_surahs.py reciters`
 - `scripts/render_surahs.py ITEM ROUND OUT_DIR`: the MP4, metadata, tags and thumbnail
   (`out/surah_<item>_<round>.mp4`, `_thumb.jpg`: the title, the reciter, the series name, the
   lamp mark)
-- `.github/workflows/surahs.yml`: the four crons above, sharing the other workflows'
-  concurrency group; state in `state/surahs_next_<item>.txt` and `state/surahs_uploaded.txt`
-  (keys like `mulk-3`)
+- `.github/workflows/surahs.yml`: manual runs only (item and round), sharing the other
+  workflows' concurrency group, which holds one pending run, so start one only while nothing
+  else is queued; uploaded list in `state/surahs_uploaded.txt` (keys like `mulk-1`), so the
+  same round never uploads twice. A failed run opens a "Scheduled run failed: surahs <item>"
+  issue that closes itself on the next success.
 
-To switch it on: create the playlist on YouTube, put its id in `YOUTUBE_PLAYLIST_ID` in
-`surahs.yml`, set `UPLOAD_TO_YOUTUBE` to "true" with `YOUTUBE_PRIVACY` left "public", then run
-each item once by hand with the round empty and check the video. A manual run does not move the
-round, so that item's next scheduled run finds the round already uploaded, records it and moves
-on: nothing is doubled. Do not test with "private": the test video would stay private in the
-playlist as round 1. Until the flag is on, the crons render without uploading and the rounds do
-not move. Failures are handled as in the other two workflows: the round only moves after a
-successful upload, and a failed run opens a "Scheduled run failed: surahs <item>" issue that
-closes itself on the next success.
-
-Left out of the rotation on purpose: Warsh recordings (the text on screen is Hafs), mujawwad
+Left out of the reciter list on purpose: Warsh recordings (the text on screen is Hafs), mujawwad
 sets (al-Kahf would run for hours), Ali Jaber (his Bismillah file opens with the isti'adha, which
 the Bismillah slide does not show) and Muhammad Abdul Kareem (his first-ayah files appear to
 carry the Bismillah already, so it would be heard twice). Before adding a reciter, compare the

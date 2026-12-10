@@ -1,18 +1,14 @@
 name: Render and upload Daily & Weekly Surahs
 
-# The "سور يومية وأسبوعية | Daily & Weekly Surahs" playlist: Ayat al-Kursi, Surah al-Mulk and the
-# last two ayat of al-Baqarah every night, Surah al-Kahf every Friday morning, each upload recited
-# by the next reciter in surahs/reciters.json (32, wrapping), so uploads of the same item differ.
-# Each cron sits at least 90 minutes from the crons in render.yml and names.yml, and all three
-# workflows share one concurrency group so they never run at the same time (all commit to main).
+# The "سور يومية وأسبوعية | Daily & Weekly Surahs" playlist: one video each of Ayat al-Kursi,
+# Surah al-Mulk, the last two ayat of al-Baqarah and Surah al-Kahf, uploaded once (round 1) on
+# 2026-12-10. No schedule since then (decided 2026-12-10): one video per surah, and the titles say
+# when each is read. This manual button re-renders or uploads a round by hand; the round picks the
+# reciter from surahs/reciters.json. It shares the concurrency group of render.yml and names.yml,
+# which holds one pending run: start a manual run only while no other run is queued.
 # Order: pick item and round -> render -> save artifact -> upload to YouTube -> save state.
 # A failed run opens (or comments on) a "Scheduled run failed: surahs <item>" issue, closed on the next success.
 on:
-  schedule:
-    - cron: "30 16 * * *"   # 7:30 PM Riyadh, Ayat al-Kursi
-    - cron: "30 19 * * *"   # 10:30 PM Riyadh, Surah al-Mulk
-    - cron: "0 21 * * *"    # midnight Riyadh, last two ayat of al-Baqarah
-    - cron: "0 3 * * 5"     # 6 AM Riyadh on Friday, Surah al-Kahf
   workflow_dispatch:
     inputs:
       item:
@@ -68,20 +64,9 @@ jobs:
       - name: Pick item and round
         id: pick
         env:
-          SCHEDULE: ${{ github.event.schedule }}
-          INPUT_ITEM: ${{ github.event.inputs.item }}
+          ITEM: ${{ github.event.inputs.item }}
           INPUT_ROUND: ${{ github.event.inputs.round }}
         run: |
-          # A scheduled run knows which cron fired from github.event.schedule; keep this table in
-          # step with the crons above.
-          case "$SCHEDULE" in
-            "30 16 * * *") ITEM=kursi ;;
-            "30 19 * * *") ITEM=mulk ;;
-            "0 21 * * *")  ITEM=baqarah_end ;;
-            "0 3 * * 5")   ITEM=kahf ;;
-            "")            ITEM="$INPUT_ITEM" ;;
-            *) echo "No item for cron '$SCHEDULE'." >&2; exit 1 ;;
-          esac
           STATE="state/surahs_next_${ITEM}.txt"
           if [ -n "$INPUT_ROUND" ]; then R="$INPUT_ROUND"; else R="$(cat "$STATE")"; fi
           case "$R" in
@@ -89,7 +74,6 @@ jobs:
           esac
           echo "item=$ITEM" >> "$GITHUB_OUTPUT"
           echo "round=$R" >> "$GITHUB_OUTPUT"
-          echo "state=$STATE" >> "$GITHUB_OUTPUT"
           echo "stem=$(printf 'surah_%s_%03d' "$ITEM" "$R")" >> "$GITHUB_OUTPUT"
 
       - name: Render
@@ -123,14 +107,9 @@ jobs:
             "out/${{ steps.pick.outputs.stem }}_metadata.txt" \
             "${{ steps.pick.outputs.item }}-${{ steps.pick.outputs.round }}"
 
-      - name: Save state (uploaded list, and next round on scheduled runs that upload)
+      - name: Save state (uploaded list)
         if: success()
         run: |
-          # The round moves only when a scheduled run actually uploads, so with UPLOAD_TO_YOUTUBE
-          # "false" the crons render for checking without using up reciters.
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
-            echo $(( ${{ steps.pick.outputs.round }} + 1 )) > "${{ steps.pick.outputs.state }}"
-          fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add state/
@@ -176,7 +155,7 @@ jobs:
             gh issue comment "$NUM" --body "Failed again (round ${ROUND:-unknown}): $RUN"
           else
             gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
-              "The $ITEM run for round ${ROUND:-unknown} failed before its state was saved, so the next scheduled slot for $ITEM retries the same round. Nothing is skipped." \
+              "The $ITEM run for round ${ROUND:-unknown} failed; nothing was recorded, so running $ITEM round ${ROUND:-unknown} again by hand retries it." \
               "Run: $RUN" \
               "This issue closes itself when a run for $ITEM succeeds.")"
           fi

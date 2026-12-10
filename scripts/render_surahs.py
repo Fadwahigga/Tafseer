@@ -35,8 +35,42 @@ CREDITS_SEC = 6.0
 LOUDNORM = "loudnorm=I=-16:TP=-1.5:LRA=11"  # one level whatever the reciter's recording
 MAX_DESCRIPTION_BYTES = 4500  # upload_youtube.py cuts at 4900 silently; fail first
 DOWNLOAD_ATTEMPTS = 3
-EVERY = {"Friday": ("جديد كل جمعة", "a new recitation every Friday"),
-         "night": ("جديد كل ليلة", "a new recitation every night")}
+# When each item is read, for the title, the credits slide and the description, with the hadith
+# that says so and where it is graded. Checked 2026-12-10: the Bukhari texts against the
+# fawazahmed0 hadith edition (English: Muhsin Khan); the al-Kahf and al-Mulk gradings as given on
+# IslamQA 10700 and 26240. Their English renderings are the channel's translations.
+WHEN = {
+    "kahf": dict(
+        ar="تُقرأ كل جمعة", en="read every Friday",
+        hadith_ar="قال النبي ﷺ: «من قرأ سورة الكهف في يوم الجمعة أضاء له من النور ما بين الجمعتين»",
+        ref_ar="رواه الحاكم (2/399) والبيهقي (3/249)، وصححه الألباني في صحيح الجامع (6470)",
+        hadith_en='The Prophet (ﷺ) said: "Whoever reads Surah Al-Kahf on Friday, light will shine for him '
+                  'between the two Fridays" (the channel\'s translation)',
+        ref_en="Al-Hakim (2/399) and al-Bayhaqi (3/249); graded sahih by al-Albani, Sahih al-Jami' 6470"),
+    "mulk": dict(
+        ar="تُقرأ كل ليلة", en="read every night",
+        hadith_ar="عن ابن مسعود رضي الله عنه: «من قرأ تبارك الذي بيده الملك كل ليلة منعه الله بها من عذاب القبر»",
+        ref_ar="رواه النسائي في الكبرى (6/179)، وحسنه الألباني في صحيح الترغيب (1475)",
+        hadith_en='Ibn Mas\'ud said: "Whoever reads Tabarak alladhi biyadihil-mulk every night, Allah will protect '
+                  'him by it from the punishment of the grave" (the channel\'s translation)',
+        ref_en="An-Nasa'i, al-Kubra (6/179); graded hasan by al-Albani, Sahih at-Targhib 1475"),
+    "kursi": dict(
+        ar="قبل النوم", en="before sleep",
+        hadith_ar="«إذا أويت إلى فراشك فاقرأ آية الكرسي، لن يزال معك من الله حافظ، ولا يقربك شيطان حتى تصبح»، "
+                  "وقال النبي ﷺ: «صدقك وهو كذوب»",
+        ref_ar="صحيح البخاري (5010)، من حديث أبي هريرة رضي الله عنه",
+        hadith_en='"When you go to your bed, recite Ayat-al-Kursi, for then there will be a guard from Allah who '
+                  'will protect you all night long, and Satan will not be able to come near you till dawn." '
+                  'The Prophet (ﷺ) said: "He told you the truth although he is a liar"',
+        ref_en="Sahih al-Bukhari 5010, narrated by Abu Huraira: https://sunnah.com/bukhari:5010"),
+    "baqarah_end": dict(  # the hadith says "in a night", not every night
+        ar="تُقرأ في الليل", en="read at night",
+        hadith_ar="قال النبي ﷺ: «من قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه»",
+        ref_ar="صحيح البخاري (5009)، من حديث أبي مسعود رضي الله عنه",
+        hadith_en='The Prophet (ﷺ) said: "If somebody recited the last two Verses of Surat Al-Baqara at night, '
+                  'that will be sufficient for him"',
+        ref_en="Sahih al-Bukhari 5009, narrated by Abu Mas'ud: https://sunnah.com/bukhari:5009"),
+}
 
 
 def load(item, rnd):
@@ -96,9 +130,9 @@ def slide_credits(it, rec):
     y = R.draw_en(d, f"Translation of the meanings: {it['translation_edition']}", y + 6, 34, R.MUTED)
     y = R.draw_en(d, R.CREDIT_EN, y + 30, 36, R.GOLD)
     y = R.draw_ar(d, R.CREDIT_AR, y + 6, 42, R.GOLD)
-    ev_ar, ev_en = EVERY[it["every"]]
-    y = R.draw_ar(d, f"{SERIES_AR}، {ev_ar}", R.H - 220, 44, R.WHITE)
-    R.draw_en(d, f"{SERIES_EN}, {ev_en}", y + 4, 32, R.MUTED)
+    w = WHEN[it["key"]]
+    y = R.draw_ar(d, f"{it['title_ar']} {w['ar']}", R.H - 220, 44, R.WHITE)
+    R.draw_en(d, f"{it['title_en']}, {w['en']}", y + 4, 32, R.MUTED)
     return img
 
 
@@ -183,7 +217,10 @@ def fetch_ayah_wavs(it, rec, work):
 
 
 def title(it, rec):
-    t = f"{it['title_ar']} | {rec['name_ar']} | {it['title_en']}, {rec['name_en']}"
+    w = WHEN[it["key"]]
+    t = f"{it['title_ar']} {w['ar']} | {rec['name_ar']} | {it['title_en']}, {w['en']}"
+    if len(t) > 100:  # long reciter names on al-Baqarah; the description still says when
+        t = f"{it['title_ar']} {w['ar']} | {rec['name_ar']} | {it['title_en']}"
     if len(t) > 100:
         raise SystemExit(f"Title is {len(t)} characters, over YouTube's 100: {t}")
     return t
@@ -191,16 +228,16 @@ def title(it, rec):
 
 def build_metadata(it, rec):
     ref = ayah_ref(it)
-    ev_ar, ev_en = EVERY[it["every"]]
+    w = WHEN[it["key"]]
     link = f"https://quran.com/{it['surah']}" if it["basmala"] else f"https://quran.com/{ref.replace(':', '/')}"
-    span = "the whole surah" if it["basmala"] else f"ayat {ref}"
+    span = "the whole surah" if it["basmala"] else f"{'ayah' if it['first'] == it['last'] else 'ayat'} {ref}"
     body = [title(it, rec), "",
             f"{it['title_ar']} كاملة بصوت القارئ {rec['name_ar']}، مع ترجمة معانيها إلى الإنجليزية" if it["basmala"]
             else f"{it['title_ar']} بصوت القارئ {rec['name_ar']}، مع ترجمة معانيها إلى الإنجليزية",
             f"{it['title_en']} ({span}) recited by {rec['name_en']}, with the English translation of the meanings",
             f"{it['surah_name_en']} {ref}: {link}", "",
-            f"{SERIES_AR}: {ev_ar}، وكل مرة بصوت قارئ مختلف",
-            f"{SERIES_EN}: {ev_en}, each time by a different reciter", "",
+            f"{it['title_ar']} {w['ar']}:", w["hadith_ar"], w["ref_ar"], "",
+            f"{it['title_en']}, {w['en']}:", w["hadith_en"], w["ref_en"], "",
             f"Recitation: {rec['name_en']} (EveryAyah.com)",
             f"Translation of the meanings: {it['translation_edition']}",
             R.CREDIT_EN, "",
