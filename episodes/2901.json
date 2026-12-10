@@ -1,0 +1,60 @@
+{
+  "id": 2901,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:46",
+  "ayah_text_ar": "ثُمَّ قَبَضْنَـٰهُ إِلَيْنَا قَبْضًا يَسِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:46, retrieved 2026-12-11.",
+  "translation_en": "Then We [retract and] hold it with Us for a brief grasp.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم قبضناه إلينا قبضا يسيرا | تفسير الفرقان (46)",
+  "title_en": "Then We withdraw it gently | Tafsir of Al-Furqan (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "فكلما ارتفعت الشمس تقلص الظل شيئا فشيئا ... من أدل دليل على قدرة الله وعظمته وكمال رحمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:45, 25:46, 25:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "until there is no shade left on earth except under a roof or a tree,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم قبضناه إلينا قبضا يسيرا: كلما ارتفعت الشمس تقلص الظل شيئا فشيئا",
+      "en": "Then We draw it back to Us gently: as the sun rises, the shade shrinks little by little",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال السدي: قبضا خفيا حتى لا يبقى ظل إلا تحت سقف أو شجرة",
+      "en": "As Suddi said: a hidden withdrawal until no shade is left except under a roof or tree",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتوالي الظل والشمس وتعاقب الليل والنهار من أدل دليل على قدرة الله ورحمته",
+      "en": "The succession of shade and sun, night and day, is among the clearest proofs of Allah's power and mercy",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

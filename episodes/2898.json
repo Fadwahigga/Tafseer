@@ -1,0 +1,60 @@
+{
+  "id": 2898,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:43",
+  "ayah_text_ar": "أَرَءَيْتَ مَنِ ٱتَّخَذَ إِلَـٰهَهُۥ هَوَىٰهُ أَفَأَنتَ تَكُونُ عَلَيْهِ وَكِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:43, retrieved 2026-12-11.",
+  "translation_en": "Have you seen the one who takes as his god his own desire? Then would you be responsible for him?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من اتخذ إلهه هواه | تفسير الفرقان (43)",
+  "title_en": "One who takes his desire as his god | Tafsir of Al-Furqan (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لست عليه بمسيطر مسلط بل إنما أنت منذر، وقد قمت بوظيفتك وحسابه على الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:41, 25:42, 25:43, 25:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "whatever he admires and sees as good in his own desires becomes his religion and his way. ... During the Jahiliyyah, a man would worship a white rock for a while, then if he saw another that looked better, he would worship that and leave the first."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرأيت من اتخذ إلهه هواه: ابن كثير: ما استحسنه من هواه صار دينه ومذهبه",
+      "en": "Have you seen one who takes his desire as his god? Ibn Kathir said, whatever he likes becomes his religion and way",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: كان الرجل في الجاهلية يعبد الحجر الأبيض زمانا، فإذا رأى غيره أحسن منه عبده وترك الأول",
+      "en": "Ibn Abbas said: in the time of ignorance a man would worship a white stone, then if he saw a better one he would worship it and leave the first",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفأنت تكون عليه وكيلا: لست عليه بمسيطر، إنما أنت منذر وحسابه على الله",
+      "en": "Would you then be his guardian? You have no control over him; you are only a warner, and his reckoning is with Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2908,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:53",
+  "ayah_text_ar": "۞ وَهُوَ ٱلَّذِى مَرَجَ ٱلْبَحْرَيْنِ هَـٰذَا عَذْبٌ فُرَاتٌ وَهَـٰذَا مِلْحٌ أُجَاجٌ وَجَعَلَ بَيْنَهُمَا بَرْزَخًا وَحِجْرًا مَّحْجُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:53, retrieved 2026-12-11.",
+  "translation_en": "And it is He who has released [simultaneously] the two seas [i.e., bodies of water], one fresh and sweet and one salty and bitter, and He placed between them a barrier and prohibiting partition.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعل بينهما برزخا | تفسير الفرقان (53)",
+  "title_en": "A barrier between the two seas | Tafsir of Al-Furqan (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "البحر العذب وهي الأنهار السارحة على وجه الأرض ... أي: حاجزا يحجز من اختلاط أحدهما بالآخر فتذهب المنفعة المقصودة منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:51, 25:52, 25:53, 25:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "for nowhere in creation is there a sea which is fresh and sweet. ... Its water is pure and its dead are lawful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهو الذي مرج البحرين: هذا عذب فرات وهذا ملح أجاج",
+      "en": "It is He who released the two seas: one sweet and fresh, the other salty and bitter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العذب كالأنهار والعيون والآبار، إذ ليس في الخلق بحر عذب",
+      "en": "Ibn Kathir: the sweet water is rivers, springs and wells, for there is no sweet sea in creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعل بينهما برزخا وحجرا محجورا: حاجزا حصينا يمنع اختلاطهما فتذهب المنفعة",
+      "en": "He placed between them a barrier and a sealed partition: a firm divide that stops them mixing and losing their benefit",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسئل النبي ﷺ عن ماء البحر فقال: هو الطهور ماؤه الحل ميتته",
+      "en": "The Prophet was asked about seawater and said: its water is pure and its dead are lawful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

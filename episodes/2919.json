@@ -1,0 +1,60 @@
+{
+  "id": 2919,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:64",
+  "ayah_text_ar": "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَـٰمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:64, retrieved 2026-12-11.",
+  "translation_en": "And those who spend [part of] the night to their Lord prostrating and standing [in prayer]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يبيتون لربهم سجدا وقياما | تفسير الفرقان (64)",
+  "title_en": "Spending the night prostrating and standing | Tafsir of Al-Furqan (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يكثرون من صلاة الليل مخلصين فيها لربهم متذللين له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:63, 25:64, 25:65, 25:66, 25:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then Allah says that their nights are the best of nights, ... meaning, worshipping and obeying Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين يبيتون لربهم سجدا وقياما: يكثرون من صلاة الليل مخلصين متذللين",
+      "en": "Those who spend the night prostrating and standing for their Lord: praying much at night, sincere and humble",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليلهم خير الليالي، كما قال: كانوا قليلا من الليل ما يهجعون",
+      "en": "Ibn Kathir: their nights are the best of nights, as He said: they used to sleep but little of the night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "سجدا وقياما: عابدين لربهم مطيعين له، كما قال: تتجافى جنوبهم عن المضاجع",
+      "en": "Prostrating and standing: worshipping and obeying their Lord, as He said: their sides forsake their beds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

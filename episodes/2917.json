@@ -1,0 +1,68 @@
+{
+  "id": 2917,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:62",
+  "ayah_text_ar": "وَهُوَ ٱلَّذِى جَعَلَ ٱلَّيْلَ وَٱلنَّهَارَ خِلْفَةً لِّمَنْ أَرَادَ أَن يَذَّكَّرَ أَوْ أَرَادَ شُكُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:62, retrieved 2026-12-11.",
+  "translation_en": "And it is He who has made the night and the day in succession for whoever desires to remember or desires gratitude.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل الليل والنهار خلفة | تفسير الفرقان (62)",
+  "title_en": "Night and day in succession | Tafsir of Al-Furqan (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يذهب أحدهما فيخلفه الآخر، هكذا أبدا لا يجتمعان ولا يرتفعان ... فمن فاته ورده من أحدهما أدركه في الآخر ... فوظائف الطاعات بمنزلة سقي الإيمان الذي يمده فلولا ذلك لذوى غرس الإيمان ويبس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:61, 25:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "So whoever misses an act of worship during the night can make it up during the day, ... Allah spreads forth His Hand at night for the one who has done evil during the day to repent,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهو الذي جعل الليل والنهار خلفة: يذهب أحدهما فيخلفه الآخر، لا يجتمعان ولا يرتفعان",
+      "en": "It is He who made night and day succeed each other: one goes and the other follows, never together, never both gone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لمن أراد أن يذكر أو أراد شكورا: من فاته ورده في أحدهما أدركه في الآخر",
+      "en": "For whoever wants to remember or be grateful: whoever misses his worship in one makes it up in the other",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: إن الله يبسط يده بالليل ليتوب مسيء النهار، ويبسط يده بالنهار ليتوب مسيء الليل",
+      "en": "In the hadith: Allah extends His hand at night for the one who erred by day to repent, and by day for the one who erred by night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ووظائف الطاعات بمنزلة سقي الإيمان، ولولا ذلك لذوى غرسه ويبس",
+      "en": "Regular acts of obedience water faith; without them its seedling would wither and dry",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

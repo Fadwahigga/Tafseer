@@ -1,0 +1,67 @@
+{
+  "id": 2905,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:50",
+  "ayah_text_ar": "وَلَقَدْ صَرَّفْنَـٰهُ بَيْنَهُمْ لِيَذَّكَّرُوا۟ فَأَبَىٰٓ أَكْثَرُ ٱلنَّاسِ إِلَّا كُفُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:50, retrieved 2026-12-11.",
+  "translation_en": "And We have certainly distributed it among them that they might be reminded, but most of the people refuse except disbelief.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد صرفناه بينهم ليذكروا | تفسير الفرقان (50)",
+  "title_en": "We distributed it among them | Tafsir of Al-Furqan (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "أبي أكثر الخلق إلا كفورا، لفساد أخلاقهم وطبائعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:48, 25:49, 25:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "There is a reason and great wisdom behind this. ... One year does not have more rain than another, but Allah distributes the rain as He wills. ... This refers to those who say that rain comes because of such and such a star."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد صرفناه بينهم ليذكروا: ابن كثير: يمطر هذه الأرض دون تلك لحكمة بالغة",
+      "en": "We distributed it among them that they may remember: Ibn Kathir said, rain falls on one land and not another, for great wisdom",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس وابن مسعود: ما عام بأمطر من عام، ولكن الله يصرفه حيث يشاء",
+      "en": "Ibn Abbas and Ibn Masud said: no year has more rain than another, but Allah distributes it as He wills",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأبى أكثر الناس إلا كفورا، لفساد أخلاقهم وطبائعهم",
+      "en": "Yet most people refuse all but ingratitude, from the corruption of their character",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال عكرمة: هم الذين يقولون مطرنا بنوء كذا، كما في صحيح مسلم: أصبح من عبادي مؤمن بي وكافر",
+      "en": "Ikrimah said: those who say the rain came from such a star; as in Sahih Muslim: some of My servants became believers in Me and some disbelievers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

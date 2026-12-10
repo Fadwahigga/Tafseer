@@ -1,0 +1,60 @@
+{
+  "id": 2899,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:44",
+  "ayah_text_ar": "أَمْ تَحْسَبُ أَنَّ أَكْثَرَهُمْ يَسْمَعُونَ أَوْ يَعْقِلُونَ ۚ إِنْ هُمْ إِلَّا كَٱلْأَنْعَـٰمِ ۖ بَلْ هُمْ أَضَلُّ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:44, retrieved 2026-12-11.",
+  "translation_en": "Or do you think that most of them hear or reason? They are not except like livestock. Rather, they are [even] more astray in [their] way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هم إلا كالأنعام بل هم أضل | تفسير الفرقان (44)",
+  "title_en": "Like cattle, or further astray | Tafsir of Al-Furqan (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالأنعام السائمة التي لا تسمع إلا دعاء ونداء ... لأن الأنعام يهديها راعيها فتهتدي وتعرف طريق هلاكها فتجتنبه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:41, 25:42, 25:43, 25:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "Cattle only do what they were created to do, but these people were created to worship Allah Alone"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم تحسب أن أكثرهم يسمعون أو يعقلون: إن هم إلا كالأنعام، لا تسمع إلا دعاء ونداء",
+      "en": "Do you think most of them hear or reason? They are only like cattle, which hear nothing but calls and cries",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل هم أضل، لأن الأنعام يهديها راعيها فتهتدي، وتعرف طريق هلاكها فتجتنبه",
+      "en": "Rather further astray: cattle follow their herder and know the path to ruin and avoid it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأنعام تفعل ما خلقت له، وهؤلاء خلقوا لعبادة الله وحده فأشركوا",
+      "en": "Ibn Kathir: cattle do what they were made for, but these were made to worship Allah alone and associated others with Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

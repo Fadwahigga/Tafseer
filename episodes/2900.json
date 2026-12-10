@@ -1,0 +1,60 @@
+{
+  "id": 2900,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:45",
+  "ayah_text_ar": "أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ ٱلظِّلَّ وَلَوْ شَآءَ لَجَعَلَهُۥ سَاكِنًا ثُمَّ جَعَلْنَا ٱلشَّمْسَ عَلَيْهِ دَلِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:45, retrieved 2026-12-11.",
+  "translation_en": "Have you not considered your Lord - how He extends the shadow, and if He willed, He could have made it stationary? Then We made the sun for it an indication.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف مد الظل | تفسير الفرقان (45)",
+  "title_en": "How He extends the shadow | Tafsir of Al-Furqan (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلولا وجود الشمس لما عرف الظل فإن الضد يعرف بضده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:45, 25:46, 25:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "This refers to the period from the beginning of the dawn until the sun rises. ... meaning, immobile, never changing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم تر إلى ربك كيف مد الظل: قال ابن عباس وجماعة: ما بين طلوع الفجر إلى طلوع الشمس",
+      "en": "Have you not seen how your Lord extends the shadow: Ibn Abbas and others said, from dawn until sunrise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو شاء لجعله ساكنا: دائما لا يتغير",
+      "en": "Had He willed He would have made it still: fixed and unchanging",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم جعلنا الشمس عليه دليلا: فلولا الشمس لما عرف الظل، فإن الضد يعرف بضده",
+      "en": "Then We made the sun its guide: without the sun, shade would not be known, for a thing is known by its opposite",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

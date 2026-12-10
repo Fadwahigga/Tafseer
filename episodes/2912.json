@@ -1,0 +1,60 @@
+{
+  "id": 2912,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:57",
+  "ayah_text_ar": "قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ إِلَّا مَن شَآءَ أَن يَتَّخِذَ إِلَىٰ رَبِّهِۦ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:57, retrieved 2026-12-11.",
+  "translation_en": "Say, \"I do not ask of you for it any payment - only that whoever wills might take to his Lord a way.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أسألكم عليه من أجر | تفسير الفرقان (57)",
+  "title_en": "I ask you no payment | Tafsir of Al-Furqan (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "حتى يمنعهم ذلك من اتباعك ويتكلفون من الغرامة ... وليس أيضا أجرا لي عليكم وإنما هو راجع لمصلحتكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:55, 25:56, 25:57, 25:58, 25:59, 25:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "I do not ask for any reward from your wealth; I am only doing this for the sake of Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل ما أسألكم عليه من أجر: ابن كثير: لا أطلب على البلاغ أجرا من أموالكم، إنما أفعله ابتغاء وجه الله",
+      "en": "Say: I ask you no payment for it: Ibn Kathir said, I seek no reward from your wealth for conveying it; I do it for Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حتى لا يمنعهم ذلك من اتباعك ويتكلفون الغرامة",
+      "en": "So that cost does not keep them from following you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا من شاء أن يتخذ إلى ربه سبيلا: من أنفق في مرضاة ربه، فذلك لمصلحته لا أجرا للرسول",
+      "en": "Except whoever wills to take a way to his Lord: whoever spends for his Lord's pleasure does it for his own good, not as a fee",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2895,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:40",
+  "ayah_text_ar": "وَلَقَدْ أَتَوْا۟ عَلَى ٱلْقَرْيَةِ ٱلَّتِىٓ أُمْطِرَتْ مَطَرَ ٱلسَّوْءِ ۚ أَفَلَمْ يَكُونُوا۟ يَرَوْنَهَا ۚ بَلْ كَانُوا۟ لَا يَرْجُونَ نُشُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:40, retrieved 2026-12-11.",
+  "translation_en": "And they have already come upon the town which was showered with a rain of evil [i.e., stones]. So have they not seen it? But they are not expecting resurrection.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل كانوا لا يرجون نشورا | تفسير الفرقان (40)",
+  "title_en": "They did not expect resurrection | Tafsir of Al-Furqan (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "يمرون عليهم مصبحين وبالليل في أسفارهم ... فلا يرجون لقاء ربهم ولا يخشون نكاله فلذلك استمروا على عنادهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:35, 25:36, 25:37, 25:38, 25:39, 25:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "refers to the town of the people of Lut, ... the disbelievers who passed by it did not learn any lesson, because they did not expect any resurrection,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أتوا على القرية التي أمطرت مطر السوء: قرية قوم لوط، أهلكت بالقلب وحجارة السجيل",
+      "en": "They have passed by the town that was rained an evil rain: the town of Lut's people, overturned and struck with stones of baked clay",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يمرون عليها مصبحين وبالليل في أسفارهم",
+      "en": "They pass by it morning and night on their journeys",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفلم يكونوا يرونها بل كانوا لا يرجون نشورا: ابن كثير: لم يعتبروا لأنهم لا يرجون بعثا",
+      "en": "Have they not seen it? Rather they expected no resurrection: Ibn Kathir said, they took no lesson because they expected no rising",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يرجون لقاء ربهم ولا يخشون نكاله، فلذلك استمروا على عنادهم",
+      "en": "They neither hoped to meet their Lord nor feared His punishment, so they persisted in their stubbornness",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2913,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:58",
+  "ayah_text_ar": "وَتَوَكَّلْ عَلَى ٱلْحَىِّ ٱلَّذِى لَا يَمُوتُ وَسَبِّحْ بِحَمْدِهِۦ ۚ وَكَفَىٰ بِهِۦ بِذُنُوبِ عِبَادِهِۦ خَبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:58, retrieved 2026-12-11.",
+  "translation_en": "And rely upon the Ever-Living who does not die, and exalt [Allāh] with His praise. And sufficient is He to be, with the sins of His servants, [fully] Aware -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتوكل على الحي الذي لا يموت | تفسير الفرقان (58)",
+  "title_en": "Rely on the Ever Living who does not die | Tafsir of Al-Furqan (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي له الحياة الكاملة المطلقة ... يعلمها ويجازي عليها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:55, 25:56, 25:57, 25:58, 25:59, 25:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "He will be sufficient for you and will be your helper and supporter, and will cause you to prevail. ... combine praising Him with glorifying Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتوكل على الحي الذي لا يموت: الذي له الحياة الكاملة المطلقة",
+      "en": "Rely on the Ever Living who does not die: whose life is perfect and absolute",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فهو الذي يكفيك وينصرك ويظهرك",
+      "en": "Ibn Kathir: He will suffice you, help you and make you prevail",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسبح بحمده: اجمع بين التسبيح والتحميد، وكان ﷺ يقول: سبحانك اللهم وبحمدك",
+      "en": "And glorify Him with praise: combine glorifying and praising; he used to say, glory be to You, O Allah, and with Your praise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكفى به بذنوب عباده خبيرا: يعلمها ويجازي عليها",
+      "en": "He suffices as fully aware of His servants' sins: He knows them and will repay them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

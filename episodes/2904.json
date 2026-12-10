@@ -1,0 +1,60 @@
+{
+  "id": 2904,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:49",
+  "ayah_text_ar": "لِّنُحْـِۧىَ بِهِۦ بَلْدَةً مَّيْتًا وَنُسْقِيَهُۥ مِمَّا خَلَقْنَآ أَنْعَـٰمًا وَأَنَاسِىَّ كَثِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:49, retrieved 2026-12-11.",
+  "translation_en": "That We may bring to life thereby a dead land and give it as drink to those We created of numerous livestock and men.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لنحيي به بلدة ميتا | تفسير الفرقان (49)",
+  "title_en": "To revive a dead land | Tafsir of Al-Furqan (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: نسقيكموه أنتم وأنعامكم ... هو الذي يستحق أن يعبد وحده ولا يشرك معه غيره؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:48, 25:49, 25:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, a land that waited a long time for rain."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لنحيي به بلدة ميتا: ابن كثير: أرضا طال انتظارها للمطر، فإذا جاءها اهتزت وكسيت أنواع الزهر",
+      "en": "To revive a dead land with it: Ibn Kathir said, a land long waiting for rain, which, when it comes, stirs to life and is clothed in flowers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونسقيه مما خلقنا أنعاما وأناسي كثيرا: نسقيكموه أنتم وأنعامكم",
+      "en": "And give it as drink to many of the cattle and people We created: you and your livestock",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أليس الذي أنزل ماء مباركا فيه رزق العباد وبهائمهم هو المستحق للعبادة وحده",
+      "en": "Is not the One who sent blessed water, the provision of people and their animals, alone worthy of worship",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
