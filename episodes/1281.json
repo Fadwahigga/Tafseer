@@ -1,0 +1,61 @@
+{
+  "id": 1281,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:46",
+  "ayah_text_ar": "۞ وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ لَأَعَدُّوا۟ لَهُۥ عُدَّةً وَلَـٰكِن كَرِهَ ٱللَّهُ ٱنۢبِعَاثَهُمْ فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟ مَعَ ٱلْقَـٰعِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:46, retrieved 2026-12-10.",
+  "translation_en": "And if they had intended to go forth, they would have prepared for it [some] preparation. But Allāh disliked their being sent, so He kept them back, and they were told, \"Remain [behind] with those who remain.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف يعرف العذر الصادق من الكاذب؟ | تفسير التوبة (46)",
+  "title_en": "How is a true excuse told from a false one? | Tafsir of At-Tawbah (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن العذر هو المانع الذي يمنع إذا بذل العبد وسعه، وسعى في أسباب الخروج، ثم منعه مانع شرعي ... ولكن لما لم يعدوا له عدة، علم أنهم ما أرادوا الخروج ... من النساء والمعذورين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:46, 9:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "as a part of what was decreed for them not that He legislated that they stay behind."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يبين تعالى أن المنافقين المتخلفين ظهر منهم ما يبين أنهم ما قصدوا الخروج للجهاد، وأن أعذارهم باطلة، فإن العذر هو المانع الذي يمنع إذا بذل العبد وسعه وسعى في أسباب الخروج ثم منعه مانع شرعي.",
+      "en": "Allah shows that the hypocrites who stayed behind gave clear signs that they never intended to go out for jihad, and that their excuses are void; a valid excuse is a bar that stops a man after he has done his utmost and prepared to go, and then a lawful obstacle prevents him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو أرادوا الخروج لأعدوا له عدة أي لاستعدوا وعملوا ما يمكنهم من الأسباب، ولكن لما لم يعدوا له عدة علم أنهم ما أرادوا الخروج.",
+      "en": "Had they intended to go out they would have made preparation for it, readying themselves and taking what means they could; since they made no preparation, it was known that they never intended to go.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن كره الله انبعاثهم معكم فثبطهم قدرا وقضاء، وإن كان قد أمرهم وحثهم على الخروج وجعلهم مقتدرين عليه، ولكن بحكمته ما أراد إعانتهم بل خذلهم؛ وقيل اقعدوا مع القاعدين من النساء والمعذورين.",
+      "en": "But Allah disliked their being sent with you, so He held them back by His decree, though He had commanded and urged them to go and made them able; in His wisdom He chose not to help them but forsook them; and it was said: stay with those who stay, the women and the excused.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

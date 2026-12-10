@@ -1,0 +1,67 @@
+{
+  "id": 1293,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:58",
+  "ayah_text_ar": "وَمِنْهُم مَّن يَلْمِزُكَ فِى ٱلصَّدَقَـٰتِ فَإِنْ أُعْطُوا۟ مِنْهَا رَضُوا۟ وَإِن لَّمْ يُعْطَوْا۟ مِنْهَآ إِذَا هُمْ يَسْخَطُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:58, retrieved 2026-12-10.",
+  "translation_en": "And among them are some who criticize you concerning the [distribution of] charities. If they are given from them, they approve; but if they are not given from them, at once they become angry.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يلمز النبي في قسمة الصدقات؟ | تفسير التوبة (58)",
+  "title_en": "Who faults the Prophet over the division of alms? | Tafsir of At-Tawbah (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "وليس انتقادهم فيها وعيبهم لقصد صحيح، ولا لرأي رجيح، وإنما مقصودهم أن يعطوا منها ... لا يؤمن أحدكم حتى يكون هواه تبعا لما جئت به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:58, 9:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "Woe to you! Who would be fair to you after me then ... Beware of this man and his likes! ... Hurqus protested against the Prophet's division of the war spoils of Hunayn ... I would have become a loser and a failure if I was not fair!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن هؤلاء المنافقين من يعيبك في قسمة الصدقات وينتقد عليك فيها، وليس انتقادهم وعيبهم لقصد صحيح ولا لرأي رجيح، وإنما مقصودهم أن يعطوا منها؛ فإن أعطوا منها رضوا وإن لم يعطوا منها إذا هم يسخطون.",
+      "en": "Among these hypocrites are some who fault you over the division of the alms and criticise you for it, not out of a sound aim or weighty judgment, but only because they want a share; if they are given from them they are pleased, and if not, at once they are angry.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: جاء أعرابي حديث عهد بالإسلام إلى النبي وهو يقسم ذهبا وفضة فقال: يا محمد، إن كان الله أمرك أن تعدل فما عدلت، فقال: ويلك فمن ذا الذي يعدل عليك بعدي؟ ثم قال: احذروا هذا وأشباهه.",
+      "en": "Qatadah said: a bedouin new to Islam came to the Prophet as he divided gold and silver and said: Muhammad, if Allah commanded you to be fair you have not been fair; he said: woe to you, who then would be fair to you after me? Then he said: beware of this man and his like.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن أبي سعيد أن ذا الخويصرة قال للنبي في قسم غنائم حنين: اعدل فإنك لم تعدل، فقال: لقد خبت وخسرت إن لم أكن أعدل، ثم قال: يخرج من ضئضئ هذا قوم يمرقون من الدين مروق السهم من الرمية.",
+      "en": "Abu Said tells that Dhul-Khuwaysirah said to the Prophet over the spoils of Hunayn: be fair, for you have not been fair; he said: I would be lost and ruined were I not fair; then: from this man's loins will come a people who shoot out of the religion as an arrow through its game.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه حالة لا تنبغي للعبد أن يكون رضاه وغضبه تابعا لهوى نفسه الدنيوي وغرضه الفاسد، بل الذي ينبغي أن يكون هواه تبعا لمرضاة ربه، كما قال النبي: لا يؤمن أحدكم حتى يكون هواه تبعا لما جئت به.",
+      "en": "This is a state unfit for a servant, that his pleasure and anger follow his worldly desire and corrupt purpose; rather his desire should follow his Lord's pleasure, as the Prophet said: none of you believes until his desire follows what I have brought.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

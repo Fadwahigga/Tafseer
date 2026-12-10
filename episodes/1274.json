@@ -1,0 +1,62 @@
+{
+  "id": 1274,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:39",
+  "ayah_text_ar": "إِلَّا تَنفِرُوا۟ يُعَذِّبْكُمْ عَذَابًا أَلِيمًا وَيَسْتَبْدِلْ قَوْمًا غَيْرَكُمْ وَلَا تَضُرُّوهُ شَيْـًٔا ۗ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:39, retrieved 2026-12-10.",
+  "translation_en": "If you do not go forth, He will punish you with a painful punishment and will replace you with another people, and you will not harm Him at all. And Allāh is over all things competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما عقوبة من قعد عن النفير حين يستنفر؟ | تفسير التوبة (39)",
+  "title_en": "What awaits the one who stays home when called to march? | Tafsir of At-Tawbah (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "من كبائر الذنوب الموجبة لأشد العقاب ... ولا أعان إخوانه المسلمين على عدوهم الذي يريد أن يستأصلهم ويمحق دينهم ... فإنه تعالى متكفل بنصر دينه وإعلاء كلمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:38, 9:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah witheld rain from coming down on them, and this was their torment. ... who will give aid to His Prophet and establish his religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا تنفروا يعذبكم عذابا أليما في الدنيا والآخرة، فإن عدم النفير حال الاستنفار من كبائر الذنوب الموجبة لأشد العقاب؛ قال ابن عباس: استنفر النبي قوما من العرب فتثاقلوا، فحبس الله عنهم المطر.",
+      "en": "If you do not go forth He will punish you painfully, for failing to march when called is among the gravest sins, deserving the harshest punishment; Ibn Abbas said: the Prophet called some Arabs to march and they lagged, so Allah withheld the rain from them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن المتخلف قد عصى الله وارتكب لنهيه، ولم يساعد على نصر دين الله ولا ذب عن كتابه وشرعه، ولا أعان إخوانه المسلمين على عدوهم الذي يريد أن يستأصلهم ويمحق دينهم، وربما اقتدى به غيره من ضعفاء الإيمان.",
+      "en": "The one who stays behind has disobeyed Allah and done what He forbade; he gave no help to Allah's religion, did not defend His Book and Law, and did not aid his Muslim brothers against an enemy bent on uprooting them and their religion; others weak in faith may even follow him.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويستبدل قوما غيركم ثم لا يكونوا أمثالكم، ينصرون نبيه ويقيمون دينه؛ ولا تضروه شيئا فإنه متكفل بنصر دينه وإعلاء كلمته، سواء امتثلتم أمره أو ألقيتموه وراءكم ظهريا؛ والله على كل شيء قدير.",
+      "en": "And He will replace you with another people who will not be like you, who will aid His Prophet and establish his religion; you cannot harm Him at all, for He has undertaken to make His religion prevail whether you obey or cast His command behind you; Allah is able over all things.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

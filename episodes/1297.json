@@ -1,0 +1,61 @@
+{
+  "id": 1297,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:62",
+  "ayah_text_ar": "يَحْلِفُونَ بِٱللَّهِ لَكُمْ لِيُرْضُوكُمْ وَٱللَّهُ وَرَسُولُهُۥٓ أَحَقُّ أَن يُرْضُوهُ إِن كَانُوا۟ مُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:62, retrieved 2026-12-10.",
+  "translation_en": "They swear by Allāh to you [Muslims] to satisfy you. But Allāh and His Messenger are more worthy for them to satisfy, if they were to be believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الأحق أن يرضى: الناس أم الله ورسوله؟ | تفسير التوبة (62)",
+  "title_en": "Whose pleasure comes first: people's, or Allah's? | Tafsir of At-Tawbah (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأن المؤمن لا يقدم شيئا على رضا ربه ورضا رسوله ... فدل هذا على انتفاء إيمانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:62, 9:63",
+      "retrieved": "2026-12-10",
+      "excerpt": "By Allah! What Muhammad says is true and you are worse than a donkey! ... O Allah! Assert the truth of the truthful and expose the lies of the liar."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحلفون بالله لكم ليرضوكم فيتبرؤوا مما صدر منهم من الأذية، فغايتهم أن ترضوا عليهم؛ والله ورسوله أحق أن يرضوه إن كانوا مؤمنين، لأن المؤمن لا يقدم شيئا على رضا ربه ورضا رسوله، فدل هذا على انتفاء إيمانهم.",
+      "en": "They swear by Allah to you to please you, disowning the hurt that came from them, their whole aim being your approval; yet Allah and His Messenger have more right to be pleased, if they were believers, for a believer puts nothing before the pleasure of his Lord and His Messenger; this proves their lack of faith.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: قال منافق: إن هؤلاء لساداتنا، وإن كان ما يقول محمد حقا فهم شر من الحمير، فسمعه مسلم فقال: والله إن ما يقول محمد لحق وأنت شر من الحمار، فرفعه إلى النبي، فحلف المنافق ما قال.",
+      "en": "Qatadah said: a hypocrite said: these are our chiefs, and if what Muhammad says is true they are worse than donkeys; a Muslim heard him and said: by Allah, what Muhammad says is true and you are worse than a donkey; he reported it to the Prophet, and the hypocrite swore he had not said it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال المسلم: اللهم صدق الصادق وكذب الكاذب، فأنزل الله هذه الآية؛ ففيها أن المنافق يرضي الناس بالأيمان الكاذبة ويسخط الله، والمؤمن يقدم رضا الله ورسوله على رضا كل أحد.",
+      "en": "The Muslim said: O Allah, confirm the truthful and expose the liar; and Allah sent down this verse. It shows that the hypocrite pleases people with false oaths while angering Allah, whereas the believer puts the pleasure of Allah and His Messenger before everyone's.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

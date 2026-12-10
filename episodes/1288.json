@@ -1,0 +1,60 @@
+{
+  "id": 1288,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:53",
+  "ayah_text_ar": "قُلْ أَنفِقُوا۟ طَوْعًا أَوْ كَرْهًا لَّن يُتَقَبَّلَ مِنكُمْ ۖ إِنَّكُمْ كُنتُمْ قَوْمًا فَـٰسِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:53, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Spend willingly or unwillingly; never will it be accepted from you. Indeed, you have been a defiantly disobedient people.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا لا تقبل نفقات المنافقين؟ | تفسير التوبة (53)",
+  "title_en": "Why is the hypocrites' spending never accepted? | Tafsir of At-Tawbah (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "يقول تعالى مبينا بطلان نفقات المنافقين، وذاكرا السبب في ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:52, 9:53, 9:54",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah is Tayyib Good and Pure and only accepts what is Tayyib. ... and the deeds are accepted if they are preceded with faith, ... because He only accepts it from those who have Taqwa."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى مبينا بطلان نفقات المنافقين وذاكرا السبب في ذلك: قل لهم أنفقوا طوعا من أنفسكم أو كرها على ذلك بغير اختياركم، لن يتقبل منكم شيء من أعمالكم.",
+      "en": "Allah declares the spending of the hypocrites void and gives the reason: say to them, spend willingly of yourselves or unwillingly, against your choice, and nothing of your deeds will be accepted from you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد قال النبي: إن الله طيب لا يقبل إلا طيبا؛ فلهذا لا يقبل الله من هؤلاء صدقة ولا عملا، لأنه إنما يتقبل من المتقين، والأعمال إنما تقبل إذا تقدمها الإيمان.",
+      "en": "The Prophet said that Allah is Pure and accepts only what is pure; hence Allah accepts neither charity nor deed from these people, for He accepts only from the God-fearing, and deeds are accepted only when faith comes before them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنكم كنتم قوما فاسقين خارجين عن طاعة الله؛ فالفسق مانع من القبول وإن كثرت النفقة، لأن الله لا يتقبل إلا من المتقين، فالعبرة بصلاح القلب لا بكثرة العطاء.",
+      "en": "For you have been a corrupt people who left Allah's obedience; corruption bars acceptance however much is spent, since Allah accepts only from those who have taqwa; what counts is the soundness of the heart, not the size of the gift.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

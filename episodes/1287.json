@@ -1,0 +1,61 @@
+{
+  "id": 1287,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:52",
+  "ayah_text_ar": "قُلْ هَلْ تَرَبَّصُونَ بِنَآ إِلَّآ إِحْدَى ٱلْحُسْنَيَيْنِ ۖ وَنَحْنُ نَتَرَبَّصُ بِكُمْ أَن يُصِيبَكُمُ ٱللَّهُ بِعَذَابٍ مِّنْ عِندِهِۦٓ أَوْ بِأَيْدِينَا ۖ فَتَرَبَّصُوٓا۟ إِنَّا مَعَكُم مُّتَرَبِّصُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:52, retrieved 2026-12-10.",
+  "translation_en": "Say, \"Do you await for us except one of the two best things [i.e., martyrdom or victory] while we await for you that Allāh will afflict you with punishment from Himself or at our hands? So wait; indeed we, along with you, are waiting.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إحدى الحسنيين: ماذا ينتظر المؤمن في سبيل الله؟ | تفسير التوبة (52)",
+  "title_en": "One of two good ends: what awaits the believer? | Tafsir of At-Tawbah (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإما الشهادة التي هي من أعلى درجات الخلق ... لا سبب لنا فيه، أو بأيدينا، بأن يسلطنا عليكم فنقتلكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:52, 9:53, 9:54",
+      "retrieved": "2026-12-10",
+      "excerpt": "either capture or killing, ... martyrdom or victory over you, according to the meaning given by Ibn `Abbas, Mujahid, Qatadah, and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل للمنافقين الذين يتربصون بكم الدوائر: أي شيء تربصون بنا؟ فإنكم لا تربصون بنا إلا أمرا فيه غاية نفعنا وهو إحدى الحسنيين: إما الظفر بالأعداء والنصر عليهم، وإما الشهادة التي هي من أعلى درجات الخلق.",
+      "en": "Say to the hypocrites who wait for misfortune to strike you: what do you await for us? You can only await something of the greatest benefit to us, one of the two best things: triumph and victory over the enemy, or martyrdom, among the highest ranks of creation.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأما تربصنا بكم يا معشر المنافقين فنحن نتربص بكم أن يصيبكم الله بعذاب من عنده لا سبب لنا فيه، أو بأيدينا بأن يسلطنا عليكم فنقتلكم؛ فتربصوا بنا الخير إنا معكم متربصون بكم الشر.",
+      "en": "As for what we await for you, O hypocrites: that Allah strike you with a punishment from Himself in which we have no hand, or by our hands, by giving us power over you to kill you; so wait for good to come to us, we are waiting with you for evil to come to you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس ومجاهد وقتادة: إحدى الحسنيين الشهادة أو الظفر؛ فالمؤمن غانم في كل حال، إن قتل فاز بالشهادة وإن سلم فاز بالنصر والغنيمة، وأما المنافق فلا يرتقب إلا الخزي.",
+      "en": "Ibn Abbas, Mujahid and Qatadah said: the two best things are martyrdom or victory; so the believer gains whatever happens: if killed he wins martyrdom, if spared he wins victory and spoils, while the hypocrite has nothing to await but disgrace.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
