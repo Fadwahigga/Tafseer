@@ -1,0 +1,60 @@
+{
+  "id": 1847,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:45",
+  "ayah_text_ar": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّـٰتٍ وَعُيُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:45, retrieved 2026-12-10.",
+  "translation_en": "Indeed, the righteous will be within gardens and springs,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن المتقين في جنات وعيون | تفسير الحجر (45)",
+  "title_en": "The righteous will be in gardens and springs | Tafsir of Al-Hijr (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذين اتقوا طاعة الشيطان وما يدعوهم إليه من جميع الذنوب والعصيان ... قد احتوت على جميع الأشجار وأينعت فيها جميع الثمار اللذيذة في جميع الأوقات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:45, 15:46, 15:47, 15:48, 15:49, 15:50",
+      "retrieved": "2026-12-10",
+      "excerpt": "Since Allah mentioned the condition of the people of Hell, He followed that by mentioning the people of Paradise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر الله حال أهل النار، أتبعه بذكر أهل الجنة.",
+      "en": "Having described the people of the Fire, Allah follows it by describing the people of Paradise.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن المتقين: الذين اتقوا طاعة الشيطان، وما يدعو إليه من الذنوب والعصيان.",
+      "en": "The righteous: those who guarded against obeying Satan and against every sin and disobedience he calls to.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "في جنات وعيون: جنات فيها كل الأشجار، وقد أينعت فيها الثمار اللذيذة في كل الأوقات.",
+      "en": "In gardens and springs: gardens holding every kind of tree, their delicious fruits ripe at all times.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

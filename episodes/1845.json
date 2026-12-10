@@ -1,0 +1,60 @@
+{
+  "id": 1845,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:43",
+  "ayah_text_ar": "وَإِنَّ جَهَنَّمَ لَمَوْعِدُهُمْ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:43, retrieved 2026-12-10.",
+  "translation_en": "And indeed, Hell is the promised place for them all.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن جهنم لموعدهم أجمعين | تفسير الحجر (43)",
+  "title_en": "Hell is the promised place for them all | Tafsir of Al-Hijr (43)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:43/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:43, 15:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "وإن النار الشديدة لَموعدُ إبليس وأتباعه أجمعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:39, 15:40, 15:41, 15:42, 15:43, 15:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "Hell is the abode designated for all those who follow Iblis ... the Fire will be their promised meeting place"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن جهنم لموعدهم أجمعين: فالنار الشديدة موعد إبليس وأتباعه جميعا.",
+      "en": "Hell is the promised place for them all: the fierce Fire is the appointment of Iblis and all his followers.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فجهنم هي الدار المعدة لكل من اتبع إبليس.",
+      "en": "Hell is the abode set aside for all who follow Iblis.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال تعالى: ومن يكفر به من الأحزاب فالنار موعده.",
+      "en": "As Allah says of those of the sects who reject it: the Fire will be their promised meeting place.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

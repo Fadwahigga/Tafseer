@@ -1,0 +1,60 @@
+{
+  "id": 1866,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:64",
+  "ayah_text_ar": "وَأَتَيْنَـٰكَ بِٱلْحَقِّ وَإِنَّا لَصَـٰدِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:64, retrieved 2026-12-10.",
+  "translation_en": "And we have come to you with truth, and indeed, we are truthful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأتيناك بالحق وإنا لصادقون | تفسير الحجر (64)",
+  "title_en": "We bring you the truth, and we are truthful | Tafsir of Al-Hijr (64)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:64/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:64, 15:65",
+      "retrieved": "2026-12-10",
+      "excerpt": "وجئناك بالحق من عند الله، وإنا لصادقون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:61, 15:62, 15:63, 15:64",
+      "retrieved": "2026-12-10",
+      "excerpt": "We do not send the angels down except with the truth ... They said this in affirmation of the news that they brought him, that he would be saved and his people would be destroyed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأتيناك بالحق وإنا لصادقون: جئناك بالحق من عند الله، وإنا لصادقون.",
+      "en": "We have come to you with the truth, and we are truthful: the truth from Allah.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وهذا كقوله تعالى: ما ننزل الملائكة إلا بالحق.",
+      "en": "This is like His saying: We do not send the angels down except with the truth.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا ذلك تأكيدا لما أخبروه به: أنه ناج، وأن قومه هالكون.",
+      "en": "They said this to confirm the news they brought him: that he would be saved and his people destroyed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

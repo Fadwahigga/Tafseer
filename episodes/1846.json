@@ -1,0 +1,67 @@
+{
+  "id": 1846,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:44",
+  "ayah_text_ar": "لَهَا سَبْعَةُ أَبْوَٰبٍ لِّكُلِّ بَابٍ مِّنْهُمْ جُزْءٌ مَّقْسُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:44, retrieved 2026-12-10.",
+  "translation_en": "It has seven gates; for every gate is of them [i.e., Satan's followers] a portion designated.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لها سبعة أبواب لكل باب منهم جزء مقسوم | تفسير الحجر (44)",
+  "title_en": "Hell has seven gates, each with its assigned share | Tafsir of Al-Hijr (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "كل باب أسفل من الآخر ... أي: من أتباع إبليس ... بحسب أعمالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:39, 15:40, 15:41, 15:42, 15:43, 15:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "Each one will enter a gate according to his deeds, and will settle in a level of Hell according to his deeds. ... Among the people of Hell are those whom the Fire will swallow up to the ankles, and those whom it will swallow up to the waist, and those whom it will swallow up to the collarbone."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لها سبعة أبواب: كل باب أسفل من الآخر.",
+      "en": "It has seven gates: each gate lower than the one before.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لكل باب منهم جزء مقسوم: نصيب من أتباع إبليس، بحسب أعمالهم.",
+      "en": "For every gate is a portion assigned: a share of the followers of Iblis, according to their deeds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكل واحد يدخل من باب بحسب عمله، ويستقر في دركة من النار بحسب عمله.",
+      "en": "Each one will enter a gate according to his deeds, and settle in a level of Hell according to his deeds.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن سمرة بن جندب عن النبي صلى الله عليه وسلم: من أهل النار من تأخذه إلى كعبيه، ومنهم إلى حجزته، ومنهم إلى ترقوته.",
+      "en": "Samurah ibn Jundub reported from the Prophet: the Fire will take some of its people up to the ankles, some up to the waist, and some up to the collarbone.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

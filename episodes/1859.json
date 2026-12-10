@@ -1,0 +1,60 @@
+{
+  "id": 1859,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:57",
+  "ayah_text_ar": "قَالَ فَمَا خَطْبُكُمْ أَيُّهَا ٱلْمُرْسَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:57, retrieved 2026-12-10.",
+  "translation_en": "[Abraham] said, \"Then what is your business [here], O messengers?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فما خطبكم أيها المرسلون | تفسير الحجر (57)",
+  "title_en": "What is your mission, O messengers | Tafsir of Al-Hijr (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: ما شأنكم ولأي شيء أرسلتم ... الخليل عليه السلام للملائكة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:57, 15:58, 15:59, 15:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "after Ibrahim had calmed down from the excitement of this good news, he started to ask them why they had come to him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما سكن إبراهيم من فرح البشارة، سألهم عن سبب مجيئهم.",
+      "en": "Once Ibrahim had calmed from the excitement of the good news, he asked them why they had come.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما خطبكم أيها المرسلون: أي ما شأنكم، ولأي شيء أرسلتم؟",
+      "en": "What is your business, O messengers: what is your errand, and for what were you sent?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالها الخليل عليه السلام للملائكة.",
+      "en": "The Friend of Allah, peace be upon him, said this to the angels.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

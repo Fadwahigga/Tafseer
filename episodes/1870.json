@@ -1,0 +1,60 @@
+{
+  "id": 1870,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:68",
+  "ayah_text_ar": "قَالَ إِنَّ هَـٰٓؤُلَآءِ ضَيْفِى فَلَا تَفْضَحُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:68, retrieved 2026-12-10.",
+  "translation_en": "[Lot] said, \"Indeed, these are my guests, so do not shame me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هؤلاء ضيفي فلا تفضحون | تفسير الحجر (68)",
+  "title_en": "These are my guests, so do not shame me | Tafsir of Al-Hijr (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلا تفضحون في أضيافي، وتنتهكوا منهم الأمر الشنيع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:67, 15:68, 15:69, 15:70, 15:71, 15:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is what Lut said to them before he knew that his guests were messengers from Allah, as mentioned in Surat Hud ... Lut's people came to him when they found out about his handsome guests"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال إن هؤلاء ضيفي فلا تفضحون: لا تفضحوني فيهم، ولا تنتهكوا منهم الأمر الشنيع.",
+      "en": "He said, these are my guests, so do not shame me: do not dishonour me through them or commit the vile act against them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال لوط ذلك قبل أن يعلم أنهم رسل الله، كما في سورة هود.",
+      "en": "Lut said this before he knew they were messengers from Allah, as told in Surat Hud.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ذلك لقومه لما جاؤوه فرحين بأضيافه الحسان.",
+      "en": "He said it to his people when they came to him gleeful over his handsome guests.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

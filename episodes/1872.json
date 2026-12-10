@@ -1,0 +1,67 @@
+{
+  "id": 1872,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:70",
+  "ayah_text_ar": "قَالُوٓا۟ أَوَلَمْ نَنْهَكَ عَنِ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:70, retrieved 2026-12-10.",
+  "translation_en": "They said, \"Have we not forbidden you from [protecting] people?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولم ننهك عن العالمين | تفسير الحجر (70)",
+  "title_en": "Did we not forbid you from people | Tafsir of Al-Hijr (70)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:70/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن تضيفهم فنحن قد أنذرناك، ومن أنذر فقد أعذر ... جوابا عن قوله ولا تخزون فقط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:70/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:67, 15:68, 15:69, 15:70, 15:71, 15:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "did we not tell you that you should not have anyone as a guest ... All of this happened while they were still unaware of the inevitable calamity and punishment that was about to befall them the following morning."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا أولم ننهك عن العالمين: أن تضيف أحدا، فقد أنذرناك، ومن أنذر فقد أعذر.",
+      "en": "They said, did we not forbid you from people: from hosting anyone; we warned you, and whoever warns is excused.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أجابوه عن قوله ولا تخزون فقط.",
+      "en": "They answered only his words: do not disgrace me.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي: ألم نقل لك ألا تستضيف أحدا.",
+      "en": "That is: did we not tell you not to take anyone as a guest.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكل هذا وهم لا يدرون بالعذاب الذي سيحل بهم في الصباح.",
+      "en": "All this while they were unaware of the punishment that would fall on them the next morning.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

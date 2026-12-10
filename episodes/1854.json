@@ -1,0 +1,67 @@
+{
+  "id": 1854,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:52",
+  "ayah_text_ar": "إِذْ دَخَلُوا۟ عَلَيْهِ فَقَالُوا۟ سَلَـٰمًا قَالَ إِنَّا مِنكُمْ وَجِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:52, retrieved 2026-12-10.",
+  "translation_en": "When they entered upon him and said, \"Peace.\" [Abraham] said, \"Indeed, we are fearful [i.e., apprehensive] of you.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ دخلوا عليه فقالوا سلاما | تفسير الحجر (52)",
+  "title_en": "They entered upon him and said: peace | Tafsir of Al-Hijr (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: سلموا عليه فرد عليهم ... لأنه لما دخلوا عليه وحسبهم ضيوفا ذهب مسرعا إلى بيته فأحضر لهم ضيافتهم، عجلا حنيذا فقدمه إليهم ... أي: خائفون ... خاف منهم أن يكونوا لصوصا أو نحوهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:51, 15:52, 15:53, 15:54, 15:55, 15:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "they noticed that these guests did not eat of the food that was offered, which was a fattened calf"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ دخلوا عليه فقالوا سلاما: سلموا عليه، فرد عليهم.",
+      "en": "When they entered upon him and said peace: they greeted him, and he returned their greeting.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حسبهم ضيوفا، فأسرع فأحضر لهم عجلا حنيذا وقدمه إليهم.",
+      "en": "He took them for guests, hurried to bring them a roasted calf, and set it before them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما رأى أنهم لا يأكلون من الطعام، خاف منهم.",
+      "en": "When he saw that they did not eat the food offered, he grew afraid of them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال إنا منكم وجلون: أي خائفون، خشي أن يكونوا لصوصا أو نحوهم.",
+      "en": "He said, we are fearful of you: afraid that they might be thieves or the like.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

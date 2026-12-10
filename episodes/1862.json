@@ -1,0 +1,60 @@
+{
+  "id": 1862,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:60",
+  "ayah_text_ar": "إِلَّا ٱمْرَأَتَهُۥ قَدَّرْنَآ ۙ إِنَّهَا لَمِنَ ٱلْغَـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:60, retrieved 2026-12-10.",
+  "translation_en": "Except his wife.\" We [i.e., Allāh] decreed that she is of those who remain behind.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا امرأته قدرنا إنها لمن الغابرين | تفسير الحجر (60)",
+  "title_en": "Except his wife, decreed to remain behind | Tafsir of Al-Hijr (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: الباقين بالعذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:57, 15:58, 15:59, 15:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "except for his wife, because she was one of those who were doomed ... she was one of those who would be left behind and will be destroyed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا امرأته: فإنها كانت من الهالكين.",
+      "en": "Except his wife: she was one of those doomed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قدرنا إنها لمن الغابرين: أي الباقين في العذاب.",
+      "en": "We decreed that she is of those who remain behind: those left in the punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهي ممن يتخلف عن النجاة، ويهلك.",
+      "en": "She would be among those left behind and destroyed.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 1861,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:59",
+  "ayah_text_ar": "إِلَّآ ءَالَ لُوطٍ إِنَّا لَمُنَجُّوهُمْ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:59, retrieved 2026-12-10.",
+  "translation_en": "Except the family of Lot; indeed, we will save them all",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا آل لوط إنا لمنجوهم أجمعين | تفسير الحجر (59)",
+  "title_en": "Except Lut's family, whom we will save | Tafsir of Al-Hijr (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:59",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: إلا لوطا وأهله ... وأما لوط فسنخرجنه وأهله وننجيهم منها ... فجعل إبراهيم يجادل الرسل في إهلاكهم ويراجعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:57, 15:58, 15:59, 15:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "They told him that they were going to save the family of Lut from among those people"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا آل لوط: أي إلا لوطا وأهله.",
+      "en": "Except the family of Lut: that is, Lut and his household.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنا لمنجوهم أجمعين: أخبروه أنهم سينجون آل لوط من بين أولئك القوم.",
+      "en": "We will save them all: they told him they would save the family of Lut from among that people.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلوط سيخرجونه وأهله، وينجونهم منها.",
+      "en": "Lut and his household would be brought out and saved from it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فجعل إبراهيم يجادل الرسل في إهلاكهم ويراجعهم.",
+      "en": "Ibrahim then began to plead with the messengers over their destruction.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
