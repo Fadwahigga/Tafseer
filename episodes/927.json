@@ -1,0 +1,71 @@
+{
+  "id": 927,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:138",
+  "ayah_text_ar": "وَقَالُوا۟ هَـٰذِهِۦٓ أَنْعَـٰمٌ وَحَرْثٌ حِجْرٌ لَّا يَطْعَمُهَآ إِلَّا مَن نَّشَآءُ بِزَعْمِهِمْ وَأَنْعَـٰمٌ حُرِّمَتْ ظُهُورُهَا وَأَنْعَـٰمٌ لَّا يَذْكُرُونَ ٱسْمَ ٱللَّهِ عَلَيْهَا ٱفْتِرَآءً عَلَيْهِ ۚ سَيَجْزِيهِم بِمَا كَانُوا۟ يَفْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:138, retrieved 2026-12-10.",
+  "translation_en": "And they say, \"These animals and crops are forbidden; no one may eat from them except whom we will,\" by their claim. And there are those [camels] whose backs are forbidden [by them] and those upon which the name of Allāh is not mentioned - [all of this] an invention of untruth about Him. He will punish them for what they were inventing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقالوا هذه أنعام وحرث حجر لا يطعمها إلا من نشاء | تفسير الأنعام (138)",
+  "title_en": "Invented taboos on cattle and crops | Tafsir of Al-An'am (138)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:138/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:138",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لا يجوز أن يطعمه أحد، إلا من أردنا أن يطعمه، أو وصفناه بوصف -من عندهم ... وكل هذا بزعمهم لا مستند لهم ولا حجة إلا أهويتهم، وآراؤهم الفاسدة ... بل يحرمون ظهورها، أي: بالركوب والحمل عليها، ويحمون ظهرها، ويسمونها الحام ... وينسبون تلك الأفعال إلى الله، وهم كذبة فُجَّار في ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:138/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:138",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"They said, only those whom we choose can eat of them., and the rest are prohibited from eating them.\" ... \"It is a prohibition that the Shayatin appointed for their wealth, and a type of exaggeration and extremism that did not come from Allah.\" ... Mujahid also said that they were some of the camels belonging to idolators on which Allah's Name was not mentioned when riding, milking, carrying things, copulation or any other action. ... The idolators indeed lied when they attributed this evil to Allah's religion and Law; He did not allow them to do that nor did He approve of it,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن سفاهتهم أن الأنعام التي أحلها الله لهم رزقا ورحمة اخترعوا فيها بدعا من تلقاء أنفسهم فيقولون: هذه أنعام وحرث حجر، أي محرم، لا يطعمها إلا من نشاء، أي من أردنا أو وصفناه بوصف من عندهم.",
+      "en": "Another folly: the livestock Allah made lawful for them as provision and mercy, they invented innovations about of their own making, saying: these livestock and crops are forbidden, none may eat them except whom we will, those we choose or mark out by some sign of their own.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكل هذا بزعمهم لا مستند لهم ولا حجة إلا أهواؤهم وآراؤهم الفاسدة؛ قال قتادة: هو تحريم جعلته الشياطين في أموالهم وتغليظ وتشديد لم يأت من الله؛ وقال ابن عباس: الحجر ما حرموه كالوصيلة ونحوها.",
+      "en": "All of this is by their claim, with no basis or proof but their whims and corrupt opinions. Qatadah said: it is a prohibition the devils placed on their wealth, an exaggeration and extremism that did not come from Allah. Ibn Abbas said: the forbidden is what they prohibited, like the Wasilah and its like.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنعام ليست محرمة من كل وجه بل يحرمون ظهورها بالركوب والحمل عليها ويسمونها الحام؛ وقال أبو وائل: هي البحيرة التي لا يحجون عليها؛ وقال مجاهد: إبل لا يذكرون اسم الله عليها في ركوب ولا حلب ولا حمل.",
+      "en": "And livestock not forbidden in every respect, but whose backs they forbid for riding and carrying, which they call the Ham. Abu Wail said: it is the Bahirah on which they would not go to Hajj; Mujahid said: camels over which they would not mention Allah's name when riding, milking or loading.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنعام لا يذكرون اسم الله عليها بل اسم أصنامهم، وينسبون ذلك إلى الله وهم كذبة فجار؛ افتراء عليه: فقد كذبوا إذ نسبوا هذا الشر إلى دين الله؛ سيجزيهم بما كانوا يفترون من إحلال الشرك وتحريم الحلال.",
+      "en": "And livestock over which they mention not Allah's name but their idols', attributing this to Allah, lying wickedly; an invention against Him, for they lied when they ascribed this evil to Allah's religion; He will repay them for inventing the lawfulness of shirk and the forbidding of the lawful.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

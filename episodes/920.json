@@ -1,0 +1,61 @@
+{
+  "id": 920,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:131",
+  "ayah_text_ar": "ذَٰلِكَ أَن لَّمْ يَكُن رَّبُّكَ مُهْلِكَ ٱلْقُرَىٰ بِظُلْمٍ وَأَهْلُهَا غَـٰفِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:131, retrieved 2026-12-10.",
+  "translation_en": "That is because your Lord would not destroy the cities for wrongdoing while their people were unaware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك أن لم يكن ربك مهلك القرى بظلم وأهلها غافلون | تفسير الأنعام (131)",
+  "title_en": "No town destroyed before a warner came | Tafsir of Al-An'am (131)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:131/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:131",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولكنهم وإن اشتركوا في الخسران، فإنهم يتفاوتون في مقداره تفاوتا عظيما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:131/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:131, 6:132",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, We did not punish any of the nations, except after sending Messengers to them, so that they have no excuse. ... (Every time a group is cast therein, its keeper will ask: \"Did no warner come to you\" They will say: \"Yes, indeed a warner did come to us, but we belied him.\") 67:8-9 ... (And there never was a nation but a warner had passed among them.) 35:24"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك أن لم يكن ربك مهلك القرى بظلم وأهلها غافلون: أرسلنا الرسل وأنزلنا الكتب لئلا يكون لأحد عذر بأنه عوقب ولم تبلغه رسالة الله؛ فلم نعذب أمة إلا بعد إرسال الرسل إليها لتنقطع حجتهم.",
+      "en": "That is because your Lord would not destroy the towns for wrongdoing while their people were unaware: We sent the messengers and revealed the Books so that no one could plead that he was punished without Allah's message reaching him; We punished no nation except after sending messengers to it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال: وإن من أمة إلا خلا فيها نذير، وقال: وما كنا معذبين حتى نبعث رسولا، وقال: كلما ألقي فيها فوج سألهم خزنتها ألم يأتكم نذير قالوا بلى قد جاءنا نذير فكذبنا.",
+      "en": "As He said: there was never a nation but a warner passed among them; and: We never punish until We have sent a messenger; and: every time a group is cast into it, its keepers ask them, did no warner come to you, and they say, yes, a warner came to us, but we denied him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن أعرض بعد البلاغ فهو الخاسر، وأي خسران أعظم من خسران جنات النعيم وحرمان جوار أكرم الأكرمين؟ ولكنهم وإن اشتركوا في الخسران فإنهم يتفاوتون في مقداره تفاوتا عظيما.",
+      "en": "Whoever turns away after the message has reached him is the loser, and what loss is greater than losing the gardens of bliss and being denied the nearness of the Most Generous? Yet though they share in loss, they differ greatly in its measure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
