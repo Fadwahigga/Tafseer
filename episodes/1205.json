@@ -1,0 +1,61 @@
+{
+  "id": 1205,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:45",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا لَقِيتُمْ فِئَةً فَٱثْبُتُوا۟ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:45, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, when you encounter a company [from the enemy forces], stand firm and remember Allāh much that you may be successful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا لقيتم فئة فاثبتوا واذكروا الله كثيرا | تفسير الأنفال (45)",
+  "title_en": "Stand firm and remember Allah much | Tafsir of Al-Anfal (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:45",
+      "retrieved": "2026-12-10",
+      "excerpt": "واستعملوا الصبر وحبس النفس على هذه الطاعة الكبيرة، التي عاقبتها العز والنصر ... فالصبر والثبات والإكثار من ذكر اللّه من أكبر الأسباب للنصر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:45, 8:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "let it be known to you that Paradise is under the shadows of the swords. ... They are commanded to remember Allah while in that condition and never neglect His remembrance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا إذا لقيتم فئة أي طائفة من الكفار تقاتلكم فاثبتوا لقتالها، واستعملوا الصبر وحبس النفس على هذه الطاعة الكبيرة التي عاقبتها العز والنصر، واستعينوا على ذلك بالإكثار من ذكر الله.",
+      "en": "O you who believe, when you meet a company, a group of disbelievers fighting you, stand firm against them, employing patience and holding yourselves to this great act of obedience whose outcome is honour and victory, and seek help in that through much remembrance of Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين أن النبي قال: لا تتمنوا لقاء العدو، فإذا لقيتموهم فاصبروا واعلموا أن الجنة تحت ظلال السيوف؛ ثم قال: اللهم منزل الكتاب ومجري السحاب وهازم الأحزاب اهزمهم وانصرنا عليهم.",
+      "en": "In the two Sahihs the Prophet said: do not wish to meet the enemy, but when you meet them, be patient, and know that Paradise lies under the shade of swords; then he said: O Allah, Revealer of the Book, Mover of the clouds, Defeater of the confederates, defeat them and grant us victory over them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لعلكم تفلحون أي تدركون ما تطلبون من الانتصار على أعدائكم، فالصبر والثبات والإكثار من ذكر الله من أكبر الأسباب للنصر؛ فأمروا بذكر الله في تلك الحال وألا يغفلوا عنه بل يستعينونه ويتوكلون عليه.",
+      "en": "That you may succeed, attaining the victory over your enemies that you seek; patience, steadfastness and much remembrance of Allah are among the greatest means to victory; so they were commanded to remember Allah in that state and never neglect Him, but to seek His help and rely on Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

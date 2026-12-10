@@ -1,0 +1,62 @@
+{
+  "id": 1210,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:50",
+  "ayah_text_ar": "وَلَوْ تَرَىٰٓ إِذْ يَتَوَفَّى ٱلَّذِينَ كَفَرُوا۟ ۙ ٱلْمَلَـٰٓئِكَةُ يَضْرِبُونَ وُجُوهَهُمْ وَأَدْبَـٰرَهُمْ وَذُوقُوا۟ عَذَابَ ٱلْحَرِيقِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:50, retrieved 2026-12-10.",
+  "translation_en": "And if you could but see when the angels take the souls of those who disbelieved... They are striking their faces and their backs and [saying], \"Taste the punishment of the Burning Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو ترى إذ يتوفى الذين كفروا الملائكة يضربون وجوههم | تفسير الأنفال (50)",
+  "title_en": "The angels strike their faces and their backs | Tafsir of Al-Anfal (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:50",
+      "retrieved": "2026-12-10",
+      "excerpt": "ونفوسهم متمنعة مستعصية على الخروج، لعلمها ما أمامها من العذاب الأليم ... العذاب الشديد المحرق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:50, 8:51",
+      "retrieved": "2026-12-10",
+      "excerpt": "you would witness a tremendous, terrible, momentous and awful matter ... Although these Ayat are describing Badr, they are general in the case of every disbeliever. ... The angels stretch their hands and smite the disbelievers by Allah's command, since their souls refuse to leave their bodies, so they are taken out by force."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو ترى الذين كفروا حين توفاهم الملائكة الموكلون بقبض أرواحهم، والملائكة يضربون وجوههم وأدبارهم يقولون: أخرجوا أنفسكم، ونفوسهم متمنعة مستعصية على الخروج لعلمها ما أمامها من العذاب.",
+      "en": "If you could see the disbelievers when the angels charged with taking their souls come for them, the angels striking their faces and backs and saying, bring out your souls, while their souls refuse and resist leaving, knowing the punishment ahead.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: وأدبارهم أي أستاههم، كما كان يوم بدر؛ وقال ابن عباس: كان المشركون إذا أقبلوا ضرب المسلمون وجوههم بالسيوف، وإذا ولوا ضربت الملائكة أدبارهم؛ والآية وإن كانت في بدر فهي عامة في كل كافر.",
+      "en": "Mujahid said: their backs means their backsides, as happened at Badr; Ibn Abbas said: when the idolaters came on, the Muslims struck their faces with swords, and when they fled the angels struck their backs; and though the verse is about Badr, it is general to every disbeliever.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذوقوا عذاب الحريق أي العذاب الشديد المحرق؛ كقوله: ولو ترى إذ الظالمون في غمرات الموت والملائكة باسطوا أيديهم أخرجوا أنفسكم، فتبسط الملائكة أيديها ضربا لأن أنفسهم تأبى الخروج فتخرج قهرا.",
+      "en": "Taste the punishment of the burning, the severe, scorching punishment; as He said: if you could see the wrongdoers in the throes of death, the angels stretching out their hands: bring out your souls; the angels stretch out their hands to strike because the souls refuse to leave and are taken out by force.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

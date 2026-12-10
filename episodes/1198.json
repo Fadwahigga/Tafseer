@@ -1,0 +1,61 @@
+{
+  "id": 1198,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:38",
+  "ayah_text_ar": "قُل لِّلَّذِينَ كَفَرُوٓا۟ إِن يَنتَهُوا۟ يُغْفَرْ لَهُم مَّا قَدْ سَلَفَ وَإِن يَعُودُوا۟ فَقَدْ مَضَتْ سُنَّتُ ٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:38, retrieved 2026-12-10.",
+  "translation_en": "Say to those who have disbelieved [that] if they cease, what has previously occurred will be forgiven for them. But if they return [to hostility] - then the precedent of the former [rebellious] peoples has already taken place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل للذين كفروا إن ينتهوا يغفر لهم ما قد سلف | تفسير الأنفال (38)",
+  "title_en": "If they cease, the past is forgiven | Tafsir of Al-Anfal (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يمنعه كفر العباد ولا استمرارهم في العناد، من أن يدعوهم إلى طريق الرشاد والهدى ... بإهلاك الأمم المكذبة، فلينتظروا ما حل بالمعاندين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:38, 8:39, 8:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "(He who becomes good in his Islam, will not be punished for what he has committed during Jahiliyyah (before Islam). He who becomes bad in his Islam, will face a punishment for his previous and latter deeds.) ... Our way with the nations of old is that when they disbelieve and rebel, We send down to them immediate torment and punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا من لطفه تعالى بعباده: لا يمنعه كفر العباد ولا استمرارهم في العناد من أن يدعوهم إلى طريق الرشاد والهدى؛ قل للذين كفروا إن ينتهوا عن كفرهم بالإسلام لله وحده يغفر لهم ما قد سلف منهم من الجرائم.",
+      "en": "This is part of His kindness to His servants: neither their disbelief nor their persistence in defiance stops Him calling them to the path of right guidance; say to the disbelievers, if they cease their disbelief by submitting to Allah alone, their past crimes will be forgiven them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري عن ابن مسعود: من أحسن في الإسلام لم يؤاخذ بما عمل في الجاهلية، ومن أساء في الإسلام أخذ بالأول والآخر؛ وفي الصحيح: الإسلام يجب ما قبله والتوبة تجب ما كان قبلها.",
+      "en": "In al-Bukhari, from Ibn Masud: whoever does well in Islam is not held to account for what he did in the days of ignorance, and whoever does badly in Islam is taken to task for the first and the last; and in the Sahih: Islam wipes out what came before it, and repentance wipes out what came before it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن يعودوا إلى كفرهم وعنادهم فقد مضت سنة الأولين بإهلاك الأمم المكذبة، فلينتظروا ما حل بالمعاندين؛ فسنة الله في الأمم السالفة أنهم إذا كذبوا وتمردوا أنزل بهم العذاب والنكال.",
+      "en": "But if they return to their disbelief and defiance, the precedent of the former peoples has passed, the destruction of the denying nations, so let them await what befell the defiant; Allah's way with the nations of old is that when they denied and rebelled, He sent down punishment upon them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

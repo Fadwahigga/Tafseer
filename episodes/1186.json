@@ -1,0 +1,61 @@
+{
+  "id": 1186,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:26",
+  "ayah_text_ar": "وَٱذْكُرُوٓا۟ إِذْ أَنتُمْ قَلِيلٌ مُّسْتَضْعَفُونَ فِى ٱلْأَرْضِ تَخَافُونَ أَن يَتَخَطَّفَكُمُ ٱلنَّاسُ فَـَٔاوَىٰكُمْ وَأَيَّدَكُم بِنَصْرِهِۦ وَرَزَقَكُم مِّنَ ٱلطَّيِّبَـٰتِ لَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:26, retrieved 2026-12-10.",
+  "translation_en": "And remember when you were few and oppressed in the land, fearing that people might abduct you, but He sheltered you, supported you with His victory, and provided you with good things - that you might be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واذكروا إذ أنتم قليل مستضعفون في الأرض | تفسير الأنفال (26)",
+  "title_en": "Remember when you were few and weak | Tafsir of Al-Anfal (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "في نصرهم بعد الذلة، وتكثيرهم بعد القلة، وإغنائهم بعد العيلة ... بأن تعبدوه ولا تشركوا به شيئا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "Later on, Allah permitted the believers to migrate to Al-Madinah, where He allowed them to settle in a safe resort. ... It is through Islam that Allah granted all what you see, so thank Him for His favors"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى ممتنا على عباده في نصرهم بعد الذلة وتكثيرهم بعد القلة وإغنائهم بعد العيلة: واذكروا إذ أنتم قليل مستضعفون في الأرض، أي مقهورون تحت حكم غيركم، تخافون أن يتخطفكم الناس أي يأخذونكم.",
+      "en": "Allah reminds His servants of His favour in granting them victory after humiliation, numbers after fewness and wealth after want: remember when you were few and weak in the land, overpowered under the rule of others, fearing that people would snatch you away and seize you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان المؤمنون بمكة قليلا مستخفين بدينهم مستضعفين، يخافون أن يتخطفهم المشركون أو المجوس أو الروم، ثم أذن الله لهم في الهجرة إلى المدينة فجعل لهم أنصارا آووهم ونصروهم ببدر وغيرها.",
+      "en": "In Makkah the believers were few, hiding their religion, oppressed, fearing that idolaters, Magians or Romans might snatch them away; then Allah permitted them to migrate to Madinah and gave them helpers who sheltered them and supported them at Badr and elsewhere.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فآواكم إلى بلد تأوون إليه، وأيدكم بنصره على أعدائكم، ورزقكم من الطيبات فغنمتم من أموالهم، لعلكم تشكرون الله بأن تعبدوه ولا تشركوا به شيئا؛ قال قتادة: كانت العرب أذل الناس حتى جاء الإسلام.",
+      "en": "He sheltered you in a land to settle in, supported you with His victory over your enemies, and provided you good things from their spoils, that you might thank Allah by worshipping Him alone; Qatadah said: the Arabs were the lowest of people until Islam came.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

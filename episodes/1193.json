@@ -1,0 +1,68 @@
+{
+  "id": 1193,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:33",
+  "ayah_text_ar": "وَمَا كَانَ ٱللَّهُ لِيُعَذِّبَهُمْ وَأَنتَ فِيهِمْ ۚ وَمَا كَانَ ٱللَّهُ مُعَذِّبَهُمْ وَهُمْ يَسْتَغْفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:33, retrieved 2026-12-10.",
+  "translation_en": "But Allāh would not punish them while you, [O Muḥammad], are among them, and Allāh would not punish them while they seek forgiveness.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما كان الله ليعذبهم وأنت فيهم | تفسير الأنفال (33)",
+  "title_en": "Two shelters from punishment | Tafsir of Al-Anfal (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "فوجوده ـ صلى الله عليه وسلم ـ بين أظهرهم أمنة لهم من العذاب ... يدرون بقبحها، فكانوا يخافون من وقوعها فيهم، فيستغفرون اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:31, 8:32, 8:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "O Allah, Your forgiveness, Your forgiveness. ... They had two safety shelters: the Prophet , and their seeking forgiveness (from Allah). The Prophet went away, and only seeking forgiveness remained. ... I will keep forgiving them, as long as they keep invoking Me for forgiveness."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلو عاجلهم الله بالعقاب لما أبقى منهم باقية، ولكنه دفع عنهم العذاب بسبب وجود الرسول بين أظهرهم، فوجوده بين أظهرهم أمنة لهم من العذاب.",
+      "en": "Had Allah hastened their punishment He would have left none of them, but He held the punishment off them because the Messenger was among them; his presence in their midst was a security for them against punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكانوا مع قولهم هذه المقالة يدرون بقبحها فيخافون من وقوعها فيهم فيستغفرون الله، فلهذا قال: وما كان الله معذبهم وهم يستغفرون؛ قال ابن عباس: كانوا يطوفون بالبيت ويقولون: غفرانك غفرانك.",
+      "en": "Even as they said this they knew its ugliness and feared it would befall them, so they would ask Allah's forgiveness; hence He said: Allah would not punish them while they seek forgiveness; Ibn Abbas said: they used to circle the House saying, Your forgiveness, Your forgiveness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: كان فيهم أمانان: النبي والاستغفار، فذهب النبي وبقي الاستغفار؛ وعن أبي موسى قال النبي: أنزل الله علي أمانين لأمتي، فإذا مضيت تركت فيهم الاستغفار إلى يوم القيامة.",
+      "en": "Ibn Abbas said: they had two shelters, the Prophet and seeking forgiveness; the Prophet has gone and seeking forgiveness remains; Abu Musa reported the Prophet saying: Allah sent down two shelters for my nation; when I am gone I leave seeking forgiveness among them until the Day of Resurrection.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن أبي سعيد قال النبي: إن الشيطان قال: وعزتك يا رب لا أبرح أغوي عبادك ما دامت أرواحهم في أجسادهم، فقال الرب: وعزتي وجلالي لا أزال أغفر لهم ما استغفروني؛ رواه أحمد وصححه الحاكم.",
+      "en": "Abu Said reported the Prophet saying: Satan said, by Your might, O Lord, I will not cease leading Your servants astray as long as their souls are in their bodies; and the Lord said: by My might and majesty, I will not cease forgiving them as long as they ask My forgiveness; recorded by Ahmad and graded sound by al-Hakim.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

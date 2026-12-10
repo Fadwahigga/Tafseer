@@ -1,0 +1,70 @@
+{
+  "id": 1199,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:39",
+  "ayah_text_ar": "وَقَـٰتِلُوهُمْ حَتَّىٰ لَا تَكُونَ فِتْنَةٌ وَيَكُونَ ٱلدِّينُ كُلُّهُۥ لِلَّهِ ۚ فَإِنِ ٱنتَهَوْا۟ فَإِنَّ ٱللَّهَ بِمَا يَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:39, retrieved 2026-12-10.",
+  "translation_en": "And fight against them until there is no fitnah and [until] the religion [i.e., worship], all of it, is for Allāh. And if they cease - then indeed, Allāh is Seeing of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقاتلوهم حتى لا تكون فتنة ويكون الدين كله لله | تفسير الأنفال (39)",
+  "title_en": "Until there is no fitnah and religion is Allah's | Tafsir of Al-Anfal (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "شرك وصد عن سبيل اللّه، ويذعنوا لأحكام الإسلام ... فهذا المقصود من القتال والجهاد لأعداء الدين، أن يدفع شرهم عن الدين ... لا تخفى عليه منهم خافية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:38, 8:39, 8:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "the Fitnah mentioned here means, until no Muslim is persecuted so that he abandons his religion. ... So that Tawhid is practiced in sincerity with Allah. ... It is nothing like what you are doing, fighting to gain leadership! ... (Did you cut his heart open)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما خطابه للمؤمنين في معاملة الكافرين فقال: وقاتلوهم حتى لا تكون فتنة أي شرك وصد عن سبيل الله ويذعنوا لأحكام الإسلام؛ قال ابن عباس: حتى لا يكون شرك، وقال عروة: حتى لا يفتن مسلم عن دينه.",
+      "en": "As for His address to the believers on dealing with the disbelievers: fight them until there is no fitnah, no idolatry or barring from Allah's path, and they submit to Islam's rulings; Ibn Abbas said: until there is no shirk, and Urwah said: until no Muslim is persecuted away from his religion.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويكون الدين كله لله: فهذا المقصود من القتال والجهاد لأعداء الدين، أن يدفع شرهم عن الدين حتى يكون هو العالي على سائر الأديان؛ قال ابن عباس: حتى يخلص التوحيد لله، وقال الحسن: حتى يقال لا إله إلا الله.",
+      "en": "And religion is wholly Allah's: this is the purpose of fighting the enemies of religion, to repel their harm from it until it stands above all religions; Ibn Abbas said: until monotheism is pure for Allah, and al-Hasan said: until it is said, there is no god but Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري أن رجلا قال لابن عمر: ألا تقاتل كما قال الله: وقاتلوهم حتى لا تكون فتنة؟ قال: قد فعلنا على عهد رسول الله إذ كان الإسلام قليلا فكان الرجل يفتن في دينه، فلما كثر الإسلام لم تكن فتنة.",
+      "en": "In al-Bukhari, a man said to Ibn Umar: why do you not fight as Allah said, fight them until there is no fitnah? He said: we did so in the time of the Messenger of Allah, when Islam was few and a man would be persecuted in his religion; when Islam grew there was no more fitnah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن انتهوا عما هم عليه من الظلم والكفر بسبب قتالكم، فإن الله بما يعملون بصير لا تخفى عليه منهم خافية؛ ولما قتل أسامة رجلا بعد أن قال لا إله إلا الله قال له النبي: هلا شققت عن قلبه؟",
+      "en": "If they cease the wrong and disbelief they are in because of your fighting, then Allah sees what they do, and nothing of theirs is hidden from Him; when Usamah killed a man after he had said there is no god but Allah, the Prophet said to him: did you split open his heart?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

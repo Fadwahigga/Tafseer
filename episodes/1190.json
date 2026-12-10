@@ -1,0 +1,70 @@
+{
+  "id": 1190,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:30",
+  "ayah_text_ar": "وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:30, retrieved 2026-12-10.",
+  "translation_en": "And [remember, O Muḥammad], when those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allāh plans. And Allāh is the best of planners.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذ يمكر بك الذين كفروا ليثبتوك أو يقتلوك | تفسير الأنفال (30)",
+  "title_en": "They plotted, and Allah planned | Tafsir of Al-Anfal (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "إما أن يثبتوه عندهم بالحبس ويوثقوه ... فذرَّ على رءوسهم التراب وخرج، وأعمى اللّه أبصارهم عنه ... فسبحان اللطيف بعبده الذي لا يغالبه مغالب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "Ithbat is to confine or to shackle. ... By Allah! This man has expressed the best opinion, and I do not support any other opinion. ... Jibril came to the Prophet and commanded him not to sleep in his bed that night and conveyed to him the news of their plot. ... I (Allah) plotted against them with My sure planning, and I saved you (O Muhammad) from them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اذكر أيها الرسول ما من الله به عليك إذ يمكر بك الذين كفروا حين تشاوروا في دار الندوة فيما يصنعون بك: إما أن يثبتوك بالحبس والوثاق، وإما أن يقتلوك، وإما أن يخرجوك من ديارهم.",
+      "en": "Remember, O Messenger, Allah's favour to you when the disbelievers plotted against you, consulting in the House of Assembly about what to do with you: to restrain you with prison and chains, or to kill you, or to drive you out of their land.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن ابن عباس: اجتمع أشراف قريش في دار الندوة فدخل عليهم إبليس في صورة شيخ من نجد، فرد كل من أشار بالحبس أو الإخراج، حتى قال أبو جهل: نأخذ من كل قبيلة فتى بسيف فيقتلونه قتلة رجل واحد.",
+      "en": "From Ibn Abbas: the chiefs of Quraysh met in the House of Assembly and Iblis came in as an old man from Najd, refuting whoever proposed prison or exile, until Abu Jahl said: take a young man from every clan with a sword and let them kill him as one man.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فترصدوا للنبي في الليل ليوقعوا به إذا قام من فراشه، فجاءه الوحي فخرج عليهم وذر على رؤوسهم التراب وأعمى الله أبصارهم عنه، وأذن له في الهجرة؛ فإن جبريل جاءه فأمره ألا يبيت في مضجعه تلك الليلة.",
+      "en": "They lay in wait for the Prophet at night to fall on him when he rose from his bed, but revelation came to him; he went out among them, scattered dust on their heads, and Allah blinded their eyes to him, and gave him leave to migrate; Jibril had come and told him not to sleep in his bed that night.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويمكرون ويمكر الله والله خير الماكرين: قال عروة: مكرت بهم بكيدي المتين وخلصتك منهم؛ ثم لم يزل أمره يعلو حتى دخل مكة عنوة بعد أن خرج منها مستخفيا خائفا، فسبحان اللطيف بعبده الذي لا يغالبه مغالب.",
+      "en": "They plan and Allah plans, and Allah is the best of planners: Urwah said, I plotted against them with My sure planning and saved you from them; his cause kept rising until he entered Makkah by force, having left it in hiding and in fear; glory to the One gentle with His servant, whom none can overcome.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

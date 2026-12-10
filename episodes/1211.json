@@ -1,0 +1,62 @@
+{
+  "id": 1211,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:51",
+  "ayah_text_ar": "ذَٰلِكَ بِمَا قَدَّمَتْ أَيْدِيكُمْ وَأَنَّ ٱللَّهَ لَيْسَ بِظَلَّـٰمٍ لِّلْعَبِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:51, retrieved 2026-12-10.",
+  "translation_en": "That is for what your hands have put forth [of evil] and because Allāh is not ever unjust to [His] servants.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك بما قدمت أيديكم وأن الله ليس بظلام للعبيد | تفسير الأنفال (51)",
+  "title_en": "For what your own hands sent ahead | Tafsir of Al-Anfal (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:51",
+      "retrieved": "2026-12-10",
+      "excerpt": "غير ظلم ولا جور من ربكم ... وهذه سنة اللّه في الأولين والآخرين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:50, 8:51",
+      "retrieved": "2026-12-10",
+      "excerpt": "this punishment is the recompense of the evil deeds that you have committed in the life of the world. ... Certainly, Allah does not wrong any of His creatures, for He is the Just, who never puts anything in an inappropriate place."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك العذاب حصل لكم غير ظلم ولا جور من ربكم، وإنما هو بما قدمت أيديكم من المعاصي التي أثرت لكم ما أثرت؛ فهذا جزاء ما عملتم في الدنيا يجازيكم الله به.",
+      "en": "That punishment came upon you with no injustice or oppression from your Lord; it is only for what your own hands sent ahead, the sins that brought on you what they brought; this is the recompense of what you did in the world, with which Allah repays you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأن الله ليس بظلام للعبيد: فإن الله لا يظلم أحدا من خلقه بل هو الحكم العدل الذي لا يضع شيئا إلا في موضعه؛ وفي مسلم: يا عبادي إني حرمت الظلم على نفسي وجعلته بينكم محرما فلا تظالموا.",
+      "en": "And Allah is never unjust to His servants: Allah wrongs none of His creatures, for He is the Just Judge who places nothing but in its proper place; in Muslim: O My servants, I have forbidden injustice to Myself and made it forbidden among you, so do not wrong one another.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن وجد خيرا فليحمد الله ومن وجد غير ذلك فلا يلومن إلا نفسه؛ وهذه سنة الله في الأولين والآخرين، فإن دأب هؤلاء المكذبين أي سنتهم وما أجرى الله عليهم من الهلاك بذنوبهم، كدأب من قبلهم.",
+      "en": "So whoever finds good, let him praise Allah, and whoever finds otherwise, let him blame none but himself; this is Allah's way with the first and the last, for the way of these deniers, what Allah brought upon them of destruction for their sins, is like the way of those before them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

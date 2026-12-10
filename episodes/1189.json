@@ -1,0 +1,70 @@
+{
+  "id": 1189,
+  "surah": 8,
+  "surah_name_ar": "الأنفال",
+  "surah_name_en": "Al-Anfal",
+  "ayahs": "8:29",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَتَّقُوا۟ ٱللَّهَ يَجْعَل لَّكُمْ فُرْقَانًا وَيُكَفِّرْ عَنكُمْ سَيِّـَٔاتِكُمْ وَيَغْفِرْ لَكُمْ ۗ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 8:29, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, if you fear Allāh, He will grant you a criterion and will remove from you your misdeeds and forgive you. And Allāh is the possessor of great bounty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن تتقوا الله يجعل لكم فرقانا | تفسير الأنفال (29)",
+  "title_en": "Fear Allah and He gives you a criterion | Tafsir of Al-Anfal (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/8:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 8:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "امتثال العبد لتقوى ربه عنوان السعادة، وعلامة الفلاح ... وهو العلم والهدى الذي يفرق به صاحبه بين الهدى والضلال، والحق والباطل، والحلال والحرام ... يفسر تكفير السيئات بالذنوب الصغائر، ومغفرة الذنوب بتكفير الكبائر ... الأجر العظيم والثواب الجزيل لمن اتقاه وآثر رضاه على هوى نفسه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/8:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 8:29",
+      "retrieved": "2026-12-10",
+      "excerpt": "This last explanation from Ibn Ishaq is more general than the rest that we mentioned, and it also includes the other meanings. ... They will also gain forgiveness, thus having their sins erased, and pardon, thus having their sins covered from other people ... as well as, being directed to a way to gain Allah's tremendous rewards"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "امتثال العبد لتقوى ربه عنوان السعادة وعلامة الفلاح، وقد رتب الله على التقوى من خير الدنيا والآخرة شيئا كثيرا، فذكر هنا أن من اتقى الله حصل له أربعة أشياء، كل واحد منها خير من الدنيا وما فيها.",
+      "en": "A servant's observance of fear of his Lord is the banner of happiness and the sign of success, and Allah has made much of the good of this world and the next follow from it; here He mentions that whoever fears Allah gains four things, each of them better than the world and all it holds.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الأول: الفرقان، وهو العلم والهدى الذي يفرق به صاحبه بين الهدى والضلال والحق والباطل؛ وقال ابن عباس ومجاهد: الفرقان المخرج، وقال ابن إسحاق: الفرق بين الحق والباطل، وهو أعم ويشمل ما قبله.",
+      "en": "First, the criterion: the knowledge and guidance by which its holder tells guidance from error and truth from falsehood; Ibn Abbas and Mujahid said the criterion is a way out, and Ibn Ishaq said it is distinguishing truth from falsehood, which is more general and includes the rest.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الثاني والثالث: تكفير السيئات ومغفرة الذنوب، وكل واحد منهما داخل في الآخر عند الإطلاق، وعند الاجتماع يفسر تكفير السيئات بالصغائر ومغفرة الذنوب بالكبائر؛ فيحصل لهم محو الذنوب وسترها عن الناس.",
+      "en": "Second and third, the wiping out of misdeeds and the forgiveness of sins; each includes the other when mentioned alone, and when they come together the wiping out is read as the minor sins and the forgiveness as the major ones; so their sins are both erased and veiled from people.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الرابع: الأجر العظيم والثواب الجزيل لمن اتقاه وآثر رضاه على هوى نفسه، والله ذو الفضل العظيم؛ كقوله: اتقوا الله وآمنوا برسوله يؤتكم كفلين من رحمته ويجعل لكم نورا تمشون به ويغفر لكم.",
+      "en": "Fourth, the great reward and abundant recompense for whoever fears Him and prefers His pleasure to his own desire, and Allah is the possessor of great bounty; as He said: fear Allah and believe in His Messenger, He will give you a double portion of His mercy, a light to walk by, and forgive you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
