@@ -1,0 +1,62 @@
+{
+  "id": 805,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:16",
+  "ayah_text_ar": "مَّن يُصْرَفْ عَنْهُ يَوْمَئِذٍ فَقَدْ رَحِمَهُۥ ۚ وَذَٰلِكَ ٱلْفَوْزُ ٱلْمُبِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:16, retrieved 2026-12-10.",
+  "translation_en": "He from whom it is averted that Day - [Allāh] has granted him mercy. And that is the clear attainment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يصرف عنه يومئذ فقد رحمه وذلك الفوز المبين | تفسير الأنعام (16)",
+  "title_en": "Whoever is spared that Day has received mercy | Tafsir of Al-An'am (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأنه مَن صُرف عنه العذاب يومئذ فهو المرحوم ... ومن نجا فيه فهو الفائز حقا، كما أن من لم ينج منه فهو الهالك الشقي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:12, 6:13, 6:14, 6:15, 6:16",
+      "retrieved": "2026-12-10",
+      "excerpt": "(on that Day, He has surely been Merciful to him) meaning, Allah will have been merciful to him, ... (And whoever is moved away from the Fire and admitted to Paradise, he indeed is successful.) 3:185 ... success here indicates acquiring profit and negates loss."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من يصرف عنه العذاب يومئذ فقد رحمه الله، وذلك الفوز المبين؛ فذلك اليوم هو اليوم الذي يخاف عذابه ويحذر عقابه، لأن من صرف عنه العذاب يومئذ فهو المرحوم.",
+      "en": "Whoever has the punishment turned away from him that Day, Allah has shown him mercy, and that is the clear success; that is the Day whose punishment is feared and whose penalty is dreaded, for whoever is spared the punishment on it is the one shown mercy.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن نجا فيه فهو الفائز حقا، كما أن من لم ينج منه فهو الهالك الشقي؛ كما قال تعالى: فمن زحزح عن النار وأدخل الجنة فقد فاز.",
+      "en": "Whoever is saved on it is truly the winner, just as whoever is not saved from it is the ruined and wretched one; as Allah said: whoever is drawn away from the Fire and admitted to Paradise has succeeded.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والفوز هنا حصول الربح وانتفاء الخسارة؛ فالنجاة من عذاب ذلك اليوم هي الغاية التي يسعى إليها كل عاقل، وما سواها من مطالب الدنيا هباء بجانبها.",
+      "en": "Success here means gaining profit and escaping loss; being saved from the punishment of that Day is the goal every sensible person strives for, and all other worldly aims are dust beside it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

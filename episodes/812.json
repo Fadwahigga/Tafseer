@@ -1,0 +1,61 @@
+{
+  "id": 812,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:23",
+  "ayah_text_ar": "ثُمَّ لَمْ تَكُن فِتْنَتُهُمْ إِلَّآ أَن قَالُوا۟ وَٱللَّهِ رَبِّنَا مَا كُنَّا مُشْرِكِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:23, retrieved 2026-12-10.",
+  "translation_en": "Then there will be no [excuse upon] examination except they will say, \"By Allāh, our Lord, we were not those who associated.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم لم تكن فتنتهم إلا أن قالوا والله ربنا ما كنا مشركين | تفسير الأنعام (23)",
+  "title_en": "Their only answer: by Allah, we were no idolaters | Tafsir of Al-An'am (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لم يكن جوابهم حين يفتنون ويختبرون بذلك السؤال، إلا إنكارهم لشركهم وحلفهم أنهم ما كانوا مشركين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:22, 6:23, 6:24, 6:25, 6:26",
+      "retrieved": "2026-12-10",
+      "excerpt": "(There will then be (left) no Fitnah for them) means, argument. ... (There will then be (left) no Fitnah for them) in the face of the affliction that will be placed on them, ... They will say, \"They have vanished from us: Nay, we did not invoke (worship) anything before.\" Thus Allah leads astray the disbelievers.) 40:73-74"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم لم تكن فتنتهم: لم يكن جوابهم حين يفتنون ويختبرون بذلك السؤال إلا إنكارهم لشركهم، وحلفهم أنهم ما كانوا مشركين.",
+      "en": "Then their trial will be nothing but: their answer when tested and examined with that question will be only to deny their idolatry and swear that they were never idolaters.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال عطاء الخراساني: لم تكن لهم حجة في مواجهة ما يحل بهم من البلاء إلا أن قالوا: والله ربنا ما كنا مشركين؛ فينكرون في موقف لا ينفع فيه الإنكار.",
+      "en": "Ata al-Khurasani said: they will have no argument in the face of the affliction that befalls them except to say, by Allah our Lord, we were not idolaters; so they deny in a standing where denial is of no use.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا كقوله: ثم قيل لهم أين ما كنتم تشركون من دون الله قالوا ضلوا عنا بل لم نكن ندعو من قبل شيئا، كذلك يضل الله الكافرين؛ فآخر أمرهم التبرؤ مما عبدوا.",
+      "en": "This is like His saying: then it will be said to them, where are those you used to associate besides Allah? They will say, they have vanished from us; rather we never called on anything before. Thus Allah leads the disbelievers astray. Their end is to disown what they worshipped.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 810,
+  "surah": 6,
+  "surah_name_ar": "الأنعام",
+  "surah_name_en": "Al-An'am",
+  "ayahs": "6:21",
+  "ayah_text_ar": "وَمَنْ أَظْلَمُ مِمَّنِ ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَوْ كَذَّبَ بِـَٔايَـٰتِهِۦٓ ۗ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 6:21, retrieved 2026-12-10.",
+  "translation_en": "And who is more unjust than one who invents about Allāh a lie or denies His verses? Indeed, the wrongdoers will not succeed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن أظلم ممن افترى على الله كذبا أو كذب بآياته | تفسير الأنعام (21)",
+  "title_en": "The greatest wrong: lying about Allah or denying His signs | Tafsir of Al-An'am (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/6:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 6:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا أعظم ظلما وعنادا، ممن كان فيه أحد الوصفين، فكيف لو اجتمعا ... وكل من رد الحق الذي جاءت به الرسل أو مَنْ قام مقامهم ... فإن هذا أظلم الناس، والظالم لا يفلح أبدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/6:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 6:17, 6:18, 6:19, 6:20, 6:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, there is no person more unjust than he who lies about Allah and claims that Allah has sent him, while Allah did not send him. ... Surely, both of these people will never acquire success, whoever falsely claims that Allah sent him and whoever refuses Allah's Ayat."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن أظلم ممن افترى على الله كذبا أو كذب بآياته: لا أعظم ظلما وعنادا ممن كان فيه أحد الوصفين، فكيف لو اجتمعا؟ افتراء الكذب على الله أو التكذيب بآياته التي جاءت بها المرسلون، فإن هذا أظلم الناس.",
+      "en": "Who is more unjust than one who invents a lie about Allah or denies His signs: none is greater in wrong and obstinacy than one with either trait, so what if both are joined? Inventing lies about Allah, or denying the signs the messengers brought, makes one the most unjust of people.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويدخل في هذا كل من كذب على الله بادعاء الشريك له والعوين، أو زعم أنه ينبغي أن يعبد غيره، أو اتخذ له صاحبة أو ولدا، وكل من رد الحق الذي جاءت به الرسل أو من قام مقامهم.",
+      "en": "This includes everyone who lies about Allah by claiming He has a partner or a helper, or asserting that another should be worshipped, or ascribing to Him a wife or a son, and everyone who rejects the truth brought by the messengers or by those who stand in their place.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه لا يفلح الظالمون: فالظالم لا يفلح أبدا؛ فلا يفوز من زعم أن الله أرسله كاذبا، ولا من رد آيات الله وبراهينه، وكلاهما محروم من الفلاح.",
+      "en": "Indeed the wrongdoers will not succeed: the wrongdoer never succeeds; neither one who falsely claims that Allah sent him, nor one who rejects Allah's signs and proofs, attains success, and both are barred from it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
