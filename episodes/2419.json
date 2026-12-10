@@ -1,0 +1,74 @@
+{
+  "id": 2419,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:71",
+  "ayah_text_ar": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:71, retrieved 2026-12-11.",
+  "translation_en": "[Pharaoh] said, \"You believed him [i.e., Moses] before I gave you permission. Indeed, he is your leader who has taught you magic. So I will surely cut off your hands and your feet on opposite sides, and I will crucify you on the trunks of palm trees, and you will surely know which of us is more severe in [giving] punishment and more enduring.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آمنتم له قبل أن آذن لكم | تفسير طه (71)",
+  "title_en": "You believed before I permitted you | Tafsir of Taha (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "استغرب ذلك منهم، لأدبهم معه، وذلهم، وانقيادهم له في كل أمر من أمورهم ... مع أن هذه المقالة التي قالها، لا تدخل عقل من له أدنى مسكة من عقل ... فإن موسى أتى من مدين وحيدا، وحين أتى لم يجتمع بأحد من السحرة ولا غيرهم ... يقطع يده اليمنى، ورجله اليسرى ... أي: لأجل أن تشتهروا وتختزوا ... وأنه أشد عذابا من الله وأبقى، قلبا للحقائق، وترهيبا لمن لا عقل له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:71, 20:72, 20:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then he said a statement that he, the magicians and all creatures knew was a forgery and an utter lie."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "آمنتم له قبل أن آذن لكم: استغرب إقدامهم على الإيمان دون إذنه، وقد اعتادوا الذل والانقياد له في كل أمر",
+      "en": "You believed before I gave you permission: he was astonished they dared without his leave, used as they were to submitting to him in everything",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه لكبيركم الذي علمكم السحر: قالها وهو والسحرة والخلق يعلمون أنها كذب محض، زاعما أنهم تواطؤوا مع موسى",
+      "en": "He is your chief who taught you magic: a claim he, the magicians and everyone knew was an outright lie, alleging they had conspired with Musa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه مقالة لا يقبلها من له أدنى عقل، فموسى أتى من مدين وحيدا، ولم يجتمع بأحد من السحرة قبل ذلك",
+      "en": "No one with the least sense would accept this, for Musa came alone from Madyan and had never met any of the magicians",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلأقطعن أيديكم وأرجلكم من خلاف، اليد اليمنى والرجل اليسرى، ولأصلبنكم في جذوع النخل لتشتهروا وتخزوا",
+      "en": "I will cut off your hands and feet on opposite sides, right hand and left foot, and crucify you on palm trunks to shame you publicly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولتعلمن أينا أشد عذابا وأبقى: يزعم أنه أشد عذابا من الله وأبقى، قلبا للحقائق وترهيبا لمن لا عقل له",
+      "en": "You will know which of us is harsher and more lasting in punishment: claiming his punishment outweighs Allah's, twisting truth to frighten the senseless",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

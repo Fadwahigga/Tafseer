@@ -1,0 +1,67 @@
+{
+  "id": 2422,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:74",
+  "ayah_text_ar": "إِنَّهُۥ مَن يَأْتِ رَبَّهُۥ مُجْرِمًا فَإِنَّ لَهُۥ جَهَنَّمَ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:74, retrieved 2026-12-11.",
+  "translation_en": "Indeed, whoever comes to his Lord as a criminal - indeed, for him is Hell; he will neither die therein nor live.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يموت فيها ولا يحيى | تفسير طه (74)",
+  "title_en": "He neither dies there nor lives | Tafsir of Taha (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "واستمر على ذلك حتى مات، فإن له نار جهنم، الشديد نكالها ... ومن شدة ذلك أن المعذب فيها لا يموت ولا يحيا، لا يموت فيستريح، ولا يحيا حياة يتلذذ بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:74, 20:75, 20:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "The clear intent of this is to be a completion of what the magicians admonished Fir ... They warned him of the vengeance of Allah and His eternal and everlasting punishment. ... The dwellers of Hellfire, who are those who deserve it, they will not die in it, nor will they be living. ... Then, intercession will be allowed and they will be brought"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: هذا من تمام موعظة السحرة لفرعون، يحذرونه نقمة الله وعذابه الدائم",
+      "en": "Ibn Kathir: this completes the magicians' warning to Pharaoh, cautioning him of Allah's vengeance and endless punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "من أتى ربه مجرما واستمر على ذلك حتى مات، فإن له نار جهنم الشديد نكالها",
+      "en": "Whoever comes to his Lord a criminal and stays so until death will have the Fire of Hell, severe in its punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا يموت فيها ولا يحيى: لا يموت فيستريح، ولا يحيا حياة يتلذذ بها",
+      "en": "He neither dies there nor lives: he does not die to find rest, nor live a life he could enjoy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: أهل النار الذين هم أهلها لا يموتون فيها ولا يحيون، أما من دخلها بذنوبه فيخرج بالشفاعة",
+      "en": "In Sahih Muslim: the true people of the Fire neither die nor live in it, while those who entered for their sins are brought out by intercession",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

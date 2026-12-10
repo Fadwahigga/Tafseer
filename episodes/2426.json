@@ -1,0 +1,67 @@
+{
+  "id": 2426,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:78",
+  "ayah_text_ar": "فَأَتْبَعَهُمْ فِرْعَوْنُ بِجُنُودِهِۦ فَغَشِيَهُم مِّنَ ٱلْيَمِّ مَا غَشِيَهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:78, retrieved 2026-12-11.",
+  "translation_en": "So Pharaoh pursued them with his soldiers, and there covered them from the sea that which covered them,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فغشيهم من اليم ما غشيهم | تفسير طه (78)",
+  "title_en": "The sea covered them as it covered | Tafsir of Taha (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجاء فرعون وجنوده، فسلكوا وراءهم، حتى إذا تكامل قوم موسى خارجين وقوم فرعون داخلين، أمر الله البحر فالتطم عليهم ... وغشيهم من اليم ما غشيهم، وغرقوا كلهم، ولم ينجح منهم أحد ... وبنو إسرائيل ينظرون إلى عدوهم، قد أقر الله أعينهم بهلاكه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:77, 20:78, 20:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then when he gathered his army and organized his troops, he set out after them and they followed them at dawn when the sun began to rise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجاء فرعون وجنوده فسلكوا وراءهم، حتى إذا تكامل قوم موسى خارجين وقوم فرعون داخلين، أمر الله البحر فانطبق عليهم",
+      "en": "Pharaoh and his soldiers followed them in, and once Musa's people were all out and Pharaoh's all in, Allah commanded the sea to close over them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جمع فرعون جنده ونظم جيشه، وتبعهم عند شروق الشمس",
+      "en": "Ibn Kathir: Pharaoh gathered and arrayed his army and followed them at sunrise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فغشيهم من اليم ما غشيهم، فغرقوا جميعا ولم ينج منهم أحد",
+      "en": "The sea covered them as it covered them, and they all drowned, not one surviving",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبنو إسرائيل ينظرون إلى عدوهم، قد أقر الله أعينهم بهلاكه",
+      "en": "The Children of Israel watched their enemy, Allah delighting their eyes with his destruction",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

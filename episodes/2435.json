@@ -1,0 +1,67 @@
+{
+  "id": 2435,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:87",
+  "ayah_text_ar": "قَالُوا۟ مَآ أَخْلَفْنَا مَوْعِدَكَ بِمَلْكِنَا وَلَـٰكِنَّا حُمِّلْنَآ أَوْزَارًا مِّن زِينَةِ ٱلْقَوْمِ فَقَذَفْنَـٰهَا فَكَذَٰلِكَ أَلْقَى ٱلسَّامِرِىُّ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:87, retrieved 2026-12-11.",
+  "translation_en": "They said, \"We did not break our promise to you by our will, but we were made to carry burdens from the ornaments of the people [of Pharaoh], so we threw them [into the fire], and thus did the Sāmirī throw.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أخلفنا موعدك بملكنا | تفسير طه (87)",
+  "title_en": "We did not break our promise by choice | Tafsir of Taha (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قالوا له: ما فعلنا الذي فعلنا عن تعمد منا، وملك منا لأنفسنا ... أننا تأثمنا من زينة القوم التي عندنا، وكانوا فيما يذكرون استعاروا حليا كثيرا من القبط ... وجمعوه حين ذهب موسى ليراجعوه فيه إذا رجع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:83, 20:84, 20:85, 20:86, 20:87, 20:88, 20:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then, they began making lame excuses and they told him how they got rid of that which they were carrying of Coptic jewelry that they had borrowed from them ... Thus, they were seeking to rid themselves of something detestable, but wound up doing something even worse."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا: ما أخلفنا موعدك بملكنا، أي ما فعلنا ذلك عن تعمد منا ولا باختيارنا",
+      "en": "They said: we did not break our promise to you by our will, meaning not deliberately or by our own choice",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ثم أخذوا يعتذرون بأعذار واهية، بأنهم ألقوا حلي القبط الذي استعاروه حين خرجوا من مصر",
+      "en": "Ibn Kathir: then they made feeble excuses, saying they threw away the Egyptians' jewelry they had borrowed when leaving Egypt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حملنا أوزارا من زينة القوم: تحرجنا من حلي القبط الذي معنا، فألقيناه وجمعناه حتى يرجع موسى فنراجعه فيه",
+      "en": "We were made to carry burdens of the people's ornaments: guilty at holding the Egyptians' jewelry, we threw it in and gathered it for Musa to rule on",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أرادوا التخلص من شيء مكروه فوقعوا فيما هو أشد منه",
+      "en": "Ibn Kathir: they sought to rid themselves of something distasteful and fell into something far worse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

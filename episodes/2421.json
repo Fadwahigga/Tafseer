@@ -1,0 +1,75 @@
+{
+  "id": 2421,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:73",
+  "ayah_text_ar": "إِنَّآ ءَامَنَّا بِرَبِّنَا لِيَغْفِرَ لَنَا خَطَـٰيَـٰنَا وَمَآ أَكْرَهْتَنَا عَلَيْهِ مِنَ ٱلسِّحْرِ ۗ وَٱللَّهُ خَيْرٌ وَأَبْقَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:73, retrieved 2026-12-11.",
+  "translation_en": "Indeed, we have believed in our Lord that He may forgive us our sins and what you compelled us [to do] of magic. And Allāh is better and more enduring.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والله خير وأبقى | تفسير طه (73)",
+  "title_en": "Allah is better and more lasting | Tafsir of Taha (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كفرنا ومعاصينا، فإن الإيمان مكفر للسيئات، والتوبة تجب ما قبلها ... هذا دليل على أنهم غير مختارين في عملهم المتقدم، وإنما أكرههم فرعون إكراها ... مما وعدتنا من الأجر والمنزلة والجاه، وأبقى ثوابا وإحسانا ... أن فرعون توعدهم بالقطع والصلب، ولم يذكر أنه فعل ذلك، ولم يأت في ذلك حديث صحيح ... ولكن توعده إياهم بذلك مع اقتداره، دليل على وقوعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:71, 20:72, 20:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "which we were forced to do of magic, in order to oppose the sign of Allah and the miracle of His Prophet. ... was bent upon their punishment, and that what he did to them was a mercy from Allah for them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنا آمنا بربنا ليغفر لنا خطايانا، أي كفرنا ومعاصينا، فالإيمان يكفر السيئات والتوبة تجب ما قبلها",
+      "en": "We have believed in our Lord so He may forgive our sins, our disbelief and disobedience, for faith wipes out misdeeds and repentance erases the past",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أكرهتنا عليه من السحر: دليل أنهم لم يكونوا مختارين، بل أكرههم فرعون على معارضة آية الله ومعجزة نبيه",
+      "en": "And the magic you forced us into: proof they did not choose it, for Pharaoh compelled them to oppose Allah's sign and His prophet's miracle",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله خير مما وعدتنا من الأجر والمنزلة والجاه، وأبقى ثوابا وإحسانا",
+      "en": "And Allah is better than the reward, rank and status you promised us, and more lasting in reward and kindness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولم يذكر الله أن فرعون نفذ القطع والصلب، ولا جاء فيه حديث صحيح، لكن توعده مع قدرته دليل على وقوعه، قاله السعدي",
+      "en": "Allah does not say Pharaoh carried out the cutting and crucifixion, nor is there a sound hadith on it, but al Sa'di says his threat with full power suggests he did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والظاهر أن فرعون عزم على عقوبتهم، وكان ما فعله بهم رحمة من الله لهم",
+      "en": "Ibn Kathir: it seems Pharaoh was set on punishing them, and what he did to them was a mercy to them from Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

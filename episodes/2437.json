@@ -1,0 +1,67 @@
+{
+  "id": 2437,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:89",
+  "ayah_text_ar": "أَفَلَا يَرَوْنَ أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا وَلَا يَمْلِكُ لَهُمْ ضَرًّا وَلَا نَفْعًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:89, retrieved 2026-12-11.",
+  "translation_en": "Did they not see that it could not return to them any speech [i.e., response] and that it did not possess for them any harm or benefit?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفلا يرون أنه لا يرجع إليهم قولا | تفسير طه (89)",
+  "title_en": "Do they not see it cannot answer | Tafsir of Taha (89)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:89/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يتكلم ويراجعهم ويراجعونه، ولا يملك لهم ضرا ولا نفعا ... فالعادم للكمال والكلام والفعال لا يستحق أن يعبد وهو أنقص من عابديه، فإنهم يتكلمون ويقدرون على بعض الأشياء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:89/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:83, 20:84, 20:85, 20:86, 20:87, 20:88, 20:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "Do they not see that it does not respond to them when they ask it and when they speak to it ... Meaning in their worldly affairs and matters of the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفلا يرون أن العجل لا يرجع إليهم قولا، لا يكلمهم ولا يرد عليهم، ولا يملك لهم ضرا ولا نفعا",
+      "en": "Do they not see the calf returns them no word, neither speaking nor answering, and holds no harm or benefit for them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي ألا يرون أنه لا يجيبهم إذا سألوه وكلموه",
+      "en": "Ibn Kathir: do they not see it does not answer when they ask it and speak to it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يملك لهم ضرا ولا نفعا في أمر دنياهم ولا آخرتهم",
+      "en": "Nor does it hold any harm or benefit for them in this world or the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما عدم الكمال والكلام والفعل لا يستحق العبادة، وهو أنقص من عابديه الذين يتكلمون ويقدرون على بعض الأشياء",
+      "en": "What lacks perfection, speech and action does not deserve worship; it is lesser than its worshippers, who can speak and do some things",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

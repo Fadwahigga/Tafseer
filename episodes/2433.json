@@ -1,0 +1,67 @@
+{
+  "id": 2433,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:85",
+  "ayah_text_ar": "قَالَ فَإِنَّا قَدْ فَتَنَّا قَوْمَكَ مِنۢ بَعْدِكَ وَأَضَلَّهُمُ ٱلسَّامِرِىُّ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:85, retrieved 2026-12-11.",
+  "translation_en": "[Allāh] said, \"But indeed, We have tried your people after you [departed], and the Sāmirī has led them astray.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأضلهم السامري | تفسير طه (85)",
+  "title_en": "The Samiri led them astray | Tafsir of Taha (85)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:85/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:85",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بعبادتهم للعجل، ابتليناهم، واختبرناهم، فلم يصبروا، وحين وصلت إليهم المحنة، كفروا ... فافتتن به بنو إسرائيل، فعبدوه، ونهاهم هارون فلم ينتهوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:85/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:83, 20:84, 20:85, 20:86, 20:87, 20:88, 20:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah informs His Prophet, Musa, of what happened to the Children of Israel after he left them, and their deification of the calf that As ... During this time period, Allah wrote for Musa the Tablets, which contained the Tawrah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإنا قد فتنا قومك من بعدك: ابتليناهم بعبادة العجل فلم يصبروا، وحين جاءتهم المحنة كفروا",
+      "en": "We have tried your people after you: tested them with the calf and they did not hold firm; when the trial came, they disbelieved",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أخبر الله موسى بما حدث لبني إسرائيل بعده، من تأليههم العجل الذي صنعه لهم السامري",
+      "en": "Ibn Kathir: Allah told Musa what happened to the Children of Israel after he left, their worship of the calf the Samiri made for them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأضلهم السامري، فافتتن به بنو إسرائيل فعبدوه، ونهاهم هارون فلم ينتهوا",
+      "en": "And the Samiri misled them; the Children of Israel were tempted by it and worshipped it, and when Harun forbade them they did not stop",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي تلك المدة كتب الله لموسى الألواح التي فيها التوراة",
+      "en": "In that same period Allah wrote for Musa the Tablets containing the Torah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2413,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:65",
+  "ayah_text_ar": "قَالُوا۟ يَـٰمُوسَىٰٓ إِمَّآ أَن تُلْقِىَ وَإِمَّآ أَن نَّكُونَ أَوَّلَ مَنْ أَلْقَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:65, retrieved 2026-12-11.",
+  "translation_en": "They said, \"O Moses, either you throw or we will be the first to throw.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إما أن تلقي وإما أن نكون أول من ألقى | تفسير طه (65)",
+  "title_en": "Will you throw first, or shall we | Tafsir of Taha (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلما تمت مكيدتهم، وانحصر مقصدهم، ولم يبق إلا العمل ... خيروه، موهمين أنهم على جزم من ظهورهم عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:65, 20:66, 20:67, 20:68, 20:69, 20:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "it is we who will certainly win! ... They bewitched the eyes of the people, and struck terror into them, and they displayed a great magic."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما تمت مكيدتهم ولم يبق إلا العمل، خيروا موسى: إما أن تلقي وإما أن نكون أول من ألقى، موهمين أنهم واثقون من الغلبة",
+      "en": "With their plot complete and only action left, they gave Musa the choice: you throw or we throw first, implying they were sure to win",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي آية أخرى أنهم قالوا: بعزة فرعون إنا لنحن الغالبون",
+      "en": "Elsewhere they said: by the might of Pharaoh, it is we who will surely win",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكما قال: سحروا أعين الناس واسترهبوهم وجاءوا بسحر عظيم",
+      "en": "As He said: they bewitched the people's eyes, struck terror into them and produced great magic",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

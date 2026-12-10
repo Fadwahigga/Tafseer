@@ -1,0 +1,68 @@
+{
+  "id": 2438,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:90",
+  "ayah_text_ar": "وَلَقَدْ قَالَ لَهُمْ هَـٰرُونُ مِن قَبْلُ يَـٰقَوْمِ إِنَّمَا فُتِنتُم بِهِۦ ۖ وَإِنَّ رَبَّكُمُ ٱلرَّحْمَـٰنُ فَٱتَّبِعُونِى وَأَطِيعُوٓا۟ أَمْرِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:90, retrieved 2026-12-11.",
+  "translation_en": "And Aaron had already told them before [the return of Moses], \"O my people, you are only being tested by it, and indeed, your Lord is the Most Merciful, so follow me and obey my order.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا قوم إنما فتنتم به | تفسير طه (90)",
+  "title_en": "My people, you are only being tested | Tafsir of Taha (90)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:90/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إن اتخاذهم العجل، ليسوا معذورين فيه، فإنه وإن كانت عرضت لهم الشبهة في أصل عبادته، فإن هارون قد نهاهم عنه، وأخبرهم أنه فتنة ... وأن ربهم الرحمن، الذي منه النعم الظاهرة والباطنة، الدافع للنقم ... وأنه أمرهم أن يتبعوه، ويعتزلوا العجل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:90, 20:91",
+      "retrieved": "2026-12-11",
+      "excerpt": "He told them that their Lord was the Most Beneficent, Who created everything and decreed for everything its just measure. ... Follow me in that which I am commanding you with and leave that which I forbid you from."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا عذر لهم في اتخاذ العجل، فإن عرضت لهم شبهة فقد نهاهم هارون وأخبرهم أنه فتنة",
+      "en": "They had no excuse for taking the calf: if a doubt arose, Harun had forbidden it and told them it was a trial",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نهاهم هارون عن عبادة العجل، وأخبرهم أن ربهم الرحمن الذي خلق كل شيء فقدره تقديرا",
+      "en": "Ibn Kathir: Harun forbade them from worshipping the calf, telling them their Lord is the Most Merciful who created and measured all things",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن ربكم الرحمن، الذي منه النعم الظاهرة والباطنة، والدافع للنقم",
+      "en": "Your Lord is the Most Merciful, source of all blessings seen and unseen, who wards off harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاتبعوني وأطيعوا أمري: أمرهم أن يتبعوه فيما يأمر ويعتزلوا العجل",
+      "en": "So follow me and obey my order: he told them to follow his commands and keep away from the calf",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

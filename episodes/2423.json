@@ -1,0 +1,74 @@
+{
+  "id": 2423,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:75",
+  "ayah_text_ar": "وَمَن يَأْتِهِۦ مُؤْمِنًا قَدْ عَمِلَ ٱلصَّـٰلِحَـٰتِ فَأُو۟لَـٰٓئِكَ لَهُمُ ٱلدَّرَجَـٰتُ ٱلْعُلَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:75, retrieved 2026-12-11.",
+  "translation_en": "But whoever comes to Him as a believer having done righteous deeds - for those will be the highest degrees [in position]:",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأولئك لهم الدرجات العلى | تفسير طه (75)",
+  "title_en": "For them are the highest ranks | Tafsir of Taha (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "ومن يأت ربه مؤمنا به مصدقا لرسله، متبعا لكتبه ... الواجبة والمستحبة ... أي: المنازل العاليات، وفي الغرف المزخرفات، واللذات المتواصلات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:74, 20:75, 20:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "Paradise has one hundred levels and between each level is a distance like the distance between the sky and the earth. ... is the name of the highest of its levels. ... will see those who are above them just as you see the fading star in the horizon of the sky, ... men who had faith in Allah and they believed the Messengers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يأته مؤمنا مصدقا لرسله متبعا لكتبه، قد عمل الصالحات الواجبة والمستحبة",
+      "en": "Whoever comes to Him believing, trusting His messengers and following His Books, having done good deeds, required and recommended",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأولئك لهم الدرجات العلى: المنازل العالية والغرف المزينة واللذات المتواصلة",
+      "en": "For them are the highest ranks: lofty homes, adorned chambers and unending delights",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: الجنة مئة درجة، ما بين كل درجتين كما بين السماء والأرض، والفردوس أعلاها",
+      "en": "In the hadith: Paradise has a hundred levels, between each two as between heaven and earth, and al Firdaws is the highest",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: إن أهل الدرجات العلى ليرون من فوقهم كما ترون الكوكب الغابر في أفق السماء",
+      "en": "In the Two Sahihs: the people of the high ranks see those above them as you see a fading star on the horizon",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا: تلك منازل الأنبياء، قال: بلى، ورجال آمنوا بالله وصدقوا المرسلين",
+      "en": "They said: those are the homes of the prophets; he said: yes, and of men who believed in Allah and trusted the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

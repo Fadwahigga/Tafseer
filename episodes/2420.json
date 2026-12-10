@@ -1,0 +1,75 @@
+{
+  "id": 2420,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:72",
+  "ayah_text_ar": "قَالُوا۟ لَن نُّؤْثِرَكَ عَلَىٰ مَا جَآءَنَا مِنَ ٱلْبَيِّنَـٰتِ وَٱلَّذِى فَطَرَنَا ۖ فَٱقْضِ مَآ أَنتَ قَاضٍ ۖ إِنَّمَا تَقْضِى هَـٰذِهِ ٱلْحَيَوٰةَ ٱلدُّنْيَآ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:72, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Never will we prefer you over what has come to us of clear proofs and [over] He who created us. So decree whatever you are to decree. You can only decree for this worldly life.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لن نؤثرك على ما جاءنا من البينات | تفسير طه (72)",
+  "title_en": "We will never prefer you over the proofs | Tafsir of Taha (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لن نختارك وما وعدتنا به من الأجر والتقريب، على ما أرانا الله من الآيات البينات ... مما أوعدتنا به من القطع، والصلب، والعذاب ... أي: إنما توعدنا به غاية ما يكون في هذه الحياة الدنيا، ينقضي ويزول ولا يضرنا، بخلاف عذاب الله ... دليل على أنه ينبغي للعاقل، أن يوازن بين لذات الدنيا، ولذات الآخرة، وبين عذاب الدنيا، وعذاب الآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:71, 20:72, 20:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "It could be that they were swearing, ... It also could be connected in meaning to the clear signs mentioned before it. ... Do whatever you wish and whatever your hands are able to achieve."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لن نؤثرك على ما جاءنا من البينات: لن نختارك وما وعدتنا من الأجر والقرب على ما أرانا الله من الآيات",
+      "en": "We will never prefer you over the clear proofs: never choose you and your promised rewards and favour over the signs Allah showed us",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذي فطرنا: قيل هو قسم، وقيل معطوف على البينات، أي لا نؤثرك على خالقنا",
+      "en": "And Him who created us: some take it as an oath, others as joined to the proofs, meaning we will not prefer you over our Creator",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاقض ما أنت قاض: افعل ما توعدتنا به من القطع والصلب والعذاب، وما تقدر عليه يداك",
+      "en": "So decree whatever you will: carry out your threats of cutting, crucifying and torment, whatever your hands can do",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنما تقضي هذه الحياة الدنيا: غاية وعيدك في هذه الدنيا، ينقضي ويزول، بخلاف عذاب الله الدائم",
+      "en": "You can only decree for this worldly life: your worst threats end with this life and pass, unlike Allah's lasting punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي كلامهم دليل على أن العاقل يوازن بين لذات الدنيا ولذات الآخرة، وبين عذاب الدنيا وعذاب الآخرة",
+      "en": "Their words show that a wise person weighs this world's pleasures against the next's, and its punishment against the next's",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

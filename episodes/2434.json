@@ -1,0 +1,75 @@
+{
+  "id": 2434,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:86",
+  "ayah_text_ar": "فَرَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ غَضْبَـٰنَ أَسِفًا ۚ قَالَ يَـٰقَوْمِ أَلَمْ يَعِدْكُمْ رَبُّكُمْ وَعْدًا حَسَنًا ۚ أَفَطَالَ عَلَيْكُمُ ٱلْعَهْدُ أَمْ أَرَدتُّمْ أَن يَحِلَّ عَلَيْكُمْ غَضَبٌ مِّن رَّبِّكُمْ فَأَخْلَفْتُم مَّوْعِدِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:86, retrieved 2026-12-11.",
+  "translation_en": "So Moses returned to his people, angry and grieved. He said, \"O my people, did your Lord not make you a good promise? Then, was the time [of its fulfillment] too long for you, or did you wish that wrath from your Lord descend upon you, so you broke your promise [of obedience] to me?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فرجع موسى غضبان أسفا | تفسير طه (86)",
+  "title_en": "Musa returned angry and grieved | Tafsir of Taha (86)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:86/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلما رجع موسى إلى قومه وهو غضبان أسف، أي: ممتلئ غيظا وحنقا وغما، قال لهم موبخا ومقبحا لفعلهم ... وذلك بإنزال التوراة ... أي: المدة، فتطاولتم غيبتي وهي مدة قصيرة ... هذا قول كثير من المفسرين ... حين أمرتكم بالاستقامة، ووصيت بكم هارون، فلم ترقبوا غائبا، ولم تحترموا حاضرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:86/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:83, 20:84, 20:85, 20:86, 20:87, 20:88, 20:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "here means in a state of sadness because of what his people had done after him. ... every good in this life and in the Hereafter,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فرجع موسى إلى قومه غضبان أسفا، ممتلئا غيظا وغما، فوبخهم وقبح فعلهم",
+      "en": "Musa returned to his people angry and grieved, filled with fury and sorrow, and rebuked them for what they had done",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة والسدي: أسفا، أي حزينا على ما صنع قومه من بعده",
+      "en": "Qatadah and as Suddi said grieved means saddened by what his people did after him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألم يعدكم ربكم وعدا حسنا: بإنزال التوراة وكل خير في الدنيا والآخرة",
+      "en": "Did your Lord not make you a good promise: the Torah, and every good in this world and the next",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفطال عليكم العهد: أي المدة، فاستطلتم غيبتي وهي قصيرة، وهذا قول كثير من المفسرين",
+      "en": "Did the time seem too long: my short absence felt long to you, as many commentators explain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أم أردتم أن يحل عليكم غضب فأخلفتم موعدي، وقد أمرتكم بالاستقامة ووصيت بكم هارون، فلم تراعوا غائبا ولا حاضرا",
+      "en": "Or did you want wrath, breaking your promise to me, though I told you to stay upright and left Harun over you, respecting neither absent nor present",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
