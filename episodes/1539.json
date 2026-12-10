@@ -1,0 +1,60 @@
+{
+  "id": 1539,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:66",
+  "ayah_text_ar": "فَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا صَـٰلِحًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَمِنْ خِزْىِ يَوْمِئِذٍ ۗ إِنَّ رَبَّكَ هُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:66, retrieved 2026-12-10.",
+  "translation_en": "So when Our command came, We saved Ṣāliḥ and those who believed with him, by mercy from Us, and [saved them] from the disgrace of that day. Indeed, it is your Lord who is the Powerful, the Exalted in Might.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف نجى الله صالحا ومن آمن معه؟ | تفسير هود (66)",
+  "title_en": "How did Allah save Salih and those who believed? | Tafsir of Hud (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:66",
+      "retrieved": "2026-12-10",
+      "excerpt": "نجيناهم من العذاب والخزي والفضيحة ... أن أهلك الأمم الطاغية، ونجى الرسل وأتباعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:62, 11:63, 11:64, 11:65, 11:66, 11:67, 11:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "and abandon calling you to the truth and the worship of Allah alone."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاء أمرنا بوقوع العذاب، نجينا صالحا والذين آمنوا معه برحمة منا ومن خزي يومئذ، أي نجيناهم من العذاب والخزي والفضيحة.",
+      "en": "When Our command came with the punishment, We saved Salih and those who believed with him by mercy from Us, and from the disgrace of that day, saving them from punishment, disgrace and shame.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فصالح لم يترك دعوتهم إلى الحق وعبادة الله وحده، فكانت عاقبة ثباته النجاة.",
+      "en": "Salih never abandoned calling them to the truth and to the worship of Allah alone, and the outcome of his steadfastness was rescue.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن ربك هو القوي العزيز، ومن قوته وعزته أن أهلك الأمم الطاغية ونجى الرسل وأتباعهم.",
+      "en": "Your Lord is the Strong, the Mighty; of His strength and might is that He destroyed the tyrant nations and saved the messengers and their followers.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

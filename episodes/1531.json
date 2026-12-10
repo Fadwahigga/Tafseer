@@ -1,0 +1,61 @@
+{
+  "id": 1531,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:58",
+  "ayah_text_ar": "وَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا هُودًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَنَجَّيْنَـٰهُم مِّنْ عَذَابٍ غَلِيظٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:58, retrieved 2026-12-10.",
+  "translation_en": "And when Our command came, We saved Hūd and those who believed with him, by mercy from Us; and We saved them from a harsh punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف نجى الله هودا والذين آمنوا معه؟ | تفسير هود (58)",
+  "title_en": "How did Allah save Hud and those who believed? | Tafsir of Hud (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "بإرسال الريح العقيم ... فأصبحوا لا يرى إلا مساكنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:57, 11:58, 11:59, 11:60",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is referring to the barren wind with which Allah destroyed them ... The mercy and kindness of Allah, the Exalted saved Hud and his followers from this terrible punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما جاء أمرنا بإرسال الريح العقيم التي ما تذر من شيء أتت عليه إلا جعلته كالرميم، أهلك الله عادا إلى آخرهم.",
+      "en": "When Our command came, sending the barren wind that left nothing it touched but like decayed ruins, Allah destroyed Ad to the last of them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نجينا هودا والذين آمنوا معه برحمة منا، فرحمة الله ولطفه أنجيا هودا وأتباعه من ذلك العذاب.",
+      "en": "We saved Hud and those who believed with him by a mercy from Us; Allah's mercy and kindness saved Hud and his followers from that punishment.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونجيناهم من عذاب غليظ عظيم شديد أحله الله بعاد، فأصبحوا لا يرى إلا مساكنهم.",
+      "en": "And We saved them from a harsh punishment, mighty and severe, which Allah brought down on Ad, so that nothing was left to be seen but their dwellings.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

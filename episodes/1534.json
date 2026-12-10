@@ -1,0 +1,69 @@
+{
+  "id": 1534,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:61",
+  "ayah_text_ar": "۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا ۚ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:61, retrieved 2026-12-10.",
+  "translation_en": "And to Thamūd [We sent] their brother Ṣāliḥ. He said, \"O my people, worship Allāh; you have no deity other than Him. He has produced you from the earth and settled you in it, so ask forgiveness of Him and then repent to Him. Indeed, my Lord is near and responsive.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ربي قريب مجيب: ما أنواع القرب؟ | تفسير هود (61)",
+  "title_en": "My Lord is near and responsive: what kinds of nearness? | Tafsir of Hud (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:61",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذين يسكنون الحجر، ووادي القرى ... فلا تشركوا به في عبادته ... قريب ممن دعاه دعاء مسألة، أو دعاء عبادة ... ولهذا يقرن، باسمه \"القريب\" اسمه \"المجيب\""
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:61",
+      "retrieved": "2026-12-10",
+      "excerpt": "They lived after the people of `Ad ... From it He created your father, Adam."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإلى ثمود، الذين يسكنون الحجر ووادي القرى بين تبوك والمدينة بعد عاد، أخاهم صالحا، قال: يا قوم اعبدوا الله ما لكم من إله غيره.",
+      "en": "And to Thamud, who lived in al-Hijr and Wadi al-Qura between Tabuk and Madinah after Ad, their brother Salih; he said: my people, worship Allah; you have no god but Him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هو أنشأكم من الأرض، خلق أباكم آدم منها، واستعمركم فيها تبنون وتغرسون وتزرعون، فكما أنه لا شريك له في ذلك فلا تشركوا به في عبادته.",
+      "en": "He brought you forth from the earth, creating your father Adam from it, and settled you in it, building, planting and farming; as He has no partner in that, associate none with Him in worship.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاستغفروه مما صدر منكم ثم توبوا إليه؛ إن ربي قريب مجيب، قريب ممن دعاه دعاء مسألة أو دعاء عبادة، يجيبه بإعطاء سؤله وقبول عبادته.",
+      "en": "So seek His forgiveness, then turn to Him in repentance; my Lord is near and responsive, near to whoever calls Him in asking or in worship, answering by granting his request and accepting his worship.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقربه نوعان: عام بعلمه من جميع الخلق، وخاص من عابديه وسائليه ومحبيه، ولهذا يقرن باسمه القريب اسمه المجيب.",
+      "en": "His nearness is of two kinds: general, by His knowledge of all creation, and special, to those who worship Him, ask Him and love Him; that is why the name the Near is paired with the name the Responsive.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

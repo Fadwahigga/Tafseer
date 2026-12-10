@@ -1,0 +1,61 @@
+{
+  "id": 1523,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:50",
+  "ayah_text_ar": "وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا ۚ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥٓ ۖ إِنْ أَنتُمْ إِلَّا مُفْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:50, retrieved 2026-12-10.",
+  "translation_en": "And to ʿAad [We sent] their brother Hūd. He said, \"O my people, worship Allāh; you have no deity other than Him. You are not but inventors [of falsehood].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا دعا هود قومه عادا؟ | تفسير هود (50)",
+  "title_en": "What did Hud call his people Ad to? | Tafsir of Hud (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:50",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهم القبيلة المعروفة في الأحقاف ... أمرهم بعبادة الله وحده ... وفساد عبادة ما سواه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:50, 11:51, 11:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "He forbade them from worshipping the idols which they made up, inventing names as gods."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإلى عاد، القبيلة المعروفة في الأحقاف من أرض اليمن، أخاهم في النسب هودا، ليتمكنوا من الأخذ عنه والعلم بصدقه.",
+      "en": "And to Ad, the well-known tribe of al-Ahqaf in the land of Yemen, We sent their brother by lineage, Hud, so they could learn from him and know his truthfulness.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال يا قوم اعبدوا الله ما لكم من إله غيره، أمرهم بعبادة الله وحده ونهاهم عن عبادة الأصنام التي اختلقوا لها الأسماء آلهة.",
+      "en": "He said: my people, worship Allah; you have no god but Him; he commanded them to worship Allah alone and forbade them the idols for which they had invented the names of gods.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن أنتم إلا مفترون، قد افتريتم على الله الكذب في عبادتكم لغيره، وبين لهم وجوب عبادة الله وفساد عبادة ما سواه.",
+      "en": "You are only inventors of lies, having invented falsehood about Allah by worshipping others; he made clear to them that Allah must be worshipped and that worshipping anything else is corrupt.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1541,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:68",
+  "ayah_text_ar": "كَأَن لَّمْ يَغْنَوْا۟ فِيهَآ ۗ أَلَآ إِنَّ ثَمُودَا۟ كَفَرُوا۟ رَبَّهُمْ ۗ أَلَا بُعْدًا لِّثَمُودَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:68, retrieved 2026-12-10.",
+  "translation_en": "As if they had never prospered therein. Unquestionably, Thamūd denied their Lord; then, away with Thamūd.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كأن لم يغنوا فيها | تفسير هود (68)",
+  "title_en": "As if they had never prospered there | Tafsir of Hud (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولا أنسوا بها ولا تنعموا بها يوما من الدهر ... جحدوه بعد أن جاءتهم الآية المبصرة ... نستجير بالله من عذاب الدنيا وخزيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:62, 11:63, 11:64, 11:65, 11:66, 11:67, 11:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "This means loss and ruin."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كأن لم يغنوا فيها، أي كأنهم لما جاءهم العذاب ما تمتعوا في ديارهم ولا أنسوا بها ولا تنعموا بها يوما من الدهر.",
+      "en": "As if they had never prospered there: when the punishment came it was as though they had never enjoyed their homes, never felt at ease in them, never known a day of comfort there.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ألا إن ثمود كفروا ربهم، جحدوه بعد أن جاءتهم الآية المبصرة، فكانت عاقبتهم الخسار والهلاك.",
+      "en": "Thamud disbelieved in their Lord, denying Him after the clear sign had come to them, and their end was loss and ruin.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألا بعدا لثمود، فما أشقاهم وأذلهم؛ نستجير بالله من عذاب الدنيا وخزيها.",
+      "en": "Away with Thamud; how wretched and humbled they were; we seek refuge in Allah from the punishment and disgrace of this world.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

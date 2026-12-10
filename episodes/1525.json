@@ -1,0 +1,61 @@
+{
+  "id": 1525,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:52",
+  "ayah_text_ar": "وَيَـٰقَوْمِ ٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ وَلَا تَتَوَلَّوْا۟ مُجْرِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:52, retrieved 2026-12-10.",
+  "translation_en": "And O my people, ask forgiveness of your Lord and then repent to Him. He will send [rain from] the sky upon you in showers and increase you in strength [added] to your strength. And do not turn away, [being] criminals.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما ثمرة الاستغفار لقوم عاد؟ | تفسير هود (52)",
+  "title_en": "What would seeking forgiveness bring the people of Ad? | Tafsir of Hud (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "بالتوبة النصوح، والإنابة إلى الله تعالى ... بكثرة الأمطار التي تخصب بها الأرض ... مستكبرين عن عبادته، متجرئين على محارمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:50, 11:51, 11:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "Whoever has these characteristics, Allah will make his sustenance easy for him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويا قوم استغفروا ربكم عما مضى منكم، ثم توبوا إليه فيما تستقبلونه بالتوبة النصوح والإنابة إلى الله.",
+      "en": "My people, seek your Lord's forgiveness for what has passed, then turn to Him in sincere repentance for what lies ahead.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يرسل السماء عليكم مدرارا بكثرة الأمطار التي تخصب بها الأرض، فمن اتصف بذلك يسر الله رزقه وسهل أمره.",
+      "en": "He will send the sky upon you in abundant rain, plentiful showers that make the land fertile; whoever has these qualities, Allah eases his provision and his affairs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويزدكم قوة إلى قوتكم، فإنهم كانوا من أقوى الناس حتى قالوا من أشد منا قوة؛ ولا تتولوا مجرمين مستكبرين عن عبادته متجرئين على محارمه.",
+      "en": "And add strength to your strength, for they were among the strongest of people, saying: who is mightier than us? And do not turn away as criminals, too proud to worship Him and daring His prohibitions.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

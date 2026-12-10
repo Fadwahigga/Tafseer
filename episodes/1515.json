@@ -1,0 +1,61 @@
+{
+  "id": 1515,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:42",
+  "ayah_text_ar": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَـٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:42, retrieved 2026-12-10.",
+  "translation_en": "And it sailed with them through waves like mountains, and Noah called to his son who was apart [from them], \"O my son, come aboard with us and be not with the disbelievers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا نادى نوح ابنه وهو في معزل؟ | تفسير هود (42)",
+  "title_en": "Why did Nuh call to his son who stood apart? | Tafsir of Hud (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:42",
+      "retrieved": "2026-12-10",
+      "excerpt": "والله حافظها وحافظ أهلها ... وأراد منه، أن يقرب ليركب ... فيصيبك ما يصيبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:40, 11:41, 11:42, 11:43",
+      "retrieved": "2026-12-10",
+      "excerpt": "for they did not believe in Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهي تجري بهم في موج كالجبال، يصف جريانها كأنا نشاهدها، والله حافظها وحافظ أهلها.",
+      "en": "And it sailed with them through waves like mountains, described as if we were watching it, with Allah guarding the ship and those in it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونادى نوح ابنه لما ركب ليركب معه، وكان ابنه في معزل عنهم مبتعدا، فأراد منه أن يقرب ليركب.",
+      "en": "Nuh called to his son as he boarded, wanting him to board too, while the son stood apart from them at a distance, and he wanted him to come near and embark.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يا بني اركب معنا ولا تكن مع الكافرين فيصيبك ما يصيبهم؛ وكان ابنه ممن سبق عليه القول لأنه لم يؤمن.",
+      "en": "My son, board with us and do not be with the disbelievers, lest what strikes them strikes you; but his son was among those against whom the word had gone forth, for he did not believe.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

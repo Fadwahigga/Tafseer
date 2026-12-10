@@ -1,0 +1,63 @@
+{
+  "id": 1536,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:63",
+  "ayah_text_ar": "قَالَ يَـٰقَوْمِ أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى مِنْهُ رَحْمَةً فَمَن يَنصُرُنِى مِنَ ٱللَّهِ إِنْ عَصَيْتُهُۥ ۖ فَمَا تَزِيدُونَنِى غَيْرَ تَخْسِيرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:63, retrieved 2026-12-10.",
+  "translation_en": "He said, \"O my people, have you considered: if I should be upon clear evidence from my Lord and He has given me mercy from Himself, who would protect me from Allāh if I disobeyed Him? So you would not increase me except in loss.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن ينصرني من الله إن عصيته؟ | تفسير هود (63)",
+  "title_en": "Who would help me against Allah if I disobeyed Him? | Tafsir of Hud (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:63",
+      "retrieved": "2026-12-10",
+      "excerpt": "برهان ويقين مني ... منَّ علي برسالته ووحيه ... غير خسار وتباب، وضرر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:62, 11:63, 11:64, 11:65, 11:66, 11:67, 11:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "I am upon conviction and sure evidence. ... and abandon calling you to the truth and the worship of Allah alone. ... This means loss and ruin."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال يا قوم أرأيتم إن كنت على بينة من ربي، أي على برهان ويقين فيما أرسلني به إليكم.",
+      "en": "He said: my people, have you considered, if I stand on clear proof from my Lord, on evidence and certainty in what He sent me with to you?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وآتاني منه رحمة أي من علي برسالته ووحيه، أفأتابعكم على ما أنتم عليه وأترك دعوتكم إلى الحق وعبادة الله وحده؟",
+      "en": "And He has given me mercy from Himself, favouring me with His message and revelation; shall I then follow you in your way and abandon calling you to the truth and the worship of Allah alone?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن ينصرني من الله إن عصيته؟ فما تزيدونني غير تخسير، أي غير خسار وتباب وضرر.",
+      "en": "Who then would help me against Allah if I disobeyed Him? You would only increase me in loss, in ruin, destruction and harm.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

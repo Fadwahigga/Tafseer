@@ -1,0 +1,68 @@
+{
+  "id": 1526,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:53",
+  "ayah_text_ar": "قَالُوا۟ يَـٰهُودُ مَا جِئْتَنَا بِبَيِّنَةٍ وَمَا نَحْنُ بِتَارِكِىٓ ءَالِهَتِنَا عَن قَوْلِكَ وَمَا نَحْنُ لَكَ بِمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:53, retrieved 2026-12-10.",
+  "translation_en": "They said, \"O Hūd, you have not brought us clear evidence, and we are not ones to leave our gods on your say-so. Nor are we believers in you.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما جئتنا ببينة: هل صدق قوم هود؟ | تفسير هود (53)",
+  "title_en": "You brought no clear proof: were Ad telling the truth? | Tafsir of Hud (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "من الآيات ما يؤمن على مثله البشر ... أنه شخص واحد، ليس له أنصار ولا أعوان ... وهذا تأييس منهم لنبيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:53, 11:54, 11:55, 11:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "they claimed that Hud had not brought them any proof or evidence for what he claimed. ... They were saying how could his mere statement, \"Leave these gods,\" be sufficient proof for them to leave their idols"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا يا هود ما جئتنا ببينة، أي زعموا أنه لم يأتهم بحجة ولا دليل على ما ادعاه.",
+      "en": "They said: Hud, you have brought us no clear proof, claiming he had brought them no argument or evidence for what he said.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقد كذبوا، فما جاء نبي لقومه إلا بعث الله على يديه من الآيات ما يؤمن على مثله البشر؛ ولو لم تكن له آية إلا دعوته إلى إخلاص الدين لله والأمر بكل خلق جميل لكفى.",
+      "en": "But they lied, for no prophet came to his people without Allah giving him signs such as people believe in; and had he no sign but his call to sincere devotion to Allah and to every fine trait, that would be enough.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن آياته أنه شخص واحد ليس له أنصار يتحداهم وهم أهل السطوة، فلا يقدرون أن ينالوه بسوء.",
+      "en": "Among his signs: he was a single man with no supporters, challenging them though they held power, and they could not touch him with harm.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما نحن بتاركي آلهتنا عن قولك، أي لمجرد قولك، وما نحن لك بمؤمنين، وهذا تأييس منهم لنبيهم في إيمانهم.",
+      "en": "We will not abandon our gods on your word alone, and we do not believe you; with this they cut off their prophet's hope of their faith.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

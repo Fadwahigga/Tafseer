@@ -1,0 +1,60 @@
+{
+  "id": 1514,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:41",
+  "ayah_text_ar": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:41, retrieved 2026-12-10.",
+  "translation_en": "And [Noah] said, \"Embark therein; in the name of Allāh [are] its course and its anchorage. Indeed, my Lord is Forgiving and Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بسم الله مجراها ومرساها | تفسير هود (41)",
+  "title_en": "In the name of Allah is its course and its anchorage | Tafsir of Hud (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:41",
+      "retrieved": "2026-12-10",
+      "excerpt": "تجري على اسم الله، وترسو على اسم الله ... ونجانا من القوم الظالمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:40, 11:41, 11:42, 11:43",
+      "retrieved": "2026-12-10",
+      "excerpt": "the rain was continuous and there was a severe storm which did not slacken or subside"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال نوح لمن أمره الله أن يحملهم: اركبوا فيها بسم الله مجراها ومرساها، أي تجري على اسم الله وترسو على اسم الله، وتجري بتسخيره وأمره.",
+      "en": "Nuh said to those Allah commanded him to carry: board it; in the name of Allah is its sailing and its anchoring; it runs by Allah's name and rests by Allah's name, moving by His subjection and command.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن ربي لغفور رحيم، حيث غفر لنا ورحمنا ونجانا من القوم الظالمين.",
+      "en": "My Lord is Forgiving and Merciful, for He forgave us, showed us mercy and saved us from the wrongdoing people.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقد فتح الله أبواب السماء بماء منهمر وفجر الأرض عيونا فالتقى الماء على أمر قد قدر، وحملهم على ذات ألواح ودسر تجري بأعينه.",
+      "en": "For Allah opened the gates of the sky with pouring water and made the earth burst with springs, and the waters met for a decreed matter, and He carried them on a vessel of planks and nails, sailing under His eyes.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
