@@ -1,0 +1,60 @@
+{
+  "id": 2664,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:69",
+  "ayah_text_ar": "ٱللَّهُ يَحْكُمُ بَيْنَكُمْ يَوْمَ ٱلْقِيَـٰمَةِ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:69, retrieved 2026-12-11.",
+  "translation_en": "Allāh will judge between you on the Day of Resurrection concerning that over which you used to differ.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الله يحكم بينكم يوم القيامة | تفسير الحج (69)",
+  "title_en": "Allah will judge between you | Tafsir of Al-Hajj (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "في يوم القيامة الذي يحكم الله بينكم فيما كنتم فيه تختلفون ... فمن وافق الصراط المستقيم، فهو من أهل النعيم، ومن زاغ عنه، فهو من أهل الجحيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:67, 22:68, 22:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "I believe in whatsoever Allah has sent down of the Book."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الله يحكم بينكم يوم القيامة فيما كنتم فيه تختلفون",
+      "en": "Allah will judge between you on the Day of Resurrection in what you used to differ over",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن وافق الصراط المستقيم فهو من أهل النعيم، ومن زاغ عنه فهو من أهل الجحيم",
+      "en": "Whoever kept to the straight path is among the people of bliss, and whoever strayed is among the people of Hell",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: قل آمنت بما أنزل الله من كتاب",
+      "en": "Ibn Kathir: as He said: say, I believe in whatever Book Allah has sent down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

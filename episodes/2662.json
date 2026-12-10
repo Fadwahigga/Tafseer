@@ -1,0 +1,67 @@
+{
+  "id": 2662,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:67",
+  "ayah_text_ar": "لِّكُلِّ أُمَّةٍ جَعَلْنَا مَنسَكًا هُمْ نَاسِكُوهُ ۖ فَلَا يُنَـٰزِعُنَّكَ فِى ٱلْأَمْرِ ۚ وَٱدْعُ إِلَىٰ رَبِّكَ ۖ إِنَّكَ لَعَلَىٰ هُدًى مُّسْتَقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:67, retrieved 2026-12-11.",
+  "translation_en": "For every [religious] community We have appointed rites which they perform. So, [O Muḥammad], let them [i.e., the disbelievers] not contend with you over the matter but invite [them] to your Lord. Indeed, you are upon straight guidance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنك لعلى هدى مستقيم | تفسير الحج (67)",
+  "title_en": "You are on straight guidance | Tafsir of Al-Hajj (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: معبدا وعبادة، قد تختلف في بعض الأمور، مع اتفاقها على العدل والحكمة ... مثل منازعتهم في حل الميتة ... وكقولهم ... فأنت على ثقة من أمرك، ويقين من دينك، فيوجب ذلك لك الصلابة والمضي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:67, 22:68, 22:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "a clear and straight path which will lead you to the desired end."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لكل أمة جعلنا منسكا هم ناسكوه: عبادة قد تختلف في بعض الأمور، مع اتفاقها على العدل والحكمة",
+      "en": "For every nation We appointed rites they perform: worship differing in some details yet agreeing in justice and wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا ينازعنك في الأمر: كمنازعتهم في الميتة، وقولهم إنما البيع مثل الربا",
+      "en": "So let them not dispute with you over it: as they disputed about carrion, and said trade is like usury",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وادع إلى ربك، إنك لعلى هدى مستقيم: طريق واضح مستقيم موصل إلى المقصود",
+      "en": "And invite to your Lord; you are on straight guidance: a clear, straight path leading to the goal",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأنت على يقين من دينك، فيوجب لك ذلك الصلابة والمضي، لا تقف مع أهواء الناس",
+      "en": "You are certain of your religion, which calls for firmness and resolve, not halting at people's whims",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

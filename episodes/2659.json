@@ -1,0 +1,67 @@
+{
+  "id": 2659,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:64",
+  "ayah_text_ar": "لَّهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ وَإِنَّ ٱللَّهَ لَهُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:64, retrieved 2026-12-11.",
+  "translation_en": "To Him belongs what is in the heavens and what is on the earth. And indeed, Allāh is the Free of need, the Praiseworthy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن الله لهو الغني الحميد | تفسير الحج (64)",
+  "title_en": "Allah is Free of need, Praiseworthy | Tafsir of Al-Hajj (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "خلقا وعبيدا، يتصرف فيهم بملكه وحكمته وكمال اقتداره ... فأعطاهم فوق أمانيهم، ما نقص ذلك من ملكه شيء ... وهو الغني في حمده، الحميد في غناه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:63, 22:64, 22:65, 22:66",
+      "retrieved": "2026-12-11",
+      "excerpt": "He owns all things, and He has no need of anything besides Himself, everything is in need of Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "له ما في السماوات وما في الأرض، خلقا وعبيدا، يتصرف فيهم بملكه وحكمته",
+      "en": "To Him belongs all in the heavens and earth, as creation and servants, governed by His dominion and wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يملك كل شيء، غني عما سواه، وكل شيء فقير إليه",
+      "en": "Ibn Kathir: He owns all things, needs nothing besides Himself, and everything needs Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن غناه أنه لو أعطى الخلق كلهم فوق أمانيهم ما نقص ذلك من ملكه شيئا",
+      "en": "Of His richness: were He to give all creation beyond their hopes, it would not diminish His dominion at all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الحميد في ذاته وأسمائه وصفاته وأفعاله وشرعه، فهو الغني في حمده الحميد في غناه",
+      "en": "Praiseworthy in His essence, names, attributes, acts and law: rich in His praise and praised in His richness",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

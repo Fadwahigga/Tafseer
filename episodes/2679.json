@@ -1,0 +1,60 @@
+{
+  "id": 2679,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:6",
+  "ayah_text_ar": "إِلَّا عَلَىٰٓ أَزْوَٰجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَـٰنُهُمْ فَإِنَّهُمْ غَيْرُ مَلُومِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:6, retrieved 2026-12-11.",
+  "translation_en": "Except from their wives or those their right hands possess, for indeed, they will not be blamed -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنهم غير ملومين | تفسير المؤمنون (6)",
+  "title_en": "They are not to be blamed | Tafsir of Al-Mu'minun (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأن الله تعالى أحلهما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:1, 23:10, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "One who seeks what Allah has made permissible for him is not to be blamed and there is no sin on him. ... and do not approach anyone except the wives whom Allah has made permissible for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا على أزواجهم أو ما ملكت أيمانهم، فإنهم غير ملومين، لأن الله أحلهما",
+      "en": "Except with their wives or those their right hands possess, for they are not blamed, since Allah made these lawful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من طلب ما أحله الله له فلا لوم عليه ولا حرج",
+      "en": "Ibn Kathir: whoever seeks what Allah made lawful for him is not to be blamed and commits no sin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالحل محصور فيما أباحه الله، وما سواه حرام",
+      "en": "Lawfulness is confined to what Allah permitted; all else is forbidden",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

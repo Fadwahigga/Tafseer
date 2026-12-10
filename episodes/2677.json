@@ -1,0 +1,67 @@
+{
+  "id": 2677,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:4",
+  "ayah_text_ar": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَـٰعِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:4, retrieved 2026-12-11.",
+  "translation_en": "And they who are observant of zakāh",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "للزكاة فاعلون | تفسير المؤمنون (4)",
+  "title_en": "Active in giving zakah | Tafsir of Al-Mu'minun (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي مؤدون لزكاة أموالهم ... مزكين لأنفسهم من أدناس الأخلاق ... فأحسنوا في عبادة الخالق، في الخشوع في الصلاة، وأحسنوا إلى خلقه بأداء الزكاة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:1, 23:10, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "it seems that the basic principle of Zakah was enjoined in Makkah. ... It could be that both meanings are intended, purification of the soul and of one's wealth,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين هم للزكاة فاعلون: مؤدون لزكاة أموالهم، مزكون لأنفسهم من مساوئ الأخلاق",
+      "en": "Who are active in zakah: paying the zakah of their wealth and purifying themselves of bad character",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والآية مكية، والزكاة ذات النصاب فرضت بالمدينة، فأصل الزكاة كان بمكة",
+      "en": "Ibn Kathir: the verse is Makkan, while zakah with fixed amounts came in Madinah, so its basic principle was set in Makkah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد يراد تزكية النفس والمال معا، والمؤمن الكامل يعتني بالأمرين",
+      "en": "It may mean purifying both soul and wealth, and the true believer attends to both",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأحسنوا في عبادة الخالق بالخشوع، وأحسنوا إلى خلقه بالزكاة",
+      "en": "They excelled in worshipping the Creator with humility, and in serving His creation with zakah",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

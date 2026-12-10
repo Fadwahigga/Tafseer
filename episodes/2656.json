@@ -1,0 +1,67 @@
+{
+  "id": 2656,
+  "surah": 22,
+  "surah_name_ar": "الحج",
+  "surah_name_en": "Al-Hajj",
+  "ayahs": "22:61",
+  "ayah_text_ar": "ذَٰلِكَ بِأَنَّ ٱللَّهَ يُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ وَأَنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 22:61, retrieved 2026-12-11.",
+  "translation_en": "That is because Allāh causes the night to enter the day and causes the day to enter the night and because Allāh is Hearing and Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يولج الليل في النهار | تفسير الحج (61)",
+  "title_en": "He merges night into day | Tafsir of Al-Hajj (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/22:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 22:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيأتي بالليل بعد النهار، وبالنهار بعد الليل، ويزيد في أحدهما ما ينقصه في الآخر ... فيترتب على ذلك، قيام الفصول ... التي هي من أجل نعمه على العباد ... يسمع ضجيج الأصوات، باختلاف، اللغات ... يرى دبيب النملة السوداء، تحت الصخرة الصماء، في الليلة الظلماء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/22:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:61, 22:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "Sometimes the night is long and the day is short, as in winter, and sometimes the day is long and the night is short, as in summer."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يولج الليل في النهار ويولج النهار في الليل: يأتي بهذا بعد هذا، ويزيد في أحدهما ما ينقص الآخر",
+      "en": "He merges night into day and day into night: bringing one after the other, lengthening one as the other shortens",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يطول الليل ويقصر النهار في الشتاء، ويطول النهار ويقصر الليل في الصيف",
+      "en": "Ibn Kathir: the night is long and the day short in winter, and the day long and the night short in summer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتقوم بذلك الفصول ومصالح العباد، وهي من أجل نعمه",
+      "en": "By this the seasons and people's needs are maintained, among His greatest blessings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأن الله سميع يسمع الأصوات باختلاف اللغات، بصير يرى دبيب النملة السوداء في الليلة الظلماء",
+      "en": "Allah is All Hearing of voices in every language, All Seeing of a black ant creeping on a dark night",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

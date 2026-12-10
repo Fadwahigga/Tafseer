@@ -1,0 +1,67 @@
+{
+  "id": 2680,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:7",
+  "ayah_text_ar": "فَمَنِ ٱبْتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْعَادُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:7, retrieved 2026-12-11.",
+  "translation_en": "But whoever seeks beyond that, then those are the transgressors -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأولئك هم العادون | تفسير المؤمنون (7)",
+  "title_en": "They are the transgressors | Tafsir of Al-Mu'minun (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين تعدوا ما أحل الله إلى ما حرمه ... وعموم هذه الآية، يدل على تحريم نكاح المتعة، فإنها ليست زوجة حقيقة مقصودا بقاؤها ... وتحريم نكاح المحلل لذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:1, 23:10, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning , aggressors."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فمن ابتغى وراء ذلك فأولئك هم العادون: تعدوا ما أحل الله إلى ما حرمه",
+      "en": "Whoever seeks beyond that, they are the transgressors: crossing from what Allah allowed to what He forbade",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العادون أي المعتدون",
+      "en": "Ibn Kathir: transgressors means aggressors",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعموم الآية يدل على تحريم نكاح المتعة، فليست زوجة حقيقة مقصودا بقاؤها",
+      "en": "The general wording shows temporary marriage is forbidden, since that is no true marriage meant to last",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويدل كذلك على تحريم نكاح المحلل",
+      "en": "It likewise shows the marriage of convenience to permit a remarriage is forbidden",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

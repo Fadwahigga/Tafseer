@@ -1,0 +1,67 @@
+{
+  "id": 2675,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:2",
+  "ayah_text_ar": "ٱلَّذِينَ هُمْ فِى صَلَاتِهِمْ خَـٰشِعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:2, retrieved 2026-12-11.",
+  "translation_en": "They who are during their prayer humbly intent",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في صلاتهم خاشعون | تفسير المؤمنون (2)",
+  "title_en": "Humble in their prayer | Tafsir of Al-Mu'minun (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "هو حضور القلب بين يدي الله تعالى، مستحضرا لقربه ... وهذا روح الصلاة، والمقصود منها ... فإن الثواب على حسب ما يعقل القلب منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:1, 23:10, 23:2, 23:3, 23:4, 23:5, 23:6, 23:7, 23:8, 23:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "means those with fear and with tranquillity. ... Their Khushu ... and Salah was made the joy of my eye."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين هم في صلاتهم خاشعون: الخشوع حضور القلب بين يدي الله، مستحضرا قربه",
+      "en": "Who are humble in their prayer: humility is the heart being present before Allah, aware of His nearness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: خاشعون أي خائفون ساكنون، وقال الحسن: كان خشوعهم في قلوبهم",
+      "en": "Ibn Abbas said: with fear and tranquillity; al Hasan said: their humility was in their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو روح الصلاة والمقصود منها، والثواب على حسب ما يعقل القلب منها",
+      "en": "It is the soul of prayer and its purpose, and the reward depends on how much the heart is present",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: وجعلت قرة عيني في الصلاة",
+      "en": "In the hadith: and the delight of my eye was placed in prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
