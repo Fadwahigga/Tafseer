@@ -1,0 +1,60 @@
+{
+  "id": 2864,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:9",
+  "ayah_text_ar": "ٱنظُرْ كَيْفَ ضَرَبُوا۟ لَكَ ٱلْأَمْثَـٰلَ فَضَلُّوا۟ فَلَا يَسْتَطِيعُونَ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:9, retrieved 2026-12-11.",
+  "translation_en": "Look how they strike for you comparisons; but they have strayed, so they cannot [find] a way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "انظر كيف ضربوا لك الأمثال | تفسير الفرقان (9)",
+  "title_en": "See how they coin comparisons for you | Tafsir of Al-Furqan (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "أو أنزل عليه كنز، أو جعلت له جنة تغنيه عن المشي في الأسواق أو أنه كان مسحورا ... قالوا أقوالا متناقضة كلها جهل وضلال وسفه ... فبمجرد النظر إليها وتصورها يجزم العاقل ببطلانها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:10, 25:11, 25:12, 25:13, 25:14, 25:7, 25:8, 25:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "Everyone who steps outside of the way of truth and guidance has gone astray, no matter what direction he takes, because the truth is one and its methodology is unified,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "انظر كيف ضربوا لك الأمثال: هلا كان ملكا، أو معه ملك، أو له كنز أو جنة، أو أنه مسحور",
+      "en": "See how they coin comparisons for you: why not an angel, or an angel with him, or a treasure or garden, or that he is bewitched",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أقوال متناقضة كلها جهل وضلال، يجزم العاقل ببطلانها بمجرد تصورها",
+      "en": "Contradictory claims, all ignorance and error, which a sensible person rejects as soon as he grasps them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فضلوا فلا يستطيعون سبيلا: ابن كثير: كل من خرج عن الحق ضال، لأن الحق واحد ومنهجه متحد",
+      "en": "So they strayed and cannot find a way: Ibn Kathir said, whoever leaves the truth is astray, for the truth is one and its method unified",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

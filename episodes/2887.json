@@ -1,0 +1,68 @@
+{
+  "id": 2887,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:32",
+  "ayah_text_ar": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لَوْلَا نُزِّلَ عَلَيْهِ ٱلْقُرْءَانُ جُمْلَةً وَٰحِدَةً ۚ كَذَٰلِكَ لِنُثَبِّتَ بِهِۦ فُؤَادَكَ ۖ وَرَتَّلْنَـٰهُ تَرْتِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:32, retrieved 2026-12-11.",
+  "translation_en": "And those who disbelieve say, \"Why was the Qur’ān not revealed to him all at once?\" Thus [it is] that We may strengthen thereby your heart. And We have spaced it distinctly.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لنثبت به فؤادك | تفسير الفرقان (32)",
+  "title_en": "To strengthen your heart | Tafsir of Al-Furqan (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كما أنزلت الكتب قبله ... لأنه كلما نزل عليه شيء من القرآن ازداد طمأنينة وثباتا وخصوصا عند ورود أسباب القلق ... وهذا كله يدل على اعتناء الله بكتابه القرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:32, 25:33, 25:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "it was revealed in stages over twenty ... We have explained it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال الذين كفروا لولا نزل عليه القرآن جملة واحدة، كما أنزلت الكتب قبله",
+      "en": "The disbelievers said: why was the Quran not sent down to him all at once, like the books before it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نزل منجما في ثلاث وعشرين سنة بحسب الوقائع والحوادث",
+      "en": "Ibn Kathir: it came in stages over twenty three years, according to events and circumstances",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كذلك لنثبت به فؤادك: كلما نزل شيء ازداد طمأنينة، خصوصا عند ورود أسباب القلق",
+      "en": "Thus, to strengthen your heart: each new revelation increased his calm, especially in times of worry",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ورتلناه ترتيلا: قال قتادة: بيناه، وهذا دليل على اعتناء الله بكتابه ورسوله",
+      "en": "And We spaced it distinctly: Qatadah said, We explained it; it shows Allah's care for His Book and His Messenger",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

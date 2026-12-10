@@ -1,0 +1,67 @@
+{
+  "id": 2873,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:18",
+  "ayah_text_ar": "قَالُوا۟ سُبْحَـٰنَكَ مَا كَانَ يَنۢبَغِى لَنَآ أَن نَّتَّخِذَ مِن دُونِكَ مِنْ أَوْلِيَآءَ وَلَـٰكِن مَّتَّعْتَهُمْ وَءَابَآءَهُمْ حَتَّىٰ نَسُوا۟ ٱلذِّكْرَ وَكَانُوا۟ قَوْمًۢا بُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:18, retrieved 2026-12-11.",
+  "translation_en": "They will say, \"Exalted are You! It was not for us to take besides You any allies [i.e., protectors]. But You provided comforts for them and their fathers until they forgot the message and became a people ruined.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما كان ينبغي لنا أن نتخذ من دونك من أولياء | تفسير الفرقان (18)",
+  "title_en": "It was not for us to take protectors besides You | Tafsir of Al-Furqan (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "فكيف نأمر أحدا بعبادتنا؟ ... فحافظوا على دنياهم وضيعوا دينهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:17, 25:18, 25:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "we did not call them to do that, but they did it of their own accord, ... This means, they were destroyed. ... There was no good in them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا سبحانك ما كان ينبغي لنا أن نتخذ من دونك من أولياء: نحن فقراء إلى عبادتك، فكيف نأمر أحدا بعبادتنا",
+      "en": "They will say: glory be to You, it was not for us to take protectors besides You; we need to worship You, so how could we order others to worship us",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم ندعهم إلى ذلك، بل فعلوه من تلقاء أنفسهم، ونحن برآء منهم",
+      "en": "Ibn Kathir: we did not call them to it, they did it of their own accord, and we are free of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكن متعتهم وآباءهم حتى نسوا الذكر: انشغلوا بلذات الدنيا فضيعوا دينهم",
+      "en": "But You gave them and their fathers comfort until they forgot the reminder: busy with worldly pleasures, they lost their religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكانوا قوما بورا: قال ابن عباس: هلكى، وقال الحسن والزهري: لا خير فيهم",
+      "en": "They were a ruined people: Ibn Abbas said, destroyed; al Hasan and az Zuhri said, there was no good in them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

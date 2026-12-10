@@ -1,0 +1,60 @@
+{
+  "id": 2872,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:17",
+  "ayah_text_ar": "وَيَوْمَ يَحْشُرُهُمْ وَمَا يَعْبُدُونَ مِن دُونِ ٱللَّهِ فَيَقُولُ ءَأَنتُمْ أَضْلَلْتُمْ عِبَادِى هَـٰٓؤُلَآءِ أَمْ هُمْ ضَلُّوا۟ ٱلسَّبِيلَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:17, retrieved 2026-12-11.",
+  "translation_en": "And [mention] the Day He will gather them and that which they worship besides Allāh and will say, \"Did you mislead these, My servants, or did they [themselves] stray from the way?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أأنتم أضللتم عبادي هؤلاء | تفسير الفرقان (17)",
+  "title_en": "Did you mislead My servants | Tafsir of Al-Furqan (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "الله مخاطبا للمعبودين على وجه التقريع لمن عبدهم ... هل أمرتموهم بعبادتكم وزينتم لهم ذلك أم ذلك من تلقاء أنفسهم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:17, 25:18, 25:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "angels and others, will rebuke them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم يحشرهم وما يعبدون من دون الله: ابن كثير: من الملائكة وغيرهم، فيتبرؤون منهم",
+      "en": "The Day He gathers them and what they worship besides Allah: Ibn Kathir said, angels and others, who will then rebuke them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيقول: أأنتم أضللتم عبادي هؤلاء أم هم ضلوا السبيل",
+      "en": "He will say: was it you who misled these servants of Mine, or did they stray from the path themselves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي: هل أمرتموهم بعبادتكم وزينتم لهم ذلك، أم كان من تلقاء أنفسهم",
+      "en": "That is: did you order them to worship you and make it attractive, or was it their own doing",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

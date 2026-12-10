@@ -1,0 +1,67 @@
+{
+  "id": 2875,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:20",
+  "ayah_text_ar": "وَمَآ أَرْسَلْنَا قَبْلَكَ مِنَ ٱلْمُرْسَلِينَ إِلَّآ إِنَّهُمْ لَيَأْكُلُونَ ٱلطَّعَامَ وَيَمْشُونَ فِى ٱلْأَسْوَاقِ ۗ وَجَعَلْنَا بَعْضَكُمْ لِبَعْضٍ فِتْنَةً أَتَصْبِرُونَ ۗ وَكَانَ رَبُّكَ بَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:20, retrieved 2026-12-11.",
+  "translation_en": "And We did not send before you, [O Muḥammad], any of the messengers except that they ate food and walked in the markets. And We have made some of you [people] as trial for others - will you have patience? And ever is your Lord, Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلنا بعضكم لبعض فتنة | تفسير الفرقان (20)",
+  "title_en": "Some of you a trial for others | Tafsir of Al-Furqan (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "فما جعلناهم جسدا لا يأكلون الطعام وما جعلناهم ملائكة، فلك فيهم أسوة ... والغنى فتنة للفقير والفقير فتنة للغني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "I will test you and test others by means of you. ... meaning, He knows who deserves to receive revelation,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أرسلنا قبلك من المرسلين إلا إنهم ليأكلون الطعام ويمشون في الأسواق، فلك فيهم أسوة",
+      "en": "We sent no messengers before you but that they ate food and walked in the markets; in them you have an example",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجعلنا بعضكم لبعض فتنة: الغني فتنة للفقير والفقير فتنة للغني، فهذه دار الابتلاء",
+      "en": "We made some of you a trial for others: the rich a trial for the poor and the poor for the rich, for this is the abode of testing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: يقول الله تعالى: إني مبتليك ومبتل بك",
+      "en": "In Sahih Muslim: Allah says, I will test you and test others through you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أتصبرون وكان ربك بصيرا: يعلم من يستحق الوحي، كما قال: الله أعلم حيث يجعل رسالته",
+      "en": "Will you be patient? Your Lord is all seeing: He knows who deserves revelation, as He said: Allah knows best where to place His message",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

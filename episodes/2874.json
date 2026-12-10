@@ -1,0 +1,67 @@
+{
+  "id": 2874,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:19",
+  "ayah_text_ar": "فَقَدْ كَذَّبُوكُم بِمَا تَقُولُونَ فَمَا تَسْتَطِيعُونَ صَرْفًا وَلَا نَصْرًا ۚ وَمَن يَظْلِم مِّنكُمْ نُذِقْهُ عَذَابًا كَبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:19, retrieved 2026-12-11.",
+  "translation_en": "So they will deny you, [disbelievers], in what you say, and you cannot avert [punishment] or [find] help. And whoever commits injustice among you - We will make him taste a great punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فقد كذبوكم بما تقولون | تفسير الفرقان (19)",
+  "title_en": "They have denied what you say | Tafsir of Al-Furqan (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنهم أمروكم بعبادتهم ورضوا فعلكم، وأنهم شفعاء لكم عند ربكم ... وأما المعاند منهم الذي عرف الحق وصدف عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:17, 25:18, 25:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will not be able to avert the punishment from themselves, nor will they be able to help themselves. ... means by associating others in worship with Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقد كذبوكم بما تقولون: زعمكم أنهم أمروكم بعبادتهم وأنهم شفعاؤكم",
+      "en": "They have denied you in what you say: your claim that they ordered you to worship them and would intercede for you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما تستطيعون صرفا ولا نصرا: ابن كثير: لا يقدرون على دفع العذاب ولا نصر أنفسهم",
+      "en": "So you cannot avert or find help: Ibn Kathir said, they cannot repel the punishment or help themselves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يظلم منكم نذقه عذابا كبيرا: المعاند الذي عرف الحق وصدف عنه",
+      "en": "Whoever of you does wrong, We will make him taste a great punishment: the obstinate one who knew the truth and turned away",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن كثير: يظلم يعني بالشرك بالله",
+      "en": "Ibn Kathir said: does wrong here means by associating partners with Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
