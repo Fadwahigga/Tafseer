@@ -78,18 +78,40 @@ def wrap_arabic(draw, text, fnt, max_w):
     return lines
 
 
-def draw_ar(draw, text, y, size, fill, max_w=W - 320, line_gap=1.55):
+def balanced(wrap, width, step, floor):
+    """Rows from wrap(width), re-wrapped narrower when the last row is a single word.
+
+    Narrows by step until the last row has two words, keeping the same number of rows;
+    if that is impossible the original rows are kept, so a slide never grows taller.
+    """
+    rows = wrap(width)
+    w = width - step
+    while len(rows) > 1 and len(rows[-1].split()) == 1 and w >= floor:
+        cand = wrap(w)
+        if len(cand) != len(rows):
+            break
+        if len(cand[-1].split()) > 1:
+            return cand
+        w -= step
+    return rows
+
+
+def draw_ar(draw, text, y, size, fill, max_w=W - 320, line_gap=1.55, balance=False):
     fnt = font(AR_FONT, size)
-    for line in wrap_arabic(draw, text, fnt, max_w):
+    rows = (balanced(lambda w: wrap_arabic(draw, text, fnt, w), max_w, 20, max_w // 2) if balance
+            else wrap_arabic(draw, text, fnt, max_w))
+    for line in rows:
         w = draw.textlength(line, font=fnt, direction="rtl", language="ar")
         draw.text(((W - w) / 2, y), line, font=fnt, fill=fill, direction="rtl", language="ar")
         y += int(size * line_gap)
     return y
 
 
-def draw_en(draw, text, y, size, fill, chars=64, line_gap=1.4):
+def draw_en(draw, text, y, size, fill, chars=64, line_gap=1.4, balance=False):
     fnt = font(EN_FONT, size)
-    for line in textwrap.wrap(text, width=chars):
+    rows = (balanced(lambda c: textwrap.wrap(text, width=c), chars, 1, chars // 2) if balance
+            else textwrap.wrap(text, width=chars))
+    for line in rows:
         w = draw.textlength(line, font=fnt)
         draw.text(((W - w) / 2, y), line, font=fnt, fill=fill)
         y += int(size * line_gap)
@@ -176,9 +198,10 @@ def slide_ayah(ep):
 
 def slide_line(ep, line, idx, total, src_names):
     img, d = new_frame()
-    y = draw_ar(d, line["ar"], 170, 62, WHITE)
+    # balance: no summary slide ends on a one-word row (1,758 did before 2026-12-11)
+    y = draw_ar(d, line["ar"], 170, 62, WHITE, balance=True)
     d.line([(400, y + 30), (W - 400, y + 30)], fill=GOLD, width=2)
-    y = draw_en(d, line["en"], y + 80, 42, WHITE)
+    y = draw_en(d, line["en"], y + 80, 42, WHITE, balance=True)
     names = " + ".join(src_names[s] for s in line["source_ids"])
     draw_en(d, f"Source: {names}", H - 190, 32, GOLD, chars=90)
     draw_en(d, f"{idx} / {total}", H - 120, 30, MUTED)
