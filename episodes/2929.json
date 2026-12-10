@@ -1,0 +1,68 @@
+{
+  "id": 2929,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:74",
+  "ayah_text_ar": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:74, retrieved 2026-12-11.",
+  "translation_en": "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us a leader [i.e., example] for the righteous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هب لنا من أزواجنا وذرياتنا قرة أعين | تفسير الفرقان (74)",
+  "title_en": "Grant us comfort in spouses and children | Tafsir of Al-Furqan (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنهم لا تقر أعينهم حتى يروهم مطيعين لربهم عالمين عاملين ... لا تتم إلا بالصبر واليقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:72, 25:73, 25:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "who will strive to obey Allah and bring them joy in this world and the Hereafter. ... Leaders who would be taken as examples in good. ... When a son of Adam dies, his deeds cease apart from three:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربنا هب لنا من أزواجنا وذرياتنا قرة أعين: ولا تقر أعينهم حتى يروهم مطيعين لربهم",
+      "en": "Our Lord, grant us comfort of the eyes in our spouses and children: their eyes are only comforted seeing them obey their Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: ذرية يعملون بطاعة الله فتقر بهم أعينهم في الدنيا والآخرة",
+      "en": "Ibn Abbas said: offspring who strive to obey Allah, bringing them joy in this world and the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واجعلنا للمتقين إماما: قدوة في الخير، ولا تنال الإمامة في الدين إلا بالصبر واليقين",
+      "en": "And make us leaders of the mindful: examples in good; leadership in religion comes only through patience and certainty",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: إذا مات ابن آدم انقطع عمله إلا من ثلاث: ولد صالح يدعو له، أو علم ينتفع به، أو صدقة جارية",
+      "en": "In Sahih Muslim: when a person dies his deeds end except three: a righteous child who prays for him, beneficial knowledge, or ongoing charity",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

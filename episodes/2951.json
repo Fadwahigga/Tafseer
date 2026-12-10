@@ -1,0 +1,60 @@
+{
+  "id": 2951,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:19",
+  "ayah_text_ar": "وَفَعَلْتَ فَعْلَتَكَ ٱلَّتِى فَعَلْتَ وَأَنتَ مِنَ ٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:19, retrieved 2026-12-11.",
+  "translation_en": "And [then] you did your deed which you did, and you were of the ungrateful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنت من الكافرين | تفسير الشعراء (19)",
+  "title_en": "You were among the ungrateful | Tafsir of Ash-Shu'ara (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهي قتل موسى للقبطي, حين استغاثه الذي من شيعته ... فأقر على نفسه بالكفر, من حيث لا يدري"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:10, 26:11, 26:12, 26:13, 26:14, 26:15, 26:16, 26:17, 26:18, 26:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, one of those who deny favors."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وفعلت فعلتك التي فعلت: قتل موسى القبطي حين استغاثه الذي من شيعته",
+      "en": "And you did the deed you did: Musa killing the Egyptian when a man of his own people called for help",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنت من الكافرين: قال ابن عباس وابن زيد واختاره ابن جرير: الجاحدين للنعمة",
+      "en": "And you were among the ungrateful: Ibn Abbas and Ibn Zayd said, those who deny favours, and Ibn Jarir preferred it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال السعدي: طريقك طريقنا في الكفر، فأقر فرعون على نفسه بالكفر من حيث لا يدري",
+      "en": "Al Sa'di said: your way was our way in disbelief, so Firawn admitted his own disbelief without realising",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

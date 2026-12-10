@@ -1,0 +1,60 @@
+{
+  "id": 2935,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:3",
+  "ayah_text_ar": "لَعَلَّكَ بَـٰخِعٌ نَّفْسَكَ أَلَّا يَكُونُوا۟ مُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:3, retrieved 2026-12-11.",
+  "translation_en": "Perhaps, [O Muḥammad], you would kill yourself with grief that they will not be believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعلك باخع نفسك | تفسير الشعراء (3)",
+  "title_en": "You may destroy yourself with grief | Tafsir of Ash-Shu'ara (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن الهداية بيد الله, وقد أديت ما عليك من التبليغ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:1, 26:2, 26:3, 26:4, 26:5, 26:6, 26:7, 26:8, 26:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "destroy yourself ... Here Allah is consoling His Messenger for the lack of faith of those among the disbelievers who do not believe in him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لعلك باخع نفسك ألا يكونوا مؤمنين: مهلكها حزنا عليهم",
+      "en": "Perhaps you will destroy yourself with grief that they do not believe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تسلية من الله لرسوله في عدم إيمان من لم يؤمن",
+      "en": "Ibn Kathir: Allah consoling His Messenger over those who would not believe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا تذهب نفسك عليهم حسرات، فإن الهداية بيد الله، وقد أديت ما عليك",
+      "en": "So do not waste yourself in sorrow over them: guidance is in Allah's hand, and you have done your duty",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

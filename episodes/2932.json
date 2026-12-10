@@ -1,0 +1,67 @@
+{
+  "id": 2932,
+  "surah": 25,
+  "surah_name_ar": "الفرقان",
+  "surah_name_en": "Al-Furqan",
+  "ayahs": "25:77",
+  "ayah_text_ar": "قُلْ مَا يَعْبَؤُا۟ بِكُمْ رَبِّى لَوْلَا دُعَآؤُكُمْ ۖ فَقَدْ كَذَّبْتُمْ فَسَوْفَ يَكُونُ لِزَامًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 25:77, retrieved 2026-12-11.",
+  "translation_en": "Say, \"What would my Lord care for you if not for your supplication?\" For you [disbelievers] have denied, so it [i.e., your denial] is going to be adherent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما يعبأ بكم ربي لولا دعاؤكم | تفسير الفرقان (77)",
+  "title_en": "My Lord would not care for you but for your prayer | Tafsir of Al-Furqan (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/25:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 25:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "دعاء العبادة ودعاء المسألة ... أي: عذابا يلزمكم لزوم الغريم لغريمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/25:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 25:75, 25:76, 25:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "for He only created mankind to worship Him Alone and to glorify Him morning and evening. ... This also refers to the day of Badr, ... And there is no conflict between the two interpretations."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل ما يعبأ بكم ربي لولا دعاؤكم: دعاء العبادة ودعاء المسألة",
+      "en": "Say: my Lord would not care for you were it not for your calling on Him: in worship and in asking",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فإنما خلق الخلق ليعبدوه وحده ويسبحوه بكرة وأصيلا",
+      "en": "Ibn Kathir: He created people only to worship Him alone and glorify Him morning and evening",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقد كذبتم فسوف يكون لزاما: قال ابن مسعود وغيره: يوم بدر، وقال الحسن: يوم القيامة، ولا منافاة",
+      "en": "You have denied, so it will cling to you: Ibn Masud and others said, the Day of Badr; al Hasan said, the Day of Resurrection; there is no conflict",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي عذابا يلزمكم لزوم الغريم لغريمه",
+      "en": "That is, a punishment clinging to you as a creditor clings to his debtor",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

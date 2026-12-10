@@ -1,0 +1,60 @@
+{
+  "id": 2946,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:14",
+  "ayah_text_ar": "وَلَهُمْ عَلَىَّ ذَنۢبٌ فَأَخَافُ أَن يَقْتُلُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:14, retrieved 2026-12-11.",
+  "translation_en": "And they have upon me a [claim due to] sin, so I fear that they will kill me.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولهم علي ذنب | تفسير الشعراء (14)",
+  "title_en": "They have a charge against me | Tafsir of Ash-Shu'ara (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:13, 26:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولهم علي ذنب في قتل رجل منهم، وهو القبطي ... فأرسِلْ جبريل بالوحي إلى أخي هارون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:10, 26:11, 26:12, 26:13, 26:14, 26:15, 26:16, 26:17, 26:18, 26:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "because he had killed that Egyptian, which was the reason that he left the land of Egypt."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولهم علي ذنب فأخاف أن يقتلون: في قتل رجل منهم وهو القبطي",
+      "en": "They have a charge against me, so I fear they will kill me: for killing one of them, the Egyptian",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهو الذي كان سبب خروجه من مصر",
+      "en": "Ibn Kathir: that killing was why he left Egypt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال: فأرسل جبريل بالوحي إلى أخي هارون ليعاونني",
+      "en": "And he said: send Jibril with revelation to my brother Harun, to help me",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

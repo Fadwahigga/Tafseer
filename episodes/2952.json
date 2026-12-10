@@ -1,0 +1,60 @@
+{
+  "id": 2952,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:20",
+  "ayah_text_ar": "قَالَ فَعَلْتُهَآ إِذًا وَأَنَا۠ مِنَ ٱلضَّآلِّينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:20, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"I did it, then, while I was of those astray [i.e., ignorant].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فعلتها إذا وأنا من الضالين | تفسير الشعراء (20)",
+  "title_en": "I did it while I was astray | Tafsir of Ash-Shu'ara (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: عن غير كفر, وإنما كان عن ضلال وسفه ... فاستغفرت ربي فغفر لي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:10, 26:11, 26:12, 26:13, 26:14, 26:15, 26:16, 26:17, 26:18, 26:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "before revelation was sent to me and before Allah made me a Prophet"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال فعلتها إذا وأنا من الضالين: عن غير كفر، وإنما عن ضلال وسفه",
+      "en": "He said: I did it then, while I was astray: not from disbelief, but from error and rashness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي قبل أن يوحى إلي وينعم الله علي بالرسالة",
+      "en": "Ibn Kathir: that is, before revelation came to me and Allah made me a prophet",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستغفرت ربي فغفر لي",
+      "en": "So I asked my Lord for forgiveness, and He forgave me",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
