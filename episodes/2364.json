@@ -1,0 +1,74 @@
+{
+  "id": 2364,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:16",
+  "ayah_text_ar": "فَلَا يَصُدَّنَّكَ عَنْهَا مَن لَّا يُؤْمِنُ بِهَا وَٱتَّبَعَ هَوَىٰهُ فَتَرْدَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:16, retrieved 2026-12-11.",
+  "translation_en": "So do not let one avert you from it who does not believe in it and follows his desire, for you [then] would perish.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا يصدنك عنها | تفسير طه (16)",
+  "title_en": "Let no one turn you from it | Tafsir of Taha (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فلا يصدك ويشغلك عن الإيمان بالساعة، والجزاء، والعمل لذلك، من كان كافرا بها، غير معتقد لوقوعها ... يسعى في الشك فيها والتشكيك، ويجادل فيها بالباطل، ويقيم من الشبه ما يقدر عليه، متبعا في ذلك هواه، ليس قصده الوصول إلى الحق ... وفي هذا تنبيه وإشارة إلى التحذير عن كل داع إلى باطل، يصد عن الإيمان الواجب، أو عن كماله، أو يوقع الشبهة في القلب ... وعن النظر في الكتب المشتملة على ذلك ... أي: تهلك وتشقى، إن اتبعت طريق من يصد عنها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:11, 20:12, 20:13, 20:14, 20:15, 20:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "The address here is directed towards all individuals who are responsible ... Do not follow the way of the person who does not believe in the Hour (Day of Judgement) and he only pursues his desires in this worldly life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلا يصدنك عن الإيمان بالساعة والعمل لها من كفر بها ولم يعتقد وقوعها",
+      "en": "Let no one who disbelieves in the Hour and denies it will happen turn you from believing in it and working for it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الخطاب لكل مكلف: لا تسلك سبيل من لا يؤمن بالساعة ويتبع هواه في الدنيا",
+      "en": "Ibn Kathir: this addresses every accountable person: do not follow those who deny the Hour and chase their desires in this world",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو يشكك فيها ويجادل بالباطل ويثير الشبه متبعا هواه، لا يقصد الوصول إلى الحق",
+      "en": "He sows doubt about it, argues falsely and raises every doubt he can, following his desire, not seeking the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي هذا تحذير من كل داع إلى باطل يصد عن الإيمان أو كماله أو يوقع الشبهة في القلب، ومن النظر في كتبهم",
+      "en": "This warns against every caller to falsehood who blocks faith or its completion or plants doubt in the heart, and against reading books that do so",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتردى: أي تهلك وتشقى إن اتبعت طريق من يصد عنها",
+      "en": "Lest you perish: be ruined and wretched if you follow the path of those who turn people from it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2353,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:5",
+  "ayah_text_ar": "ٱلرَّحْمَـٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:5, retrieved 2026-12-11.",
+  "translation_en": "The Most Merciful [who is] above the Throne established.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الرحمن على العرش استوى | تفسير طه (5)",
+  "title_en": "The Most Merciful rose over the Throne | Tafsir of Taha (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي هو أرفع المخلوقات وأعظمها وأوسعها ... استواء يليق بجلاله، ويناسب عظمته وجماله ... فاستوى على العرش، واحتوى على الملك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:1, 20:2, 20:3, 20:4, 20:5, 20:6, 20:7, 20:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "The safest path to take in understanding this, is the way of the Salaf (predecessors). Their way was to accept that which has been reported concerning this from the Book and the Sunnah without describing it, reinterpreting it, resembling it to creation, rejecting it, or comparing it to attributes of the creatures."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الرحمن على العرش، أرفع المخلوقات وأعظمها وأوسعها، استوى استواء يليق بجلاله ويناسب عظمته",
+      "en": "The Most Merciful rose over the Throne, the highest, greatest and vastest of creations, in a manner befitting His majesty and greatness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أسلم الطرق في هذا طريقة السلف، إمرار ما جاء في الكتاب والسنة بلا تكييف ولا تأويل ولا تشبيه ولا تعطيل",
+      "en": "Ibn Kathir: the safest path here is that of the Salaf, accepting what the Book and Sunnah state without describing how, reinterpreting, likening or denying",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستوى على العرش واحتوى على الملك",
+      "en": "He rose over the Throne and holds all dominion",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

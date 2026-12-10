@@ -1,0 +1,67 @@
+{
+  "id": 2361,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:13",
+  "ayah_text_ar": "وَأَنَا ٱخْتَرْتُكَ فَٱسْتَمِعْ لِمَا يُوحَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:13, retrieved 2026-12-11.",
+  "translation_en": "And I have chosen you, so listen to what is revealed [to you].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنا اخترتك | تفسير طه (13)",
+  "title_en": "I have chosen you | Tafsir of Taha (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تخيرتك واصطفيتك من الناس، وهذه أكبر نعمة ومنة أنعم الله بها عليه، تقتضي من الشكر ما يليق بها ... أي: ألق سمعك للذي أوحي إليك، فإنه حقيق بذلك، لأنه أصل الدين ومبدأه، وعماد الدعوة الإسلامية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:11, 20:12, 20:13, 20:14, 20:15, 20:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means over all human beings of that time. ... Now listen to what I say to you and what I reveal to you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأنا اخترتك: تخيرتك واصطفيتك من الناس، وهذه أكبر نعمة أنعم الله بها عليه، تقتضي شكرا يليق بها",
+      "en": "I have chosen you: selected and preferred you among people, the greatest blessing Allah gave him, calling for fitting gratitude",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: إني اصطفيتك على الناس برسالاتي وبكلامي، أي على أهل زمانه",
+      "en": "Ibn Kathir: like I have chosen you above people with My messages and My speech, that is, above the people of his time",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستمع لما يوحى: ألق سمعك لما يوحى إليك، فهو أصل الدين ومبدؤه وعماد الدعوة",
+      "en": "So listen to what is revealed: give it your full hearing, for it is the root of religion and the pillar of the call",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فاستمع الآن لما أقوله لك وأوحيه إليك",
+      "en": "Ibn Kathir: so listen now to what I say to you and reveal to you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2372,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:24",
+  "ayah_text_ar": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:24, retrieved 2026-12-11.",
+  "translation_en": "Go to Pharaoh. Indeed, he has transgressed [i.e., tyrannized].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اذهب إلى فرعون إنه طغى | تفسير طه (24)",
+  "title_en": "Go to Pharaoh, he has transgressed | Tafsir of Taha (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "لما أوحى الله إلى موسى، ونبأه، وأراه الآيات الباهرات، أرسله إلى فرعون، ملك مصر ... أي: تمرد وزاد على الحد في الكفر والفساد والعلو في الأرض، والقهر للضعفاء، حتى إنه ادعى الربوبية والألوهية ... أي: وطغيانه سبب لهلاكه ... ولكن من رحمة الله وحكمته وعدله، أنه لا يعذب أحدا، إلا بعد قيام الحجة بالرسل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:22, 20:23, 20:24, 20:25, 20:26, 20:27, 20:28, 20:29, 20:30, 20:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "whom you left Egypt fleeing from, and invite him to the worship of Allah alone, Who has no partners. Command him to treat the Children of Israel well and to not torment them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما أوحى الله إلى موسى ونبأه وأراه الآيات الباهرات، أرسله إلى فرعون ملك مصر",
+      "en": "Having revealed to Musa, made him a prophet and shown him dazzling signs, Allah sent him to Pharaoh, king of Egypt",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه طغى: تمرد وجاوز الحد في الكفر والفساد والعلو في الأرض وقهر الضعفاء، حتى ادعى الربوبية والألوهية",
+      "en": "He has transgressed: he rebelled beyond all bounds in disbelief, corruption, arrogance and oppressing the weak, even claiming lordship and godhood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اذهب إلى فرعون الذي فررت منه، فادعه إلى عبادة الله وحده، ومره أن يحسن إلى بني إسرائيل ولا يعذبهم",
+      "en": "Ibn Kathir: go to Pharaoh, whom you fled, call him to worship Allah alone, and tell him to treat the Children of Israel well and stop tormenting them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وطغيانه سبب هلاكه، ولكن من رحمة الله وعدله ألا يعذب أحدا إلا بعد قيام الحجة بالرسل",
+      "en": "His tyranny would cause his ruin, but it is Allah's mercy and justice to punish no one until the proof is established by messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

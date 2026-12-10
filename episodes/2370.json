@@ -1,0 +1,69 @@
+{
+  "id": 2370,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:22",
+  "ayah_text_ar": "وَٱضْمُمْ يَدَكَ إِلَىٰ جَنَاحِكَ تَخْرُجْ بَيْضَآءَ مِنْ غَيْرِ سُوٓءٍ ءَايَةً أُخْرَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:22, retrieved 2026-12-11.",
+  "translation_en": "And draw in your hand to your side; it will come out white without disease - another sign,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تخرج بيضاء من غير سوء | تفسير طه (22)",
+  "title_en": "It comes out white, without harm | Tafsir of Taha (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أدخل يدك في جيبك، وضم عليك عضدك، الذي هو جناح الإنسان ... أي: بياضا ساطعا، من غير عيب ولا برص"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:22, 20:23, 20:24, 20:25, 20:26, 20:27, 20:28, 20:29, 20:30, 20:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means put your palm under your upper arm. ... This means without any leprosy, ailment, or disfigurement. ... He brought it out, and by Allah, it was as if it were a lamp. From this Musa knew that he had surely met his Lord, the Mighty and Sublime. ... This is the second sign of Musa."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واضمم يدك إلى جناحك: أدخلها في جيبك وضمها إلى عضدك، قال مجاهد: ضع كفك تحت عضدك",
+      "en": "Draw your hand to your side: put it in your garment's opening and press it to your upper arm; Mujahid said, place your palm under your arm",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "تخرج بيضاء من غير سوء: بياضا ساطعا بلا عيب ولا برص ولا مرض",
+      "en": "It will come out white without harm: a brilliant whiteness with no defect, leprosy or illness",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال الحسن البصري: أخرجها والله كأنها مصباح، فعلم موسى أنه قد لقي ربه",
+      "en": "Al Hasan al Basri said: he took it out and, by Allah, it was like a lamp, so Musa knew he had truly met his Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "آية أخرى: وهذه الآية الثانية لموسى بعد العصا",
+      "en": "Another sign: this was Musa's second sign after the staff",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

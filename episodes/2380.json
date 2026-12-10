@@ -1,0 +1,60 @@
+{
+  "id": 2380,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:32",
+  "ayah_text_ar": "وَأَشْرِكْهُ فِىٓ أَمْرِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:32, retrieved 2026-12-11.",
+  "translation_en": "And let him share my task",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأشركه في أمري | تفسير طه (32)",
+  "title_en": "Let him share my task | Tafsir of Taha (32)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/20:32/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 20:26, 20:27, 20:28, 20:29, 20:30, 20:31, 20:32, 20:33, 20:34, 20:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأشركه معي في النبوة وتبليغ الرسالة ... قال موسى: رب وسِّع لي صدري، وسَهِّل لي أمري، وأطلق لساني بفصيح المنطق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:22, 20:23, 20:24, 20:25, 20:26, 20:27, 20:28, 20:29, 20:30, 20:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "make him my consultant in this matter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأشركه في أمري: اجعله شريكي في النبوة وتبليغ الرسالة",
+      "en": "And let him share my task: make him my partner in prophethood and conveying the message",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اجعله مستشاري في هذا الأمر",
+      "en": "Ibn Kathir: make him my counsellor in this matter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجملة دعائه: رب وسع لي صدري، وسهل لي أمري، وأطلق لساني بفصيح المنطق ليفهموا كلامي",
+      "en": "His whole prayer: my Lord, widen my chest, ease my task and free my tongue to speak clearly so they understand me",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

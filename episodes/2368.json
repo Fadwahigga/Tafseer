@@ -1,0 +1,60 @@
+{
+  "id": 2368,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:20",
+  "ayah_text_ar": "فَأَلْقَىٰهَا فَإِذَا هِىَ حَيَّةٌ تَسْعَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:20, retrieved 2026-12-11.",
+  "translation_en": "So he threw it down, and thereupon it was a snake, moving swiftly.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا هي حية تسعى | تفسير طه (20)",
+  "title_en": "It became a snake, moving fast | Tafsir of Taha (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "انقلبت بإذن الله ثعبانا عظيما، فولى موسى هاربا خائفا، ولم يعقب ... وفي وصفها بأنها تسعى، إزالة لوهم يمكن وجوده، وهو أن يظن أنها تخييل لا حقيقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:17, 20:18, 20:19, 20:20, 20:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that the stick changed into a huge snake, like a long python, and it moved with rapid movements. ... Yet, it was in the form of the largest snake, while still having the fastest of movements."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فألقاها فإذا هي حية تسعى، انقلبت ثعبانا عظيما، فولى موسى هاربا خائفا ولم يعقب",
+      "en": "He threw it and it was a snake moving fast, turned into a huge serpent, and Musa fled in fear without looking back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صارت حية عظيمة تتحرك بسرعة، في صورة أعظم الحيات وأسرعها حركة",
+      "en": "Ibn Kathir: it became a huge snake moving swiftly, with the body of the largest snakes and the speed of the quickest",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي وصفها بأنها تسعى إزالة لوهم أنها خيال لا حقيقة",
+      "en": "Describing it as moving removes any notion that it was an illusion rather than real",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

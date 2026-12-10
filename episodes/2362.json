@@ -1,0 +1,74 @@
+{
+  "id": 2362,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:14",
+  "ayah_text_ar": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:14, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I am Allāh. There is no deity except Me, so worship Me and establish prayer for My remembrance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأقم الصلاة لذكري | تفسير طه (14)",
+  "title_en": "Establish prayer for My remembrance | Tafsir of Taha (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الله المستحق الألوهية المتصف بها، لأنه الكامل في أسمائه وصفاته، المنفرد بأفعاله ... بجميع أنواع العبادة، ظاهرها وباطنها ... ثم خص الصلاة بالذكر وإن كانت داخلة في العبادة، لفضلها وشرفها، وتضمنها عبودية القلب واللسان والجوارح ... اللام للتعليل أي: أقم الصلاة لأجل ذكرك إياي، لأن ذكره تعالى أجل المقاصد ... فالقلب المعطل عن ذكر الله، معطل عن كل خير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:11, 20:12, 20:13, 20:14, 20:15, 20:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the first obligation upon all responsible people of age, that they know that there is no God worthy of worship except Allah alone, Who has no partners. ... And establish the prayer whenever you remember Me. ... Whoever slept past the prayer, or forgot it, then his expiation is that he prays it when he remembers it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنني أنا الله لا إله إلا أنا: المستحق للألوهية، الكامل في أسمائه وصفاته، المنفرد بأفعاله",
+      "en": "I am Allah, there is no god but Me: the One deserving worship, perfect in His names and attributes and alone in His acts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا أول واجب على المكلفين، أن يعلموا أنه لا إله إلا الله وحده لا شريك له",
+      "en": "Ibn Kathir: this is the first duty on every accountable person: to know there is no god worthy of worship but Allah alone",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاعبدني بجميع أنواع العبادة، وخص الصلاة بالذكر لفضلها وشرفها، وجمعها عبودية القلب واللسان والجوارح",
+      "en": "So worship Me in every form of worship; prayer is singled out for its merit and honour, joining the worship of heart, tongue and limbs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لذكري: أي أقم الصلاة لأجل ذكري، فذكر الله أجل المقاصد، والقلب المعطل عن ذكره معطل عن كل خير",
+      "en": "For My remembrance: pray in order to remember Me, the highest goal, for a heart idle of Allah's remembrance is idle of all good",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: أقم الصلاة إذا ذكرتها، وفي الصحيحين: من نام عن صلاة أو نسيها فكفارتها أن يصليها إذا ذكرها",
+      "en": "It was also said: pray it when you remember; in the Two Sahihs, whoever sleeps through a prayer or forgets it, its expiation is to pray it on remembering",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

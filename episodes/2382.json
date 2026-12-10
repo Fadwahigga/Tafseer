@@ -1,0 +1,60 @@
+{
+  "id": 2382,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:34",
+  "ayah_text_ar": "وَنَذْكُرَكَ كَثِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:34, retrieved 2026-12-11.",
+  "translation_en": "And remember You much.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونذكرك كثيرا | تفسير طه (34)",
+  "title_en": "And remember You much | Tafsir of Taha (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيكثر منهما ذكر الله من التسبيح والتهليل، وغيره من أنواع العبادات ... يتساعدان ويتعاونان على البر والتقوى، فيكثر منهما ذكر الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:22, 20:23, 20:24, 20:25, 20:26, 20:27, 20:28, 20:29, 20:30, 20:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "A servant of Allah is not considered of those who remember Allah much until he remembers Allah while standing, sitting and lying down."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونذكرك كثيرا: فيكثر منهما ذكر الله بالتسبيح والتهليل وسائر أنواع العبادة",
+      "en": "And remember You much: so that both would remember Allah abundantly, with glorification, declaring His oneness and every kind of worship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: لا يكون العبد من الذاكرين الله كثيرا حتى يذكره قائما وقاعدا ومضطجعا",
+      "en": "Mujahid said: a servant is not among those who remember Allah much until he remembers Him standing, sitting and lying down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيه أن صحبة الصالحين والتعاون معهم يعين على كثرة الذكر",
+      "en": "It shows that keeping righteous company and helping one another aids abundant remembrance",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2354,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:6",
+  "ayah_text_ar": "لَهُۥ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ ٱلثَّرَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:6, retrieved 2026-12-11.",
+  "translation_en": "To Him belongs what is in the heavens and what is on the earth and what is between them and what is under the soil.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "له ما في السماوات وما في الأرض | تفسير طه (6)",
+  "title_en": "His is all in the heavens and earth | Tafsir of Taha (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "من ملك وإنسي وجني، وحيوان، وجماد، ونبات ... فالجميع ملك لله تعالى، عبيد مدبرون، مسخرون تحت قضائه وتدبيره ... ليس لهم من الملك شيء، ولا يملكون لأنفسهم نفعا ولا ضرا ولا موتا ولا حياة ولا نشورا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:1, 20:2, 20:3, 20:4, 20:5, 20:6, 20:7, 20:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means all of this is owned by Him and in His grasp. It is all under His control, will, intent and judgement. ... This means that which is beneath the seventh earth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "له ما في السماوات والأرض وما بينهما، من ملك وإنسي وجني وحيوان وجماد ونبات، فالجميع ملكه عبيد مدبرون",
+      "en": "His is all in the heavens, the earth and between, angels, humans, jinn, animals, matter and plants; all are His servants under His control",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كل ذلك ملكه وفي قبضته، تحت تصرفه ومشيئته وإرادته وحكمه",
+      "en": "Ibn Kathir: all of it is His property and in His grasp, under His control, will, intent and judgment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما تحت الثرى: قال محمد بن كعب: ما تحت الأرض السابعة",
+      "en": "And what is under the soil: Muhammad bin Kab said, what lies beneath the seventh earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليس لهم من الملك شيء، ولا يملكون لأنفسهم نفعا ولا ضرا ولا موتا ولا حياة ولا نشورا",
+      "en": "They own nothing of dominion, nor benefit or harm for themselves, nor death, life or resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

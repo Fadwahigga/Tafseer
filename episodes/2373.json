@@ -1,0 +1,74 @@
+{
+  "id": 2373,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:25",
+  "ayah_text_ar": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:25, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب اشرح لي صدري | تفسير طه (25)",
+  "title_en": "My Lord, expand my chest | Tafsir of Taha (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "فحينئذ علم موسى عليه السلام أنه تحمل حملا عظيما، حيث أرسل إلى هذا الجبار العنيد ... وموسى عليه السلام، وحده، وقد جرى منه ما جرى من القتل ... أي: وسعه وأفسحه، لأتحمل الأذى القولي والفعلي، ولا يتكدر قلبي بذلك، ولا يضيق صدري ... فإن الصدر إذا ضاق، لم يصلح صاحبه لهداية الخلق ودعوتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:22, 20:23, 20:24, 20:25, 20:26, 20:27, 20:28, 20:29, 20:30, 20:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "He was sending him to the mightiest king on the face of the earth at that time. He was the most arrogant and severe of all people in his disbelief, and He had the largest army and the most powerful kingdom. ... I cannot perform this task if You do not help me, aid me and support me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "علم موسى أنه حمل أمرا عظيما، إذ أرسل وحده إلى هذا الجبار العنيد، وقد جرى منه ما جرى من القتل",
+      "en": "Musa realized he bore a heavy task, sent alone to this stubborn tyrant, after the killing that had happened at his hand",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أرسله إلى أعظم ملوك الأرض يومئذ، أشدهم كفرا وأكثرهم جندا وأقواهم ملكا",
+      "en": "Ibn Kathir: He sent him to the mightiest king on earth at the time, the fiercest in disbelief, with the largest army and strongest kingdom",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "رب اشرح لي صدري: وسعه لأتحمل الأذى بالقول والفعل، فلا يتكدر قلبي ولا يضيق صدري",
+      "en": "My Lord, expand my chest: widen it so I can bear harm in word and deed without my heart clouding or my chest tightening",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن الصدر إذا ضاق لم يصلح صاحبه لهداية الخلق ودعوتهم",
+      "en": "For a narrow chest makes a person unfit to guide and call people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي لا أقوى على هذا الأمر إن لم تعني وتؤيدني",
+      "en": "Ibn Kathir: meaning, I cannot carry out this task unless You help, aid and support me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
