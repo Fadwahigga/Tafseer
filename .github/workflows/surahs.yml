@@ -1,0 +1,182 @@
+name: Render and upload Daily & Weekly Surahs
+
+# The "سور يومية وأسبوعية | Daily & Weekly Surahs" playlist: Ayat al-Kursi, Surah al-Mulk and the
+# last two ayat of al-Baqarah every night, Surah al-Kahf every Friday morning, each upload recited
+# by the next reciter in surahs/reciters.json (32, wrapping), so uploads of the same item differ.
+# Each cron sits at least 90 minutes from the crons in render.yml and names.yml, and all three
+# workflows share one concurrency group so they never run at the same time (all commit to main).
+# Order: pick item and round -> render -> save artifact -> upload to YouTube -> save state.
+# A failed run opens (or comments on) a "Scheduled run failed: surahs <item>" issue, closed on the next success.
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 7:30 PM Riyadh, Ayat al-Kursi
+    - cron: "30 19 * * *"   # 10:30 PM Riyadh, Surah al-Mulk
+    - cron: "0 21 * * *"    # midnight Riyadh, last two ayat of al-Baqarah
+    - cron: "0 3 * * 5"     # 6 AM Riyadh on Friday, Surah al-Kahf
+  workflow_dispatch:
+    inputs:
+      item:
+        description: "Which one to run"
+        required: true
+        type: choice
+        options: [kursi, mulk, baqarah_end, kahf]
+      round:
+        description: "Round number (picks the reciter); leave empty for the next one in state/surahs_next_<item>.txt"
+        required: false
+        default: ""
+
+# ---- Settings you can change ------------------------------------------------
+env:
+  YOUTUBE_PRIVACY: "public"      # public | unlisted | private
+  UPLOAD_TO_YOUTUBE: "false"     # "false" = render only, never upload; flip once the playlist id is set
+  YOUTUBE_PLAYLIST_ID: ""        # "سور يومية وأسبوعية | Daily & Weekly Surahs"; empty = none
+  UPLOADED_FILE: "state/surahs_uploaded.txt"
+  YOUTUBE_TAGS: "Quran,Quran recitation"
+# -----------------------------------------------------------------------------
+
+permissions:
+  contents: write   # to save state/surahs_next_<item>.txt and state/surahs_uploaded.txt after a run
+  issues: write     # to open "Scheduled run failed" issues and close them on recovery
+
+concurrency:
+  group: tafseer-daily   # shared with render.yml and names.yml on purpose: never two runs pushing to main at once
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the save step rebases before pushing
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # Same cached apt step as render.yml and names.yml (pinned to cache-apt-pkgs-action v2.0.4).
+      - name: Install system packages (cached)
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        with:
+          packages: ffmpeg libraqm0 fonts-noto-core fonts-noto-ui-core
+          version: 1.0
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick item and round
+        id: pick
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_ITEM: ${{ github.event.inputs.item }}
+          INPUT_ROUND: ${{ github.event.inputs.round }}
+        run: |
+          # A scheduled run knows which cron fired from github.event.schedule; keep this table in
+          # step with the crons above.
+          case "$SCHEDULE" in
+            "30 16 * * *") ITEM=kursi ;;
+            "30 19 * * *") ITEM=mulk ;;
+            "0 21 * * *")  ITEM=baqarah_end ;;
+            "0 3 * * 5")   ITEM=kahf ;;
+            "")            ITEM="$INPUT_ITEM" ;;
+            *) echo "No item for cron '$SCHEDULE'." >&2; exit 1 ;;
+          esac
+          STATE="state/surahs_next_${ITEM}.txt"
+          if [ -n "$INPUT_ROUND" ]; then R="$INPUT_ROUND"; else R="$(cat "$STATE")"; fi
+          case "$R" in
+            ""|*[!0-9]*|0*) echo "Round must be a whole number from 1 (no leading zero), got '$R'." >&2; exit 1 ;;
+          esac
+          echo "item=$ITEM" >> "$GITHUB_OUTPUT"
+          echo "round=$R" >> "$GITHUB_OUTPUT"
+          echo "state=$STATE" >> "$GITHUB_OUTPUT"
+          echo "stem=$(printf 'surah_%s_%03d' "$ITEM" "$R")" >> "$GITHUB_OUTPUT"
+
+      - name: Render
+        run: python scripts/render_surahs.py "${{ steps.pick.outputs.item }}" "${{ steps.pick.outputs.round }}" out
+
+      - name: Save video and metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pick.outputs.stem }}
+          path: |
+            out/*.mp4
+            out/*_metadata.txt
+            out/*_thumb.jpg
+            out/*_tags.txt
+          retention-days: 7   # al-Kahf is a long video; the upload is the copy that matters
+
+      - name: Upload to YouTube
+        if: env.UPLOAD_TO_YOUTUBE == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ] || [ -z "$YT_CLIENT_ID" ] || [ -z "$YT_CLIENT_SECRET" ]; then
+            echo "::warning::YouTube secrets are not set, skipping upload. See docs/YOUTUBE_SETUP_AR.md"
+            exit 0
+          fi
+          # The dedupe key is item-round (for example mulk-3), so each round uploads once.
+          python scripts/upload_youtube.py \
+            "out/${{ steps.pick.outputs.stem }}.mp4" \
+            "out/${{ steps.pick.outputs.stem }}_metadata.txt" \
+            "${{ steps.pick.outputs.item }}-${{ steps.pick.outputs.round }}"
+
+      - name: Save state (uploaded list, and next round on scheduled runs that upload)
+        if: success()
+        run: |
+          # The round moves only when a scheduled run actually uploads, so with UPLOAD_TO_YOUTUBE
+          # "false" the crons render for checking without using up reciters.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
+            echo $(( ${{ steps.pick.outputs.round }} + 1 )) > "${{ steps.pick.outputs.state }}"
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+          else
+            git commit -m "Update surahs state after ${{ steps.pick.outputs.item }} round ${{ steps.pick.outputs.round }}"
+            # main may have moved during the run; rebase and push, three tries (as in names.yml)
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$attempt" = 3 ]; then echo "could not push the state files after 3 attempts" >&2; exit 1; fi
+              sleep 15
+            done
+          fi
+
+      - name: Close the failure issue for this item, if one is open
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ITEM: ${{ steps.pick.outputs.item }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          # One issue per item, not per round: a failed round is what the next slot retries.
+          TITLE="Scheduled run failed: surahs $ITEM"
+          for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
+            gh issue close "$NUM" --comment "A run for $ITEM succeeded: $RUN"
+          done
+
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
+          ITEM: ${{ steps.pick.outputs.item }}
+          ROUND: ${{ steps.pick.outputs.round }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          ITEM="${ITEM:-unknown}"
+          TITLE="Scheduled run failed: surahs $ITEM"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "Failed again (round ${ROUND:-unknown}): $RUN"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+              "The $ITEM run for round ${ROUND:-unknown} failed before its state was saved, so the next scheduled slot for $ITEM retries the same round. Nothing is skipped." \
+              "Run: $RUN" \
+              "This issue closes itself when a run for $ITEM succeeds.")"
+          fi
