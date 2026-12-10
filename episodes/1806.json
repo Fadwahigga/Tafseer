@@ -1,0 +1,60 @@
+{
+  "id": 1806,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:4",
+  "ayah_text_ar": "وَمَآ أَهْلَكْنَا مِن قَرْيَةٍ إِلَّا وَلَهَا كِتَابٌ مَّعْلُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:4, retrieved 2026-12-10.",
+  "translation_en": "And We did not destroy any city but that for it was a known decree.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولها كتاب معلوم: متى تهلك القرى؟ | تفسير الحجر (4)",
+  "title_en": "A known decree: when is a town destroyed? | Tafsir of Al-Hijr (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:4",
+      "retrieved": "2026-12-10",
+      "excerpt": "مقدر لإهلاكها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:4, 15:5",
+      "retrieved": "2026-12-10",
+      "excerpt": "He never destroys a township until He has established evidences for it and its allotted time has ended ... This was a message and a warning to the people of Makkah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أهلكنا من قرية كانت مستحقة للعذاب إلا ولها كتاب معلوم مقدر لإهلاكها.",
+      "en": "We destroyed no town deserving punishment except that it had a known decree, a set time for its destruction.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالله لا يهلك قرية حتى يقيم عليها الحجة وينتهي أجلها المقدر.",
+      "en": "Allah does not destroy a town until He has established the proof against it and its appointed time has run out.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذا إنذار لأهل مكة أن يتركوا شركهم وعنادهم الذي يستحقون به الهلاك.",
+      "en": "This was a warning to the people of Makkah to abandon the shirk and stubbornness for which they deserved destruction.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

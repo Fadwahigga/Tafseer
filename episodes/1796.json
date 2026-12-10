@@ -1,0 +1,60 @@
+{
+  "id": 1796,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:46",
+  "ayah_text_ar": "وَقَدْ مَكَرُوا۟ مَكْرَهُمْ وَعِندَ ٱللَّهِ مَكْرُهُمْ وَإِن كَانَ مَكْرُهُمْ لِتَزُولَ مِنْهُ ٱلْجِبَالُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:46, retrieved 2026-12-10.",
+  "translation_en": "And they had planned their plan, but with Allāh is [recorded] their plan, even if their plan had been [sufficient] to do away with the mountains.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن كان مكرهم لتزول منه الجبال | تفسير ابراهيم (46)",
+  "title_en": "Though their scheming could move mountains | Tafsir of Ibrahim (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "هو محيط به علما وقدرة ... ولكن الله رد كيدهم في نحورهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:44, 14:45, 14:46",
+      "retrieved": "2026-12-10",
+      "excerpt": "Rather, the harm of their actions came to haunt them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقد مكروا مكرهم، المكذبون للرسل، وعند الله مكرهم، محيط به علما وقدرة، فعاد مكرهم عليهم.",
+      "en": "They schemed their scheme, those who denied the messengers, and their scheme is with Allah, who encompasses it in knowledge and power, so it rebounded on them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن كان مكرهم لتزول منه الجبال من عظمه، فقد رد الله كيدهم في نحورهم.",
+      "en": "Even if their scheme was such that mountains would be moved by its enormity, Allah turned their plotting back on them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: ما كان مكرهم لتزول منه الجبال، قاله ابن عباس والحسن، أي شركهم لم يضر إلا أنفسهم.",
+      "en": "It was also read as: their scheme was not such as to move mountains, as Ibn Abbas and al-Hasan said; their shirk harmed no one but themselves.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

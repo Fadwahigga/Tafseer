@@ -1,0 +1,62 @@
+{
+  "id": 1789,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:39",
+  "ayah_text_ar": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى وَهَبَ لِى عَلَى ٱلْكِبَرِ إِسْمَـٰعِيلَ وَإِسْحَـٰقَ ۚ إِنَّ رَبِّى لَسَمِيعُ ٱلدُّعَآءِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:39, retrieved 2026-12-10.",
+  "translation_en": "Praise to Allāh, who has granted to me in old age Ishmael and Isaac. Indeed, my Lord is the Hearer of supplication.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الحمد لله الذي وهب لي على الكبر إسماعيل وإسحاق | تفسير ابراهيم (39)",
+  "title_en": "Praise Allah who gave me Ismail and Ishaq in old age | Tafsir of Ibrahim (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهبتهم من أكبر النعم ... وكونهم أنبياء صالحين أجل وأفضل ... وقد دعوته فلم يخيب رجائي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:38, 14:39, 14:40, 14:41",
+      "retrieved": "2026-12-10",
+      "excerpt": "He next praised and thanked his Lord the Exalted and Most Honored for granting him offspring after he became old ... He accepts the supplication of those who invoke Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الحمد لله الذي وهب لي على الكبر إسماعيل وإسحاق، فهبتهم من أكبر النعم، وكونهم على الكبر نعمة أخرى.",
+      "en": "Praise be to Allah who granted me Ismail and Ishaq in old age; giving them was among the greatest blessings, and in old age a second blessing.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكونهم أنبياء صالحين أجل وأفضل، فحمد ربه وشكره على أن رزقه الولد بعد أن كبر.",
+      "en": "And their being righteous prophets was greater still; so he praised and thanked his Lord for granting him children after he had grown old.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن ربي لسميع الدعاء، قريب الإجابة ممن دعاه، وقد دعوته فلم يخيب رجائي.",
+      "en": "My Lord is the Hearer of prayer, quick to answer whoever calls Him; I called Him and He did not disappoint my hope.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

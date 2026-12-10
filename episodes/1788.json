@@ -1,0 +1,61 @@
+{
+  "id": 1788,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:38",
+  "ayah_text_ar": "رَبَّنَآ إِنَّكَ تَعْلَمُ مَا نُخْفِى وَمَا نُعْلِنُ ۗ وَمَا يَخْفَىٰ عَلَى ٱللَّهِ مِن شَىْءٍ فِى ٱلْأَرْضِ وَلَا فِى ٱلسَّمَآءِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:38, retrieved 2026-12-10.",
+  "translation_en": "Our Lord, indeed You know what we conceal and what we declare, and nothing is hidden from Allāh on the earth or in the heaven.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربنا إنك تعلم ما نخفي وما نعلن | تفسير ابراهيم (38)",
+  "title_en": "Our Lord, You know what we hide and what we show | Tafsir of Ibrahim (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "أنت أعلم بنا منا ... ما هو مقتضى علمك ورحمتك ... لم يقصد به الخليل إلا الخير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:38, 14:39, 14:40, 14:41",
+      "retrieved": "2026-12-10",
+      "excerpt": "You know the intention behind my supplication for the people of this town"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ربنا إنك تعلم ما نخفي وما نعلن، أنت أعلم بنا منا، تعلم نيتي في دعائي لأهل هذا البلد.",
+      "en": "Our Lord, You know what we conceal and what we reveal; You know us better than we know ourselves, and You know my intention in praying for the people of this town.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنسألك أن تيسر لنا من الأمور التي نعلمها والتي لا نعلمها ما هو مقتضى علمك ورحمتك.",
+      "en": "So we ask You to ease for us, of what we know and what we do not, whatever Your knowledge and mercy require.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما يخفى على الله من شيء في الأرض ولا في السماء، ومن ذلك هذا الدعاء الذي لم يقصد به الخليل إلا الخير.",
+      "en": "Nothing on earth or in heaven is hidden from Allah, including this prayer, by which the Friend of Allah meant only good.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

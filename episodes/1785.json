@@ -1,0 +1,61 @@
+{
+  "id": 1785,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:35",
+  "ayah_text_ar": "وَإِذْ قَالَ إِبْرَٰهِيمُ رَبِّ ٱجْعَلْ هَـٰذَا ٱلْبَلَدَ ءَامِنًا وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:35, retrieved 2026-12-10.",
+  "translation_en": "And [mention, O Muḥammad], when Abraham said, \"My Lord, make this city [i.e., Makkah] secure and keep me and my sons away from worshipping idols.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب اجعل هذا البلد آمنا: دعاء إبراهيم لمكة | تفسير ابراهيم (35)",
+  "title_en": "Make this city secure: Ibrahim's prayer for Makkah | Tafsir of Ibrahim (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "فاستجاب الله دعاءه شرعا وقدرا ... كما فعل بأصحاب الفيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:35, 14:36",
+      "retrieved": "2026-12-10",
+      "excerpt": "the Sacred House in Makkah was established on the worship of Allah alone ... It is proper for whoever supplicates to Allah to also ask for the benefit of his parents and offspring"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذ قال إبراهيم: رب اجعل هذا البلد، الحرم، آمنا، فاستجاب الله دعاءه شرعا وقدرا.",
+      "en": "When Ibrahim said: my Lord, make this city, the Sanctuary, secure; and Allah answered his prayer in His law and in His decree.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم يرده ظالم بسوء إلا قصمه الله كما فعل بأصحاب الفيل، وقد أسس البيت على توحيد الله وحده.",
+      "en": "No tyrant ever intended it harm but Allah broke him, as He did the people of the Elephant; and the House was founded on worshipping Allah alone.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واجنبني وبني أن نعبد الأصنام، فينبغي للداعي أن يدعو لوالديه وذريته كما يدعو لنفسه.",
+      "en": "And keep me and my sons away from worshipping idols; whoever supplicates should ask for his parents and offspring as for himself.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

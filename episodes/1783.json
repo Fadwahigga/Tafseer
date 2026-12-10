@@ -1,0 +1,60 @@
+{
+  "id": 1783,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:33",
+  "ayah_text_ar": "وَسَخَّرَ لَكُمُ ٱلشَّمْسَ وَٱلْقَمَرَ دَآئِبَيْنِ ۖ وَسَخَّرَ لَكُمُ ٱلَّيْلَ وَٱلنَّهَارَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:33, retrieved 2026-12-10.",
+  "translation_en": "And He subjected for you the sun and the moon, continuous [in orbit], and subjected for you the night and the day.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وسخر لكم الشمس والقمر دائبين | تفسير ابراهيم (33)",
+  "title_en": "He subjected the sun and moon, constant in their course | Tafsir of Ibrahim (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يفتران، ولا ينيان ... لتسكنوا فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:32, 14:33, 14:34",
+      "retrieved": "2026-12-10",
+      "excerpt": "rotating by night and by day"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وسخر لكم الشمس والقمر دائبين، لا يفتران ولا ينيان، يسعيان لمصالحكم من حساب أزمانكم ومصالح أبدانكم وزروعكم.",
+      "en": "He subjected the sun and moon to you, constant in their course, never tiring or flagging, working for your benefit in reckoning time and in serving your bodies and crops.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يتعاقبان ليلا ونهارا، لا الشمس ينبغي لها أن تدرك القمر ولا الليل سابق النهار.",
+      "en": "They follow each other night and day; it is not for the sun to overtake the moon, nor does the night outrun the day.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسخر لكم الليل لتسكنوا فيه، والنهار مبصرا لتبتغوا من فضله.",
+      "en": "And He subjected the night to you so you may rest in it, and the day giving light so you may seek His bounty.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

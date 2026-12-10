@@ -1,0 +1,61 @@
+{
+  "id": 1809,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:7",
+  "ayah_text_ar": "لَّوْ مَا تَأْتِينَا بِٱلْمَلَـٰٓئِكَةِ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:7, retrieved 2026-12-10.",
+  "translation_en": "Why do you not bring us the angels, if you should be among the truthful?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لو ما تأتينا بالملائكة | تفسير الحجر (7)",
+  "title_en": "Why do you not bring us the angels? | Tafsir of Al-Hijr (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:7",
+      "retrieved": "2026-12-10",
+      "excerpt": "يشهدون لك بصحة ما جئت به ... وتعنت بتعيين الآيات التي لم يخترها ... فإنهم جهلوا مصلحتهم من مضرتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:6, 15:7, 15:8, 15:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is similar to what Pharaoh said"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو ما تأتينا بالملائكة يشهدون لك بصحة ما جئت به إن كنت من الصادقين، كما قال فرعون: أو جاء معه الملائكة مقترنين.",
+      "en": "Why do you not bring us angels to testify to what you brought, if you are truthful? As Pharaoh said: or angels come along with him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من أعظم الظلم، فهو تعنت بتعيين آيات لم يخترها الله، وقد حصل البرهان بغيرها من الآيات الكثيرة.",
+      "en": "This is among the greatest wrongs: an obstinate insistence on signs Allah did not choose, when proof had already come through many other signs.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن أعظم الجهل، فإنهم جهلوا مصلحتهم، فليس في إنزال الملائكة خير لهم.",
+      "en": "And among the greatest ignorance, for they did not know their own good; there was no good for them in angels being sent down.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1797,
+  "surah": 14,
+  "surah_name_ar": "ابراهيم",
+  "surah_name_en": "Ibrahim",
+  "ayahs": "14:47",
+  "ayah_text_ar": "فَلَا تَحْسَبَنَّ ٱللَّهَ مُخْلِفَ وَعْدِهِۦ رُسُلَهُۥٓ ۗ إِنَّ ٱللَّهَ عَزِيزٌ ذُو ٱنتِقَامٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 14:47, retrieved 2026-12-10.",
+  "translation_en": "So never think that Allāh will fail in His promise to His messengers. Indeed, Allāh is Exalted in Might and Owner of Retribution.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا تحسبن الله مخلف وعده رسله | تفسير ابراهيم (47)",
+  "title_en": "Never think Allah will break His promise to His messengers | Tafsir of Ibrahim (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/14:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 14:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "بنجاتهم ونجاة أتباعهم ... وهو مطابق للحكمة الإلهية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/14:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 14:47, 14:48",
+      "retrieved": "2026-12-10",
+      "excerpt": "nothing He wills escapes His power and none can resist Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلا تحسبن الله مخلف وعده رسله، بنجاتهم ونصرهم وإهلاك أعدائهم في الدنيا وعقابهم في الآخرة.",
+      "en": "Never think Allah will fail His promise to His messengers: to save and aid them, destroy their enemies in this world and punish them in the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهذا لا بد من وقوعه، لأنه وعد به الصادق على ألسنة أصدق خلقه، وهو مطابق للحكمة الإلهية والسنن الربانية.",
+      "en": "This must come to pass, for the Truthful promised it through the most truthful of His creation, in line with divine wisdom and His ways.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله عزيز ذو انتقام، لا يعجزه شيء ولا يمتنع عليه ما أراد.",
+      "en": "Allah is Mighty, Owner of retribution; nothing is beyond Him, and nothing He wills can resist Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
