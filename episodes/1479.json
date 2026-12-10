@@ -1,0 +1,62 @@
+{
+  "id": 1479,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:6",
+  "ayah_text_ar": "۞ وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِى كِتَـٰبٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:6, retrieved 2026-12-10.",
+  "translation_en": "And there is no creature on earth but that upon Allāh is its provision, and He knows its place of dwelling and place of storage. All is in a clear register.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من تكفل برزق كل دابة؟ | تفسير هود (6)",
+  "title_en": "Who has guaranteed the provision of every creature? | Tafsir of Hud (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "فالله تعالى قد تكفل بأرزاقهم وأقواتهم ... في اللوح المحفوظ المحتوي على جميع الحوادث ... فلتطمئن القلوب إلى كفاية من تكفل بأرزاقها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:6",
+      "retrieved": "2026-12-10",
+      "excerpt": "whether they are small, large, sea-dwelling or land-dwelling. ... he (Ibn `Abbas) said it means where it will die."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما من دابة في الأرض من آدمي أو حيوان بري أو بحري صغير أو كبير إلا على الله رزقها، قد تكفل الله بأرزاقها وأقواتها.",
+      "en": "There is no creature on earth, human or animal, of land or sea, small or large, but its provision rests with Allah, who has guaranteed its sustenance and food.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويعلم مستقرها ومستودعها؛ قال ابن عباس: مستقرها حيث تأوي، ومستودعها حيث تموت؛ كل في كتاب مبين، في اللوح المحفوظ المحتوي على جميع الحوادث.",
+      "en": "He knows its dwelling place and its resting place; Ibn Abbas said: its dwelling is where it resides, and its resting place is where it will die; all is in a clear Book, the Preserved Tablet holding every event.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالجميع قد أحاط بها علم الله وجرى بها قلمه ونفذت فيها مشيئته ووسعها رزقه، فلتطمئن القلوب إلى كفاية من تكفل بأرزاقها.",
+      "en": "All of them are encompassed by Allah's knowledge, recorded by His Pen, governed by His will and embraced by His provision, so let hearts rest in the sufficiency of the One who has guaranteed their provision.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

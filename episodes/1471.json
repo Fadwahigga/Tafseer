@@ -1,0 +1,68 @@
+{
+  "id": 1471,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:107",
+  "ayah_text_ar": "وَإِن يَمْسَسْكَ ٱللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَ ۖ وَإِن يُرِدْكَ بِخَيْرٍ فَلَا رَآدَّ لِفَضْلِهِۦ ۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنْ عِبَادِهِۦ ۚ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:107, retrieved 2026-12-10.",
+  "translation_en": "And if Allāh should touch you with adversity, there is no remover of it except Him; and if He intends for you good, then there is no repeller of His bounty. He causes it to reach whom He wills of His servants. And He is the Forgiving, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يكشف الضر ومن يرد الفضل؟ | تفسير يونس (107)",
+  "title_en": "Who removes harm, and who can repel His bounty? | Tafsir of Yunus (107)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "لم ينفعوا إلا بما كتبه الله ... لا يقدر أحد من الخلق، أن يرد فضله وإحسانه ... الذي وسعت رحمته كل شيء ... جزم بأن الله هو الحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:104, 10:105, 10:106, 10:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "Even if the person associated a partner with Allah, verily Allah would forgive him if he repented from it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن يمسسك الله بضر كفقر أو مرض فلا كاشف له إلا هو، لأن الخلق لو اجتمعوا على أن ينفعوا أحدا لم ينفعوه إلا بما كتبه الله، ولو اجتمعوا على أن يضروه لم يقدروا إلا بما أراده الله.",
+      "en": "If Allah touches you with harm, poverty or sickness, none can remove it but He; were all creation to gather to benefit someone, they could benefit him only as Allah wrote, and were they to gather to harm him, they could do only what Allah willed.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن يردك بخير فلا راد لفضله، لا يقدر أحد أن يرد فضله وإحسانه، يصيب به من يشاء من عباده ويختص برحمته من يشاء.",
+      "en": "And if He intends good for you, none can repel His bounty; no one can turn back His favour and kindness, which He bestows on whom He wills of His servants, singling out whom He wills for His mercy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو الغفور لجميع الزلات، يغفر لمن تاب إليه أي ذنب كان، ولو كان شركا لغفره إذا تاب منه؛ الرحيم الذي وسعت رحمته كل شيء.",
+      "en": "He is the Forgiving of every slip, forgiving whoever repents of any sin, even idolatry if he repents of it; the Merciful, whose mercy embraces all things.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا عرف العبد أن الله هو المنفرد بالنعم وكشف النقم، وأن أحدا من الخلق ليس بيده من هذا شيء، جزم بأن الله هو الحق وأن ما يدعون من دونه هو الباطل.",
+      "en": "When a servant knows that Allah alone grants blessings and removes afflictions, and that no creature holds anything of this, he is certain that Allah is the Truth and what they call on besides Him is false.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1467,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:103",
+  "ayah_text_ar": "ثُمَّ نُنَجِّى رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ ۚ كَذَٰلِكَ حَقًّا عَلَيْنَا نُنجِ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:103, retrieved 2026-12-10.",
+  "translation_en": "Then We will save Our messengers and those who have believed. Thus, it is an obligation upon Us that We save the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل وعد الله بنجاة المؤمنين؟ | تفسير يونس (103)",
+  "title_en": "Did Allah promise to save the believers? | Tafsir of Yunus (103)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:103/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:103",
+      "retrieved": "2026-12-10",
+      "excerpt": "من مكاره الدنيا والآخرة، وشدائدهما ... بحسب ما مع العبد من الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:103/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:101, 10:102, 10:103",
+      "retrieved": "2026-12-10",
+      "excerpt": "Verily, We destroy those who reject the Messengers. ... this is a right that Allah, the Exalted, has obligated upon His Noble Self."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ننجي رسلنا والذين آمنوا من مكاره الدنيا والآخرة وشدائدهما، ونهلك المكذبين.",
+      "en": "Then We save Our messengers and those who believe from the hardships and distress of this world and the next, and destroy those who deny.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كذلك حقا علينا ننج المؤمنين، أوجبه الله على نفسه الكريمة، كقوله: كتب ربكم على نفسه الرحمة.",
+      "en": "Thus it is a duty upon Us to save the believers, which Allah made binding on His noble Self, as He said: your Lord has written mercy upon Himself.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من دفعه عن المؤمنين، فإن الله يدافع عن الذين آمنوا، فبحسب ما مع العبد من الإيمان تحصل له النجاة من المكاره.",
+      "en": "This is part of His defence of the believers, for Allah defends those who believe; according to the faith a servant has, he is saved from hardships.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

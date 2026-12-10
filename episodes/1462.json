@@ -1,0 +1,61 @@
+{
+  "id": 1462,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:98",
+  "ayah_text_ar": "فَلَوْلَا كَانَتْ قَرْيَةٌ ءَامَنَتْ فَنَفَعَهَآ إِيمَـٰنُهَآ إِلَّا قَوْمَ يُونُسَ لَمَّآ ءَامَنُوا۟ كَشَفْنَا عَنْهُمْ عَذَابَ ٱلْخِزْىِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَمَتَّعْنَـٰهُمْ إِلَىٰ حِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:98, retrieved 2026-12-10.",
+  "translation_en": "Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah? When they believed, We removed from them the punishment of disgrace in worldly life and gave them enjoyment [i.e., provision] for a time.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا نفع قوم يونس إيمانهم؟ | تفسير يونس (98)",
+  "title_en": "Why did the faith of Yunus's people save them? | Tafsir of Yunus (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:98",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن الإيمان الاضطراري، ليس بإيمان حقيقة ... فإن الله علم أن إيمانهم سيستمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:98",
+      "retrieved": "2026-12-10",
+      "excerpt": "So they wore woolen fabrics and they separated each animal from its offspring. ... When Allah saw the truth in their hearts"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلولا كانت قرية من قرى المكذبين آمنت حين رأت العذاب فنفعها إيمانها؟ أي لم يكن منهم أحد انتفع بإيمانه حين رأى العذاب، فإن الإيمان الاضطراري ليس بإيمان حقيقة.",
+      "en": "Why was there no town of the deniers that believed on seeing the punishment and was benefited by its faith? None of them benefited from believing when they saw the punishment, for faith under compulsion is not true faith.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا قوم يونس أهل نينوى لما آمنوا بعدما رأوا العذاب؛ قال قتادة: لما فقدوا نبيهم وظنوا أن العذاب قد دنا منهم، لبسوا المسوح وفرقوا بين كل بهيمة وولدها ثم عجوا إلى الله أربعين ليلة.",
+      "en": "Except the people of Yunus, the people of Nineveh, when they believed after seeing the punishment; Qatadah said: when they lost their prophet and thought the punishment was near, they put on wool, separated every animal from its young, then cried out to Allah for forty nights.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما علم الله الصدق من قلوبهم كشف عنهم عذاب الخزي في الحياة الدنيا ومتعهم إلى حين؛ ولعل الحكمة أن غيرهم لو ردوا لعادوا لما نهوا عنه، وأما قوم يونس فقد علم الله أن إيمانهم سيستمر.",
+      "en": "When Allah saw the truth in their hearts, He lifted the disgraceful punishment in this life and let them enjoy life for a while; perhaps the wisdom is that others, if returned, would revert, while Allah knew the faith of Yunus's people would last.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

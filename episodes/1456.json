@@ -1,0 +1,68 @@
+{
+  "id": 1456,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:92",
+  "ayah_text_ar": "فَٱلْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ ءَايَةً ۚ وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ عَنْ ءَايَـٰتِنَا لَغَـٰفِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:92, retrieved 2026-12-10.",
+  "translation_en": "So today We will save you in body that you may be to those who succeed you a sign. And indeed, many among the people, of Our signs, are heedless.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا ألقى البحر جثة فرعون؟ | تفسير يونس (92)",
+  "title_en": "Why did the sea cast out Pharaoh's body? | Tafsir of Yunus (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "لما في قلوبهم من الرعب العظيم، من فرعون ... فأمر الله البحر أن يلقيه على نجوة مرتفعة ببدنه ... وأما من له عقل وقلب حاضر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:90, 10:91, 10:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "whole, without a soul -- with his known armor plate. ... You have more right to Musa than they, so fast it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاليوم ننجيك ببدنك لتكون لمن خلفك آية؛ إن بني إسرائيل لما في قلوبهم من الرعب العظيم من فرعون كأنهم لم يصدقوا بإغراقه وشكوا في ذلك.",
+      "en": "Today We save you in your body, that you may be a sign to those after you; the Children of Israel, so great was their terror of Pharaoh, seemed not to believe he had drowned and doubted it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأمر الله البحر أن يلقيه على نجوة مرتفعة ببدنه، جسدا بلا روح عليه درعه المعروفة، ليتحققوا من موته وهلاكه، وليكون آية على أن الله قادر لا يقوم لغضبه شيء.",
+      "en": "So Allah commanded the sea to cast his body onto a raised mound, a body without a soul, in his known armour, so they could confirm his death and ruin, and as a sign that Allah is all-powerful and nothing can withstand His anger.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان هلاك فرعون يوم عاشوراء، فلما قدم النبي المدينة وجد اليهود يصومونه، فقال: أنتم أحق بموسى منهم فصوموه.",
+      "en": "Pharaoh perished on the day of Ashura; when the Prophet came to Madinah and found the Jews fasting it, he said: you have more right to Musa than they, so fast it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن كثيرا من الناس عن آياتنا لغافلون، تمر عليهم وتتكرر فلا ينتفعون بها لعدم إقبالهم عليها، وأما من له عقل وقلب حاضر فيرى من آيات الله أكبر دليل على صدق الرسل.",
+      "en": "And many people are heedless of Our signs; they pass before them again and again and they gain nothing, not turning toward them, while one with a mind and present heart sees in Allah's signs the greatest proof of the messengers' truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

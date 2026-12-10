@@ -1,0 +1,61 @@
+{
+  "id": 1472,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:108",
+  "ayah_text_ar": "قُلْ يَـٰٓأَيُّهَا ٱلنَّاسُ قَدْ جَآءَكُمُ ٱلْحَقُّ مِن رَّبِّكُمْ ۖ فَمَنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ ۖ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا ۖ وَمَآ أَنَا۠ عَلَيْكُم بِوَكِيلٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:108, retrieved 2026-12-10.",
+  "translation_en": "Say, \"O mankind, the truth has come to you from your Lord, so whoever is guided is only guided for [the benefit of] his soul, and whoever goes astray only goes astray [in violation] against it. And I am not over you a manager.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من اهتدى فلنفسه ومن ضل فعليها | تفسير يونس (108)",
+  "title_en": "Whoever is guided, it is for himself | Tafsir of Yunus (108)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:108/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:108",
+      "retrieved": "2026-12-10",
+      "excerpt": "فقد تبين الرشد من الغي ... وإنما ثمرة أعمالهم راجعة إليهم ... فانظروا لأنفسكم، ما دمتم في مدة الإمهال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:108/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:108, 10:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "I am only a warner to you and guidance belongs to Allah, the Exalted."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يا أيها الناس قد جاءكم الحق من ربكم، الخبر الصادق المؤيد بالبراهين، ومن أعظم تربيته لكم أن أنزل هذا القرآن الذي فيه تبيان لكل شيء، فقد تبين الرشد من الغي.",
+      "en": "Say: O people, the truth has come to you from your Lord, the true message backed by proofs; among His greatest care for you is sending this Quran, which explains all things, so right guidance has been made clear from error.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن اهتدى فإنما يهتدي لنفسه، والله غني عن عباده، وإنما ثمرة أعمالهم راجعة إليهم؛ ومن ضل فإنما يضل عليها ولا يضر الله شيئا.",
+      "en": "Whoever is guided is guided only for himself, for Allah is free of need of His servants and the fruit of their deeds returns to them; and whoever strays only strays against himself and does Allah no harm.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أنا عليكم بوكيل، لست موكلا بكم حتى تؤمنوا، وإنما أنا نذير لكم والهداية بيد الله، فانظروا لأنفسكم ما دمتم في مدة الإمهال.",
+      "en": "And I am not a guardian over you, not charged with making you believe; I am only a warner to you, and guidance is in Allah's hand, so look out for yourselves while the respite lasts.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1468,
+  "surah": 10,
+  "surah_name_ar": "يونس",
+  "surah_name_en": "Yunus",
+  "ayahs": "10:104",
+  "ayah_text_ar": "قُلْ يَـٰٓأَيُّهَا ٱلنَّاسُ إِن كُنتُمْ فِى شَكٍّ مِّن دِينِى فَلَآ أَعْبُدُ ٱلَّذِينَ تَعْبُدُونَ مِن دُونِ ٱللَّهِ وَلَـٰكِنْ أَعْبُدُ ٱللَّهَ ٱلَّذِى يَتَوَفَّىٰكُمْ ۖ وَأُمِرْتُ أَنْ أَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 10:104, retrieved 2026-12-10.",
+  "translation_en": "Say, [O Muḥammad], \"O people, if you are in doubt as to my religion - then I do not worship those which you worship besides Allāh; but I worship Allāh, who causes your death. And I have been commanded to be of the believers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كنتم في شك من ديني: ماذا أعلن النبي؟ | تفسير يونس (104)",
+  "title_en": "If you doubt my religion: what did the Prophet declare? | Tafsir of Yunus (104)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/10:104/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 10:104",
+      "retrieved": "2026-12-10",
+      "excerpt": "بل لدي العلم اليقيني أنه الحق ... لأنها لا تخلق ولا ترزق ... مقبلاً على الله، معرضًا عما سواه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/10:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 10:104, 10:105, 10:106, 10:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "He is the One Who causes you to die just as He gives you life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يا أيها الناس إن كنتم في شك من ديني، فإني لست في شك منه، بل لدي العلم اليقيني أنه الحق وأن ما تدعون من دون الله باطل.",
+      "en": "Say: O people, if you are in doubt about my religion, I am not in doubt of it; I have certain knowledge that it is the truth and that what you call on besides Allah is false.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا أعبد الذين تعبدون من دون الله لأنها لا تخلق ولا ترزق، فادعوها لتضرني فلن تملك ضرا ولا نفعا، ولكن أعبد الله وحده الذي يتوفاكم كما أحياكم ثم إليه مرجعكم.",
+      "en": "I do not worship those you worship besides Allah, for they neither create nor provide; call on them to harm me and they can do no harm or good; but I worship Allah alone, who takes your souls as He gave you life, and to Him is your return.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمرت أن أكون من المؤمنين، أي أخلص أعمالي الظاهرة والباطنة لله وأقيم شرائع الدين حنيفا مقبلا على الله معرضا عما سواه.",
+      "en": "And I am commanded to be of the believers: devoting my outward and inward deeds to Allah and establishing the religion's laws as a true monotheist, turning to Allah and away from all else.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
