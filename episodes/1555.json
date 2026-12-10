@@ -1,0 +1,63 @@
+{
+  "id": 1555,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:82",
+  "ayah_text_ar": "فَلَمَّا جَآءَ أَمْرُنَا جَعَلْنَا عَـٰلِيَهَا سَافِلَهَا وَأَمْطَرْنَا عَلَيْهَا حِجَارَةً مِّن سِجِّيلٍ مَّنضُودٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:82, retrieved 2026-12-10.",
+  "translation_en": "So when Our command came, We made the highest part [of the city] its lowest and rained upon them stones of layered hard clay, [which were]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف أهلك الله قرية قوم لوط؟ | تفسير هود (82)",
+  "title_en": "How did Allah destroy the town of Lut's people? | Tafsir of Hud (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:82",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: قلبناها عليهم ... من حجارة النار الشديدة الحرارة ... تتبع من شذ عن القرية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:82, 11:83",
+      "retrieved": "2026-12-10",
+      "excerpt": "This happened at sunrise. ... This means clay made into strong, hard stone. ... Not a single one of them remained."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاء أمرنا بنزول العذاب عند شروق الشمس، جعلنا ديارهم عاليها سافلها، أي قلبناها عليهم.",
+      "en": "When Our command came with the punishment at sunrise, We turned their homes upside down, overturning them upon them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمطرنا عليها حجارة من سجيل، أي من حجارة النار الشديدة الحرارة، والسجيل الطين المتحجر الصلب.",
+      "en": "And We rained upon it stones of baked clay, stones of fierce fire; sijjil is clay hardened into stone.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منضود، متتابعة يتبع بعضها بعضا في نزولها، تتبع من شذ عن القرية حتى أهلكتهم جميعا فلم يبق منهم أحد.",
+      "en": "Layered, falling one after another, pursuing whoever had strayed from the town until they destroyed them all, leaving not one.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

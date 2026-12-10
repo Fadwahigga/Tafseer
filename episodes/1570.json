@@ -1,0 +1,61 @@
+{
+  "id": 1570,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:97",
+  "ayah_text_ar": "إِلَىٰ فِرْعَوْنَ وَمَلَإِي۟هِۦ فَٱتَّبَعُوٓا۟ أَمْرَ فِرْعَوْنَ ۖ وَمَآ أَمْرُ فِرْعَوْنَ بِرَشِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:97, retrieved 2026-12-10.",
+  "translation_en": "To Pharaoh and his establishment, but they followed the command of Pharaoh, and the command of Pharaoh was not [at all] discerning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أمر فرعون برشيد | تفسير هود (97)",
+  "title_en": "And Pharaoh's command was not right-guided | Tafsir of Hud (97)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:97/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:97",
+      "retrieved": "2026-12-10",
+      "excerpt": "لأنهم المتبوعون، وغيرهم تبع لهم ... لا يأمر إلا بما هو ضرر محض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:97/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:96, 11:97, 11:98, 11:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "This means that they followed his path, way and methodology in transgression. ... It was only ignorance, misguidance, disbelief and stubbornness."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلى فرعون وملئه، أشراف قومه لأنهم المتبوعون وغيرهم تبع لهم، فلم ينقادوا لما مع موسى من الآيات.",
+      "en": "To Pharaoh and his chiefs, the nobles of his people, for they were followed and the rest followed them; yet they would not submit to the signs Musa brought.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاتبعوا أمر فرعون، أي طريقته ومنهجه في الطغيان.",
+      "en": "But they followed the command of Pharaoh, his way and method in tyranny.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما أمر فرعون برشيد، بل هو ضال غاو لا يأمر إلا بما هو ضرر محض، فليس فيه إلا الجهل والضلال والكفر والعناد.",
+      "en": "And Pharaoh's command was not right-guided; he was astray and misleading, commanding only sheer harm, holding nothing but ignorance, misguidance, disbelief and stubbornness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1560,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:87",
+  "ayah_text_ar": "قَالُوا۟ يَـٰشُعَيْبُ أَصَلَوٰتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ ءَابَآؤُنَآ أَوْ أَن نَّفْعَلَ فِىٓ أَمْوَٰلِنَا مَا نَشَـٰٓؤُا۟ ۖ إِنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:87, retrieved 2026-12-10.",
+  "translation_en": "They said, \"O Shuʿayb, does your prayer [i.e., religion] command you that we should leave what our fathers worship or not do with our wealth what we please? Indeed, you are the forbearing, the discerning!\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أصلاتك تأمرك: لماذا سخروا من صلاة شعيب؟ | تفسير هود (87)",
+  "title_en": "Does your prayer command you? Why they mocked Shuayb | Tafsir of Hud (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "على وجه التهكم بنبيهم ... فإن الصلاة تنهى عن الفحشاء والمنكر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:87",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning the idols and statues. ... They were speaking in reference to the paying of Zakah (charity). ... These enemies of Allah were only saying this in mockery."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا يا شعيب أصلاتك تأمرك أن نترك ما يعبد آباؤنا من الأصنام؟ قالوا ذلك تهكما واستبعادا لإجابته.",
+      "en": "They said: Shuayb, does your prayer command you that we abandon what our fathers worshipped, the idols? They said it in mockery, dismissing any thought of answering him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أو أن نفعل في أموالنا ما نشاء، أي أنترك بخس المكيال لقولك؟ هذه أموالنا نفعل فيها ما نشاء؛ وقال الثوري: أرادوا الزكاة.",
+      "en": "Or that we stop doing as we please with our wealth: shall we give up short-measuring because you say so? This is our wealth to do with as we like; al-Thawri said: they meant paying zakah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنك لأنت الحليم الرشيد، قالوه استهزاء، والأمر كما قالوه وإن قصدوا ضده: فصلاته تأمره بذلك، فإن الصلاة تنهى عن الفحشاء والمنكر، وأي منكر أكبر من عبادة غير الله وبخس الناس حقوقهم؟",
+      "en": "You are indeed the forbearing, the sound-minded, they said in mockery; yet it is true as they said, though they meant the opposite: his prayer did command it, for prayer forbids indecency and wrong, and what wrong is greater than worshipping other than Allah and cheating people of their due?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

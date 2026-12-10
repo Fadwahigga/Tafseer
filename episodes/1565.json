@@ -1,0 +1,62 @@
+{
+  "id": 1565,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:92",
+  "ayah_text_ar": "قَالَ يَـٰقَوْمِ أَرَهْطِىٓ أَعَزُّ عَلَيْكُم مِّنَ ٱللَّهِ وَٱتَّخَذْتُمُوهُ وَرَآءَكُمْ ظِهْرِيًّا ۖ إِنَّ رَبِّى بِمَا تَعْمَلُونَ مُحِيطٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:92, retrieved 2026-12-10.",
+  "translation_en": "He said, \"O my people, is my family more respected for power by you than Allāh? But you put Him behind your backs [in neglect]. Indeed, my Lord is encompassing of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أرهطي أعز عليكم من الله؟ | تفسير هود (92)",
+  "title_en": "Is my clan mightier to you than Allah? | Tafsir of Hud (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "كيف تراعوني لأجل رهطي، ولا تراعوني لله ... نبذتم أمر الله، وراء ظهوركم ... فسيجازيكم على ما عملتم أتم الجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:91, 11:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "Does not your awe of Allah prevent you from harming His Prophet ... He knows all of your actions and He will reward you according to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال لهم مترققا: يا قوم أرهطي أعز عليكم من الله؟ كيف تراعونني لأجل رهطي ولا تراعونني لله؟",
+      "en": "He said to them gently: my people, is my clan mightier to you than Allah? How can you spare me for my clan's sake and not for Allah's?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واتخذتموه وراءكم ظهريا، نبذتم أمر الله وراء ظهوركم فلم تطيعوه ولم تعظموه، ولم يمنعكم إجلاله عن أذى نبيه.",
+      "en": "And you have cast Him behind your backs, throwing Allah's command behind you, neither obeying nor honouring it, and your awe of Him did not stop you from harming His prophet.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن ربي بما تعملون محيط، لا يخفى عليه من أعمالكم مثقال ذرة، فسيجازيكم على ما عملتم أتم الجزاء.",
+      "en": "My Lord encompasses all that you do; not an atom's weight of your deeds is hidden from Him, and He will repay you in full for what you did.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

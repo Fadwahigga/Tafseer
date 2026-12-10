@@ -1,0 +1,68 @@
+{
+  "id": 1568,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:95",
+  "ayah_text_ar": "كَأَن لَّمْ يَغْنَوْا۟ فِيهَآ ۗ أَلَا بُعْدًا لِّمَدْيَنَ كَمَا بَعِدَتْ ثَمُودُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:95, retrieved 2026-12-10.",
+  "translation_en": "As if they had never prospered therein. Then, away with Madyan as Thamūd was taken away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما العبر من قصة شعيب؟ | تفسير هود (95)",
+  "title_en": "What lessons does Shuayb's story hold? | Tafsir of Hud (95)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:95/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "كأنهم ما أقاموا في ديارهم ... أن نقص المكاييل والموازين، من كبائر الذنوب ... أن الجزاء من جنس العمل ... أن العبد ينبغي له أن لا يتكل على نفسه طرفة عين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:95/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:93, 11:94, 11:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "They were similar in their disbelief and their highway robbery."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كأن لم يغنوا فيها، كأنهم ما أقاموا في ديارهم، ألا بعدا لمدين كما بعدت ثمود، فقد كانوا جيرانهم وشابهوهم في الكفر وقطع الطريق.",
+      "en": "As if they had never prospered there; away with Madyan as Thamud went away, for they were neighbours, alike in disbelief and highway robbery.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن العبر أن الكفار يخاطبون بفروع الإسلام كما يخاطبون بأصله، لأن شعيبا دعاهم إلى التوحيد وإلى إيفاء الكيل، وأن نقص المكاييل والموازين من كبائر الذنوب.",
+      "en": "Among its lessons: disbelievers are addressed by Islam's branches as by its root, for Shuayb called them to monotheism and to full measure; and short measure and weight is among the major sins.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأن الجزاء من جنس العمل، فمن بخس أموال الناس يريد زيادة ماله عوقب بزوال الخير الذي عنده، وأن المال أمانة ليس لصاحبه أن يصنع فيه ما يشاء.",
+      "en": "That the recompense matches the deed: whoever cheats people to increase his wealth is punished by losing the good he has; and that wealth is a trust, its owner not free to do with it whatever he likes.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأن الداعي يكون أول مبادر لما يأمر به، وأن وظيفة الرسل إرادة الإصلاح بحسب القدرة، وأن العبد لا يتكل على نفسه طرفة عين بل يستعين بربه.",
+      "en": "And that a caller should be the first to do what he commands, that the messengers' work is to seek reform as far as possible, and that a servant should not rely on himself for the blink of an eye but always seek his Lord's help.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1543,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:70",
+  "ayah_text_ar": "فَلَمَّا رَءَآ أَيْدِيَهُمْ لَا تَصِلُ إِلَيْهِ نَكِرَهُمْ وَأَوْجَسَ مِنْهُمْ خِيفَةً ۚ قَالُوا۟ لَا تَخَفْ إِنَّآ أُرْسِلْنَآ إِلَىٰ قَوْمِ لُوطٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:70, retrieved 2026-12-10.",
+  "translation_en": "But when he saw their hands not reaching for it, he distrusted them and felt from them apprehension. They said, \"Fear not. We have been sent to the people of Lot.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا خاف إبراهيم من ضيوفه؟ | تفسير هود (70)",
+  "title_en": "Why did Ibrahim grow wary of his guests? | Tafsir of Hud (70)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:70/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "وظن أنهم أتوه بشر ومكروه ... أرسلنا الله إلى إهلاك قوم لوط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:70/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:69, 11:70, 11:71, 11:72, 11:73",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is because angels are not concerned with food. ... This is because they had caused much corruption and their disbelief was severe."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما رأى أيديهم لا تصل إلى تلك الضيافة نكرهم وأوجس منهم خيفة، وظن أنهم أتوه بشر ومكروه، وذلك قبل أن يعرف أمرهم.",
+      "en": "When he saw their hands not reaching for the meal, he found them strange and felt fear of them, thinking they had come with harm, before he knew who they were.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لأن الملائكة لا تأكل الطعام ولا تشتهيه، فلما رآهم أعرضوا عما قدمه ولم يذوقوا منه شيئا استنكرهم.",
+      "en": "For angels have no concern with food, neither desiring nor eating it; when he saw them leave what he had offered untasted, he felt uneasy about them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا لا تخف إنا أرسلنا إلى قوم لوط، أي إنا رسل الله أرسلنا لإهلاكهم، لما كثر فسادهم واشتد كفرهم.",
+      "en": "They said: do not fear; we have been sent to the people of Lut: we are Allah's messengers, sent to destroy them, for their corruption was great and their disbelief severe.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
