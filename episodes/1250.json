@@ -1,0 +1,61 @@
+{
+  "id": 1250,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:15",
+  "ayah_text_ar": "وَيُذْهِبْ غَيْظَ قُلُوبِهِمْ ۗ وَيَتُوبُ ٱللَّهُ عَلَىٰ مَن يَشَآءُ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:15, retrieved 2026-12-10.",
+  "translation_en": "And remove the fury in their [i.e., the believers'] hearts. And Allāh turns in forgiveness to whom He wills; and Allāh is Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويذهب غيظ قلوبهم ويتوب الله على من يشاء | تفسير التوبة (15)",
+  "title_en": "He removes the fury of their hearts | Tafsir of At-Tawbah (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:15",
+      "retrieved": "2026-12-10",
+      "excerpt": "إذ يرون هؤلاء الأعداء محاربين للّه ولرسوله، ساعين في إطفاء نور اللّه ... حتى إنه جعل ـ من جملة المقاصد الشرعية ـ شفاء ما في صدورهم وذهاب غيظهم ... ويعلم من يصلح للإيمان فيهديه، ومن لا يصلح، فيبقيه في غَيِّهِ وطغيانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:13, 9:14, 9:15",
+      "retrieved": "2026-12-10",
+      "excerpt": "Not even the weight of an atom of good or evil is ever neglected with Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويذهب غيظ قلوبهم، فإن في قلوبهم من الحنق والغيظ عليهم ما يكون قتالهم شفاء لما في قلوب المؤمنين من الغم إذ يرون هؤلاء الأعداء محاربين لله ورسوله ساعين في إطفاء نور الله.",
+      "en": "And remove the fury of their hearts, for their hearts held such anger and fury that fighting these enemies healed the grief of the believers, who saw them warring against Allah and His Messenger and striving to put out the light of Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا يدل على محبة الله لعباده المؤمنين واعتنائه بأحوالهم، حتى إنه جعل من جملة المقاصد الشرعية شفاء ما في صدورهم وذهاب غيظهم.",
+      "en": "This shows Allah's love for His believing servants and His care for their state, so much that He made the healing of their breasts and the removal of their fury one of the aims of the Law.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويتوب الله على من يشاء من هؤلاء المحاربين بأن يوفقهم للدخول في الإسلام ويزينه في قلوبهم؛ والله عليم بمن يصلح للإيمان فيهديه ومن لا يصلح فيبقيه في غيه، حكيم لا يضيع عنده مثقال ذرة من خير أو شر.",
+      "en": "And Allah accepts the repentance of whom He wills among these foes, enabling them to enter Islam and making it beautiful in their hearts; He knows who is fit for faith and guides him, and who is not and leaves him in error; Wise, with Him not an atom's weight of good or evil is lost.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,69 @@
+{
+  "id": 1247,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:12",
+  "ayah_text_ar": "وَإِن نَّكَثُوٓا۟ أَيْمَـٰنَهُم مِّنۢ بَعْدِ عَهْدِهِمْ وَطَعَنُوا۟ فِى دِينِكُمْ فَقَـٰتِلُوٓا۟ أَئِمَّةَ ٱلْكُفْرِ ۙ إِنَّهُمْ لَآ أَيْمَـٰنَ لَهُمْ لَعَلَّهُمْ يَنتَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:12, retrieved 2026-12-10.",
+  "translation_en": "And if they break their oaths after their treaty and defame your religion, then combat the leaders of disbelief, for indeed, there are no oaths [sacred] to them; [fight them that] they might cease.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن نكثوا أيمانهم من بعد عهدهم وطعنوا في دينكم | تفسير التوبة (12)",
+  "title_en": "Breaking oaths and attacking the religion | Tafsir of At-Tawbah (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "ويدخل في هذا جميع أنواع الطعن الموجهة إلى الدين، أو إلى القرآن ... وليدل على أن من طعن في الدين وتصدى للرد عليه، فإنه من أئمة الكفر ... لا عهود ولا مواثيق يلازمون على الوفاء بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "one who curses the Messenger, peace be upon him, or attacks the religion of Islam by way of criticism and disapproval, they are to be fought ... Qatadah and others said that the leaders of disbelief were Abu Jahl, `Utbah and Shaybah, Umayyah bin Khalaf ... However, this Ayah is general, even though the specific reason behind revealing it was the idolators of Quraysh."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن نكثوا أيمانهم من بعد عهدهم أي نقضوها فقاتلوكم أو أعانوا على قتالكم، وطعنوا في دينكم؛ ويدخل في هذا جميع أنواع الطعن في الدين أو القرآن، فمن سب الرسول أو طعن في الإسلام قوتل.",
+      "en": "If they break their oaths after their treaty, fighting you or aiding those who do, and attack your religion, and this covers every attack on the religion or the Quran, then whoever reviles the Messenger or attacks Islam is to be fought.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقاتلوا أئمة الكفر أي القادة فيه، الرؤساء الطاعنين في دين الرحمن الناصرين لدين الشيطان، وخصهم بالذكر لعظم جنايتهم ولأن غيرهم تبع لهم، وليدل على أن من طعن في الدين وتصدى للرد عليه فإنه من أئمة الكفر.",
+      "en": "Then fight the leaders of disbelief, its chiefs who attack the religion of the Merciful and champion the religion of Satan; He singled them out for the gravity of their crime, because others follow them, and to show that whoever attacks the religion and sets out to refute it is a leader of disbelief.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنهم لا أيمان لهم: لا عهود ولا مواثيق يلازمون على الوفاء بها بل لا يزالون خائنين ناكثين؛ لعلهم بقتالكم ينتهون عن الطعن في دينكم وربما دخلوا فيه؛ قال قتادة: أئمة الكفر أبو جهل وعتبة وشيبة وأمية بن خلف.",
+      "en": "For they have no oaths: no pledges or covenants they keep, but remain treacherous and faithless; perhaps by your fighting them they will cease attacking your religion, and may even enter it; Qatadah said: the leaders of disbelief were Abu Jahl, Utbah, Shaybah and Umayyah ibn Khalaf.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والآية عامة وإن كان سببها مشركي قريش؛ وقال أبو بكر لجيشه إلى الشام: ستجدون قوما محلوقة أوساط رؤوسهم فاضربوا مقاعد الشيطان منهم بالسيوف، فلقتل رجل منهم أحب إلي من قتل سبعين.",
+      "en": "The verse is general though its occasion was the idolaters of Quraysh; Abu Bakr told his army bound for Syria: you will find men with shaven crowns, so strike the seats of Satan on them with the sword, for killing one of them is dearer to me than killing seventy.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

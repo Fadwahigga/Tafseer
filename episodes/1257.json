@@ -1,0 +1,60 @@
+{
+  "id": 1257,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:22",
+  "ayah_text_ar": "خَـٰلِدِينَ فِيهَآ أَبَدًا ۚ إِنَّ ٱللَّهَ عِندَهُۥٓ أَجْرٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:22, retrieved 2026-12-10.",
+  "translation_en": "[They will be] abiding therein forever. Indeed, Allāh has with Him a great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خالدين فيها أبدا إن الله عنده أجر عظيم | تفسير التوبة (22)",
+  "title_en": "Abiding forever: a great reward with Allah | Tafsir of At-Tawbah (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا ينتقلون عنها، ولا يبغون عنها حِوَلًا ... لا تستغرب كثرته على فضل اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:19, 9:20, 9:21, 9:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "Do not raise your voices next to the Minbar of the Messenger of Allah ﷺ,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خالدين فيها أبدا لا ينتقلون عنها ولا يبغون عنها حولا، فهذا النعيم المقيم والخلود لأهل الإيمان والهجرة والجهاد.",
+      "en": "Abiding there forever, never leaving it and never seeking any change from it; this lasting bliss and eternity are for the people of faith, emigration and jihad.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله عنده أجر عظيم لا تستغرب كثرته على فضل الله، ولا يتعجب من عظمه وحسنه على من يقول للشيء كن فيكون.",
+      "en": "With Allah is a great reward whose abundance is no surprise beside Allah's bounty, and whose greatness and beauty are no wonder from the One who says to a thing, be, and it is.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا الأجر العظيم لمن آمن وهاجر وجاهد بماله ونفسه، وقد فضلهم الله على من يفخر بسقاية الحاج وعمارة البيت؛ وزجر عمر من رفعوا أصواتهم في ذلك عند منبر النبي حتى نزلت الآيات.",
+      "en": "This great reward is for whoever believed, emigrated and strove with wealth and life, whom Allah set above those who boast of watering the pilgrims and tending the House; Umar rebuked those who raised their voices over it beside the Prophet's pulpit, and the verses came down.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

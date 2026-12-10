@@ -1,0 +1,61 @@
+{
+  "id": 1249,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:14",
+  "ayah_text_ar": "قَـٰتِلُوهُمْ يُعَذِّبْهُمُ ٱللَّهُ بِأَيْدِيكُمْ وَيُخْزِهِمْ وَيَنصُرْكُمْ عَلَيْهِمْ وَيَشْفِ صُدُورَ قَوْمٍ مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:14, retrieved 2026-12-10.",
+  "translation_en": "Fight them; Allāh will punish them by your hands and will disgrace them and give you victory over them and satisfy the breasts [i.e., desires] of a believing people",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قاتلوهم يعذبهم الله بأيديكم ويخزهم وينصركم عليهم | تفسير التوبة (14)",
+  "title_en": "Fight them: Allah punishes them by your hands | Tafsir of At-Tawbah (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:14",
+      "retrieved": "2026-12-10",
+      "excerpt": "وكل هذا حث وإنهاض للمؤمنين على قتالهم ... هذا وعد من اللّه وبشارة قد أنجزها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:13, 9:14, 9:15",
+      "retrieved": "2026-12-10",
+      "excerpt": "This Ayah includes all believers, even though Mujahid, `Ikrimah and As-Suddi said that it refers to Khuza`ah. ... while ordering the believers and explaining the wisdom of ordaining Jihad against them, all the while able to destroy their enemies with a command from Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أمر بقتالهم وذكر ما يترتب عليه من الفوائد، وكل هذا حث وإنهاض للمؤمنين على قتالهم: قاتلوهم يعذبهم الله بأيديكم بالقتل، ويخزهم إذا نصركم الله عليهم، وهم الأعداء الذين يطلب خزيهم.",
+      "en": "Then He commanded their fighting and listed its benefits, all of it to urge and rouse the believers to it: fight them, and Allah will punish them by your hands with death and disgrace them when He gives you victory over them, for they are enemies whose disgrace is sought.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وينصركم عليهم، هذا وعد من الله وبشارة قد أنجزها، ويشف صدور قوم مؤمنين؛ والآية عامة في جميع المؤمنين وإن قال مجاهد وعكرمة والسدي: هم خزاعة.",
+      "en": "And give you victory over them, a promise and good tidings from Allah that He fulfilled, and heal the breasts of a believing people; the verse covers all believers, though Mujahid, Ikrimah and al-Suddi said it refers to Khuzaah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمر الله بالجهاد وبين حكمته مع قدرته على إهلاك أعدائه بأمر منه، ليعذبهم بأيدي المؤمنين وينصرهم ويشفي صدورهم.",
+      "en": "Allah commanded jihad and explained its wisdom, though He could destroy His enemies with a single command: that He might punish them by the believers' hands, give them victory and heal their hearts.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

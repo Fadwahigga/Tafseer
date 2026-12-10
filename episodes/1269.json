@@ -1,0 +1,69 @@
+{
+  "id": 1269,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:34",
+  "ayah_text_ar": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ كَثِيرًا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَـٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ ۗ وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:34, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, indeed many of the scholars and the monks devour the wealth of people unjustly and avert [them] from the way of Allāh. And those who hoard gold and silver and spend it not in the way of Allāh - give them tidings of a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كثيرا من الأحبار والرهبان ليأكلون أموال الناس بالباطل | تفسير التوبة (34)",
+  "title_en": "Corrupt scholars, misguided monks, hoarded gold | Tafsir of At-Tawbah (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:34",
+      "retrieved": "2026-12-10",
+      "excerpt": "العلماء والعباد الذين يأكلون أموال الناس بالباطل ... فيكون أخذهم لها على هذا الوجه سحتا وظلما ... وهذا هو الكنز المحرم، أن يمسكها عن النفقة الواجبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:34, 9:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "Those among our scholars who become corrupt are similar to the Jews, while those among our worshippers who become misguided are like Christians. ... As for Kanz, it refers to the wealth on which Zakah has not been paid, according to Malik, who narrated this from `Abdullah bin Dinar from Ibn `Umar. ... What corrupted the religion, except kings and wicked Ahbar and Ruhban."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا تحذير من الله لعباده المؤمنين عن كثير من الأحبار والرهبان أي العلماء والعباد الذين يأكلون أموال الناس بالباطل ويصدون عن سبيل الله؛ قال سفيان بن عيينة: من فسد من علمائنا ففيه شبه من اليهود.",
+      "en": "A warning from Allah to His believing servants against many scholars and monks, the learned and the devout who devour people's wealth wrongfully and bar from Allah's path; Sufyan ibn Uyaynah said: our scholars who go bad resemble the Jews.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنهم إذا كانت لهم رواتب من أموال الناس فإنما هو لأجل علمهم وعبادتهم وهدايتهم، وهؤلاء يأخذونها ويصدون الناس عن سبيل الله، فيكون أخذهم لها سحتا وظلما؛ ومن ذلك أن يعطوهم ليفتوهم بغير ما أنزل الله.",
+      "en": "Whatever stipends they receive from people's wealth are given for their knowledge, devotion and guidance, yet these take them while barring people from Allah's path, so their taking is illicit gain and wrong; so too when they are paid for rulings contrary to what Allah sent down.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذين يكنزون الذهب والفضة أي يمسكونها ولا ينفقونها في سبيل الله أي طرق الخير، وهذا هو الكنز المحرم أن يمسكها عن النفقة الواجبة كالزكاة ونفقة الزوجات والأقارب؛ قال ابن عمر: الكنز ما لم تؤد زكاته.",
+      "en": "And those who hoard gold and silver, keeping them back and not spending them in Allah's cause, the paths of good; the forbidden hoard is withholding them from obligatory spending such as zakah and the maintenance of wives and kin; Ibn Umar said: the hoard is wealth whose zakah is unpaid.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبشرهم بعذاب أليم؛ وهذا الصنف الثالث من الرؤساء، فإن الناس تبع لعلمائهم وعبادهم وأغنيائهم، فإذا فسدوا فسد الناس؛ قال ابن المبارك: وهل أفسد الدين إلا الملوك وأحبار سوء ورهبانها.",
+      "en": "Give them tidings of a painful punishment; this is the third class of leaders, for people follow their scholars, their devout and their wealthy, and when these go bad, the people go bad; Ibn al-Mubarak said: what corrupted religion but kings and wicked scholars and monks?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

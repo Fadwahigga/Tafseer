@@ -1,0 +1,63 @@
+{
+  "id": 1253,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:18",
+  "ayah_text_ar": "إِنَّمَا يَعْمُرُ مَسَـٰجِدَ ٱللَّهِ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمْ يَخْشَ إِلَّا ٱللَّهَ ۖ فَعَسَىٰٓ أُو۟لَـٰٓئِكَ أَن يَكُونُوا۟ مِنَ ٱلْمُهْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:18, retrieved 2026-12-10.",
+  "translation_en": "The mosques of Allāh are only to be maintained by those who believe in Allāh and the Last Day and establish prayer and give zakāh and do not fear except Allāh, for it is expected that those will be of the [rightly] guided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما يعمر مساجد الله من آمن بالله واليوم الآخر | تفسير التوبة (18)",
+  "title_en": "The true maintainers of Allah's mosques | Tafsir of At-Tawbah (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "الواجبة والمستحبة، بالقيام بالظاهر منها والباطن ... وبخشية اللّه التي هي أصل كل خير، فهؤلاء عمار المساجد على الحقيقة وأهلها ... وأما من لم يؤمن باللّه ولا باليوم الآخر، ولا عنده خشية للّه، فهذا ليس من عمار مساجد اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:17, 9:18",
+      "retrieved": "2026-12-10",
+      "excerpt": "Therefore, Allah testifies to the faith of those who maintain the Masjids. ... they fear only Allah, the Exalted, and none else ... The Masjids are the Houses of Allah on the earth. It is a promise from Allah that He is generous to those who visit Him in the Masjids."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ذكر من هم عمار مساجد الله: من آمن بالله واليوم الآخر وأقام الصلاة الواجبة والمستحبة بالقيام بالظاهر منها والباطن، وآتى الزكاة لأهلها؛ فشهد الله بالإيمان لعمار المساجد.",
+      "en": "Then He named the maintainers of Allah's mosques: those who believe in Allah and the Last Day, establish the prayer, obligatory and voluntary, outwardly and inwardly, and pay zakah to those entitled; so Allah testified to the faith of those who maintain the mosques.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم يخش إلا الله: قصر خشيته على ربه فكف عما حرم الله؛ فوصفهم بالإيمان النافع والأعمال الصالحة التي أمها الصلاة والزكاة وبخشية الله التي هي أصل كل خير، فهؤلاء عمار المساجد على الحقيقة.",
+      "en": "And fear none but Allah: confining his fear to his Lord, he refrains from what Allah forbade; He described them with beneficial faith, righteous deeds headed by prayer and zakah, and the fear of Allah that is the root of all good; these are the true maintainers of the mosques.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعسى أولئك أن يكونوا من المهتدين، وعسى من الله واجبة؛ وأما من لم يؤمن بالله ولا باليوم الآخر ولا عنده خشية لله فليس من عمار مساجد الله وإن زعم ذلك؛ وقال أصحاب النبي: المساجد بيوت الله في الأرض.",
+      "en": "It is they who may be among the guided, and may from Allah is a certainty; whoever does not believe in Allah and the Last Day and has no fear of Allah is no maintainer of His mosques, whatever he claims; the Companions said: the mosques are Allah's houses on earth.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

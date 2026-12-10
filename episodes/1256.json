@@ -1,0 +1,60 @@
+{
+  "id": 1256,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:21",
+  "ayah_text_ar": "يُبَشِّرُهُمْ رَبُّهُم بِرَحْمَةٍ مِّنْهُ وَرِضْوَٰنٍ وَجَنَّـٰتٍ لَّهُمْ فِيهَا نَعِيمٌ مُّقِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:21, retrieved 2026-12-10.",
+  "translation_en": "Their Lord gives them good tidings of mercy from Him and approval and of gardens for them wherein is enduring pleasure.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يبشرهم ربهم برحمة منه ورضوان وجنات | تفسير التوبة (21)",
+  "title_en": "Glad tidings of mercy, pleasure and gardens | Tafsir of At-Tawbah (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:21",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي هو أكبر نعيم الجنة وأجله، فيحل عليهم رضوانه، فلا يسخط عليهم أبدًا ... أن اللّه أعد للمجاهدين في سبيله مائة درجة، ما بين كل درجتين كما بين السماء والأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:19, 9:20, 9:21, 9:22",
+      "retrieved": "2026-12-10",
+      "excerpt": "(They are not equal before Allah. And Allah guides not those people who are the wrongdoers.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يبشرهم ربهم جودا منه وكرما وبرا بهم واعتناء ومحبة لهم، برحمة منه أزال بها عنهم الشرور وأوصل إليهم بها كل خير، ورضوان منه تعالى عليهم الذي هو أكبر نعيم الجنة وأجله، فلا يسخط عليهم أبدا.",
+      "en": "Their Lord gives them good tidings, out of His generosity, kindness, care and love for them, of mercy from Him by which He removes every harm and brings them every good, and of His pleasure with them, the greatest and noblest bliss of Paradise, so that He is never displeased with them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجنات لهم فيها نعيم مقيم من كل ما اشتهته الأنفس وتلذ الأعين مما لا يعلم وصفه ومقداره إلا الله، ومنه أن الله أعد للمجاهدين في سبيله مائة درجة ما بين كل درجتين كما بين السماء والأرض.",
+      "en": "And gardens in which they have lasting bliss, all that souls desire and eyes delight in, whose description and measure none knows but Allah; among it, Allah has prepared for those who strive in His cause a hundred degrees, between each two the distance of heaven and earth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذه البشرى لمن آمن وهاجر وجاهد، وهم الذين فضلهم الله على من اقتصر على سقاية الحاج وعمارة المسجد الحرام مع الشرك، فلا يستوون عند الله.",
+      "en": "These tidings are for those who believed, emigrated and strove, whom Allah set above those who stopped at watering the pilgrims and maintaining the Sacred Mosque while in idolatry; they are not equal before Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
