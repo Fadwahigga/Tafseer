@@ -35,7 +35,7 @@ def episodes():
     eps = {}
     for p in sorted(glob.glob(os.path.join(ROOT, "episodes", "*.json"))):
         with open(p, encoding="utf-8") as f:
-            eps[int(os.path.basename(p)[:3])] = json.load(f)
+            eps[int(os.path.splitext(os.path.basename(p))[0])] = json.load(f)
     return eps
 
 
