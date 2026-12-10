@@ -1,0 +1,70 @@
+{
+  "id": 1012,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:58",
+  "ayah_text_ar": "وَٱلْبَلَدُ ٱلطَّيِّبُ يَخْرُجُ نَبَاتُهُۥ بِإِذْنِ رَبِّهِۦ ۖ وَٱلَّذِى خَبُثَ لَا يَخْرُجُ إِلَّا نَكِدًا ۚ كَذَٰلِكَ نُصَرِّفُ ٱلْـَٔايَـٰتِ لِقَوْمٍ يَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:58, retrieved 2026-12-10.",
+  "translation_en": "And the good land - its vegetation emerges by permission of its Lord; but that which is bad - nothing emerges except sparsely, with difficulty. Thus do We diversify the signs for a people who are grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والبلد الطيب يخرج نباته بإذن ربه والذي خبث لا يخرج إلا نكدا | تفسير الأعراف (58)",
+  "title_en": "Good soil and bad: the parable of hearts | Tafsir of Al-A'raf (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "فليست الأسباب مستقلة بوجود الأشياء، حتى يأذن اللّه بذلك ... أي: إلا نباتا خاسا لا نفع فيه ولا بركة ... وهذا مثال للقلوب حين ينزل عليها الوحي الذي هو مادة الحياة، كما أن الغيث مادة الحيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:57, 7:58",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning, the good land produces its vegetation rapidly and proficiently. ... (and that which is bad, brings forth nothing but with difficulty.) Mujahid, and others such as As-Sibakh, etc. also said this. ... (The parable of the guidance and knowledge with which Allah has sent me is that of an abundant rain falling on a land, some of which was fertile soil that absorbed rain water and brought forth vegetation and grass in abundance. ... And a portion of it was barren which could neither hold the water nor bring forth vegetation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ذكر تفاوت الأراضي التي ينزل عليها المطر: والبلد الطيب، أي طيب التربة، إذا نزل عليه مطر يخرج نباته بإذن ربه، أي بإرادة الله ومشيئته، فليست الأسباب مستقلة بوجود الأشياء حتى يأذن الله بذلك.",
+      "en": "Then He mentions how the lands on which rain falls differ: the good land, good in soil, when rain falls brings forth its vegetation by its Lord's leave, by Allah's will and wish, for causes do not produce things on their own until Allah permits it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذي خبث من الأراضي لا يخرج إلا نكدا، أي نباتا خاسا لا نفع فيه ولا بركة، كالسباخ كما قال مجاهد؛ كذلك نصرف الآيات: ننوعها ونبينها لقوم يشكرون الله بالاعتراف بنعمه وصرفها في مرضاته.",
+      "en": "And the bad land brings forth nothing but scantily, poor vegetation with no benefit or blessing, like salt flats as Mujahid said; thus We vary the signs, diversifying and explaining them for a people who thank Allah by acknowledging His favours and using them in His pleasure.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا مثال للقلوب حين ينزل عليها الوحي الذي هو مادة الحياة كما أن الغيث مادة الحيا: فالقلوب الطيبة تقبله وتنبت بحسب طيب أصلها، والقلوب الخبيثة لا يجد الوحي فيها محلا قابلا كالمطر على السباخ.",
+      "en": "This is a parable of hearts when revelation, the stuff of life, descends on them, as rain is the stuff of life: good hearts accept it and grow according to the goodness of their root, while foul hearts offer revelation no receptive place, like rain on salt flats.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال النبي: مثل ما بعثني الله به من العلم والهدى كمثل الغيث أصاب أرضا، فكان منها نقية قبلت الماء فأنبتت الكلأ، ومنها أجادب أمسكت الماء فنفع الله بها الناس، وأصاب طائفة أخرى قيعانا لا تمسك ماء.",
+      "en": "The Prophet said: the likeness of the knowledge and guidance Allah sent me with is rain falling on land; part was pure and took in the water and grew pasture, part was hard ground that held the water so Allah benefited people by it, and part was barren plain holding no water.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1029,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:75",
+  "ayah_text_ar": "قَالَ ٱلْمَلَأُ ٱلَّذِينَ ٱسْتَكْبَرُوا۟ مِن قَوْمِهِۦ لِلَّذِينَ ٱسْتُضْعِفُوا۟ لِمَنْ ءَامَنَ مِنْهُمْ أَتَعْلَمُونَ أَنَّ صَـٰلِحًا مُّرْسَلٌ مِّن رَّبِّهِۦ ۚ قَالُوٓا۟ إِنَّا بِمَآ أُرْسِلَ بِهِۦ مُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:75, retrieved 2026-12-10.",
+  "translation_en": "Said the eminent ones who were arrogant among his people to those who were oppressed - to those who believed among them, \"Do you [actually] know that Ṣāliḥ is sent from his Lord?\" They said, \"Indeed we, in that with which he was sent, are believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قال الملأ الذين استكبروا من قومه للذين استضعفوا | تفسير الأعراف (75)",
+  "title_en": "The arrogant question the believing weak | Tafsir of Al-A'raf (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:75",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولما كان المستضعفون ليسوا كلهم مؤمنين، قالوا { لِمَنْ آمَنَ مِنْهُم ... من توحيد اللّه والخبر عنه وأمره ونهيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:73, 7:74, 7:75, 7:76, 7:77, 7:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is when their chief, Jundu` bin `Amr, and several who followed him believed. ... The rest of the noblemen of Thamud wanted to believe as well, but Dhu'ab bin `Amr bin Labid, Al-Habbab, who tended their idols, and Rabbab bin Sum`ar bin Jilhis stopped them. ... One of the cousins of Jundu` bin `Amr, whose name was Shihab bin Khalifah bin Mikhlat bin Labid bin Jawwas, was one of the leaders of Thamud, and he also wanted to accept the message."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الملأ الذين استكبروا من قومه، أي الرؤساء والأشراف الذين تكبروا عن الحق، للذين استضعفوا؛ ولما كان المستضعفون ليسوا كلهم مؤمنين قال: لمن آمن منهم: أتعلمون أن صالحا مرسل من ربه؟ أي أهو صادق أم كاذب؟",
+      "en": "The chiefs who were arrogant among his people, the leaders and nobles who scorned the truth, said to those deemed weak, and since not all the weak were believers He said: to those of them who believed: do you know that Salih is sent from his Lord? That is, is he truthful or a liar?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال المستضعفون: إنا بما أرسل به مؤمنون من توحيد الله والخبر عنه وأمره ونهيه؛ فأجابوا بالإيمان بما أرسل به دون جدال في شخصه، إذ الإيمان بالرسالة يتضمن تصديق الرسول.",
+      "en": "The weak said: we believe in what he was sent with, the oneness of Allah, the news of Him, His command and prohibition; they answered with faith in what he was sent with rather than debating his person, since faith in the message includes affirming the messenger.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد آمن بصالح جندع بن عمرو من رؤسائهم ومن تبعه حين خرجت الناقة، وأراد سائر أشراف ثمود أن يؤمنوا فمنعهم ذؤاب بن عمرو والحباب صاحب أوثانهم ورباب بن صمعر.",
+      "en": "Jundu ibn Amr, one of their chiefs, believed in Salih together with those who followed him when the camel came forth, and the rest of the nobles of Thamud wanted to believe, but Dhuab ibn Amr, al-Habbab the keeper of their idols and Rabab ibn Sumar prevented them.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

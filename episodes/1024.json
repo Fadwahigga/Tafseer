@@ -1,0 +1,62 @@
+{
+  "id": 1024,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:70",
+  "ayah_text_ar": "قَالُوٓا۟ أَجِئْتَنَا لِنَعْبُدَ ٱللَّهَ وَحْدَهُۥ وَنَذَرَ مَا كَانَ يَعْبُدُ ءَابَآؤُنَا ۖ فَأْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:70, retrieved 2026-12-10.",
+  "translation_en": "They said, \"Have you come to us that we should worship Allāh alone and leave what our fathers have worshipped? Then bring us what you promise us, if you should be of the truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالوا أجئتنا لنعبد الله وحده ونذر ما كان يعبد آباؤنا | تفسير الأعراف (70)",
+  "title_en": "They prefer their fathers' idols and demand the threat | Tafsir of Al-A'raf (70)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:70/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:70",
+      "retrieved": "2026-12-10",
+      "excerpt": "متعجبين من دعوته، ومخبرين له أنهم من المحال أن يطيعوه ... فقدموا ما عليه الآباء الضالون من الشرك وعبادة الأصنام، على ما دعت إليه الرسل من توحيد اللّه وحده لا شريك له ... وهذا استفتاح منهم على أنفسهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:70/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:70, 7:71, 7:72",
+      "retrieved": "2026-12-10",
+      "excerpt": "Muhammad bin Ishaq said that the people of Hud used to worship several idols, such as Suda', Samud and Al-Haba'. ... (And (remember) when they said: \"O Allah! If this (the Qur'an) is indeed the truth (revealed) from You, then rain down stones on us from the sky or bring on us a painful torment.\")"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقالوا متعجبين من دعوته مخبرين له أنهم من المحال أن يطيعوه: أجئتنا لنعبد الله وحده ونذر ما كان يعبد آباؤنا؟ وكانوا يعبدون أصناما كصداء وصمود والهباء، كما قال ابن إسحاق.",
+      "en": "They said, wondering at his call and telling him it was impossible they would obey him: have you come to us so we worship Allah alone and leave what our fathers worshipped? They worshipped idols such as Suda, Samud and al-Haba, as Ibn Ishaq said.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قبحهم الله، جعلوا الأمر الذي هو أوجب الواجبات وأكمل الأمور من الأمور التي لا يعارضون بها ما وجدوا عليه آباءهم، فقدموا ما عليه الآباء الضالون من الشرك وعبادة الأصنام على ما دعت إليه الرسل من توحيد الله.",
+      "en": "May Allah disgrace them: they made the most binding of duties and the most perfect of matters something they would not set against what they found their fathers on, preferring the shirk and idol-worship of their misguided fathers to the oneness of Allah the messengers called to.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكذبوا نبيهم وقالوا: فأتنا بما تعدنا إن كنت من الصادقين، وهذا استفتاح منهم على أنفسهم؛ كما قال كفار قريش بعدهم: اللهم إن كان هذا هو الحق من عندك فأمطر علينا حجارة من السماء أو ائتنا بعذاب أليم.",
+      "en": "They denied their prophet and said: bring us what you threaten us with, if you are truthful, calling down judgement upon themselves; as the disbelievers of Quraysh said after them: O Allah, if this is the truth from You, rain stones on us from the sky or bring us a painful punishment.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1016,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:62",
+  "ayah_text_ar": "أُبَلِّغُكُمْ رِسَـٰلَـٰتِ رَبِّى وَأَنصَحُ لَكُمْ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:62, retrieved 2026-12-10.",
+  "translation_en": "I convey to you the messages of my Lord and advise you; and I know from Allāh what you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أبلغكم رسالات ربي وأنصح لكم وأعلم من الله ما لا تعلمون | تفسير الأعراف (62)",
+  "title_en": "Conveying, advising, and knowing from Allah | Tafsir of Al-A'raf (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: وظيفتي تبليغكم، ببيان توحيده وأوامره ونواهيه، على وجه النصيحة لكم والشفقة عليكم ... فالذي يتعين أن تطيعوني وتنقادوا لأمري إن كنتم تعلمون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:59, 7:60, 7:61, 7:62",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is the attribute of a Messenger, that he conveys using plain, yet eloquent words, offers sincere advice and is knowledgeable about Allah; indeed, no other people can compete with the Prophets in this regard. ... (\"I convey unto you the Messages of my Lord and give sincere advice to you. And I know from Allah what you know not.\") ... They said, \"We testify that you have conveyed and delivered (the Message) and offered sincere advice.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أبلغكم رسالات ربي وأنصح لكم: وظيفتي تبليغكم ببيان توحيده وأوامره ونواهيه على وجه النصيحة لكم والشفقة عليكم؛ وهذه صفة الرسول: يبلغ بأفصح عبارة وينصح ويعلم عن الله.",
+      "en": "I convey to you the messages of my Lord and advise you: my task is to convey to you His oneness, commands and prohibitions, out of sincere counsel and compassion for you; this is the mark of a messenger: he conveys in the plainest words, advises sincerely and knows of Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأعلم من الله ما لا تعلمون، فالذي يتعين أن تطيعوني وتنقادوا لأمري إن كنتم تعلمون؛ فمن علم عن الله ما لا يعلمه غيره وجب على غيره اتباعه.",
+      "en": "And I know from Allah what you do not know, so what is required is that you obey me and submit to my command, if you have knowledge; whoever knows of Allah what others do not must be followed by them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي لأصحابه يوم عرفة: أيها الناس إنكم مسؤولون عني فما أنتم قائلون؟ قالوا: نشهد أنك قد بلغت وأديت ونصحت، فرفع إصبعه إلى السماء يقول: اللهم اشهد، اللهم اشهد.",
+      "en": "The Prophet said to his Companions on the day of Arafah: O people, you will be asked about me, so what will you say? They said: we testify that you conveyed, fulfilled and advised sincerely; and he raised his finger to the sky saying: O Allah, bear witness, O Allah, bear witness.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

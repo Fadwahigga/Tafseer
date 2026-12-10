@@ -1,0 +1,70 @@
+{
+  "id": 1006,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:52",
+  "ayah_text_ar": "وَلَقَدْ جِئْنَـٰهُم بِكِتَـٰبٍ فَصَّلْنَـٰهُ عَلَىٰ عِلْمٍ هُدًى وَرَحْمَةً لِّقَوْمٍ يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:52, retrieved 2026-12-10.",
+  "translation_en": "And We had certainly brought them a Book which We detailed by knowledge - as guidance and mercy to a people who believe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد جئناهم بكتاب فصلناه على علم هدى ورحمة لقوم يؤمنون | تفسير الأعراف (52)",
+  "title_en": "A Book detailed with knowledge | Tafsir of Al-A'raf (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:52",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بينا فيه جميع المطالب التي يحتاج إليها الخلق ... بل تفصيل من أحاط علمه بكل شيء، ووسعت رحمته كل شيء ... ويحصل أيضا لهم به الرحمة، وهي: الخير والسعادة في الدنيا والآخرة، فينتفى عنهم بذلك الضلال والشقاء ... فلم يبق فيهم حيلة إلا استحقاقهم أن يحل بهم ما أخبر به القرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:52, 7:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that He has left no excuse for the idolators, for He has sent to them the Book that the Messenger came with, and which is explained in detail, ... (We have explained in detail with knowledge) meaning, `We have perfect knowledge of what We explained in it'. ... (And We never punish until We have sent a Messenger (to give warning).) 17:15"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل قد جئناهم بكتاب فصلناه: بينا فيه جميع المطالب التي يحتاج إليها الخلق، على علم من الله بأحوال العباد في كل زمان ومكان وما يصلح لهم وما لا يصلح؛ فلم يبق للمشركين عذر بعد الرسول والكتاب.",
+      "en": "Rather, We brought them a Book We detailed, setting out in it all that creation needs, with Allah's knowledge of His servants' conditions in every time and place and what suits them and what does not; so no excuse remained for the idolaters after the Messenger and the Book.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليس تفصيله تفصيل غير عالم بالأمور فتجهله بعض الأحوال فيحكم حكما غير مناسب، بل تفصيل من أحاط علمه بكل شيء ووسعت رحمته كل شيء؛ كما قال: أنزله بعلمه.",
+      "en": "Its detail is not the detail of one ignorant of matters, missing some conditions and ruling unsuitably, but the detail of One whose knowledge encompasses all things and whose mercy embraces all things; as He said: He sent it down with His knowledge.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هدى ورحمة لقوم يؤمنون: تحصل للمؤمنين بهذا الكتاب الهداية من الضلال وبيان الحق والباطل، وتحصل لهم به الرحمة، وهي الخير والسعادة في الدنيا والآخرة، فينتفي عنهم بذلك الضلال والشقاء.",
+      "en": "A guidance and a mercy for a people who believe: by this Book the believers gain guidance from error and the distinction of truth and falsehood, and gain mercy, which is good and happiness in this world and the Hereafter, so error and misery are removed from them.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهؤلاء الذين حق عليهم العذاب لم يؤمنوا بهذا الكتاب العظيم ولا انقادوا لأوامره ونواهيه، فلم يبق فيهم حيلة إلا استحقاقهم أن يحل بهم ما أخبر به القرآن.",
+      "en": "Those on whom punishment became due did not believe in this mighty Book nor submit to its commands and prohibitions, so nothing remained for them but to deserve that what the Quran foretold should befall them.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

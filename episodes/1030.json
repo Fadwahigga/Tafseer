@@ -1,0 +1,62 @@
+{
+  "id": 1030,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:76",
+  "ayah_text_ar": "قَالَ ٱلَّذِينَ ٱسْتَكْبَرُوٓا۟ إِنَّا بِٱلَّذِىٓ ءَامَنتُم بِهِۦ كَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:76, retrieved 2026-12-10.",
+  "translation_en": "Said those who were arrogant, \"Indeed we, in that which you have believed, are disbelievers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قال الذين استكبروا إنا بالذي آمنتم به كافرون | تفسير الأعراف (76)",
+  "title_en": "Pride keeps the arrogant from the truth | Tafsir of Al-A'raf (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "حملهم الكبر أن لا ينقادوا للحق الذي انقاد له الضعفاء ... إِنَّا بِالَّذِي آمَنْتُمْ بِهِ كَافِرُون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:73, 7:74, 7:75, 7:76, 7:77, 7:78",
+      "retrieved": "2026-12-10",
+      "excerpt": "However, the chiefs whom we mentioned prevented him, and he conceded to their promptings. ... Salih took their covenant and promises that if Allah answers their challenge, they would believe and follow him. ... When they gave him their oaths and promises to that, Salih started praying and invoked Allah (to produce that miracle)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الذين استكبروا: إنا بالذي آمنتم به كافرون؛ حملهم الكبر أن لا ينقادوا للحق الذي انقاد له الضعفاء.",
+      "en": "Those who were arrogant said: we disbelieve in what you have believed; pride drove them not to submit to the truth that the weak had submitted to.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا هم الذين طلبوا الناقة من الصخرة، وأخذ عليهم صالح العهود والمواثيق أن يؤمنوا ويتبعوه إن أجابهم الله، فخرجت الناقة كما وصفوا؛ فما حال بينهم وبين الإيمان إلا الكبر.",
+      "en": "They were the ones who had asked for the camel from the rock, and Salih had taken their covenant and promises that they would believe and follow him if Allah answered them, and the camel came out as they described; so nothing stood between them and faith but pride.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأراد شهاب بن خليفة، وهو من رؤساء ثمود وابن عم جندع، أن يؤمن، فمنعه الرؤساء المذكورون فانقاد لهم؛ وبقيت الناقة في ثمود مع فصيلها، تشرب من بئرهم يوما وتتركها لهم يوما.",
+      "en": "Shihab ibn Khalifah, a chief of Thamud and a cousin of Jundu, wanted to believe, but the chiefs mentioned prevented him and he gave in to them; and the camel remained among Thamud with her calf, drinking from their well one day and leaving it to them the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

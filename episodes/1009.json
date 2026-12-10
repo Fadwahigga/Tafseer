@@ -1,0 +1,69 @@
+{
+  "id": 1009,
+  "surah": 7,
+  "surah_name_ar": "الأعراف",
+  "surah_name_en": "Al-A'raf",
+  "ayahs": "7:55",
+  "ayah_text_ar": "ٱدْعُوا۟ رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُعْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 7:55, retrieved 2026-12-10.",
+  "translation_en": "Call upon your Lord in humility and privately; indeed, He does not like transgressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ادعوا ربكم تضرعا وخفية إنه لا يحب المعتدين | تفسير الأعراف (55)",
+  "title_en": "Call on your Lord humbly and in secret | Tafsir of Al-A'raf (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/7:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 7:55",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: لا جهرا وعلانية، يخاف منه الرياء، بل خفية وإخلاصا للّه تعالى ... ومن الاعتداء كون العبد يسأل اللّه مسائل لا تصلح له، أو يتنطع في السؤال، أو يبالغ في رفع صوته بالدعاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/7:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 7:55, 7:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah commands His servants to supplicate to Him, for this will ensure their welfare in this life and the Hereafter. ... (O people! Take it easy on yourselves. Verily, you are not calling one who is deaf or absent, rather, the One you are calling is All-Hearer, Near (to His servants by His knowledge).) ... \"Such (aggression) as asking to reach the grade of the Prophets.\" ... (There will come some people who transgress in supplication and purification)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الدعاء يدخل فيه دعاء المسألة ودعاء العبادة، فأمر بدعائه تضرعا، أي إلحاحا في المسألة ودؤوبا في العبادة، وخفية، أي لا جهرا وعلانية يخاف منه الرياء، بل خفية وإخلاصا لله تعالى.",
+      "en": "Calling on Allah includes the prayer of asking and the prayer of worship, and He commands calling on Him in humility, persisting in asking and constant in worship, and in secret, not loudly and publicly where show is feared, but privately and sincerely for Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين أن الناس رفعوا أصواتهم بالدعاء فقال النبي: أيها الناس اربعوا على أنفسكم، فإنكم لا تدعون أصم ولا غائبا، إن الذي تدعون سميع قريب.",
+      "en": "In the two Sahihs: people raised their voices in supplication and the Prophet said: O people, go easy on yourselves, for you are not calling on one deaf or absent; the One you call on is Hearing and Near.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه لا يحب المعتدين: المتجاوزين للحد في كل الأمور؛ ومن الاعتداء أن يسأل العبد مسائل لا تصلح له، أو يتنطع في السؤال، أو يبالغ في رفع صوته بالدعاء؛ وقال أبو مجلز: كأن يسأل منازل الأنبياء.",
+      "en": "He does not love the transgressors, who overstep the bounds in all things; transgression includes a servant asking for things unfit for him, being excessive in his asking, or raising his voice too loudly in supplication; Abu Mijlaz said: like asking for the ranks of the prophets.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسمع عبد الله بن مغفل ابنه يقول: اللهم إني أسألك القصر الأبيض عن يمين الجنة، فقال: يا بني سل الله الجنة وتعوذ به من النار، فإني سمعت النبي يقول: سيكون قوم يعتدون في الدعاء والطهور.",
+      "en": "Abdullah ibn Mughaffal heard his son say: O Allah, I ask You for the white castle on the right of Paradise, and said: my son, ask Allah for Paradise and seek refuge with Him from the Fire, for I heard the Prophet say: there will be people who transgress in supplication and purification.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
