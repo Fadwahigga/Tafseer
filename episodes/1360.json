@@ -1,0 +1,60 @@
+{
+  "id": 1360,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:125",
+  "ayah_text_ar": "وَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ فَزَادَتْهُمْ رِجْسًا إِلَىٰ رِجْسِهِمْ وَمَاتُوا۟ وَهُمْ كَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:125, retrieved 2026-12-10.",
+  "translation_en": "But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف يزيد القرآن مرضى القلوب رجسا؟ | تفسير التوبة (125)",
+  "title_en": "How does the Quran add filth to diseased hearts? | Tafsir of At-Tawbah (125)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:125/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "مرضا إلى مرضهم، وشكا إلى شكهم ... وترامى بهم إلى الهلاك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:125/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:124, 9:125",
+      "retrieved": "2026-12-10",
+      "excerpt": "what should bring guidance to their hearts is instead a cause of misguidance and destruction for them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الذين في قلوبهم مرض أي شك ونفاق فزادتهم رجسا إلى رجسهم أي مرضا إلى مرضهم وشكا إلى شكهم، من حيث إنهم كفروا بها وعاندوها وأعرضوا عنها.",
+      "en": "As for those with disease in their hearts, doubt and hypocrisy, it adds filth to their filth, sickness to their sickness and doubt to their doubt, because they disbelieved in it, opposed it and turned from it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا من شقائهم، فما كان سببا لهداية القلوب صار سببا لضلالهم وهلاكهم، كمن يتأذى من طعام فإذا أطعم منه ازداد أذى؛ كقوله: قل هو للذين آمنوا هدى وشفاء.",
+      "en": "This is their misery: what should guide hearts became a cause of their misguidance and ruin, like one sickened by a food who grows sicker when fed more of it; as He said: say, it is guidance and healing for those who believe.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فازداد مرضهم وترامى بهم إلى الهلاك والطبع على قلوبهم حتى ماتوا وهم كافرون، عقوبة لهم لأنهم كفروا بآيات الله وعصوا رسوله.",
+      "en": "So their sickness grew and drove them on to ruin and the sealing of their hearts, until they died as disbelievers, a punishment for rejecting Allah's verses and disobeying His Messenger.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

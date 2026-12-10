@@ -1,0 +1,62 @@
+{
+  "id": 1349,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:114",
+  "ayah_text_ar": "وَمَا كَانَ ٱسْتِغْفَارُ إِبْرَٰهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَآ إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُۥٓ أَنَّهُۥ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ۚ إِنَّ إِبْرَٰهِيمَ لَأَوَّٰهٌ حَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:114, retrieved 2026-12-10.",
+  "translation_en": "And the request of forgiveness of Abraham for his father was only because of a promise he had made to him. But when it became apparent to him [i.e., Abraham] that he [i.e., the father] was an enemy to Allāh, he disassociated himself from him. Indeed was Abraham compassionate and patient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لماذا استغفر إبراهيم لأبيه ثم تبرأ منه؟ | تفسير التوبة (114)",
+  "title_en": "Why did Ibrahim pray for his father, then disown him? | Tafsir of At-Tawbah (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "وذلك قبل أن يعلم عاقبة أبيه ... موافقة لربه وتأدبا معه ... لا يستفزه جهل الجاهلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:113, 9:114",
+      "retrieved": "2026-12-10",
+      "excerpt": "Ibrahim kept asking Allah to forgive his father until he died ... he invoked Allah always, according to `Abdullah bin Mas`ud."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما كان استغفار إبراهيم لأبيه إلا عن موعدة وعدها إياه في قوله: سأستغفر لك ربي إنه كان بي حفيا، وذلك قبل أن يعلم عاقبة أبيه.",
+      "en": "Ibrahim's seeking forgiveness for his father was only because of a promise he had made him, when he said: I will ask my Lord to forgive you, He has been gracious to me; and that was before he knew his father's end.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما تبين له أنه عدو لله تبرأ منه موافقة لربه وتأدبا معه؛ قال ابن عباس: ما زال إبراهيم يستغفر لأبيه حتى مات، فلما مات تبين له أنه مات عدوا لله فتبرأ منه.",
+      "en": "When it became clear to him that his father was an enemy of Allah, he disowned him, in agreement with his Lord and in courtesy to Him; Ibn Abbas said: Ibrahim kept asking forgiveness for his father until he died, and when he died it became clear he died an enemy of Allah, so he disowned him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن إبراهيم لأواه أي رجاع إلى الله كثير الذكر والدعاء، وقال ابن مسعود: كثير الدعاء؛ حليم ذو رحمة بالخلق، لا يستفزه جهل الجاهلين، فأبوه قال له: لأرجمنك، وهو يقول: سلام عليك.",
+      "en": "Ibrahim was tender-hearted, ever turning to Allah, much in remembrance and prayer, and Ibn Masud said: much in supplication; and forbearing, merciful to people, unprovoked by the ignorant: his father said, I will stone you, and he replied, peace be upon you.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

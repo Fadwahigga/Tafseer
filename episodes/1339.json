@@ -1,0 +1,61 @@
+{
+  "id": 1339,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:104",
+  "ayah_text_ar": "أَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ هُوَ يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَأْخُذُ ٱلصَّدَقَـٰتِ وَأَنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:104, retrieved 2026-12-10.",
+  "translation_en": "Do they not know that it is Allāh who accepts repentance from His servants and receives charities and that it is Allāh who is the Accepting of Repentance, the Merciful?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الذي يقبل التوبة ويأخذ الصدقات؟ | تفسير التوبة (104)",
+  "title_en": "Who accepts repentance and takes the charities? | Tafsir of At-Tawbah (104)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:104/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:104",
+      "retrieved": "2026-12-10",
+      "excerpt": "بل يفرح تعالى بتوبة عبده ... فيربيها لأحدهم كما يربي الرجل فلوه ... ولا يمل اللّه من التوبة على عباده، حتى يملوا هم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:103, 9:104",
+      "retrieved": "2026-12-10",
+      "excerpt": "Charity falls in Allah's Hand before it falls in the needy's hand"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم يعلموا سعة رحمة الله وعموم كرمه، وأنه هو يقبل التوبة عن عباده التائبين من أي ذنب كان، بل يفرح بتوبة عبده إذا تاب أعظم فرح يقدر.",
+      "en": "Do they not know the breadth of Allah's mercy and the reach of His generosity, that it is He who accepts repentance from His servants for any sin whatever, and rejoices at His servant's repentance with the greatest joy imaginable?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويأخذ الصدقات أي يقبلها ويأخذها بيمينه فيربيها لأحدهم كما يربي الرجل فلوه، حتى تكون التمرة الواحدة كالجبل العظيم؛ وقال ابن مسعود: إن الصدقة تقع في يد الله قبل أن تقع في يد السائل.",
+      "en": "And takes the charities, accepting them in His right hand and raising them for the giver as one raises his foal, until a single date becomes like a great mountain; Ibn Masud said: charity falls into Allah's hand before it falls into the needy man's hand.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأن الله هو التواب أي كثير التوبة على التائبين، فمن تاب إليه تاب عليه ولو تكررت منه المعصية مرارا، ولا يمل الله من التوبة على عباده حتى يملوا هم؛ الرحيم الذي وسعت رحمته كل شيء.",
+      "en": "And that Allah is the Ever-Relenting, turning often to those who repent; whoever turns to Him, He turns to him, even if the sin recurs again and again, and Allah never tires of forgiving until His servants tire; the Merciful, whose mercy embraces all things.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

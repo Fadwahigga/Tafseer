@@ -1,0 +1,70 @@
+{
+  "id": 1358,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:123",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قَـٰتِلُوا۟ ٱلَّذِينَ يَلُونَكُم مِّنَ ٱلْكُفَّارِ وَلْيَجِدُوا۟ فِيكُمْ غِلْظَةً ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَعَ ٱلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:123, retrieved 2026-12-10.",
+  "translation_en": "O you who have believed, fight against those adjacent to you of the disbelievers and let them find in you harshness. And know that Allāh is with the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بمن يبدأ المؤمنون في قتال الكفار؟ | تفسير التوبة (123)",
+  "title_en": "Whom do the believers fight first? | Tafsir of At-Tawbah (123)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:123/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "أنهم يبدأون بالأقرب فالأقرب من الكفار ... والغلظة عليهم، والشدة في القتال، والشجاعة والثبات ... أن المعونة من اللّه تنزل بحسب التقوى ... وأنواع المصالح كثيرة جدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:123/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:123",
+      "retrieved": "2026-12-10",
+      "excerpt": "the closest in area to the Islamic state, then the farthest. ... The complete believer is he who is kind to his believing brother, and harsh with his disbelieving enemy. ... they consistently prevailed over their enemies."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا قاتلوا الذين يلونكم من الكفار، أرشدهم إلى أن يبدؤوا بالأقرب فالأقرب، ولهذا بدأ النبي بمشركي جزيرة العرب، فلما دخلوا في الإسلام أفواجا شرع في قتال الروم.",
+      "en": "O you who believe, fight the disbelievers near you: He guided them to begin with the nearest, then the next; so the Prophet began with the idolaters of Arabia, and when they entered Islam in crowds he set out against the Romans.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليجدوا فيكم غلظة أي شدة في القتال وشجاعة وثباتا؛ والمؤمن الكامل هو الرفيق بأخيه المؤمن الغليظ على عدوه الكافر، كقوله: أشداء على الكفار رحماء بينهم.",
+      "en": "And let them find harshness in you, firmness, courage and steadfastness in battle; the complete believer is gentle with his believing brother and stern with his disbelieving enemy, as He said: stern against the disbelievers, merciful among themselves.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واعلموا أن الله مع المتقين، أي أن المعونة من الله تنزل بحسب التقوى، فلازموا التقوى يعنكم وينصركم؛ وهكذا كان في القرون الثلاثة الأولى، فلما استقاموا على الطاعة ظهروا على عدوهم.",
+      "en": "And know that Allah is with the God-fearing: His help descends in proportion to piety, so hold to it and He will aid and support you; so it was in the first three generations, who held firm in obedience and prevailed over their enemies.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا العموم مخصوص بما إذا كانت المصلحة في قتال غير الذين يلوننا، وأنواع المصالح كثيرة جدا؛ فالأمر يدور مع مصلحة المسلمين وتقوى الله.",
+      "en": "This general command is qualified where the interest lies in fighting others than those nearest, and the kinds of interest are very many; the matter turns on the welfare of the Muslims and the fear of Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

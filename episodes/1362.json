@@ -1,0 +1,62 @@
+{
+  "id": 1362,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:127",
+  "ayah_text_ar": "وَإِذَا مَآ أُنزِلَتْ سُورَةٌ نَّظَرَ بَعْضُهُمْ إِلَىٰ بَعْضٍ هَلْ يَرَىٰكُم مِّنْ أَحَدٍ ثُمَّ ٱنصَرَفُوا۟ ۚ صَرَفَ ٱللَّهُ قُلُوبَهُم بِأَنَّهُمْ قَوْمٌ لَّا يَفْقَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:127, retrieved 2026-12-10.",
+  "translation_en": "And whenever a sūrah is revealed, they look at each other, [as if saying], \"Does anyone see you?\" and then they dismiss themselves. Allāh has dismissed their hearts because they are a people who do not understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا يفعل المنافقون إذا أنزلت سورة؟ | تفسير التوبة (127)",
+  "title_en": "What do the hypocrites do when a surah comes down? | Tafsir of At-Tawbah (127)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:127/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:127",
+      "retrieved": "2026-12-10",
+      "excerpt": "ينتظرون الفرصة في الاختفاء عن أعين المؤمنين ... فجازاهم اللّه بعقوبة من جنس عملهم ... والمقصود من هذا بيان شدة نفورهم عن الجهاد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:127/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:126, 9:127",
+      "retrieved": "2026-12-10",
+      "excerpt": "they turn their heads, right and left ... They neither understand Allah's Word nor attempt to comprehend it nor want it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا ما أنزلت سورة نظر بعضهم إلى بعض جازمين على ترك العمل بها، ينتظرون الفرصة في الاختفاء عن أعين المؤمنين، يلتفتون يمينا وشمالا يقولون: هل يراكم من أحد؟ ثم انصرفوا متسللين.",
+      "en": "Whenever a surah comes down they look at one another, resolved not to act on it, waiting for a chance to slip out of the believers' sight, glancing right and left and saying: does anyone see you? Then they slink away.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجازاهم الله بعقوبة من جنس عملهم، فكما انصرفوا عن العمل صرف الله قلوبهم أي صدها عن الحق وخذلها، كقوله: فلما زاغوا أزاغ الله قلوبهم.",
+      "en": "So Allah repaid them in kind: as they turned away from acting, Allah turned their hearts away, barring them from the truth and forsaking them, as He said: when they swerved, Allah made their hearts swerve.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بأنهم قوم لا يفقهون كلام الله ولا يريدون فهمه، ولو فقهوا لكانوا إذا نزلت سورة آمنوا بها وانقادوا لأمرها؛ والمقصود بيان شدة نفورهم عن الجهاد وغيره من شرائع الإيمان.",
+      "en": "Because they are a people who do not understand Allah's word nor wish to; had they understood, whenever a surah came down they would believe and submit to it; the point is to show how strongly they recoil from jihad and the other laws of faith.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

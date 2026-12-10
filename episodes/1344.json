@@ -1,0 +1,61 @@
+{
+  "id": 1344,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:109",
+  "ayah_text_ar": "أَفَمَنْ أَسَّسَ بُنْيَـٰنَهُۥ عَلَىٰ تَقْوَىٰ مِنَ ٱللَّهِ وَرِضْوَٰنٍ خَيْرٌ أَم مَّنْ أَسَّسَ بُنْيَـٰنَهُۥ عَلَىٰ شَفَا جُرُفٍ هَارٍ فَٱنْهَارَ بِهِۦ فِى نَارِ جَهَنَّمَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:109, retrieved 2026-12-10.",
+  "translation_en": "Then is one who laid the foundation of his building on righteousness [with fear] from Allāh and [seeking] His approval better or one who laid the foundation of his building on the edge of a bank about to collapse, so it collapsed with him into the fire of Hell? And Allāh does not guide the wrongdoing people.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بنيان على التقوى أم على شفا جرف هار؟ | تفسير التوبة (109)",
+  "title_en": "A building on piety, or on a crumbling cliff edge? | Tafsir of At-Tawbah (109)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:109/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "فجمع في عمله بين الإخلاص والمتابعة ... قد تداعى للانهدام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:109, 9:110",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah does not bring aright the works of those who commit mischief. ... I saw the Masjid that was built to cause harm with smoke rising up from it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم فاضل بين المساجد بحسب مقاصد أهلها: أفمن أسس بنيانه على تقوى من الله أي على نية صالحة وإخلاص، ورضوان بأن كان موافقا لأمره، فجمع بين الإخلاص والمتابعة، خير؟",
+      "en": "Then He ranked mosques by the aims of their builders: is one who founded his building on piety toward Allah, a sound intention and sincerity, and on His pleasure, in line with His command, joining sincerity and following, better?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أم من أسس بنيانه على شفا جرف هار أي على طرف جرف بال قد تداعى للانهدام، فانهار به في نار جهنم؛ والله لا يهدي القوم الظالمين ولا يصلح عمل المفسدين.",
+      "en": "Or one who founded his building on the edge of a crumbling bank, a decayed cliff on the verge of collapse, so it collapsed with him into the fire of Hell? Allah does not guide the wrongdoers nor set right the work of those who spread corruption.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فليس المسجد المبني على تقوى الله ورضوانه كمسجد بني ضرارا وكفرا وتفريقا بين المؤمنين؛ قال جابر بن عبد الله: رأيت المسجد الذي بني ضرارا يخرج منه الدخان على عهد رسول الله.",
+      "en": "A mosque built on piety and Allah's pleasure is not like one built for harm, disbelief and division among the believers; Jabir ibn Abdullah said: I saw the mosque built for harm with smoke rising from it in the time of the Messenger of Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

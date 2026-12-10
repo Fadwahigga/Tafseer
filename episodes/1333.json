@@ -1,0 +1,62 @@
+{
+  "id": 1333,
+  "surah": 9,
+  "surah_name_ar": "التوبة",
+  "surah_name_en": "At-Tawbah",
+  "ayahs": "9:98",
+  "ayah_text_ar": "وَمِنَ ٱلْأَعْرَابِ مَن يَتَّخِذُ مَا يُنفِقُ مَغْرَمًا وَيَتَرَبَّصُ بِكُمُ ٱلدَّوَآئِرَ ۚ عَلَيْهِمْ دَآئِرَةُ ٱلسَّوْءِ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 9:98, retrieved 2026-12-10.",
+  "translation_en": "And among the bedouins are some who consider what they spend as a loss and await for you turns of misfortune. Upon them will be a misfortune of evil. And Allāh is Hearing and Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يرى ما ينفقه في سبيل الله غرامة؟ | تفسير التوبة (98)",
+  "title_en": "Who sees his spending for Allah as a fine? | Tafsir of At-Tawbah (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/9:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 9:98",
+      "retrieved": "2026-12-10",
+      "excerpt": "يراها خسارة ونقصا، لا يحتسب فيها ... يودون وينتظرون فيهم دوائر الدهر، وفجائع الزمان ... وأما المؤمنون فلهم الدائرة الحسنة على أعدائهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/9:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 9:97, 9:98, 9:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "as a loss and a burden, ... knows who deserves victory, who deserve failure."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الأعراب من يتخذ ما ينفق من الزكاة والنفقة في سبيل الله مغرما، أي يراها خسارة ونقصا، لا يحتسب فيها ولا يريد بها وجه الله، ولا يكاد يؤديها إلا كرها.",
+      "en": "Among the bedouins is one who counts what he spends in zakah and in Allah's cause as a fine, a loss and a deduction; he seeks no reward in it, wants no pleasure of Allah by it, and hardly pays it except unwillingly.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويتربص بكم الدوائر، أي من عداوتهم للمؤمنين يودون وينتظرون فيهم دوائر الدهر وفجائع الزمان؛ عليهم دائرة السوء، فهذا سينعكس عليهم.",
+      "en": "And they wait for misfortunes to befall you: out of enmity to the believers they wish and wait for the turns of fortune and the calamities of time to strike them; upon them is the evil turn, for it will rebound on them.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأما المؤمنون فلهم الدائرة الحسنة على أعدائهم والعقبى الحسنة؛ والله سميع لدعاء عباده، عليم بنياتهم وما صدرت عنه أعمالهم من إخلاص وغيره، ويعلم من يستحق النصر ومن يستحق الخذلان.",
+      "en": "The believers have the good turn over their enemies and the good end; Allah hears the prayers of His servants and knows their intentions and whether their deeds came from sincerity or not, and knows who deserves victory and who deserves defeat.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
