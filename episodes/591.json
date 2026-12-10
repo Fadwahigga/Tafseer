@@ -1,0 +1,60 @@
+{
+  "id": 591,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:98",
+  "ayah_text_ar": "إِلَّا ٱلْمُسْتَضْعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ لَا يَسْتَطِيعُونَ حِيلَةً وَلَا يَهْتَدُونَ سَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:98, retrieved 2026-12-10.",
+  "translation_en": "Except for the oppressed among men, women, and children who cannot devise a plan nor are they directed to a way -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا المستضعفين من الرجال والنساء والولدان | تفسير النساء (98)",
+  "title_en": "Except the truly oppressed who cannot find a way | Tafsir of An-Nisa (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:98",
+      "retrieved": "2026-12-10",
+      "excerpt": "ثم استثنى المستضعفين على الحقيقة، الذين لا قدرة لهم على الهجرة بوجه من الوجوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:100, 4:97, 4:98, 4:99",
+      "retrieved": "2026-12-10",
+      "excerpt": "is an excuse that Allah gives for this type of people not to emigrate, because they are unable to free themselves from the idolators. And even if they did, they would not know which way to go. ... \"I and my mother were among those (weak ones) whom Allah excused.\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم استثنى المستضعفين على الحقيقة، الذين لا قدرة لهم على الهجرة بوجه من الوجوه ولا يهتدون سبيلا.",
+      "en": "Then He excepted the truly oppressed, those who have no ability whatsoever to migrate and cannot find a way.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا عذر من الله لهؤلاء في ترك الهجرة، لأنهم لا يقدرون على التخلص من أيدي المشركين، ولو قدروا لما عرفوا الطريق؛ قال مجاهد وعكرمة والسدي: لا يستطيعون حيلة ولا يهتدون سبيلا، أي لا يجدون طريقا للهجرة.",
+      "en": "This is an excuse from Allah for these people in leaving migration, because they cannot free themselves from the idolaters' hands, and even if they could, they would not know the road. Mujahid, Ikrimah and as-Suddi said: they cannot devise a plan nor find a way, meaning they find no route for migration.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان النبي يدعو في صلاة العشاء: اللهم أنج عياش بن أبي ربيعة، اللهم أنج سلمة بن هشام، اللهم أنج الوليد بن الوليد، اللهم أنج المستضعفين من المؤمنين؛ وقال ابن عباس: كنت أنا وأمي ممن عذر الله.",
+      "en": "The Prophet used to pray in the Isha prayer: O Allah, save Ayyash ibn Abi Rabiah; O Allah, save Salamah ibn Hisham; O Allah, save al-Walid ibn al-Walid; O Allah, save the oppressed among the believers. Ibn Abbas said: my mother and I were among those Allah excused.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

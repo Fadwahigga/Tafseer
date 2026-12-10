@@ -1,0 +1,60 @@
+{
+  "id": 589,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:96",
+  "ayah_text_ar": "دَرَجَـٰتٍ مِّنْهُ وَمَغْفِرَةً وَرَحْمَةً ۚ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:96, retrieved 2026-12-10.",
+  "translation_en": "Degrees [of high position] from Him and forgiveness and mercy. And Allāh is ever Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "درجات منه ومغفرة ورحمة | تفسير النساء (96)",
+  "title_en": "Degrees from Him, forgiveness and mercy | Tafsir of An-Nisa (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولما وعد المجاهدين بالمغفرة والرحمة الصادرَيْن عن اسميه الكريمين { الْغَفُورُ الرَّحِيمُ } ختم هذا الآية بهما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:95, 4:96",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah mentions what He has given them rooms in Paradise, along with His forgiveness and the descent of mercy and blessing on them, as a favor and honor from Him. ... (There are a hundred grades in Paradise that Allah has prepared for the Mujahidin in His cause, between each two grades is the distance between heaven and Earth.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "درجات منه ومغفرة ورحمة: ذكر الله ما أعطى المجاهدين من الغرف في الجنة مع مغفرته ونزول الرحمة والبركة عليهم، فضلا منه وتكريما.",
+      "en": "Degrees from Him, forgiveness and mercy: Allah mentions what He has given the strivers, rooms in Paradise, together with His forgiveness and the descent of mercy and blessing upon them, as a favour and honour from Him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النبي: إن في الجنة مائة درجة أعدها الله للمجاهدين في سبيله، ما بين كل درجتين كما بين السماء والأرض.",
+      "en": "The Prophet said: in Paradise there are a hundred grades Allah has prepared for those who strive in His cause, and between each two grades is the distance between heaven and earth.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما وعد المجاهدين بالمغفرة والرحمة الصادرتين عن اسميه الكريمين الغفور الرحيم، ختم الآية بهما فقال: وكان الله غفورا رحيما.",
+      "en": "Having promised the strivers the forgiveness and mercy that flow from His two noble names, the Forgiving and the Merciful, He sealed the verse with them: and Allah is ever Forgiving, Merciful.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

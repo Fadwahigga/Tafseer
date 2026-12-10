@@ -1,0 +1,62 @@
+{
+  "id": 604,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:111",
+  "ayah_text_ar": "وَمَن يَكْسِبْ إِثْمًا فَإِنَّمَا يَكْسِبُهُۥ عَلَىٰ نَفْسِهِۦ ۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:111, retrieved 2026-12-10.",
+  "translation_en": "And whoever earns [i.e., commits] a sin only earns it against himself. And Allāh is ever Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن يكسب إثما فإنما يكسبه على نفسه | تفسير النساء (111)",
+  "title_en": "Whoever earns a sin earns it only against himself | Tafsir of An-Nisa (111)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:111/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:111",
+      "retrieved": "2026-12-10",
+      "excerpt": "فمن كسب سيئة فإن عقوبتها الدنيوية والأخروية على نفسه، لا تتعداها إلى غيرها ... لكن إذا ظهرت السيئات فلم تنكر عمت عقوبتها وشمل إثمها، فلا تخرج أيضا عن حكم هذه الآية الكريمة، لأن من ترك الإنكار الواجب فقد كسب سيئة ... وإن صدر منه بتجرئه على المحارم استخفافا بنظر ربه، وتهاونا بعقابه، فإن هذا بعيد من المغفرة بعيد من التوفيق للتوبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:111/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:110, 4:111, 4:112, 4:113, 4:114, 4:115",
+      "retrieved": "2026-12-10",
+      "excerpt": "So no one will avail anyone else. Rather, every soul, and none else, shall carry its own burden. ... meaning, this occurs due to His knowledge, wisdom, fairness and mercy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يكسب إثما فإنما يكسبه على نفسه: وهذا يشمل كل ما يؤثم من صغير وكبير، فمن كسب سيئة فإن عقوبتها الدنيوية والأخروية على نفسه لا تتعداها إلى غيرها، كما قال: ولا تزر وازرة وزر أخرى.",
+      "en": "Whoever earns a sin earns it only against himself: this covers every sin, small or great; whoever earns an evil deed, its punishment in this world and the next is upon him alone and does not pass to another, as He said: no bearer of burdens bears the burden of another.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لكن إذا ظهرت السيئات فلم تنكر عمت عقوبتها وشمل إثمها، فلا تخرج أيضا عن حكم هذه الآية، لأن من ترك الإنكار الواجب فقد كسب سيئة؛ وفي هذا بيان عدل الله وحكمته أنه لا يعاقب أحدا بذنب أحد.",
+      "en": "But when sins appear openly and are not condemned, their punishment spreads and their guilt covers all, which still falls under this verse, because whoever leaves the required condemnation has earned a sin. In this is Allah's justice and wisdom, that He punishes no one for another's sin.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان الله عليما حكيما: فهو يعلم حالة المذنب، فإن صدر منه الذنب بغلبة دواعي نفسه مع إنابته إلى ربه فإنه سيغفر له ويوفقه للتوبة، وإن صدر منه بتجرئه على المحارم استخفافا بنظر ربه فهذا بعيد من المغفرة.",
+      "en": "Allah is ever Knowing, Wise: He knows the sinner's state; if the sin came from his soul's urges overpowering him while he turns back to his Lord, He will forgive him and grant him repentance, but if it came from boldness against the sacred, belittling his Lord's sight, he is far from forgiveness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

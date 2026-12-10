@@ -1,0 +1,68 @@
+{
+  "id": 598,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:105",
+  "ayah_text_ar": "إِنَّآ أَنزَلْنَآ إِلَيْكَ ٱلْكِتَـٰبَ بِٱلْحَقِّ لِتَحْكُمَ بَيْنَ ٱلنَّاسِ بِمَآ أَرَىٰكَ ٱللَّهُ ۚ وَلَا تَكُن لِّلْخَآئِنِينَ خَصِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:105, retrieved 2026-12-10.",
+  "translation_en": "Indeed, We have revealed to you, [O Muḥammad], the Book in truth so you may judge between the people by that which Allāh has shown you. And do not be for the deceitful an advocate.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا أنزلنا إليك الكتاب بالحق لتحكم بين الناس بما أراك الله | تفسير النساء (105)",
+  "title_en": "Judge by what Allah has shown you | Tafsir of An-Nisa (105)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:105/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:105",
+      "retrieved": "2026-12-10",
+      "excerpt": "فيكون الحكم بين الناس هنا يشمل الحكم بينهم في الدماء والأعراض والأموال وسائر الحقوق وفي العقائد وفي جميع مسائل الأحكام ... وفي هذا دليل على عصمته صلى الله عليه وسلم فيما يُبَلِّغ عن الله من جميع الأحكام وغيرها، وأنه يشترط في الحاكم العلم والعدل لقوله: { بِمَا أَرَاكَ اللَّهُ } ولم يقل: بما رأيت ... ففي هذا دليل على تحريم الخصومة في باطل، والنيابة عن المبطل في الخصومات الدينية والحقوق الدنيوية. ويدل مفهوم الآية على جواز الدخول في نيابة الخصومة لمن لم يعرف منه ظلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:105/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:105, 4:106, 4:107, 4:108, 4:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "(Surely, We have sent down to you the Book in truth) meaning, it truly came from Allah and its narrations and commandments are true. ... (Verily, I am only human and I judge based on what I hear. Some of you might be more eloquent in presenting his case than others, so that I judge in his favor. If I judge in one's favor concerning the right of another Muslim, then it is a piece of the Fire. So let one take it or leave it.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخبر الله أنه أنزل على رسوله الكتاب بالحق: محفوظا في إنزاله من الشياطين ومشتملا على الحق، فأخباره صدق وأوامره عدل؛ وأنزله ليحكم بين الناس في الدماء والأعراض والأموال وسائر الحقوق والعقائد.",
+      "en": "Allah tells that He sent down the Book to His Messenger in truth: protected from the devils in its descent and containing the truth, so its reports are true and its commands just; He sent it so he would judge between people in blood, honour, wealth, all rights and beliefs.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بما أراك الله: لا بهواك بل بما علمك الله وألهمك، وفيه دليل على عصمته فيما يبلغ عن الله، وأنه يشترط في الحاكم العلم والعدل، لقوله بما أراك الله ولم يقل بما رأيت.",
+      "en": "By what Allah has shown you: not by your desire, but by what Allah taught and inspired you. In this is proof of his infallibility in what he conveys from Allah, and that a judge must have knowledge and justice, since He said \"by what Allah has shown you\" and not \"by what you see\".",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال النبي: إنما أنا بشر، وإنما أقضي بنحو مما أسمع، ولعل أحدكم أن يكون ألحن بحجته من بعض فأقضي له، فمن قضيت له بحق مسلم فإنما هي قطعة من نار، فليحملها أو ليذرها.",
+      "en": "The Prophet said: I am only human, and I judge by what I hear; one of you may be more eloquent in his argument than another so that I rule in his favour, and whoever I grant a Muslim's right, it is only a piece of fire, so let him take it or leave it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تكن للخائنين خصيما: لا تخاصم عمن عرفت خيانته، من مدع ما ليس له أو منكر حقا عليه؛ ففيه تحريم الخصومة في باطل والنيابة عن المبطل، ويدل مفهومه على جواز النيابة في الخصومة لمن لم يعرف منه ظلم.",
+      "en": "Do not be an advocate for the treacherous: do not argue for one whose treachery you know, who claims what is not his or denies a right owed by him. It forbids disputing in falsehood and representing a wrongdoer, and its implication allows representing in dispute one not known to be unjust.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

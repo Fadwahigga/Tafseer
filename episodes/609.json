@@ -1,0 +1,69 @@
+{
+  "id": 609,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:116",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِۦ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَآءُ ۚ وَمَن يُشْرِكْ بِٱللَّهِ فَقَدْ ضَلَّ ضَلَـٰلًۢا بَعِيدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:116, retrieved 2026-12-10.",
+  "translation_en": "Indeed, Allāh does not forgive association with Him, but He forgives what is less than that for whom He wills. And he who associates others with Allāh has certainly gone far astray.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله لا يغفر أن يشرك به ويغفر ما دون ذلك لمن يشاء | تفسير النساء (116)",
+  "title_en": "Shirk is not forgiven; everything less is up to Him | Tafsir of An-Nisa (116)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:116/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:116",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهو أنَّ الشرك لا يغفره الله تعالى لتضمنه القدح في رب العالمين وفي وحدانيته ... فمن أعظم الظلم وأبعد الضلال عدم إخلاص العبادة لمن هذا شأنه وعظمته، وصرف شيء منها للمخلوق الذي ليس له من صفات الكمال شيء ... وأما ما دون الشرك من الذنوب والمعاصي فهو تحت المشيئة، إن شاء الله غفره برحمته وحكمته، وإن شاء عذب عليه وعاقب بعدله وحكمته ... وقد استدل بهذه الآية الكريمة على أن إجماع هذه الأمة حجة وأنها معصومة من الخطأ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:116/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:116, 4:117, 4:118, 4:119, 4:120, 4:121, 4:122",
+      "retrieved": "2026-12-10",
+      "excerpt": "(and whoever sets up partners in worship with Allah, has indeed strayed far away.) means, he will have taken other than the true path, deviated from guidance and righteousness, destroyed himself in this life and the Hereafter ... deviated from guidance and righteousness, destroyed himself in this life and the Hereafter, and lost contentment in this life and the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الشرك لا يغفره الله لتضمنه القدح في رب العالمين وفي وحدانيته، وتسوية المخلوق الذي لا يملك لنفسه ضرا ولا نفعا بمن هو مالك النفع والضر، الذي ما من نعمة إلا منه، ولا يدفع النقم إلا هو.",
+      "en": "Allah does not forgive shirk because it impugns the Lord of the worlds and His oneness, and equates a creature that controls neither harm nor benefit for itself with the Owner of benefit and harm, from whom every blessing comes and who alone wards off affliction.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن أعظم الظلم وأبعد الضلال عدم إخلاص العبادة لمن هذا شأنه، وصرف شيء منها للمخلوق الذي ليس له من صفات الكمال شيء ولا من صفات الغنى شيء، بل ليس له إلا العدم والفقر من جميع الوجوه.",
+      "en": "Among the greatest injustice and the furthest misguidance is failing to devote worship purely to One of such majesty, and turning any of it to a creature that has nothing of the attributes of perfection or self-sufficiency, but only nothingness and need in every respect.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأما ما دون الشرك من الذنوب والمعاصي فهو تحت المشيئة، إن شاء الله غفره برحمته وحكمته، وإن شاء عذب عليه وعاقب بعدله وحكمته؛ ومن يشرك بالله فقد ضل ضلالا بعيدا: حاد عن طريق الحق وخسر الدنيا والآخرة.",
+      "en": "As for sins and disobedience less than shirk, they are under His will: if He wills He forgives them by His mercy and wisdom, and if He wills He punishes for them by His justice and wisdom. Whoever associates partners with Allah has strayed far: he has left the path of truth and lost this world and the next.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد استدل بالآية قبلها على أن إجماع هذه الأمة حجة معصومة من الخطأ، لأن الله توعد من خالف سبيل المؤمنين بالخذلان والنار، فإذا اتفقوا على إيجاب شيء أو تحريمه فهذا سبيلهم، فمن خالفهم فقد اتبع غير سبيلهم.",
+      "en": "The preceding verse proves that this community's consensus is an authority protected from error, because Allah threatened whoever opposes the believers' way with abandonment and the Fire; when they agree a thing is obligatory or forbidden, that is their way, and whoever opposes them has left it.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 599,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:106",
+  "ayah_text_ar": "وَٱسْتَغْفِرِ ٱللَّهَ ۖ إِنَّ ٱللَّهَ كَانَ غَفُورًا رَّحِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:106, retrieved 2026-12-10.",
+  "translation_en": "And seek forgiveness of Allāh. Indeed, Allāh is ever Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واستغفر الله إن الله كان غفورا رحيما | تفسير النساء (106)",
+  "title_en": "Seek Allah's forgiveness, for He is Forgiving | Tafsir of An-Nisa (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:106",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: يغفر الذنب العظيم لمن استغفره، وتاب إليه وأناب ويوفقه للعمل الصالح بعد ذلك الموجِب لثوابه وزوال عقابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:105, 4:106, 4:107, 4:108, 4:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "\"Two men from the Ansar came to the Messenger of Allah ﷺ with a dispute regarding some old inheritance, but they did not have evidence. ... (Since you said that, then go and divide the inheritance, and try to be just in your division. Then draw lots, and each one of you should forgive his brother thereafter (regardless of who got the best share).)\""
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واستغفر الله مما صدر منك إن صدر؛ إن الله كان غفورا رحيما: يغفر الذنب العظيم لمن استغفره وتاب إليه وأناب، ويوفقه للعمل الصالح بعد ذلك الموجب لثوابه وزوال عقابه.",
+      "en": "Seek Allah's forgiveness for whatever came from you, if anything did; Allah is ever Forgiving, Merciful: He forgives the great sin of whoever asks His forgiveness, repents and turns back to Him, and grants him righteous deeds afterwards that bring reward and remove punishment.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجاء رجلان من الأنصار يختصمان إلى النبي في مواريث درست ليس بينهما بينة، فقال: إنما أنا بشر، فمن قضيت له من حق أخيه شيئا فلا يأخذه، فإنما أقطع له قطعة من النار يأتي بها إسطاما في عنقه يوم القيامة.",
+      "en": "Two Ansari men came to the Prophet disputing an old inheritance with no evidence. He said: I am only human; whoever I grant something of his brother's right, let him not take it, for I only cut him a piece of the Fire that he will carry around his neck on the Day of Resurrection.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبكى الرجلان وقال كل واحد منهما: حقي لأخي، فقال النبي: أما إذ قلتما فاذهبا فاقتسما، ثم توخيا الحق ثم استهما، ثم ليحلل كل واحد منكما صاحبه.",
+      "en": "The two men wept and each said, my right is my brother's. The Prophet said: since you have said that, go and divide it, aim at what is just, then draw lots, and then let each of you absolve the other.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

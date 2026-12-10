@@ -1,0 +1,60 @@
+{
+  "id": 600,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:107",
+  "ayah_text_ar": "وَلَا تُجَـٰدِلْ عَنِ ٱلَّذِينَ يَخْتَانُونَ أَنفُسَهُمْ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ خَوَّانًا أَثِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:107, retrieved 2026-12-10.",
+  "translation_en": "And do not argue on behalf of those who deceive themselves. Indeed, Allāh loves not one who is a habitually sinful deceiver.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تجادل عن الذين يختانون أنفسهم | تفسير النساء (107)",
+  "title_en": "Do not argue for those who betray themselves | Tafsir of An-Nisa (107)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:107",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنه لا يجادل عنه بدفع ما صدر منه من الخيانة، أو بدفع ما ترتب على ذلك من العقوبة الشرعية ... أي: كثير الخيانة والإثم، وإذا انتفى الحب ثبت ضده وهو البُغْض، وهذا كالتعليل، للنهي المتقدم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:105, 4:106, 4:107, 4:108, 4:109",
+      "retrieved": "2026-12-10",
+      "excerpt": "If I judge in one's favor concerning the right of another Muslim, then it is a piece of the Fire. So let one take it or leave it.)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تجادل عن الذين يختانون أنفسهم: الخيانة بمعنى الجناية والظلم والإثم، فيشمل النهي عن المجادلة عمن أذنب وتوجه عليه حد أو تعزير، فلا يجادل عنه بدفع ما صدر منه أو بدفع ما ترتب عليه من العقوبة.",
+      "en": "Do not argue for those who betray themselves: betrayal means crime, wrongdoing and sin, so this bans arguing for one who sinned and incurred a prescribed or discretionary punishment; he is not defended by denying what he did or by warding off the punishment it entails.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله لا يحب من كان خوانا أثيما: كثير الخيانة والإثم، وإذا انتفى الحب ثبت ضده وهو البغض، وهذا كالتعليل للنهي المتقدم.",
+      "en": "Allah does not love anyone who is a habitual traitor and sinner: much given to treachery and sin, and when love is denied its opposite, hatred, is affirmed; this serves as the reason for the preceding prohibition.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن قضي له بحكم الظاهر وهو يعلم أنه مبطل فلا يحل له ما أخذ؛ وقد قال النبي: فمن قضيت له بحق مسلم فإنما هي قطعة من نار، فليحملها أو ليذرها.",
+      "en": "Whoever is granted a verdict on outward evidence while knowing he is in the wrong is not permitted what he took; the Prophet said: whoever I grant a Muslim's right, it is only a piece of fire, so let him take it or leave it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
