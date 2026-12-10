@@ -1,0 +1,67 @@
+{
+  "id": 1825,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:23",
+  "ayah_text_ar": "وَإِنَّا لَنَحْنُ نُحْىِۦ وَنُمِيتُ وَنَحْنُ ٱلْوَٰرِثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:23, retrieved 2026-12-10.",
+  "translation_en": "And indeed, it is We who give life and cause death, and We are the Inheritor.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنا لنحن نحيي ونميت ونحن الوارثون | تفسير الحجر (23)",
+  "title_en": "We give life and death, and We are the Inheritor | Tafsir of Al-Hijr (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:23",
+      "retrieved": "2026-12-10",
+      "excerpt": "الذي يحيي الخلق من العدم بعد أن لم يكونوا شيئا مذكورا ... ويميتهم لآجالهم التي قدرها ... وليس ذلك بعزيز ولا ممتنع على الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:21, 15:22, 15:23, 15:24, 15:25",
+      "retrieved": "2026-12-10",
+      "excerpt": "then He causes them to die, then He will resurrect all of them on the Day when He will gather them together ... He also tells us that He will inherit the earth and everyone on it, and then it is to Him that they will return."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنا لنحن نحيي ونميت: هو وحده يحيي الخلق من العدم، ويميتهم لآجالهم التي قدرها.",
+      "en": "It is We who give life and cause death: He alone brings creatures to life from nothing, and causes them to die at the terms He set.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يبعثهم جميعا يوم يجمعهم.",
+      "en": "Then He will resurrect all of them on the Day He gathers them together.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونحن الوارثون: يرث الأرض ومن عليها، وإليه يرجعون.",
+      "en": "We are the Inheritor: He will inherit the earth and everyone on it, and to Him they will return.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليس ذلك صعبا ولا ممتنعا على الله.",
+      "en": "None of this is hard or out of reach for Allah.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

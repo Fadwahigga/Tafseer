@@ -1,0 +1,67 @@
+{
+  "id": 1815,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:13",
+  "ayah_text_ar": "لَا يُؤْمِنُونَ بِهِۦ ۖ وَقَدْ خَلَتْ سُنَّةُ ٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:13, retrieved 2026-12-10.",
+  "translation_en": "They will not believe in it, while there has already occurred the precedent of the former peoples.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يؤمنون به وقد خلت سنة الأولين | تفسير الحجر (13)",
+  "title_en": "They will not believe, and the precedent has passed | Tafsir of Al-Hijr (13)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:13/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:12, 15:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "لا يُصَدِّقون بالذكر الذي أُنزل إليك ... وقد مضت سنَّة الأولين بإهلاك الكفار ... وهؤلاء مِثْلهم، سَيُهْلك المستمرون منهم على الكفر والتكذيب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:10, 15:11, 15:12, 15:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "meaning the destruction wrought by Allah on those who rejected His Messengers, and how He saved His Prophets and their followers in this world and in the Hereafter, is well known."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يؤمنون به: أي لا يصدقون بالذكر الذي أنزل على النبي صلى الله عليه وسلم.",
+      "en": "They will not believe in it: they will not accept the Reminder sent down to the Prophet, peace be upon him.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وقد خلت سنة الأولين: مضت سنة الله في إهلاك الكفار من الأمم السابقة.",
+      "en": "The precedent of the former peoples has passed: Allah's way of destroying the disbelievers of earlier nations.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فإهلاك الله للمكذبين، ونجاة الأنبياء وأتباعهم في الدنيا والآخرة، أمر معلوم.",
+      "en": "How Allah destroyed those who rejected His messengers, and saved the prophets and their followers in this world and the Hereafter, is well known.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهؤلاء مثلهم، سيهلك منهم من استمر على الكفر والتكذيب.",
+      "en": "These are like them: those of them who persist in disbelief and denial will be destroyed.",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

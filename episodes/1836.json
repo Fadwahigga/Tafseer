@@ -1,0 +1,61 @@
+{
+  "id": 1836,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:34",
+  "ayah_text_ar": "قَالَ فَٱخْرُجْ مِنْهَا فَإِنَّكَ رَجِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:34, retrieved 2026-12-10.",
+  "translation_en": "[Allāh] said, \"Then depart from it, for indeed, you are expelled.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاخرج منها فإنك رجيم | تفسير الحجر (34)",
+  "title_en": "Get out of it, for you are expelled | Tafsir of Al-Hijr (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:34",
+      "retrieved": "2026-12-10",
+      "excerpt": "الله معاقبا له على كفره واستكباره ... أي: مطرود مبعد من كل خير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:34, 15:35, 15:36, 15:37, 15:38",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah tells us how He issued an unconditional command to Iblis to leave the position he held among the highest of heights. ... He told him that he was an outcast, i.e., cursed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال فاخرج منها: عاقبه الله على كفره واستكباره.",
+      "en": "He said, then get out of it: Allah punished him for his disbelief and arrogance.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أمره أمرا قاطعا أن يخرج من المنزلة التي كان فيها في الملأ الأعلى.",
+      "en": "He gave him an unconditional command to leave the position he held among the highest of heights.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإنك رجيم: أي مطرود ملعون، مبعد من كل خير.",
+      "en": "For you are expelled: an outcast, cursed, kept far from all good.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

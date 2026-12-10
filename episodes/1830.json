@@ -1,0 +1,60 @@
+{
+  "id": 1830,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:28",
+  "ayah_text_ar": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَـٰٓئِكَةِ إِنِّى خَـٰلِقٌۢ بَشَرًا مِّن صَلْصَـٰلٍ مِّنْ حَمَإٍ مَّسْنُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:28, retrieved 2026-12-10.",
+  "translation_en": "And [mention, O Muḥammad], when your Lord said to the angels, \"I will create a human being out of clay from an altered black mud.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني خالق بشرا من صلصال | تفسير الحجر (28)",
+  "title_en": "I will create a human being from clay | Tafsir of Al-Hijr (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/15:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 15:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "فلما أراد الله خلق آدم قال للملائكة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:28, 15:29, 15:30, 15:31, 15:32, 15:33",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah informs us of how He mentioned Adam to His angels before He created him ... how He honored him by commanding the angels to prostrate to him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذ قال ربك للملائكة: لما أراد الله خلق آدم أخبر ملائكته بذلك.",
+      "en": "When your Lord said to the angels: when Allah willed to create Adam, He told His angels of it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فذكر آدم لملائكته قبل أن يخلقه.",
+      "en": "He mentioned Adam to His angels before He created him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأكرمه بأن أمر الملائكة بالسجود له.",
+      "en": "And He honoured him by commanding the angels to prostrate to him.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

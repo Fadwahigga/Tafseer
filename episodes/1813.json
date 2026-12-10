@@ -1,0 +1,62 @@
+{
+  "id": 1813,
+  "surah": 15,
+  "surah_name_ar": "الحجر",
+  "surah_name_en": "Al-Hijr",
+  "ayahs": "15:11",
+  "ayah_text_ar": "وَمَا يَأْتِيهِم مِّن رَّسُولٍ إِلَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 15:11, retrieved 2026-12-10.",
+  "translation_en": "And no messenger would come to them except that they ridiculed him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما من رسول إلا استهزأ به قومه | تفسير الحجر (11)",
+  "title_en": "Every messenger was mocked by his people | Tafsir of Al-Hijr (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:10, 15:11",
+      "retrieved": "2026-12-10",
+      "excerpt": "فما من رسولٍ جاءهم إلا كانوا منه يسخرون ... وفي هذا تسلية للرسول صلى الله عليه وسلم ... فكما فَعَل بك هؤلاء المشركون فكذلك فُعِلَ بمن قبلك من الرسل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/15:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:10, 15:11, 15:12, 15:13",
+      "retrieved": "2026-12-10",
+      "excerpt": "Consoling His Messenger for the rejection of the disbelieving Quraysh ... no Messenger came to a nation but they rejected him and mocked him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما يأتيهم من رسول إلا كانوا به يستهزئون: فما من رسول جاء الأمم الأولى إلا سخروا منه.",
+      "en": "No messenger came to the earlier nations except that they ridiculed him.",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وفي هذا تسلية للنبي صلى الله عليه وسلم على تكذيب قريش له.",
+      "en": "This is a consolation for the Prophet, peace be upon him, over Quraysh's rejection of him.",
+      "source_ids": [
+        "muyassar",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما أتى رسول قوما إلا كذبوه وسخروا منه، فكما فعل به المشركون فُعل بالرسل من قبله.",
+      "en": "No messenger came to a nation but they rejected and mocked him; what the idolaters did to him was done to the messengers before him.",
+      "source_ids": [
+        "ibn_kathir",
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
