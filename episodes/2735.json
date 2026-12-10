@@ -1,0 +1,67 @@
+{
+  "id": 2735,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:62",
+  "ayah_text_ar": "وَلَا نُكَلِّفُ نَفْسًا إِلَّا وُسْعَهَا ۖ وَلَدَيْنَا كِتَـٰبٌ يَنطِقُ بِٱلْحَقِّ ۚ وَهُمْ لَا يُظْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:62, retrieved 2026-12-11.",
+  "translation_en": "And We charge no soul except [with that within] its capacity, and with Us is a record which speaks with truth; and they will not be wronged.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا نكلف نفسا إلا وسعها | تفسير المؤمنون (62)",
+  "title_en": "No soul is burdened beyond its capacity | Tafsir of Al-Mu'minun (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بقدر ما تسعه، ويفضل من قوتها عنه ... رحمة منه وحكمة ... أي لا ينقص من إحسانهم، ولا يزداد في عقوبتهم وعصيانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:62, 23:63, 23:64, 23:65, 23:66, 23:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "He does not burden any soul with more than it can bear. ... meaning, the Book of deeds"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا نكلف نفسا إلا وسعها: بقدر ما تسعه ويفضل من قوتها، رحمة وحكمة",
+      "en": "We burden no soul beyond its capacity: only what it can bear with strength to spare, from mercy and wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا من عدله بعباده في الدنيا، لا يحمل نفسا ما لا تطيق",
+      "en": "Ibn Kathir: this is His justice to His servants in this world: He burdens no soul beyond what it can bear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولدينا كتاب ينطق بالحق: كتاب الأعمال، وهم لا يظلمون",
+      "en": "With Us is a Record that speaks the truth: the record of deeds, and they will not be wronged",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا ينقص من إحسانهم، ولا يزاد في عقوبتهم",
+      "en": "Nothing taken from their good, nothing added to their punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

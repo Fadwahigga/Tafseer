@@ -1,0 +1,60 @@
+{
+  "id": 2718,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:45",
+  "ayah_text_ar": "ثُمَّ أَرْسَلْنَا مُوسَىٰ وَأَخَاهُ هَـٰرُونَ بِـَٔايَـٰتِنَا وَسُلْطَـٰنٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:45, retrieved 2026-12-11.",
+  "translation_en": "Then We sent Moses and his brother Aaron with Our signs and a clear authority",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "موسى وأخاه هارون بآياتنا | تفسير المؤمنون (45)",
+  "title_en": "Musa and Harun with Our signs | Tafsir of Al-Mu'minun (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "الدالة على صدقهما وصحة ما جاءا به ... أي: حجة بينة، من قوتها، أن تقهر القلوب ... فلما تدبرت هذه الآيات، مع الآيات التي في سورة القصص، تبين لي وجهه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:45, 23:46, 23:47, 23:48, 23:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "After Allah revealed the Tawrah, Allah did not destroy any nation with an overwhelming calamity; instead, He commanded the believers to fight the disbelievers,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أرسلنا موسى وأخاه هارون بآياتنا الدالة على صدقهما، وسلطان مبين: حجة بينة تقهر القلوب",
+      "en": "Then We sent Musa and his brother Harun with Our signs proving their truth, and clear authority: proof that overpowers hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعد أن أنزل التوراة لم يهلك الله أمة بعذاب عام، بل أمر المؤمنين بجهاد الكافرين",
+      "en": "Ibn Kathir: after revealing the Torah, Allah destroyed no nation with an all-encompassing calamity, but ordered believers to fight disbelievers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال السعدي: تبين لي هذا القول لما تدبرت هذه الآيات مع آيات سورة القصص",
+      "en": "Al Sa'di said: this view became clear to me when I reflected on these verses with those of Surah al Qasas",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

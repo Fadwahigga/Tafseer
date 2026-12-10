@@ -1,0 +1,60 @@
+{
+  "id": 2740,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:67",
+  "ayah_text_ar": "مُسْتَكْبِرِينَ بِهِۦ سَـٰمِرًا تَهْجُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:67, retrieved 2026-12-11.",
+  "translation_en": "In arrogance regarding it, conversing by night, speaking evil.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سامرا تهجرون | تفسير المؤمنون (67)",
+  "title_en": "Talking evil by night | Tafsir of Al-Mu'minun (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "الضمير يعود إلى البيت ... تقولون: نحن أهل الحرم، فنحن أفضل من غيرنا وأعلى ... أي: جماعة يتحدثون بالليل حول البيت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:62, 23:63, 23:64, 23:65, 23:66, 23:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "They used to boast and stay up and talk at night around the Ka ... They did not use it for the proper purpose,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مستكبرين به: بالبيت أو الحرم، تقولون: نحن أهل الحرم فنحن أفضل من غيرنا",
+      "en": "Arrogant about it: about the House or the Sanctuary, saying: we are the people of the Sanctuary, better than others",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سامرا: جماعة يتحدثون بالليل حول البيت، تهجرون: تقولون القبيح في القرآن",
+      "en": "Conversing by night: gathered around the House talking at night, speaking foully of the Quran",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: كانوا يفتخرون بالبيت ويسمرون حوله، ولا يعمرونه بما وضع له",
+      "en": "Ibn Abbas said: they boasted of the House and talked around it at night, without using it for its true purpose",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

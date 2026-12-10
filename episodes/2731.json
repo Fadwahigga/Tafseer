@@ -1,0 +1,67 @@
+{
+  "id": 2731,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:58",
+  "ayah_text_ar": "وَٱلَّذِينَ هُم بِـَٔايَـٰتِ رَبِّهِمْ يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:58, retrieved 2026-12-11.",
+  "translation_en": "And they who believe in the signs of their Lord",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بآيات ربهم يؤمنون | تفسير المؤمنون (58)",
+  "title_en": "They believe in their Lord's signs | Tafsir of Al-Mu'minun (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إذا تليت عليهم آياته زادتهم إيمانا ... فيحدث لهم بذلك من تفاصيل الإيمان، ما لا يعبر عنه اللسان ... ويتفكرون أيضا في الآيات الأفقية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:57, 23:58, 23:59, 23:60, 23:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, they believe in His universal and legislative signs,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين هم بآيات ربهم يؤمنون: إذا تليت عليهم زادتهم إيمانا",
+      "en": "Who believe in their Lord's signs: when recited to them, they increase them in faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يؤمنون بآياته الكونية والشرعية",
+      "en": "Ibn Kathir: they believe in His signs in creation and in revelation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويتدبرون القرآن فيحدث لهم من تفاصيل الإيمان ما لا يعبر عنه اللسان",
+      "en": "They reflect on the Quran, and it gives them depths of faith no tongue can express",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويتفكرون في الآيات الأفقية، كخلق السماوات والأرض واختلاف الليل والنهار",
+      "en": "And they reflect on the signs in the horizons, like the creation of the heavens and earth and the alternation of night and day",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

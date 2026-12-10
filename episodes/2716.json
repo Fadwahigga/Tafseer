@@ -1,0 +1,60 @@
+{
+  "id": 2716,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:43",
+  "ayah_text_ar": "مَا تَسْبِقُ مِنْ أُمَّةٍ أَجَلَهَا وَمَا يَسْتَـْٔخِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:43, retrieved 2026-12-11.",
+  "translation_en": "No nation will precede its time [of termination], nor will they remain [thereafter].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما تسبق من أمة أجلها | تفسير المؤمنون (43)",
+  "title_en": "No nation outruns its term | Tafsir of Al-Mu'minun (43)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/23:43/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 23:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "ما تتقدم أي أمة من هذه الأمم المكذبة الوقت المحدد لهلاكها، ولا تتأخر عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:42, 23:43, 23:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, they are taken at the appropriate time, as decreed by Allah in His Book that is preserved with Him, before they were created, ... successors after predecessors."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما تتقدم أي أمة من الأمم المكذبة الوقت المحدد لهلاكها، ولا تتأخر عنه",
+      "en": "No denying nation goes ahead of the time set for its destruction, nor lags behind it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يؤخذون في الوقت الذي قدره الله في كتابه المحفوظ عنده قبل أن يخلقهم",
+      "en": "Ibn Kathir: they are taken at the time Allah set in His preserved Book before creating them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتمضي الأمم خلفا بعد سلف، كل في أجله المقدور",
+      "en": "So nations pass, successors after predecessors, each at its decreed term",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

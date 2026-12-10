@@ -1,0 +1,60 @@
+{
+  "id": 2715,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:42",
+  "ayah_text_ar": "ثُمَّ أَنشَأْنَا مِنۢ بَعْدِهِمْ قُرُونًا ءَاخَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:42, retrieved 2026-12-11.",
+  "translation_en": "Then We produced after them other generations.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قرونا آخرين | تفسير المؤمنون (42)",
+  "title_en": "Other generations | Tafsir of Al-Mu'minun (42)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/23:42/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 23:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم أنشأنا من بعد هؤلاء المكذبين أممًا وخلائق آخرين كأقوام: لوط وشعيب وأيوب ويونس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:42, 23:43, 23:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, nations and peoples. ... nation after nation, century after century, generation after generation,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أنشأنا من بعد هؤلاء المكذبين أمما آخرين، كقوم لوط وشعيب وأيوب ويونس",
+      "en": "Then after these deniers We raised other nations, like the peoples of Lut, Shuayb, Ayyub and Yunus",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمما وخلائق",
+      "en": "Ibn Kathir: nations and peoples",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أمة بعد أمة، وقرنا بعد قرن، وجيلا بعد جيل",
+      "en": "Nation after nation, century after century, generation after generation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 2717,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:44",
+  "ayah_text_ar": "ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا ۖ كُلَّ مَا جَآءَ أُمَّةً رَّسُولُهَا كَذَّبُوهُ ۚ فَأَتْبَعْنَا بَعْضَهُم بَعْضًا وَجَعَلْنَـٰهُمْ أَحَادِيثَ ۚ فَبُعْدًا لِّقَوْمٍ لَّا يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:44, retrieved 2026-12-11.",
+  "translation_en": "Then We sent Our messengers in succession. Every time there came to a nation its messenger, they denied him, so We made them follow one another [to destruction], and We made them narrations. So away with a people who do not believe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلناهم أحاديث | تفسير المؤمنون (44)",
+  "title_en": "We made them tales | Tafsir of Al-Mu'minun (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "كلما جاء أمة رسولها كذبوه، مع أن كل رسول يأتي من الآيات ما يؤمن على مثله البشر ... بالهلاك، فلم يبق منهم باقية ... يتحدث بهم من بعدهم، ويكونون عبرة للمتقين، ونكالا للمكذبين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:42, 23:43, 23:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "following one another in succession."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أرسلنا رسلنا تترا: قال ابن عباس: يتبع بعضهم بعضا",
+      "en": "Then We sent Our messengers in succession: Ibn Abbas said, one following another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كلما جاء أمة رسولها كذبوه، مع أن كل رسول يأتي من الآيات ما يؤمن على مثله البشر",
+      "en": "Whenever a messenger came to a nation they denied him, though every messenger brought signs enough for people to believe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأتبعنا بعضهم بعضا بالهلاك، فلم يبق منهم باقية",
+      "en": "So We made them follow one another into destruction, with none remaining",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وجعلناهم أحاديث يتحدث بهم من بعدهم، عبرة للمتقين ونكالا للمكذبين",
+      "en": "And made them tales told by later people, a lesson for the God fearing and a deterrent to deniers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

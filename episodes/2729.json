@@ -1,0 +1,60 @@
+{
+  "id": 2729,
+  "surah": 23,
+  "surah_name_ar": "المؤمنون",
+  "surah_name_en": "Al-Mu'minun",
+  "ayahs": "23:56",
+  "ayah_text_ar": "نُسَارِعُ لَهُمْ فِى ٱلْخَيْرَٰتِ ۚ بَل لَّا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 23:56, retrieved 2026-12-11.",
+  "translation_en": "Is [because] We hasten for them good things? Rather, they do not perceive.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل لا يشعرون | تفسير المؤمنون (56)",
+  "title_en": "Rather, they do not perceive | Tafsir of Al-Mu'minun (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/23:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 23:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنما نملي لهم ونمهلهم ونمدهم بالنعم، ليزدادوا إثما ... وليتوفر عقابهم في الآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/23:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 23:51, 23:52, 23:53, 23:54, 23:55, 23:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "So, let not their wealth nor their children amaze you;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نسارع لهم في الخيرات، بل لا يشعرون أنما نملي لهم ليزدادوا إثما",
+      "en": "Are We hastening good things to them? No, they do not perceive We give them rein so they increase in sin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وليتوفر عقابهم في الآخرة، حتى إذا فرحوا بما أوتوا أخذناهم بغتة",
+      "en": "So their punishment in the Hereafter is complete; until, when they rejoice in what they are given, We seize them suddenly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: فلا تعجبك أموالهم ولا أولادهم، إنما يريد الله ليعذبهم بها",
+      "en": "Ibn Kathir: as in: let not their wealth or children impress you; Allah only means to punish them by these",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
