@@ -1,0 +1,60 @@
+{
+  "id": 2980,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:48",
+  "ayah_text_ar": "رَبِّ مُوسَىٰ وَهَـٰرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:48, retrieved 2026-12-11.",
+  "translation_en": "The Lord of Moses and Aaron.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب موسى وهارون | تفسير الشعراء (48)",
+  "title_en": "The Lord of Musa and Harun | Tafsir of Ash-Shu'ara (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "ووضح الحق, وظهر حتى رأى ذلك الناظرون بأبصارهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:38, 26:39, 26:40, 26:41, 26:42, 26:43, 26:44, 26:45, 26:46, 26:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "Who sent Musa and Harun with the truth and an obvious miracle. ... This was a very serious matter, furnishing decisive proof leaving no room for any excuse."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رب موسى وهارون: الذي أرسلهما بالحق والمعجزة الظاهرة",
+      "en": "The Lord of Musa and Harun: who sent them with the truth and a manifest miracle",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ووضح الحق وظهر حتى رآه الناظرون بأبصارهم",
+      "en": "The truth became so clear that onlookers saw it with their own eyes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكان أمرا عظيما وحجة قاطعة لا يبقى معها عذر",
+      "en": "Ibn Kathir: it was a momentous event and a decisive proof leaving no excuse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

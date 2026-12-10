@@ -1,0 +1,67 @@
+{
+  "id": 2953,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:21",
+  "ayah_text_ar": "فَفَرَرْتُ مِنكُمْ لَمَّا خِفْتُكُمْ فَوَهَبَ لِى رَبِّى حُكْمًا وَجَعَلَنِى مِنَ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:21, retrieved 2026-12-11.",
+  "translation_en": "So I fled from you when I feared you. Then my Lord granted me judgement [i.e., wisdom and prophet hood] and appointed me [as one] of the messengers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فوهب لي ربي حكما | تفسير الشعراء (21)",
+  "title_en": "My Lord granted me wisdom | Tafsir of Ash-Shu'ara (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهربت إلى مدين, ومكثت سنين ... وأن فضل الله تعالى غير ممنوع منه أحد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:10, 26:11, 26:12, 26:13, 26:14, 26:15, 26:16, 26:17, 26:18, 26:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "the first situation came to an end and another took its place. ... and if you obey Him, you will be safe, but if you oppose Him, you will be destroyed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ففررت منكم لما خفتكم: حين تآمرتم على قتلي، فهربت إلى مدين ومكثت سنين",
+      "en": "So I fled from you when I feared you: when you plotted to kill me, I fled to Madyan and stayed for years",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فوهب لي ربي حكما وجعلني من المرسلين: ابن كثير: انتهى الحال الأول وجاء غيره",
+      "en": "Then my Lord granted me wisdom and made me a messenger: Ibn Kathir said, the first situation ended and another came",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن أطعته سلمت، وإن خالفته هلكت",
+      "en": "If you obey Him you will be safe, and if you oppose Him you will be destroyed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفضل الله لا يمنع منه أحد، فلم منعتم ما منحني الله من الحكم والرسالة",
+      "en": "No one can hold back Allah's grace, so why deny what Allah gave me of wisdom and the message",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

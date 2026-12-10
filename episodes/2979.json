@@ -1,0 +1,60 @@
+{
+  "id": 2979,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:47",
+  "ayah_text_ar": "قَالُوٓا۟ ءَامَنَّا بِرَبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:47, retrieved 2026-12-11.",
+  "translation_en": "They said, \"We have believed in the Lord of the worlds,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آمنا برب العالمين | تفسير الشعراء (47)",
+  "title_en": "We believe in the Lord of the worlds | Tafsir of Ash-Shu'ara (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "قَالُوا آمَنَّا بِرَبِّ الْعَالَمِينَ ... وأقر رؤساؤه, ببطلانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:38, 26:39, 26:40, 26:41, 26:42, 26:43, 26:44, 26:45, 26:46, 26:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "Nay, We fling the truth against the falsehood, so it destroys it,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا آمنا برب العالمين",
+      "en": "They said: we believe in the Lord of the worlds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فانقمع الباطل في ذلك المجمع، وأقر رؤساؤه ببطلانه",
+      "en": "Falsehood was crushed in that assembly, and its leaders admitted it was false",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ما يتقابل الكفر والإيمان إلا كانت الغلبة للإيمان، كما قال: بل نقذف بالحق على الباطل فيدمغه",
+      "en": "Ibn Kathir: faith always prevails over disbelief, as He said: We hurl the truth at falsehood and it shatters it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2969,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:37",
+  "ayah_text_ar": "يَأْتُوكَ بِكُلِّ سَحَّارٍ عَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:37, retrieved 2026-12-11.",
+  "translation_en": "Who will bring you every learned, skilled magician.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يأتوك بكل سحار عليم | تفسير الشعراء (37)",
+  "title_en": "Every skilled magician | Tafsir of Ash-Shu'ara (37)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:36, 26:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "يأتوك بكلِّ مَن أجاد السحر، وتفوَّق في معرفته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:29, 26:30, 26:31, 26:32, 26:33, 26:34, 26:35, 26:36, 26:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "which is what Allah decreed would happen to them, ... so that all the people would gather in one place and the signs and proof of Allah would be made manifest before them all in one day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يأتوك بكل سحار عليم: بكل من أجاد السحر وتفوق في معرفته",
+      "en": "They will bring you every learned magician: everyone skilled and outstanding in magic",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ففعل فرعون ما أشاروا به، وهو ما قدره الله",
+      "en": "Firawn did as they advised, which was what Allah had decreed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليجتمع الناس في صعيد واحد، فتظهر آيات الله وحججه عليهم جميعا في يوم واحد",
+      "en": "So the people would gather in one place, and Allah's signs and proofs would appear before all of them in one day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

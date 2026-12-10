@@ -1,0 +1,60 @@
+{
+  "id": 2966,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:34",
+  "ayah_text_ar": "قَالَ لِلْمَلَإِ حَوْلَهُۥٓ إِنَّ هَـٰذَا لَسَـٰحِرٌ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:34, retrieved 2026-12-11.",
+  "translation_en": "[Pharaoh] said to the eminent ones around him, \"Indeed, this is a learned magician.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هذا لساحر عليم | تفسير الشعراء (34)",
+  "title_en": "This is a learned magician | Tafsir of Ash-Shu'ara (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:34, 26:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال فرعون لأشراف قومه خشية أن يؤمنوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:29, 26:30, 26:31, 26:32, 26:33, 26:34, 26:35, 26:36, 26:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "was trying to convince them that this was sorcery, not a miracle. ... was already doomed, he hastened to stubborn denial,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال للملإ حوله إن هذا لساحر عليم: خشية أن يؤمنوا",
+      "en": "He said to the chiefs around him: this is a learned magician; fearing they would believe",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أراد أن يروج عليهم أن هذا سحر لا معجزة",
+      "en": "Ibn Kathir: he wanted to convince them this was sorcery, not a miracle",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبادر إلى العناد، إذ كان قد كتب عليه الشقاء",
+      "en": "He rushed to stubborn denial, for he was already doomed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2972,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:40",
+  "ayah_text_ar": "لَعَلَّنَا نَتَّبِعُ ٱلسَّحَرَةَ إِن كَانُوا۟ هُمُ ٱلْغَـٰلِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:40, retrieved 2026-12-11.",
+  "translation_en": "That we might follow the magicians if they are the predominant?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعلنا نتبع السحرة | تفسير الشعراء (40)",
+  "title_en": "That we may follow the magicians | Tafsir of Ash-Shu'ara (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "اجتمعوا لتنظروا غلبة السحرة لموسى ... فنتبعهم, ونعظمهم ... فلو وفقوا للحق, لقالوا: لعلنا نتبع المحق منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:38, 26:39, 26:40, 26:41, 26:42, 26:43, 26:44, 26:45, 26:46, 26:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "the people were followers of the religion of their king."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لعلنا نتبع السحرة إن كانوا هم الغالبين: لننظر غلبتهم لموسى فنتبعهم ونعظمهم",
+      "en": "That we may follow the magicians if they win: to watch them defeat Musa, then follow and honour them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ولم يقولوا نتبع الحق سواء كان مع السحرة أو مع موسى، فالناس على دين ملكهم",
+      "en": "Ibn Kathir: they did not say we will follow the truth, whether with the magicians or Musa; people followed their king's religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلو وفقوا للحق لقالوا: لعلنا نتبع المحق منهم",
+      "en": "Had they been guided, they would have said: that we may follow whichever of them is right",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

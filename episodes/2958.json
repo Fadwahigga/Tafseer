@@ -1,0 +1,60 @@
+{
+  "id": 2958,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:26",
+  "ayah_text_ar": "قَالَ رَبُّكُمْ وَرَبُّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:26, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"Your Lord and the Lord of your first forefathers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ربكم ورب آبائكم الأولين | تفسير الشعراء (26)",
+  "title_en": "Your Lord and the Lord of your forefathers | Tafsir of Ash-Shu'ara (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "الرب الذي أدعوكم إليه هو الذي خلقكم وخلق آباءكم الأولين ... فكيف تعبدون مَن هو مخلوق مثلكم، وله آباء قد فنوا كآبائكم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:23, 26:24, 26:25, 26:26, 26:27, 26:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "those who came before Fir"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ربكم ورب آبائكم الأولين: الذي خلقكم وخلق آباءكم",
+      "en": "He said: your Lord and the Lord of your first forefathers: who created you and your fathers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فكيف تعبدون من هو مخلوق مثلكم، وله آباء قد فنوا كآبائكم",
+      "en": "So how can you worship one who is created like you, whose fathers have perished like yours",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وآباؤكم الذين كانوا قبل فرعون وزمانه",
+      "en": "Ibn Kathir: your forefathers who lived before Firawn and his time",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2967,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:35",
+  "ayah_text_ar": "يُرِيدُ أَن يُخْرِجَكُم مِّنْ أَرْضِكُم بِسِحْرِهِۦ فَمَاذَا تَأْمُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:35, retrieved 2026-12-11.",
+  "translation_en": "He wants to drive you out of your land by his magic, so what do you advise?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريد أن يخرجكم من أرضكم | تفسير الشعراء (35)",
+  "title_en": "He wants to drive you from your land | Tafsir of Ash-Shu'ara (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "موَّه عليهم لعلمه بضعف عقولهم ... وخوَّفهم أن قصده بهذا السحر, التوصل إلى إخراجهم من وطنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:29, 26:30, 26:31, 26:32, 26:33, 26:34, 26:35, 26:36, 26:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "So advise me, what should I do with him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يريد أن يخرجكم من أرضكم بسحره: موه عليهم لعلمه بضعف عقولهم",
+      "en": "He wants to drive you from your land with his magic: he deceived them, knowing how weak their minds were",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وخوفهم من إخراجهم من وطنهم، ليجتهدوا في معاداته",
+      "en": "He frightened them with being driven from their homeland, so they would strive against Musa",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فماذا تأمرون: ابن كثير: يريد أن يستميل قلوب الناس فيغلبكم على أرضكم، فأشيروا علي",
+      "en": "So what do you advise? Ibn Kathir: he wants to win people's hearts and take your land, so advise me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
