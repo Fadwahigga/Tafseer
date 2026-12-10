@@ -1,0 +1,60 @@
+{
+  "id": 2811,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:20",
+  "ayah_text_ar": "وَلَوْلَا فَضْلُ ٱللَّهِ عَلَيْكُمْ وَرَحْمَتُهُۥ وَأَنَّ ٱللَّهَ رَءُوفٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:20, retrieved 2026-12-11.",
+  "translation_en": "And if it had not been for the favor of Allāh upon you and His mercy... and because Allāh is Kind and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأن الله رءوف رحيم | تفسير النور (20)",
+  "title_en": "Allah is Kind and Merciful | Tafsir of An-Nur (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "قد أحاط بكم من كل جانب ... لما بين لكم هذه الأحكام والمواعظ ... ولما أمهل من خالف أمره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:20, 24:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "He accepts the repentance of those who repent to Him from this sin, and purifies those among them who are purified by the prescribed punishment carried out on them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولولا فضل الله عليكم ورحمته، قد أحاط بكم من كل جانب، وأن الله رءوف رحيم",
+      "en": "Were it not for Allah's favour and mercy surrounding you on every side, and that Allah is Kind and Merciful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لكان أمر آخر، ولكنه رءوف بعباده، يتوب على من تاب، ويطهر بالحد من طهر",
+      "en": "Ibn Kathir: it would have been otherwise, but He is kind to His servants, accepting repentance and purifying some by the penalty",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لما بين لكم هذه الأحكام، وأمهل من خالف أمره",
+      "en": "Since He explained these rulings to you, and gave respite to those who defied His command",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

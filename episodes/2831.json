@@ -1,0 +1,67 @@
+{
+  "id": 2831,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:40",
+  "ayah_text_ar": "أَوْ كَظُلُمَـٰتٍ فِى بَحْرٍ لُّجِّىٍّ يَغْشَىٰهُ مَوْجٌ مِّن فَوْقِهِۦ مَوْجٌ مِّن فَوْقِهِۦ سَحَابٌ ۚ ظُلُمَـٰتٌۢ بَعْضُهَا فَوْقَ بَعْضٍ إِذَآ أَخْرَجَ يَدَهُۥ لَمْ يَكَدْ يَرَىٰهَا ۗ وَمَن لَّمْ يَجْعَلِ ٱللَّهُ لَهُۥ نُورًا فَمَا لَهُۥ مِن نُّورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:40, retrieved 2026-12-11.",
+  "translation_en": "Or [they are] like darknesses within an unfathomable sea which is covered by waves, upon which are waves, over which are clouds - darknesses, some of them upon others. When one puts out his hand [therein], he can hardly see it. And he to whom Allāh has not granted light - for him there is no light.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ظلمات بعضها فوق بعض | تفسير النور (40)",
+  "title_en": "Darknesses one above another | Tafsir of An-Nur (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "بعيد قعره، طويل مداه ... ظلمة الطبيعة، التي لا خير فيها، وفوقها ظلمة الكفر، وفوق ذلك، ظلمة الجهل ... وهذا لأن الله تعالى خذلهم، فلم يعطهم من نوره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:39, 24:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the parable of the heart of the disbeliever whose ignorance is simple, who merely follows"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أو كظلمات في بحر لجي يغشاه موج من فوقه موج من فوقه سحاب: ظلمات بعضها فوق بعض",
+      "en": "Or like darkness in a deep sea, covered by waves upon waves, with clouds above: darkness upon darkness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مثل للجاهل المقلد الذي لا يدري أين يذهب، يقال له: إلى أين؟ فيقول: معهم",
+      "en": "Ibn Kathir: a parable of the ignorant follower who does not know where he goes; asked where, he says: with them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كذلك الكفار: ظلمة الطبع وظلمة الكفر وظلمة الجهل وظلمة الأعمال",
+      "en": "So too the disbelievers: darkness of nature, of disbelief, of ignorance and of deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن لم يجعل الله له نورا فما له من نور",
+      "en": "And whoever Allah gives no light has no light",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

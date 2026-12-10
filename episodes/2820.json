@@ -1,0 +1,60 @@
+{
+  "id": 2820,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:29",
+  "ayah_text_ar": "لَّيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَدْخُلُوا۟ بُيُوتًا غَيْرَ مَسْكُونَةٍ فِيهَا مَتَـٰعٌ لَّكُمْ ۚ وَٱللَّهُ يَعْلَمُ مَا تُبْدُونَ وَمَا تَكْتُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:29, retrieved 2026-12-11.",
+  "translation_en": "There is no blame upon you for entering houses not inhabited in which there is convenience for you. And Allāh knows what you reveal and what you conceal.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بيوتا غير مسكونة فيها متاع لكم | تفسير النور (29)",
+  "title_en": "Uninhabited houses where you have use | Tafsir of An-Nur (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حرج وإثم ... وهذا من احترازات القرآن العجيبة ... أخرج منه تعالى البيوت التي ليست ملكه، وفيها متاعه، وليس فيها ساكن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:27, 24:28, 24:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as houses that are prepared for guests"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس عليكم جناح أن تدخلوا بيوتا غير مسكونة فيها متاع لكم",
+      "en": "There is no blame on you for entering uninhabited houses in which you have use",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا من احترازات القرآن العجيبة، استثنى بيوتا ليست ملكه وفيها متاعه وليس فيها ساكن",
+      "en": "A precise exception of the Quran: houses not his own, holding his goods, with no one living there",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كالبيوت المعدة للضيف، إذا أذن له فيها مرة كفى",
+      "en": "Ibn Kathir: like houses prepared for guests; permission given once is enough",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

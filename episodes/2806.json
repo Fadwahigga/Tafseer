@@ -1,0 +1,60 @@
+{
+  "id": 2806,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:15",
+  "ayah_text_ar": "إِذْ تَلَقَّوْنَهُۥ بِأَلْسِنَتِكُمْ وَتَقُولُونَ بِأَفْوَاهِكُم مَّا لَيْسَ لَكُم بِهِۦ عِلْمٌ وَتَحْسَبُونَهُۥ هَيِّنًا وَهُوَ عِندَ ٱللَّهِ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:15, retrieved 2026-12-11.",
+  "translation_en": "When you received it with your tongues and said with your mouths that of which you had no knowledge and thought it was insignificant while it was, in the sight of Allāh, tremendous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتحسبونه هينا وهو عند الله عظيم | تفسير النور (15)",
+  "title_en": "You thought it trivial, but it is grave | Tafsir of An-Nur (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تلقفونه، ويلقيه بعضكم إلى بعض ... وهذا فيه الزجر البليغ، عن تعاطي بعض الذنوب على وجه التهاون بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:14, 24:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "A man may say a word that angers Allah without realizing how far it will go,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ تلقونه بألسنتكم: يلقيه بعضكم إلى بعض، وتقولون بأفواهكم ما ليس لكم به علم",
+      "en": "When you passed it along with your tongues, one to another, and said with your mouths what you had no knowledge of",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتحسبونه هينا وهو عند الله عظيم: ففيه الزجر عن التهاون بالذنوب",
+      "en": "You thought it a small thing, while with Allah it is grave: a strong warning against taking sins lightly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: إن الرجل ليتكلم بالكلمة من سخط الله لا يدري ما تبلغ، يهوي بها في النار",
+      "en": "In the Two Sahihs: a man may say a word that angers Allah without realizing where it reaches, and fall by it into the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

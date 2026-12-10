@@ -1,0 +1,67 @@
+{
+  "id": 2813,
+  "surah": 24,
+  "surah_name_ar": "النور",
+  "surah_name_en": "An-Nur",
+  "ayahs": "24:22",
+  "ayah_text_ar": "وَلَا يَأْتَلِ أُو۟لُوا۟ ٱلْفَضْلِ مِنكُمْ وَٱلسَّعَةِ أَن يُؤْتُوٓا۟ أُو۟لِى ٱلْقُرْبَىٰ وَٱلْمَسَـٰكِينَ وَٱلْمُهَـٰجِرِينَ فِى سَبِيلِ ٱللَّهِ ۖ وَلْيَعْفُوا۟ وَلْيَصْفَحُوٓا۟ ۗ أَلَا تُحِبُّونَ أَن يَغْفِرَ ٱللَّهُ لَكُمْ ۗ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 24:22, retrieved 2026-12-11.",
+  "translation_en": "And let not those of virtue among you and wealth swear not to give [aid] to their relatives and the needy and the emigrants for the cause of Allāh, and let them pardon and overlook. Would you not like that Allāh should forgive you? And Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألا تحبون أن يغفر الله لكم | تفسير النور (22)",
+  "title_en": "Do you not love that Allah forgive you | Tafsir of An-Nur (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/24:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 24:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يحلف ... وكان مسطح فقيرا من المهاجرين في سبيل الله، فحلف أبو بكر أن لا ينفق عليه ... بلى، والله إني لأحب أن يغفر الله لي، فرجع النفقة إلى مسطح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/24:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 24:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "which shows that the reward fits the action,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا يأتل: لا يحلف أولو الفضل والسعة أن يؤتوا أولي القربى والمساكين والمهاجرين",
+      "en": "Let not those of means swear off giving to relatives, the needy and the emigrants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كان مسطح قريبا لأبي بكر، فقيرا من المهاجرين، وخاض في الإفك، فحلف أبو بكر ألا ينفق عليه",
+      "en": "Mistah, a poor emigrant related to Abu Bakr, took part in the slander, so Abu Bakr swore not to support him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ألا تحبون أن يغفر الله لكم؟ فقال أبو بكر: بلى والله، إني لأحب أن يغفر الله لي، فرجع النفقة",
+      "en": "Do you not love that Allah forgive you? Abu Bakr said: yes, by Allah, I love that Allah forgive me, and resumed his support",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والجزاء من جنس العمل، فإن عفوت عفي عنك",
+      "en": "Ibn Kathir: the reward matches the deed; if you forgive others, you will be forgiven",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
