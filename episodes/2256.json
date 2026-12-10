@@ -1,0 +1,74 @@
+{
+  "id": 2256,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:6",
+  "ayah_text_ar": "يَرِثُنِى وَيَرِثُ مِنْ ءَالِ يَعْقُوبَ ۖ وَٱجْعَلْهُ رَبِّ رَضِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:6, retrieved 2026-12-11.",
+  "translation_en": "Who will inherit me and inherit from the family of Jacob. And make him, my Lord, pleasing [to You].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يرثني ويرث من آل يعقوب | تفسير مريم (6)",
+  "title_en": "To inherit from me and from Jacob's family | Tafsir of Maryam (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: عبدا صالحا ترضاه وتحببه إلى عبادك ... وهذا أفضل ما يكون من الأولاد، ومن رحمة الله بعبده، أن يرزقه ولدا صالحا، جامعا لمكارم الأخلاق ومحامد الشيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:1, 19:2, 19:3, 19:4, 19:5, 19:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "We (the Prophets) do not leave behind inheritance (of wealth). Whatever we leave behind, then it is charity. ... inheritance of prophethood. ... He would be a Prophet like his forefathers were Prophets. ... His inheritance was knowledge, and Zakariyya was one of the descendants of Ya"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وفي الصحيحين: نحن معاشر الأنبياء لا نورث، ما تركنا صدقة",
+      "en": "In the Two Sahihs: we prophets leave no inheritance of wealth; whatever we leave is charity",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرثني أي النبوة، وقال أبو صالح: يكون نبيا كما كان آباؤه أنبياء",
+      "en": "Ibn Kathir: inherit me means prophethood; Abu Salih said he would be a prophet as his forefathers were",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: كان ميراثه العلم، وكان زكريا من ذرية يعقوب",
+      "en": "Mujahid said his inheritance was knowledge, and Zakariyya was a descendant of Jacob",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واجعله رب رضيا: عبدا صالحا ترضاه وتحببه إلى عبادك",
+      "en": "And make him, my Lord, pleasing: a righteous servant You are pleased with and make beloved to Your servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا أفضل الأولاد، ومن رحمة الله بعبده أن يرزقه ولدا صالحا جامعا لمكارم الأخلاق",
+      "en": "This is the best of children, and it is Allah's mercy to a servant to give him a righteous child of noble character",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

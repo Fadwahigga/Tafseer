@@ -1,0 +1,67 @@
+{
+  "id": 2234,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:94",
+  "ayah_text_ar": "قَالُوا۟ يَـٰذَا ٱلْقَرْنَيْنِ إِنَّ يَأْجُوجَ وَمَأْجُوجَ مُفْسِدُونَ فِى ٱلْأَرْضِ فَهَلْ نَجْعَلُ لَكَ خَرْجًا عَلَىٰٓ أَن تَجْعَلَ بَيْنَنَا وَبَيْنَهُمْ سَدًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:94, retrieved 2026-12-11.",
+  "translation_en": "They said, \"O Dhul-Qarnayn, indeed Gog and Magog are [great] corrupters in the land. So may we assign for you an expenditure that you might make between us and them a barrier?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن يأجوج ومأجوج مفسدون في الأرض | تفسير الكهف (94)",
+  "title_en": "Yajuj and Majuj spread corruption | Tafsir of Al-Kahf (94)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:94/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:94",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالقتل وأخذ الأموال وغير ذلك ... ودل ذلك على عدم اقتدارهم بأنفسهم على بنيان السد، وعرفوا اقتدار ذي القرنين عليه ... فلم يكن ذو القرنين ذا طمع، ولا رغبة في الدنيا، ولا تاركا لإصلاح أحوال الرعية، بل كان قصده الإصلاح ... ولم يأخذ منهم أجرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:92, 18:93, 18:94, 18:95, 18:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "that this meant a great reward, i.e., they wanted to collect money among themselves to give to him so that he would create a barrier between them and Ya"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا: إن يأجوج ومأجوج مفسدون في الأرض، بالقتل وأخذ الأموال وغير ذلك",
+      "en": "They said Yajuj and Majuj spread corruption in the land, by killing, taking property and more",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل نجعل لك خرجا: قال ابن عباس: أجرا عظيما، أي يجمعون له مالا ليبني بينهم وبينهم سدا",
+      "en": "Shall we pay you tribute: Ibn Abbas said a great reward, meaning they would gather money for him to build a barrier between them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ودل ذلك على عجزهم عن بناء السد بأنفسهم، ومعرفتهم بقدرة ذي القرنين عليه",
+      "en": "This shows they could not build the barrier themselves and knew Dhul Qarnayn could",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولم يكن ذو القرنين ذا طمع ولا رغبة في الدنيا، بل كان قصده الإصلاح، فأجابهم ولم يأخذ منهم أجرة",
+      "en": "Dhul Qarnayn had no greed or love of the world; his aim was reform, so he agreed and took no payment from them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

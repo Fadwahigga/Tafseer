@@ -1,0 +1,74 @@
+{
+  "id": 2249,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:109",
+  "ayah_text_ar": "قُل لَّوْ كَانَ ٱلْبَحْرُ مِدَادًا لِّكَلِمَـٰتِ رَبِّى لَنَفِدَ ٱلْبَحْرُ قَبْلَ أَن تَنفَدَ كَلِمَـٰتُ رَبِّى وَلَوْ جِئْنَا بِمِثْلِهِۦ مَدَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:109, retrieved 2026-12-11.",
+  "translation_en": "Say, \"If the sea were ink for [writing] the words of my Lord, the sea would be exhausted before the words of my Lord were exhausted, even if We brought the like of it in [continual] supplement.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لو كان البحر مدادا | تفسير الكهف (109)",
+  "title_en": "If the sea were ink | Tafsir of Al-Kahf (109)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:109/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:109",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قل لهم مخبرا عن عظمة الباري، وسعة صفاته، وأنها لا يحيط العباد بشيء منها ... أي: هذه الأبحر الموجودة في العالم ... أي: وأشجار الدنيا من أولها إلى آخرها ... وتكسرت الأقلام ... لأن هذه الأشياء مخلوقة، وجميع المخلوقات، منقضية منتهية، وأما كلام الله، فإنه من جملة صفاته، وصفاته غير مخلوقة، ولا لها حد ولا منتهى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:109/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:109",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, another sea, then another, and so on, additional seas to be used for writing. The Words of Allah would still never run out. ... The parable of the knowledge of all of mankind, in comparison to the knowledge of Allah, is that of a drop of water in comparison to all of the oceans."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لهم مخبرا عن عظمة الله وسعة صفاته، وأن العباد لا يحيطون بشيء منها",
+      "en": "Tell them of Allah's greatness and the vastness of His attributes, of which His servants can encompass nothing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لو كانت بحار العالم مدادا، وأشجار الدنيا أقلاما، لنفد البحر وتكسرت الأقلام قبل أن تنفد كلمات ربي",
+      "en": "If all the world's seas were ink and all its trees pens, the sea would run dry and the pens break before my Lord's words ran out",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو جئنا بمثله مددا: بحرا بعد بحر، ولا تنفد كلمات الله أبدا",
+      "en": "Even if We brought another like it: sea after sea, the words of Allah would still never run out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لأن هذه مخلوقات تنقضي وتنتهي، وأما كلام الله فمن صفاته، وصفاته غير مخلوقة ولا حد لها ولا منتهى",
+      "en": "For these are created things that end, while Allah's speech is one of His attributes, uncreated and without limit or end",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الربيع بن أنس: مثل علم الناس كلهم في علم الله كقطرة من جميع البحور",
+      "en": "Ar Rabi bin Anas said: all mankind's knowledge beside Allah's knowledge is like a drop of water beside all the oceans",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

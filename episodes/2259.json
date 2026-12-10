@@ -1,0 +1,67 @@
+{
+  "id": 2259,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:9",
+  "ayah_text_ar": "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:9, retrieved 2026-12-11.",
+  "translation_en": "[An angel] said, \"Thus [it will be]; your Lord says, 'It is easy for Me, for I created you before, while you were nothing.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو علي هين | تفسير مريم (9)",
+  "title_en": "It is easy for Me | Tafsir of Maryam (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الأمر مستغرب في العادة، وفي سنة الله في الخليقة، ولكن قدرة الله تعالى صالحة لإيجاد الأشياء بدون أسبابها ... فذلك هين عليه، ليس بأصعب من إيجاده قبل ولم يك شيئا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:8, 19:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "Meaning the birth of the son will be from you and from this wife of yours and not from any other ... Meaning, it is simple and easy for Allah to do. Then he (the angel) mentioned to him that which is more amazing than what he was asking about."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الأمر مستغرب في العادة وفي سنة الله في خلقه، ولكن قدرة الله صالحة لإيجاد الأشياء بلا أسبابها",
+      "en": "This is strange by custom and by Allah's normal way in creation, but His power can bring things about without their usual causes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذلك، أي يكون الولد منك ومن امرأتك هذه لا من غيرها",
+      "en": "Ibn Kathir: thus it will be: the son will come from you and from this wife of yours, not from another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هو علي هين: سهل يسير، ثم ذكّره بما هو أعجب مما سأل عنه",
+      "en": "It is easy for Me: simple and effortless, and then he was reminded of something more amazing than what he asked about",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد خلقتك من قبل ولم تك شيئا، فليس هذا بأصعب من إيجادك من العدم",
+      "en": "I created you before when you were nothing, so this is no harder than bringing you into being from nothing",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

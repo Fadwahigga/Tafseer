@@ -1,0 +1,78 @@
+{
+  "id": 2236,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:96",
+  "ayah_text_ar": "ءَاتُونِى زُبَرَ ٱلْحَدِيدِ ۖ حَتَّىٰٓ إِذَا سَاوَىٰ بَيْنَ ٱلصَّدَفَيْنِ قَالَ ٱنفُخُوا۟ ۖ حَتَّىٰٓ إِذَا جَعَلَهُۥ نَارًا قَالَ ءَاتُونِىٓ أُفْرِغْ عَلَيْهِ قِطْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:96, retrieved 2026-12-11.",
+  "translation_en": "Bring me bars of iron\" - until, when he had leveled [them] between the two mountain walls, he said, \"Blow [with bellows],\" until when he had made it [like] fire, he said, \"Bring me, that I may pour over it molten copper.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آتوني زبر الحديد | تفسير الكهف (96)",
+  "title_en": "Bring me blocks of iron | Tafsir of Al-Kahf (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قطع الحديد، فأعطوه ذلك ... أي: الجبلين اللذين بني بينهما السد ... أي: أوقدوها إيقادا عظيما، واستعملوا لها المنافيخ لتشتد ... أي: نحاسا مذابا ... فأفرغ عليه القطر، فاستحكم السد استحكاما هائلا، وامتنع من وراءه من الناس، من ضرر يأجوج ومأجوج"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:92, 18:93, 18:94, 18:95, 18:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "Zubar is the plural of Zubrah, which means pieces or chunks of something. ... means, he put the blocks on top of one another, starting at the bottom, until he reached the tops of the mountains, filling the width and height of the gap. ... means, he lit a fire until the whole thing was burning hot. ... said it was copper. Some of them added that it was molten."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "آتوني زبر الحديد: أي قطع الحديد، وهو قول ابن عباس ومجاهد وقتادة، فأعطوه ذلك",
+      "en": "Bring me blocks of iron: pieces of iron, as Ibn Abbas, Mujahid and Qatadah said, and they gave them to him",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حتى إذا ساوى بين الصدفين، أي الجبلين، وضع القطع بعضها فوق بعض حتى بلغ رؤوسهما، فملأ ما بينهما",
+      "en": "Until he levelled the gap between the two cliffs, stacking the blocks from the bottom up to the mountain tops, filling the space between",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال انفخوا: أوقدوا النار إيقادا عظيما بالمنافيخ، حتى صار الحديد كله نارا",
+      "en": "He said blow: light a huge fire with bellows, until the whole thing was burning hot",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "آتوني أفرغ عليه قطرا: قال ابن عباس ومجاهد وعكرمة وقتادة: نحاسا، وزاد بعضهم: مذابا",
+      "en": "Bring me molten copper to pour over it: Ibn Abbas, Mujahid, Ikrimah and Qatadah said copper, and some added, molten",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأفرغ عليه النحاس فاستحكم السد استحكاما هائلا، وسلم من وراءه من ضرر يأجوج ومأجوج",
+      "en": "He poured the copper over it and the barrier became immensely strong, sparing those behind it from Yajuj and Majuj",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

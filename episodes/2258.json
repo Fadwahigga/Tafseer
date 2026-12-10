@@ -1,0 +1,74 @@
+{
+  "id": 2258,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:8",
+  "ayah_text_ar": "قَالَ رَبِّ أَنَّىٰ يَكُونُ لِى غُلَـٰمٌ وَكَانَتِ ٱمْرَأَتِى عَاقِرًا وَقَدْ بَلَغْتُ مِنَ ٱلْكِبَرِ عِتِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:8, retrieved 2026-12-11.",
+  "translation_en": "He said, \"My Lord, how will I have a boy when my wife has been barren and I have reached extreme old age?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنى يكون لي غلام | تفسير مريم (8)",
+  "title_en": "How will I have a boy | Tafsir of Maryam (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "فحينئذ لما جاءته البشارة بهذا المولود الذي طلبه استغرب وتعجب ... وكأنه وقت دعائه، لم يستحضر هذا المانع لقوة الوارد في قلبه، وشدة الحرص العظيم على الولد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:8, 19:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "He became extremely overjoyed and asked how this child would be born to him, and in what manner he would come. ... This was particularly amazing because his wife was an old woman who was barren and had not given birth to any children in her entire life. ... had become old and advanced in years, his bones had become feeble and thin,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما جاءته البشارة بالولد الذي طلبه، استغرب وتعجب فقال: رب أنى يكون لي غلام",
+      "en": "When the good news came of the child he had asked for, he was amazed and said: my Lord, how will I have a boy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فرح فرحا شديدا، وسأل كيف يولد له هذا الولد، وعلى أي وجه يأتي",
+      "en": "Ibn Kathir: he was overjoyed and asked how the child would be born to him and in what way it would come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان ذلك عجيبا، فامرأته عجوز عاقر لم تلد قط",
+      "en": "It was all the more amazing since his wife was old and barren and had never given birth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد بلغ هو من الكبر عتيا، ووهن عظمه ورق",
+      "en": "And he himself had grown very old, his bones feeble and thin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكأنه وقت دعائه لم يستحضر هذا المانع، لقوة ما ورد على قلبه وشدة حرصه على الولد",
+      "en": "It seems that when he prayed he did not have this obstacle in mind, so strong was what moved his heart and his longing for a child",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

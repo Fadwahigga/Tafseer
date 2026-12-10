@@ -1,0 +1,67 @@
+{
+  "id": 2246,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:106",
+  "ayah_text_ar": "ذَٰلِكَ جَزَآؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوا۟ وَٱتَّخَذُوٓا۟ ءَايَـٰتِى وَرُسُلِى هُزُوًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:106, retrieved 2026-12-11.",
+  "translation_en": "That is their recompense - Hell - for what they denied and [because] they took My signs and My messengers in ridicule.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اتخذوا آياتي ورسلي هزوا | تفسير الكهف (106)",
+  "title_en": "They mocked My signs and messengers | Tafsir of Al-Kahf (106)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:106/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:106",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حبوط أعمالهم، وأنه لا يقام لهم يوم القيامة ... لحقارتهم وخستهم، بكفرهم بآيات الله ... مع أن الواجب في آيات الله ورسله، الإيمان التام بها، والتعظيم لها، والقيام بها أتم القيام ... وهؤلاء عكسوا القضية، فانعكس أمرهم، وتعسوا، وانتكسوا في العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:106/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:103, 18:104, 18:105, 18:106",
+      "retrieved": "2026-12-11",
+      "excerpt": "We will punish them with that because of their disbelief and because they took the signs and Messengers of Allah ... mocking them and disbelieving them in the worst way."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك جزاؤهم: حبوط أعمالهم وألا يقام لهم وزن، لحقارتهم بكفرهم بآيات الله",
+      "en": "That is their recompense: deeds made void and no weight set for them, worthless as they made themselves by disbelieving Allah's signs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نجزيهم جهنم بكفرهم واتخاذهم آيات الله ورسله سخرية، يستهزئون بهم أشد الاستهزاء",
+      "en": "Ibn Kathir: We repay them with Hell for their disbelief and for taking Allah's signs and messengers as a joke, mocking them in the worst way",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مع أن الواجب في آيات الله ورسله الإيمان التام بها، وتعظيمها، والقيام بها أتم القيام",
+      "en": "Whereas what is owed to Allah's signs and messengers is complete faith, reverence and full commitment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعكسوا الأمر، فانعكس عليهم حالهم، وانتكسوا في العذاب",
+      "en": "They turned the matter upside down, so their fate was turned upside down and they were cast headlong into punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

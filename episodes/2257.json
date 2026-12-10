@@ -1,0 +1,68 @@
+{
+  "id": 2257,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:7",
+  "ayah_text_ar": "يَـٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَـٰمٍ ٱسْمُهُۥ يَحْيَىٰ لَمْ نَجْعَل لَّهُۥ مِن قَبْلُ سَمِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:7, retrieved 2026-12-11.",
+  "translation_en": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نبشرك بغلام اسمه يحيى | تفسير مريم (7)",
+  "title_en": "Good news of a boy named Yahya | Tafsir of Maryam (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "على يد الملائكة ... وكان اسما موافقا لمسماه: يحيا حياة حسية، فتتم به المنة، ويحيا حياة معنوية، وهي حياة القلب والروح، بالوحي والعلم والدين ... ويحتمل أن المعنى: لم نجعل له من قبل مثيلا ومساميا، فيكون ذلك بشارة بكماله ... هذا العموم لا بد أن يكون مخصوصا بإبراهيم وموسى ونوح عليهم السلام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "This statement implies what is not mentioned, that his supplication was answered. ... This means that no one had this name before him. ... Ibn Jarir preferred this interpretation,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استجاب الله دعاءه، فبشره على يد الملائكة بغلام اسمه يحيى",
+      "en": "Allah answered his prayer and gave him, through the angels, the good news of a boy named Yahya",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان اسمه موافقا لمسماه: يحيا حياة البدن فتتم به النعمة، وحياة القلب والروح بالوحي والعلم والدين",
+      "en": "His name fit him: he would live in body, completing the blessing, and live in heart and soul through revelation, knowledge and religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لم نجعل له من قبل سميا: قال قتادة وابن جريج وابن زيد: لم يسم أحد قبله بهذا الاسم، واختاره ابن جرير",
+      "en": "None was given that name before: Qatadah, Ibn Jurayj and Ibn Zayd said no one bore this name before him, which Ibn Jarir preferred",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويحتمل: لم نجعل له من قبل مثيلا، فتكون بشارة بكماله، مع أن إبراهيم وموسى ونوحا أفضل منه قطعا",
+      "en": "Or it may mean We made none like him before, as news of his excellence, though Ibrahim, Musa and Nuh were certainly greater",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

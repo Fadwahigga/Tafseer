@@ -1,0 +1,74 @@
+{
+  "id": 2238,
+  "surah": 18,
+  "surah_name_ar": "الكهف",
+  "surah_name_en": "Al-Kahf",
+  "ayahs": "18:98",
+  "ayah_text_ar": "قَالَ هَـٰذَا رَحْمَةٌ مِّن رَّبِّى ۖ فَإِذَا جَآءَ وَعْدُ رَبِّى جَعَلَهُۥ دَكَّآءَ ۖ وَكَانَ وَعْدُ رَبِّى حَقًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 18:98, retrieved 2026-12-11.",
+  "translation_en": "[Dhul-Qarnayn] said, \"This is a mercy from my Lord; but when the promise of my Lord comes [i.e., approaches], He will make it level, and ever is the promise of my Lord true.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا رحمة من ربي | تفسير الكهف (98)",
+  "title_en": "This is a mercy from my Lord | Tafsir of Al-Kahf (98)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/18:98/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 18:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلما فعل هذا الفعل الجميل والأثر الجليل، أضاف النعمة إلى موليها وقال ... أي: من فضله وإحسانه علي ... وهذه حال الخلفاء الصالحين، إذا من الله عليهم بالنعم الجليلة، ازداد شكرهم وإقرارهم ... بخلاف أهل التجبر والتكبر والعلو في الأرض فإن النعم الكبار، تزيدهم أشرا وبطرا ... أي: لخروج يأجوج ومأجوج ... أي: دكه فانهدم، واستوى هو والأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/18:98/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 18:97, 18:98, 18:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "to stop them from spreading evil and corruption on earth. ... means, it will come to pass without a doubt."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما أتم هذا العمل الجليل أضاف النعمة إلى موليها فقال: هذا رحمة من ربي، أي من فضله وإحسانه علي",
+      "en": "Having completed this great work, he credited the blessing to its Giver: this is a mercy from my Lord, from His favour and kindness to me",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: رحمة للناس، إذ صار السد حاجزا يمنع يأجوج ومأجوج من الشر والفساد في الأرض",
+      "en": "Ibn Kathir: a mercy for the people, as the barrier now held Yajuj and Majuj back from spreading evil and corruption on earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه حال الصالحين إذا أنعم الله عليهم ازداد شكرهم، بخلاف المتكبرين فإن النعم الكبار تزيدهم أشرا وبطرا",
+      "en": "Such is the way of righteous rulers: great blessings increase their gratitude, unlike the arrogant, whom great blessings only make more insolent",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا جاء وعد ربي بخروج يأجوج ومأجوج جعله دكاء، أي هدمه فاستوى بالأرض",
+      "en": "When my Lord's promise comes, for Yajuj and Majuj to come out, He will level it, bringing it down flat with the ground",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكان وعد ربي حقا، أي واقعا لا محالة",
+      "en": "And my Lord's promise is ever true: it will come to pass without doubt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
