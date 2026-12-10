@@ -1,0 +1,63 @@
+{
+  "id": 623,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:130",
+  "ayah_text_ar": "وَإِن يَتَفَرَّقَا يُغْنِ ٱللَّهُ كُلًّا مِّن سَعَتِهِۦ ۚ وَكَانَ ٱللَّهُ وَٰسِعًا حَكِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:130, retrieved 2026-12-10.",
+  "translation_en": "But if they separate [by divorce], Allāh will enrich each [of them] from His abundance. And ever is Allāh Encompassing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن يتفرقا يغن الله كلا من سعته | تفسير النساء (130)",
+  "title_en": "If they part, Allah enriches each from His bounty | Tafsir of An-Nisa (130)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:130/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:130",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بطلاق أو فسخ أو خلع أو غير ذلك { يُغْنِ اللَّهُ كُلًّا ْ} من الزوجين { مِنْ سَعَتِهِ ْ} أي: من فضله وإحسانه الواسع الشامل ... فيغني الزوج بزوجة خير له منها، ويغنيها من فضله وإن انقطع نصيبها من زوجها ... أي: يعطي بحكمة، ويمنع لحكمة. فإذا اقتضت حكمته منع بعض عباده من إحسانه، بسبب من العبد لا يستحق معه الإحسان، حرمه عدلا وحكمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:130/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:128, 4:129, 4:130",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is the third case between husband and wife, in which divorce occurs. ... Allah states that if the spouses separate by divorce, then Allah will suffice them by giving him a better wife and her a better husband. ... is: His favor is tremendous, His bounty is enormous and He is All-Wise in all His actions, decisions and commandments."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه الحالة الثالثة بين الزوجين: إذا تعذر الاتفاق فلا بأس بالفراق؛ وإن يتفرقا بطلاق أو فسخ أو خلع، يغن الله كلا من الزوجين من سعته، أي من فضله وإحسانه الواسع الشامل.",
+      "en": "This is the third case between spouses: when agreement is impossible there is no harm in parting; if they separate by divorce, annulment or khul, Allah enriches each of them from His abundance, that is, from His vast and all-embracing bounty and kindness.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيغني الزوج بزوجة خير له منها، ويغنيها من فضله وإن انقطع نصيبها من زوجها، فإن رزقها على المتكفل بأرزاق جميع الخلق، ولعل الله يرزقها زوجا خيرا منه.",
+      "en": "He enriches the husband with a wife better for him than her, and enriches her from His bounty though her share from her husband has ended, for her provision rests with the One who guarantees the provision of all creation, and perhaps Allah will grant her a husband better than him.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان الله واسعا: كثير الفضل واسع الرحمة، وصلت رحمته إلى حيث وصل علمه، ولكنه مع ذلك حكيم يعطي بحكمة ويمنع لحكمة، فإذا اقتضت حكمته منع بعض عباده بسبب منهم، حرمه عدلا وحكمة.",
+      "en": "Allah is All-Encompassing: abundant in bounty and vast in mercy, His mercy reaching wherever His knowledge reaches, yet He is Wise, giving with wisdom and withholding with wisdom; when His wisdom requires withholding from a servant for a cause in him, He denies him in justice and wisdom.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

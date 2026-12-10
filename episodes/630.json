@@ -1,0 +1,62 @@
+{
+  "id": 630,
+  "surah": 4,
+  "surah_name_ar": "النساء",
+  "surah_name_en": "An-Nisa",
+  "ayahs": "4:137",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ ثُمَّ ٱزْدَادُوا۟ كُفْرًا لَّمْ يَكُنِ ٱللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ سَبِيلًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 4:137, retrieved 2026-12-10.",
+  "translation_en": "Indeed, those who have believed then disbelieved, then believed then disbelieved, and then increased in disbelief - never will Allāh forgive them, nor will He guide them to a way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الذين آمنوا ثم كفروا ثم آمنوا ثم كفروا ثم ازدادوا كفرا | تفسير النساء (137)",
+  "title_en": "Those who keep returning to disbelief until they die in it | Tafsir of An-Nisa (137)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/4:137/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 4:137",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإنه بعيد من التوفيق والهداية لأقوم الطريق، وبعيد من المغفرة لكونه أتى بأعظم مانع يمنعه من حصولها ... فإن كفره يكون عقوبة وطبعًا لا يزول كما قال تعالى: { فَلَمَّا زَاغُوا أَزَاغَ اللَّهُ قُلُوبَهُمْ ْ} ... أن العبد لو تكررت منه ثم عاد إلى التوبة، عاد الله له بالمغفرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/4:137/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 4:137, 4:138, 4:139, 4:140",
+      "retrieved": "2026-12-10",
+      "excerpt": "Allah states that whoever embraces the faith, reverts from it, embraces it again, reverts from it and remains on disbelief and increases in it until death, then he will never have a chance to gain accepted repentance after death. ... (and go on increasing in disbelief), \"They remain on disbelief until they die.\" Mujahid said similarly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من تكرر منه الكفر بعد الإيمان، فاهتدى ثم ضل، وأبصر ثم عمي، وآمن ثم كفر واستمر على كفره وازداد منه، فإنه بعيد من التوفيق والهداية، وبعيد من المغفرة لكونه أتى بأعظم مانع يمنعه من حصولها.",
+      "en": "Whoever repeats disbelief after faith, guided then astray, seeing then blind, believing then disbelieving, persisting and increasing in it, is far from success and guidance, and far from forgiveness, having brought the greatest barrier to obtaining it.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس في قوله ثم ازدادوا كفرا: ماتوا على كفرهم؛ فإن كفره يكون عقوبة وطبعا لا يزول، كما قال تعالى: فلما زاغوا أزاغ الله قلوبهم.",
+      "en": "Ibn Abbas said of \"then increased in disbelief\": they died on their disbelief; for his disbelief becomes a punishment and a seal that does not lift, as He said: when they deviated, Allah caused their hearts to deviate.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ودلت الآية أنهم إن لم يزدادوا كفرا بل رجعوا إلى الإيمان فإن الله يغفر لهم ولو تكررت منهم الردة؛ وإذا كان هذا في الكفر فغيره من المعاصي أولى: لو تكررت ثم عاد إلى التوبة عاد الله له بالمغفرة.",
+      "en": "The verse shows that if they do not increase in disbelief but return to faith, Allah forgives them even if their apostasy was repeated; and if this holds for disbelief, lesser sins are more so: if a sin is repeated and he returns to repentance, Allah returns to him with forgiveness.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
