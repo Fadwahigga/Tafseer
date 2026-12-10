@@ -1,0 +1,75 @@
+{
+  "id": 2325,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:75",
+  "ayah_text_ar": "قُلْ مَن كَانَ فِى ٱلضَّلَـٰلَةِ فَلْيَمْدُدْ لَهُ ٱلرَّحْمَـٰنُ مَدًّا ۚ حَتَّىٰٓ إِذَا رَأَوْا۟ مَا يُوعَدُونَ إِمَّا ٱلْعَذَابَ وَإِمَّا ٱلسَّاعَةَ فَسَيَعْلَمُونَ مَنْ هُوَ شَرٌّ مَّكَانًا وَأَضْعَفُ جُندًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:75, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Whoever is in error - let the Most Merciful extend for him an extension [in wealth and time] until, when they see that which they were promised - either punishment [in this world] or the Hour [of resurrection] - they will come to know who is worst in position and weaker in soldiers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فليمدد له الرحمن مدا | تفسير مريم (75)",
+  "title_en": "Let the Most Merciful extend for him | Tafsir of Maryam (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن من كان في الضلالة، بأن رضيها لنفسه، وسعى فيها، فإن الله يمده منها، ويزيده فيها حبا، عقوبة له على اختيارها على الهدى ... بقتل أو غيره ... التي هي باب الجزاء على الأعمال ... ولكن لا يفيدهم هذا العلم شيئا، لأنه لا يمكنهم الرجوع إلى الدنيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that the Most Beneficent will give him respite in that which he is in, until he meets his Lord and his appointed time will have arrived. ... This is in refutation of thier argument about their nice dwellings and splendid places of gathering. ... This is a challenge against the idolators who claim that they were following guidance in what they were doing. ... This is similar to the challenge that Allah mentions about the Jews when He says, ... Likewise, Allah mentioned the challenge that was given to the Christians in Surah Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كان في الضلالة راضيا بها ساعيا فيها، فإن الله يمده فيها ويزيده لها حبا، عقوبة له على اختيارها على الهدى",
+      "en": "Whoever is in error, content with it and pursuing it, Allah extends him in it and increases his love of it, punishing him for choosing it over guidance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يمهله الرحمن فيما هو فيه حتى يلقى ربه ويحين أجله",
+      "en": "Ibn Kathir: the Most Merciful leaves him in what he is in until he meets his Lord and his term arrives",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حتى إذا رأوا ما يوعدون، إما العذاب بقتل أو غيره، وإما الساعة التي هي باب الجزاء على الأعمال",
+      "en": "Until they see what they were promised, either punishment, by killing or otherwise, or the Hour, the gateway to the reckoning of deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فسيعلمون من هو شر مكانا وأضعف جندا، ردا على فخرهم بمساكنهم ومجالسهم، ولكن حين لا ينفعهم العلم",
+      "en": "Then they will know who is worse placed and weaker in forces, an answer to their boast of fine homes and gatherings, but then knowing will not help them",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا تحد للمشركين الذين زعموا أنهم على هدى، كما تحدى اليهود بتمني الموت والنصارى بالمباهلة",
+      "en": "Ibn Kathir: this challenges the idolaters who claimed to be guided, as the Jews were challenged to wish for death and the Christians to the mutual curse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

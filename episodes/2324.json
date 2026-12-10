@@ -1,0 +1,67 @@
+{
+  "id": 2324,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:74",
+  "ayah_text_ar": "وَكَمْ أَهْلَكْنَا قَبْلَهُم مِّن قَرْنٍ هُمْ أَحْسَنُ أَثَـٰثًا وَرِءْيًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:74, retrieved 2026-12-11.",
+  "translation_en": "And how many a generation have We destroyed before them who were better in possessions and [outward] appearance?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هم أحسن أثاثا ورئيا | تفسير مريم (74)",
+  "title_en": "Better in goods and appearance | Tafsir of Maryam (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: متاعا، من أوان وفرش، وبيوت، وزخارف، وأحسن رئيا، أي: أحسن مرأى ومنظرا ... فإذا كان هؤلاء المهلكون أحسن منهم أثاثا ورئيا، ولم يمنعهم ذلك من حلول العقاب بهم، فكيف يكون هؤلاء، وهم أقل منهم وأذل، معتصمين من العذاب ... وعلم من هذا، أن الاستدلال على خير الآخرة بخير الدنيا من أفسد الأدلة، وأنه من طرق الكفار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:73, 19:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "How many nations and generations did We destroy of those who denied (this message) due to their disbelief ... This means that they were better than these present people in wealth, possessions, looks and appearance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكم أهلكنا قبلهم من قرن هم أحسن أثاثا، أي متاعا من أوان وفرش وبيوت، وأحسن رئيا، أي منظرا",
+      "en": "How many generations We destroyed before them with better goods, vessels, furnishings and houses, and a better appearance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كم من أمة أهلكنا بكفرها، كانوا أكثر مالا ومتاعا وأحسن صورا من هؤلاء",
+      "en": "Ibn Kathir: how many nations We destroyed for their disbelief who had more wealth and goods and better looks than these",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا لم يمنع ذلك العقاب عمن هم أحسن منهم، فكيف ينجو هؤلاء وهم أقل منهم وأذل",
+      "en": "If that did not shield those better off from punishment, how will these, lesser and humbler, escape it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعلم أن الاستدلال على خير الآخرة بخير الدنيا من أفسد الأدلة، وهو من طرق الكفار",
+      "en": "So taking worldly comfort as proof of good in the Hereafter is among the most corrupt arguments, a way of the disbelievers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

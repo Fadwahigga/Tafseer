@@ -1,0 +1,74 @@
+{
+  "id": 2350,
+  "surah": 20,
+  "surah_name_ar": "طه",
+  "surah_name_en": "Taha",
+  "ayahs": "20:2",
+  "ayah_text_ar": "مَآ أَنزَلْنَا عَلَيْكَ ٱلْقُرْءَانَ لِتَشْقَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 20:2, retrieved 2026-12-11.",
+  "translation_en": "We have not sent down to you the Qur’ān that you be distressed",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أنزلنا عليك القرآن لتشقى | تفسير طه (2)",
+  "title_en": "Not sent down to bring you distress | Tafsir of Taha (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/20:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 20:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ليس المقصود بالوحي، وإنزال القرآن عليك، وشرع الشريعة، لتشقى بذلك ... وتعجز عنه قوى العاملين ... وإنما الوحي والقرآن والشرع، شرعه الرحيم الرحمن، وجعله موصلا للسعادة والفلاح والفوز، وسهله غاية التسهيل ... وجعله غذاء للقلوب والأرواح، وراحة للأبدان، فتلقته الفطر السليمة والعقول المستقيمة بالقبول والإذعان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/20:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 20:1, 20:2, 20:3, 20:4, 20:5, 20:6, 20:7, 20:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "No, by Allah, He did not make it a thing of distress. Rather, He made it a mercy, a light and a guide to Paradise. ... Rather, whomever Allah gives knowledge to, it is because Allah wants him to have an abundance of good. ... Whomever Allah wants good for, then He gives him the understanding of the religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أنزلنا عليك القرآن لتشقى: لم ينزل الوحي ولم تشرع الشريعة ليشق عليك، ولا بتكليف يعجز عنه العاملون",
+      "en": "We did not send down the Quran to distress you: revelation and law did not come to burden you or impose duties beyond people's strength",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل شرعه الرحمن الرحيم موصلا إلى السعادة والفلاح والفوز، وسهله غاية التسهيل",
+      "en": "Rather the Most Merciful prescribed it as a road to happiness, success and triumph, and made it as easy as can be",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: لا والله ما جعله شقاء، ولكن جعله رحمة ونورا ودليلا إلى الجنة",
+      "en": "Qatadah said: no, by Allah, He did not make it a distress, but a mercy, a light and a guide to Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من آتاه الله العلم فقد أراد به خيرا، وفي الصحيحين: من يرد الله به خيرا يفقهه في الدين",
+      "en": "Ibn Kathir: whoever Allah gives knowledge, He wants good for him; in the Two Sahihs: whoever Allah wants good for, He gives understanding of the religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعله غذاء للقلوب والأرواح وراحة للأبدان، فتلقته الفطر السليمة والعقول المستقيمة بالقبول والإذعان",
+      "en": "He made it nourishment for hearts and souls and rest for bodies, so sound natures and upright minds received it willingly",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

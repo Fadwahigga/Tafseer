@@ -1,0 +1,67 @@
+{
+  "id": 2323,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:73",
+  "ayah_text_ar": "وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَـٰتُنَا بَيِّنَـٰتٍ قَالَ ٱلَّذِينَ كَفَرُوا۟ لِلَّذِينَ ءَامَنُوٓا۟ أَىُّ ٱلْفَرِيقَيْنِ خَيْرٌ مَّقَامًا وَأَحْسَنُ نَدِيًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:73, retrieved 2026-12-11.",
+  "translation_en": "And when Our verses are recited to them as clear evidences, those who disbelieve say to those who believe, \"Which of [our] two parties is best in position and best in association?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أي الفريقين خير مقاما | تفسير مريم (73)",
+  "title_en": "Which party is better placed | Tafsir of Maryam (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: واضحات الدلالة على وحدانية الله وصدق رسله ... قابلوها بضد ما يجب لها، واستهزءوا بها وبمن آمن بها ... وهذا دليل في غاية الفساد، وهو من باب قلب الحقائق، وإلا فكثرة الأموال والأولاد، وحسن المنظر، كثيرا ما يكون سببا لهلاك صاحبه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:73, 19:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means the best houses, with the loftiest levels and the finest Nadiyyan, which are meeting rooms for men to gather and discuss matters. ... How can we be upon falsehood while we are in this manner of successful living"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا تتلى على الكفار آيات الله الواضحة الدالة على وحدانيته وصدق رسله، قابلوها بالاستهزاء بها وبمن آمن بها",
+      "en": "When Allah's clear verses, pointing to His Oneness and His messengers' truth, are recited to the disbelievers, they mock them and those who believe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي الفريقين خير مقاما وأحسن نديا: أحسن بيوتا وأرفع منازل، والندي مجلس الرجال للتشاور",
+      "en": "Which party is better in position and assembly: finer houses and loftier dwellings; the nadi is where men gather to confer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقولون كيف نكون على باطل ونحن في هذه النعمة والرفاهية",
+      "en": "Ibn Kathir: they were saying, how can we be wrong when we are living so well",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا دليل في غاية الفساد وقلب للحقائق، فكثرة المال والولد وحسن المنظر كثيرا ما تكون سببا لهلاك صاحبها",
+      "en": "This is an utterly corrupt argument that turns truth upside down, for much wealth, many children and fine looks often bring their owner's ruin",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

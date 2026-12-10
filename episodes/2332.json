@@ -1,0 +1,67 @@
+{
+  "id": 2332,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:82",
+  "ayah_text_ar": "كَلَّا ۚ سَيَكْفُرُونَ بِعِبَادَتِهِمْ وَيَكُونُونَ عَلَيْهِمْ ضِدًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:82, retrieved 2026-12-11.",
+  "translation_en": "No! They [i.e., those \"gods\"] will deny their worship of them and will be against them opponents [on the Day of Judgement].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلا سيكفرون بعبادتهم | تفسير مريم (82)",
+  "title_en": "They will deny their worship | Tafsir of Maryam (82)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/19:82/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 19:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "ليس الأمر كما يزعمون، لن تكون لهم الآلهة عزًا، بل ستكفر هذه الآلهة في الآخرة بعبادتهم لها ... وتكون عليهم أعوانًا في خصومتهم وتكذيبهم بخلاف ما ظنوه فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:81, 19:82, 19:83, 19:84",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will be in severe opposition and argument. ... This means enemies. ... And when mankind are gathered, they will become their enemies and will deny their worshipping."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلا: ليس الأمر كما يزعمون، لن تكون الآلهة لهم عزا، بل ستكفر في الآخرة بعبادتهم لها",
+      "en": "No: it is not as they claim; their gods will not be their honour, but will deny their worship in the Hereafter",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ويكونون عليهم ضدا، أعوانا عليهم في خصومتهم وتكذيبهم، بخلاف ما ظنوه فيها",
+      "en": "And they will be against them, siding against them in the dispute and denying them, contrary to what they expected",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال السدي: يكونون لهم خصوما أشد الخصومة، وقال الضحاك: أعداء",
+      "en": "As Suddi said they will be their bitter opponents in argument, and ad Dahhak said enemies",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال: وإذا حشر الناس كانوا لهم أعداء وكانوا بعبادتهم كافرين",
+      "en": "As He said: when people are gathered, they will be their enemies and will deny their worship",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

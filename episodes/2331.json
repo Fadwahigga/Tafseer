@@ -1,0 +1,60 @@
+{
+  "id": 2331,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:81",
+  "ayah_text_ar": "وَٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ ءَالِهَةً لِّيَكُونُوا۟ لَهُمْ عِزًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:81, retrieved 2026-12-11.",
+  "translation_en": "And they have taken besides Allāh [false] deities that they would be for them [a source of] honor.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آلهة ليكونوا لهم عزا | تفسير مريم (81)",
+  "title_en": "Gods they hoped would give them honour | Tafsir of Maryam (81)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/19:81/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 19:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "واتخذ المشركون آلهة يعبدونها من دون الله ... لتنصرهم، ويعتزوا بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:81, 19:82, 19:83, 19:84",
+      "retrieved": "2026-12-11",
+      "excerpt": "that they have taken gods besides Allah, so that these gods may be a source of honor and might for them. They think that these gods give them power and make them victorious. ... Then, Allah mentions that the matter is not as they claim, and it will not be as they hope."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واتخذ المشركون آلهة يعبدونها من دون الله، لتنصرهم ويعتزوا بها",
+      "en": "The idolaters took gods to worship besides Allah, hoping they would help them and give them strength",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اتخذوا آلهة من دون الله ليكونوا لهم عزا وقوة، يظنون أنها تنصرهم",
+      "en": "Ibn Kathir: they took gods besides Allah as a source of honour and might, thinking they gave them power and victory",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم بين الله أن الأمر ليس كما زعموا، ولن يكون كما رجوا",
+      "en": "Then Allah shows that it is not as they claim, and will not be as they hope",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

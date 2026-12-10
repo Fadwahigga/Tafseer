@@ -1,0 +1,74 @@
+{
+  "id": 2346,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:96",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ سَيَجْعَلُ لَهُمُ ٱلرَّحْمَـٰنُ وُدًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:96, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who have believed and done righteous deeds - the Most Merciful will appoint for them affection.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سيجعل لهم الرحمن ودا | تفسير مريم (96)",
+  "title_en": "The Most Merciful will grant them love | Tafsir of Maryam (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن وعدهم أنه يجعل لهم ودا، أي: محبة وودادا في قلوب أوليائه، وأهل السماء والأرض ... وإذا كان لهم في القلوب ود تيسر لهم كثير من أمورهم وحصل لهم من الخيرات والدعوات والإرشاد والقبول والإمامة ما حصل ... لأنهم ودوه، فوددهم إلى أوليائه وأحبابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:96, 19:97, 19:98",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, whenever Allah loves a servant of His, He calls Jibril and says, ... Then the dwellers of the heavens love him and he will be given acceptance in the earth. ... deeds that He is pleased with because they are in accordance with the legislation of Muhammad"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وعد الله الذين آمنوا وعملوا الصالحات أن يجعل لهم ودا، أي محبة في قلوب أوليائه وأهل السماء والأرض",
+      "en": "Allah promised those who believe and do good that He will grant them love: affection in the hearts of His friends and the people of heaven and earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: إذا أحب الله عبدا نادى جبريل: إني أحب فلانا فأحبه، فيحبه جبريل وأهل السماء، ثم يوضع له القبول في الأرض",
+      "en": "In the Two Sahihs: when Allah loves a servant He tells Jibril, I love him, so love him; Jibril and the heavens love him, then acceptance is placed for him on earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا كان لهم في القلوب ود تيسرت لهم أمور كثيرة، ونالوا من الدعاء والقبول والإمامة ما نالوا",
+      "en": "When hearts hold love for them, many affairs become easy for them and they gain prayers, acceptance and leadership",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما جعل الله لهم ودا لأنهم أحبوه، فحببهم إلى أوليائه وأحبابه",
+      "en": "Allah gave them love because they loved Him, so He made them beloved to His friends and loved ones",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والعمل الصالح ما يرضاه الله لموافقته شريعة محمد ﷺ",
+      "en": "Ibn Kathir: righteous deeds are those Allah is pleased with because they follow the law brought by Muhammad",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

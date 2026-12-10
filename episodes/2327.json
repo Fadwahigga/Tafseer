@@ -1,0 +1,67 @@
+{
+  "id": 2327,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:77",
+  "ayah_text_ar": "أَفَرَءَيْتَ ٱلَّذِى كَفَرَ بِـَٔايَـٰتِنَا وَقَالَ لَأُوتَيَنَّ مَالًا وَوَلَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:77, retrieved 2026-12-11.",
+  "translation_en": "Then, have you seen he who disbelieved in Our verses and said, \"I will surely be given wealth and children [in the next life]\"?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لأوتين مالا وولدا | تفسير مريم (77)",
+  "title_en": "I will surely be given wealth and children | Tafsir of Maryam (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أفلا تتعجب من حالة هذا الكافر، الذي جمع بين كفره بآيات الله ودعواه الكبيرة، أنه سيؤتى في الآخرة مالا وولدا ... فإنها تشمل كل كافر، زعم أنه على الحق، وأنه من أهل الجنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:77, 19:78, 19:79, 19:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "No, by Allah, I will not pay my debt to you until you disbelieve in Muhammad ... This was also recorded by the two compilers of the Sahihs and other collections as well. ... Verily, if I die and am resurrected, and you come to me, I will also have abundance of wealth and children and I will repay you then."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في الصحيحين عن خباب: كان لي دين على العاص بن وائل، فقال: لا أقضيك حتى تكفر بمحمد، فقلت: لا حتى تموت ثم تبعث",
+      "en": "In the Two Sahihs, Khabbab said al As bin Wail owed him a debt and refused to pay until he disbelieved in Muhammad; he replied not until you die and are raised",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال: إذا مت ثم بعثت جئتني ولي ثم مال وولد فأعطيك، فنزلت: أفرأيت الذي كفر بآياتنا",
+      "en": "He said: when I die and am raised, come to me; I will have wealth and children then and will pay you; so these verses came down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألا تعجب من هذا الكافر، جمع بين الكفر بآيات الله ودعواه الكبيرة أنه سيؤتى في الآخرة مالا وولدا",
+      "en": "Do you not marvel at this disbeliever, who combined rejecting Allah's signs with the grand claim of wealth and children in the Hereafter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والآية وإن نزلت في كافر معين، فهي تشمل كل كافر زعم أنه على الحق وأنه من أهل الجنة",
+      "en": "Though revealed about one disbeliever, the verse covers every disbeliever who claims to be right and among the people of Paradise",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 2338,
+  "surah": 19,
+  "surah_name_ar": "مريم",
+  "surah_name_en": "Maryam",
+  "ayahs": "19:88",
+  "ayah_text_ar": "وَقَالُوا۟ ٱتَّخَذَ ٱلرَّحْمَـٰنُ وَلَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 19:88, retrieved 2026-12-11.",
+  "translation_en": "And they say, \"The Most Merciful has taken [for Himself] a son.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقالوا اتخذ الرحمن ولدا | تفسير مريم (88)",
+  "title_en": "They say the Most Merciful has a son | Tafsir of Maryam (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/19:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 19:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا تقبيح وتشنيع لقول المعاندين الجاحدين، الذين زعموا أن الرحمن اتخذ ولدا ... كقول النصارى: المسيح ابن الله، واليهود: عزير ابن الله، والمشركين: الملائكة بنات الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/19:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 19:88, 19:89, 19:90, 19:91, 19:92, 19:93, 19:94, 19:95",
+      "retrieved": "2026-12-11",
+      "excerpt": "He then begins refuting those who claim that He has a son. Holy is He and far Exalted is He above such description."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا تقبيح وتشنيع لقول المعاندين الذين زعموا أن الرحمن اتخذ ولدا",
+      "en": "This condemns the outrageous claim of the stubborn deniers that the Most Merciful has taken a son",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كقول النصارى: المسيح ابن الله، واليهود: عزير ابن الله، والمشركين: الملائكة بنات الله",
+      "en": "Like the Christians saying the Messiah is the son of God, the Jews saying Uzayr is, and the idolaters saying the angels are His daughters",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعد أن قرر في السورة عبودية عيسى، أخذ في الرد على من زعم أن لله ولدا، تعالى وتقدس عن ذلك",
+      "en": "Ibn Kathir: having established Isa's servanthood in this surah, Allah turns to refuting those who claim He has a son, exalted is He above that",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
