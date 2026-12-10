@@ -1,0 +1,61 @@
+{
+  "id": 1684,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:88",
+  "ayah_text_ar": "فَلَمَّا دَخَلُوا۟ عَلَيْهِ قَالُوا۟ يَـٰٓأَيُّهَا ٱلْعَزِيزُ مَسَّنَا وَأَهْلَنَا ٱلضُّرُّ وَجِئْنَا بِبِضَـٰعَةٍ مُّزْجَىٰةٍ فَأَوْفِ لَنَا ٱلْكَيْلَ وَتَصَدَّقْ عَلَيْنَآ ۖ إِنَّ ٱللَّهَ يَجْزِى ٱلْمُتَصَدِّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:88, retrieved 2026-12-10.",
+  "translation_en": "So when they entered upon him [i.e., Joseph], they said, \"O ʿAzeez, adversity has touched us and our family, and we have come with goods poor in quality, but give us full measure and be charitable to us. Indeed, Allāh rewards the charitable.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتصدق علينا: كيف عاد الإخوة إلى العزيز؟ | تفسير يوسف (88)",
+  "title_en": "Be charitable to us: how the brothers returned | Tafsir of Yusuf (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "متضرعين إليه ... مدفوعة مرغوب عنها لقلتها ... وتصدق علينا بالزيادة عن الواجب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:87, 12:88",
+      "retrieved": "2026-12-10",
+      "excerpt": "because of severe droughts and the scarcity of food"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما دخلوا عليه قالوا متضرعين: يا أيها العزيز مسنا وأهلنا الضر، من شدة الجدب وقلة الطعام.",
+      "en": "When they came before him they said, pleading: O Aziz, hardship has struck us and our family, from severe drought and scarcity of food.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجئنا ببضاعة مزجاة، قليلة مرغوب عنها، فأوف لنا الكيل مع قلة الثمن.",
+      "en": "And we have brought goods of little worth, too scant to be wanted; yet give us full measure despite the small price.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتصدق علينا بالزيادة عن الواجب، إن الله يجزي المتصدقين بثواب الدنيا والآخرة.",
+      "en": "And be charitable to us beyond what is due; Allah rewards the charitable in this world and the next.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

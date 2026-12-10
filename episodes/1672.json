@@ -1,0 +1,62 @@
+{
+  "id": 1672,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:76",
+  "ayah_text_ar": "فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَآءِ أَخِيهِ ثُمَّ ٱسْتَخْرَجَهَا مِن وِعَآءِ أَخِيهِ ۚ كَذَٰلِكَ كِدْنَا لِيُوسُفَ ۖ مَا كَانَ لِيَأْخُذَ أَخَاهُ فِى دِينِ ٱلْمَلِكِ إِلَّآ أَن يَشَآءَ ٱللَّهُ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ وَفَوْقَ كُلِّ ذِى عِلْمٍ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:76, retrieved 2026-12-10.",
+  "translation_en": "So he began [the search] with their bags before the bag of his brother; then he extracted it from the bag of his brother. Thus did We plan for Joseph. He could not have taken his brother within the religion [i.e., law] of the king except that Allāh willed. We raise in degrees whom We will, but over every possessor of knowledge is one [more] knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذلك كدنا ليوسف: وفوق كل ذي علم عليم | تفسير يوسف (76)",
+  "title_en": "Thus We planned for Yusuf: above every learned one | Tafsir of Yusuf (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "مراعاة للحقيقة الواقعة ... لأنه ليس من دينه أن يتملك السارق ... حتى ينتهي العلم إلى عالم الغيب والشهادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:73, 12:74, 12:75, 12:76",
+      "retrieved": "2026-12-10",
+      "excerpt": "for this was not the law of king of Egypt ... Verily, knowledge started from Allah, and from Him the scholars learn, and to Him all knowledge returns."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبدأ المفتش بأوعيتهم قبل وعاء أخيه لتزول الريبة، ثم استخرجها من وعاء أخيه، ولم يقل وجدها أو سرقها، مراعاة للحقيقة.",
+      "en": "The searcher began with their bags before his brother's, to remove suspicion, then drew it out of his brother's bag; it does not say he found it or that he stole it, keeping to the truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كذلك كدنا ليوسف، يسرنا له هذا التدبير إلى أمر غير مذموم، ما كان ليأخذ أخاه في دين الملك، فليس من دينه أن يتملك السارق.",
+      "en": "Thus We planned for Yusuf, easing a means to a blameless end; he could not take his brother under the king's law, which did not make a thief the property of his victim.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نرفع درجات من نشاء بالعلم النافع، وفوق كل ذي علم عليم؛ قال قتادة: حتى ينتهي العلم إلى الله، منه بدأ وإليه يعود.",
+      "en": "We raise in degrees whom We will through useful knowledge, and above every learned one is one more learned; Qatadah said: until knowledge ends with Allah, from whom it began and to whom it returns.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

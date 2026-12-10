@@ -1,0 +1,60 @@
+{
+  "id": 1664,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:68",
+  "ayah_text_ar": "وَلَمَّا دَخَلُوا۟ مِنْ حَيْثُ أَمَرَهُمْ أَبُوهُم مَّا كَانَ يُغْنِى عَنْهُم مِّنَ ٱللَّهِ مِن شَىْءٍ إِلَّا حَاجَةً فِى نَفْسِ يَعْقُوبَ قَضَىٰهَا ۚ وَإِنَّهُۥ لَذُو عِلْمٍ لِّمَا عَلَّمْنَـٰهُ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:68, retrieved 2026-12-10.",
+  "translation_en": "And when they entered from where their father had ordered them, it did not avail them against Allāh at all except [it was] a need [i.e., concern] within the soul of Jacob, which he satisfied. And indeed, he was a possessor of knowledge because of what We had taught him, but most of the people do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا حاجة في نفس يعقوب قضاها | تفسير يوسف (68)",
+  "title_en": "Only a need in Yaqub's soul, which he fulfilled | Tafsir of Yusuf (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهو موجب الشفقة والمحبة للأولاد ... وليس هذا قصورا في علمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:67, 12:68",
+      "retrieved": "2026-12-10",
+      "excerpt": "this precaution will not resist Allah's decision and appointed decree."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما دخلوا من حيث أمرهم أبوهم ما كان ذلك يغني عنهم من الله من شيء.",
+      "en": "When they entered as their father told them, it did not avail them anything against Allah.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إلا حاجة في نفس يعقوب قضاها، وهي موجب الشفقة والمحبة للأولاد، فحصل له بذلك طمأنينة.",
+      "en": "Except a need in Yaqub's soul that he fulfilled, born of a father's tenderness and love for his children, which gave him some peace of mind.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وليس هذا قصورا في علمه، وإنه لذو علم لما علمناه، لا بحوله وقوته، ولكن أكثر الناس لا يعلمون عواقب الأمور.",
+      "en": "This was no shortcoming in his knowledge; he possessed knowledge because We taught him, not by his own power; but most people do not know the outcomes of things.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

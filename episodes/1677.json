@@ -1,0 +1,61 @@
+{
+  "id": 1677,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:81",
+  "ayah_text_ar": "ٱرْجِعُوٓا۟ إِلَىٰٓ أَبِيكُمْ فَقُولُوا۟ يَـٰٓأَبَانَآ إِنَّ ٱبْنَكَ سَرَقَ وَمَا شَهِدْنَآ إِلَّا بِمَا عَلِمْنَا وَمَا كُنَّا لِلْغَيْبِ حَـٰفِظِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:81, retrieved 2026-12-10.",
+  "translation_en": "Return to your father and say, 'O our father, indeed your son has stolen, and we did not testify except to what we knew. And we were not witnesses of the unseen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما كنا للغيب حافظين | تفسير يوسف (81)",
+  "title_en": "We could not guard against the unseen | Tafsir of Yusuf (81)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:81/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:81",
+      "retrieved": "2026-12-10",
+      "excerpt": "ولم يحصل لنا أن نأتيك به ... لأننا رأينا الصواع استخرج من رحله ... لو كنا نعلم الغيب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:80, 12:81, 12:82, 12:83, 12:84, 12:85, 12:86",
+      "retrieved": "2026-12-10",
+      "excerpt": "When they went back to Ya`qub and told him what happened"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم وصاهم بما يقولون لأبيهم: ارجعوا إلى أبيكم فقولوا يا أبانا إن ابنك سرق، وأخذ بسرقته ولم نستطع أن نأتيك به.",
+      "en": "Then he told them what to say to their father: go back and say, father, your son stole, he was taken for it, and we could not bring him back to you.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما شهدنا إلا بما علمنا، لأننا رأينا الصواع استخرج من رحله.",
+      "en": "We testify only to what we know, for we saw the bowl drawn out of his bag.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كنا للغيب حافظين، فلو علمنا الغيب ما حرصنا على ذهابه معنا ولا أعطيناك مواثيقنا.",
+      "en": "And we could not guard against the unseen; had we known the unseen, we would not have pressed to take him or given you our pledges.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

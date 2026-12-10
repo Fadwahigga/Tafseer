@@ -1,0 +1,61 @@
+{
+  "id": 1688,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:92",
+  "ayah_text_ar": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:92, retrieved 2026-12-10.",
+  "translation_en": "He said, \"No blame will there be upon you today. May Allāh forgive you; and He is the most merciful of the merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تثريب عليكم اليوم | تفسير يوسف (92)",
+  "title_en": "No blame on you today | Tafsir of Yusuf (92)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:92/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "كرما وجودا ... فسمح لهم سماحا تاما ... وهذا نهاية الإحسان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:92/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:89, 12:90, 12:91, 12:92",
+      "retrieved": "2026-12-10",
+      "excerpt": "and I will not remind you after today of your error against me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال لهم يوسف كرما وجودا: لا تثريب عليكم اليوم، لا ألومكم ولا أذكركم بخطئكم بعد اليوم.",
+      "en": "Yusuf said to them out of generosity: no blame on you today; I will not reproach you or remind you of your wrong after today.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يغفر الله لكم وهو أرحم الراحمين، فسمح لهم سماحا تاما ودعا لهم بالمغفرة والرحمة.",
+      "en": "May Allah forgive you, and He is the Most Merciful of the merciful; he pardoned them completely and prayed for their forgiveness and mercy.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا نهاية الإحسان الذي لا يتأتى إلا من خواص الخلق وخيار المصطفين.",
+      "en": "This is the height of excellence, possible only for the elite of creation and the best of the chosen.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1690,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:94",
+  "ayah_text_ar": "وَلَمَّا فَصَلَتِ ٱلْعِيرُ قَالَ أَبُوهُمْ إِنِّى لَأَجِدُ رِيحَ يُوسُفَ ۖ لَوْلَآ أَن تُفَنِّدُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:94, retrieved 2026-12-10.",
+  "translation_en": "And when the caravan departed [from Egypt], their father said, \"Indeed, I find the smell of Joseph [and would say that he was alive] if you did not think me weakened in mind.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني لأجد ريح يوسف | تفسير يوسف (94)",
+  "title_en": "I sense the scent of Yusuf | Tafsir of Yusuf (94)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:94/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:94",
+      "retrieved": "2026-12-10",
+      "excerpt": "عن أرض مصر مقبلة إلى أرض فلسطين ... أي: تسخرون مني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:93, 12:94, 12:95",
+      "retrieved": "2026-12-10",
+      "excerpt": "He found his scent from a distance of eight days away!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما فصلت العير من مصر مقبلة إلى فلسطين، شم يعقوب ريح القميص.",
+      "en": "When the caravan left Egypt heading for Palestine, Yaqub caught the scent of the shirt.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: هبت ريح فجاءت بريح القميص، فوجده من مسيرة ثمانية أيام.",
+      "en": "Ibn Abbas said: a wind blew and carried the scent of the shirt, and he sensed it from eight days' journey away.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال: إني لأجد ريح يوسف لولا أن تفندون، تسخرون مني وتزعمون أني أقول من غير شعور.",
+      "en": "He said: I sense the scent of Yusuf, if only you would not call me senile, mocking me and claiming I speak without awareness.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
