@@ -1,0 +1,61 @@
+{
+  "id": 1501,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:28",
+  "ayah_text_ar": "قَالَ يَـٰقَوْمِ أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى رَحْمَةً مِّنْ عِندِهِۦ فَعُمِّيَتْ عَلَيْكُمْ أَنُلْزِمُكُمُوهَا وَأَنتُمْ لَهَا كَـٰرِهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:28, retrieved 2026-12-10.",
+  "translation_en": "He said, \"O my people, have you considered: if I should be upon clear evidence from my Lord while He has given me mercy from Himself but it has been made unapparent to you, should we force it upon you while you are averse to it?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنلزمكموها وأنتم لها كارهون؟ | تفسير هود (28)",
+  "title_en": "Shall we force it on you while you hate it? | Tafsir of Hud (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "أوحى إلي وأرسلني، ومنَّ علي بالهداية ... فلا نقدر على إكراهكم، على ما أمر الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:28",
+      "retrieved": "2026-12-10",
+      "excerpt": "Bayyinah means certainty, a clear matter, and truthful prophethood. ... Thus, you people did not know its importance so you hastily rejected and denied it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال يا قوم أرأيتم إن كنت على بينة من ربي، أي على يقين ونبوة صادقة، وآتاني رحمة من عنده بالوحي والرسالة والهداية.",
+      "en": "He said: my people, have you considered, if I stand on clear proof from my Lord, certainty and true prophethood, and He has given me mercy from Himself, revelation, a message and guidance?",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعميت عليكم، أي خفيت عليكم فلم تهتدوا إليها ولم تعرفوا قدرها فبادرتم إلى ردها وتكذيبها.",
+      "en": "But it has been hidden from you, so you were not guided to it and did not know its worth, and you hastened to reject and deny it.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أنلزمكموها وأنتم لها كارهون؟ لا نقدر على إكراهكم على ما أمر الله، وردكم لا يضرنا ولا يقدح في يقيننا، وإنما يصدكم أنتم عن الحق.",
+      "en": "Shall we force it upon you while you hate it? We cannot compel you to what Allah commanded; your rejection does not harm us or shake our certainty; it only turns you away from the truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

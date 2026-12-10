@@ -1,0 +1,68 @@
+{
+  "id": 1500,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:27",
+  "ayah_text_ar": "فَقَالَ ٱلْمَلَأُ ٱلَّذِينَ كَفَرُوا۟ مِن قَوْمِهِۦ مَا نَرَىٰكَ إِلَّا بَشَرًا مِّثْلَنَا وَمَا نَرَىٰكَ ٱتَّبَعَكَ إِلَّا ٱلَّذِينَ هُمْ أَرَاذِلُنَا بَادِىَ ٱلرَّأْىِ وَمَا نَرَىٰ لَكُمْ عَلَيْنَا مِن فَضْلٍۭ بَلْ نَظُنُّكُمْ كَـٰذِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:27, retrieved 2026-12-10.",
+  "translation_en": "So the eminent among those who disbelieved from his people said, \"We do not see you but as a man like ourselves, and we do not see you followed except by those who are the lowest of us [and] at first suggestion. And we do not see in you over us any merit; rather, we think you are liars.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بماذا رد الملأ على نوح؟ | تفسير هود (27)",
+  "title_en": "How did the chiefs answer Nuh? | Tafsir of Hud (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "أنهم أول من رد دعوة المرسلين ... لأن البشر يتمكن البشر، أن يتلقوا عنه ... وهم في الحقيقة الأشراف ... ما يوجب لهم الجزم التام على صدقه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:25, 11:26, 11:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "the truth is not to be rejected because of the lowly status of those who follow it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فقال الملأ الذين كفروا من قومه أي الأشراف والرؤساء، كما جرت العادة أنهم أول من يرد دعوة المرسلين: ما نراك إلا بشرا مثلنا.",
+      "en": "The disbelieving chiefs of his people, its nobles and leaders, who as usual were the first to reject the messengers' call, said: we see you as nothing but a man like us.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا عندهم مانع من اتباعه، مع أنه هو الصواب، لأن البشر يتمكن البشر أن يتلقوا عنه ويراجعوه بخلاف الملائكة.",
+      "en": "To them this barred following him, though it is exactly right, for people can learn from a human messenger and consult him, unlike an angel.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما نراك اتبعك إلا الذين هم أراذلنا بادي الرأي، أي من غير تفكر؛ والحق لا يرد لضعف أتباعه، وأتباعه هم الأشراف وإن كانوا فقراء، وقال هرقل: هم أتباع الرسل.",
+      "en": "And we see only the lowest of us following you, without thinking; but truth is not rejected for the weakness of its followers, and its followers are the noble ones even if poor; Heraclius said: such are the followers of the messengers.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما نرى لكم علينا من فضل بل نظنكم كاذبين، وكذبوا في قولهم، فقد رأوا من الآيات المؤيدة لنوح ما يوجب الجزم بصدقه.",
+      "en": "We see no merit in you over us; rather we think you are liars; they lied in saying it, for they had seen signs supporting Nuh that required certainty of his truth.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

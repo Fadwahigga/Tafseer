@@ -1,0 +1,61 @@
+{
+  "id": 1504,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:31",
+  "ayah_text_ar": "وَلَآ أَقُولُ لَكُمْ عِندِى خَزَآئِنُ ٱللَّهِ وَلَآ أَعْلَمُ ٱلْغَيْبَ وَلَآ أَقُولُ إِنِّى مَلَكٌ وَلَآ أَقُولُ لِلَّذِينَ تَزْدَرِىٓ أَعْيُنُكُمْ لَن يُؤْتِيَهُمُ ٱللَّهُ خَيْرًا ۖ ٱللَّهُ أَعْلَمُ بِمَا فِىٓ أَنفُسِهِمْ ۖ إِنِّىٓ إِذًا لَّمِنَ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:31, retrieved 2026-12-10.",
+  "translation_en": "And I do not tell you that I have the depositories [containing the provision] of Allāh or that I know the unseen, nor do I tell you that I am an angel, nor do I say of those upon whom your eyes look down that Allāh will never grant them any good. Allāh is most knowing of what is within their souls. Indeed, I would then be among the wrongdoers [i.e., the unjust].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا نفى نوح عن نفسه؟ | تفسير هود (31)",
+  "title_en": "What did Nuh deny claiming for himself? | Tafsir of Hud (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "أني لا أدعي رتبة فوق رتبتي ... غايتي أني رسول الله إليكم ... أن ينبذ فقراء المؤمنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:29, 11:30, 11:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "a group of the people who were considered weak in their social status"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا أقول لكم عندي خزائن الله أدبرها وأعطي من أشاء، ولا أعلم الغيب فأخبركم بسرائركم، ولا أقول إني ملك، أي لا أدعي رتبة فوق رتبتي.",
+      "en": "I do not tell you I hold Allah's treasures to dispose of and give whom I please, nor that I know the unseen to tell you your secrets, nor that I am an angel; I claim no rank above my own.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "غايتي أني رسول الله إليكم أبشركم وأنذركم، وأما ما عدا ذلك فليس بيدي من الأمر شيء.",
+      "en": "My role is only that I am Allah's messenger to you, bringing glad tidings and warning; beyond that, nothing of the matter is in my hands.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا أقول للذين تزدري أعينكم من ضعفاء المؤمنين لن يؤتيهم الله خيرا، الله أعلم بما في أنفسهم، إني إذا لمن الظالمين؛ وفيه تأييس لقومه أن ينبذ فقراء المؤمنين.",
+      "en": "Nor do I say of those your eyes look down on, the weak believers, that Allah will never give them good; Allah knows best what is in their souls; I would then be among the wrongdoers; this cut off his people's hope that he would cast out the poor believers.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

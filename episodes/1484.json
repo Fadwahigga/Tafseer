@@ -1,0 +1,61 @@
+{
+  "id": 1484,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:11",
+  "ayah_text_ar": "إِلَّا ٱلَّذِينَ صَبَرُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ أُو۟لَـٰٓئِكَ لَهُم مَّغْفِرَةٌ وَأَجْرٌ كَبِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:11, retrieved 2026-12-10.",
+  "translation_en": "Except for those who are patient and do righteous deeds; those will have forgiveness and great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الذين استثناهم الله من اليأس والفخر؟ | تفسير هود (11)",
+  "title_en": "Whom did Allah exempt from despair and boasting? | Tafsir of Hud (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:11",
+      "retrieved": "2026-12-10",
+      "excerpt": "وهم الذين صبروا أنفسهم عند الضراء فلم ييأسوا، وعند السراء فلم يبطروا ... وعملوا الصالحات من واجبات ومستحبات ... يزول بها عنهم كل محذور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:10, 11:11, 11:7, 11:8, 11:9",
+      "retrieved": "2026-12-10",
+      "excerpt": "A deed cannot be considered a good deed until it is done sincerely for Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذه طبيعة الإنسان من حيث هو، إلا من وفقه الله وأخرجه من هذا الخلق الذميم، إلا الذين صبروا أنفسهم عند الضراء فلم ييأسوا وعند السراء فلم يبطروا.",
+      "en": "Such is human nature as it is, except for those Allah grants success and brings out of this blameworthy trait: those who are patient, who do not despair in hardship nor grow insolent in ease.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعملوا الصالحات من واجبات ومستحبات، والعمل لا يكون صالحا حتى يكون خالصا لله موافقا لشرع رسوله.",
+      "en": "And who do righteous deeds, obligatory and voluntary; and no deed is righteous until it is done sincerely for Allah and in line with His Messenger's Law.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولئك لهم مغفرة لذنوبهم يزول بها عنهم كل محذور، وأجر كبير وهو الفوز بجنات النعيم التي فيها ما تشتهيه الأنفس وتلذ الأعين.",
+      "en": "Those will have forgiveness for their sins, removing every fear from them, and a great reward: winning the gardens of bliss, holding all that souls desire and eyes delight in.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1503,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:30",
+  "ayah_text_ar": "وَيَـٰقَوْمِ مَن يَنصُرُنِى مِنَ ٱللَّهِ إِن طَرَدتُّهُمْ ۚ أَفَلَا تَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:30, retrieved 2026-12-10.",
+  "translation_en": "And O my people, who would protect me from Allāh if I drove them away? Then will you not be reminded?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من ينصرني من الله إن طردتهم؟ | تفسير هود (30)",
+  "title_en": "Who would save me from Allah if I drove them away? | Tafsir of Hud (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:30",
+      "retrieved": "2026-12-10",
+      "excerpt": "فإن طردهم موجب للعذاب والنكال ... ما هو الأنفع لكم والأصلح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:29, 11:30, 11:31",
+      "retrieved": "2026-12-10",
+      "excerpt": "Does not Allah know best those who are grateful"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويا قوم من ينصرني من الله إن طردتهم؟ أي من يمنعني من عذابه، فإن طردهم موجب للعذاب والنكال الذي لا يمنعه من دون الله مانع.",
+      "en": "My people, who would help me against Allah if I drove them away? Who would shield me from His punishment, for driving them away would bring a punishment none besides Allah could prevent.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفلا تذكرون ما هو الأنفع لكم والأصلح وتدبرون الأمور؟",
+      "en": "Will you not then reflect on what is most beneficial and best for you, and think matters through?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالله يبتلي بعض الناس ببعض ليقولوا: أهؤلاء من الله عليهم من بيننا؟ أليس الله بأعلم بالشاكرين؛ فالفضل بالإيمان والشكر لا بالمال والجاه.",
+      "en": "Allah tests people by one another so they say: are these the ones Allah favoured from among us? Does Allah not know best the grateful? Merit lies in faith and thankfulness, not wealth and status.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1485,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:12",
+  "ayah_text_ar": "فَلَعَلَّكَ تَارِكٌۢ بَعْضَ مَا يُوحَىٰٓ إِلَيْكَ وَضَآئِقٌۢ بِهِۦ صَدْرُكَ أَن يَقُولُوا۟ لَوْلَآ أُنزِلَ عَلَيْهِ كَنزٌ أَوْ جَآءَ مَعَهُۥ مَلَكٌ ۚ إِنَّمَآ أَنتَ نَذِيرٌ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ وَكِيلٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:12, retrieved 2026-12-10.",
+  "translation_en": "Then would you possibly leave [out] some of what is revealed to you, or is your breast constrained by it because they say, \"Why has there not been sent down to him a treasure or come with him an angel?\" But you are only a warner. And Allāh is Disposer of all things.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلعلك تارك بعض ما يوحى إليك: كيف ثبت الله نبيه؟ | تفسير هود (12)",
+  "title_en": "Might you leave part of the revelation for their taunts? | Tafsir of Hud (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:12",
+      "retrieved": "2026-12-10",
+      "excerpt": "أن قولهم يؤثر فيك، ويصدك عما أنت عليه ... فإن هذا القول ناشئ من تعنت، وظلم، وعناد ... فهو الوكيل عليهم، يحفظ أعمالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:12, 11:13, 11:14",
+      "retrieved": "2026-12-10",
+      "excerpt": "comforted the worries that the polytheists were causing him ... the previous Messengers were rejected and harmed, yet they were patient until the help of Allah came to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول تعالى مسليا لنبيه عن تكذيب المكذبين: فلعلك تارك بعض ما يوحى إليك وضائق به صدرك؟ أي لا ينبغي لمثلك أن يؤثر فيه قولهم ويصده عما هو عليه.",
+      "en": "Allah consoles His Prophet over the deniers' rejection: might you leave some of what is revealed to you, your chest straitened by it? It does not befit one like you that their words affect you and turn you from your course.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أن يقولوا لولا أنزل عليه كنز أو جاء معه ملك، وهذا القول ناشئ من تعنت وظلم وعناد وجهل بمواقع الحجج، كقولهم: ما لهذا الرسول يأكل الطعام ويمشي في الأسواق.",
+      "en": "Because they say: why has no treasure been sent down to him or an angel come with him? A saying born of obstinacy, wrong, stubbornness and ignorance of where proofs lie, like their saying: what is this messenger who eats food and walks in the markets?",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنما أنت نذير ولك أسوة بإخوانك من الرسل قبلك، فقد كذبوا وأوذوا فصبروا حتى أتاهم نصر الله؛ والله على كل شيء وكيل، يحفظ أعمالهم ويجازيهم بها.",
+      "en": "You are only a warner, and you have an example in your brothers the messengers before you, who were denied and harmed yet were patient until Allah's help came; and Allah is Guardian over all things, recording their deeds and repaying them.",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

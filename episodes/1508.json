@@ -1,0 +1,61 @@
+{
+  "id": 1508,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:35",
+  "ayah_text_ar": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ ۖ قُلْ إِنِ ٱفْتَرَيْتُهُۥ فَعَلَىَّ إِجْرَامِى وَأَنَا۠ بَرِىٓءٌ مِّمَّا تُجْرِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:35, retrieved 2026-12-10.",
+  "translation_en": "Or do they say [about Prophet Muḥammad (ﷺ)], \"He invented it\"? Say, \"If I have invented it, then upon me is [the consequence of] my crime; but I am innocent of what [crimes] you commit.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن افتريته فعلي إجرامي: لمن الخطاب؟ | تفسير هود (35)",
+  "title_en": "If I invented it, mine is the crime: who is addressed? | Tafsir of Hud (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "هذا الضمير محتمل أن يعود إلى نوح ... فإنهم يعلمون أنه لم يقرأ ولم يكتب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:35",
+      "retrieved": "2026-12-10",
+      "excerpt": "This is presented in the middle of the story to affirm the story itself. ... knows better the punishment of Allah for one who lies on Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم يقولون افتراه؟ يحتمل أن الضمير يعود إلى نوح وأن قومه قالوا: افترى على الله، فأمره أن يقول: إن افتريته فعلي إجرامي، كل عليه وزره.",
+      "en": "Or do they say he invented it? This may refer to Nuh, his people saying he invented lies about Allah, and He told him to say: if I invented it, my crime is upon me; each bears his own burden.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويحتمل أنها اعتراض في أثناء القصة لتقرير صدق النبي محمد، كأن الله يقول: أم يقول هؤلاء المعاندون إنه افترى هذه القصة؟",
+      "en": "Or it may be an interjection in the middle of the story to confirm the truth of the Prophet Muhammad, as if Allah says: or do these stubborn ones claim he invented this story?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من أعجب الأقوال، فهم يعلمون أنه لم يقرأ ولم يكتب ولم يرحل لدراسة كتب أهل الكتاب؛ قل إن افتريته فعلي ذنبي، وأنا بريء مما تجرمون، وهو أعلم بعقوبة من كذب على الله.",
+      "en": "This is a most astonishing claim, for they know he neither read nor wrote nor travelled to study the scriptures; say: if I invented it, the sin is mine, and I am innocent of your crimes; he knows best the punishment of one who lies about Allah.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

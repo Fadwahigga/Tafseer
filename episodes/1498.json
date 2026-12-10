@@ -1,0 +1,61 @@
+{
+  "id": 1498,
+  "surah": 11,
+  "surah_name_ar": "هود",
+  "surah_name_en": "Hud",
+  "ayahs": "11:25",
+  "ayah_text_ar": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 11:25, retrieved 2026-12-10.",
+  "translation_en": "And We had certainly sent Noah to his people, [saying], \"Indeed, I am to you a clear warner",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بماذا بدأ نوح دعوة قومه؟ | تفسير هود (25)",
+  "title_en": "How did Nuh begin his call to his people? | Tafsir of Hud (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/11:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 11:25",
+      "retrieved": "2026-12-10",
+      "excerpt": "يدعوهم إلى الله وينهاهم عن الشرك ... بيانا زال به الإشكال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/11:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:25, 11:26, 11:27",
+      "retrieved": "2026-12-10",
+      "excerpt": "He was the first Messenger whom Allah sent to the people of the earth who were polytheists involved in worshipping idols. ... to openly warn you against facing Allah's punishment if you continue worshipping other than Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أرسلنا نوحا أول المرسلين إلى قومه، وكانوا أول أهل الأرض مشركين يعبدون الأصنام، يدعوهم إلى الله وينهاهم عن الشرك.",
+      "en": "We sent Nuh, the first of the messengers, to his people, the first people on earth to associate partners with Allah and worship idols, calling them to Allah and forbidding them idolatry.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال لهم: إني لكم نذير مبين، أي بينت لكم ما أنذرتكم به بيانا زال به الإشكال.",
+      "en": "He said to them: I am a clear warner to you, making plain what I warn you of, with a clarity that removes all confusion.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أنذركم صراحة عذاب الله إن استمررتم على عبادة غيره، فهذه أول دعوة الرسل: إخلاص العبادة لله والتحذير من الشرك.",
+      "en": "I warn you plainly of Allah's punishment if you continue worshipping other than Him; this is the first call of the messengers: devoting worship to Allah alone and warning against idolatry.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
