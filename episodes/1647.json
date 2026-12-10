@@ -1,0 +1,61 @@
+{
+  "id": 1647,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:51",
+  "ayah_text_ar": "قَالَ مَا خَطْبُكُنَّ إِذْ رَٰوَدتُّنَّ يُوسُفَ عَن نَّفْسِهِۦ ۚ قُلْنَ حَـٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ ۚ قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ ٱلْـَٔـٰنَ حَصْحَصَ ٱلْحَقُّ أَنَا۠ رَٰوَدتُّهُۥ عَن نَّفْسِهِۦ وَإِنَّهُۥ لَمِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:51, retrieved 2026-12-10.",
+  "translation_en": "Said [the king to the women], \"What was your condition when you sought to seduce Joseph?\" They said, \"Perfect is Allāh! We know about him no evil.\" The wife of al-ʿAzeez said, \"Now the truth has become evident. It was I who sought to seduce him, and indeed, he is of the truthful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الآن حصحص الحق: كيف ظهرت براءة يوسف؟ | تفسير يوسف (51)",
+  "title_en": "Now the truth is out: how Yusuf's innocence appeared | Tafsir of Yusuf (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:51",
+      "retrieved": "2026-12-10",
+      "excerpt": "فهل رأيتن منه ما يريب ... فحينئذ زال السبب الذي تنبني عليه التهمة ... في أقواله وبراءته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:50, 12:51, 12:52, 12:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "or the truth is manifest to all, according to Ibn `Abbas, Mujahid and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأحضرهن الملك وقال: ما خطبكن إذ راودتن يوسف عن نفسه؟ هل رأيتن منه ما يريب؟",
+      "en": "The king summoned them and said: what was your affair when you sought to seduce Yusuf? Did you see anything suspicious from him?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قلن حاش لله ما علمنا عليه من سوء، لا قليل ولا كثير، فزال السبب الذي تبنى عليه التهمة.",
+      "en": "They said: Allah forbid! We know no evil of him, little or much; so the ground for the accusation fell away.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالت امرأة العزيز: الآن حصحص الحق، ظهر وتبين، أنا راودته عن نفسه وإنه لمن الصادقين في أقواله وبراءته.",
+      "en": "The Aziz's wife said: now the truth has come out and become clear; I sought to seduce him, and he is truthful in his words and his innocence.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

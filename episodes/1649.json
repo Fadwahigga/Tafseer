@@ -1,0 +1,68 @@
+{
+  "id": 1649,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:53",
+  "ayah_text_ar": "۞ وَمَآ أُبَرِّئُ نَفْسِىٓ ۚ إِنَّ ٱلنَّفْسَ لَأَمَّارَةٌۢ بِٱلسُّوٓءِ إِلَّا مَا رَحِمَ رَبِّىٓ ۚ إِنَّ رَبِّى غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:53, retrieved 2026-12-10.",
+  "translation_en": "And I do not acquit myself. Indeed, the soul is a persistent enjoiner of evil, except those upon which my Lord has mercy. Indeed, my Lord is Forgiving and Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن النفس لأمارة بالسوء: من قائل هذا؟ | تفسير يوسف (53)",
+  "title_en": "The soul commands evil: who said these words? | Tafsir of Yusuf (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "من المراودة والهمِّ، والحرص الشديد، والكيد في ذلك ... فإنها مركب الشيطان، ومنها يدخل على الإنسان ... فذلك ليس من النفس، بل من فضل الله ورحمته بعبده ... ويوسف إذ ذاك في السجن لم يحضر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:50, 12:51, 12:52, 12:53",
+      "retrieved": "2026-12-10",
+      "excerpt": "it was also preferred by Imam Abu Al-`Abbas Ibn Taymiyyah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما كان في كلامها نوع تزكية لنفسها استدركت فقالت: وما أبرئ نفسي من المراودة والهم والكيد.",
+      "en": "Since her words carried some self-justification, she corrected herself: and I do not acquit myself of the seduction, the desire and the scheming.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن النفس لأمارة بالسوء، كثيرة الأمر لصاحبها بالفاحشة وسائر الذنوب، فإنها مركب الشيطان ومنها يدخل على الإنسان.",
+      "en": "The soul constantly commands evil, urging its owner to indecency and all sins, for it is Satan's mount and his way into a person.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا ما رحم ربي فنجاه من نفسه الأمارة حتى صارت مطمئنة، فذلك من فضل الله لا من النفس، إن ربي غفور لمن تاب، رحيم بقبول توبته.",
+      "en": "Except whom my Lord has mercy on, saving him from his commanding soul until it is at peace; that is Allah's favour, not the soul's; my Lord forgives whoever repents and is merciful in accepting it.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والصواب أن هذا من قول امرأة العزيز لا من قول يوسف، فإن السياق في كلامها ويوسف إذ ذاك في السجن لم يحضر؛ واختاره ابن تيمية.",
+      "en": "The correct view is that these are the words of the Aziz's wife, not Yusuf, for the context is her speech and Yusuf was still in prison, not present; Ibn Taymiyyah preferred this view.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

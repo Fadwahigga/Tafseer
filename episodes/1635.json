@@ -1,0 +1,61 @@
+{
+  "id": 1635,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:39",
+  "ayah_text_ar": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:39, retrieved 2026-12-10.",
+  "translation_en": "O [my] two companions of prison, are separate lords better or Allāh, the One, the Prevailing?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أأرباب متفرقون خير أم الله الواحد القهار؟ | تفسير يوسف (39)",
+  "title_en": "Are many lords better, or Allah, the One, the Prevailing? | Tafsir of Yusuf (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:39",
+      "retrieved": "2026-12-10",
+      "excerpt": "أرباب عاجزة ضعيفة لا تنفع ولا تضر ... في ذاته وصفاته وأفعاله ... فما شاء كان وما لم يشأ لم يكن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:39, 12:40",
+      "retrieved": "2026-12-10",
+      "excerpt": "to Whose grace and infinite kingdom everything and everyone has submitted in humiliation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم صرح لهما بالدعوة: يا صاحبي السجن أأرباب متفرقون، عاجزة ضعيفة لا تنفع ولا تضر، من أشجار وأحجار وأموات.",
+      "en": "Then he made his call plain: my two prison companions, are many separate lords, weak and helpless, neither benefiting nor harming, trees, stones and dead men...",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "خير أم الله الواحد في ذاته وصفاته وأفعاله، فلا شريك له في شيء من ذلك؟",
+      "en": "...better, or Allah, One in His essence, attributes and acts, with no partner in any of them?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "القهار الذي انقادت الأشياء لقهره وسلطانه، فما شاء كان وما لم يشأ لم يكن، وقد ذل كل شيء لعزته وملكه.",
+      "en": "The Prevailing, to whose might and authority all things submit: what He wills is, and what He does not will is not; everything is humbled before His might and dominion.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

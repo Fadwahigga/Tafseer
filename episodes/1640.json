@@ -1,0 +1,68 @@
+{
+  "id": 1640,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:44",
+  "ayah_text_ar": "قَالُوٓا۟ أَضْغَـٰثُ أَحْلَـٰمٍ ۖ وَمَا نَحْنُ بِتَأْوِيلِ ٱلْأَحْلَـٰمِ بِعَـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:44, retrieved 2026-12-10.",
+  "translation_en": "They said, \"[It is but] a mixture of false dreams, and we are not learned in the interpretation of dreams.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أضغاث أحلام: لماذا عجز الملأ عن التعبير؟ | تفسير يوسف (44)",
+  "title_en": "A jumble of dreams: why the nobles failed to interpret | Tafsir of Yusuf (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:44",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي أحلام لا حاصل لها، ولا لها تأويل ... فجمعوا بين الجهل والجزم ... وهذا أيضا من لطف الله بيوسف ... وهذا نظير إظهار الله فضل آدم على الملائكة بالعلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:43, 12:44, 12:45, 12:46, 12:47, 12:48, 12:49",
+      "retrieved": "2026-12-10",
+      "excerpt": "They did not know its interpretation and as an excuse, they said"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لم يعرفوا تأويلها فاعتذروا وقالوا: أضغاث أحلام، أحلام لا حاصل لها ولا تأويل، وما نحن بتأويل الأحلام بعالمين.",
+      "en": "Not knowing its meaning, they made an excuse: a jumble of dreams, meaningless and without interpretation, and we are not learned in interpreting dreams.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجمعوا بين الجهل والجزم والإعجاب بالنفس، إذ لم يقولوا: لا نعلم تأويلها.",
+      "en": "So they combined ignorance with certainty and self-regard, for they did not simply say: we do not know its meaning.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا من لطف الله بيوسف، فلو عبرها ابتداء لم يكن لها ذلك الموقع، فلما عجزوا ثم عبرها وقعت عندهم موقعا عظيما.",
+      "en": "This was Allah's subtle kindness to Yusuf: had he read it first it would not have had such effect; once they failed and then he read it, it struck them deeply.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونظيره إظهار فضل آدم على الملائكة بالعلم بعد أن سألهم فلم يعلموا.",
+      "en": "Its like is how Allah showed Adam's virtue over the angels through knowledge, after He asked them and they did not know.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

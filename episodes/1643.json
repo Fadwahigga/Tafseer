@@ -1,0 +1,61 @@
+{
+  "id": 1643,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:47",
+  "ayah_text_ar": "قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَأَبًا فَمَا حَصَدتُّمْ فَذَرُوهُ فِى سُنۢبُلِهِۦٓ إِلَّا قَلِيلًا مِّمَّا تَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:47, retrieved 2026-12-10.",
+  "translation_en": "[Joseph] said, \"You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فذروه في سنبله: كيف دبر يوسف السنين الخصبة؟ | تفسير يوسف (47)",
+  "title_en": "Leave it in the ear: how Yusuf managed the good years | Tafsir of Yusuf (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:47",
+      "retrieved": "2026-12-10",
+      "excerpt": "والسنبلات هي أعظم الأقوات وأفضلها ... فجمع لهم في تأويلها بين التعبير والإشارة لما يفعلونه ... لأنه أبقى له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:43, 12:44, 12:45, 12:46, 12:47, 12:48, 12:49",
+      "retrieved": "2026-12-10",
+      "excerpt": "Stay away from extravagance"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فعبر البقرات السمان والسنبلات الخضر بسبع سنين مخصبات، والعجاف واليابسات بسنين مجدبات، لأن البقر يحرث عليها والسنبل أفضل الأقوات.",
+      "en": "He read the fat cows and green ears as seven fertile years, and the lean and dry as years of drought, for cattle plough the land and grain is the finest of foods.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فجمع لهم بين التعبير والإرشاد لما يفعلونه: تزرعون سبع سنين دأبا، متتابعات.",
+      "en": "So he combined the interpretation with guidance on what to do: you will sow for seven consecutive years.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما حصدتم فذروه في سنبله لأنه أبقى له، إلا قليلا مما تأكلون، فقللوا الأكل وابتعدوا عن الإسراف ليكثر ما تدخرون.",
+      "en": "And what you harvest, leave in its ears, for it keeps better, except a little that you eat; eat sparingly and avoid waste, so that your store is large.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

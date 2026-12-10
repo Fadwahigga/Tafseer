@@ -1,0 +1,62 @@
+{
+  "id": 1652,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:56",
+  "ayah_text_ar": "وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِى ٱلْأَرْضِ يَتَبَوَّأُ مِنْهَا حَيْثُ يَشَآءُ ۚ نُصِيبُ بِرَحْمَتِنَا مَن نَّشَآءُ ۖ وَلَا نُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:56, retrieved 2026-12-10.",
+  "translation_en": "And thus We established Joseph in the land to settle therein wherever he willed. We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكذلك مكنا ليوسف في الأرض | تفسير يوسف (56)",
+  "title_en": "Thus We established Yusuf in the land | Tafsir of Yusuf (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:56",
+      "retrieved": "2026-12-10",
+      "excerpt": "أي: بهذه الأسباب والمقدمات المذكورة ... ويوسف عليه السلام من سادات المحسنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:56, 12:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "He used to move about freely in the land after being imprisoned, suffering from hardship and the disgrace of slavery. ... We did not let the patience of Yusuf ... The king of Egypt embraced Islam at the hands of Yusuf, peace be upon him, according to Mujahid."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكذلك بهذه الأسباب مكنا ليوسف في الأرض يتبوأ منها حيث يشاء، يتصرف فيها بعد السجن والضيق والرق.",
+      "en": "Thus, by these means, We established Yusuf in the land, settling wherever he wished in it, moving freely after prison, hardship and slavery.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نصيب برحمتنا من نشاء، فلم يضع الله صبر يوسف على أذى إخوته والسجن، بل جازاه بالنصر والتمكين.",
+      "en": "We touch with Our mercy whom We will; Allah did not let Yusuf's patience with his brothers' harm and with prison be lost, but rewarded him with victory and authority.",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا نضيع أجر المحسنين، ويوسف من سادات المحسنين، فله في الدنيا حسنة وفي الآخرة حسنة؛ وقال مجاهد: أسلم الملك على يديه.",
+      "en": "We do not waste the reward of those who do good, and Yusuf was among the foremost of them, with good in this world and the next; Mujahid said the king embraced Islam at his hands.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

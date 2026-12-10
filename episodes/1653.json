@@ -1,0 +1,61 @@
+{
+  "id": 1653,
+  "surah": 12,
+  "surah_name_ar": "يوسف",
+  "surah_name_en": "Yusuf",
+  "ayahs": "12:57",
+  "ayah_text_ar": "وَلَأَجْرُ ٱلْـَٔاخِرَةِ خَيْرٌ لِّلَّذِينَ ءَامَنُوا۟ وَكَانُوا۟ يَتَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 12:57, retrieved 2026-12-10.",
+  "translation_en": "And the reward of the Hereafter is better for those who believed and were fearing Allāh.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولأجر الآخرة خير | تفسير يوسف (57)",
+  "title_en": "The reward of the Hereafter is better | Tafsir of Yusuf (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/12:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 12:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "من أجر الدنيا ... لمن جمع بين التقوى والإيمان ... فبالتقوى تترك الأمور المحرمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/12:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 12:56, 12:57",
+      "retrieved": "2026-12-10",
+      "excerpt": "is much greater, subs- tantial and honored than the authority He gave him in this life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولأجر الآخرة خير من أجر الدنيا، فما أعده الله ليوسف في الآخرة أعظم مما أعطاه من الملك.",
+      "en": "The reward of the Hereafter is better than that of this world; what Allah prepared for Yusuf in the Hereafter is greater than the power He gave him here.",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "للذين آمنوا وكانوا يتقون، لمن جمع بين الإيمان والتقوى.",
+      "en": "For those who believed and were mindful of Allah: those who joined faith with piety.",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبالتقوى تترك المحرمات كبيرها وصغيرها، وبالإيمان التام يصدق القلب وتتبعه أعمال القلوب والجوارح.",
+      "en": "Through piety the forbidden is left, great and small; and through complete faith the heart affirms, followed by the deeds of the heart and limbs.",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
