@@ -1,0 +1,67 @@
+{
+  "id": 5275,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:4",
+  "ayah_text_ar": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:4, retrieved 2026-12-12.",
+  "translation_en": "And indeed, you are of a great moral character.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنك لعلى خلق عظيم | تفسير القلم (4)",
+  "title_en": "An exalted character | Tafsir of Al-Qalam (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "سهلًا لينا، قريبًا من الناس، مجيبًا لدعوة من دعاه، قاضيًا لحاجة من استقضاه ... ويعفو عن مسيئهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "Verily, the character of the Messenger of Allah ... Imam Muslim recorded it in his Sahih ... I served the Messenger of Allah ... for ten years, and he never said a word of displeasure to me ... I have only been sent to perfect righteous behavior."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت عائشة: كان خلقه القرآن، رواه مسلم",
+      "en": "Aishah said: his character was the Quran; Muslim recorded it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: خدمت رسول الله عشر سنين فما قال لي أف قط",
+      "en": "Ibn Kathir: in the two Sahihs, Anas said: I served the Messenger ten years and he never once said uff to me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان سهلا لينا، قريبا من الناس، يجيب من دعاه، ويقضي حاجة من سأله، ويعفو عن مسيئهم",
+      "en": "He was easy and gentle, close to people, answering whoever called, meeting the needs of whoever asked, pardoning the wrongdoer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي حديث عند أحمد: إنما بعثت لأتمم صالح الأخلاق",
+      "en": "In a hadith recorded by Ahmad: I was sent only to perfect good character",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

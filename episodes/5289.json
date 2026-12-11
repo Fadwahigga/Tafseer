@@ -1,0 +1,60 @@
+{
+  "id": 5289,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:18",
+  "ayah_text_ar": "وَلَا يَسْتَثْنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:18, retrieved 2026-12-12.",
+  "translation_en": "Without making exception.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا يستثنون | تفسير القلم (18)",
+  "title_en": "Without saying if Allah wills | Tafsir of Al-Qalam (18)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/68:18/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 68:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "ليقطعُنَّ ثمار حديقتهم مبكِّرين في الصباح ... ولم يقولوا: إن شاء الله. ... فلا يَطْعَم منها غيرهم من المساكين ونحوهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:29, 68:30, 68:31, 68:32, 68:33, 68:34, 68:35, 68:36, 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "Therefore, Allah broke their vow."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حلفوا ليقطعن ثمار حديقتهم مبكرين، ولم يقولوا: إن شاء الله",
+      "en": "They swore to cut their garden's fruit early, and did not say: if Allah wills",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فلا يطعم منها غيرهم من المساكين",
+      "en": "So that no poor person would eat of it but them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فحنث الله أيمانهم",
+      "en": "Ibn Kathir: so Allah broke their oath",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

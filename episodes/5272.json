@@ -1,0 +1,60 @@
+{
+  "id": 5272,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:1",
+  "ayah_text_ar": " نٓ ۚ وَٱلْقَلَمِ وَمَا يَسْطُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:1, retrieved 2026-12-12.",
+  "translation_en": "Nūn. By the pen and what they inscribe,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ن والقلم وما يسطرون | تفسير القلم (1)",
+  "title_en": "By the pen | Tafsir of Al-Qalam (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "يقسم تعالى بالقلم، وهو اسم جنس شامل للأقلام، التي تكتب بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:1, 68:2, 68:3, 68:4, 68:5, 68:6, 68:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "alerting His creatures to what He has favored them with by teaching them the skill of writing, through which knowledge is attained. ... what they write. ... Verily, the first of what Allah created was the Pen, and He said to it ... Hasan Sahih, Gharib."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقسم بالقلم، اسم جنس للأقلام التي تكتب بها العلوم",
+      "en": "He swears by the pen, a name for all pens with which knowledge is written",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قسم وتنبيه على نعمة تعليم الكتابة التي تنال بها العلوم، وما يسطرون: ما يكتبون، عن ابن عباس ومجاهد وقتادة",
+      "en": "Ibn Kathir: an oath drawing attention to the blessing of writing, through which knowledge is gained; what they inscribe means what they write, per Ibn Abbas, Mujahid and Qatadah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحديث: إن أول ما خلق الله القلم فقال له اكتب، قال الترمذي: حسن صحيح غريب",
+      "en": "And the hadith: the first thing Allah created was the Pen, and He told it to write; at-Tirmidhi graded it hasan sahih gharib",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

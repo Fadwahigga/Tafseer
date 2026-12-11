@@ -1,0 +1,60 @@
+{
+  "id": 5269,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:28",
+  "ayah_text_ar": "قُلْ أَرَءَيْتُمْ إِنْ أَهْلَكَنِىَ ٱللَّهُ وَمَن مَّعِىَ أَوْ رَحِمَنَا فَمَن يُجِيرُ ٱلْكَـٰفِرِينَ مِنْ عَذَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:28, retrieved 2026-12-12.",
+  "translation_en": "Say, [O Muḥammad], \"Have you considered: whether Allāh should cause my death and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن أهلكني الله ومن معي | تفسير الملك (28)",
+  "title_en": "If Allah should destroy me | Tafsir of Al-Mulk (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "ينتظرون هلاكه، ويتربصون به ريب المنون ... فمن يجيركم من عذاب أليم قد تحتم وقوعه بكم؟ ... فإذًا، تعبكم وحرصكم على هلاكي غير مفيدة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:28, 67:29, 67:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "save yourselves, for verily, there is nothing that can rescue you from Allah except repentance, turning to Him for forgiveness and returning to His religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كانوا يتربصون هلاك النبي، فأمر أن يقول: لو أهلكني الله ومن معي فمن يجيركم من العذاب؟",
+      "en": "They waited for the Prophet's ruin, so he was told to say: if Allah destroys me and those with me, who will shield you from the punishment?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنقذوا أنفسكم، فلا منجى لكم من الله إلا التوبة والرجوع إلى دينه",
+      "en": "Ibn Kathir: save yourselves, for nothing rescues you from Allah except repentance and returning to His religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتعبكم وحرصكم على هلاكي لا يفيدكم شيئا",
+      "en": "Your toil and eagerness for my ruin avails you nothing",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

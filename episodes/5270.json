@@ -1,0 +1,60 @@
+{
+  "id": 5270,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:29",
+  "ayah_text_ar": "قُلْ هُوَ ٱلرَّحْمَـٰنُ ءَامَنَّا بِهِۦ وَعَلَيْهِ تَوَكَّلْنَا ۖ فَسَتَعْلَمُونَ مَنْ هُوَ فِى ضَلَـٰلٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:29, retrieved 2026-12-12.",
+  "translation_en": "Say, \"He is the Most Merciful; we have believed in Him, and upon Him we have relied. And you will [come to] know who it is that is in clear error.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آمنا به وعليه توكلنا | تفسير الملك (29)",
+  "title_en": "In Him we believe and rely | Tafsir of Al-Mulk (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولما كانت الأعمال، وجودها وكمالها، متوقفة على التوكل، خص الله التوكل من بين سائر الأعمال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:28, 67:29, 67:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "we believe in the Lord of all that exists, the Most Gracious, the Most Merciful, and upon Him we rely in all of our affairs. ... and to whom the final end (ultimate victory) will be for in this life and in the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الإيمان يشمل التصديق والأعمال، وخص التوكل لأن وجود الأعمال وكمالها متوقف عليه",
+      "en": "Faith includes belief and deeds; reliance is singled out because deeds depend on it for their existence and completion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: آمنا برب العالمين الرحمن، وعليه نتوكل في جميع أمورنا",
+      "en": "Ibn Kathir: we believe in the Lord of all worlds, the Most Merciful, and rely on Him in all our affairs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فستعلمون من هو في ضلال مبين، ولمن تكون العاقبة في الدنيا والآخرة",
+      "en": "You will come to know who is in clear error, and whose is the final outcome in this world and the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

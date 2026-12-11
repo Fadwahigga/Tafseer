@@ -1,0 +1,60 @@
+{
+  "id": 5265,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:24",
+  "ayah_text_ar": "قُلْ هُوَ ٱلَّذِى ذَرَأَكُمْ فِى ٱلْأَرْضِ وَإِلَيْهِ تُحْشَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:24, retrieved 2026-12-12.",
+  "translation_en": "Say, \"It is He who has multiplied you throughout the earth, and to Him you will be gathered.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذرأكم في الأرض | تفسير الملك (24)",
+  "title_en": "Spread across the earth | Tafsir of Al-Mulk (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بثكم في أقطارها، وأسكنكم في أرجائها ... ثم بعد ذلك يحشركم ليوم القيامة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:20, 67:21, 67:22, 67:23, 67:24, 67:25, 67:26, 67:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "with your differing languages, colors, shapes, appearances and forms. ... He will gather you all just as He separated you and He will bring you back again just as He originated you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بثكم في أقطارها وأسكنكم أرجاءها، ثم يحشركم ليوم القيامة",
+      "en": "He spread you across its regions and settled you in its lands, then He will gather you for the Day of Resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بثكم في أرجاء الأرض على اختلاف ألسنتكم وألوانكم وأشكالكم",
+      "en": "Ibn Kathir: He spread you through the earth with your differing languages, colours and forms",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم يجمعكم بعد هذا التفرق كما بدأكم",
+      "en": "Then He gathers you after this scattering, as He began you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

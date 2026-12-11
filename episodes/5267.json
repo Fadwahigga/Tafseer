@@ -1,0 +1,60 @@
+{
+  "id": 5267,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:26",
+  "ayah_text_ar": "قُلْ إِنَّمَا ٱلْعِلْمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:26, retrieved 2026-12-12.",
+  "translation_en": "Say, \"The knowledge is only with Allāh, and I am only a clear warner.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما العلم عند الله | تفسير الملك (26)",
+  "title_en": "The knowledge is with Allah | Tafsir of Al-Mulk (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإنما العلم عند الله لا عند أحد من الخلق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:20, 67:21, 67:22, 67:23, 67:24, 67:25, 67:26, 67:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "no one knows the time of the Day of Judgement exactly except Allah, but He has commanded me to inform you that it is real and it will definitely occur, so beware of it. ... I am only obligated to convey, and verily I have performed my duty"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإنما العلم عند الله لا عند أحد من الخلق",
+      "en": "The knowledge is with Allah, not with any of creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يعلم وقتها إلا الله، ولكنه أمرني أن أخبركم أنها كائنة فاحذروها",
+      "en": "Ibn Kathir: only Allah knows its time, but He commanded me to tell you it will surely come, so beware",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنما أنا نذير مبين، علي البلاغ وقد أديته",
+      "en": "I am only a clear warner; my duty is to convey, and I have done so",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5292,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:21",
+  "ayah_text_ar": "فَتَنَادَوْا۟ مُصْبِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:21, retrieved 2026-12-12.",
+  "translation_en": "And they called one another at morning,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتنادوا مصبحين | تفسير القلم (21)",
+  "title_en": "They called at dawn | Tafsir of Al-Qalam (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولهذا تنادوا فيما بينهم، لما أصبحوا يقول بعضهم لبعض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:29, 68:30, 68:31, 68:32, 68:33, 68:34, 68:35, 68:36, 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "they called each other so that they could go together to pick the harvest ... Do not allow any poor person to enter upon you in it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تنادوا لما أصبحوا: اغدوا على حرثكم إن كنتم صارمين",
+      "en": "At dawn they called to each other: go early to your crop if you mean to harvest",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نادى بعضهم بعضا ليذهبوا جميعا إلى الجذاذ",
+      "en": "Ibn Kathir: they called one another to go together to the harvest",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وانطلقوا يتخافتون: لا يدخلنها اليوم عليكم مسكين",
+      "en": "They set off whispering: let no poor person enter it upon you today",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

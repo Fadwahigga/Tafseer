@@ -1,0 +1,60 @@
+{
+  "id": 5282,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:11",
+  "ayah_text_ar": "هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:11, retrieved 2026-12-12.",
+  "translation_en": "[And] scorner, going about with malicious gossip -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هماز مشاء بنميم | تفسير القلم (11)",
+  "title_en": "The slanderer | Tafsir of Al-Qalam (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "كثير العيب ... يمشي بين الناس بالنميمة، وهي: نقل كلام بعض الناس لبعض، لقصد الإفساد بينهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:8, 68:9, 68:10, 68:11, 68:12, 68:13, 68:14, 68:15, 68:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "The other one used to spread Namimah. ... It is confirmed in the Two Sahihs ... The slanderer will not enter into Paradise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الهماز كثير العيب للناس بالغيبة والاستهزاء، والمشاء بنميم ينقل الكلام للإفساد",
+      "en": "The hammaz often faults people by backbiting and mockery; the gossip carries words between them to spread discord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: مر النبي بقبرين فقال: إنهما ليعذبان، أحدهما كان يمشي بالنميمة",
+      "en": "Ibn Kathir: in the two Sahihs: the Prophet passed two graves and said both are being punished; one used to spread gossip",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحديث: لا يدخل الجنة قتات",
+      "en": "And the hadith: the slanderer will not enter Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
