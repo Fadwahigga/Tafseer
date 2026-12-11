@@ -1,0 +1,60 @@
+{
+  "id": 5004,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:25",
+  "ayah_text_ar": "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:25, retrieved 2026-12-11.",
+  "translation_en": "They will not hear therein ill speech or commission of sin -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يسمعون فيها لغوا ولا تأثيما | تفسير الواقعة (25)",
+  "title_en": "No idle talk, no sin | Tafsir of Al-Waqi'ah (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يسمعون في جنات النعيم كلاما يلغى، ولا يكون فيه فائدة ... ولا كلاما يؤثم صاحبه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:13, 56:14, 56:15, 56:16, 56:17, 56:18, 56:19, 56:20, 56:21, 56:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning they will not hear foul or unnecessary speech in Paradise. ... nor speech that contains foul words"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يسمعون في جنات النعيم كلاما يلغى لا فائدة فيه، ولا كلاما يأثم صاحبه",
+      "en": "In the Gardens of Delight they hear no empty, useless talk, nor speech that brings sin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يسمعون في الجنة كلاما فاحشا ولا لغوا",
+      "en": "Ibn Kathir: they will hear no foul or needless speech in Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا كلاما فيه قبح",
+      "en": "Nor speech containing anything foul",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

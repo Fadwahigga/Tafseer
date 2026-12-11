@@ -1,0 +1,60 @@
+{
+  "id": 4993,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:14",
+  "ayah_text_ar": "وَقَلِيلٌ مِّنَ ٱلْـَٔاخِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:14, retrieved 2026-12-11.",
+  "translation_en": "And a few of the later peoples,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقليل من الآخرين | تفسير الواقعة (14)",
+  "title_en": "A few of the later ones | Tafsir of Al-Waqi'ah (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا يدل على فضل صدر هذه الأمة في الجملة على متأخريها، لكون المقربين من الأولين أكثر من المتأخرين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:13, 56:14, 56:15, 56:16, 56:17, 56:18, 56:19, 56:20, 56:21, 56:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "refers to the latter people of this Ummah. ... A multitude from the earlier generation of this Ummah. ... A group of my Ummah will always remain on the truth and dominant"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وهذا يدل على فضل صدر هذه الأمة على متأخريها، فالمقربون من الأولين أكثر",
+      "en": "This shows the merit of this nation's first generations over its later ones, for those brought near are more among the early",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والقليل من الآخرين متأخرو هذه الأمة، وقال الحسن: ثلة من صدر هذه الأمة",
+      "en": "Ibn Kathir: the few of the later ones are this nation's later people; al-Hasan said: a multitude from its earlier generation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: لا تزال طائفة من أمتي ظاهرين على الحق إلى قيام الساعة",
+      "en": "In the Sahih: a group of my nation will remain upon the truth, prevailing, until the Hour",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

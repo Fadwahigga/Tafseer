@@ -1,0 +1,60 @@
+{
+  "id": 5020,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:41",
+  "ayah_text_ar": "وَأَصْحَـٰبُ ٱلشِّمَالِ مَآ أَصْحَـٰبُ ٱلشِّمَالِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:41, retrieved 2026-12-11.",
+  "translation_en": "And the companions of the left - what are the companions of the left?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأصحاب الشمال | تفسير الواقعة (41)",
+  "title_en": "The companions of the left | Tafsir of Al-Waqi'ah (41)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:41/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:41, 56:42, 56:43, 56:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأصحاب الشمال ما أسوأ حالهم جزاءهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:41, 56:42, 56:43, 56:44, 56:45, 56:46, 56:47, 56:48, 56:49, 56:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "After Allah mentioned the condition of those on the right hand, He then mentioned the condition of those on the left hand ... What is the condition of those on the left"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأصحاب الشمال ما أسوأ حالهم وجزاءهم!",
+      "en": "The companions of the left: how wretched their state and reward!",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما ذكر حال أصحاب اليمين ذكر حال أصحاب الشمال",
+      "en": "Ibn Kathir: having told of those on the right, He tells of those on the left",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي ما حال أصحاب الشمال؟ ثم بينه بما بعدها",
+      "en": "Meaning, what is the state of those on the left? Then He explains it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5009,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:30",
+  "ayah_text_ar": "وَظِلٍّ مَّمْدُودٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:30, retrieved 2026-12-11.",
+  "translation_en": "And shade extended.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وظل ممدود | تفسير الواقعة (30)",
+  "title_en": "Extended shade | Tafsir of Al-Waqi'ah (30)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:30/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:27, 56:28, 56:29, 56:30, 56:31, 56:32, 56:33, 56:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "وظلٍّ دائم لا يزول"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:27, 56:28, 56:29, 56:30, 56:31, 56:32, 56:33, 56:34, 56:35, 56:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "In Paradise, there is a tree that a rider can travel for a hundred years under its shade but would not be able to pass it. ... Muslim also collected this Hadith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وظل دائم لا يزول",
+      "en": "A lasting shade that never fades",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي البخاري: إن في الجنة شجرة يسير الراكب في ظلها مائة عام لا يقطعها",
+      "en": "Ibn Kathir: in al-Bukhari: in Paradise is a tree under whose shade a rider travels a hundred years without passing it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورواه مسلم أيضا",
+      "en": "Muslim also recorded it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5005,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:26",
+  "ayah_text_ar": "إِلَّا قِيلًا سَلَـٰمًا سَلَـٰمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:26, retrieved 2026-12-11.",
+  "translation_en": "Only a saying [of] peace, peace.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا قيلا سلاما سلاما | تفسير الواقعة (26)",
+  "title_en": "Only peace, peace | Tafsir of Al-Waqi'ah (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إلا كلاما طيبا، وذلك لأنها دار الطيبين، ولا يكون فيها إلا كل طيب ... وهذا دليل على حسن أدب أهل الجنة في خطابهم فيما بينهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:13, 56:14, 56:15, 56:16, 56:17, 56:18, 56:19, 56:20, 56:21, 56:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will greet each other with Salam ... their words will be free from impure and needless speech."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا كلاما طيبا، لأنها دار الطيبين، ولا يكون فيها إلا كل طيب",
+      "en": "Only good words, for it is the home of the good, and nothing but good is found there",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا دليل على حسن أدب أهل الجنة في خطابهم فيما بينهم",
+      "en": "This shows the fine manners of the people of Paradise in how they speak to one another",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحيي بعضهم بعضا بالسلام، وكلامهم خال من القبيح والفضول",
+      "en": "Ibn Kathir: they greet each other with salam, their words free of anything impure or needless",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

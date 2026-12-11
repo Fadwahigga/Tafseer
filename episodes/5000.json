@@ -1,0 +1,60 @@
+{
+  "id": 5000,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:21",
+  "ayah_text_ar": "وَلَحْمِ طَيْرٍ مِّمَّا يَشْتَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:21, retrieved 2026-12-11.",
+  "translation_en": "And the meat of fowl, from whatever they desire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولحم طير مما يشتهون | تفسير الواقعة (21)",
+  "title_en": "Meat of fowl they desire | Tafsir of Al-Waqi'ah (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: من كل صنف من الطيور يشتهونه ... وإن شاءوا مشويا، أو طبيخا، أو غير ذلك."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:13, 56:14, 56:15, 56:16, 56:17, 56:18, 56:19, 56:20, 56:21, 56:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "Birds of Paradise are like Bukht camels that graze in the trees of Paradise. ... Only Imam Ahmad collected this Hadith using this chain of narration."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كل صنف من الطير يشتهونه، ومن أي لحم أرادوا",
+      "en": "Every kind of bird they desire, whatever meat they wish",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن شاؤوا مشويا أو طبيخا أو غير ذلك",
+      "en": "Roasted, cooked, or however they please",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حديث عند أحمد: طير الجنة كأمثال البخت ترعى في شجر الجنة",
+      "en": "Ibn Kathir: in a hadith recorded only by Ahmad: the birds of Paradise are like Bactrian camels grazing in its trees",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5017,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:38",
+  "ayah_text_ar": "لِّأَصْحَـٰبِ ٱلْيَمِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:38, retrieved 2026-12-11.",
+  "translation_en": "For the companions of the right [who are]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لأصحاب اليمين | تفسير الواقعة (38)",
+  "title_en": "For the companions of the right | Tafsir of Al-Waqi'ah (38)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:38/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:35, 56:36, 56:37, 56:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "خلقناهن لأصحاب اليمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:27, 56:28, 56:29, 56:30, 56:31, 56:32, 56:33, 56:34, 56:35, 56:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "these women were created, kept or given in marriage to those on the right. ... This is the view of Ibn Jarir. ... Al-Bukhari and Muslim recorded that Abu Hurayrah said ... Their combs will be of gold and their sweat of musk"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلقناهن لأصحاب اليمين",
+      "en": "We created them for the companions of the right",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلقن أو أعددن أو زوجن لأصحاب اليمين، وهو قول ابن جرير",
+      "en": "Ibn Kathir: created, kept or given in marriage to the companions of the right; this is Ibn Jarir's view",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: أمشاطهم الذهب، ورشحهم المسك",
+      "en": "In the two Sahihs: their combs are gold and their sweat is musk",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
