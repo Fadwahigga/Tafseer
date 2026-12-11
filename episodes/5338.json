@@ -1,0 +1,60 @@
+{
+  "id": 5338,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:15",
+  "ayah_text_ar": "فَيَوْمَئِذٍ وَقَعَتِ ٱلْوَاقِعَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:15, retrieved 2026-12-12.",
+  "translation_en": "Then on that Day, the Occurrence [i.e., Resurrection] will occur,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيومئذ وقعت الواقعة | تفسير الحاقة (15)",
+  "title_en": "The Event befalls | Tafsir of Al-Haqqah (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:14, 69:15, 69:16, 69:17, 69:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "ففي ذلك الحين قامت القيامة ... ورُفعت الأرض والجبال عن أماكنها فكُسِّرتا، ودُقَّتا دقة واحدة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:13, 69:14, 69:15, 69:16, 69:17, 69:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, the Day of Judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ففي ذلك الحين قامت القيامة",
+      "en": "At that time the Resurrection takes place",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ورفعت الأرض والجبال عن أماكنها فكسرتا ودقتا دقة واحدة",
+      "en": "The earth and mountains are lifted from their places and crushed with one blow",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الواقعة: يوم القيامة",
+      "en": "Ibn Kathir: the Event is the Day of Judgement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

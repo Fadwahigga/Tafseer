@@ -1,0 +1,60 @@
+{
+  "id": 5350,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:27",
+  "ayah_text_ar": "يَـٰلَيْتَهَا كَانَتِ ٱلْقَاضِيَةَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:27, retrieved 2026-12-12.",
+  "translation_en": "I wish it [i.e., my death] had been the decisive one.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ليتها كانت القاضية | تفسير الحاقة (27)",
+  "title_en": "Would that death had ended it | Tafsir of Al-Haqqah (27)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:27/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:25, 69:26, 69:27, 69:28, 69:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "يا ليت الموتة التي متُّها في الدنيا كانت القاطعة لأمري، ولم أُبعث بعدها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:25, 69:26, 69:27, 69:28, 69:29, 69:30, 69:31, 69:32, 69:33, 69:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "Meaning a death which is not followed by any life. ... He will hope for death even though in the worldly life it was the most hated thing to him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا ليت الموتة التي متها في الدنيا كانت القاطعة لأمري ولم أبعث بعدها",
+      "en": "Would that the death I died in the world had ended my affair and I had not been raised after it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الضحاك: موتة لا حياة بعدها",
+      "en": "Ibn Kathir: ad-Dahhak said: a death not followed by any life",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: يتمنى الموت وكان في الدنيا أكره شيء إليه",
+      "en": "Qatadah said: he longs for death, which in the world was what he hated most",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

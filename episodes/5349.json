@@ -1,0 +1,60 @@
+{
+  "id": 5349,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:26",
+  "ayah_text_ar": "وَلَمْ أَدْرِ مَا حِسَابِيَهْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:26, retrieved 2026-12-12.",
+  "translation_en": "And had not known what is my account.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولم أدر ما حسابيه | تفسير الحاقة (26)",
+  "title_en": "Had I never known my account | Tafsir of Al-Haqqah (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:25, 69:26, 69:27, 69:28, 69:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "فيقول نادمًا متحسرًا ... ولم أعلم ما جزائي؟ ... يا ليتني لم أُعط كتابي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:25, 69:26, 69:27, 69:28, 69:29, 69:30, 69:31, 69:32, 69:33, 69:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "These Ayat inform about the condition of the wretched people when one of them is given his Record"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول نادما متحسرا: ولم أعلم ما جزائي",
+      "en": "He says with regret and sorrow: had I never known my recompense",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذه حال الأشقياء إذا أعطي أحدهم كتابه بشماله",
+      "en": "Ibn Kathir: this is the state of the wretched when one is handed his record in his left hand",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يا ليتني لم أعط كتابي",
+      "en": "If only I had not been given my record",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

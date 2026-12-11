@@ -1,0 +1,60 @@
+{
+  "id": 5340,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:17",
+  "ayah_text_ar": "وَٱلْمَلَكُ عَلَىٰٓ أَرْجَآئِهَا ۚ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَـٰنِيَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:17, retrieved 2026-12-12.",
+  "translation_en": "And the angels are at its edges. And there will bear the Throne of your Lord above them, that Day, eight [of them].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويحمل عرش ربك فوقهم ثمانية | تفسير الحاقة (17)",
+  "title_en": "Eight bear the Throne | Tafsir of Al-Haqqah (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/69:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 69:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: على جوانب السماء وأركانها، خاضعين لربهم ... أملاك في غاية القوة ... إذا أتى للفصل بين العباد والقضاء بينهم بعدله وقسطه وفضله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:13, 69:14, 69:15, 69:16, 69:17, 69:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning the angels collectively will be standing on the sides of the heavens."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الملائكة على جوانب السماء خاضعين لربهم، ويحمل العرش ثمانية أملاك في غاية القوة",
+      "en": "The angels stand at the sky's edges humbled before their Lord, and eight angels of immense strength bear the Throne",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الملك اسم جنس، أي الملائكة كلهم على أرجاء السماء",
+      "en": "Ibn Kathir: al-malak names the whole kind; all the angels stand at the sky's sides",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك إذا أتى للفصل بين العباد والقضاء بينهم بعدله",
+      "en": "That is when He comes to judge between His servants with His justice",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

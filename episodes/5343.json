@@ -1,0 +1,60 @@
+{
+  "id": 5343,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:20",
+  "ayah_text_ar": "إِنِّى ظَنَنتُ أَنِّى مُلَـٰقٍ حِسَابِيَهْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:20, retrieved 2026-12-12.",
+  "translation_en": "Indeed, I was certain that I would be meeting my account.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني ظننت أني ملاق حسابيه | تفسير الحاقة (20)",
+  "title_en": "I was certain of my account | Tafsir of Al-Haqqah (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/69:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 69:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "ما من الله به علي من الإيمان بالبعث والحساب، والاستعداد له بالممكن من العمل ... أي: أيقنت فالظن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:19, 69:20, 69:21, 69:22, 69:23, 69:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "I used to be certain in the worldly life that this day would definitely come."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي أوصلني إلى هذه الحال الإيمان بالبعث والحساب والاستعداد له",
+      "en": "What brought me here was faith in the resurrection and the reckoning, and preparing for it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والظن هنا بمعنى اليقين",
+      "en": "Here thinking means certainty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كنت موقنا في الدنيا أن هذا اليوم كائن",
+      "en": "Ibn Kathir: I was certain in the world that this day would surely come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

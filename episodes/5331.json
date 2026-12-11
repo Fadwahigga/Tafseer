@@ -1,0 +1,60 @@
+{
+  "id": 5331,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:8",
+  "ayah_text_ar": "فَهَلْ تَرَىٰ لَهُم مِّنۢ بَاقِيَةٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:8, retrieved 2026-12-12.",
+  "translation_en": "Then do you see of them any remains?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فهل ترى لهم من باقية | تفسير الحاقة (8)",
+  "title_en": "Any remnant of them? | Tafsir of Al-Haqqah (8)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:8/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:5, 69:6, 69:7, 69:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "فهل ترى لهؤلاء القوم مِن نفس باقية دون هلاك؟ ... سبع ليال وثمانية أيام متتابعة، لا تَفْتُر ولا تنقطع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:1, 69:2, 69:3, 69:4, 69:5, 69:6, 69:7, 69:8, 69:9, 69:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Rather they are all gone, right down to the last of them, and Allah did not make for them any successors."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهل ترى لهؤلاء القوم من نفس باقية دون هلاك؟",
+      "en": "Do you see a single soul of them left unharmed?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "سلطها عليهم سبع ليال وثمانية أيام متتابعة لا تفتر ولا تنقطع",
+      "en": "He sent it against them seven nights and eight days in a row, never easing or stopping",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بل بادوا عن آخرهم، ولم يجعل الله لهم خلفا",
+      "en": "Ibn Kathir: rather they perished to the last of them, and Allah left them no successors",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

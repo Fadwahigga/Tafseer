@@ -1,0 +1,60 @@
+{
+  "id": 5341,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:18",
+  "ayah_text_ar": "يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:18, retrieved 2026-12-12.",
+  "translation_en": "That Day, you will be exhibited [for judgement]; not hidden among you is anything concealed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تخفى منكم خافية | تفسير الحاقة (18)",
+  "title_en": "Nothing hidden | Tafsir of Al-Haqqah (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/69:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 69:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "لا من أجسامكم وأجسادكم ولا من أعمالكم ... ويحشر العباد حفاة عراة غرلا، في أرض مستوية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:13, 69:14, 69:15, 69:16, 69:17, 69:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "The people will be exhibited three times on the Day of Judgement. ... During the third presentation the pages (records) will fly into their hands."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تعرضون على الله لا يخفى منكم شيء، لا من أجسامكم ولا من أعمالكم",
+      "en": "You are presented to Allah with nothing hidden, neither of your bodies nor your deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي حديث: يعرض الناس يوم القيامة ثلاث عرضات، وفي الثالثة تطير الصحف في الأيدي",
+      "en": "Ibn Kathir: in a hadith: people will be presented three times on the Day of Judgement, and at the third the records fly into their hands",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويحشر العباد حفاة عراة غرلا في أرض مستوية",
+      "en": "The servants are gathered barefoot, naked and uncircumcised on level ground",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

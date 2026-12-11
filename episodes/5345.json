@@ -1,0 +1,60 @@
+{
+  "id": 5345,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:22",
+  "ayah_text_ar": "فِى جَنَّةٍ عَالِيَةٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:22, retrieved 2026-12-12.",
+  "translation_en": "In an elevated garden,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في جنة عالية | تفسير الحاقة (22)",
+  "title_en": "A lofty garden | Tafsir of Al-Haqqah (22)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:19, 69:20, 69:21, 69:22, 69:23, 69:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "في جنة مرتفعة المكان والدرجات ... فهو في عيشة هنيئة مرضية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:19, 69:20, 69:21, 69:22, 69:23, 69:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "having elevated castles, beautiful wide-eyed maidens, pleasant stations and eternal joy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في جنة مرتفعة المكان والدرجات",
+      "en": "In a Garden lofty in place and in ranks",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيها القصور العالية والحور الحسان والمنازل الطيبة والنعيم الدائم",
+      "en": "Ibn Kathir: with lofty palaces, beautiful companions, pleasant dwellings and lasting joy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو في عيشة هنيئة مرضية",
+      "en": "He lives a happy, pleasing life",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
