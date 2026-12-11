@@ -1,0 +1,60 @@
+{
+  "id": 3777,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:72",
+  "ayah_text_ar": "وَذَلَّلْنَـٰهَا لَهُمْ فَمِنْهَا رَكُوبُهُمْ وَمِنْهَا يَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:72, retrieved 2026-12-11.",
+  "translation_en": "And We have tamed them for them, so some of them they ride, and some of them they eat.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمنها ركوبهم ومنها يأكلون | تفسير يس (72)",
+  "title_en": "Some they ride, some they eat | Tafsir of Ya-Sin (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "ومن أكلهم منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:71, 36:72, 36:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "some of them they ride on their journeys, and use them to carry their burdens to all regions. ... means, if they want to, and they slaughter and sacrifice them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وذللناها لهم فمنها ركوبهم: يركبونها في الأسفار ويحملون عليها أثقالهم",
+      "en": "We tamed them for them, so some they ride: riding them on journeys and carrying their loads to every region",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومنها يأكلون: إذا شاءوا نحروا وذبحوا",
+      "en": "And some they eat: slaughtering when they wish",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "من حملهم وحمل أثقالهم من محل إلى محل، ومن أكلهم منها",
+      "en": "Carrying them and their loads from place to place, and eating from them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

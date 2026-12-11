@@ -1,0 +1,60 @@
+{
+  "id": 3773,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:68",
+  "ayah_text_ar": "وَمَن نُّعَمِّرْهُ نُنَكِّسْهُ فِى ٱلْخَلْقِ ۖ أَفَلَا يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:68, retrieved 2026-12-11.",
+  "translation_en": "And he to whom We grant long life We reverse in creation; so will they not understand?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن نعمره ننكسه في الخلق | تفسير يس (68)",
+  "title_en": "Whom We give long life, We reverse | Tafsir of Ya-Sin (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يعود إلى الحالة التي ابتدأ حالة الضعف، ضعف العقل، وضعف القوة ... فيتداركوا قوتهم وعقولهم، فيستعملونها في طاعة ربهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:68, 36:69, 36:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "so that they may know that they were created for another world that is not transient"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن نعمره ننكسه في الخلق: يعود إلى حالة الضعف، ضعف العقل والقوة",
+      "en": "Whomever We give long life We reverse in creation: returning to weakness of mind and strength",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفلا يعقلون: فيستعملون قوتهم وعقولهم في طاعة ربهم قبل ذلك",
+      "en": "Will they not reason? And use their strength and minds in obeying their Lord before then",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليعلموا أنهم خلقوا لدار أخرى لا زوال لها، وهي الآخرة",
+      "en": "Ibn Kathir: so they know they were created for another home that never ends, the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3767,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:62",
+  "ayah_text_ar": "وَلَقَدْ أَضَلَّ مِنكُمْ جِبِلًّا كَثِيرًا ۖ أَفَلَمْ تَكُونُوا۟ تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:62, retrieved 2026-12-11.",
+  "translation_en": "And he had already led astray from among you much of creation, so did you not use reason?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد أضل منكم جبلا كثيرا | تفسير يس (62)",
+  "title_en": "He misled a great multitude | Tafsir of Ya-Sin (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: خلقا كثيرا ... فلو كان لكم عقل صحيح لما فعلتم ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:59, 36:60, 36:61, 36:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, a large number of people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أضل منكم جبلا كثيرا: خلقا كثيرا",
+      "en": "He has led astray a great multitude of you: very many people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عددا كبيرا من الناس",
+      "en": "Ibn Kathir: a large number of people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفلم تكونوا تعقلون: فلو كان لكم عقل صحيح ما اتخذتم أعدى الأعداء وليا",
+      "en": "Did you not use reason? Had you sound minds, you would not have taken your worst enemy as an ally",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

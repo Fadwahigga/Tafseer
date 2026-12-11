@@ -1,0 +1,60 @@
+{
+  "id": 3770,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:65",
+  "ayah_text_ar": "ٱلْيَوْمَ نَخْتِمُ عَلَىٰٓ أَفْوَٰهِهِمْ وَتُكَلِّمُنَآ أَيْدِيهِمْ وَتَشْهَدُ أَرْجُلُهُم بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:65, retrieved 2026-12-11.",
+  "translation_en": "That Day, We will seal over their mouths, and their hands will speak to Us, and their feet will testify about what they used to earn.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اليوم نختم على أفواههم | تفسير يس (65)",
+  "title_en": "Today We seal their mouths | Tafsir of Ya-Sin (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأن نجعلهم خرسا فلا يتكلمون، فلا يقدرون على إنكار ما عملوه ... وينطقها الذي أنطق كل شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:63, 36:64, 36:65, 36:66, 36:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "I will not accept any witness against me except from myself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اليوم نختم على أفواههم: نجعلهم خرسا، فلا يقدرون على إنكار ما عملوه",
+      "en": "Today We seal their mouths: making them mute, unable to deny what they did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتكلمنا أيديهم وتشهد أرجلهم بما كانوا يكسبون: ينطقها الذي أنطق كل شيء",
+      "en": "Their hands speak to Us and their feet testify to what they earned: made to speak by the One who makes all things speak",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: يقول العبد: لا أجيز على نفسي إلا شاهدا مني، فيختم على فيه، ويقال لأركانه: انطقي",
+      "en": "In Muslim: a servant says, I accept no witness against me but from myself; then his mouth is sealed and his limbs are told: speak",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

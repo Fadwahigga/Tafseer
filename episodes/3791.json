@@ -1,0 +1,60 @@
+{
+  "id": 3791,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:3",
+  "ayah_text_ar": "فَٱلتَّـٰلِيَـٰتِ ذِكْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:3, retrieved 2026-12-11.",
+  "translation_en": "And those who recite the message,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فالتاليات ذكرا | تفسير الصافات (3)",
+  "title_en": "Those who recite | Tafsir of As-Saffat (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:1, 37:2, 37:3, 37:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "وبالملائكة تتلو ذكر الله وكلامه تعالى ... فالحلف بغير الله شرك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:1, 37:2, 37:3, 37:4, 37:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "from Allah to mankind."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فالتاليات ذكرا: الملائكة تتلو ذكر الله وكلامه",
+      "en": "By those who recite a reminder: the angels reciting Allah's remembrance and speech",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال السدي: تأتي بالكتب والقرآن من الله إلى الناس",
+      "en": "As Suddi said: they bring the scriptures and the Quran from Allah to people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالحلف بغير الله شرك",
+      "en": "Swearing by other than Allah is shirk",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

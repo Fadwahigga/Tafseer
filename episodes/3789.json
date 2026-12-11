@@ -1,0 +1,60 @@
+{
+  "id": 3789,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:1",
+  "ayah_text_ar": " وَٱلصَّـٰٓفَّـٰتِ صَفًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:1, retrieved 2026-12-11.",
+  "translation_en": "By those [angels] lined up in rows",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والصافات صفا | تفسير الصافات (1)",
+  "title_en": "By those in rows | Tafsir of As-Saffat (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: صفوفا في خدمة ربهم، وهم الملائكة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:1, 37:2, 37:3, 37:4, 37:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "they are the angels; ... They complete the rows nearer the front and they consolidate the rows."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والصافات صفا: قسم بالملائكة صفوفا في خدمة ربهم",
+      "en": "By those lined up in rows: an oath by the angels, standing in rows in their Lord's service",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: هم الملائكة، وقاله ابن عباس ومجاهد وقتادة وغيرهم",
+      "en": "Ibn Masud said: they are the angels; so said Ibn Abbas, Mujahid, Qatadah and others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: ألا تصفون كما تصف الملائكة عند ربها؟ يتمون الصفوف الأول ويتراصون في الصف",
+      "en": "In Muslim: will you not form rows as the angels do before their Lord? They complete the front rows and close the gaps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3784,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:79",
+  "ayah_text_ar": "قُلْ يُحْيِيهَا ٱلَّذِىٓ أَنشَأَهَآ أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:79, retrieved 2026-12-11.",
+  "translation_en": "Say, \"He will give them life who produced them the first time; and He is, of all creation, Knowing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يحييها الذي أنشأها أول مرة | تفسير يس (79)",
+  "title_en": "He who made them first | Tafsir of Ya-Sin (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن الذي أنشأها أول مرة قادر على الإعادة ثاني مرة ... ويعلم ما تنقص الأرض من أجساد الأموات وما يبقى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:77, 36:78, 36:79, 36:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "Because I feared You."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يحييها الذي أنشأها أول مرة: فالذي أنشأها أول مرة قادر على الإعادة",
+      "en": "Say: He will revive them who produced them the first time; the One who made them first can repeat it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو بكل خلق عليم: يعلم ما تنقص الأرض من أجساد الأموات وما يبقى",
+      "en": "And He knows every creation: knowing what the earth takes of the bodies of the dead and what remains",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: أوصى رجل أن يحرق ويذرى، فجمعه الله وقال: ما حملك؟ قال: خشيتك، فغفر له",
+      "en": "In the Two Sahihs: a man asked to be burned and scattered; Allah gathered him and asked why; he said: fear of You, so He forgave him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

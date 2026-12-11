@@ -1,0 +1,60 @@
+{
+  "id": 3763,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:58",
+  "ayah_text_ar": "سَلَـٰمٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:58, retrieved 2026-12-11.",
+  "translation_en": "[And] \"Peace,\" a word from a Merciful Lord.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سلام قولا من رب رحيم | تفسير يس (58)",
+  "title_en": "Peace, a word from a Merciful Lord | Tafsir of Ya-Sin (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "ففي هذا كلام الرب تعالى لأهل الجنة وسلامه عليهم ... حصلت لهم السلامة التامة من جميع الوجوه، وحصلت لهم التحية، التي لا تحية أعلى منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:55, 36:56, 36:57, 36:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah Himself, Who is the Peace"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سلام قولا من رب رحيم: كلام الرب تعالى لأهل الجنة وسلامه عليهم",
+      "en": "Peace, a word from a Merciful Lord: the Lord's own speech to the people of Paradise and His greeting to them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: الله نفسه، وهو السلام، يسلم على أهل الجنة",
+      "en": "Ibn Abbas said: Allah Himself, who is the Peace, greets the people of Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا سلم عليهم حصلت لهم السلامة التامة، والتحية التي لا تحية أعلى منها",
+      "en": "When He greets them they have complete safety, and a greeting none is higher than",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

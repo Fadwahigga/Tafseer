@@ -1,0 +1,60 @@
+{
+  "id": 3785,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:80",
+  "ayah_text_ar": "ٱلَّذِى جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلْأَخْضَرِ نَارًا فَإِذَآ أَنتُم مِّنْهُ تُوقِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:80, retrieved 2026-12-11.",
+  "translation_en": "[It is] He who made for you from the green tree, fire, and then from it you ignite.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من الشجر الأخضر نارا | تفسير يس (80)",
+  "title_en": "Fire from the green tree | Tafsir of Ya-Sin (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي هو في غاية الرطوبة، مع تضادهما وشدة تخالفهما ... فإخراجه الموتى من قبورهم مثل ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:77, 36:78, 36:79, 36:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "and rubs one against the other, and fire is produced from them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي جعل لكم من الشجر الأخضر نارا: أخرج النار اليابسة من الشجر الأخضر مع تضادهما",
+      "en": "He who made fire for you from the green tree: bringing dry fire from the moist green tree despite their opposition",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإخراجه الموتى من قبورهم مثل ذلك",
+      "en": "So bringing the dead from their graves is the same",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: هو شجر المرخ والعفار بالحجاز، يحك أحدهما بالآخر فتخرج النار",
+      "en": "Ibn Abbas said: it is the markh and afar trees of the Hijaz; rubbing one against the other brings fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
