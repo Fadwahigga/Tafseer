@@ -1,0 +1,60 @@
+{
+  "id": 3139,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:207",
+  "ayah_text_ar": "مَآ أَغْنَىٰ عَنْهُم مَّا كَانُوا۟ يُمَتَّعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:207, retrieved 2026-12-11.",
+  "translation_en": "They would not be availed by the enjoyment with which they were provided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أغنى عنهم ما كانوا يمتعون | تفسير الشعراء (207)",
+  "title_en": "Their enjoyment will not help them | Tafsir of Ash-Shu'ara (207)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:207/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:207",
+      "retrieved": "2026-12-11",
+      "excerpt": "من اللذات والشهوات ... وقد مضت وبطلت واضمحلت ... القصد أن الحذر, من وقوع العذاب, واستحقاقهم له ... وأما تعجيله وتأخيره, فلا أهمية تحته, ولا جدوى عنده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:207/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:200, 26:201, 26:202, 26:203, 26:204, 26:205, 26:206, 26:207, 26:208, 26:209",
+      "retrieved": "2026-12-11",
+      "excerpt": "The disbelievers will be brought and once dipped into the Fire,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أغنى عنهم ما كانوا يمتعون: من اللذات، وقد مضت واضمحلت",
+      "en": "What they enjoyed will not avail them: pleasures that have passed and faded",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالحذر إنما هو من وقوع العذاب واستحقاقهم له، أما تعجيله وتأخيره فلا جدوى تحته",
+      "en": "The concern is the punishment falling and being deserved; whether it comes soon or late matters little",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: يغمس الكافر في النار غمسة، فيقال: هل رأيت خيرا قط؟ فيقول: لا يا رب",
+      "en": "In the hadith: the disbeliever is dipped once in the Fire and asked: did you ever see any good? He says: no, my Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

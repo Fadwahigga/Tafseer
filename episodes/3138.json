@@ -1,0 +1,60 @@
+{
+  "id": 3138,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:206",
+  "ayah_text_ar": "ثُمَّ جَآءَهُم مَّا كَانُوا۟ يُوعَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:206, retrieved 2026-12-11.",
+  "translation_en": "And then there came to them that which they were promised?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم جاءهم ما كانوا يوعدون | تفسير الشعراء (206)",
+  "title_en": "Then came what they were promised | Tafsir of Ash-Shu'ara (206)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:206/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:205, 26:206",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم نزل بهم العذاب الموعود؟ ... إن مَتَّعناهم بالحياة سنين طويلة بتأخير آجالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:206/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:200, 26:201, 26:202, 26:203, 26:204, 26:205, 26:206, 26:207, 26:208, 26:209",
+      "retrieved": "2026-12-11",
+      "excerpt": "as if they had not tarried (in this world) except an afternoon or a morning"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم جاءهم ما كانوا يوعدون: ثم نزل بهم العذاب الموعود",
+      "en": "Then there came to them what they were promised: the promised punishment came down",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أفعلمت إن متعناهم بالحياة سنين طويلة بتأخير آجالهم",
+      "en": "Do you know: if We gave them long years of life by delaying their terms",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كأنهم لم يلبثوا إلا عشية أو ضحاها",
+      "en": "Ibn Kathir: as if they had stayed only an evening or a morning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

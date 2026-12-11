@@ -1,0 +1,60 @@
+{
+  "id": 3135,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:203",
+  "ayah_text_ar": "فَيَقُولُوا۟ هَلْ نَحْنُ مُنظَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:203, retrieved 2026-12-11.",
+  "translation_en": "And they will say, \"May we be reprieved?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل نحن منظرون | تفسير الشعراء (203)",
+  "title_en": "May we be given respite | Tafsir of Ash-Shu'ara (203)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:203/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:203",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يطلبون أن ينظروا ويمهلوا، والحال إنه قد فات الوقت ... وحل بهم العذاب الذي لا يرفع عنهم, ولا يفتر ساعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:203/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:200, 26:201, 26:202, 26:203, 26:204, 26:205, 26:206, 26:207, 26:208, 26:209",
+      "retrieved": "2026-12-11",
+      "excerpt": "then they will wish they had a little more time so that they can obey Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فيقولوا هل نحن منظرون: يطلبون أن يمهلوا، وقد فات الوقت",
+      "en": "They will say: may we be given respite? Asking for more time, when the time has passed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتمنون أن يؤخروا قليلا ليطيعوا الله، فيما يزعمون",
+      "en": "Ibn Kathir: they wish for a little more time to obey Allah, or so they claim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وحل بهم العذاب الذي لا يرفع عنهم ولا يفتر ساعة",
+      "en": "The punishment has come that will not be lifted or ease for an hour",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

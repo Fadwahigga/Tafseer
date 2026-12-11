@@ -1,0 +1,60 @@
+{
+  "id": 3153,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:221",
+  "ayah_text_ar": "هَلْ أُنَبِّئُكُمْ عَلَىٰ مَن تَنَزَّلُ ٱلشَّيَـٰطِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:221, retrieved 2026-12-11.",
+  "translation_en": "Shall I inform you upon whom the devils descend?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل أنبئكم على من تنزل الشياطين | تفسير الشعراء (221)",
+  "title_en": "Upon whom do the devils descend | Tafsir of Ash-Shu'ara (221)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:221/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:221",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا جواب لمن قال من مكذبي الرسول: إن محمدا ينزل عليه شيطان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:221/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:221, 26:222, 26:223, 26:224, 26:225, 26:226, 26:227",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah stated that His Messenger was above their claims and fabrications, ... because they have no desire for anything like this Noble Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هل أنبئكم على من تنزل الشياطين: جواب لمن قال إن محمدا ينزل عليه شيطان",
+      "en": "Shall I tell you upon whom the devils descend: a reply to those who said a devil came down to Muhammad",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو منزه عن افترائهم، وما جاء به وحي من الله",
+      "en": "Ibn Kathir: he is above their fabrications, and what he brought is revelation from Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والشياطين لا رغبة لهم في مثل هذا القرآن، وإنما تنزل على أشباههم",
+      "en": "Devils have no desire for anything like this Quran; they descend on those like themselves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

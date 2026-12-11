@@ -1,0 +1,67 @@
+{
+  "id": 3146,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:214",
+  "ayah_text_ar": "وَأَنذِرْ عَشِيرَتَكَ ٱلْأَقْرَبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:214, retrieved 2026-12-11.",
+  "translation_en": "And warn, [O Muḥammad], your closest kindred.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنذر عشيرتك الأقربين | تفسير الشعراء (214)",
+  "title_en": "Warn your nearest kin | Tafsir of Ash-Shu'ara (214)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:214/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:214",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين هم أقرب الناس إليك, وأحقهم بإحسانك الديني والدنيوي ... وهذا لا ينافي أمره بإنذار جميع الناس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:214/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:213, 26:214, 26:215, 26:216, 26:217, 26:218, 26:219, 26:220",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then I warn you of a great punishment that is close at hand. ... I cannot help you before Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأنذر عشيرتك الأقربين: أقرب الناس إليك وأحقهم بإحسانك",
+      "en": "Warn your nearest kin: those closest to you and most deserving of your kindness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: صعد الصفا فنادى بطون قريش: إني نذير لكم بين يدي عذاب شديد",
+      "en": "In the Two Sahihs, he climbed as Safa and called the clans of Quraysh: I warn you of a severe punishment ahead",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: يا فاطمة بنت محمد، يا صفية بنت عبد المطلب، لا أملك لكم من الله شيئا",
+      "en": "In Muslim: O Fatimah daughter of Muhammad, O Safiyyah daughter of Abd al Muttalib, I cannot help you before Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا لا ينافي إنذار جميع الناس، بل هو تأكيد",
+      "en": "This does not conflict with warning all people; it is an emphasis",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

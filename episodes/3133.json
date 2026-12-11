@@ -1,0 +1,60 @@
+{
+  "id": 3133,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:201",
+  "ayah_text_ar": "لَا يُؤْمِنُونَ بِهِۦ حَتَّىٰ يَرَوُا۟ ٱلْعَذَابَ ٱلْأَلِيمَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:201, retrieved 2026-12-11.",
+  "translation_en": "They will not believe in it until they see the painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يؤمنون به حتى يروا العذاب الأليم | تفسير الشعراء (201)",
+  "title_en": "They will not believe until they see the punishment | Tafsir of Ash-Shu'ara (201)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:201/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:198, 26:199, 26:200, 26:201",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلا سبيل إلى أن يتغيروا عمَّا هم عليه من إنكار القرآن، حتى يعاينوا العذاب الشديد الذي وُعِدوا به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:201/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:200, 26:201, 26:202, 26:203, 26:204, 26:205, 26:206, 26:207, 26:208, 26:209",
+      "retrieved": "2026-12-11",
+      "excerpt": "when their excuses will be of no avail, and the curse will be upon them, and theirs will be an evil abode. ... he did not believe until he saw the painful torment:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يؤمنون به حتى يروا العذاب الأليم: فلا سبيل إلى أن يتغيروا حتى يعاينوا العذاب",
+      "en": "They will not believe in it until they see the painful punishment: they will not change until they face it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حين لا ينفعهم الاعتذار، وعليهم اللعنة ولهم سوء الدار",
+      "en": "Ibn Kathir: when excuses no longer help them, the curse is upon them and theirs is the evil home",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما لم يؤمن فرعون حتى أدركه الغرق",
+      "en": "Just as Firawn did not believe until drowning overtook him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

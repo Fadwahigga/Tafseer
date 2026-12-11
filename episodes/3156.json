@@ -1,0 +1,60 @@
+{
+  "id": 3156,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:224",
+  "ayah_text_ar": "وَٱلشُّعَرَآءُ يَتَّبِعُهُمُ ٱلْغَاوُۥنَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:224, retrieved 2026-12-11.",
+  "translation_en": "And the poets - [only] the deviators follow them;",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والشعراء يتبعهم الغاوون | تفسير الشعراء (224)",
+  "title_en": "Only the deviators follow the poets | Tafsir of Ash-Shu'ara (224)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:224/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:224",
+      "retrieved": "2026-12-11",
+      "excerpt": "عن طريق الهدى, المقبلون على طريق الغي والردى ... فلما نزهه عن نزول الشياطين عليه, برَّأه أيضا من الشعر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:224/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:221, 26:222, 26:223, 26:224, 26:225, 26:226, 26:227",
+      "retrieved": "2026-12-11",
+      "excerpt": "The disbelievers follow the misguided among mankind and the Jinn."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والشعراء يتبعهم الغاوون: عن طريق الهدى، المقبلون على الغي",
+      "en": "As for the poets, the deviators follow them: those who leave guidance for error",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما نزهه عن نزول الشياطين عليه، برأه من الشعر",
+      "en": "Having cleared him of devils descending on him, He cleared him of poetry",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: الكفار يتبعهم ضلال الإنس والجن",
+      "en": "Ibn Abbas said: the disbelievers follow the misguided among humans and jinn",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

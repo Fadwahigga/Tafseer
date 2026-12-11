@@ -1,0 +1,60 @@
+{
+  "id": 3161,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:2",
+  "ayah_text_ar": "هُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:2, retrieved 2026-12-11.",
+  "translation_en": "As guidance and good tidings for the believers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هدى وبشرى للمؤمنين | تفسير النمل (2)",
+  "title_en": "Guidance and good news for believers | Tafsir of An-Naml (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تهديهم إلى سلوك الصراط المستقيم ... وتبشرهم بثواب الله المرتب على الهداية لهذا الطريق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:1, 27:2, 27:3, 27:4, 27:5, 27:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "for those who believe in it, follow it and put it into practice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هدى وبشرى للمؤمنين: تهديهم إلى الصراط المستقيم",
+      "en": "Guidance and good news for the believers: guiding them to the straight path",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتبشرهم بثواب الله المرتب على الهداية",
+      "en": "And giving them good news of Allah's reward for that guidance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحصل الهدى والبشرى لمن آمن به واتبعه وعمل به",
+      "en": "Ibn Kathir: guidance and good news come to those who believe in it, follow it and act on it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

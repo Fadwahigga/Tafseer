@@ -1,0 +1,67 @@
+{
+  "id": 3155,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:223",
+  "ayah_text_ar": "يُلْقُونَ ٱلسَّمْعَ وَأَكْثَرُهُمْ كَـٰذِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:223, retrieved 2026-12-11.",
+  "translation_en": "They pass on what is heard, and most of them are liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يلقون السمع وأكثرهم كاذبون | تفسير الشعراء (223)",
+  "title_en": "They pass on what is overheard | Tafsir of Ash-Shu'ara (223)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:223/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:223",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي يسترقونه من السماء ... فيصدق واحدة, ويكذب معها مائة, فيختلط الحق بالباطل ... لأنه الصادق الأمين ... ينزل محروسا محفوظا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:223/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:221, 26:222, 26:223, 26:224, 26:225, 26:226, 26:227",
+      "retrieved": "2026-12-11",
+      "excerpt": "but he mixes it with more than one hundred lies."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يلقون السمع: الذي يسترقونه من السماء، وأكثرهم كاذبون",
+      "en": "They pass on what is overheard: snatched from the heavens, and most of them are liars",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فيصدق واحدة ويكذب معها مائة، فيختلط الحق بالباطل",
+      "en": "One true word with a hundred lies, mixing truth with falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: تلك الكلمة من الحق يخطفها الجني، فيخلط معها أكثر من مائة كذبة",
+      "en": "In al Bukhari: that word of truth a jinn snatches, then mixes with it more than a hundred lies",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أما محمد ﷺ فهو الصادق الأمين، والوحي ينزل عليه محروسا محفوظا",
+      "en": "Muhammad, though, is truthful and trustworthy, and revelation comes to him guarded and preserved",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

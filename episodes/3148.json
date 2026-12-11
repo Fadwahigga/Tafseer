@@ -1,0 +1,60 @@
+{
+  "id": 3148,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:216",
+  "ayah_text_ar": "فَإِنْ عَصَوْكَ فَقُلْ إِنِّى بَرِىٓءٌ مِّمَّا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:216, retrieved 2026-12-11.",
+  "translation_en": "And if they disobey you, then say, \"Indeed, I am disassociated from what you are doing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني بريء مما تعملون | تفسير الشعراء (216)",
+  "title_en": "I am free of what you do | Tafsir of Ash-Shu'ara (216)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:216/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:216",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلا تتبرأ منهم ... بل تبرأ من عملهم ... فعظهم عليه وانصحهم, وابذل قدرتك في ردهم عنه, وتوبتهم منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:216/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:213, 26:214, 26:215, 26:216, 26:217, 26:218, 26:219, 26:220",
+      "retrieved": "2026-12-11",
+      "excerpt": "and to disown those who disobeyed him, no matter who they were."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن عصوك فقل إني بريء مما تعملون: تبرأ من عملهم، لا منهم",
+      "en": "If they disobey you, say: I am free of what you do; disown their deed, not them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعظهم عليه، وانصحهم، وابذل قدرتك في ردهم عنه وتوبتهم منه",
+      "en": "Admonish and advise them about it, and do your utmost to turn them from it to repentance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وأن يتبرأ ممن عصاه كائنا من كان",
+      "en": "Ibn Kathir: and to disown those who disobeyed him, whoever they were",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
