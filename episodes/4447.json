@@ -1,0 +1,60 @@
+{
+  "id": 4447,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:33",
+  "ayah_text_ar": "وَءَاتَيْنَـٰهُم مِّنَ ٱلْـَٔايَـٰتِ مَا فِيهِ بَلَـٰٓؤٌا۟ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:33, retrieved 2026-12-11.",
+  "translation_en": "And We gave them of signs that in which there was a clear trial.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما فيه بلاء مبين | تفسير الدخان (33)",
+  "title_en": "A clear trial | Tafsir of Ad-Dukhan (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "الباهرة والمعجزات الظاهرة ... أي: إحسان كثير ظاهر منا عليهم وحجة عليهم على صحة ما جاءهم به نبيهم موسى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "clear proofs and extraordinary evidence. ... an obvious test to show who would be guided by it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وآتيناهم من الآيات الباهرة والمعجزات الظاهرة",
+      "en": "We gave them dazzling signs and manifest miracles",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما فيه بلاء مبين: إحسان ظاهر منا عليهم، وحجة على صحة ما جاء به موسى",
+      "en": "In which was a clear trial: plain kindness from Us to them, and proof of what Musa brought",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حجج وخوارق، واختبار ظاهر لمن يهتدي بها",
+      "en": "Ibn Kathir: clear proofs and wonders, and an obvious test of who would be guided by them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

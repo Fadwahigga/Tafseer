@@ -1,0 +1,60 @@
+{
+  "id": 4435,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:21",
+  "ayah_text_ar": "وَإِن لَّمْ تُؤْمِنُوا۟ لِى فَٱعْتَزِلُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:21, retrieved 2026-12-11.",
+  "translation_en": "But if you do not believe me, then leave me alone.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن لم تؤمنوا لي فاعتزلون | تفسير الدخان (21)",
+  "title_en": "If you believe not, leave me | Tafsir of Ad-Dukhan (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "الإيمان بي وهو مقصودي منكم ... فاعتزلوني لا علي ولا لي، فاكفوني شركم ... فلم تحصل منهم المرتبة الأولى ولا الثانية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "then let us leave one another alone and live in peace until Allah judges between us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لكم مراتب: الإيمان بي وهو مقصودي، فإن لم يكن فاعتزلوني لا علي ولا لي",
+      "en": "You have levels: believing in me, my aim; if not, leave me be, neither against me nor for me",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم تحصل منهم الأولى ولا الثانية، بل ظلوا محاربين لموسى",
+      "en": "They achieved neither the first nor the second, but kept fighting Musa",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فلنترك بعضنا بعضا ونتسالم حتى يحكم الله بيننا",
+      "en": "Ibn Kathir: let us leave one another alone in peace until Allah judges between us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

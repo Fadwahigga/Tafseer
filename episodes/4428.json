@@ -1,0 +1,60 @@
+{
+  "id": 4428,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:14",
+  "ayah_text_ar": "ثُمَّ تَوَلَّوْا۟ عَنْهُ وَقَالُوا۟ مُعَلَّمٌ مَّجْنُونٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:14, retrieved 2026-12-11.",
+  "translation_en": "Then they turned away from him and said, \"[He was] taught [and is] a madman.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم تولوا عنه | تفسير الدخان (14)",
+  "title_en": "They turned away | Tafsir of Ad-Dukhan (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:13, 44:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "كيف يكون لهم التذكر والاتعاظ بعد نزول العذاب بهم ... ثم أعرضوا عنه وقالوا: علَّمه بشر أو الكهنة أو الشياطين، هو مجنون وليس برسول"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:9, 44:10, 44:11, 44:12, 44:13, 44:14, 44:15, 44:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "Yet despite that, they turned away from him, opposed him and rejected him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كيف يكون لهم التذكر بعد نزول العذاب وقد جاءهم رسول مبين؟",
+      "en": "How can they take heed after the punishment falls, when a clear Messenger came to them?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ثم أعرضوا عنه وقالوا: علمه بشر أو الكهنة أو الشياطين، هو مجنون وليس برسول",
+      "en": "Then they turned from him, saying: a man, soothsayers or devils taught him; he is mad, no messenger",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ومع ذلك أعرضوا عنه وخالفوه وكذبوه",
+      "en": "Ibn Kathir: yet despite that they turned away from him, opposed him and rejected him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4434,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:20",
+  "ayah_text_ar": "وَإِنِّى عُذْتُ بِرَبِّى وَرَبِّكُمْ أَن تَرْجُمُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:20, retrieved 2026-12-11.",
+  "translation_en": "And indeed, I have sought refuge in my Lord and your Lord, lest you stone me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عذت بربي وربكم أن ترجمون | تفسير الدخان (20)",
+  "title_en": "Refuge from being stoned | Tafsir of Ad-Dukhan (20)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:20/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:20, 44:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "إني استجرت بالله ربي وربكم أن تقتلوني رجمًا بالحجارة ... وألا تتكبروا على الله بتكذيب رسله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "This refers to a verbal assault, which means insults. ... in the literal sense"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني استجرت بالله ربي وربكم أن تقتلوني رجما بالحجارة",
+      "en": "I seek refuge with Allah, my Lord and yours, from your killing me by stoning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وألا تتكبروا على الله بتكذيب رسله",
+      "en": "And do not be arrogant towards Allah by denying His messengers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وأبو صالح: الرجم بالقول وهو الشتم، وقال قتادة: الرجم بالحجارة",
+      "en": "Ibn Kathir: Ibn Abbas and Abu Salih said: stoning with words, meaning insults; Qatadah said: stoning literally",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

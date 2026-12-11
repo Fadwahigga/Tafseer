@@ -1,0 +1,60 @@
+{
+  "id": 4433,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:19",
+  "ayah_text_ar": "وَأَن لَّا تَعْلُوا۟ عَلَى ٱللَّهِ ۖ إِنِّىٓ ءَاتِيكُم بِسُلْطَـٰنٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:19, retrieved 2026-12-11.",
+  "translation_en": "And [saying], \"Be not haughty with Allāh. Indeed, I have come to you with clear evidence.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأن لا تعلوا على الله | تفسير الدخان (19)",
+  "title_en": "Do not exalt yourselves | Tafsir of Ad-Dukhan (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالاستكبار عن عبادته والعلو على عباد الله ... أي: بحجة بينة ظاهرة وهو ما أتى به من المعجزات الباهرات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "do not be too arrogant to follow His signs. Accept His proof and believe in His evidence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأن لا تعلوا على الله: بالاستكبار عن عبادته والعلو على عباده",
+      "en": "Do not exalt yourselves against Allah: by arrogance towards His worship and oppressing His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إني آتيكم بسلطان مبين: حجة ظاهرة من المعجزات الباهرات",
+      "en": "I bring you clear authority: plain proof of dazzling miracles",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تستكبروا عن اتباع آياته، واقبلوا حجته وآمنوا ببرهانه",
+      "en": "Ibn Kathir: do not be too proud to follow His signs; accept His proof and believe in His evidence",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

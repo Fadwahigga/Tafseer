@@ -1,0 +1,60 @@
+{
+  "id": 4445,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:31",
+  "ayah_text_ar": "مِن فِرْعَوْنَ ۚ إِنَّهُۥ كَانَ عَالِيًا مِّنَ ٱلْمُسْرِفِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:31, retrieved 2026-12-11.",
+  "translation_en": "From Pharaoh. Indeed, he was a haughty one among the transgressors.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه كان عاليا من المسرفين | تفسير الدخان (31)",
+  "title_en": "Arrogant and excessive | Tafsir of Ad-Dukhan (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذ يذبح أبناءهم ويستحيي نساءهم ... أي: مستكبرا في الأرض بغير الحق ... المتجاوزين لحدود الله المتجرئين على محارمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "he was proud and stubborn. ... He was one of the excessive and held a foolish opinion of himself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من فرعون إذ يذبح أبناءهم ويستحيي نساءهم",
+      "en": "From Pharaoh, who slaughtered their sons and spared their women",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنه كان عاليا: مستكبرا في الأرض بغير الحق، من المسرفين المتجاوزين لحدود الله",
+      "en": "He was haughty: arrogant on earth without right, among those who transgress Allah's limits",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان متكبرا جبارا، من المسرفين، سفيه الرأي في نفسه",
+      "en": "Ibn Kathir: he was proud and stubborn, one of the excessive, holding a foolish opinion of himself",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4424,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:10",
+  "ayah_text_ar": "فَٱرْتَقِبْ يَوْمَ تَأْتِى ٱلسَّمَآءُ بِدُخَانٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:10, retrieved 2026-12-11.",
+  "translation_en": "Then watch for the Day when the sky will bring a visible smoke",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم تأتي السماء بدخان مبين | تفسير الدخان (10)",
+  "title_en": "The day of visible smoke | Tafsir of Ad-Dukhan (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: انتظر فيهم العذاب فإنه قد قرب وآن أوانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:9, 44:10, 44:11, 44:12, 44:13, 44:14, 44:15, 44:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "invoked Allah against them that they would have years like the years (of drought and famine) of Yusuf. ... This Hadith was narrated in the Two Sahihs. ... They became so exhausted and hungry that they ate bones and dead meat. They looked at the sky, but they saw nothing but smoke."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فارتقب: انتظر فيهم العذاب فإنه قد قرب وآن أوانه",
+      "en": "So watch: await the punishment for them, for it has drawn near and its time has come",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين قال ابن مسعود: دعا عليهم الرسول بسنين كسني يوسف",
+      "en": "Ibn Kathir: in the two Sahihs, Ibn Masud said: the Messenger prayed against them for years like the years of Yusuf",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجهدوا حتى أكلوا العظام والميتة، وجعلوا ينظرون إلى السماء فلا يرون إلا الدخان",
+      "en": "They grew so exhausted they ate bones and carrion, and looking at the sky they saw nothing but smoke",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4437,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:23",
+  "ayah_text_ar": "فَأَسْرِ بِعِبَادِى لَيْلًا إِنَّكُم مُّتَّبَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:23, retrieved 2026-12-11.",
+  "translation_en": "[Allāh said], \"Then set out with My servants by night. Indeed, you are to be pursued.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأسر بعبادي ليلا | تفسير الدخان (23)",
+  "title_en": "Travel by night | Tafsir of Ad-Dukhan (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين صَدَّقوك، وآمنوا بك، واتبعوك ... ليلا إنكم متبعون من فرعون وجنوده فتنجون، ويغرق فرعون وجنوده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah commanded him to bring the Children of Israel out from among them, without the command, consent or permission of Fir"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأسر يا موسى بعبادي الذين صدقوك وآمنوا بك ليلا",
+      "en": "Set out by night, Musa, with My servants who believed and trusted you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إنكم متبعون من فرعون وجنوده، فتنجون ويغرق فرعون وجنوده",
+      "en": "You will be pursued by Pharaoh and his soldiers; you will be saved and they drowned",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمره أن يخرج ببني إسرائيل بغير أمر فرعون ولا إذنه",
+      "en": "Ibn Kathir: He commanded him to take the Children of Israel out without Pharaoh's order or leave",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

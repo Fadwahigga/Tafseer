@@ -1,0 +1,67 @@
+{
+  "id": 4427,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:13",
+  "ayah_text_ar": "أَنَّىٰ لَهُمُ ٱلذِّكْرَىٰ وَقَدْ جَآءَهُمْ رَسُولٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:13, retrieved 2026-12-11.",
+  "translation_en": "How will there be for them a reminder [at that time]? And there had come to them a clear Messenger.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنى لهم الذكرى | تفسير الدخان (13)",
+  "title_en": "How can they be reminded now | Tafsir of Ad-Dukhan (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا يقال يوم القيامة للكفار حين يطلبون الرجوع إلى الدنيا فيقال: قد ذهب وقت الرجوع ... وصاروا يرون الذي بين السماء والأرض كهيئة الدخان وليس به ... والقول هو الأول"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:9, 44:10, 44:11, 44:12, 44:13, 44:14, 44:15, 44:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "what further admonition do they need when We have sent them a Messenger with a clear Message and warning"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنى لهم الذكرى وقد جاءهم رسول مبين: يقال للكفار يوم القيامة حين يطلبون الرجوع: قد ذهب وقته",
+      "en": "How can they be reminded when a clear Messenger came: said to disbelievers on Resurrection Day when they seek return: its time is gone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: ما أصاب قريشا من الجوع حتى رأوا ما بين السماء والأرض كهيئة الدخان",
+      "en": "It was said: the famine that struck Quraysh until they saw between sky and earth something like smoke",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ورجح السعدي القول الأول، أن هذا يكون يوم القيامة",
+      "en": "Al-Sa'di preferred the first view, that this happens on Resurrection Day",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي تذكير يحتاجون وقد جاءهم رسول بين الرسالة والنذارة؟",
+      "en": "Ibn Kathir: what further reminder do they need, when a Messenger with a clear message and warning came to them?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

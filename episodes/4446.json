@@ -1,0 +1,60 @@
+{
+  "id": 4446,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:32",
+  "ayah_text_ar": "وَلَقَدِ ٱخْتَرْنَـٰهُمْ عَلَىٰ عِلْمٍ عَلَى ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:32, retrieved 2026-12-11.",
+  "translation_en": "And We certainly chose them by knowledge over [all] the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد اخترناهم على علم | تفسير الدخان (32)",
+  "title_en": "Chosen with knowledge | Tafsir of Ad-Dukhan (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "منا بهم وباستحقاقهم لذلك الفضل ... أي: عالمي زمانهم ... حتى أتى الله بأمة محمد صلى الله عليه وسلم ففضلوا العالمين كلهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means that they were chosen above those among whom they lived. ... They were chosen above the other people of their own time"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد اخترناهم على علم منا بهم وباستحقاقهم لذلك الفضل",
+      "en": "We chose them with knowledge of them and of their worthiness for that favour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "على العالمين: عالمي زمانهم، حتى جاءت أمة محمد ففضلت العالمين كلهم",
+      "en": "Over the worlds: the people of their time, until Muhammad's Ummah came and was favoured above all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: اختيروا على من كانوا بين ظهرانيه، وقال قتادة: على أهل زمانهم",
+      "en": "Ibn Kathir: Mujahid said: chosen over those among whom they lived; Qatadah said: over the people of their time",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4425,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:11",
+  "ayah_text_ar": "يَغْشَى ٱلنَّاسَ ۖ هَـٰذَا عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:11, retrieved 2026-12-11.",
+  "translation_en": "Covering the people; this is a painful torment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يغشى الناس هذا عذاب أليم | تفسير الدخان (11)",
+  "title_en": "Covering mankind | Tafsir of Ad-Dukhan (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يعمهم ذلك الدخان ويقال لهم ... واختلف المفسرون في المراد بهذا الدخان ... حين تقرب النار من المجرمين في يوم القيامة ... ويؤيد هذا المعنى أن هذه الطريقة هي طريقة القرآن في توعد الكفار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:9, 44:10, 44:11, 44:12, 44:13, 44:14, 44:15, 44:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "which indicate that the smoke is one of the awaited signs (of the Hour). ... But if it was only an illusion which happened to the idolators of Makkah, Allah would not have said"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يغشى الناس: يعمهم الدخان، ويقال لهم: هذا عذاب أليم",
+      "en": "Covering mankind: the smoke envelops them, and it is said to them: this is a painful punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واختلف المفسرون فيه، فقيل: الدخان الذي يغشى الناس حين تقرب النار من المجرمين يوم القيامة",
+      "en": "The commentators differed; it was said: the smoke covering people as the Fire nears the criminals on Resurrection Day",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويؤيده أن هذه طريقة القرآن في توعد الكفار بذلك اليوم",
+      "en": "Supporting this, it is the Quran's way to warn the disbelievers of that Day",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأحاديث تدل أن الدخان من الآيات المنتظرة، ولو كان خيالا لأهل مكة لما قال: يغشى الناس",
+      "en": "Ibn Kathir: the hadiths show the smoke is an awaited sign; had it been an illusion for Makkah's people, He would not say: covering mankind",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

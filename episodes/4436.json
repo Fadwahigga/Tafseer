@@ -1,0 +1,60 @@
+{
+  "id": 4436,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:22",
+  "ayah_text_ar": "فَدَعَا رَبَّهُۥٓ أَنَّ هَـٰٓؤُلَآءِ قَوْمٌ مُّجْرِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:22, retrieved 2026-12-11.",
+  "translation_en": "And [finally] he called to his Lord that these were a criminal people.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن هؤلاء قوم مجرمون | تفسير الدخان (22)",
+  "title_en": "These are a criminal people | Tafsir of Ad-Dukhan (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد أجرموا جرما يوجب تعجيل العقوبة ... وهذا دعاء بالحال التي هي أبلغ من المقال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:17, 44:18, 44:19, 44:20, 44:21, 44:22, 44:23, 44:24, 44:25, 44:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "he prayed to his Lord against them, a prayer which was answered."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فدعا ربه أن هؤلاء قوم مجرمون: أجرموا جرما يوجب تعجيل العقوبة",
+      "en": "He called on his Lord: these are criminals: guilty of crimes that call for swift punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأخبر بحالهم، وهذا دعاء بالحال الذي هو أبلغ من المقال",
+      "en": "He described their state, a prayer by stating the situation, more eloquent than words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعد طول مقامه فيهم وقيام الحجة دعا عليهم فاستجيب له",
+      "en": "Ibn Kathir: after staying long among them with the proof established, he prayed against them and was answered",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
