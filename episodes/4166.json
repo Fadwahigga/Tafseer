@@ -1,0 +1,60 @@
+{
+  "id": 4166,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:33",
+  "ayah_text_ar": "يَوْمَ تُوَلُّونَ مُدْبِرِينَ مَا لَكُم مِّنَ ٱللَّهِ مِنْ عَاصِمٍ ۗ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:33, retrieved 2026-12-11.",
+  "translation_en": "The Day you will turn your backs fleeing; there is not for you from Allāh any protector. And whoever Allāh sends astray - there is not for him any guide.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم تولون مدبرين | تفسير غافر (33)",
+  "title_en": "The Day you turn and flee | Tafsir of Ghafir (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد ذهب بكم إلى النار ... لا من أنفسكم قوة تدفعون بها عذاب الله، ولا ينصركم من دونه من أحد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:30, 40:31, 40:32, 40:33, 40:34, 40:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "No! There is no refuge! Unto your Lord will be the place of rest that Day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم تولون مدبرين: قد ذهب بكم إلى النار",
+      "en": "The Day you turn back fleeing: as you are taken to the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما لكم من الله من عاصم: لا قوة لكم تدفعون بها عذابه ولا ناصر",
+      "en": "You will have no protector from Allah: no strength to repel His punishment and no helper",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: كلا لا وزر، إلى ربك يومئذ المستقر",
+      "en": "Ibn Kathir: as in: no, there is no refuge; to your Lord that Day is the place of rest",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

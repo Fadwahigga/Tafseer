@@ -1,0 +1,67 @@
+{
+  "id": 4162,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:29",
+  "ayah_text_ar": "يَـٰقَوْمِ لَكُمُ ٱلْمُلْكُ ٱلْيَوْمَ ظَـٰهِرِينَ فِى ٱلْأَرْضِ فَمَن يَنصُرُنَا مِنۢ بَأْسِ ٱللَّهِ إِن جَآءَنَا ۚ قَالَ فِرْعَوْنُ مَآ أُرِيكُمْ إِلَّا مَآ أَرَىٰ وَمَآ أَهْدِيكُمْ إِلَّا سَبِيلَ ٱلرَّشَادِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:29, retrieved 2026-12-11.",
+  "translation_en": "O my people, sovereignty is yours today, [your being] dominant in the land. But who would protect us from the punishment of Allāh if it came to us?\" Pharaoh said, \"I do not show you except what I see, and I do not guide you except to the way of right conduct.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أريكم إلا ما أرى | تفسير غافر (29)",
+  "title_en": "I show you only what I see | Tafsir of Ghafir (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "حيث جعل الأمر مشتركًا بينه وبينهم ... ليفهمهم أنه ينصح لهم كما ينصح لنفسه ... رأى أن يستخف قومه فيتابعوه ... بل رأى الحق مع موسى، وجحد به مستيقنًا له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:28, 40:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "lied, because he knew that Musa was telling the truth concerning the Message which he brought."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا قوم لكم الملك اليوم ظاهرين في الأرض، فمن ينصرنا من بأس الله إن جاءنا",
+      "en": "My people, yours is the kingdom today, dominant in the land; but who will save us from Allah's punishment if it comes to us?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال: ينصرنا وجاءنا، ليفهمهم أنه ينصح لهم كما ينصح لنفسه",
+      "en": "He said us, to show them he advised them as he advised himself",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال فرعون: ما أريكم إلا ما أرى، وصدق، فقد رأى أن يستخف قومه، ورأى الحق مع موسى وجحده",
+      "en": "Pharaoh said: I show you only what I see; true, he saw how to sway his people, and saw the truth with Moses and denied it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذب فرعون، فقد كان يعلم أن موسى صادق",
+      "en": "Ibn Kathir: Pharaoh lied, for he knew Moses was telling the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

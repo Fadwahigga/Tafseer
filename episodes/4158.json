@@ -1,0 +1,67 @@
+{
+  "id": 4158,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:25",
+  "ayah_text_ar": "فَلَمَّا جَآءَهُم بِٱلْحَقِّ مِنْ عِندِنَا قَالُوا۟ ٱقْتُلُوٓا۟ أَبْنَآءَ ٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ وَٱسْتَحْيُوا۟ نِسَآءَهُمْ ۚ وَمَا كَيْدُ ٱلْكَـٰفِرِينَ إِلَّا فِى ضَلَـٰلٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:25, retrieved 2026-12-11.",
+  "translation_en": "And when he brought them the truth from Us, they said, \"Kill the sons of those who have believed with him and keep their women alive.\" But the plan of the disbelievers is not except in error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما كيد الكافرين إلا في ضلال | تفسير غافر (25)",
+  "title_en": "The plot of the disbelievers fails | Tafsir of Ghafir (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "وزعموا أنهم إذا قتلوا أبناءهم، لم يقووا، وبقوا في رقهم وتحت عبوديتهم ... حيث لم يتم لهم ما قصدوا، بل أصابهم ضد ما قصدوا ... فلهذا لم يقل ... وعلقه على الوصف العام ليكون أعم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:23, 40:24, 40:25, 40:26, 40:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "This was a second command from Fir ... to humiliate the people so that they would regard Musa as a bad omen."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا اقتلوا أبناء الذين آمنوا معه: زعموا أنهم إذا قتلوا أبناءهم بقوا تحت عبوديتهم",
+      "en": "They said: kill the sons of those who believed with him: thinking that if they killed their sons, they would stay enslaved",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كيد الكافرين إلا في ضلال: لم يتم لهم ما قصدوا، بل أهلكهم الله",
+      "en": "The plot of the disbelievers is only in error: they failed in their aim, and Allah destroyed them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعلق الحكم بالوصف العام ولم يقل كيدهم، ليعم كل كافر",
+      "en": "He tied the ruling to the general description, not their plot, so it covers every disbeliever",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا أمر ثان بقتل ذكور بني إسرائيل إهانة لهم",
+      "en": "Ibn Kathir: this was a second command to kill the males of the Children of Israel, to humiliate them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

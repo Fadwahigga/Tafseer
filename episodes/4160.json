@@ -1,0 +1,60 @@
+{
+  "id": 4160,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:27",
+  "ayah_text_ar": "وَقَالَ مُوسَىٰٓ إِنِّى عُذْتُ بِرَبِّى وَرَبِّكُم مِّن كُلِّ مُتَكَبِّرٍ لَّا يُؤْمِنُ بِيَوْمِ ٱلْحِسَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:27, retrieved 2026-12-11.",
+  "translation_en": "But Moses said, \"Indeed, I have sought refuge in my Lord and your Lord from every arrogant one who does not believe in the Day of Account.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني عذت بربي وربكم | تفسير غافر (27)",
+  "title_en": "I seek refuge in my Lord | Tafsir of Ghafir (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: امتنعت بربوبيته التي دبر بها جميع الأمور ... ومن جملة الأسباب، هذا الرجل المؤمن، الذي من آل فرعون ... كما منع الله رسوله محمدًا صلى الله عليه وسلم بعمه أبي طالب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:23, 40:24, 40:25, 40:26, 40:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "O Allah, we seek refuge in You from their evil and we seek Your help in repulsing them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال موسى: إني عذت بربي وربكم، امتنعت بربوبيته من كل متكبر لا يؤمن بيوم الحساب",
+      "en": "Moses said: I seek refuge in my Lord and yours, sheltering in His lordship from every arrogant one who disbelieves in the Day of Reckoning",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن أسباب حفظه هذا الرجل المؤمن من آل فرعون، كما منع الله نبيه بعمه أبي طالب",
+      "en": "Among the means of his protection was this believing man of Pharaoh's family, as Allah protected His Prophet through his uncle Abu Talib",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكان النبي ﷺ إذا خاف قوما قال: اللهم إنا نعوذ بك من شرورهم، وندرأ بك في نحورهم",
+      "en": "Ibn Kathir: when the Prophet feared people he would say: O Allah, we seek refuge in You from their evil, and we place You before them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

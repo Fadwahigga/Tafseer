@@ -1,0 +1,60 @@
+{
+  "id": 4174,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:41",
+  "ayah_text_ar": "۞ وَيَـٰقَوْمِ مَا لِىٓ أَدْعُوكُمْ إِلَى ٱلنَّجَوٰةِ وَتَدْعُونَنِىٓ إِلَى ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:41, retrieved 2026-12-11.",
+  "translation_en": "And O my people, how is it that I invite you to salvation while you invite me to the Fire?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أدعوكم إلى النجاة وتدعونني إلى النار | تفسير غافر (41)",
+  "title_en": "I call you to salvation | Tafsir of Ghafir (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "بما قلت لكم ... بترك اتباع نبي الله موسى عليه السلام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:41, 40:42, 40:43, 40:44, 40:45, 40:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "which is the worship of Allah alone with no partner or associate, and belief in His Messenger, whom He has sent, ... means, on the basis of ignorance, with no proof or evidence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما لي أدعوكم إلى النجاة بما قلت لكم، وتدعونني إلى النار بترك اتباع موسى",
+      "en": "Why do I call you to salvation by what I said, while you call me to the Fire by abandoning Moses?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أدعوكم إلى النجاة: عبادة الله وحده والتصديق برسوله",
+      "en": "Ibn Kathir: I call you to salvation: worshipping Allah alone and believing in His Messenger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتدعونني إلى الشرك بلا علم ولا برهان",
+      "en": "While you call me to shirk with no knowledge or proof",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

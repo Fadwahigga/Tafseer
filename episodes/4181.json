@@ -1,0 +1,60 @@
+{
+  "id": 4181,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:48",
+  "ayah_text_ar": "قَالَ ٱلَّذِينَ ٱسْتَكْبَرُوٓا۟ إِنَّا كُلٌّ فِيهَآ إِنَّ ٱللَّهَ قَدْ حَكَمَ بَيْنَ ٱلْعِبَادِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:48, retrieved 2026-12-11.",
+  "translation_en": "Those who had been arrogant will say, \"Indeed, all [of us] are in it. Indeed, Allāh has judged between the servants.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا كل فيها | تفسير غافر (48)",
+  "title_en": "We are all in it | Tafsir of Ghafir (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "مبينين لعجزهم ونفوذ الحكم الإلهي في الجميع ... وجعل لكل قسطه من من العذاب، فلا يزاد في ذلك ولا ينقص منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:47, 40:48, 40:49, 40:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "we will not bear any part of your burden for you; our own punishment is enough for us to bear. ... He has shared out the punishment among us according to what each of us deserves"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الذين استكبروا مبينين عجزهم: إنا كل فيها",
+      "en": "Those who were arrogant say, showing their helplessness: we are all in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله قد حكم بين العباد: وجعل لكل قسطه من العذاب، لا يزاد ولا ينقص",
+      "en": "Allah has judged between His servants: giving each his share of punishment, neither increased nor reduced",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا نحمل عنكم شيئا، كفانا ما عندنا، وقسم الله العذاب بحسب ما يستحق كل منا",
+      "en": "Ibn Kathir: we carry nothing for you, our own punishment is enough; Allah has divided the punishment as each deserves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
