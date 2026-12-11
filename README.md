@@ -15,7 +15,7 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `scripts/check_sources.py`: the sourcing check
 - `scripts/make_episodes.py`: builds new episode files from the Quran Foundation API plus hand-written summary lines (see Adding episodes)
 - `scripts/render.py`: builds the 1920x1080 MP4 and the title/description text
-- `.github/workflows/render.yml`: five runs a day (9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time, started by `scheduler.yml`), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
+- `.github/workflows/render.yml`: six runs a day (6 AM, 9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time, started by `scheduler.yml`), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
 - `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
 - `docs/YOUTUBE_SETUP_AR.md`: Arabic setup guide for Google Cloud and the GitHub secrets
@@ -24,9 +24,10 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `.github/workflows/scheduler.yml`: the only scheduled workflow. GitHub's own timer is best effort and dropped
   most fires on 2026-12-10, so this runs every hour and starts render, names, duas or juz_amma when one has
   fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
-  slots are made up later the same day, never carried over, so the daily counts (5, 3, 1, 1) hold.
-  It starts nothing while the last 24 hours already hold 11 uploads (`CAP`, every playlist and
-  manual runs counted), because the channel refuses past about 11 to 12 in any rolling 24 hours.
+  slots are made up later the same day, never carried over, so the daily counts (6, 3, 1, 1) hold.
+  It starts nothing while the last 24 hours already hold 12 uploads (`CAP`, every playlist and
+  manual runs counted), because the channel refuses the 13th upload in any rolling 24 hours.
+  The schedule is 11 a day, so one manual upload a day fits.
   A cron-job.org job starts it every hour at :07 with a fine-grained token that expires
   2027-12-10 (renew it then); GitHub's own timer stays as a backup. Inside, it uses the
   built-in `GITHUB_TOKEN` to start the other workflows

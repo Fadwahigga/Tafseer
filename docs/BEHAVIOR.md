@@ -15,15 +15,16 @@ Five playlists, each with its own data, renderer and workflow:
 
 | Playlist | Data | Renderer | Workflow | Playlist id | Uploads |
 |---|---|---|---|---|---|
-| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 5 a day |
+| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 6 a day |
 | 99 Names of Allah | `names/NNN.json` | `scripts/render_names.py` | `names.yml` | `PLXsWnv9xvb4s` | 3 a day, ends after 99 |
 | Daily & Weekly Surahs | `surahs/<item>.json` | `scripts/render_surahs.py` | `surahs.yml` | `PLWs68PqCcLwE` | manual only |
 | Duas of the Prophets | `duas/duas.json` | `scripts/render_duas.py` | `duas.yml` | `PLbUMFvADpaFg` | 1 a day, ends after 36 |
 | Juz Amma Memorization | `juz_amma/juz_amma.json` | `scripts/render_juz_amma.py` | `juz_amma.yml` | `PLEl6U5x6L_8Y` | 1 a day, ends after 37 |
 
 Everything is free: the Quran Foundation v4 API (`https://api.quran.com/api/v4`, no key),
-EveryAyah.com recitations, GitHub Actions. The channel accepts only about 11 to 12 uploads
-per rolling 24 hours ("exceeded the number of videos"); the schedule uses 10.
+EveryAyah.com recitations, GitHub Actions. The channel accepts 12 uploads per rolling 24
+hours and refuses the 13th ("exceeded the number of videos", measured 2026-12-11); the
+schedule uses 11, leaving one for a manual run.
 
 Where each series stands is never written here (it changes hourly). Read it from the
 state files in section 4 and from `ls episodes | sort -n | tail -1`.
@@ -97,13 +98,13 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
   still run.
 - **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs and manual runs
   included) with a committer time in the last 24 hours, plus each run this scheduler finds
-  running or starts as it goes. At `CAP=11` nothing starts and the run says "Held ... back";
-  a later hour starts it. The normal schedule is 10 a day, so the cap only bites after an
-  outage's catch-up or extra manual runs (the channel refuses past about 11 to 12).
+  running or starts as it goes. At `CAP=12` nothing starts and the run says "Held ... back";
+  a later hour starts it. The normal schedule is 11 a day, so the cap only bites after an
+  outage's catch-up or more than one manual upload a day (the channel refuses the 13th).
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
-| `render.yml` | 0600 0900 1200 1500 1800 | 9, 12, 15, 18, 21 | `Update state after episode ` | some episode from the pointer to the highest file is not in `state/uploaded.txt` |
+| `render.yml` | 0300 0600 0900 1200 1500 1800 | 6, 9, 12, 15, 18, 21 | `Update state after episode ` | some episode from the pointer to the highest file is not in `state/uploaded.txt` |
 | `names.yml` | 0730 1030 1330 | 10:30, 13:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
 | `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
 | `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
@@ -334,8 +335,8 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
    `render.py`, the `batch_tools.may_overlap` estimate and the `measure` limit; change all
    three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.
-6. Daily load is 10 of about 11 to 12 uploads, and the scheduler's `CAP=11` leaves room for
-   one manual run a day. A new scheduled playlist needs the slots and `CAP` revisited; an
+6. Daily load is 11 of the channel's 12 uploads per rolling 24 hours, and the scheduler's
+   `CAP=12` leaves room for one manual upload a day. A new scheduled playlist needs the slots and `CAP` revisited; an
    upload YouTube still refuses fails, keeps its pointer and retries the next hour.
 7. Never clear an uploaded list to "retry" an item: it re-uploads and leaves a dead
    playlist row.

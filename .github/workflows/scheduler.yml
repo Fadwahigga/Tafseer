@@ -7,10 +7,11 @@ name: Scheduler (starts the upload workflows)
 # since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
 # the next item and moves its pointer. A missed hour is made up the next time this fires; an
 # upload still missing at midnight UTC is not carried into the next day, so the daily count
-# never goes over 5 tafseer + 3 names + 1 dua + 1 Juz Amma. The channel refuses uploads past about
-# 11 to 12 in any rolling 24 hours, which a per-day count does not bound (an outage's catch-up late
+# never goes over 6 tafseer + 3 names + 1 dua + 1 Juz Amma = 11. The channel refuses the 13th upload
+# in any rolling 24 hours (measured 2026-12-11: every upload with 11 or fewer before it went
+# through, both refusals had 12), which a per-day count does not bound (an outage's catch-up late
 # in the day plus the next morning's slots can pass it), so nothing starts while the last 24 hours
-# already hold CAP uploads; the normal 10 a day never reaches it.
+# already hold CAP = 12 uploads; the normal 11 a day leaves room for one manual upload.
 # It uses the built-in GITHUB_TOKEN, which GitHub allows to start workflow_dispatch runs.
 # What starts THIS workflow: since 2026-12-11 a cron-job.org job ("Tafseer scheduler", hourly at
 # :07) calls the workflow_dispatch API with a fine-grained token (this repo only, Actions: read
@@ -49,7 +50,7 @@ jobs:
           # Uploads in the last 24 hours, from every playlist's state commit (surahs and manual
           # runs too, since the channel counts them all). Each run this scheduler starts, or finds
           # still running, is added as it goes: it will upload within minutes.
-          CAP=11
+          CAP=12
           CUTOFF=$(( $(date -u +%s) - 86400 ))
           LAST24=$(git log origin/main -n 500 --format='%ct %s' | awk -v c="$CUTOFF" '$1 >= c' | cut -d' ' -f2- \
             | grep -cE '^Update (state after episode|names state after name|duas state after dua|juz amma state after video|surahs state after) ' || true)
@@ -94,7 +95,7 @@ jobs:
 
           LAST_EP=$(ls episodes | sed 's/\.json$//' | sort -n | tail -1)
           LEFT=$(items_left state/next_episode.txt "$((10#$LAST_EP))" state/uploaded.txt)
-          run_if_behind render.yml "0600 0900 1200 1500 1800" "Update state after episode " "$LEFT"
+          run_if_behind render.yml "0300 0600 0900 1200 1500 1800" "Update state after episode " "$LEFT"
 
           LEFT=$(items_left state/names_next.txt 99 state/names_uploaded.txt)
           run_if_behind names.yml "0730 1030 1330" "Update names state after name " "$LEFT"

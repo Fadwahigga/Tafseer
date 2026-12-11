@@ -1,7 +1,7 @@
 name: Render and upload daily episode
 
-# Five episodes a day, started by scheduler.yml (slots 9 AM, 12 PM, 3 PM, 6 PM and 9 PM Riyadh
-# time, UTC+3; it makes up missed slots later the same day), one episode per run, and can be
+# Six episodes a day, started by scheduler.yml (slots 6 AM, 9 AM, 12 PM, 3 PM, 6 PM and 9 PM
+# Riyadh time, UTC+3; it makes up missed slots later the same day), one episode per run, and can be
 # started by hand. No timer of its own since 2026-12-10: GitHub dropped most of its fires.
 # Order: pick episode -> source check (gate) -> render -> save artifact -> upload to YouTube.
 # If the source check fails, nothing is rendered or uploaded.
