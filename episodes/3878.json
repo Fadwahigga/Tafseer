@@ -1,0 +1,60 @@
+{
+  "id": 3878,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:90",
+  "ayah_text_ar": "فَتَوَلَّوْا۟ عَنْهُ مُدْبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:90, retrieved 2026-12-11.",
+  "translation_en": "So they turned away from him, departing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتولوا عنه مدبرين | تفسير الصافات (90)",
+  "title_en": "They turned away from him | Tafsir of As-Saffat (90)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:90/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:89, 37:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقال لهم: إني مريض. وهذا تعريض منه. فتركوه وراء ظهورهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:88, 37:89, 37:90, 37:91, 37:92, 37:93, 37:94, 37:95, 37:96, 37:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "The people of Ibrahim went out to their festival and they wanted to make him go out too. ... he went to them after they had left, quickly and secretly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال لهم إني مريض تعريضا، فتركوه وراء ظهورهم",
+      "en": "He told them he was ill, by way of indirect speech, so they left him behind",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن: خرج قومه إلى عيدهم وأرادوه أن يخرج معهم",
+      "en": "Ibn Kathir: Al-Hasan said: his people went out to their festival and wanted him to go out too",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما خرجوا ذهب إلى آلهتهم مسرعا مستخفيا",
+      "en": "Once they had left, he went to their gods quickly and secretly",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

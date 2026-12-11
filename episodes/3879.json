@@ -1,0 +1,60 @@
+{
+  "id": 3879,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:91",
+  "ayah_text_ar": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:91, retrieved 2026-12-11.",
+  "translation_en": "Then he turned to their gods and said, \"Do you not eat?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فراغ إلى آلهتهم | تفسير الصافات (91)",
+  "title_en": "He turned to their gods | Tafsir of As-Saffat (91)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:91/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:91",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أسرع إليها على وجه الخفية والمراوغة ... متهكما بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:91/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:88, 37:89, 37:90, 37:91, 37:92, 37:93, 37:94, 37:95, 37:96, 37:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "They had placed food before them as a sacrifice, so that the food might be blessed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فراغ إلى آلهتهم: أسرع إليها على وجه الخفية والمراوغة",
+      "en": "He turned to their gods: hurrying to them stealthily and slyly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقال متهكما بها: ألا تأكلون",
+      "en": "And said, mocking them: will you not eat?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا وضعوا عندها طعاما قربانا لتبرك عليه",
+      "en": "Ibn Kathir: they had placed food before them as an offering so it would be blessed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

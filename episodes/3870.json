@@ -1,0 +1,60 @@
+{
+  "id": 3870,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:82",
+  "ayah_text_ar": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:82, retrieved 2026-12-11.",
+  "translation_en": "Then We drowned the others [i.e., disbelievers].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم أغرقنا الآخرين | تفسير الصافات (82)",
+  "title_en": "Then We drowned the others | Tafsir of As-Saffat (82)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:82/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان ... فلم تبق منهم عين تَطْرِف"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:75, 37:76, 37:77, 37:78, 37:79, 37:80, 37:81, 37:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "We destroyed them, and there was no trace whatsoever left of them, and they are only known by this unfavorable description."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أغرقنا الآخرين المكذبين من قومه بالطوفان",
+      "en": "Then We drowned the others, the deniers among his people, with the flood",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فلم تبق منهم عين تطرف",
+      "en": "Not one eye of them was left blinking",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أهلكناهم فلم يبق لهم أثر، ولا يعرفون إلا بهذا الوصف السيئ",
+      "en": "Ibn Kathir: We destroyed them, leaving no trace, and they are known only by this unfavourable description",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

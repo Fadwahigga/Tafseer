@@ -1,0 +1,67 @@
+{
+  "id": 3854,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:66",
+  "ayah_text_ar": "فَإِنَّهُمْ لَـَٔاكِلُونَ مِنْهَا فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:66, retrieved 2026-12-11.",
+  "translation_en": "And indeed, they will eat from it and fill with it their bellies.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمالئون منها البطون | تفسير الصافات (66)",
+  "title_en": "Filling their bellies with it | Tafsir of As-Saffat (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:66",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهذا طعام أهل النار ... فبئس الطعام طعامهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:62, 37:63, 37:64, 37:65, 37:66, 37:67, 37:68, 37:69, 37:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "even though its fruit tastes and smells so bad; ... they will be forced to eat from it because they will not find anything else to eat except this tree and similar things, ... No food will there be for them but a poisonous thorny plant, Which will neither nourish nor avail against hunger."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإنهم لآكلون منها فمالئون منها البطون: فهذا طعام أهل النار",
+      "en": "They will eat from it and fill their bellies with it: this is the food of the people of the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبئس الطعام طعامهم",
+      "en": "And wretched indeed is their food",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يأكلون منها مع قبح طعمها وريحها، يضطرون إلى ذلك إذ لا يجدون غيرها",
+      "en": "Ibn Kathir: they eat from it despite its foul taste and smell, forced to, since they find nothing else",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: ليس لهم طعام إلا من ضريع، لا يسمن ولا يغني من جوع",
+      "en": "As in: they have no food but thorny plants, which neither nourish nor satisfy hunger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

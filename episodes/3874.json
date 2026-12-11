@@ -1,0 +1,60 @@
+{
+  "id": 3874,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:86",
+  "ayah_text_ar": "أَئِفْكًا ءَالِهَةً دُونَ ٱللَّهِ تُرِيدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:86, retrieved 2026-12-11.",
+  "translation_en": "Is it falsehood [as] gods other than Allāh you desire?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أئفكا آلهة دون الله تريدون | تفسير الصافات (86)",
+  "title_en": "False gods besides Allah | Tafsir of As-Saffat (86)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:86/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "آلهة كذبا، ليست بآلهة، ولا تصلح للعبادة ... فما ظنكم برب العالمين، أن يفعل بكم وقد عبدتم معه غيره ... وهذا ترهيب لهم بالجزاء بالعقاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:86/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:83, 37:84, 37:85, 37:86, 37:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "Is it a falsehood ... gods other than Allah ... that you desire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أئفكا آلهة دون الله تريدون: أتعبدون آلهة كذبا، ليست بآلهة ولا تصلح للعبادة؟",
+      "en": "Is it falsehood, gods besides Allah, that you want: do you worship false gods that are no gods and are unfit for worship?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما ظنكم برب العالمين أن يفعل بكم وقد عبدتم معه غيره؟ وهذا ترهيب لهم بالعقاب",
+      "en": "What do you think the Lord of the worlds will do to you, when you worshipped others with Him? This warns them of punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أإفكا تريدون آلهة دون الله؟",
+      "en": "Ibn Kathir: is it a falsehood, gods other than Allah, that you desire?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
