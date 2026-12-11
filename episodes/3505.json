@@ -1,0 +1,60 @@
+{
+  "id": 3505,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:2",
+  "ayah_text_ar": "تَنزِيلُ ٱلْكِتَـٰبِ لَا رَيْبَ فِيهِ مِن رَّبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:2, retrieved 2026-12-11.",
+  "translation_en": "[This is] the revelation of the Book about which there is no doubt from the Lord of the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تنزيل الكتاب لا ريب فيه | تفسير السجدة (2)",
+  "title_en": "The Book beyond doubt | Tafsir of As-Sajdah (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/32:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 32:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "لا شك أنه منزل من عند الله ... رب الخلائق أجمعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:1, 32:2, 32:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, there is no doubt whatsoever that it has been revealed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تنزيل الكتاب لا ريب فيه من رب العالمين: هذا القرآن لا شك أنه منزل من عند الله",
+      "en": "The revelation of the Book, no doubt in it, from the Lord of the worlds: this Quran is surely sent down from Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "رب الخلائق أجمعين",
+      "en": "The Lord of all creation",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا شك فيه بوجه من الوجوه أنه منزل من رب العالمين",
+      "en": "Ibn Kathir: there is no doubt whatsoever that it was revealed from the Lord of all that exists",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

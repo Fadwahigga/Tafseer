@@ -1,0 +1,60 @@
+{
+  "id": 3518,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:15",
+  "ayah_text_ar": "إِنَّمَا يُؤْمِنُ بِـَٔايَـٰتِنَا ٱلَّذِينَ إِذَا ذُكِّرُوا۟ بِهَا خَرُّوا۟ سُجَّدًا وَسَبَّحُوا۟ بِحَمْدِ رَبِّهِمْ وَهُمْ لَا يَسْتَكْبِرُونَ ۩",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:15, retrieved 2026-12-11.",
+  "translation_en": "Only those believe in Our verses who, when they are reminded by them, fall down in prostration and exalt [Allāh] with praise of their Lord, and they are not arrogant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خروا سجدا وسبحوا بحمد ربهم | تفسير السجدة (15)",
+  "title_en": "They fall down in prostration | Tafsir of As-Sajdah (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "سمعوها فقبلوها، وانقادوا ... لا بقلوبهم، ولا بأبدانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:15, 32:16, 32:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, they are not too proud to follow them and submit to them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما يؤمن بآياتنا الذين إذا ذكروا بها خروا سجدا: سمعوها فقبلوها وانقادوا",
+      "en": "Only those believe in Our signs who, when reminded of them, fall down prostrating: hearing, accepting and submitting",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسبحوا بحمد ربهم وهم لا يستكبرون: لا بقلوبهم ولا بأبدانهم",
+      "en": "And glorify their Lord's praise, and are not arrogant: neither in heart nor in body",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يستكبرون عن اتباعها والانقياد لها، كما يفعل الجهلة من الكفرة",
+      "en": "Ibn Kathir: not too proud to follow and submit to them, as the ignorant disbelievers are",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

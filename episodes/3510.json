@@ -1,0 +1,60 @@
+{
+  "id": 3510,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:7",
+  "ayah_text_ar": "ٱلَّذِىٓ أَحْسَنَ كُلَّ شَىْءٍ خَلَقَهُۥ ۖ وَبَدَأَ خَلْقَ ٱلْإِنسَـٰنِ مِن طِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:7, retrieved 2026-12-11.",
+  "translation_en": "Who perfected everything which He created and began the creation of man from clay.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذي أحسن كل شيء خلقه | تفسير السجدة (7)",
+  "title_en": "He perfected all He created | Tafsir of As-Sajdah (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "وخلقه خلقًا يليق به، ويوافقه ... وذلك بخلق آدم عليه السلام، أبي البشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:7, 32:8, 32:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "He created everything well and in a goodly fashion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي أحسن كل شيء خلقه: خلقه خلقا يليق به ويوافقه",
+      "en": "Who perfected everything He created: shaping it in a way that fits and suits it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مالك عن زيد بن أسلم: أحسن خلق كل شيء",
+      "en": "Malik, from Zayd bin Aslam: He created everything well and beautifully",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبدأ خلق الإنسان من طين: بخلق آدم أبي البشر",
+      "en": "And began the creation of man from clay: by creating Adam, father of mankind",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3497,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:28",
+  "ayah_text_ar": "مَّا خَلْقُكُمْ وَلَا بَعْثُكُمْ إِلَّا كَنَفْسٍ وَٰحِدَةٍ ۗ إِنَّ ٱللَّهَ سَمِيعٌۢ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:28, retrieved 2026-12-11.",
+  "translation_en": "Your creation and your resurrection will not be but as that of a single soul. Indeed, Allāh is Hearing and Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا كنفس واحدة | تفسير لقمان (28)",
+  "title_en": "As a single soul | Tafsir of Luqman (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلا وجه لاستبعاد البعث والنشور، والجزاء على الأعمال، إلا الجهل بعظمة اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:27, 31:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "There is no need for Him to repeat it or confirm it. ... as if He is hearing and seeing a single soul."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما خلقكم ولا بعثكم إلا كنفس واحدة: خلق الخلق كلهم وبعثهم في لمحة كخلق نفس واحدة",
+      "en": "Your creation and resurrection are as a single soul: creating and raising all in a glance is like one soul",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنما أمره إذا أراد شيئا أن يقول له كن فيكون، فلا يحتاج إلى تكرار",
+      "en": "Ibn Kathir: His command is only to say to a thing Be, and it is; it needs no repeating",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله سميع بصير: يسمع أقوالهم ويرى أفعالهم كأنها نفس واحدة",
+      "en": "Allah is Hearing, Seeing: hearing their words and seeing their deeds as though one soul",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

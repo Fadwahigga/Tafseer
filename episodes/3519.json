@@ -1,0 +1,60 @@
+{
+  "id": 3519,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:16",
+  "ayah_text_ar": "تَتَجَافَىٰ جُنُوبُهُمْ عَنِ ٱلْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَـٰهُمْ يُنفِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:16, retrieved 2026-12-11.",
+  "translation_en": "Their sides part [i.e., they arise] from [their] beds; they supplicate their Lord in fear and aspiration, and from what We have provided them, they spend.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تتجافى جنوبهم عن المضاجع | تفسير السجدة (16)",
+  "title_en": "Their sides leave their beds | Tafsir of As-Sajdah (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو الصلاة في الليل، ومناجاة اللّه تعالى ... خوفًا أن ترد أعمالهم، وطمعًا في قبولها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:15, 32:16, 32:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "Fasting is a shield, charity wipes out sin, and the prayer of a man in the depths of the night."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تتجافى جنوبهم عن المضاجع: إلى ما هو ألذ عندهم، الصلاة في الليل ومناجاة الله",
+      "en": "Their sides leave their beds: for what is sweeter to them, night prayer and private converse with Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يدعون ربهم خوفا وطمعا: خوفا أن ترد أعمالهم، وطمعا في قبولها",
+      "en": "They call on their Lord in fear and hope: fearing their deeds are rejected, hoping they are accepted",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي حديث معاذ: ألا أدلك على أبواب الخير؟ الصوم جنة، والصدقة تطفئ الخطيئة، وصلاة الرجل في جوف الليل، ثم تلا الآية",
+      "en": "In Muadh's hadith: shall I tell you the gates of good? Fasting is a shield, charity wipes out sin, and a man's prayer deep in the night; then he recited this verse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

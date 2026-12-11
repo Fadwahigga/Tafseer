@@ -1,0 +1,60 @@
+{
+  "id": 3504,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:1",
+  "ayah_text_ar": " الٓمٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:1, retrieved 2026-12-11.",
+  "translation_en": "Alif, Lām, Meem.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الم | تفسير السجدة (1)",
+  "title_en": "Alif Lam Meem | Tafsir of As-Sajdah (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الأسلم فيها السكوت عن التعرض لمعناها من غير مستند شرعي ... مع الجزم بأن الله تعالى لم ينزلها عبثا بل لحكمة لا نعلمها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:1, 32:2, 32:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Prophet used to recite in Fajr on Fridays:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الم: الأسلم في الحروف المقطعة السكوت عن معناها بغير مستند شرعي",
+      "en": "Alif Lam Meem: with the separate letters, safest is to keep silent on their meaning without a sound basis",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مع الجزم بأن الله لم ينزلها عبثا، بل لحكمة لا نعلمها",
+      "en": "While being certain Allah did not reveal them in vain, but for a wisdom we do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: كان النبي ﷺ يقرأ في فجر الجمعة الم تنزيل السجدة، وهل أتى على الإنسان",
+      "en": "In the Two Sahihs: the Prophet would recite As Sajdah and Al Insan in Fajr on Fridays",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

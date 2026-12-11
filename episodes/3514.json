@@ -1,0 +1,60 @@
+{
+  "id": 3514,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:11",
+  "ayah_text_ar": "۞ قُلْ يَتَوَفَّىٰكُم مَّلَكُ ٱلْمَوْتِ ٱلَّذِى وُكِّلَ بِكُمْ ثُمَّ إِلَىٰ رَبِّكُمْ تُرْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:11, retrieved 2026-12-11.",
+  "translation_en": "Say, \"The angel of death who has been entrusted with you will take you. Then to your Lord you will be returned.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يتوفاكم ملك الموت | تفسير السجدة (11)",
+  "title_en": "The angel of death will take you | Tafsir of As-Sajdah (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: جعله اللّه وكيلاً على قبض الأرواح، وله أعوان ... فيجازيكم بأعمالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:10, 32:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "The apparent meaning of this Ayah is that the angel of death is a specific personality among the angels,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يتوفاكم ملك الموت الذي وكل بكم: جعله الله وكيلا على قبض الأرواح، وله أعوان",
+      "en": "Say: the angel of death, put in charge of you, will take you: Allah entrusted him with taking souls, and he has helpers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ظاهر الآية أن ملك الموت شخص معين من الملائكة",
+      "en": "Ibn Kathir: the apparent meaning is that the angel of death is a specific angel",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم إلى ربكم ترجعون: فيجازيكم بأعمالكم",
+      "en": "Then to your Lord you will be returned: and He will repay you for your deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

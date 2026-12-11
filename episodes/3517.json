@@ -1,0 +1,60 @@
+{
+  "id": 3517,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:14",
+  "ayah_text_ar": "فَذُوقُوا۟ بِمَا نَسِيتُمْ لِقَآءَ يَوْمِكُمْ هَـٰذَآ إِنَّا نَسِينَـٰكُمْ ۖ وَذُوقُوا۟ عَذَابَ ٱلْخُلْدِ بِمَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:14, retrieved 2026-12-11.",
+  "translation_en": "So taste [punishment] because you forgot the meeting of this, your Day; indeed, We have [accordingly] forgotten you. And taste the punishment of eternity for what you used to do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا نسيناكم | تفسير السجدة (14)",
+  "title_en": "We have forgotten you | Tafsir of As-Sajdah (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا النسيان نسيان ترك، أي: بما أعرضتم عنه، وتركتم العمل له ... فليس فيه روح راحة، ولا انقطاع لعذابهم فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:12, 32:13, 32:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "but nothing escapes Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فذوقوا بما نسيتم لقاء يومكم هذا: نسيان ترك، أعرضتم عنه وتركتم العمل له",
+      "en": "So taste it, for you forgot the meeting of this Day: a forgetting by neglect, turning away and not working for it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنا نسيناكم: ابن كثير: نعاملكم معاملة الناسي، والله لا يغيب عنه شيء",
+      "en": "We have forgotten you: Ibn Kathir said, We deal with you as one who forgets, though nothing escapes Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذوقوا عذاب الخلد بما كنتم تعملون: العذاب غير المنقطع، ليس فيه روح راحة",
+      "en": "Taste the everlasting punishment for what you did: unending, with no breath of rest",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

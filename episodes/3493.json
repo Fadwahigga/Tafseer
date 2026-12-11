@@ -1,0 +1,60 @@
+{
+  "id": 3493,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:24",
+  "ayah_text_ar": "نُمَتِّعُهُمْ قَلِيلًا ثُمَّ نَضْطَرُّهُمْ إِلَىٰ عَذَابٍ غَلِيظٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:24, retrieved 2026-12-11.",
+  "translation_en": "We grant them enjoyment for a little; then We will force them to a massive punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نمتعهم قليلا | تفسير لقمان (24)",
+  "title_en": "A little enjoyment | Tafsir of Luqman (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "في الدنيا، ليزداد إثمهم، ويتوفر عذابهم ... أي: انتهى في عظمه وكبره، وفظاعته، وألمه، وشدته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:22, 31:23, 31:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, a torment that is terrifying and difficult to bear."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نمتعهم قليلا: في الدنيا، ليزداد إثمهم ويتوفر عذابهم",
+      "en": "We let them enjoy a little: in this world, so their sin grows and their punishment is complete",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم نضطرهم إلى عذاب غليظ: انتهى في عظمه وفظاعته وشدته",
+      "en": "Then We force them to a harsh punishment: at the limit of its scale, horror and severity",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عذاب فظيع صعب على النفوس",
+      "en": "Ibn Kathir: a punishment terrifying and hard to bear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
