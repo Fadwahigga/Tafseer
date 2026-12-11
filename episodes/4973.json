@@ -1,0 +1,67 @@
+{
+  "id": 4973,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:72",
+  "ayah_text_ar": "حُورٌ مَّقْصُورَٰتٌ فِى ٱلْخِيَامِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:72, retrieved 2026-12-11.",
+  "translation_en": "Fair ones reserved in pavilions -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حور مقصورات في الخيام | تفسير الرحمن (72)",
+  "title_en": "In pavilions | Tafsir of Ar-Rahman (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: محبوسات في خيام اللؤلؤ، قد تهيأن وأعددن أنفسهن لأزواجهن ... ولا ينفي ذلك خروجهن في البساتين ورياض الجنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "the believer will have a tent from a hollow pearl, the width thereof is sixty miles. ... There is no doubt that the chaste wives that restrain their glances themselves, are better than those guarded in pavilions"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "محبوسات في خيام اللؤلؤ، قد تهيأن وأعددن أنفسهن لأزواجهن",
+      "en": "Kept in pavilions of pearl, ready and prepared for their husbands",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا ينفي ذلك خروجهن في بساتين الجنة ورياضها",
+      "en": "That does not stop them going out into the orchards and meadows of Paradise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي البخاري: للمؤمن في الجنة خيمة من لؤلؤة مجوفة عرضها ستون ميلا",
+      "en": "Ibn Kathir: in al-Bukhari: the believer in Paradise has a tent of a hollow pearl sixty miles wide",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقاصرات الطرف بأنفسهن أفضل من المقصورات في الخيام",
+      "en": "Those who lower their own gaze are better than those kept in pavilions",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

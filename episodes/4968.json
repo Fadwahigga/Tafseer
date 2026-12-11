@@ -1,0 +1,60 @@
+{
+  "id": 4968,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:67",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:67, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: العيون الفوارة | تفسير الرحمن (67)",
+  "title_en": "Which favour: the gushing springs | Tafsir of Ar-Rahman (67)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:67/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:66, 55:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "فبأي نِعَم ربكما ... فيهما عينان فوَّارتان بالماء لا تنقطعان."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "In them (both) will be two springs flowing (free) ... while He said about the springs of the latter two gardens"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم ربكما أيها الثقلان تكذبان؟",
+      "en": "Which of your Lord's favours, O mankind and jinn, do you deny?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وصف عيني الأوليين بالجري، وعيني الأخريين بالنضخ",
+      "en": "Ibn Kathir: He described the springs of the first two as flowing, and of the latter two as gushing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهما عينان فوارتان بالماء لا تنقطعان",
+      "en": "Two springs gushing with water, never ceasing",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4963,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:62",
+  "ayah_text_ar": "وَمِن دُونِهِمَا جَنَّتَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:62, retrieved 2026-12-11.",
+  "translation_en": "And below them both [in excellence] are two [other] gardens -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن دونهما جنتان | تفسير الرحمن (62)",
+  "title_en": "Two gardens below them | Tafsir of Ar-Rahman (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "من فضة بنيانهما وآنيتهما وحليتهما وما فيهما لأصحاب اليمين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "These two gardens are lower, in virtue and in status than the two before them ... There are two gardens made of gold for the Muqarribin and two gardens made of silver for Ashab Al-Yamin. ... Allah mentioned the former two gardens before the latter two, thus indicating their significance"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن دونهما جنتان من فضة بنيانهما وآنيتهما وحليتهما، لأصحاب اليمين",
+      "en": "Below them are two gardens of silver, their buildings, vessels and ornaments, for the companions of the right",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هاتان الجنتان دون السابقتين فضلا ومنزلة",
+      "en": "Ibn Kathir: these two gardens are lower in virtue and rank than the two before them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال أبو موسى: جنتان من ذهب للمقربين، وجنتان من فضة لأصحاب اليمين",
+      "en": "Abu Musa said: two gardens of gold for those brought near, and two of silver for the companions of the right",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتقديم الأوليين في الذكر دليل على فضلهما",
+      "en": "Mentioning the first two before the others shows their higher standing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

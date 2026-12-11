@@ -1,0 +1,60 @@
+{
+  "id": 4983,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:4",
+  "ayah_text_ar": "إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:4, retrieved 2026-12-11.",
+  "translation_en": "When the earth is shaken with convulsion",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا رجت الأرض رجا | تفسير الواقعة (4)",
+  "title_en": "Earth violently shaken | Tafsir of Al-Waqi'ah (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:4, 56:5, 56:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذا حُرِّكت الأرض تحريكًا شديدًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:1, 56:2, 56:3, 56:4, 56:5, 56:6, 56:7, 56:8, 56:9, 56:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "it is shaken and moved violently over all of its surface and through its depths. ... The earth will be shaken with all that is in it, just as a sifter is shaken with its contents."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا حركت الأرض تحريكا شديدا",
+      "en": "When the earth is shaken with a violent shaking",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تتحرك وتضطرب على ظاهرها وفي أعماقها",
+      "en": "Ibn Kathir: it is shaken and moved violently across its surface and through its depths",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الربيع بن أنس: ترج بما فيها كما يرج الغربال بما فيه",
+      "en": "Ar-Rabi ibn Anas said: shaken with all it holds as a sieve is shaken with its contents",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

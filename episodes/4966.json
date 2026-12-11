@@ -1,0 +1,60 @@
+{
+  "id": 4966,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:65",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:65, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: الخضرة الداكنة | تفسير الرحمن (65)",
+  "title_en": "Which favour: the deep greenery | Tafsir of Ar-Rahman (65)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:65/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:64, 55:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "فبأي نِعَم ربكما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "being dark, because of the intense irrigation. ... There is no doubt that the former two gardens are better, their branches are fresh, youthful and intermingling."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم ربكما أيها الثقلان تكذبان؟",
+      "en": "Which of your Lord's favours, O mankind and jinn, do you deny?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اسودتا لشدة الري",
+      "en": "Ibn Kathir: darkened because of their intense watering",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا شك أن الأوليين أفضل، فأغصانهما ناضرة غضة متداخلة",
+      "en": "No doubt the first two are better: their branches are fresh, young and intertwined",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

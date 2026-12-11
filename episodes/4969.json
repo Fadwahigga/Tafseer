@@ -1,0 +1,60 @@
+{
+  "id": 4969,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:68",
+  "ayah_text_ar": "فِيهِمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:68, retrieved 2026-12-11.",
+  "translation_en": "In both of them are fruit and palm trees and pomegranates.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيهما فاكهة ونخل ورمان | تفسير الرحمن (68)",
+  "title_en": "Fruit, palms, pomegranates | Tafsir of Ar-Rahman (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "من جميع أصناف الفواكه، وأخصها النخل والرمان، اللذان فيهما من المنافع ما فيهما."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "but He said about the latter two gardens ... There is no doubt that the first description is better and refers to more of a variety and more types of fruit."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فيهما من جميع أصناف الفواكه، وأخصها النخل والرمان لما فيهما من المنافع",
+      "en": "In them is every kind of fruit, above all palms and pomegranates, for the benefits they hold",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال في الأوليين: من كل فاكهة زوجان، وقال في الأخريين: فاكهة ونخل ورمان",
+      "en": "Ibn Kathir: of the first two He said every fruit in pairs; of the latter two: fruit, palms and pomegranates",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا شك أن الوصف الأول أفضل وأكثر تنوعا",
+      "en": "No doubt the first description is better and richer in variety",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

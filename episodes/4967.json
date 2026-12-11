@@ -1,0 +1,60 @@
+{
+  "id": 4967,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:66",
+  "ayah_text_ar": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:66, retrieved 2026-12-11.",
+  "translation_en": "In both of them are two springs, spouting.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيهما عينان نضاختان | تفسير الرحمن (66)",
+  "title_en": "Two gushing springs | Tafsir of Ar-Rahman (66)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:66/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:66, 55:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيهما عينان فوَّارتان بالماء لا تنقطعان."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "It means gushing. And the free flowing is stronger than gushing. ... they are full of water and constantly gushing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فيهما عينان فوارتان بالماء لا تنقطعان",
+      "en": "In them are two springs gushing with water, never ceasing",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: نضاختان فوارتان، والجري أقوى من النضخ",
+      "en": "Ibn Kathir: Ibn Abbas said naddakhatan means gushing, and free flowing is stronger than gushing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الضحاك: ممتلئتان لا تنقطع فورتهما",
+      "en": "Ad-Dahhak said: full of water and always gushing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

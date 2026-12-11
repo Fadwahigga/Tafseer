@@ -1,0 +1,60 @@
+{
+  "id": 4980,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:1",
+  "ayah_text_ar": " إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:1, retrieved 2026-12-11.",
+  "translation_en": "When the Occurrence occurs,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا وقعت الواقعة | تفسير الواقعة (1)",
+  "title_en": "When the Event befalls | Tafsir of Al-Waqi'ah (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:1, 56:2, 56:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذا قامت القيامة، ليس لقيامها أحد يكذِّب به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:1, 56:2, 56:3, 56:4, 56:5, 56:6, 56:7, 56:8, 56:9, 56:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "is one of the names of the Day of Resurrection, because that Day is real and will surely come. ... You are becoming gray ... have made me gray. ... At-Tirmidhi collected this Hadith and said"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا قامت القيامة، ليس لقيامها أحد يكذب به",
+      "en": "When the Resurrection comes, there will be no one to deny its coming",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الواقعة من أسماء يوم القيامة، لأنه حق كائن لا محالة",
+      "en": "Ibn Kathir: al-Waqi'ah is a name of the Day of Resurrection, for that Day is real and will surely come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال أبو بكر: شبت يا رسول الله، فقال: شيبتني هود والواقعة وأخواتها، رواه الترمذي وقال: حسن غريب",
+      "en": "Abu Bakr said: you have turned grey; he said Hud, al-Waqi'ah and their like turned me grey; at-Tirmidhi graded it hasan gharib",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

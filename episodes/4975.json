@@ -1,0 +1,60 @@
+{
+  "id": 4975,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:74",
+  "ayah_text_ar": "لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:74, retrieved 2026-12-11.",
+  "translation_en": "Untouched before them by man or jinnī -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لم يطمثهن إنس قبلهم ولا جان | تفسير الرحمن (74)",
+  "title_en": "Untouched before them | Tafsir of Ar-Rahman (74)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:74/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "لم يطأ هؤلاء الحور إنس قبل أزواجهن ولا جان."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "We explained this meaning before. ... Allah added in the description of the first group of the believers"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لم يطأ هؤلاء الحور إنس قبل أزواجهن ولا جان",
+      "en": "No human or jinn has touched these maidens before their husbands",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وقد سبق بيان معناه",
+      "en": "Ibn Kathir: this meaning was explained before",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وزاد في وصف أزواج الأوليين: كأنهن الياقوت والمرجان",
+      "en": "For the spouses of the first two gardens He added: as if they were rubies and coral",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4964,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:63",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:63, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny? -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: الجنتان الأخريان | تفسير الرحمن (63)",
+  "title_en": "Which favour: the second pair of gardens | Tafsir of Ar-Rahman (63)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:63/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:62, 55:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "ومن دون الجنتين السابقتين جنتان أخريان. ... فبأي نِعَم ربكما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:62, 55:63, 55:64, 55:65, 55:66, 55:67, 55:68, 55:69, 55:70, 55:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "And this is an obvious form of honoring the first two gardens over the latter two. ... which are the extending branches, as we explained, or various types of delights."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن دون الجنتين السابقتين جنتان أخريان، فبأي نعم ربكما تكذبان؟",
+      "en": "Below the first two gardens are two more; which of your Lord's favours will you deny?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا تفضيل ظاهر للجنتين الأوليين على الأخريين",
+      "en": "Ibn Kathir: this plainly honours the first two gardens over the latter two",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ووصف الأوليين بالأفنان: الأغصان الممتدة، أو أنواع النعيم",
+      "en": "He described the first two with afnan: spreading branches, or many kinds of delight",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
