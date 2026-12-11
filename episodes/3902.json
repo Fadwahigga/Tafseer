@@ -1,0 +1,60 @@
+{
+  "id": 3902,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:114",
+  "ayah_text_ar": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَـٰرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:114, retrieved 2026-12-11.",
+  "translation_en": "And We did certainly confer favor upon Moses and Aaron.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد مننا على موسى وهارون | تفسير الصافات (114)",
+  "title_en": "Our favour on Moses and Aaron | Tafsir of As-Saffat (114)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:114/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:114",
+      "retrieved": "2026-12-11",
+      "excerpt": "يذكر تعالى مِنَّتهُ على عبديه ورسوليه، موسى، وهارون ابني عمران، بالنبوة والرسالة، والدعوة إلى اللّه تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:114/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:114, 37:115, 37:116, 37:117, 37:118, 37:119, 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us how He blessed Musa and Harun with prophethood ... Then Allah revealed to Musa the Clear and Mighty Book, which is the Tawrah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يذكر تعالى منته على عبديه ورسوليه موسى وهارون، بالنبوة والرسالة والدعوة إلى الله",
+      "en": "Allah tells of His favour on His two servants and messengers, Moses and Aaron: prophethood, messengership and calling to Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنعم عليهما بالنبوة",
+      "en": "Ibn Kathir: He blessed them with prophethood",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أنزل على موسى الكتاب المبين العظيم، وهو التوراة",
+      "en": "Then He revealed to Moses the clear, mighty Book, the Torah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

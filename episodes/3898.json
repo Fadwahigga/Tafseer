@@ -1,0 +1,60 @@
+{
+  "id": 3898,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:110",
+  "ayah_text_ar": "كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:110, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We thus reward the doers of good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذلك نجزي المحسنين | تفسير الصافات (110)",
+  "title_en": "Thus We reward the doers of good | Tafsir of As-Saffat (110)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:110/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:110",
+      "retrieved": "2026-12-11",
+      "excerpt": "في عبادة اللّه، ومعاملة خلقه ... أن نفرج عنهم الشدائد، ونجعل لهم العاقبة، والثناء الحسن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:110/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
+      "retrieved": "2026-12-11",
+      "excerpt": "And whosoever has Taqwa of Allah, He will make a way for him to get out (from every difficulty)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذلك نجزي المحسنين في عبادة الله ومعاملة خلقه",
+      "en": "Thus We reward those who do good in worshipping Allah and dealing with His creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أن نفرج عنهم الشدائد، ونجعل لهم العاقبة والثناء الحسن",
+      "en": "We relieve their hardships and grant them the good end and good praise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: ومن يتق الله يجعل له مخرجا",
+      "en": "Ibn Kathir: as in: whoever fears Allah, He will make a way out for him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

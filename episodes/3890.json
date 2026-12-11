@@ -1,0 +1,74 @@
+{
+  "id": 3890,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:102",
+  "ayah_text_ar": "فَلَمَّا بَلَغَ مَعَهُ ٱلسَّعْىَ قَالَ يَـٰبُنَىَّ إِنِّىٓ أَرَىٰ فِى ٱلْمَنَامِ أَنِّىٓ أَذْبَحُكَ فَٱنظُرْ مَاذَا تَرَىٰ ۚ قَالَ يَـٰٓأَبَتِ ٱفْعَلْ مَا تُؤْمَرُ ۖ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:102, retrieved 2026-12-11.",
+  "translation_en": "And when he reached with him [the age of] exertion, he said, \"O my son, indeed I have seen in a dream that I [must] sacrifice you, so see what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allāh wills, of the steadfast.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني أرى في المنام أني أذبحك | تفسير الصافات (102)",
+  "title_en": "I saw that I sacrifice you | Tafsir of As-Saffat (102)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:102/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:102",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أدرك أن يسعى معه، وبلغ سنا يكون في الغالب، أحب ما يكون لوالديه ... ورؤيا الأنبياء وحي ... إسماعيل صابرا محتسبا، مرضيا لربه، وبارا بوالده ... أخبر أباه أنه موطن نفسه على الصبر، وقرن ذلك بمشيئة اللّه تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:102/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
+      "retrieved": "2026-12-11",
+      "excerpt": "He told his son that in order to make it easier for him, and also to test his patience and resolve,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما بلغ معه السعي: أدرك أن يسعى معه، وبلغ سنا يكون فيه أحب ما يكون لوالديه",
+      "en": "When he was old enough to work with him: at an age when a child is usually dearest to his parents",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إني أرى في المنام أني أذبحك: ورؤيا الأنبياء وحي",
+      "en": "I have seen in a dream that I sacrifice you: and the dreams of prophets are revelation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال إسماعيل صابرا محتسبا، مرضيا لربه، بارا بوالده: يا أبت افعل ما تؤمر",
+      "en": "Ishmael said, patient, seeking reward, pleasing his Lord and dutiful to his father: O my father, do as you are commanded",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أخبر أنه وطن نفسه على الصبر، وقرن ذلك بمشيئة الله",
+      "en": "He told his father he had resolved to be patient, and tied it to the will of Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أخبره ليهون عليه، وليختبر صبره وعزمه على طاعة الله وطاعة أبيه",
+      "en": "Ibn Kathir: he told him to make it easier for him, and to test his patience and resolve in obeying Allah and his father",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

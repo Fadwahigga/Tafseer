@@ -1,0 +1,60 @@
+{
+  "id": 3910,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:122",
+  "ayah_text_ar": "إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:122, retrieved 2026-12-11.",
+  "translation_en": "Indeed, they were of Our believing servants.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنهما من عبادنا المؤمنين | تفسير الصافات (122)",
+  "title_en": "Two of Our believing servants | Tafsir of As-Saffat (122)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:122/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنهما من عبادنا الراسخين في الإيمان ... تحيةٌ لموسى وهارون من عند الله، وثناءٌ ودعاءٌ لهما بالسلامة من كل آفة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:122/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:114, 37:115, 37:116, 37:117, 37:118, 37:119, 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, they were two of Our believing servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنهما من عبادنا المؤمنين: الراسخين في الإيمان",
+      "en": "They were of Our believing servants: firmly rooted in faith",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وتحية من الله لهما، ودعاء لهما بالسلامة من كل آفة",
+      "en": "With a greeting from Allah to them and a prayer that they be safe from every harm",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنهما من عبادنا المؤمنين",
+      "en": "Ibn Kathir: they were two of Our believing servants",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

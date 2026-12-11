@@ -1,0 +1,60 @@
+{
+  "id": 3903,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:115",
+  "ayah_text_ar": "وَنَجَّيْنَـٰهُمَا وَقَوْمَهُمَا مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:115, retrieved 2026-12-11.",
+  "translation_en": "And We saved them and their people from the great affliction,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونجيناهما وقومهما من الكرب العظيم | تفسير الصافات (115)",
+  "title_en": "Saved from the great distress | Tafsir of As-Saffat (115)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:115/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:115",
+      "retrieved": "2026-12-11",
+      "excerpt": "ونجاتهما وقومهما من عدوهما فرعون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:115/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:114, 37:115, 37:116, 37:117, 37:118, 37:119, 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "who had persecuted them by killing their sons and sparing their women, ... and by forcing them to do the most menial tasks,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونجيناهما وقومهما من الكرب العظيم: من عدوهما فرعون",
+      "en": "We saved them and their people from the great distress: from their enemy Pharaoh",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان فرعون وقومه يذبحون أبناءهم ويستحيون نساءهم",
+      "en": "Ibn Kathir: Pharaoh and his people persecuted them, killing their sons and sparing their women",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويسخرونهم في أحقر الأعمال",
+      "en": "And forcing them to do the most menial work",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

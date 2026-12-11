@@ -1,0 +1,60 @@
+{
+  "id": 3885,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:97",
+  "ayah_text_ar": "قَالُوا۟ ٱبْنُوا۟ لَهُۥ بُنْيَـٰنًا فَأَلْقُوهُ فِى ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:97, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Construct for him a structure [i.e., furnace] and throw him into the burning fire.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ابنوا له بنيانا فألقوه في الجحيم | تفسير الصافات (97)",
+  "title_en": "Build a structure and throw him in | Tafsir of As-Saffat (97)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:97/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: عاليا مرتفعا، وأوقدوا فيها النار ... جزاء على ما فعل، من تكسير آلهتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:97/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:88, 37:89, 37:90, 37:91, 37:92, 37:93, 37:94, 37:95, 37:96, 37:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "When the proof had been established against them, they resolved to seize him by force"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا ابنوا له بنيانا: أي عاليا مرتفعا، وأوقدوا فيه النار",
+      "en": "They said: build him a structure, a high one, and they lit a fire in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فألقوه في الجحيم: جزاء على ما فعل من تكسير آلهتهم",
+      "en": "And throw him into the blaze: as punishment for breaking their gods",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما قامت عليهم الحجة عدلوا إلى أخذه بالقوة",
+      "en": "Ibn Kathir: once the proof was established against them, they resolved to seize him by force",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

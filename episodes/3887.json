@@ -1,0 +1,67 @@
+{
+  "id": 3887,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:99",
+  "ayah_text_ar": "وَقَالَ إِنِّى ذَاهِبٌ إِلَىٰ رَبِّى سَيَهْدِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:99, retrieved 2026-12-11.",
+  "translation_en": "And [then] he said, \"Indeed, I will go to [where I am ordered by] my Lord; He will guide me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني ذاهب إلى ربي سيهدين | تفسير الصافات (99)",
+  "title_en": "I am going to my Lord | Tafsir of As-Saffat (99)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:99/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "لما فعلوا فيه هذا الفعل، وأقام عليهم الحجة، وأعذر منهم ... أي: مهاجر إليه، قاصد إلى الأرض المباركة أرض الشام ... يدلني إلى ما فيه الخير لي، من أمر ديني ودنياي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:99/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
+      "retrieved": "2026-12-11",
+      "excerpt": "after Ibrahim gave up hoping that they would ever believe despite all the mighty signs that they had witnessed, he emigrated away from them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما فعلوا به ذلك، وأقام عليهم الحجة وأعذر منهم، قال: إني ذاهب إلى ربي",
+      "en": "After they did this to him, and he had established the proof and left them no excuse, he said: I am going to my Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أي مهاجر إليه، قاصد الأرض المباركة أرض الشام",
+      "en": "That is, emigrating to Him, heading for the blessed land, the land of Sham",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سيهدين: يدلني إلى ما فيه الخير لي في ديني ودنياي",
+      "en": "He will guide me: to what is good for me in my religion and my worldly life",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما يئس من إيمانهم بعد ما رأوا من الآيات، هاجر عنهم",
+      "en": "Ibn Kathir: having given up hope they would believe after all the signs they saw, he emigrated from them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

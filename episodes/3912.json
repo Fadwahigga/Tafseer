@@ -1,0 +1,60 @@
+{
+  "id": 3912,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:124",
+  "ayah_text_ar": "إِذْ قَالَ لِقَوْمِهِۦٓ أَلَا تَتَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:124, retrieved 2026-12-11.",
+  "translation_en": "When he said to his people, \"Will you not fear Allāh?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ قال لقومه ألا تتقون | تفسير الصافات (124)",
+  "title_en": "Will you not fear Allah | Tafsir of As-Saffat (124)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:124/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:124",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه أمر قومه بالتقوى، وعبادة اللّه وحده ... ونهاهم عن عبادتهم، صنما لهم يقال له ... وتركهم عبادة اللّه، الذي خلق الخلق، وأحسن خلقهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:124/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:123, 37:124, 37:125, 37:126, 37:127, 37:128, 37:129, 37:130, 37:131, 37:132",
+      "retrieved": "2026-12-11",
+      "excerpt": "do you not fear Allah when you worship others instead of Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ قال لقومه ألا تتقون: أمر قومه بالتقوى وعبادة الله وحده",
+      "en": "When he said to his people, will you not fear Allah: he commanded them to be mindful of Allah and worship Him alone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ونهاهم عن عبادة صنم لهم وترك عبادة الله الذي خلق الخلق فأحسن خلقهم",
+      "en": "And forbade them worshipping an idol of theirs and abandoning the worship of Allah, who created all and created them well",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ألا تخافون الله وأنتم تعبدون غيره؟",
+      "en": "Ibn Kathir: do you not fear Allah when you worship others instead of Him?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3909,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:121",
+  "ayah_text_ar": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:121, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We thus reward the doers of good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا كذلك نجزي المحسنين | تفسير الصافات (121)",
+  "title_en": "So We reward the doers of good | Tafsir of As-Saffat (121)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:121/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا ... المخلصين لنا بالصدق والإيمان والعمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:121/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:114, 37:115, 37:116, 37:117, 37:118, 37:119, 37:120, 37:121, 37:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, thus do We reward the doers of good."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كما جزيناهما الجزاء الحسن نجزي المحسنين من عبادنا",
+      "en": "As We rewarded them well, so We reward the doers of good among Our servants",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "المخلصين لنا بالصدق والإيمان والعمل",
+      "en": "Devoted to Us in truthfulness, faith and deeds",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنا كذلك نجزي المحسنين",
+      "en": "Ibn Kathir: thus do We reward the doers of good",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

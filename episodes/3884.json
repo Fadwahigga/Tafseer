@@ -1,0 +1,60 @@
+{
+  "id": 3884,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:96",
+  "ayah_text_ar": "وَٱللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:96, retrieved 2026-12-11.",
+  "translation_en": "While Allāh created you and that which you do?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والله خلقكم وما تعملون | تفسير الصافات (96)",
+  "title_en": "Allah created you and what you do | Tafsir of As-Saffat (96)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:96/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:95, 37:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتتركون عبادة ربكم الذي خلقكم، وخلق عملكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:88, 37:89, 37:90, 37:91, 37:92, 37:93, 37:94, 37:95, 37:96, 37:97",
+      "retrieved": "2026-12-11",
+      "excerpt": "Both views are synonymous. ... Allah has created every doer of deeds and what he does."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتتركون عبادة ربكم الذي خلقكم وخلق عملكم؟",
+      "en": "And you abandon the worship of your Lord, who created you and created your deeds?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تحتمل: خلقكم وعملكم، أو خلقكم وما تصنعونه، والمعنيان متلازمان",
+      "en": "Ibn Kathir: it may mean He created you and your deeds, or you and what you make; both views come to the same",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث عن حذيفة: إن الله يصنع كل صانع وصنعته",
+      "en": "In the hadith from Hudhayfah: Allah creates every doer of deeds and what he does",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
