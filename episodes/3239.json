@@ -1,0 +1,60 @@
+{
+  "id": 3239,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:80",
+  "ayah_text_ar": "إِنَّكَ لَا تُسْمِعُ ٱلْمَوْتَىٰ وَلَا تُسْمِعُ ٱلصُّمَّ ٱلدُّعَآءَ إِذَا وَلَّوْا۟ مُدْبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:80, retrieved 2026-12-11.",
+  "translation_en": "Indeed, you will not make the dead hear, nor will you make the deaf hear the call when they have turned their backs retreating.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنك لا تسمع الموتى | تفسير النمل (80)",
+  "title_en": "You cannot make the dead hear | Tafsir of An-Naml (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنه يكون أبلغ في عدم إسماعهم ... أي: حين تدعوهم وتناديهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:76, 27:77, 27:78, 27:79, 27:80, 27:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "you cannot cause them to hear anything that will benefit them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنك لا تسمع الموتى ولا تسمع الصم الدعاء إذا ولوا مدبرين",
+      "en": "You cannot make the dead hear, nor the deaf hear the call when they turn their backs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تسمعهم شيئا ينفعهم، وكذلك من على قلبه غشاوة وفي أذنه وقر الكفر",
+      "en": "Ibn Kathir: you cannot make them hear what benefits them, nor those whose hearts are veiled and ears deafened by disbelief",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي: حين تدعوهم وتناديهم لا يسمعون",
+      "en": "That is: when you call and summon them, they do not hear",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

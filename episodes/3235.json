@@ -1,0 +1,60 @@
+{
+  "id": 3235,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:76",
+  "ayah_text_ar": "إِنَّ هَـٰذَا ٱلْقُرْءَانَ يَقُصُّ عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَكْثَرَ ٱلَّذِى هُمْ فِيهِ يَخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:76, retrieved 2026-12-11.",
+  "translation_en": "Indeed, this Qur’ān relates to the Children of Israel most of that over which they disagree.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يقص على بني إسرائيل | تفسير النمل (76)",
+  "title_en": "It relates to the Children of Israel | Tafsir of An-Naml (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا خبر عن هيمنة القرآن على الكتب السابقة ... فقصه هذا القرآن قصا زال به الإشكال وبين به الصواب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:76, 27:77, 27:78, 27:79, 27:80, 27:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as their different opinions about"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هذا القرآن يقص على بني إسرائيل أكثر الذي هم فيه يختلفون: هيمنة القرآن على الكتب السابقة",
+      "en": "This Quran relates to the Children of Israel most of what they differ over: the Quran's authority over earlier books",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كاختلافهم في عيسى، كذبت اليهود وغلت النصارى، فجاء القرآن بالقول العدل",
+      "en": "Ibn Kathir: such as their differences on Isa: the Jews lied and the Christians exaggerated, so the Quran brought the just word",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقصه قصا زال به الإشكال وبين الصواب",
+      "en": "It related it in a way that removed confusion and showed what is right",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

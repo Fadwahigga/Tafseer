@@ -1,0 +1,60 @@
+{
+  "id": 3242,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:83",
+  "ayah_text_ar": "وَيَوْمَ نَحْشُرُ مِن كُلِّ أُمَّةٍ فَوْجًا مِّمَّن يُكَذِّبُ بِـَٔايَـٰتِنَا فَهُمْ يُوزَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:83, retrieved 2026-12-11.",
+  "translation_en": "And [warn of] the Day when We will gather from every nation a company of those who deny Our signs, and they will be [driven] in rows",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فوجا ممن يكذب بآياتنا | تفسير النمل (83)",
+  "title_en": "A company of deniers from every nation | Tafsir of An-Naml (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويحشر من كل أمة من الأمم فوجا وطائفة ... يجمع أولهم على آخرهم وآخرهم على أولهم ليعمهم السؤال والتوبيخ واللوم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:83, 27:84, 27:85, 27:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will be pushed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم نحشر من كل أمة فوجا ممن يكذب بآياتنا: طائفة من كل أمة",
+      "en": "The Day We gather from every nation a company of those who denied Our signs: a group from each nation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهم يوزعون: يجمع أولهم على آخرهم ليعمهم السؤال والتوبيخ",
+      "en": "And they will be driven in rows: the first held for the last, so all are questioned and rebuked",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: يدفعون",
+      "en": "Ibn Abbas said: they will be pushed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

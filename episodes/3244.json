@@ -1,0 +1,60 @@
+{
+  "id": 3244,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:85",
+  "ayah_text_ar": "وَوَقَعَ ٱلْقَوْلُ عَلَيْهِم بِمَا ظَلَمُوا۟ فَهُمْ لَا يَنطِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:85, retrieved 2026-12-11.",
+  "translation_en": "And the decree will befall them for the wrong they did, and they will not [be able to] speak.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فهم لا ينطقون | تفسير النمل (85)",
+  "title_en": "They will not speak | Tafsir of An-Naml (85)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:85/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:85",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حقت عليهم كلمة العذاب بسبب ظلمهم الذي استمروا عليه ... لأنه لا حجة لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:85/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:83, 27:84, 27:85, 27:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will be stunned and speechless, unable to give any answer."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووقع القول عليهم بما ظلموا: حقت عليهم كلمة العذاب بسبب ظلمهم",
+      "en": "The word will fall on them for the wrong they did: the word of punishment is due on them for their injustice",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهم لا ينطقون: لأنه لا حجة لهم",
+      "en": "So they will not speak: for they have no argument",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يبهتون فلا يحيرون جوابا، فقد رجعوا إلى عالم الغيب والشهادة",
+      "en": "Ibn Kathir: they are stunned, with no answer, having returned to the Knower of the seen and unseen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

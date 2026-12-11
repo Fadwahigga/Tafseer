@@ -1,0 +1,67 @@
+{
+  "id": 3223,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:64",
+  "ayah_text_ar": "أَمَّن يَبْدَؤُا۟ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥ وَمَن يَرْزُقُكُم مِّنَ ٱلسَّمَآءِ وَٱلْأَرْضِ ۗ أَءِلَـٰهٌ مَّعَ ٱللَّهِ ۚ قُلْ هَاتُوا۟ بُرْهَـٰنَكُمْ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:64, retrieved 2026-12-11.",
+  "translation_en": "Is He [not best] who begins creation and then repeats it and who provides for you from the heaven and earth? Is there a deity with Allāh? Say, \"Produce your proof, if you should be truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل هاتوا برهانكم | تفسير النمل (64)",
+  "title_en": "Bring your proof | Tafsir of An-Naml (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم يعيد الخلق يوم البعث والنشور ... بالمطر والنبات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "and causes it to penetrate the earth, and then come forth as springs. ... But it is known that they have no proof or evidence,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمن يبدأ الخلق ثم يعيده: ينشئ المخلوقات ثم يعيدها يوم البعث",
+      "en": "Who begins creation, then repeats it: bringing creatures into being, then bringing them back on the Day of Rising",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن يرزقكم من السماء والأرض: بالمطر والنبات",
+      "en": "And who provides for you from the sky and earth: with rain and plants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ينزل الماء فيسلكه ينابيع، ثم يخرج به الزروع والثمار",
+      "en": "Ibn Kathir: He sends down water, makes it springs, then brings forth crops and fruits with it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قل هاتوا برهانكم إن كنتم صادقين: ومعلوم أنه لا حجة لهم",
+      "en": "Say: bring your proof if you are truthful; and it is known they have none",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

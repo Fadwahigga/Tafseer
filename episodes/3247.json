@@ -1,0 +1,67 @@
+{
+  "id": 3247,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:88",
+  "ayah_text_ar": "وَتَرَى ٱلْجِبَالَ تَحْسَبُهَا جَامِدَةً وَهِىَ تَمُرُّ مَرَّ ٱلسَّحَابِ ۚ صُنْعَ ٱللَّهِ ٱلَّذِىٓ أَتْقَنَ كُلَّ شَىْءٍ ۚ إِنَّهُۥ خَبِيرٌۢ بِمَا تَفْعَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:88, retrieved 2026-12-11.",
+  "translation_en": "And you see the mountains, thinking them motionless, while they will pass as the passing of clouds. [It is] the work of Allāh, who perfected all things. Indeed, He is Aware of that which you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "صنع الله الذي أتقن كل شيء | تفسير النمل (88)",
+  "title_en": "The work of Allah who perfected all | Tafsir of An-Naml (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتظنها باقية على الحال المعهودة ... وقد تفتت ثم تضمحل وتكون هباء منبثا ... فيجازيكم بأعمالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:87, 27:88, 27:89, 27:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will move away from their places. ... He has perfected all that He has created, and has fashioned it according to His wisdom."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وترى الجبال تحسبها جامدة وهي تمر مر السحاب: تحسبها باقية وقد تفتت",
+      "en": "You see the mountains, thinking them still, while they pass like clouds: you think them fixed, yet they have crumbled",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تزول عن أماكنها، كما قال: ويوم نسير الجبال",
+      "en": "Ibn Kathir: they move from their places, as He said: the Day We set the mountains moving",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "صنع الله الذي أتقن كل شيء: أحكم ما خلق وأودع فيه حكمته",
+      "en": "The work of Allah who perfected all things: He made all He created precise, by His wisdom",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه خبير بما تفعلون: فيجازيكم بأعمالكم",
+      "en": "He is aware of what you do: and will repay you for your deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

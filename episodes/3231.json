@@ -1,0 +1,60 @@
+{
+  "id": 3231,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:72",
+  "ayah_text_ar": "قُلْ عَسَىٰٓ أَن يَكُونَ رَدِفَ لَكُم بَعْضُ ٱلَّذِى تَسْتَعْجِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:72, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Perhaps it is close behind you [i.e., very near] - some of that for which you are impatient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عسى أن يكون ردف لكم | تفسير النمل (72)",
+  "title_en": "It may be close behind you | Tafsir of An-Naml (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قرب منكم وأوشك أن يقع بكم ... من العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:71, 27:72, 27:73, 27:74, 27:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "That which you wish to hasten on has come close to you, or some of it has come close."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل عسى أن يكون ردف لكم: قرب منكم وأوشك أن يقع بكم",
+      "en": "Say: it may be close behind you: near you and about to fall on you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بعض الذي تستعجلون: من العذاب",
+      "en": "Some of what you seek to hasten: of the punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: قرب لكم أو قرب بعضه",
+      "en": "Ibn Abbas said: it has come close to you, or some of it has",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

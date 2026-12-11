@@ -1,0 +1,60 @@
+{
+  "id": 3248,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:89",
+  "ayah_text_ar": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ خَيْرٌ مِّنْهَا وَهُم مِّن فَزَعٍ يَوْمَئِذٍ ءَامِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:89, retrieved 2026-12-11.",
+  "translation_en": "Whoever comes [at Judgement] with a good deed will have better than it, and they, from the terror of that Day, will be safe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من جاء بالحسنة فله خير منها | تفسير النمل (89)",
+  "title_en": "Whoever brings good gets better | Tafsir of An-Naml (89)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:89/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "اسم جنس يشمل كل حسنة قولية أو فعلية أو قلبية ... أي: من الأمر الذي فزع الخلق لأجله آمنون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:89/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:87, 27:88, 27:89, 27:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "That is sincerely for Allah alone. ... Allah has explained elsewhere in the Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من جاء بالحسنة: كل حسنة قولية أو فعلية أو قلبية، فله خير منها",
+      "en": "Whoever brings a good deed: any good of word, deed or heart, will have better than it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: الحسنة الإخلاص لله، وقد بين الله أنه يجزي عشر أمثالها",
+      "en": "Qatadah said: sincerity for Allah alone; Allah explains elsewhere that He gives ten times its like",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم من فزع يومئذ آمنون: من الأمر الذي فزع الخلق لأجله",
+      "en": "And they will be safe from that Day's terror: from what all creation fears",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
