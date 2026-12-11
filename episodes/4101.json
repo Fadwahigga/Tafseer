@@ -1,0 +1,60 @@
+{
+  "id": 4101,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:43",
+  "ayah_text_ar": "أَمِ ٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ شُفَعَآءَ ۚ قُلْ أَوَلَوْ كَانُوا۟ لَا يَمْلِكُونَ شَيْـًٔا وَلَا يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:43, retrieved 2026-12-11.",
+  "translation_en": "Or have they taken other than Allāh as intercessors? Say, \"Even though they do not possess [power over] anything, nor do they reason?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أم اتخذوا من دون الله شفعاء | تفسير الزمر (43)",
+  "title_en": "Intercessors besides Allah | Tafsir of Az-Zumar (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "ينكر تعالى، على من اتخذ من دونه شفعاء يتعلق بهم ويسألهم ويعبدهم ... لأنها جمادات من أحجار وأشجار وصور وأموات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:43, 39:44, 39:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "they have no minds with which to think, and they cannot hear or see. They are inanimate and are much worse off than animals."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينكر على من اتخذ من دونه شفعاء يتعلق بهم ويسألهم ويعبدهم",
+      "en": "He condemns those who take intercessors besides Him, clinging to them, asking them and worshipping them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولو كانوا لا يملكون شيئا ولا يعقلون: لأنها جمادات من أحجار وأشجار وصور وأموات",
+      "en": "Even though they own nothing and have no reason: for they are lifeless stones, trees, images and the dead",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا عقول لها ولا تسمع ولا تبصر، وهي أسوأ حالا من الحيوان",
+      "en": "Ibn Kathir: they have no minds, cannot hear or see, and are far worse off than animals",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

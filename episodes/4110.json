@@ -1,0 +1,67 @@
+{
+  "id": 4110,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:52",
+  "ayah_text_ar": "أَوَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:52, retrieved 2026-12-11.",
+  "translation_en": "Do they not know that Allāh extends provision for whom He wills and restricts [it]? Indeed in that are signs for a people who believe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يبسط الرزق لمن يشاء ويقدر | تفسير الزمر (52)",
+  "title_en": "He expands and restricts provision | Tafsir of Az-Zumar (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "سواء كان صالحا أو طالحا ... أي: يضيقه على من يشاء، صالحا أو طالحا ... فرزقه مشترك بين البرية،.والإيمان والعمل الصالح يخص به خير البرية ... فقد يضيق عليهم الرزق لطفا بهم، لأنه لو بسطه لبغوا في الأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:49, 39:50, 39:51, 39:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "He gives plenty to some and restricts the provision for others. ... there is a lesson and proof."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رزقه لا يدل على حسن حال صاحبه، يبسطه لمن يشاء صالحا أو طالحا ويضيقه كذلك",
+      "en": "His provision does not show a person's worth: He expands it for whom He wills, good or bad, and restricts it likewise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فرزقه مشترك بين البرية، والإيمان والعمل الصالح يخص به خير البرية",
+      "en": "His provision is shared by all creation, but faith and good deeds He gives to the best of creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد يضيق عليهم لطفا بهم، لأنه لو بسطه لبغوا في الأرض",
+      "en": "He may restrict it out of kindness, for were He to expand it they would transgress on earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يوسع على قوم ويضيق على آخرين، وفي ذلك عبرة وحجة",
+      "en": "Ibn Kathir: He gives plenty to some and restricts others, and in that is a lesson and proof",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

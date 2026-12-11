@@ -1,0 +1,60 @@
+{
+  "id": 4118,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:60",
+  "ayah_text_ar": "وَيَوْمَ ٱلْقِيَـٰمَةِ تَرَى ٱلَّذِينَ كَذَبُوا۟ عَلَى ٱللَّهِ وُجُوهُهُم مُّسْوَدَّةٌ ۚ أَلَيْسَ فِى جَهَنَّمَ مَثْوًى لِّلْمُتَكَبِّرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:60, retrieved 2026-12-11.",
+  "translation_en": "And on the Day of Resurrection you will see those who lied about Allāh [with] their faces blackened. Is there not in Hell a residence for the arrogant?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجوههم مسودة | تفسير الزمر (60)",
+  "title_en": "Faces blackened | Tafsir of Az-Zumar (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأن وجوههم يوم القيامة مسودة كأنها الليل البهيم ... فكما سوَّدوا وجه الحق بالكذب، سود اللّه وجوههم ... والكذب على اللّه يشمل الكذب عليه باتخاذ الشريك والولد والصاحبة ... أو القول في شرعه بما لم يقله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:60, 39:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, by their claims that He had partners or offspring. ... means, because of their lies and fabrications."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجوه الذين كذبوا على الله يوم القيامة مسودة كأنها الليل، فكما سودوا وجه الحق سود الله وجوههم",
+      "en": "Those who lied about Allah will have faces black as night; as they blackened the face of truth, Allah blackens their faces",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والكذب على الله يشمل الشريك والولد، والقول في شرعه بما لم يقله",
+      "en": "Lying about Allah includes ascribing partners and offspring, and saying of His law what He did not say",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذبوا بدعوى الشريك والولد، فسودت وجوههم بكذبهم وافترائهم",
+      "en": "Ibn Kathir: they lied by claiming partners and offspring, and their faces are blackened by their lies and fabrications",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

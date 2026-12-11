@@ -1,0 +1,60 @@
+{
+  "id": 4105,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:47",
+  "ayah_text_ar": "وَلَوْ أَنَّ لِلَّذِينَ ظَلَمُوا۟ مَا فِى ٱلْأَرْضِ جَمِيعًا وَمِثْلَهُۥ مَعَهُۥ لَٱفْتَدَوْا۟ بِهِۦ مِن سُوٓءِ ٱلْعَذَابِ يَوْمَ ٱلْقِيَـٰمَةِ ۚ وَبَدَا لَهُم مِّنَ ٱللَّهِ مَا لَمْ يَكُونُوا۟ يَحْتَسِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:47, retrieved 2026-12-11.",
+  "translation_en": "And if those who did wrong had all that is in the earth entirely and the like of it with it, they would [attempt to] ransom themselves thereby from the worst of the punishment on the Day of Resurrection. And there will appear to them from Allāh that which they had not taken into account.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لافتدوا به من سوء العذاب | تفسير الزمر (47)",
+  "title_en": "They would ransom themselves | Tafsir of Az-Zumar (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم بذلوه يوم القيامة ليفتدوا به من العذاب وينجوا منه، ما قبل منهم ... أي: يظنون من السخط العظيم، والمقت الكبير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:46, 39:47, 39:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "But the ransom will not be accepted from them, even if it were to be an earth-full of gold"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو كان لهم ما في الأرض جميعا ومثله معه فبذلوه ليفتدوا به ما قبل منهم",
+      "en": "Had they all that is on earth and as much again, and offered it as ransom, it would not be accepted",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبدا لهم من الله ما لم يكونوا يحتسبون: من السخط العظيم والمقت الكبير",
+      "en": "And there will appear to them from Allah what they never reckoned: immense wrath and great loathing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقبل منهم الفداء ولو كان ملء الأرض ذهبا",
+      "en": "Ibn Kathir: no ransom will be accepted from them, even an earth full of gold",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

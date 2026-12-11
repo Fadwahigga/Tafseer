@@ -1,0 +1,60 @@
+{
+  "id": 4098,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:40",
+  "ayah_text_ar": "مَن يَأْتِيهِ عَذَابٌ يُخْزِيهِ وَيَحِلُّ عَلَيْهِ عَذَابٌ مُّقِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:40, retrieved 2026-12-11.",
+  "translation_en": "To whom will come a torment disgracing him and on whom will descend an enduring punishment.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من يأتيه عذاب يخزيه | تفسير الزمر (40)",
+  "title_en": "A disgracing punishment | Tafsir of Az-Zumar (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "في الدنيا ... في الأخرى ... وهذا تهديد عظيم لهم، وهم يعلمون أنهم المستحقون للعذاب المقيم، ولكن الظلم والعناد حال بينهم وبين الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:36, 39:37, 39:38, 39:39, 39:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "ongoing and eternal, with no escape, which will come on the Day of Resurrection. We seek refuge with Allah from that."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من يأتيه عذاب يخزيه في الدنيا، ويحل عليه في الآخرة عذاب مقيم",
+      "en": "Who will receive a disgracing punishment in this world, and on whom a lasting punishment will descend in the next",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا تهديد عظيم، وهم يعلمون أنهم المستحقون له، ولكن الظلم والعناد حال بينهم وبين الإيمان",
+      "en": "A great threat; they know they deserve it, but wrongdoing and stubbornness stood between them and faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عذاب دائم مستمر لا محيد عنه يوم القيامة، نعوذ بالله منه",
+      "en": "Ibn Kathir: a lasting, unending punishment with no escape on the Day of Resurrection; we seek refuge in Allah from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4107,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:49",
+  "ayah_text_ar": "فَإِذَا مَسَّ ٱلْإِنسَـٰنَ ضُرٌّ دَعَانَا ثُمَّ إِذَا خَوَّلْنَـٰهُ نِعْمَةً مِّنَّا قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍۭ ۚ بَلْ هِىَ فِتْنَةٌ وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:49, retrieved 2026-12-11.",
+  "translation_en": "And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, \"I have only been given it because of [my] knowledge.\" Rather, it is a trial, but most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما أوتيته على علم | تفسير الزمر (49)",
+  "title_en": "I was given it for my knowledge | Tafsir of Az-Zumar (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "عاد بربه كافرا، ولمعروفه منكرا ... أي: علم من اللّه، أني له أهل ... أو على علم مني بطرق تحصيله ... يبتلي اللّه به عباده، لينظر من يشكره ممن يكفره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:49, 39:50, 39:51, 39:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "Because I know that I deserve it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا مسه ضر دعانا، ثم إذا خولناه نعمة عاد بربه كافرا ولمعروفه منكرا",
+      "en": "When harm touches him he calls on Us; when We grant him favour, he returns to disbelief in his Lord, denying His kindness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال إنما أوتيته على علم: من الله أني له أهل، أو على علم مني بطرق تحصيله",
+      "en": "He says: I was given it for knowledge: Allah's knowledge that I deserve it, or my own knowledge of how to gain it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل هي فتنة: يبتلي الله بها عباده لينظر من يشكره ممن يكفره",
+      "en": "Rather, it is a trial: Allah tests His servants with it to see who is grateful and who is ungrateful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: على علم عندي أني مستحق له",
+      "en": "Ibn Kathir: Qatadah said: because I know that I deserve it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
