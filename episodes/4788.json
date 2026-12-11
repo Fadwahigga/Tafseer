@@ -1,0 +1,60 @@
+{
+  "id": 4788,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:4",
+  "ayah_text_ar": "إِنْ هُوَ إِلَّا وَحْىٌ يُوحَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:4, retrieved 2026-12-11.",
+  "translation_en": "It is not but a revelation revealed,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هو إلا وحي يوحى | تفسير النجم (4)",
+  "title_en": "Only revelation | Tafsir of An-Najm (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يتبع إلا ما أوحى الله إليه من الهدى والتقوى ... ودل هذا على أن السنة وحي من الله لرسوله ... وأنه معصوم فيما يخبر به عن الله تعالى وعن شرعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:1, 53:2, 53:3, 53:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "he only conveys to the people what he was commanded to convey, in its entirety without additions or deletions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يتبع إلا ما أوحى الله إليه من الهدى والتقوى",
+      "en": "He follows only the guidance and piety Allah reveals to him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودل هذا على أن السنة وحي، وأنه معصوم فيما يخبر به عن الله وعن شرعه",
+      "en": "This shows the Sunnah is revelation, and that he is protected from error in what he tells of Allah and His law",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يبلغ الناس ما أمر بتبليغه كاملا، بلا زيادة ولا نقص",
+      "en": "Ibn Kathir: he conveys what he was told to convey, complete, with nothing added or removed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4805,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:21",
+  "ayah_text_ar": "أَلَكُمُ ٱلذَّكَرُ وَلَهُ ٱلْأُنثَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:21, retrieved 2026-12-11.",
+  "translation_en": "Is the male for you and for Him the female?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألكم الذكر وله الأنثى | تفسير النجم (21)",
+  "title_en": "Males for you, females for Him? | Tafsir of An-Najm (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:21, 53:22, 53:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "أتجعلون لكم الذَّكر الذي ترضونه، وتجعلون لله بزعمكم الأنثى التي لا ترضونها لأنفسكم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:19, 53:20, 53:21, 53:22, 53:23, 53:24, 53:25, 53:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "do you choose female offspring for Allah and give preference to yourselves with the males ... How is it then that you make this division between you and Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أتجعلون لكم الذكر الذي ترضونه، ولله بزعمكم الأنثى التي لا ترضونها لأنفسكم؟",
+      "en": "Do you keep for yourselves the males you prefer, and assign to Allah, as you claim, the females you would not accept?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أتجعلون لله الإناث وتؤثرون أنفسكم بالذكور؟",
+      "en": "Ibn Kathir: do you choose daughters for Allah and keep sons for yourselves?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكيف تجعلون هذه القسمة بينكم وبين الله؟",
+      "en": "How then can you make this division between yourselves and Allah?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

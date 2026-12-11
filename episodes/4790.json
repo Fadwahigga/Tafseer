@@ -1,0 +1,60 @@
+{
+  "id": 4790,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:6",
+  "ayah_text_ar": "ذُو مِرَّةٍ فَٱسْتَوَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:6, retrieved 2026-12-11.",
+  "translation_en": "One of soundness. And he rose to [his] true form",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذو مرة فاستوى | تفسير النجم (6)",
+  "title_en": "Mighty, he rose | Tafsir of An-Najm (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "علَّم محمدًا صلى الله عليه وسلم مَلَك شديد القوة، ذو منظر حسن، وهو جبريل عليه السلام ... الذي ظهر واستوى على صورته الحقيقية للرسول صلى الله عليه وسلم في الأفق الأعلى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11, 53:12, 53:13, 53:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, he is mighty in power, according to Mujahid, Al-Hasan and Ibn Zayd. ... Charity is not allowed for a rich person nor Dhu Mirrah ... this refers to the angel Jibril, according to Al-Hasan, Mujahid, Qatadah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ملك شديد القوة ذو منظر حسن، هو جبريل، ظهر واستوى على صورته الحقيقية في الأفق الأعلى",
+      "en": "An angel of great strength and fine appearance, Jibril, who appeared in his true form on the highest horizon",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذو مرة: ذو قوة عند مجاهد والحسن، وفي الحديث: لا تحل الصدقة لغني ولا لذي مرة سوي",
+      "en": "Ibn Kathir: dhu mirrah is mighty in power, per Mujahid and al-Hasan; in the hadith: charity is not for the rich nor for one of strength and sound body",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستوى: هو جبريل، عند الحسن ومجاهد وقتادة",
+      "en": "He rose: this is Jibril, per al-Hasan, Mujahid and Qatadah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

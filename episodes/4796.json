@@ -1,0 +1,60 @@
+{
+  "id": 4796,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:12",
+  "ayah_text_ar": "أَفَتُمَـٰرُونَهُۥ عَلَىٰ مَا يَرَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:12, retrieved 2026-12-11.",
+  "translation_en": "So will you dispute with him over what he saw?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفتمارونه على ما يرى | تفسير النجم (12)",
+  "title_en": "Dispute what he saw? | Tafsir of An-Najm (12)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "أتُكذِّبون محمدًا صلى الله عليه وسلم، فتجادلونه على ما يراه ويشاهده من آيات ربه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11, 53:12, 53:13, 53:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was Jibril. ... Then he invents a great lie against Allah! ... once near Sidrat Al-Muntaha and another time in Ajyad (in Makkah)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أتكذبون محمدا فتجادلونه على ما يراه ويشاهده من آيات ربه؟",
+      "en": "Do you deny Muhammad and argue with him over the signs of his Lord that he sees and witnesses?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالت عائشة لمسروق: إنما هو جبريل، ومن زعم أنه رأى ربه فقد أعظم الفرية",
+      "en": "Ibn Kathir: Aishah told Masruq it was Jibril, and whoever claims he saw his Lord has made a great lie against Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورآه مرتين في صورته: عند سدرة المنتهى، ومرة بأجياد في مكة",
+      "en": "He saw him in his true form twice: at the Lote Tree of the Boundary, and once at Ajyad in Makkah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

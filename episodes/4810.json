@@ -1,0 +1,60 @@
+{
+  "id": 4810,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:26",
+  "ayah_text_ar": "۞ وَكَم مِّن مَّلَكٍ فِى ٱلسَّمَـٰوَٰتِ لَا تُغْنِى شَفَـٰعَتُهُمْ شَيْـًٔا إِلَّا مِنۢ بَعْدِ أَن يَأْذَنَ ٱللَّهُ لِمَن يَشَآءُ وَيَرْضَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:26, retrieved 2026-12-11.",
+  "translation_en": "And how many angels there are in the heavens whose intercession will not avail at all except [only] after Allāh has permitted [it] to whom He wills and approves.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تغني شفاعتهم شيئا | تفسير النجم (26)",
+  "title_en": "Intercession avails nothing | Tafsir of An-Najm (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "يقول تعالى منكرا على من عبد غيره من الملائكة وغيرهم، وزعم أنها تنفعه وتشفع له عند الله يوم القيامة ... أي: لا بد من اجتماع الشرطين: إذنه تعالى في الشفاعة، ورضاه عن المشفوع له. ... فالمشركون إذا لا نصيب لهم من شفاعة الشافعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:19, 53:20, 53:21, 53:22, 53:23, 53:24, 53:25, 53:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "If this is the case with the angels who are close to Him, how can you, O ignorant ones, hope for Allah to grant you the intercession of the idols"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينكر على من عبد الملائكة وغيرهم، وزعم أنها تنفعه وتشفع له عند الله",
+      "en": "He rebukes those who worship angels and others, claiming they will benefit them and intercede with Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا بد من شرطين: إذنه في الشفاعة ورضاه عن المشفوع له، فلا نصيب للمشركين منها",
+      "en": "Two conditions must meet: His leave to intercede and His pleasure with the one interceded for; so idolaters have no share in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فإذا كان هذا في الملائكة المقربين، فكيف ترجون شفاعة الأصنام؟",
+      "en": "Ibn Kathir: if this is so for the angels near Him, how can you hope for the intercession of idols?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

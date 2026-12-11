@@ -1,0 +1,60 @@
+{
+  "id": 4801,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:17",
+  "ayah_text_ar": "مَا زَاغَ ٱلْبَصَرُ وَمَا طَغَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:17, retrieved 2026-12-11.",
+  "translation_en": "The sight [of the Prophet (ﷺ)] did not swerve, nor did it transgress [its limit].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما زاغ البصر وما طغى | تفسير النجم (17)",
+  "title_en": "The sight did not swerve | Tafsir of An-Najm (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ما زاغ يمنة ولا يسرة عن مقصوده ... وهذا كمال الأدب منه صلوات الله وسلامه عليه ... أن قام مقاما أقامه الله فيه، ولم يقصر عنه ولا تجاوزه ولا حاد عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11, 53:12, 53:13, 53:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a tremendous quality that demonstrates the Prophet"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما زاغ يمنة ولا يسرة عن مقصوده، وما تجاوز، وهذا كمال الأدب",
+      "en": "It did not stray right or left from its aim, nor go beyond: the perfection of good manners",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قام مقاما أقامه الله فيه، فلم يقصر عنه ولا تجاوزه ولا حاد عنه",
+      "en": "He stood where Allah placed him, neither falling short of it, nor exceeding it, nor turning from it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: ما التفت يمينا ولا شمالا، وهي صفة عظيمة تدل على كمال طاعته",
+      "en": "Ibn Kathir: Ibn Abbas said it turned neither right nor left; a tremendous quality showing his firm obedience",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

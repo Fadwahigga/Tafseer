@@ -1,0 +1,60 @@
+{
+  "id": 4800,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:16",
+  "ayah_text_ar": "إِذْ يَغْشَى ٱلسِّدْرَةَ مَا يَغْشَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:16, retrieved 2026-12-11.",
+  "translation_en": "When there covered the Lote Tree that which covered [it].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ يغشى السدرة ما يغشى | تفسير النجم (16)",
+  "title_en": "When it was covered | Tafsir of An-Najm (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يغشاها من أمر الله، شيء عظيم لا يعلم وصفه إلا الله عز وجل."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11, 53:12, 53:13, 53:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "the angels, Allah ... Golden butterflies. ... He was given the five prayers, he was given the concluding verses of Surat Al-Baqarah ... remission of serious sins for those among his Ummah who do not associate anything with Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يغشاها من أمر الله شيء عظيم لا يعلم وصفه إلا الله",
+      "en": "Something mighty from Allah's command covers it, whose description only Allah knows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: غشيتها الملائكة ونور الله وألوان بديعة، وفي مسلم عن ابن مسعود: فراش من ذهب",
+      "en": "Ibn Kathir: angels, Allah's light and wondrous colours covered it; in Muslim, Ibn Mas'ud said: golden butterflies",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأعطي النبي ثلاثا: الصلوات الخمس، وخواتيم البقرة، وغفران الكبائر لمن لم يشرك من أمته",
+      "en": "The Prophet was given three: the five prayers, the closing ayat of al-Baqarah, and forgiveness of grave sins for those of his nation who associate none with Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

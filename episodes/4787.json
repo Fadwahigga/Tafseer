@@ -1,0 +1,60 @@
+{
+  "id": 4787,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:3",
+  "ayah_text_ar": "وَمَا يَنطِقُ عَنِ ٱلْهَوَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:3, retrieved 2026-12-11.",
+  "translation_en": "Nor does he speak from [his own] inclination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما ينطق عن الهوى | تفسير النجم (3)",
+  "title_en": "Not from desire | Tafsir of An-Najm (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:1, 53:2, 53:3, 53:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل هو في غاية الاستقامة والاعتدال والسداد، وليس نطقه صادرًا عن هوى نفسه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:1, 53:2, 53:3, 53:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "asserting that nothing the Prophet utters is of his own desire or wish ... Write! By He in Whose Hand is my soul, every word that comes out of me is the Truth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل هو في غاية الاستقامة والسداد، وليس نطقه صادرا عن هوى نفسه",
+      "en": "He is utterly upright and sound, and his speech does not come from his own desire",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقول شيئا عن هواه ورغبته",
+      "en": "Ibn Kathir: nothing he says comes from his own desire or wish",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال لعبد الله بن عمرو: اكتب، فوالذي نفسي بيده ما خرج مني إلا الحق",
+      "en": "He told Abdullah ibn Amr: write, for by Him in whose hand is my soul, nothing comes out of me but the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
