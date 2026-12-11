@@ -1,0 +1,60 @@
+{
+  "id": 3940,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:152",
+  "ayah_text_ar": "وَلَدَ ٱللَّهُ وَإِنَّهُمْ لَكَـٰذِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:152, retrieved 2026-12-11.",
+  "translation_en": "\"Allāh has begotten,\" and indeed, they are liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولد الله وإنهم لكاذبون | تفسير الصافات (152)",
+  "title_en": "They are liars | Tafsir of As-Saffat (152)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:152/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإنَّ مِن كذبهم قولهم: ولَد الله، وإنهم لكاذبون ... لأنهم يقولون ما لا يعلمون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:152/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:149, 37:150, 37:151, 37:152, 37:153, 37:154, 37:155, 37:156, 37:157, 37:158",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah mentions three of the things they said about the angels, which formed the utmost disbelief and falsehood. ... Then they made these offspring female, then they worshipped them instead of Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن كذبهم قولهم: ولد الله، وإنهم لكاذبون",
+      "en": "Among their lies is their saying that Allah has begotten, and they are liars",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "لأنهم يقولون ما لا يعلمون",
+      "en": "Because they say what they do not know",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالوا في الملائكة ثلاثة أقوال هي غاية الكفر: جعلوا لله ولدا، وجعلوه إناثا، ثم عبدوهم من دون الله",
+      "en": "Ibn Kathir: they said three things about the angels, the height of disbelief: Allah has offspring, the offspring are female, then they worshipped them besides Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

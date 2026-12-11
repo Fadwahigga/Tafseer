@@ -1,0 +1,60 @@
+{
+  "id": 3942,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:154",
+  "ayah_text_ar": "مَا لَكُمْ كَيْفَ تَحْكُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:154, retrieved 2026-12-11.",
+  "translation_en": "What is [wrong] with you? How do you make judgement?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما لكم كيف تحكمون | تفسير الصافات (154)",
+  "title_en": "How do you judge | Tafsir of As-Saffat (154)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:154/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:154",
+      "retrieved": "2026-12-11",
+      "excerpt": "بئس الحكم ما تحكمونه ... أن يكون لله البنات ولكم البنون، وأنتم لا ترضون البنات لأنفسكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:154/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:149, 37:150, 37:151, 37:152, 37:153, 37:154, 37:155, 37:156, 37:157, 37:158",
+      "retrieved": "2026-12-11",
+      "excerpt": "what kind of reasoning makes you say that"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما لكم كيف تحكمون: بئس الحكم ما تحكمونه",
+      "en": "What is wrong with you, how do you judge: wretched is the judgement you make",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أن يكون لله البنات ولكم البنون، وأنتم لا ترضون البنات لأنفسكم",
+      "en": "That Allah has daughters and you sons, when you do not accept daughters for yourselves",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي عقل يحملكم على هذا القول؟",
+      "en": "Ibn Kathir: what kind of reasoning makes you say that?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

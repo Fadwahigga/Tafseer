@@ -1,0 +1,60 @@
+{
+  "id": 3923,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:135",
+  "ayah_text_ar": "إِلَّا عَجُوزًا فِى ٱلْغَـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:135, retrieved 2026-12-11.",
+  "translation_en": "Except an old woman [i.e., his wife] among those who remained [with the evildoers].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا عجوزا في الغابرين | تفسير الصافات (135)",
+  "title_en": "Except an old woman | Tafsir of As-Saffat (135)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:135/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:133, 37:134, 37:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "إلا عجوزًا هَرِمة، هي زوجته، هلكت مع الذين هلكوا من قومها لكفرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:135/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:133, 37:134, 37:135, 37:136, 37:137, 37:138",
+      "retrieved": "2026-12-11",
+      "excerpt": "who was destroyed along with her people. ... Allah destroyed them with different kinds of punishments,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا عجوزا في الغابرين: هي زوجته، هلكت مع الهالكين من قومها لكفرها",
+      "en": "Except an old woman among those who remained: his wife, who perished with those of her people who perished, for her disbelief",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هلكت مع قومها",
+      "en": "Ibn Kathir: she was destroyed along with her people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأهلكهم الله بأنواع من العقوبات",
+      "en": "And Allah destroyed them with different kinds of punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

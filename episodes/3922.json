@@ -1,0 +1,60 @@
+{
+  "id": 3922,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:134",
+  "ayah_text_ar": "إِذْ نَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:134, retrieved 2026-12-11.",
+  "translation_en": "[So mention] when We saved him and his family, all,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ نجيناه وأهله أجمعين | تفسير الصافات (134)",
+  "title_en": "We saved him and his family | Tafsir of As-Saffat (134)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:134/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:133, 37:134, 37:135",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذ نجيناه وأهله أجمعين من العذاب ... وإن عبدنا لوطًا اصطفيناه، فجعلناه من المرسلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:134/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:133, 37:134, 37:135, 37:136, 37:137, 37:138",
+      "retrieved": "2026-12-11",
+      "excerpt": "so Allah saved him from among them, him and his family with the exception of his wife,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ نجيناه وأهله أجمعين من العذاب",
+      "en": "When We saved him and all his family from the punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وإن عبدنا لوطا اصطفيناه فجعلناه من المرسلين",
+      "en": "Our servant Lot, We chose him and made him one of the messengers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نجاه الله من بينهم هو وأهله إلا امرأته",
+      "en": "Ibn Kathir: Allah saved him from among them, him and his family, except his wife",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

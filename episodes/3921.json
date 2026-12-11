@@ -1,0 +1,60 @@
+{
+  "id": 3921,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:133",
+  "ayah_text_ar": "وَإِنَّ لُوطًا لَّمِنَ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:133, retrieved 2026-12-11.",
+  "translation_en": "And indeed, Lot was among the messengers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن لوطا لمن المرسلين | تفسير الصافات (133)",
+  "title_en": "Lot was among the messengers | Tafsir of As-Saffat (133)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:133/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:133",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا ثناء منه تعالى على عبده ورسوله، لوط بالنبوة والرسالة ... ودعوته إلى اللّه قومه، ونهيهم عن الشرك، وفعل الفاحشة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:133/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:133, 37:134, 37:135, 37:136, 37:137, 37:138",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us that He sent His servant and Messenger Lut, peace be upon him, to his people, and they denied him,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن لوطا لمن المرسلين: ثناء من الله على عبده ورسوله لوط بالنبوة والرسالة",
+      "en": "Lot was among the messengers: Allah praises His servant and messenger Lot with prophethood and messengership",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودعا قومه إلى الله، ونهاهم عن الشرك وفعل الفاحشة",
+      "en": "He called his people to Allah and forbade them shirk and committing indecency",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أرسله الله إلى قومه فكذبوه",
+      "en": "Ibn Kathir: Allah sent him to his people, and they denied him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

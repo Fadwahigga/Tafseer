@@ -1,0 +1,60 @@
+{
+  "id": 3932,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:144",
+  "ayah_text_ar": "لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:144, retrieved 2026-12-11.",
+  "translation_en": "He would have remained inside its belly until the Day they are resurrected.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "للبث في بطنه إلى يوم يبعثون | تفسير الصافات (144)",
+  "title_en": "In its belly until resurrection | Tafsir of As-Saffat (144)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:144/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:144",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لكانت مقبرته ... ولكن بسبب تسبيحه وعبادته للّه، نجاه اللّه تعالى، وكذلك ينجي اللّه المؤمنين، عند وقوعهم في الشدائد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:144/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:139, 37:140, 37:141, 37:142, 37:143, 37:144, 37:145, 37:146, 37:147, 37:148",
+      "retrieved": "2026-12-11",
+      "excerpt": "So We answered his call, and delivered him from the distress. And thus We do deliver the believers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "للبث في بطنه إلى يوم يبعثون: لكان بطن الحوت قبره",
+      "en": "He would have stayed in its belly until resurrection: it would have been his grave",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن بتسبيحه وعبادته نجاه الله، وكذلك ينجي الله المؤمنين إذا وقعوا في الشدائد",
+      "en": "But because of his glorification and worship Allah saved him, and so Allah saves believers when they fall into hardship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فاستجبنا له ونجيناه من الغم، وكذلك ننجي المؤمنين",
+      "en": "Ibn Kathir: so We answered him and saved him from distress, and so We save the believers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

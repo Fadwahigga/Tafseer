@@ -1,0 +1,60 @@
+{
+  "id": 3927,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:139",
+  "ayah_text_ar": "وَإِنَّ يُونُسَ لَمِنَ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:139, retrieved 2026-12-11.",
+  "translation_en": "And indeed, Jonah was among the messengers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن يونس لمن المرسلين | تفسير الصافات (139)",
+  "title_en": "Jonah was among the messengers | Tafsir of As-Saffat (139)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:139/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:139",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا ثناء منه تعالى، على عبده ورسوله، يونس بن متى، كما أثنى على إخوانه المرسلين ... وذكر تعالى عنه، أنه عاقبه عقوبة دنيوية، أنجاه منها بسبب إيمانه وأعماله الصالحة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:139/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:139, 37:140, 37:141, 37:142, 37:143, 37:144, 37:145, 37:146, 37:147, 37:148",
+      "retrieved": "2026-12-11",
+      "excerpt": "It is not right for any person to say I am better than Yunus bin Matta."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن يونس لمن المرسلين: ثناء من الله على يونس بن متى، كما أثنى على إخوانه المرسلين",
+      "en": "Jonah was among the messengers: Allah praises Jonah son of Matta, as He praised his brother messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذكر أنه عاقبه عقوبة دنيوية، ثم أنجاه منها بإيمانه وعمله الصالح",
+      "en": "He mentions that He punished him in this world, then saved him from it because of his faith and good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين: لا ينبغي لعبد أن يقول أنا خير من يونس بن متى",
+      "en": "Ibn Kathir: in the two Sahihs: it is not right for anyone to say I am better than Jonah son of Matta",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
