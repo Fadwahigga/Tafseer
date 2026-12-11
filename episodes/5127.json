@@ -1,0 +1,60 @@
+{
+  "id": 5127,
+  "surah": 59,
+  "surah_name_ar": "الحشر",
+  "surah_name_en": "Al-Hashr",
+  "ayahs": "59:1",
+  "ayah_text_ar": " سَبَّحَ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:1, retrieved 2026-12-11.",
+  "translation_en": "Whatever is in the heavens and whatever is on the earth exalts Allāh, and He is the Exalted in Might, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبح لله ما في السماوات | تفسير الحشر (1)",
+  "title_en": "All glorify Allah | Tafsir of Al-Hashr (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/59:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 59:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهم طائفة كبيرة من اليهود في جانب المدينة ... فتآمروا بقتله ... فافتتح تعالى هذه السورة بالإخبار أن جميع من في السماوات والأرض تسبح بحمد ربها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/59:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 59:1, 59:2, 59:3, 59:4, 59:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "Al-Bukhari and Muslim recorded it using another chain of narration from Ibn"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: كان ابن عباس يسميها سورة بني النضير، رواه البخاري ومسلم",
+      "en": "Ibn Kathir: Ibn Abbas called it the Surah of Banu an-Nadir; al-Bukhari and Muslim recorded it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم طائفة من اليهود بجانب المدينة، هموا بقتل النبي لما جاءهم يستعينهم في دية، فأجلاهم",
+      "en": "A Jewish tribe beside Madinah who plotted to kill the Prophet when he came seeking help with a blood money, so he exiled them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وافتتحها بأن جميع ما في السماوات والأرض يسبح بحمد ربه، العزيز الحكيم",
+      "en": "It opens with all in the heavens and earth glorifying their Lord, the Mighty, the Wise",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

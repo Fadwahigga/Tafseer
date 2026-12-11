@@ -1,0 +1,60 @@
+{
+  "id": 5140,
+  "surah": 59,
+  "surah_name_ar": "الحشر",
+  "surah_name_en": "Al-Hashr",
+  "ayahs": "59:14",
+  "ayah_text_ar": "لَا يُقَـٰتِلُونَكُمْ جَمِيعًا إِلَّا فِى قُرًى مُّحَصَّنَةٍ أَوْ مِن وَرَآءِ جُدُرٍۭ ۚ بَأْسُهُم بَيْنَهُمْ شَدِيدٌ ۚ تَحْسَبُهُمْ جَمِيعًا وَقُلُوبُهُمْ شَتَّىٰ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَّا يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:14, retrieved 2026-12-11.",
+  "translation_en": "They will not fight you all except within fortified cities or from behind walls. Their violence [i.e., enmity] among themselves is severe. You think they are together, but their hearts are diverse. That is because they are a people who do not reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تحسبهم جميعا وقلوبهم شتى | تفسير الحشر (14)",
+  "title_en": "United in look, divided at heart | Tafsir of Al-Hashr (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/59:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 59:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "اعتمادا على حصونهم وجدرهم، لا شجاعة بأنفسهم ... وإنما الآفة في ضعف إيمانهم وعدم اجتماع كلمتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/59:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 59:11, 59:12, 59:13, 59:14, 59:15, 59:16, 59:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "yet in reality, they are divided severely. ... said that this Ayah refers to the hypocrites and the People of the Scriptures"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يقاتلون إلا متحصنين في القرى أو من وراء الجدر، اعتمادا على حصونهم لا شجاعة",
+      "en": "They fight only from fortified towns or behind walls, relying on their forts, not courage",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بأسهم بينهم شديد، والآفة في ضعف إيمانهم وعدم اجتماع كلمتهم",
+      "en": "Their hostility among themselves is severe; the flaw lies in their weak faith and lack of unity",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تراهم مجتمعين فتظنهم متآلفين، وهم مختلفون غاية الاختلاف، قال النخعي: المنافقون وأهل الكتاب",
+      "en": "Ibn Kathir: you see them combined and think them in harmony, yet they are deeply divided; an-Nakha'i said: the hypocrites and the People of the Book",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

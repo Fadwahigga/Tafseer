@@ -1,0 +1,60 @@
+{
+  "id": 5116,
+  "surah": 58,
+  "surah_name_ar": "المجادلة",
+  "surah_name_en": "Al-Mujadila",
+  "ayahs": "58:12",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نَـٰجَيْتُمُ ٱلرَّسُولَ فَقَدِّمُوا۟ بَيْنَ يَدَىْ نَجْوَىٰكُمْ صَدَقَةً ۚ ذَٰلِكَ خَيْرٌ لَّكُمْ وَأَطْهَرُ ۚ فَإِن لَّمْ تَجِدُوا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 58:12, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, when you [wish to] privately consult the Messenger, present before your consultation a charity. That is better for you and purer. But if you find not [the means] - then indeed, Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فقدموا بين يدي نجواكم صدقة | تفسير المجادلة (12)",
+  "title_en": "Charity before a private word | Tafsir of Al-Mujadila (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/58:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 58:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "تأديبا لهم وتعليما، وتعظيما للرسول ... صار هذا ميزانا لمن كان حريصا على الخير والعلم، فلا يبالي بالصدقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/58:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 58:12, 58:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Muslims kept asking Allah's Messenger ... Allah wanted to lighten the burden from His Prophet"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمرهم بالصدقة أمام مناجاة الرسول، تأديبا لهم وتعظيما للرسول",
+      "en": "He commanded charity before a private talk with the Messenger, to teach them manners and honour the Messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فصار ميزانا: من حرص على الخير لم يبال بالصدقة، ومن أراد كثرة الكلام كف",
+      "en": "It became a measure: whoever sought good did not mind the charity, and whoever wanted only talk held back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: أكثر المسلمون المسائل على النبي حتى شقوا عليه، فأراد الله أن يخفف عن نبيه",
+      "en": "Ibn Kathir: from Ibn Abbas, the Muslims asked the Prophet so much that it burdened him, and Allah wished to lighten it for His Prophet",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
