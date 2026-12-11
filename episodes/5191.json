@@ -1,0 +1,60 @@
+{
+  "id": 5191,
+  "surah": 63,
+  "surah_name_ar": "المنافقون",
+  "surah_name_en": "Al-Munafiqun",
+  "ayahs": "63:3",
+  "ayah_text_ar": "ذَٰلِكَ بِأَنَّهُمْ ءَامَنُوا۟ ثُمَّ كَفَرُوا۟ فَطُبِعَ عَلَىٰ قُلُوبِهِمْ فَهُمْ لَا يَفْقَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 63:3, retrieved 2026-12-11.",
+  "translation_en": "That is because they believed, and then they disbelieved; so their hearts were sealed over, and they do not understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آمنوا ثم كفروا فطبع على قلوبهم | تفسير المنافقون (3)",
+  "title_en": "Their hearts sealed | Tafsir of Al-Munafiqun (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/63:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 63:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "بحيث لا يدخلها الخير أبدًا ... ما ينفعهم، ولا يعون ما يعود بمصالحهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/63:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 63:1, 63:2, 63:3, 63:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "because they reverted from faith to disbelief and exchanged guidance for misguidance. Therefore, Allah stamped and sealed their hearts"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لم يثبتوا على الإيمان بل آمنوا ثم كفروا، فطبع على قلوبهم فلا يدخلها الخير",
+      "en": "They did not stay firm in faith but believed then disbelieved, so their hearts were sealed and no good enters",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: رجعوا عن الإيمان إلى الكفر، واستبدلوا الضلالة بالهدى، فختم الله على قلوبهم",
+      "en": "Ibn Kathir: they turned from faith to disbelief and traded guidance for error, so Allah sealed their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهم لا يفقهون ما ينفعهم ولا يعون مصالحهم",
+      "en": "So they do not grasp what benefits them, nor heed their own good",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

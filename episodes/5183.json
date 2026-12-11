@@ -1,0 +1,60 @@
+{
+  "id": 5183,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:6",
+  "ayah_text_ar": "قُلْ يَـٰٓأَيُّهَا ٱلَّذِينَ هَادُوٓا۟ إِن زَعَمْتُمْ أَنَّكُمْ أَوْلِيَآءُ لِلَّهِ مِن دُونِ ٱلنَّاسِ فَتَمَنَّوُا۟ ٱلْمَوْتَ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:6, retrieved 2026-12-11.",
+  "translation_en": "Say, \"O you who are Jews, if you claim that you are allies of Allāh, excluding the [other] people, then wish for death, if you should be truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتمنوا الموت | تفسير الجمعة (6)",
+  "title_en": "Then wish for death | Tafsir of Al-Jumu'ah (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا أمر خفيف، فإنهم لو علموا أنهم على حق لما توقفوا عن هذا التحدي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:5, 62:6, 62:7, 62:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "then invoke Allah to bring death to the misguided group among the two, if you are truthful in your claim. ... Had the Jews wished for death, they would all have perished and saw their seats in Hellfire. ... At-Tirmidhi and An-Nasa"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كنتم صادقين أنكم أولياء الله فتمنوا الموت، وهذا أمر خفيف لو علموا أنهم على حق",
+      "en": "If you truly claim to be Allah's friends, wish for death; an easy thing if they knew they were right",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ادعوا الله على الفريق الضال منكما بالموت إن كنتم صادقين",
+      "en": "Ibn Kathir: invoke Allah to bring death upon whichever of the two groups is misguided, if you are truthful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: لو أن اليهود تمنوا الموت لماتوا ورأوا مقاعدهم من النار",
+      "en": "In al-Bukhari: had the Jews wished for death they would have died and seen their seats in the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

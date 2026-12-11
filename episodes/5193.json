@@ -1,0 +1,60 @@
+{
+  "id": 5193,
+  "surah": 63,
+  "surah_name_ar": "المنافقون",
+  "surah_name_en": "Al-Munafiqun",
+  "ayahs": "63:5",
+  "ayah_text_ar": "وَإِذَا قِيلَ لَهُمْ تَعَالَوْا۟ يَسْتَغْفِرْ لَكُمْ رَسُولُ ٱللَّهِ لَوَّوْا۟ رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَهُم مُّسْتَكْبِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 63:5, retrieved 2026-12-11.",
+  "translation_en": "And when it is said to them, \"Come, the Messenger of Allāh will ask forgiveness for you,\" they turn their heads aside and you see them evading while they are arrogant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لووا رؤوسهم | تفسير المنافقون (5)",
+  "title_en": "They turn their heads away | Tafsir of Al-Munafiqun (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/63:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 63:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "امتنعوا من ذلك أشد الامتناع ... امتناعًا من طلب الدعاء من الرسول ... وهذا من لطف الله وكرامته لرسوله، حيث لم يأتوا إليه، فيستغفر لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/63:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 63:5, 63:6, 63:7, 63:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "Several of the Salaf mentioned that this entire passage was revealed in the case of ... By Allah, I do not wish that he ask Allah to forgive me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا دعوا ليستغفر لهم الرسول امتنعوا أشد الامتناع ولووا رؤوسهم، مستكبرين",
+      "en": "When called to have the Messenger seek forgiveness for them, they flatly refused and turned their heads away in arrogance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نزلت في عبد الله بن أبي، قيل له: ارجع يستغفر لك رسول الله، فقال: والله ما أبتغي أن يستغفر لي",
+      "en": "Ibn Kathir: revealed about Abdullah ibn Ubayy; told to go back so the Messenger would seek forgiveness for him, he said: by Allah, I do not want him to",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من لطف الله برسوله حيث لم يأتوه فيستغفر لهم",
+      "en": "This was Allah's kindness to His Messenger, sparing him from praying for them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

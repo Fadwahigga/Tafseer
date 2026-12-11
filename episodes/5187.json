@@ -1,0 +1,60 @@
+{
+  "id": 5187,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:10",
+  "ayah_text_ar": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:10, retrieved 2026-12-11.",
+  "translation_en": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allāh, and remember Allāh often that you may succeed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فانتشروا في الأرض | تفسير الجمعة (10)",
+  "title_en": "Disperse in the land | Tafsir of Al-Jumu'ah (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "لطلب المكاسب والتجارات ... ولما كان الاشتغال في التجارة، مظنة الغفلة عن ذكر الله، أمر الله بالإكثار من ذكره ... فإن الإكثار من ذكر الله أكبر أسباب الفلاح."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:9, 62:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "O Allah! I have accepted and complied with Your Call, performed the prayer You ordered and dispersed as You ordered me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإذا قضيت الصلاة فانتشروا لطلب المكاسب والتجارات",
+      "en": "When the prayer is done, disperse to seek earnings and trade",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولما كانت التجارة مظنة الغفلة أمر بالإكثار من ذكره، فهو أكبر أسباب الفلاح",
+      "en": "Since trade invites heedlessness, He ordered much remembrance, the greatest cause of success",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان عراك بن مالك إذا صلى الجمعة وقف على باب المسجد فقال: اللهم أجبت دعوتك وصليت فريضتك وانتشرت كما أمرتني فارزقني من فضلك",
+      "en": "Ibn Kathir: after Friday prayer Irak ibn Malik stood at the mosque door saying: O Allah, I answered Your call, prayed, and dispersed as You commanded, so provide for me from Your bounty",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

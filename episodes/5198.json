@@ -1,0 +1,60 @@
+{
+  "id": 5198,
+  "surah": 63,
+  "surah_name_ar": "المنافقون",
+  "surah_name_en": "Al-Munafiqun",
+  "ayahs": "63:10",
+  "ayah_text_ar": "وَأَنفِقُوا۟ مِن مَّا رَزَقْنَـٰكُم مِّن قَبْلِ أَن يَأْتِىَ أَحَدَكُمُ ٱلْمَوْتُ فَيَقُولَ رَبِّ لَوْلَآ أَخَّرْتَنِىٓ إِلَىٰٓ أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّـٰلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 63:10, retrieved 2026-12-11.",
+  "translation_en": "And spend [in the way of Allāh] from what We have provided you before death approaches one of you and he says, \"My Lord, if only You would delay me for a brief term so I would give charity and be of the righteous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب لولا أخرتني إلى أجل قريب | تفسير المنافقون (10)",
+  "title_en": "If only You would delay me | Tafsir of Al-Munafiqun (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/63:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 63:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل أمرهم بإخراج جزء مما رزقهم الله ... الموت الذي إذا جاء، لم يمكن العبد أن يأتي بمثقال ذرة من الخير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/63:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 63:9, 63:10, 63:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "every person who fell into shortcomings will regret it by the time of his death and will ask for respite"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنفقوا مما رزقناكم: جزءا مما رزقهم، ولم يكلفهم ما يشق عليهم",
+      "en": "Spend from what We provided: a part of His provision, without burdening them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبادروا قبل الموت الذي إذا جاء لم يمكن العبد أن يأتي بمثقال ذرة من الخير",
+      "en": "Hasten before death, after which the servant cannot do a speck of good",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كل مفرط يندم عند الموت ويسأل المهلة ولو قليلا ليستدرك ما فاته",
+      "en": "Ibn Kathir: everyone who fell short regrets at death and asks for respite, however brief, to make up what he missed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

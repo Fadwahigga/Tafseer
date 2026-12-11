@@ -1,0 +1,60 @@
+{
+  "id": 5173,
+  "surah": 61,
+  "surah_name_ar": "الصف",
+  "surah_name_en": "As-Saf",
+  "ayahs": "61:10",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ هَلْ أَدُلُّكُمْ عَلَىٰ تِجَـٰرَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 61:10, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, shall I guide you to a transaction that will save you from a painful punishment?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل أدلكم على تجارة | تفسير الصف (10)",
+  "title_en": "A trade that saves | Tafsir of As-Saf (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/61:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 61:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذه وصية ودلالة وإرشاد من أرحم الراحمين لعباده المؤمنين، لأعظم تجارة ... يحصل بها النجاة من العذاب الأليم، والفوز بالنعيم المقيم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/61:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 61:10, 61:11, 61:12, 61:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "this great trade that will never fail, the trade that will earn one what he wishes and saves him from what he dislikes. ... the Companions wanted to ask the Prophet of Allah about the best actions with Allah the Exalted and Most Honored, so they could practice them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وصية وإرشاد من أرحم الراحمين لأعظم تجارة، بها النجاة من العذاب والفوز بالنعيم",
+      "en": "Counsel from the Most Merciful to the greatest trade, bringing rescue from punishment and lasting bliss",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تجارة لا تبور، تنيل المطلوب وتنجي من المرهوب",
+      "en": "Ibn Kathir: a trade that never fails, earning what one wishes and saving from what one dreads",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد أراد الصحابة أن يسألوا عن أفضل الأعمال عند الله ليعملوا بها، فنزلت",
+      "en": "The Companions had wished to ask about the best deeds with Allah so they could do them, and this was revealed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5181,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:4",
+  "ayah_text_ar": "ذَٰلِكَ فَضْلُ ٱللَّهِ يُؤْتِيهِ مَن يَشَآءُ ۚ وَٱللَّهُ ذُو ٱلْفَضْلِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:4, retrieved 2026-12-11.",
+  "translation_en": "That is the bounty of Allāh, which He gives to whom He wills, and Allāh is the possessor of great bounty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك فضل الله يؤتيه من يشاء | تفسير الجمعة (4)",
+  "title_en": "The bounty of Allah | Tafsir of Al-Jumu'ah (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "حصل لهم من الخصائص والفضائل ما لا يمكن أحدًا أن يلحقهم فيها ... فلا أعظم من نعمة الدين التي هي مادة الفوز، والسعادة الأبدية."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:1, 62:2, 62:3, 62:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "refers to the great prophethood that He granted Muhammad and the qualities that He favored his Ummah with"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من شاهدوا الرسول وباشروا دعوته حصل لهم من الفضائل ما لا يلحقهم فيه أحد",
+      "en": "Those who saw the Messenger and took his call firsthand gained merits no one can match",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا أعظم من نعمة الدين التي هي مادة الفوز والسعادة الأبدية",
+      "en": "No blessing is greater than religion, the substance of success and eternal happiness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي النبوة العظيمة التي أعطاها محمدا، وما خص به أمته",
+      "en": "Ibn Kathir: it is the great prophethood given to Muhammad, and the favours with which his nation was singled out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

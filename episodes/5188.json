@@ -1,0 +1,67 @@
+{
+  "id": 5188,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:11",
+  "ayah_text_ar": "وَإِذَا رَأَوْا۟ تِجَـٰرَةً أَوْ لَهْوًا ٱنفَضُّوٓا۟ إِلَيْهَا وَتَرَكُوكَ قَآئِمًا ۚ قُلْ مَا عِندَ ٱللَّهِ خَيْرٌ مِّنَ ٱللَّهْوِ وَمِنَ ٱلتِّجَـٰرَةِ ۚ وَٱللَّهُ خَيْرُ ٱلرَّٰزِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:11, retrieved 2026-12-11.",
+  "translation_en": "But [on one occasion] when they saw a transaction or a diversion, [O Muḥammad], they rushed to it and left you standing. Say, \"What is with Allāh is better than diversion and than a transaction, and Allāh is the best of providers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتركوك قائما | تفسير الجمعة (11)",
+  "title_en": "They left you standing | Tafsir of Al-Jumu'ah (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "بينما النبي صلى الله عليه وسلم يخطب الناس، إذ قدم المدينة، عير تحمل تجارة ... وليس الصبر على طاعة الله مفوتًا للرزق، فإن الله خير الرازقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "only twelve men remained with the Messenger ... The Two Sahihs also recorded this Hadith. ... proves that the Imam should deliver the speech on Friday while standing. ... the Prophet gave two speeches, and he used to sit between them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بينما النبي يخطب يوم الجمعة قدمت عير بتجارة، فانفض الناس إليها وتركوه يخطب",
+      "en": "While the Prophet gave the Friday sermon a caravan arrived with goods; people rushed to it and left him standing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال جابر: لم يبق معه إلا اثنا عشر رجلا، والحديث في الصحيحين",
+      "en": "Ibn Kathir: Jabir said only twelve men remained with him; the hadith is in the two Sahihs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيه أن الخطيب يخطب قائما، وكان النبي يخطب خطبتين يجلس بينهما",
+      "en": "It shows the preacher stands to deliver it; the Prophet gave two sermons, sitting between them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليس الصبر على طاعة الله مفوتا للرزق، فإن الله خير الرازقين",
+      "en": "Patience in obeying Allah does not cost provision, for Allah is the best of providers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

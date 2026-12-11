@@ -1,0 +1,60 @@
+{
+  "id": 5189,
+  "surah": 63,
+  "surah_name_ar": "المنافقون",
+  "surah_name_en": "Al-Munafiqun",
+  "ayahs": "63:1",
+  "ayah_text_ar": " إِذَا جَآءَكَ ٱلْمُنَـٰفِقُونَ قَالُوا۟ نَشْهَدُ إِنَّكَ لَرَسُولُ ٱللَّهِ ۗ وَٱللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُۥ وَٱللَّهُ يَشْهَدُ إِنَّ ٱلْمُنَـٰفِقِينَ لَكَـٰذِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 63:1, retrieved 2026-12-11.",
+  "translation_en": "When the hypocrites come to you, [O Muḥammad], they say, \"We testify that you are the Messenger of Allāh.\" And Allāh knows that you are His Messenger, and Allāh testifies that the hypocrites are liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا جاءك المنافقون | تفسير المنافقون (1)",
+  "title_en": "When the hypocrites come | Tafsir of Al-Munafiqun (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/63:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 63:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "يظهرون الإيمان ويبطنون الكفر، ليبقى جاههم، وتحقن دماؤهم، وتسلم أموالهم ... مع أنه لا حاجة لشهادتهم في تأييد رسوله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/63:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 63:1, 63:2, 63:3, 63:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "But they did not believe inwardly in what they declared outwardly, and this is why Allah declared their falsehood about their creed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما اعتز الإسلام بالمدينة أظهر أناس الإيمان وأبطنوا الكفر، ليبقى جاههم وتسلم أموالهم",
+      "en": "When Islam grew strong in Madinah, some showed faith and hid disbelief to keep their standing and protect their wealth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قولهم صدق في نفسه، لكنهم لم يعتقدوه، فكذبهم الله في اعتقادهم",
+      "en": "Ibn Kathir: what they said is true in itself, but they did not believe it, so Allah belied their claim to believe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا حاجة لشهادتهم، فالله يعلم إنك لرسوله",
+      "en": "Their testimony is not needed; Allah knows you are His Messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

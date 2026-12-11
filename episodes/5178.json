@@ -1,0 +1,60 @@
+{
+  "id": 5178,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:1",
+  "ayah_text_ar": " يُسَبِّحُ لِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ٱلْمَلِكِ ٱلْقُدُّوسِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:1, retrieved 2026-12-11.",
+  "translation_en": "Whatever is in the heavens and whatever is on the earth is exalting Allāh, the Sovereign, the Pure, the Exalted in Might, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الملك القدوس العزيز الحكيم | تفسير الجمعة (1)",
+  "title_en": "The King, the Holy | Tafsir of Al-Jumu'ah (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "جميع ما في السماوات والأرض، لأنه الكامل الملك ... فهذه الأوصاف العظيمة مما تدعو إلى عبادة الله وحده لا شريك له."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:1, 62:2, 62:3, 62:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "used to recite Surat Al-Jumu ... Muslim collected this Hadith in his Sahih."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسبح لله وينقاد لأمره جميع ما في السماوات والأرض، لأنه الملك الكامل",
+      "en": "All in the heavens and earth glorify Allah and submit to His command, for He is the perfect King",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان النبي يقرأ في صلاة الجمعة بسورة الجمعة والمنافقين، رواه مسلم",
+      "en": "Ibn Kathir: the Prophet would recite Al-Jumu'ah and Al-Munafiqun in the Friday prayer; Muslim recorded it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه الأوصاف العظيمة تدعو إلى عبادة الله وحده لا شريك له",
+      "en": "These great attributes call to worshipping Allah alone, without partner",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

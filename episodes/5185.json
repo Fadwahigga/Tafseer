@@ -1,0 +1,60 @@
+{
+  "id": 5185,
+  "surah": 62,
+  "surah_name_ar": "الجمعة",
+  "surah_name_en": "Al-Jumu'ah",
+  "ayahs": "62:8",
+  "ayah_text_ar": "قُلْ إِنَّ ٱلْمَوْتَ ٱلَّذِى تَفِرُّونَ مِنْهُ فَإِنَّهُۥ مُلَـٰقِيكُمْ ۖ ثُمَّ تُرَدُّونَ إِلَىٰ عَـٰلِمِ ٱلْغَيْبِ وَٱلشَّهَـٰدَةِ فَيُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 62:8, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Indeed, the death from which you flee - indeed, it will meet you. Then you will be returned to the Knower of the unseen and the witnessed, and He will inform you about what you used to do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الموت الذي تفرون منه | تفسير الجمعة (8)",
+  "title_en": "The death you flee | Tafsir of Al-Jumu'ah (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/62:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 62:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن ذلك لا ينجيهم، بل لا بد أن يلاقيهم الموت الذي قد حتمه الله على العباد ... يرد الخلق كلهم يوم القيامة إلى عالم الغيب والشهادة، فينبئهم بما كانوا يعملون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/62:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 62:5, 62:6, 62:7, 62:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "Wheresoever you may be, death will overtake you even if you are in fortresses built up strong and high."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن فروا من الموت غاية الفرار فلا ينجيهم، فلا بد أن يلاقيهم",
+      "en": "However hard they flee from death, it will not save them; it must meet them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يرد الخلق كلهم إلى عالم الغيب والشهادة فينبئهم بما كانوا يعملون",
+      "en": "Then all creation is returned to the Knower of the unseen and seen, who tells them what they did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: أينما تكونوا يدرككم الموت ولو كنتم في بروج مشيدة",
+      "en": "Ibn Kathir: as He said: wherever you are, death will find you, even in lofty towers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
