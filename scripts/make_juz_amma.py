@@ -35,6 +35,13 @@ FIRST_SURAH, LAST_SURAH = 78, 114
 # slides use the spelling people search for (decided 2026-12-11). The ayah text is never changed.
 COMMON_NAME_AR = {78: "النبأ", 82: "الانفطار", 84: "الانشقاق"}
 COUNT = LAST_SURAH - FIRST_SURAH + 1  # 37 videos
+# Ayat whose EveryAyah file is damaged, with the repaired copy the renderer uses instead.
+# 113:5: two frames at 2.8 s have overwritten headers and 70 bytes missing, so about 52 ms of a
+# held sound is lost; every public copy has the same damage (EveryAyah, its quranicaudio mirror,
+# the Quran Foundation full-surah file, QuranPro on archive.org). The repair is the same recording
+# with those 2304 samples rebuilt by continuing the sound before the cut, crossfaded at both
+# ends, so its length matches the original 8.960 s (decided 2026-12-11).
+REPAIRED = {"113:5": os.path.join(ROOT, "juz_amma", "audio", "113005.flac")}
 
 
 def surah_of(n):
@@ -91,6 +98,10 @@ def check():
     for (s, a), ok in zip(keys, found):
         if not ok:
             print(f"MISSING RECITATION: {folder} {s}:{a}")
+            bad += 1
+    for key, path in REPAIRED.items():
+        if not os.path.exists(path):
+            print(f"MISSING REPAIRED RECITATION: {key} {path}")
             bad += 1
     print(f"{len(data['surahs'])} surahs, {len(keys)} recitation files checked; {bad} problem(s)")
     return 1 if bad else 0

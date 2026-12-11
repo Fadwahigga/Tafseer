@@ -190,6 +190,9 @@ seconds for the learner to repeat.
   from about 3.5 minutes (An-Nas) to about 31 (An-Naba).
 - `scripts/make_juz_amma.py fetch` writes `juz_amma/juz_amma.json`; `check` (run before every
   render) fails on a wrong ayah count or a recitation file missing on EveryAyah.com.
+- `juz_amma/audio/113005.flac`: Al-Falaq 5 repaired. Every public copy of this recording has two
+  damaged frames (about 52 ms of a held sound lost); the repaired copy rebuilds them so the length
+  matches, and the renderer uses it instead of the download (`REPAIRED` in `make_juz_amma.py`).
 - `scripts/render_juz_amma.py N OUT_DIR`: the MP4, metadata, tags and thumbnail (`out/juz_amma_<NNN>.*`).
 - `.github/workflows/juz_amma.yml`: one run a day at 8:00 PM Riyadh time (17:00 UTC, started by
   `scheduler.yml`) and a manual button; playlist `PLEl6U5x6L_8Y`, sorted oldest first. Next video in

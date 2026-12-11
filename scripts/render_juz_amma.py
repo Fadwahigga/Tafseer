@@ -24,6 +24,7 @@ from PIL import Image, ImageDraw, features
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R  # noqa: E402
 import render_surahs as S  # noqa: E402
+from make_juz_amma import REPAIRED  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SERIES_AR = "حفظ جزء عم للمبتدئين"
@@ -268,9 +269,15 @@ def main():
         print(f"Wrote {len(frames)} frames to {work} and {thumb}")
         return 0
 
-    # Each distinct ayah is downloaded once; the repeats reuse its WAV.
-    distinct = list(dict.fromkeys(a["key"] for a in played))
+    # Each distinct ayah is downloaded once; the repeats reuse its WAV. A damaged file is taken from
+    # its repaired copy in the repo instead (make_juz_amma.REPAIRED).
+    distinct = [k for k in dict.fromkeys(a["key"] for a in played) if k not in REPAIRED]
     wav_of = dict(zip(distinct, S.fetch_ayah_wavs(dict(ayahs=[dict(key=k) for k in distinct]), rec, work)))
+    for key in dict.fromkeys(a["key"] for a in played if a["key"] in REPAIRED):
+        wav = os.path.join(work, key.replace(":", "_") + "_repaired.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", REPAIRED[key], "-ar", "44100", "-ac", "2", wav],
+                       check=True)
+        wav_of[key] = (wav, S.seconds(wav))
     wavs = [wav_of[a["key"]] for a in played]
     durations = [silent if i is None else wavs[i][1] * share for _, i, share, silent in frames]
     total = sum(durations)
