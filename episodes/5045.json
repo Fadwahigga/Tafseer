@@ -1,0 +1,60 @@
+{
+  "id": 5045,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:66",
+  "ayah_text_ar": "إِنَّا لَمُغْرَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:66, retrieved 2026-12-11.",
+  "translation_en": "[Saying], \"Indeed, we are [now] in debt;",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا لمغرمون | تفسير الواقعة (66)",
+  "title_en": "We are ruined | Tafsir of Al-Waqi'ah (66)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:66/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:64, 56:65, 56:66, 56:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأصبحتم تتعجبون مما نزل بزرعكم، وتقولون: إنا لخاسرون معذَّبون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:63, 56:64, 56:65, 56:66, 56:67, 56:68, 56:69, 56:70, 56:71, 56:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "we are indeed Mughramun, i.e., ruined. ... Mughramun means, being the subject of revenge. ... We were punished ... We were deprived"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فتتعجبون مما نزل بزرعكم وتقولون: إنا لخاسرون معذبون",
+      "en": "You would marvel at what befell your crop and say: we are losers, punished",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مغرمون: مهلكون، وقال مجاهد وعكرمة: واقع عليهم الانتقام",
+      "en": "Ibn Kathir: mughramun means ruined; Mujahid and Ikrimah said made subject to retribution",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: تقولون مرة عوقبنا، ومرة حرمنا",
+      "en": "Qatadah said: at times you would say we were punished, at other times we were deprived",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5036,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:57",
+  "ayah_text_ar": "نَحْنُ خَلَقْنَـٰكُمْ فَلَوْلَا تُصَدِّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:57, retrieved 2026-12-11.",
+  "translation_en": "We have created you, so why do you not believe?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نحن خلقناكم فلولا تصدقون | تفسير الواقعة (57)",
+  "title_en": "We created you | Tafsir of Al-Waqi'ah (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: نحن الذين أوجدناكم بعد أن لم تكونوا شيئا مذكورا، من غير عجز ولا تعب ... أفليس القادر على ذلك بقادر على أن يحيي الموتى؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:57, 56:58, 56:59, 56:60, 56:61, 56:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "why do you not then believe in Resurrection"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نحن أوجدناكم بعد أن لم تكونوا شيئا، من غير عجز ولا تعب",
+      "en": "We brought you into being when you were nothing, without inability or weariness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أفليس القادر على ذلك بقادر على أن يحيي الموتى؟ بلى",
+      "en": "Is not the One able to do that able to give life to the dead? Yes indeed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فلم لا تصدقون بالبعث؟",
+      "en": "Ibn Kathir: why then do you not believe in Resurrection?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

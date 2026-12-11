@@ -1,0 +1,60 @@
+{
+  "id": 5039,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:60",
+  "ayah_text_ar": "نَحْنُ قَدَّرْنَا بَيْنَكُمُ ٱلْمَوْتَ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:60, retrieved 2026-12-11.",
+  "translation_en": "We have decreed death among you, and We are not to be outdone",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نحن قدرنا بينكم الموت | تفسير الواقعة (60)",
+  "title_en": "We decreed death | Tafsir of Al-Waqi'ah (60)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:60/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:60, 56:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "نحن قَدَّرنا بينكم الموت، وما نحن بعاجزين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:57, 56:58, 56:59, 56:60, 56:61, 56:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah made the residents of the heavens and earth equal with regards to death. ... We are never unable"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نحن قدرنا بينكم الموت، وما نحن بعاجزين",
+      "en": "We decreed death among you, and We are never unable",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الضحاك: سوى الله بين أهل السماوات والأرض في الموت",
+      "en": "Ibn Kathir: ad-Dahhak said Allah made the dwellers of the heavens and earth equal in death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما نحن بمسبوقين: لا نعجز أبدا",
+      "en": "And We are not outdone: We are never unable",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

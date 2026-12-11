@@ -1,0 +1,60 @@
+{
+  "id": 5040,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:61",
+  "ayah_text_ar": "عَلَىٰٓ أَن نُّبَدِّلَ أَمْثَـٰلَكُمْ وَنُنشِئَكُمْ فِى مَا لَا تَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:61, retrieved 2026-12-11.",
+  "translation_en": "In that We will change your likenesses and produce you in that [form] which you do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ننشئكم فيما لا تعلمون | تفسير الواقعة (61)",
+  "title_en": "Remade in a form unknown | Tafsir of Al-Waqi'ah (61)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/56:61/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 56:60, 56:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "عن أن نغيِّر خلقكم يوم القيامة، وننشئكم فيما لا تعلمونه من الصفات والأحوال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:57, 56:58, 56:59, 56:60, 56:61, 56:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "to change your current shapes, on the Day of Resurrection ... out of shapes and forms."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لسنا عاجزين عن أن نغير خلقكم يوم القيامة، وننشئكم في صفات وأحوال لا تعلمونها",
+      "en": "We are well able to change your forms on the Day of Resurrection and remake you in qualities and states you do not know",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نبدل صوركم الحالية يوم القيامة",
+      "en": "Ibn Kathir: to change your present shapes on the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وننشئكم في صور وأشكال لا تعلمونها",
+      "en": "And make you in shapes and forms you do not know",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

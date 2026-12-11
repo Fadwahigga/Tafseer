@@ -1,0 +1,60 @@
+{
+  "id": 5025,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:46",
+  "ayah_text_ar": "وَكَانُوا۟ يُصِرُّونَ عَلَى ٱلْحِنثِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:46, retrieved 2026-12-11.",
+  "translation_en": "And they used to persist in the great violation,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يصرون على الحنث العظيم | تفسير الواقعة (46)",
+  "title_en": "Persisting in the great sin | Tafsir of Al-Waqi'ah (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: وكانوا يفعلون الذنوب الكبار ولا يتوبون منها، ولا يندمون عليها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:41, 56:42, 56:43, 56:44, 56:45, 56:46, 56:47, 56:48, 56:49, 56:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "they persisted and did not intend to repent ... in disbelief in Allah and claiming that the idols and rivals were gods besides Allah. It means idolatry, according to Ibn"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يفعلون الذنوب الكبار ولا يتوبون منها ولا يندمون عليها",
+      "en": "They committed great sins without repenting or regretting them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أصروا ولم ينووا التوبة",
+      "en": "Ibn Kathir: they persisted and did not intend to repent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والحنث العظيم: الكفر بالله وعبادة الأوثان، وهو الشرك عند ابن عباس",
+      "en": "The great sin is disbelief in Allah and taking idols as gods; idolatry, according to Ibn Abbas",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

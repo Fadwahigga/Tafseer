@@ -1,0 +1,60 @@
+{
+  "id": 5038,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:59",
+  "ayah_text_ar": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَـٰلِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:59, retrieved 2026-12-11.",
+  "translation_en": "Is it you who creates it, or are We the Creator?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أأنتم تخلقونه | تفسير الواقعة (59)",
+  "title_en": "Do you create it? | Tafsir of Al-Waqi'ah (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهل أنتم خالقون ذلك المني وما ينشأ منه؟ ... وحبب بين الزوجين، وجعل بينهما من المودة والرحمة ما هو سبب للتناسل."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:57, 56:58, 56:59, 56:60, 56:61, 56:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "while bringing forth evidence that Resurrection occurs"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هل أنتم خالقون ذلك المني وما ينشأ منه؟ أم الله الخالق؟",
+      "en": "Do you create that fluid and what grows from it, or is Allah the Creator?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وحبب بين الزوجين، وجعل بينهما من المودة والرحمة ما هو سبب للتناسل",
+      "en": "He made the spouses love each other, and placed between them affection and mercy that lead to offspring",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا من أدلة البعث",
+      "en": "Ibn Kathir: this is among the proofs of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

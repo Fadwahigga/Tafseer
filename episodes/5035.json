@@ -1,0 +1,60 @@
+{
+  "id": 5035,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:56",
+  "ayah_text_ar": "هَـٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:56, retrieved 2026-12-11.",
+  "translation_en": "That is their accommodation on the Day of Recompense.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا نزلهم يوم الدين | تفسير الواقعة (56)",
+  "title_en": "Their hospitality | Tafsir of Al-Waqi'ah (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهي الضيافة التي قدموها لأنفسهم، وآثروها على ضيافة الله لأوليائه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:41, 56:42, 56:43, 56:44, 56:45, 56:46, 56:47, 56:48, 56:49, 56:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "is their entertainment with their Lord on the Day of their Reckoning. ... shall have the Gardens of Al-Firdaws (Paradise) for their entertainment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا الطعام والشراب ضيافتهم يوم الدين، قدموها لأنفسهم وآثروها على ضيافة الله لأوليائه",
+      "en": "This food and drink is their hospitality on the Day of Judgement, which they sent ahead and chose over Allah's hospitality for His friends",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا ما وصفناه ضيافتهم عند ربهم يوم حسابهم",
+      "en": "Ibn Kathir: what We have described is their hospitality with their Lord on their Day of Reckoning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال في المؤمنين: كانت لهم جنات الفردوس نزلا",
+      "en": "Of the believers He said: the Gardens of Firdaws will be their hospitality",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
