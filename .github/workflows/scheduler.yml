@@ -105,3 +105,14 @@ jobs:
 
           LEFT=$(items_left state/juz_amma_next.txt 37 state/juz_amma_uploaded.txt)
           run_if_behind juz_amma.yml "1700" "Update juz amma state after video " "$LEFT"
+
+          # The weekly YouTube check: once a Friday, in the hours before the first upload slot (03:00),
+          # so no upload is half-recorded while it reads. It uploads nothing, so the cap does not apply.
+          if [ "$(date -u +%u)" = 5 ] && [ "$NOW" -lt 0300 ]; then
+            if ! RAN=$(gh run list --workflow youtube_check.yml --created ">=$TODAY" --limit 5 --json status --jq length); then
+              echo "::warning::could not list runs of youtube_check.yml; the next hour tries again"
+            elif [ "$RAN" = 0 ]; then
+              gh workflow run youtube_check.yml --ref main && echo "::notice::Started the weekly YouTube check" \
+                || echo "::warning::could not start youtube_check.yml; the next hour tries again"
+            fi
+          fi

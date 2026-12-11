@@ -1,0 +1,63 @@
+name: Weekly YouTube check
+
+# Compares every playlist's uploaded list in state/ with the channel (scripts/check_youtube.py):
+# each recorded video still exists, is processed, has the recorded privacy and sits in its
+# playlist, and each playlist holds nothing the list does not. Reads only, about 5 quota units.
+# Started by scheduler.yml early on Fridays (00:07 to 02:07 UTC, before the first upload slot at
+# 03:00, so no upload is half-recorded while it reads), and by hand. GitHub's own timer is not
+# used: it proved unreliable (see scheduler.yml).
+# Problems, or a check that could not finish, open the issue "YouTube check found problems"
+# (mentioning the owner, so GitHub emails them) or comment on it; a clean run closes it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write     # to open, update and close the "YouTube check found problems" issue
+
+concurrency:
+  group: tafseer-youtube-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compare the state files with the channel
+        id: check
+        shell: bash   # with pipefail, so the script's exit code survives tee
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/check_youtube.py 2>&1 | tee report.txt
+
+      - name: Open, update or close the issue
+        if: ${{ !cancelled() }}   # a failed check still reports; a cancelled run does not
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
+          OUTCOME: ${{ steps.check.outcome }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}   # mentioned on a new issue so GitHub emails them; later comments reach them too
+        run: |
+          TITLE="YouTube check found problems"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ "$OUTCOME" = "success" ]; then
+            if [ -n "$NUM" ]; then gh issue close "$NUM" --comment "The check passed: $RUN"; fi
+            exit 0
+          fi
+          REPORT="$(head -c 60000 report.txt 2>/dev/null || echo "No report: the check did not run. See the run log.")"
+          BODY="$(printf '%s\n\n```\n%s\n```\n\n%s' "Run: $RUN" "$REPORT" \
+            "Nothing was changed on the channel or in state/. This issue closes itself when a check passes.")"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n@%s' "$BODY" "$OWNER")"
+          fi

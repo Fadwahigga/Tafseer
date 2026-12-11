@@ -1,17 +1,11 @@
 # Plan: 99 Names of Allah playlist
 
 Written 2026-12-09, reviewed ten times the same day against the current scripts,
-the workflow and the official YouTube quota documentation. Status: steps 1 to 7
-implemented and verified on 2026-12-09 (see "Status"); steps 8 to 11 are the
-owner's.
-
-> **Superseded in part (noted 2026-12-11).** This is the design record as written; the
-> running setup differs. `names.yml` has no `schedule:` block: `scheduler.yml` starts it at
-> 07:30, 10:30 and 13:30 UTC and stops on its own after name 99, so there is no schedule to
-> remove. It has its own concurrency group (`tafseer-names`, `queue: max`), not the shared
-> `tafseer-daily`. `UPLOAD_TO_YOUTUBE` is `"true"`, the videos are public, `NAMES_VIDEO_LICENCE`
-> is set, and the artifact includes the thumbnail. The pointer moves on any run started
-> without a number that really uploads. For how it runs now, read `docs/BEHAVIOR.md`.
+the workflow and the official YouTube quota documentation. Live since the night of
+2026-12-09; brought in line with the running setup on 2026-12-11 (the workflow, quota,
+shared resources and status sections). The order of work, the verification checklist and
+the review findings are kept as the record of how it was built. For how every playlist runs
+now, `docs/BEHAVIOR.md` is the reference.
 
 ## Goal
 
@@ -33,9 +27,14 @@ not a YouTube API call.
 
 | Per day | videos.insert calls (of 100) | units (of 10,000) |
 |---|---|---|
-| Tafseer, 5 uploads | 5 | 250 |
+| Tafseer, 6 uploads | 6 | 300 |
 | Names, 3 uploads | 3 | 150 |
-| Total | 8 | 400 |
+| Duas, 1 upload | 1 | 50 |
+| Juz Amma, 1 upload | 1 | 50 |
+| Total | 11 | 550 |
+
+(Tafseer went from 5 to 6 a day and the duas and Juz Amma playlists were added on
+2026-12-10 and 2026-12-11; the table counts today's schedule.)
 
 So 3 names a day fits from day one with no quota request, and a manual re-run
 costs 1 call and 50 units. (An earlier draft of this plan used the old 1600
@@ -50,9 +49,10 @@ fits (5 + 1 uploads = 9900 units) and a quota extension must be requested
 through the YouTube API Services form before enabling the other two crons.
 
 Separate from the API: YouTube caps uploads per channel per day (the API
-error is `uploadLimitExceeded`). The channel must be phone-verified. 8 a day
-is normal for a verified channel; if the error ever appears, the only fix is
-fewer uploads a day. Using a second Google Cloud project to get more quota is
+error is `uploadLimitExceeded`). The channel must be phone-verified. Measured
+on 2026-12-11: the channel takes 12 uploads in any rolling 24 hours and refuses
+the 13th, so `scheduler.yml` schedules 11 a day and holds runs back while the
+last 24 hours already hold 12. Using a second Google Cloud project to get more quota is
 forbidden by the YouTube API Services Developer Policies, so it is not a
 fallback.
 
@@ -102,16 +102,14 @@ Nothing in `scripts/render.py`, `scripts/make_episodes.py`,
 
 ## Other shared resources, and how they are kept safe
 
-- **Both workflows commit to `main`.** `names.yml` uses the same concurrency
-  group as `render.yml` (`tafseer-daily`, `cancel-in-progress: false`), so
-  GitHub never runs the two at the same time and two pushes cannot collide.
-  Its crons sit at least 90 minutes from every tafseer cron, because GitHub
-  often starts scheduled runs 10 to 30 minutes late and a group holds only one
-  pending run (a third arrival cancels the older pending one; nothing would be
-  lost, the state pointer only advances after a success, but that episode would
-  slip to its next slot). The names save step also runs
-  `git pull --rebase origin main` before `git push`, which guards against a
-  person pushing new episodes while a run is in progress.
+- **Both workflows commit to `main`.** `names.yml` has its own concurrency
+  group (`tafseer-names`, `cancel-in-progress: false`, `queue: max`). The plan
+  first shared `tafseer-daily` with `render.yml`, but a shared group keeps only
+  one pending run and cancels the rest, so queued runs were dropped. The two can
+  now run at the same time; that is safe because their state files do not
+  overlap and the save step runs `git pull --rebase origin main` before
+  `git push`, up to three tries. The names slots still sit 90 minutes from the
+  tafseer slots.
 - **GitHub Actions minutes.** About 90 more runs a month of 3 to 5 minutes.
   Free on a public repo, inside the 2000 minute private allowance.
 - **OAuth client and refresh token.** Reused as is; no new scope is needed
@@ -201,8 +199,15 @@ Post at `https://commons.wikimedia.org/wiki/User_talk:Sadiqmmm`:
   Playlist `PLXsWnv9xvb4s` created, order "Date added (oldest)". Steps 6 to 10
   done; step 9's private run skipped by decision. **Still open:** licence
   message to the Commons author, reciter name for `WORD_RECITER`, rule 6
-  review confirmation, and the closing entry plus schedule removal after name
-  99.
+  review confirmation, and the closing entry after name 99.
+- 2026-12-10: custom thumbnails added (the channel is phone-verified);
+  `render_names.py` writes `name_NNN_thumb.jpg` and the uploader sets it. The
+  `schedule:` block was removed from `names.yml` because GitHub's timer fired
+  only 2 of 9 slots that day; `scheduler.yml` now starts it.
+- 2026-12-11: `scheduler.yml` is started hourly by cron-job.org. A run with no
+  number steps past names already in `state/names_uploaded.txt`, and a typed
+  number above 99 fails. **Still open:** the same as on 2026-12-09, less the
+  schedule removal, which no longer applies.
 
 ## Channel rules applied to this playlist
 
@@ -651,43 +656,41 @@ read the Arabic. No music anywhere, consistent with the channel.
 A copy of `render.yml` with these differences:
 
 - `name: Render and upload 99 Names episode`.
-- Schedule, all at least 90 minutes from the tafseer crons (06, 09, 12, 15,
-  18 UTC):
-  ```yaml
-  schedule:
-    - cron: "30 7 * * *"    # 10:30 AM Riyadh
-    - cron: "30 10 * * *"   # 1:30 PM Riyadh
-    - cron: "30 13 * * *"   # 4:30 PM Riyadh
-  ```
-  plus `workflow_dispatch` with an optional `name_number` input.
-- `env`: `YOUTUBE_PRIVACY`, `UPLOAD_TO_YOUTUBE: "false"` at first, the new
-  `YOUTUBE_PLAYLIST_ID`, `UPLOADED_FILE: state/names_uploaded.txt`,
-  `YOUTUBE_TAGS: "Quran,Names of Allah,Asma ul Husna"`.
-- `concurrency.group: tafseer-daily` (shared on purpose, see above).
-- Pick step reads `state/names_next.txt` and `names/%03d.json`. **When the
-  number comes from the pointer (a scheduled run, or a manual run with the
-  input left empty) and is above 99, it prints a notice and sets `done=true`
-  instead of failing.** A manual run with an explicit bad `name_number` still
-  fails, and within 1 to 99 a missing file still fails, as in `render.yml`. Every later step adds the condition to what it already has:
+- No `schedule:` block. `scheduler.yml` starts it at 07:30, 10:30 and 13:30
+  UTC (10:30 AM, 1:30 PM and 4:30 PM Riyadh), 90 minutes from the tafseer slots
+  (03, 06, 09, 12, 15, 18 UTC), and stops starting it once no name up to 99 is
+  left. Trigger: `workflow_dispatch` with an optional `name_number` input.
+- `env`: `YOUTUBE_PRIVACY: "public"`, `UPLOAD_TO_YOUTUBE: "true"`,
+  `YOUTUBE_PLAYLIST_ID: "PLXsWnv9xvb4s"`, `UPLOADED_FILE: state/names_uploaded.txt`,
+  `YOUTUBE_TAGS: "Quran,Names of Allah,Asma ul Husna"`,
+  `NAMES_VIDEO_LICENCE: "CC BY-SA 4.0"`, `WORD_RECITER: ""` (empty until
+  audio@quran.com answers).
+- `concurrency.group: tafseer-names` with `queue: max` (see above).
+- Pick step reads `state/names_next.txt` and `names/%03d.json`, then steps past
+  any name already in the uploaded list. **When the number comes from the
+  pointer (a manual run with the input left empty, or a run the scheduler
+  started) and is above 99, it prints a notice and sets `done=true` instead of
+  failing.** A typed `name_number` that is not 1 to 99 fails, and within 1 to
+  99 a missing file still fails, as in `render.yml`. Every later step adds the condition to what it already has:
   `if: steps.pick.outputs.done != 'true'` on check, render and artifact;
   `if: env.UPLOAD_TO_YOUTUBE == 'true' && steps.pick.outputs.done != 'true'`
   on upload; `if: success() && steps.pick.outputs.done != 'true'` on save
   state.
 - Gate: `python scripts/check_names.py <file>`.
 - Render: `python scripts/render_names.py <file> out`.
-- Artifact `name-N`, paths `out/name_*.mp4` and `out/name_*_metadata.txt`.
+- Artifact `name-N`: the video, its metadata and its thumbnail.
 - Upload: the same script with `out/name_NNN.mp4`,
-  `out/name_NNN_metadata.txt`, `N`.
-- Save state: writes `state/names_next.txt` on scheduled runs **only while
-  `UPLOAD_TO_YOUTUBE` is `"true"`** (added 2026-12-09 after review: with the
-  schedule live and uploads off, the crons would otherwise consume three names
-  a day and the early names would never be uploaded once the flag is flipped),
-  `git add state/`, `git pull --rebase origin main`, `git push`. The checkout step gets
-  `fetch-depth: 0` so the rebase always has the history it needs (the tafseer
-  workflow keeps its shallow checkout; it does not rebase).
+  `out/name_NNN_metadata.txt`, `N`; it also sets `out/name_NNN_thumb.jpg`.
+- Save state: moves `state/names_next.txt` only for a run started without a
+  number that really uploaded (with uploads off, a run would otherwise use up
+  a name that was never uploaded), then `git add state/`, commit
+  `Update names state after name N`, and up to three tries of
+  `git pull --rebase origin main` and `git push`. The scheduler counts that
+  commit message, so it must not change. The checkout has `fetch-depth: 0` so
+  the rebase has the history it needs.
 
-After name 99 is uploaded: remove the `schedule` block (keep
-`workflow_dispatch` for re-renders) and write the closing change-log entry.
+After name 99 is uploaded nothing needs removing: the scheduler stops by
+itself. Write the closing change-log entry.
 
 ## Order of work
 
@@ -756,9 +759,8 @@ in `upload_youtube.py`).
 
 ## Not in scope
 
-- Custom thumbnails. YouTube picks a frame; the title slide with the large
-  name is a good candidate. Setting one by API (`thumbnails.set`, 50 units,
-  needs a verified channel) can be added later without touching anything here.
+- Custom thumbnails, at first. They were added on 2026-12-10 once the channel
+  was phone-verified (see "Status").
 
 ## Verification checklist (before step 10)
 
@@ -970,8 +972,8 @@ Tenth review (mixing details, on-screen leakage, repo conventions):
 - `render_names.py` depends on helper names in `render.py`; renaming one
   breaks the names renderer, and the local render in step 4 is the check.
 - A manual upload of a name that the schedule has not reached yet gets
-  skipped by the schedule later and keeps whatever privacy it was uploaded
-  with. Manual uploads are for tests only, and the test video is made public
+  stepped past by the scheduled runs later and keeps whatever privacy it was
+  uploaded with. Manual uploads are for tests only, and the test video is made public
   or deleted (with its line removed) before the schedule reaches it.
 - The `done` output in the pick step is what stops red runs after name 99;
   removing it brings them back.

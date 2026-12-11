@@ -37,7 +37,7 @@ state files in section 4 and from `ls episodes | sort -n | tail -1`.
 - `duas/duas.json` 35 duas over 38 ayat; `juz_amma/juz_amma.json` 37 surahs, 564 ayat
 - `scripts/` all code (section 6 to 10); `tests/` two files that must FAIL their checks
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
-- `.github/workflows/` one workflow per playlist plus `scheduler.yml`
+- `.github/workflows/` one workflow per playlist plus `scheduler.yml` and `youtube_check.yml`
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
 - `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
   (the log convention)
@@ -113,6 +113,10 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 were uploaded ahead by hand, the run would end "done" without moving the pointer and the
 scheduler would start an empty run every hour.
 
+**Weekly YouTube check:** on Fridays (UTC) before 03:00, if `youtube_check.yml` has no run
+created today, the scheduler starts it (so 00:07, with 01:07 and 02:07 as retries). It uploads
+nothing, so it is outside the cap. See section 6.
+
 `surahs.yml` is not scheduled. Missed slots are made up later the same UTC day, never
 carried past midnight. Consequences:
 
@@ -152,9 +156,26 @@ All five follow one pattern:
   `git add state/`, commit, then up to 3 tries of `pull --rebase` and push, 15 s apart.
 - Issues: a failure opens or comments on `Scheduled run failed: <kind> N` (`episode`, `name`,
   `dua`, `juz amma`; surahs uses one issue per item, `surahs <item>`, taken from the inputs so a
-  failed pick still names it); a later success for that item closes it.
+  failed pick still names it); a later success for that item closes it. A new issue ends with
+  `@<repository owner>`, so GitHub emails the owner; the owner is then subscribed, so each
+  "Failed again" comment emails too (a playlist that keeps failing retries, and emails, every
+  hour until midnight UTC, since a failed run commits nothing).
 - `UPLOAD_TO_YOUTUBE: "false"` is a render-only switch for a manual run; see section 3 for why
   it is not a way to pause the schedule.
+
+**`youtube_check.yml` and `scripts/check_youtube.py`** (weekly, read-only, about 5 quota
+units). It finds the playlists by reading `YOUTUBE_PLAYLIST_ID: "..."` and `UPLOADED_FILE: "..."`
+from each workflow (no `UPLOADED_FILE` means `state/uploaded.txt`), then reports: a malformed
+line or a key or video id listed twice in an uploaded list; a video id in two lists; a
+recorded video that is gone, not `processed`, or whose privacy differs from the one recorded;
+a recorded video missing from its playlist (the uploader's playlist step only warns); and a
+playlist video listed twice or absent from the list (a duplicate upload, added by hand, or the
+leftover row of a deleted video, named as such). A playlist YouTube will not read is reported
+and the rest are still checked. Problems, or a check that could not finish (missing secret,
+API error), open or comment on
+the issue "YouTube check found problems", mentioning the owner; a clean run closes it. It
+changes nothing. A manual upload running while it reads can show as a playlist video not
+in the list; run it again once that upload has committed.
 
 ## 7. `scripts/upload_youtube.py`
 
@@ -341,13 +362,13 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 7. Never clear an uploaded list to "retry" an item: it re-uploads and leaves a dead
    playlist row.
 8. The cron-job.org token expires 2027-12-10.
+9. `check_youtube.py` reads `YOUTUBE_PLAYLIST_ID` and `UPLOADED_FILE` from the workflows as
+   `KEY: "value"` lines; written another way, that playlist drops out of the weekly check.
 
 ## 13. Known gaps between docs and code (as of last review)
 
 - The four live surah videos (round 1) have "a new recitation every night/Friday" burned into
   their credits slide; the code no longer draws it. Only replacing those videos would change it.
-- `docs/plans/99-names-of-allah.md` is the design record; its top note lists where the running
-  setup differs. Trust this file and the workflow over its body.
 
 ## 14. Keeping this current
 

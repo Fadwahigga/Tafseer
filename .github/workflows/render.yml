@@ -173,6 +173,7 @@ jobs:
           GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
           N: ${{ steps.pick.outputs.n }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}   # mentioned on a new issue so GitHub emails them; later comments reach them too
         run: |
           N="${N:-$(cat state/next_episode.txt 2>/dev/null || echo unknown)}"
           TITLE="Scheduled run failed: episode $N"
@@ -180,8 +181,9 @@ jobs:
           if [ -n "$NUM" ]; then
             gh issue comment "$NUM" --body "Failed again: $RUN"
           else
-            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s\n\n%s' \
               "The run failed before its state was saved, so the next scheduler run retries episode $N. Nothing is skipped. If every slot keeps failing, the pipeline is stalled on this episode until the cause is fixed." \
               "Run: $RUN" \
-              "This issue closes itself when a run for episode $N succeeds.")"
+              "This issue closes itself when a run for episode $N succeeds." \
+              "@$OWNER")"
           fi

@@ -153,6 +153,7 @@ jobs:
           ITEM: ${{ github.event.inputs.item }}
           ROUND: ${{ github.event.inputs.round }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}   # mentioned on a new issue so GitHub emails them; later comments reach them too
         run: |
           ITEM="${ITEM:-unknown}"
           TITLE="Scheduled run failed: surahs $ITEM"
@@ -160,8 +161,9 @@ jobs:
           if [ -n "$NUM" ]; then
             gh issue comment "$NUM" --body "Failed again (round ${ROUND:-unknown}): $RUN"
           else
-            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s' \
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s\n\n%s' \
               "The $ITEM run for round ${ROUND:-unknown} failed; nothing was recorded, so running $ITEM round ${ROUND:-unknown} again by hand retries it." \
               "Run: $RUN" \
-              "This issue closes itself when a run for $ITEM succeeds.")"
+              "This issue closes itself when a run for $ITEM succeeds." \
+              "@$OWNER")"
           fi
