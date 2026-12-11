@@ -1,0 +1,60 @@
+{
+  "id": 3000,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:68",
+  "ayah_text_ar": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:68, retrieved 2026-12-11.",
+  "translation_en": "And indeed, your Lord - He is the Exalted in Might, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "العزيز الرحيم | تفسير الشعراء (68)",
+  "title_en": "The Almighty, the Merciful | Tafsir of Ash-Shu'ara (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "بعزته أهلك الكافرين المكذبين ... وبرحمته نجى موسى, ومن معه أجمعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:60, 26:61, 26:62, 26:63, 26:64, 26:65, 26:66, 26:67, 26:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "The explanation of this phrase has already been discussed above."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن ربك لهو العزيز الرحيم",
+      "en": "Your Lord is the Almighty, the Merciful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بعزته أهلك الكافرين المكذبين",
+      "en": "By His might He destroyed the denying disbelievers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبرحمته نجى موسى ومن معه أجمعين",
+      "en": "And by His mercy He saved Musa and all who were with him",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

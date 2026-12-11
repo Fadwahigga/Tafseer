@@ -1,0 +1,60 @@
+{
+  "id": 3009,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:77",
+  "ayah_text_ar": "فَإِنَّهُمْ عَدُوٌّ لِّىٓ إِلَّا رَبَّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:77, retrieved 2026-12-11.",
+  "translation_en": "Indeed, they are enemies to me, except the Lord of the worlds,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنهم عدو لي إلا رب العالمين | تفسير الشعراء (77)",
+  "title_en": "They are enemies to me, except the Lord of the worlds | Tafsir of Ash-Shu'ara (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "فليضروني بأدنى شيء من الضرر, وليكيدوني, فلا يقدرون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:69, 26:70, 26:71, 26:72, 26:73, 26:74, 26:75, 26:76, 26:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, I am innocent of what you worship, except Him Who created me; ... And he made it a Word lasting among his offspring,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإنهم عدو لي: فليضروني بأدنى ضرر وليكيدوني، فلا يقدرون",
+      "en": "They are enemies to me: let them harm me in the least or plot against me; they cannot",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا رب العالمين، كما قال: إنني براء مما تعبدون إلا الذي فطرني",
+      "en": "Except the Lord of the worlds, as he said: I am free of what you worship, except the One who created me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وجعلها كلمة باقية في عقبه: لا إله إلا الله",
+      "en": "Ibn Kathir: he made it a word lasting among his offspring: none has the right to be worshipped but Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

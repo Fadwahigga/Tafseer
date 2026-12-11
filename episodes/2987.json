@@ -1,0 +1,60 @@
+{
+  "id": 2987,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:55",
+  "ayah_text_ar": "وَإِنَّهُمْ لَنَا لَغَآئِظُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:55, retrieved 2026-12-11.",
+  "translation_en": "And indeed, they are enraging us,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنهم لنا لغائظون | تفسير الشعراء (55)",
+  "title_en": "They are enraging us | Tafsir of Ash-Shu'ara (55)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:55/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:54, 26:55, 26:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإنهم لمالئون صدورنا غيظًا ... حيث خالفوا ديننا، وخرجوا بغير إذننا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:52, 26:53, 26:54, 26:55, 26:56, 26:57, 26:58, 26:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "every time we have heard anything about them, it has upset us and made us angry."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنهم لنا لغائظون: يملؤون صدورنا غيظا",
+      "en": "And they are enraging us: filling our chests with rage",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "حيث خالفوا ديننا وخرجوا بغير إذننا",
+      "en": "For they opposed our religion and left without our permission",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كلما بلغنا عنهم شيء أغاظنا",
+      "en": "Ibn Kathir: every time we hear anything of them, it angers us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

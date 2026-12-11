@@ -1,0 +1,60 @@
+{
+  "id": 3001,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:69",
+  "ayah_text_ar": "وَٱتْلُ عَلَيْهِمْ نَبَأَ إِبْرَٰهِيمَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:69, retrieved 2026-12-11.",
+  "translation_en": "And recite to them the news of Abraham,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واتل عليهم نبأ إبراهيم | تفسير الشعراء (69)",
+  "title_en": "Recite to them the story of Ibrahim | Tafsir of Ash-Shu'ara (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولكن من أعجب أنبائه, وأفضلها ... هذا النبأ المتضمن لرسالته, ودعوته قومه, ومحاجته إياهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:69, 26:70, 26:71, 26:72, 26:73, 26:74, 26:75, 26:76, 26:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "so that they could follow this example of sincerity towards Allah, putting one"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واتل عليهم نبأ إبراهيم: الخليل، من أعجب أنبائه وأفضلها",
+      "en": "Recite to them the story of Ibrahim, the close friend: one of his most wondrous and finest stories",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليقتدوا به في الإخلاص والتوكل وعبادة الله وحده والبراءة من الشرك",
+      "en": "Ibn Kathir: so they follow his sincerity, his trust, his worship of Allah alone and his rejection of idolatry",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "المتضمن لرسالته ودعوته قومه ومحاجته إياهم",
+      "en": "It contains his message, his call to his people and his argument with them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

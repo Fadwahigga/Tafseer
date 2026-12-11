@@ -1,0 +1,60 @@
+{
+  "id": 3007,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:75",
+  "ayah_text_ar": "قَالَ أَفَرَءَيْتُم مَّا كُنتُمْ تَعْبُدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:75, retrieved 2026-12-11.",
+  "translation_en": "He said, \"Then do you see what you have been worshipping,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفرأيتم ما كنتم تعبدون | تفسير الشعراء (75)",
+  "title_en": "Have you considered what you worship | Tafsir of Ash-Shu'ara (75)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:75/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:75, 26:76, 26:77, 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "أفأبصرتم بتدبر ما كنتم تعبدون من الأصنام التي لا تسمع ولا تنفع ولا تضر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:69, 26:70, 26:71, 26:72, 26:73, 26:74, 26:75, 26:76, 26:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "then let them do me any kind of harm, for I am an enemy to them ... So devise your plot, you and your partners"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال أفرأيتم ما كنتم تعبدون: أفأبصرتم بتدبر الأصنام التي لا تسمع ولا تنفع ولا تضر",
+      "en": "He said: have you considered what you have been worshipping? Look closely at idols that neither hear, benefit nor harm",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إن كان لها أثر فلتصبني بأي ضرر، فإني عدو لها لا أبالي بها",
+      "en": "Ibn Kathir: if they have any power, let them harm me, for I am their enemy and pay them no heed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال نوح: فأجمعوا أمركم وشركاءكم",
+      "en": "As Nuh said: so devise your plot, you and your partners",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

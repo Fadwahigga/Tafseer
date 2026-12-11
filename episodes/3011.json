@@ -1,0 +1,60 @@
+{
+  "id": 3011,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:79",
+  "ayah_text_ar": "وَٱلَّذِى هُوَ يُطْعِمُنِى وَيَسْقِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:79, retrieved 2026-12-11.",
+  "translation_en": "And it is He who feeds me and gives me drink.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو يطعمني ويسقين | تفسير الشعراء (79)",
+  "title_en": "He feeds me and gives me drink | Tafsir of Ash-Shu'ara (79)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:79/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:75, 26:76, 26:77, 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو الذي ينعم عليَّ بالطعام والشراب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "He is my Creator Who provides for me from that which He has made available in the heavens and on earth. ... He sends down the water fresh and sweet so that many of those whom He has created, animals and men alike, may drink from it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذي هو يطعمني ويسقين: ينعم علي بالطعام والشراب",
+      "en": "It is He who feeds me and gives me drink: blessing me with food and water",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرزقني مما سخر من الأسباب السماوية والأرضية",
+      "en": "Ibn Kathir: He provides for me from what He made available in the heavens and on earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يسوق السحاب وينزل الماء عذبا فراتا يسقيه مما خلق أنعاما وأناسي",
+      "en": "He drives the clouds and sends down fresh water for animals and people to drink",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

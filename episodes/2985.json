@@ -1,0 +1,60 @@
+{
+  "id": 2985,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:53",
+  "ayah_text_ar": "فَأَرْسَلَ فِرْعَوْنُ فِى ٱلْمَدَآئِنِ حَـٰشِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:53, retrieved 2026-12-11.",
+  "translation_en": "Then Pharaoh sent among the cities gatherers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأرسل فرعون في المدائن حاشرين | تفسير الشعراء (53)",
+  "title_en": "Firawn sent gatherers to the cities | Tafsir of Ash-Shu'ara (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "يجمعون الناس, ليوقع ببني إسرائيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:52, 26:53, 26:54, 26:55, 26:56, 26:57, 26:58, 26:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "became angry and his anger intensified since Allah had decreed that he was to be destroyed. ... So he quickly sent his callers to all his cities, i.e., to mobilize his troops and bring them together,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأرسل فرعون في المدائن حاشرين: يجمعون الناس ليوقع ببني إسرائيل",
+      "en": "Firawn sent gatherers to the cities: to muster people to strike the Children of Israel",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما أصبح ولم يجد أحدا منهم، اشتد غضبه، إذ قدر الله هلاكه",
+      "en": "Ibn Kathir: in the morning, finding none of them, his anger grew fierce, for Allah had decreed his ruin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فبعث مناديه في مدائنه يحشر جنوده",
+      "en": "So he sent his callers through his cities to muster his troops",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

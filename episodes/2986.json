@@ -1,0 +1,60 @@
+{
+  "id": 2986,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:54",
+  "ayah_text_ar": "إِنَّ هَـٰٓؤُلَآءِ لَشِرْذِمَةٌ قَلِيلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:54, retrieved 2026-12-11.",
+  "translation_en": "[And said], \"Indeed, those are but a small band,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هؤلاء لشرذمة قليلون | تفسير الشعراء (54)",
+  "title_en": "These are only a small band | Tafsir of Ash-Shu'ara (54)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:54/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:54, 26:55, 26:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "لَطائفة حقيرة قليلة العدد ... إن بني إسرائيل الذين فرُّوا مع موسى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:52, 26:53, 26:54, 26:55, 26:56, 26:57, 26:58, 26:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, a small group."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هؤلاء لشرذمة قليلون: طائفة حقيرة قليلة العدد",
+      "en": "These are only a small band: a lowly group, few in number",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعني بني إسرائيل، جماعة قليلة",
+      "en": "Ibn Kathir: meaning the Children of Israel, a small group",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالها فرعون عن بني إسرائيل الذين فروا مع موسى",
+      "en": "Firawn said it of the Children of Israel who fled with Musa",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

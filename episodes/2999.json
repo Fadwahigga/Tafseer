@@ -1,0 +1,60 @@
+{
+  "id": 2999,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:67",
+  "ayah_text_ar": "إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:67, retrieved 2026-12-11.",
+  "translation_en": "Indeed in that is a sign, but most of them were not to be believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن في ذلك لآية | تفسير الشعراء (67)",
+  "title_en": "In that is a sign | Tafsir of Ash-Shu'ara (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "على صدق ما جاء به موسى عليه السلام, وبطلان ما عليه فرعون وقومه ... مع هذه الآيات المقتضية للإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:60, 26:61, 26:62, 26:63, 26:64, 26:65, 26:66, 26:67, 26:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "is definitive proof and evidence of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن في ذلك لآية: عظيمة على صدق موسى وبطلان ما عليه فرعون",
+      "en": "In that is a sign: a great one, of Musa's truth and the falsehood of Firawn's way",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في هذه القصة وعجائبها ونصر عباد الله المؤمنين حجة قاطعة على حكمة الله",
+      "en": "Ibn Kathir: this story, its wonders and the help given to believers are decisive proof of Allah's wisdom",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما كان أكثرهم مؤمنين، مع هذه الآيات المقتضية للإيمان، لفساد قلوبهم",
+      "en": "Yet most of them were not believers, despite signs that called for faith, because their hearts were corrupt",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

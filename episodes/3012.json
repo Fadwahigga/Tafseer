@@ -1,0 +1,60 @@
+{
+  "id": 3012,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:80",
+  "ayah_text_ar": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:80, retrieved 2026-12-11.",
+  "translation_en": "And when I am ill, it is He who cures me",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا مرضت فهو يشفين | تفسير الشعراء (80)",
+  "title_en": "When I am ill, He cures me | Tafsir of Ash-Shu'ara (80)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:80/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:75, 26:76, 26:77, 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإذا أصابني مرض فهو الذي يَشْفيني ويعافيني منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "Here he attributed sickness to himself, even though it is Allah Who decrees it, out of respect towards Allah. ... no one is able to heal me but Him, Who heals me with the means that may lead to recovery"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا مرضت فهو يشفين: ويعافيني منه",
+      "en": "When I am ill, He cures me and restores my health",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أسند المرض إلى نفسه، وإن كان بقدر الله، أدبا مع الله",
+      "en": "Ibn Kathir: he attributed illness to himself, though Allah decrees it, out of respect toward Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي: إذا مرضت فلا يقدر على شفائي غيره، بما يقدر من الأسباب الموصلة إليه",
+      "en": "That is: when I fall ill, none can heal me but Him, through the means He sets for recovery",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

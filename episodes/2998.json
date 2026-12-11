@@ -1,0 +1,60 @@
+{
+  "id": 2998,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:66",
+  "ayah_text_ar": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:66, retrieved 2026-12-11.",
+  "translation_en": "Then We drowned the others.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم أغرقنا الآخرين | تفسير الشعراء (66)",
+  "title_en": "Then We drowned the others | Tafsir of Ash-Shu'ara (66)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:66/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:64, 26:65, 26:66",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم أغرقنا فرعون ومن معه بإطباق البحر عليهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:60, 26:61, 26:62, 26:63, 26:64, 26:65, 26:66, 26:67, 26:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "and his troops were drowned and not one of them remained alive, but was destroyed. ... and none of them were destroyed,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم أغرقنا الآخرين: بإطباق البحر عليهم بعد أن دخلوا متبعين موسى",
+      "en": "Then We drowned the others: the sea closed over them after they entered in pursuit of Musa",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: غرق فرعون وجنوده، فلم يبق منهم أحد إلا هلك",
+      "en": "Ibn Kathir: Firawn and his troops drowned, not one of them left alive",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنجا المؤمنون فلم يهلك منهم أحد، وهلك الآخرون جميعا",
+      "en": "The believers were saved, none of them lost, while the others all perished",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

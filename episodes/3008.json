@@ -1,0 +1,60 @@
+{
+  "id": 3008,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:76",
+  "ayah_text_ar": "أَنتُمْ وَءَابَآؤُكُمُ ٱلْأَقْدَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:76, retrieved 2026-12-11.",
+  "translation_en": "You and your ancient forefathers?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنتم وآباؤكم الأقدمون | تفسير الشعراء (76)",
+  "title_en": "You and your ancient fathers | Tafsir of Ash-Shu'ara (76)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:76/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:75, 26:76, 26:77, 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنتم وآباؤكم الأقدمون من قبلكم؟ ... التي لا تسمع ولا تنفع ولا تضر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:69, 26:70, 26:71, 26:72, 26:73, 26:74, 26:75, 26:76, 26:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "Indeed there has been an excellent example for you in Ibrahim"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنتم وآباؤكم الأقدمون: من قبلكم",
+      "en": "You and your ancient forefathers: who came before you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فأصنامكم وأصنام آبائكم سواء: لا تسمع ولا تنفع ولا تضر",
+      "en": "Your idols and your fathers' are alike: they neither hear, benefit nor harm",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكما قال: قد كانت لكم أسوة حسنة في إبراهيم",
+      "en": "Ibn Kathir: and as He said: there is an excellent example for you in Ibrahim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
