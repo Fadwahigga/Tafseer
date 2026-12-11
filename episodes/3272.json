@@ -1,0 +1,60 @@
+{
+  "id": 3272,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:20",
+  "ayah_text_ar": "وَجَآءَ رَجُلٌ مِّنْ أَقْصَا ٱلْمَدِينَةِ يَسْعَىٰ قَالَ يَـٰمُوسَىٰٓ إِنَّ ٱلْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَٱخْرُجْ إِنِّى لَكَ مِنَ ٱلنَّـٰصِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:20, retrieved 2026-12-11.",
+  "translation_en": "And a man came from the farthest end of the city, running. He said, \"O Moses, indeed the eminent ones are conferring over you [intending] to kill you, so leave [the city]; indeed, I am to you of the sincere advisors.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني لك من الناصحين | تفسير القصص (20)",
+  "title_en": "I am a sincere adviser to you | Tafsir of Al-Qasas (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ركضا على قدميه من نصحه لموسى ... أي: يتشاورون فيك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "a shorter route than those who were sent after Musa, so he reached Musa first"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجاء رجل من أقصى المدينة يسعى: ركضا على قدميه نصحا لموسى",
+      "en": "A man came running from the far end of the city: hurrying on foot, out of care for Musa",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سلك طريقا أقرب من طريق الذين أرسلوا في طلبه، فسبقهم إليه",
+      "en": "Ibn Kathir: he took a shorter road than those sent after Musa, and reached him first",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال يا موسى إن الملأ يأتمرون بك ليقتلوك: يتشاورون فيك، فاخرج",
+      "en": "He said: O Musa, the chiefs are conferring to kill you; so leave",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

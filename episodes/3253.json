@@ -1,0 +1,60 @@
+{
+  "id": 3253,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:1",
+  "ayah_text_ar": " طسٓمٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:1, retrieved 2026-12-11.",
+  "translation_en": "Ṭā, Seen, Meem.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "طسم | تفسير القصص (1)",
+  "title_en": "Ta Seen Meem | Tafsir of Al-Qasas (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الأسلم فيها السكوت عن التعرض لمعناها من غير مستند شرعي ... مع الجزم بأن الله تعالى لم ينزلها عبثا بل لحكمة لا نعلمها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:1, 28:2, 28:3, 28:4, 28:5, 28:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "We have already discussed the significance of the separate letters."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "طسم: الأسلم في الحروف المقطعة السكوت عن معناها بغير مستند شرعي",
+      "en": "Ta Seen Meem: with the separate letters, safest is to keep silent on their meaning without a sound basis",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مع الجزم بأن الله لم ينزلها عبثا، بل لحكمة لا نعلمها",
+      "en": "While being certain Allah did not reveal them in vain, but for a wisdom we do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سورة القصص مكية، وقد تقدم الكلام على الحروف المقطعة",
+      "en": "Ibn Kathir: Surah al Qasas is Makkan, and the separate letters were discussed before",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 3259,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:7",
+  "ayah_text_ar": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:7, retrieved 2026-12-11.",
+  "translation_en": "And We inspired to the mother of Moses, \"Suckle him; but when you fear for him, cast him into the river and do not fear and do not grieve. Indeed, We will return him to you and will make him [one] of the messengers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأوحينا إلى أم موسى أن أرضعيه | تفسير القصص (7)",
+  "title_en": "We inspired Musa's mother | Tafsir of Al-Qasas (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكان في وقت تلك المخافة العظيمة ... أي نيل مصر، في وسط تابوت مغلق ... وهذا من أعظم البشائر الجليلة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:7, 28:8, 28:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "it was inspired into her heart and mind what she should do,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأوحينا إلى أم موسى أن أرضعيه: في وقت المخافة العظيمة",
+      "en": "We inspired Musa's mother: nurse him; in that time of great fear",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا خفت عليه فألقيه في اليم: نيل مصر، في تابوت مغلق",
+      "en": "When you fear for him, cast him into the river: the Nile of Egypt, in a closed box",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تخافي ولا تحزني إنا رادوه إليك وجاعلوه من المرسلين: من أعظم البشائر",
+      "en": "Do not fear or grieve; We will return him to you and make him a messenger: among the greatest good news",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ألهمها الله ما تفعل حين اشتد خوفها",
+      "en": "Ibn Kathir: Allah inspired her what to do when her fear grew intense",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

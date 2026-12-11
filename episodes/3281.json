@@ -1,0 +1,67 @@
+{
+  "id": 3281,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:29",
+  "ayah_text_ar": "۞ فَلَمَّا قَضَىٰ مُوسَى ٱلْأَجَلَ وَسَارَ بِأَهْلِهِۦٓ ءَانَسَ مِن جَانِبِ ٱلطُّورِ نَارًا قَالَ لِأَهْلِهِ ٱمْكُثُوٓا۟ إِنِّىٓ ءَانَسْتُ نَارًا لَّعَلِّىٓ ءَاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ جَذْوَةٍ مِّنَ ٱلنَّارِ لَعَلَّكُمْ تَصْطَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:29, retrieved 2026-12-11.",
+  "translation_en": "And when Moses had completed the term and was traveling with his family, he perceived from the direction of the mount a fire. He said to his family, \"Stay here; indeed, I have perceived a fire. Perhaps I will bring you from there [some] information or burning wood from the fire that you may warm yourselves.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "آنس من جانب الطور نارا | تفسير القصص (29)",
+  "title_en": "He saw a fire by the mountain | Tafsir of Al-Qasas (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "اشتاق إلى الوصول إلى أهله ووالدته وعشيرته، ووطنه ... قاصدا مصر ... أي: أبصر ... وكان قد أصابهم البرد، وتاهوا الطريق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:29, 28:30, 28:31, 28:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "This was because they lost their way."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما قضى موسى الأجل وسار بأهله: اشتاق إلى أهله ووطنه، فسار قاصدا مصر",
+      "en": "When Musa completed the term and travelled with his family: longing for his people and homeland, he set out for Egypt",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "آنس من جانب الطور نارا: أبصر نارا",
+      "en": "He saw a fire by the side of the mountain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال لأهله امكثوا لعلي آتيكم منها بخبر: ابن كثير: لأنهم ضلوا الطريق",
+      "en": "He told his family: stay here, perhaps I will bring you news from it; Ibn Kathir said, for they had lost the way",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أو جذوة من النار لعلكم تصطلون: وكان قد أصابهم البرد",
+      "en": "Or a burning brand that you may warm yourselves: for the cold had struck them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

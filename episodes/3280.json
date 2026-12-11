@@ -1,0 +1,60 @@
+{
+  "id": 3280,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:28",
+  "ayah_text_ar": "قَالَ ذَٰلِكَ بَيْنِى وَبَيْنَكَ ۖ أَيَّمَا ٱلْأَجَلَيْنِ قَضَيْتُ فَلَا عُدْوَٰنَ عَلَىَّ ۖ وَٱللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:28, retrieved 2026-12-11.",
+  "translation_en": "[Moses] said, \"That is [established] between me and you. Whichever of the two terms I complete - there is no injustice to me, and Allāh, over what we say, is Witness.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيما الأجلين قضيت | تفسير القصص (28)",
+  "title_en": "Whichever term I complete | Tafsir of Al-Qasas (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "حافظ يراقبنا، ويعلم ما تعاقدنا عليه ... ليس بشعيب النبي المعروف، كما اشتهر عند كثير من الناس، فإن هذا، قول لم يدل عليه دليل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:25, 28:26, 28:27, 28:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "He fulfilled the longer and better of them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ذلك بيني وبينك أيما الأجلين قضيت فلا عدوان علي والله على ما نقول وكيل",
+      "en": "He said: that is agreed between us; whichever term I complete, there is no wrong to me, and Allah is witness to what we say",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: سئل ابن عباس أي الأجلين قضى؟ قال: قضى أكثرهما وأطيبهما",
+      "en": "In al Bukhari, Ibn Abbas was asked which term he completed; he said: the longer and better of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال السعدي: وهذا الرجل ليس بشعيب النبي كما اشتهر، فهذا قول لم يدل عليه دليل",
+      "en": "Al Sa'di said: this man was not the prophet Shuayb as is popularly held; that view has no evidence",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

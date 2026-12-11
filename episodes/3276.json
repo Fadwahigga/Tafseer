@@ -1,0 +1,60 @@
+{
+  "id": 3276,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:24",
+  "ayah_text_ar": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:24, retrieved 2026-12-11.",
+  "translation_en": "So he watered [their flocks] for them; then he went back to the shade and said, \"My Lord, indeed I am, for whatever good You would send down to me, in need.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب إني لما أنزلت إلي من خير فقير | تفسير القصص (24)",
+  "title_en": "My Lord, I am in need of any good | Tafsir of Al-Qasas (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "غير طالب منهما الأجرة، ولا له قصد غير وجه اللّه تعالى ... والسؤال بالحال أبلغ من السؤال بلسان المقال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:21, 28:22, 28:23, 28:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "He sat beneath a tree."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فسقى لهما: غير طالب أجرة، لا قصد له إلا وجه الله",
+      "en": "So he watered for them: asking no payment, seeking only Allah's face",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم تولى إلى الظل: قال ابن عباس وابن مسعود: جلس تحت شجرة",
+      "en": "Then he turned to the shade: Ibn Abbas and Ibn Masud said, he sat beneath a tree",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال رب إني لما أنزلت إلي من خير فقير: والسؤال بالحال أبلغ من السؤال بالمقال",
+      "en": "He said: my Lord, I am in need of whatever good You send me; asking by one's state is more eloquent than by words",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

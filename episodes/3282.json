@@ -1,0 +1,67 @@
+{
+  "id": 3282,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:30",
+  "ayah_text_ar": "فَلَمَّآ أَتَىٰهَا نُودِىَ مِن شَـٰطِئِ ٱلْوَادِ ٱلْأَيْمَنِ فِى ٱلْبُقْعَةِ ٱلْمُبَـٰرَكَةِ مِنَ ٱلشَّجَرَةِ أَن يَـٰمُوسَىٰٓ إِنِّىٓ أَنَا ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:30, retrieved 2026-12-11.",
+  "translation_en": "But when he came to it, he was called from the right side of the valley in a blessed spot - from the tree, \"O Moses, indeed I am Allāh, Lord of the worlds.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني أنا الله رب العالمين | تفسير القصص (30)",
+  "title_en": "I am Allah, Lord of the worlds | Tafsir of Al-Qasas (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأخبر بألوهيته وربوبيته ... ويلزم من ذلك، أن يأمره بعبادته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:29, 28:30, 28:31, 28:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "He found the fire burning in a green bush on the side of the mountain adjoining the valley, ... the One Who is addressing you and speaking to you is the Lord of all that exits,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما أتاها نودي من شاطئ الواد الأيمن في البقعة المباركة من الشجرة",
+      "en": "When he came to it, he was called from the right side of the valley, in the blessed spot, from the tree",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يا موسى إني أنا الله رب العالمين: فأخبر بألوهيته وربوبيته",
+      "en": "O Musa, I am Allah, Lord of the worlds: telling him of His divinity and lordship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويلزم من ذلك أن يأمره بعبادته، كما قال: فاعبدني وأقم الصلاة لذكري",
+      "en": "Which entails commanding him to worship Him, as He said: so worship Me and establish prayer for My remembrance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الذي يخاطبك ويكلمك هو رب العالمين، المنزه عن مشابهة خلقه",
+      "en": "Ibn Kathir: the One addressing you is the Lord of the worlds, far above resembling His creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

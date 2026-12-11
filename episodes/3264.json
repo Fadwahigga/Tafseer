@@ -1,0 +1,60 @@
+{
+  "id": 3264,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:12",
+  "ayah_text_ar": "۞ وَحَرَّمْنَا عَلَيْهِ ٱلْمَرَاضِعَ مِن قَبْلُ فَقَالَتْ هَلْ أَدُلُّكُمْ عَلَىٰٓ أَهْلِ بَيْتٍ يَكْفُلُونَهُۥ لَكُمْ وَهُمْ لَهُۥ نَـٰصِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:12, retrieved 2026-12-11.",
+  "translation_en": "And We had prevented from him [all] wet nurses before, so she said, \"Shall I direct you to a household that will be responsible for him for you while they are to him [for his upbringing] sincere?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وحرمنا عليه المراضع من قبل | تفسير القصص (12)",
+  "title_en": "We forbade him the wet nurses | Tafsir of Al-Qasas (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن منعه من قبول ثدي امرأة ... بادروا إلى إجابتها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:10, 28:11, 28:12, 28:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was decreed that no one should nurse him except his own mother,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحرمنا عليه المراضع من قبل: منعه الله من قبول ثدي امرأة",
+      "en": "We had forbidden him the wet nurses before: Allah kept him from taking any woman's breast",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تحريما قدريا لكرامته عند الله، فلا يرضعه إلا أمه",
+      "en": "Ibn Kathir: forbidden by decree, for his honour with Allah, so none would nurse him but his mother",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقالت هل أدلكم على أهل بيت يكفلونه لكم وهم له ناصحون",
+      "en": "She said: shall I show you a household who will care for him for you and be sincere to him",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

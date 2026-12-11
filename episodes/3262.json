@@ -1,0 +1,60 @@
+{
+  "id": 3262,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:10",
+  "ayah_text_ar": "وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَـٰرِغًا ۖ إِن كَادَتْ لَتُبْدِى بِهِۦ لَوْلَآ أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا لِتَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:10, retrieved 2026-12-11.",
+  "translation_en": "And the heart of Moses' mother became empty [of all else]. She was about to disclose [the matter concerning] him had We not bound fast her heart that she would be of the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأصبح فؤاد أم موسى فارغا | تفسير القصص (10)",
+  "title_en": "The heart of Musa's mother became empty | Tafsir of Al-Qasas (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "فثبتناها، فصبرت، ولم تبد به ... فإن العبد إذا أصابته مصيبة فصبر وثبت، ازداد بذلك إيمانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:10, 28:11, 28:12, 28:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "she could not think of any matter in this world except Musa."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأصبح فؤاد أم موسى فارغا: قال ابن عباس ومجاهد وغيرهما: من كل شيء من أمور الدنيا إلا موسى",
+      "en": "The heart of Musa's mother became empty: Ibn Abbas, Mujahid and others said, of every worldly matter except Musa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن كادت لتبدي به لولا أن ربطنا على قلبها: فثبتناها فصبرت",
+      "en": "She almost revealed him, had We not bound her heart: We made her firm, and she was patient",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لتكون من المؤمنين: فإن العبد إذا صبر عند المصيبة ازداد إيمانه",
+      "en": "That she would be among the believers: when a servant is patient in calamity, his faith grows",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
