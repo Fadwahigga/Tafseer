@@ -1,0 +1,60 @@
+{
+  "id": 4352,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:27",
+  "ayah_text_ar": "إِلَّا ٱلَّذِى فَطَرَنِى فَإِنَّهُۥ سَيَهْدِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:27, retrieved 2026-12-11.",
+  "translation_en": "Except for He who created me; and indeed, He will guide me.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا الذي فطرني | تفسير الزخرف (27)",
+  "title_en": "Except the One who created me | Tafsir of Az-Zukhruf (27)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:27/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "إلا الذي خلقني ... فإنه سيوفقني لاتباع سبيل الرشاد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:26, 43:27, 43:28, 43:29, 43:30, 43:31, 43:32, 43:33, 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "He disowned his father ... Him Who created me; and verily, He will guide me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا الذي فطرني: الذي خلقني",
+      "en": "Except the One who originated me: who created me",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فإنه سيهدين: سيوفقني لاتباع سبيل الرشاد",
+      "en": "He will guide me: He will enable me to follow the path of right guidance",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تبرأ من عبادة أبيه وقومه للأصنام، واستثنى خالقه",
+      "en": "Ibn Kathir: he disowned his father's and people's idol worship, excepting his Creator",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

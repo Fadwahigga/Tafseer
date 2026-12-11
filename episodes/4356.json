@@ -1,0 +1,60 @@
+{
+  "id": 4356,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:31",
+  "ayah_text_ar": "وَقَالُوا۟ لَوْلَا نُزِّلَ هَـٰذَا ٱلْقُرْءَانُ عَلَىٰ رَجُلٍ مِّنَ ٱلْقَرْيَتَيْنِ عَظِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:31, retrieved 2026-12-11.",
+  "translation_en": "And they said, \"Why was this Qur’ān not sent down upon a great man from [one of] the two cities?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على رجل من القريتين عظيم | تفسير الزخرف (31)",
+  "title_en": "A great man of the two towns | Tafsir of Az-Zukhruf (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "لو عرفوا حقائق الرجال ... هو أعظم الرجال قدرا، وأعلاهم فخرا، وأكملهم عقلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:26, 43:27, 43:28, 43:29, 43:30, 43:31, 43:32, 43:33, 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "Makkah and At-Ta ... The apparent meaning is that what they meant was a great man from either of the two towns."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا لولا نزل القرآن على رجل من القريتين عظيم، ولو عرفوا حقائق الرجال لعلموا من أعظمهم",
+      "en": "They said: why not sent to a great man of the two towns? Had they known the true worth of men, they would know the greatest",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لعلموا أن محمدا هو أعظم الرجال قدرا وأكملهم عقلا وخلقا",
+      "en": "They would know that Muhammad is the greatest of men in worth, the most complete in mind and character",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: القريتان مكة والطائف، والظاهر أنهم أرادوا رجلا عظيما من أيهما",
+      "en": "Ibn Kathir: the two towns are Makkah and At-Taif; the apparent meaning is any great man from either",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

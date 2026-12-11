@@ -1,0 +1,67 @@
+{
+  "id": 4360,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:35",
+  "ayah_text_ar": "وَزُخْرُفًا ۚ وَإِن كُلُّ ذَٰلِكَ لَمَّا مَتَـٰعُ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۚ وَٱلْـَٔاخِرَةُ عِندَ رَبِّكَ لِلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:35, retrieved 2026-12-11.",
+  "translation_en": "And gold ornament. But all that is not but the enjoyment of worldly life. And the Hereafter with your Lord is for the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والآخرة عند ربك للمتقين | تفسير الزخرف (35)",
+  "title_en": "The Hereafter for the God-fearing | Tafsir of Az-Zukhruf (35)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:35/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "وجعلنا لهم ذهبًا، وما كل ذلك إلا متاع الحياة الدنيا ... ونعيم الآخرة مدَّخر عند ربك للمتقين ليس لغيرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:26, 43:27, 43:28, 43:29, 43:30, 43:31, 43:32, 43:33, 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "He would never give a disbeliever a drink of water. ... Does it not please you that this world is for them and the Hereafter is for us"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجعلنا لهم ذهبا، وما كل ذلك إلا متاع الحياة الدنيا",
+      "en": "We would give them gold, yet all of that is only the enjoyment of worldly life",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ونعيم الآخرة مدخر عند ربك للمتقين ليس لغيرهم",
+      "en": "The bliss of the Hereafter is stored with your Lord for the God-fearing, none else",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وعند الترمذي: لو كانت الدنيا تزن عند الله جناح بعوضة ما سقى منها كافرا شربة ماء",
+      "en": "Ibn Kathir: in at-Tirmidhi: were this world worth a gnat's wing to Allah, He would never give a disbeliever a drink of water",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال لعمر: أما ترضى أن تكون لهم الدنيا ولنا الآخرة؟",
+      "en": "He said to Umar: does it not please you that this world is theirs and the Hereafter ours?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

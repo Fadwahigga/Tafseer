@@ -1,0 +1,67 @@
+{
+  "id": 4348,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:23",
+  "ayah_text_ar": "وَكَذَٰلِكَ مَآ أَرْسَلْنَا مِن قَبْلِكَ فِى قَرْيَةٍ مِّن نَّذِيرٍ إِلَّا قَالَ مُتْرَفُوهَآ إِنَّا وَجَدْنَآ ءَابَآءَنَا عَلَىٰٓ أُمَّةٍ وَإِنَّا عَلَىٰٓ ءَاثَـٰرِهِم مُّقْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:23, retrieved 2026-12-11.",
+  "translation_en": "And similarly, We did not send before you any warner into a city except that its affluent said, \"Indeed, we found our fathers upon a religion, and we are, in their footsteps, following.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا قال مترفوها | تفسير الزخرف (23)",
+  "title_en": "Its affluent always said | Tafsir of Az-Zukhruf (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "وملأها الذين أطغتهم الدنيا، وغرتهم الأموال، واستكبروا على الحق ... وليسوا بأول من قال هذه المقالة ... وإنما هو تعصب محض، يراد به نصرة ما معهم من الباطل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:21, 43:22, 43:23, 43:24, 43:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "Their hearts and their words are similar."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا قال مترفوها: الذين أطغتهم الدنيا وغرتهم الأموال واستكبروا على الحق",
+      "en": "Its affluent said: those whom the world made tyrants, deceived by wealth and arrogant to the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهؤلاء ليسوا بأول من قال هذه المقالة",
+      "en": "So these are not the first to say this",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وليس قصدهم اتباع الحق، وإنما هو تعصب محض لنصرة الباطل",
+      "en": "Their aim is not following truth; it is pure partisanship to support falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالوا ما قاله أمثالهم من الأمم، تشابهت قلوبهم وأقوالهم",
+      "en": "Ibn Kathir: they said what their like among past nations said; their hearts and words are similar",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4349,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:24",
+  "ayah_text_ar": "۞ قَـٰلَ أَوَلَوْ جِئْتُكُم بِأَهْدَىٰ مِمَّا وَجَدتُّمْ عَلَيْهِ ءَابَآءَكُمْ ۖ قَالُوٓا۟ إِنَّا بِمَآ أُرْسِلْتُم بِهِۦ كَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:24, retrieved 2026-12-11.",
+  "translation_en": "[Each warner] said, \"Even if I brought you better guidance than that [religion] upon which you found your fathers?\" They said, \"Indeed we, in that with which you were sent, are disbelievers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولو جئتكم بأهدى | تفسير الزخرف (24)",
+  "title_en": "Even with better guidance | Tafsir of Az-Zukhruf (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولهذا كل رسول يقول لمن عارضه بهذه الشبهة الباطلة ... فعلم بهذا، أنهم ما أرادوا اتباع الحق والهدى، وإنما قصدهم اتباع الباطل والهوى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:21, 43:22, 43:23, 43:24, 43:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "Even if they were convinced of the truth of what you have brought to them, they will not follow it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل رسول يقول لمن عارضه بهذه الشبهة: أولو جئتكم بأهدى مما وجدتم عليه آباءكم؟",
+      "en": "Every messenger said to those raising this doubt: even if I bring better guidance than your fathers had?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا إنا بما أرسلتم به كافرون، فعلم أنهم ما أرادوا إلا الباطل والهوى",
+      "en": "They said: we reject what you were sent with; so it is known they wanted only falsehood and desire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو أيقنوا بصحة ما جئتهم به لم يتبعوه، لسوء قصدهم واستكبارهم على الحق",
+      "en": "Ibn Kathir: even if convinced of your truth, they would not follow it, for their evil intent and arrogance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4362,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:37",
+  "ayah_text_ar": "وَإِنَّهُمْ لَيَصُدُّونَهُمْ عَنِ ٱلسَّبِيلِ وَيَحْسَبُونَ أَنَّهُم مُّهْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:37, retrieved 2026-12-11.",
+  "translation_en": "And indeed, they [i.e., the devils] avert them from the way [of guidance] while they think that they are [rightly] guided",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويحسبون أنهم مهتدون | تفسير الزخرف (37)",
+  "title_en": "They think they are guided | Tafsir of Az-Zukhruf (37)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإن الشياطين ليصدون عن سبيل الحق هؤلاء الذين يعرضون عن ذكر الله ... فيزيِّنون لهم الضلالة، ويكرِّهون لهم الإيمان بالله والعمل بطاعته ... أنهم على الحق والهدى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "We send to him a Shaytan to lead him astray and show him the path to Hell. ... he will complain about the Shaytan who was appointed to accompany him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن الشياطين ليصدون المعرضين عن سبيل الحق",
+      "en": "The devils turn those who turn away from the path of truth",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فيزينون لهم الضلالة، ويكرهون لهم الإيمان والعمل بطاعته",
+      "en": "Adorning misguidance for them and making faith and obedience hateful to them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ويظن المعرضون بتحسين الشياطين أنهم على الحق والهدى",
+      "en": "And by the devils' embellishing, the heedless think they are on truth and guidance",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرسل له شيطانا يضله ويهديه إلى طريق جهنم، ثم يشكوه يوم القيامة",
+      "en": "Ibn Kathir: a devil is sent to lead him astray and show him the path to Hell; then he complains of him on Resurrection Day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

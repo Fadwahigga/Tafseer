@@ -1,0 +1,67 @@
+{
+  "id": 4358,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:33",
+  "ayah_text_ar": "وَلَوْلَآ أَن يَكُونَ ٱلنَّاسُ أُمَّةً وَٰحِدَةً لَّجَعَلْنَا لِمَن يَكْفُرُ بِٱلرَّحْمَـٰنِ لِبُيُوتِهِمْ سُقُفًا مِّن فِضَّةٍ وَمَعَارِجَ عَلَيْهَا يَظْهَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:33, retrieved 2026-12-11.",
+  "translation_en": "And if it were not that the people would become one community [of disbelievers], We would have made for those who disbelieve in the Most Merciful - for their houses - ceilings and stairways of silver upon which to mount.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سقفا من فضة | تفسير الزخرف (33)",
+  "title_en": "Roofs of silver | Tafsir of Az-Zukhruf (33)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:33/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولولا أن يكون الناس جماعة واحدة على الكفر ... لجعلنا لمن يكفر بالرحمن لبيوتهم سُقُفا من فضة وسلالم عليها يصعدون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:26, 43:27, 43:28, 43:29, 43:30, 43:31, 43:32, 43:33, 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "many ignorant people would think that Our giving them wealth was a sign that We love the person to whom We give it ... ladders and staircases of silver."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولولا أن يكون الناس جماعة واحدة على الكفر",
+      "en": "Were it not that people would become one community in disbelief",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "لجعلنا لمن يكفر بالرحمن لبيوتهم سقفا من فضة وسلالم عليها يصعدون",
+      "en": "We would give those who disbelieve in the Merciful roofs of silver and stairs to climb",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لئلا يظن الجهال أن العطاء دليل المحبة فيجتمعوا على الكفر لأجل المال",
+      "en": "Ibn Kathir: lest the ignorant think wealth is a sign of His love, and unite on disbelief for wealth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومعارج: سلالم ودرج من فضة، قاله ابن عباس ومجاهد وقتادة والسدي",
+      "en": "And stairways: ladders and staircases of silver, said Ibn Abbas, Mujahid, Qatadah and As-Suddi",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

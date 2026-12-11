@@ -1,0 +1,60 @@
+{
+  "id": 4361,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:36",
+  "ayah_text_ar": "وَمَن يَعْشُ عَن ذِكْرِ ٱلرَّحْمَـٰنِ نُقَيِّضْ لَهُۥ شَيْطَـٰنًا فَهُوَ لَهُۥ قَرِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:36, retrieved 2026-12-11.",
+  "translation_en": "And whoever is blinded from remembrance of the Most Merciful - We appoint for him a devil, and he is to him a companion.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نقيض له شيطانا | تفسير الزخرف (36)",
+  "title_en": "A devil assigned to him | Tafsir of Az-Zukhruf (36)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:36/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "ومن يُعْرِض عن ذكر الرحمن، وهو القرآن، فلم يَخَفْ عقابه، ولم يهتد بهدايته ... جزاء له على إعراضه عن ذكر الله ... يمنعه الحلال، ويبعثه على الحرام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "whoever willfully ignores and turns away ... what is meant here is weakness of insight."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن يعرض عن ذكر الرحمن، وهو القرآن، فلم يخف عقابه ولم يهتد بهدايته",
+      "en": "Whoever turns from the remembrance of the Merciful, the Quran, neither fearing His punishment nor taking its guidance",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "نجعل له شيطانا يغويه جزاء على إعراضه، ملازما يمنعه الحلال ويبعثه على الحرام",
+      "en": "We assign him a devil to mislead him, as recompense for turning away, clinging to him, barring the lawful, urging the forbidden",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعش: يتعامى ويعرض، والمراد ضعف البصيرة",
+      "en": "Ibn Kathir: turns blindly: willfully ignores and turns away; what is meant is weakness of insight",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4340,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:15",
+  "ayah_text_ar": "وَجَعَلُوا۟ لَهُۥ مِنْ عِبَادِهِۦ جُزْءًا ۚ إِنَّ ٱلْإِنسَـٰنَ لَكَفُورٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:15, retrieved 2026-12-11.",
+  "translation_en": "But they have attributed to Him from His servants a portion. Indeed, man is clearly ungrateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلوا له من عباده جزءا | تفسير الزخرف (15)",
+  "title_en": "They assigned Him a share | Tafsir of Az-Zukhruf (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو الواحد الأحد، الفرد الصمد، الذي لم يتخذ صاحبة ولا ولدا ... أن الخلق كلهم عباده، والعبودية تنافي الولادة ... أن الولد جزء من والده، واللّه تعالى بائن من خلقه ... فمحال أن يكون للّه تعالى ولد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:15, 43:16, 43:17, 43:18, 43:19, 43:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "they devoted some of their cattle to their false gods and some to Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلوا لله ولدا، وهو الواحد الأحد الذي لم يتخذ صاحبة ولا ولدا",
+      "en": "They ascribed a child to Allah, the One and Only, who has taken no consort or child",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذلك باطل من وجوه: الخلق كلهم عباده، والعبودية تنافي الولادة",
+      "en": "That is false on many counts: all creation are His servants, and servitude excludes sonship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والولد جزء من والده، والله بائن من خلقه، فمحال أن يكون له ولد",
+      "en": "A child is part of its parent, while Allah is distinct from His creation, so a child for Him is impossible",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما جعلوا له نصيبا من الأنعام ولآلهتهم نصيبا",
+      "en": "Ibn Kathir: just as they set aside some cattle for their false gods and some for Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4337,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:12",
+  "ayah_text_ar": "وَٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَـٰمِ مَا تَرْكَبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:12, retrieved 2026-12-11.",
+  "translation_en": "And who created the species, all of them, and has made for you of ships and animals those which you mount",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خلق الأزواج كلها | تفسير الزخرف (12)",
+  "title_en": "He created all pairs | Tafsir of Az-Zukhruf (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الأصناف جميعها، مما تنبت الأرض ومن أنفسهم ومما لا يعلمون ... من ليل ونهار، وحر وبرد، وذكر وأنثى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:9, 43:10, 43:11, 43:12, 43:13, 43:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "all kinds of plants, crops, fruits, flowers, etc., and all different kinds of animals. ... He has subjugated them to you and made it easy for you to eat their meat, drink their milk and ride on their backs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذي خلق الأزواج كلها: الأصناف مما تنبت الأرض ومن أنفسهم ومما لا يعلمون",
+      "en": "Who created all the pairs: kinds from what the earth grows, from themselves and from what they do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من ليل ونهار، وحر وبرد، وذكر وأنثى",
+      "en": "Night and day, heat and cold, male and female",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من النبات والزروع والثمار وأصناف الحيوان، وسخر لكم الأنعام تأكلون لحومها وتشربون ألبانها وتركبونها",
+      "en": "Ibn Kathir: of plants, crops, fruits and animals; He subjected cattle to you to eat, drink their milk and ride",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

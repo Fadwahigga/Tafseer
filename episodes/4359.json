@@ -1,0 +1,60 @@
+{
+  "id": 4359,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:34",
+  "ayah_text_ar": "وَلِبُيُوتِهِمْ أَبْوَٰبًا وَسُرُرًا عَلَيْهَا يَتَّكِـُٔونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:34, retrieved 2026-12-11.",
+  "translation_en": "And for their houses - doors and couches [of silver] upon which to recline",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولبيوتهم أبوابا وسررا | تفسير الزخرف (34)",
+  "title_en": "Doors and couches of silver | Tafsir of Az-Zukhruf (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "وجعلنا لبيوتهم أبوابًا من فضة، وجعلنا لهم سررًا عليها يتكئون ... وهو متاع قليل زائل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:26, 43:27, 43:28, 43:29, 43:30, 43:31, 43:32, 43:33, 43:34, 43:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "all of that would be made of silver."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجعلنا لبيوتهم أبوابا من فضة، وسررا عليها يتكئون",
+      "en": "We would make their houses' doors of silver, and couches to recline on",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وما كل ذلك إلا متاع قليل زائل",
+      "en": "All of that is only a small, passing enjoyment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كل ذلك من فضة",
+      "en": "Ibn Kathir: all of that would be made of silver",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4339,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:14",
+  "ayah_text_ar": "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:14, retrieved 2026-12-11.",
+  "translation_en": "And indeed we, to our Lord, will [surely] return.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنا إلى ربنا لمنقلبون | تفسير الزخرف (14)",
+  "title_en": "To our Lord we return | Tafsir of Az-Zukhruf (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:13, 43:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإنا إلى ربنا بعد مماتنا لصائرون إليه راجعون ... وفي هذا بيان أن الله المنعم على عباده بشتَّى النعم، هو المستحق للعبادة في كل حال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:9, 43:10, 43:11, 43:12, 43:13, 43:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "mention of earthly journeys draws attention to the journey of the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولتقولوا: وإنا إلى ربنا بعد مماتنا لصائرون راجعون",
+      "en": "And say: to our Lord, after our death, we will surely return",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وفيه أن الله المنعم بشتى النعم هو المستحق للعبادة في كل حال",
+      "en": "It shows that Allah, Giver of every blessing, deserves worship in every state",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكر سفر الدنيا ينبه على سفر الآخرة، كما نبه الزاد على زاد التقوى",
+      "en": "Ibn Kathir: mention of worldly journeys points to the journey of the Hereafter, as worldly provision points to taqwa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
