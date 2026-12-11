@@ -1,0 +1,60 @@
+{
+  "id": 3319,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:67",
+  "ayah_text_ar": "فَأَمَّا مَن تَابَ وَءَامَنَ وَعَمِلَ صَـٰلِحًا فَعَسَىٰٓ أَن يَكُونَ مِنَ ٱلْمُفْلِحِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:67, retrieved 2026-12-11.",
+  "translation_en": "But as for one who had repented, believed, and done righteousness, it is expected [i.e., promised by Allāh] that he will be among the successful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فعسى أن يكون من المفلحين | تفسير القصص (67)",
+  "title_en": "He may well be among the successful | Tafsir of Al-Qasas (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه لا نجاة إلا لمن اتصف بالتوبة من الشرك والمعاصي ... فلا سبيل إلى الفلاح بدون هذه الأمور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:62, 28:63, 28:64, 28:65, 28:66, 28:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "when used in reference to Allah, may He be exalted, implies that the thing described will inevitably come to pass,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأما من تاب وآمن وعمل صالحا: لا نجاة إلا لمن تاب من الشرك والمعاصي وآمن وعمل صالحا",
+      "en": "As for one who repented, believed and did good: none is saved but one who repents of idolatry and sin, believes and does good",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعسى أن يكون من المفلحين: ابن كثير: وعسى من الله موجبة، واقعة لا محالة",
+      "en": "He may well be among the successful: Ibn Kathir said, may from Allah means it will surely happen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا سبيل إلى الفلاح بدون هذه الأمور",
+      "en": "There is no path to success without these",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

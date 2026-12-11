@@ -1,0 +1,60 @@
+{
+  "id": 3317,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:65",
+  "ayah_text_ar": "وَيَوْمَ يُنَادِيهِمْ فَيَقُولُ مَاذَآ أَجَبْتُمُ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:65, retrieved 2026-12-11.",
+  "translation_en": "And [mention] the Day He will call them and say, \"What did you answer the messengers?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا أجبتم المرسلين | تفسير القصص (65)",
+  "title_en": "What did you answer the messengers | Tafsir of Al-Qasas (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "أم كذبتموهم وخالفتموهم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:62, 28:63, 28:64, 28:65, 28:66, 28:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is like the questions which will be asked of a person in his grave: ... So he will have no answer on the Day of Resurrection except to remain silent,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم يناديهم فيقول ماذا أجبتم المرسلين: هل صدقتموهم أم كذبتموهم",
+      "en": "The Day He calls them and says: what answer did you give the messengers? Did you believe them or deny them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: النداء الأول عن التوحيد، وهذا عن الرسالة، كما يسأل في القبر من نبيك",
+      "en": "Ibn Kathir: the first call is on oneness, this one on the messengers, as one is asked in the grave: who is your prophet",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا يكون له جواب يوم القيامة إلا السكوت",
+      "en": "So he will have no answer on the Day of Resurrection but silence",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

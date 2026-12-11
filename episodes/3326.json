@@ -1,0 +1,60 @@
+{
+  "id": 3326,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:74",
+  "ayah_text_ar": "وَيَوْمَ يُنَادِيهِمْ فَيَقُولُ أَيْنَ شُرَكَآءِىَ ٱلَّذِينَ كُنتُمْ تَزْعُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:74, retrieved 2026-12-11.",
+  "translation_en": "And [warn of] the Day He will call them and say, \"Where are My 'partners' which you used to claim?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أين شركائي | تفسير القصص (74)",
+  "title_en": "Where are My partners | Tafsir of Al-Qasas (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بزعهم، لا بنفس الأمر ... أراد اللّه أن يظهر جراءتهم وكذبهم في زعمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:74, 28:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is another call by way of rebuke for those who worshipped other gods besides Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم يناديهم فيقول أين شركائي الذين كنتم تزعمون: بزعمهم، لا في الحقيقة",
+      "en": "The Day He calls them and says: where are My partners you claimed? By their claim, not in truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أراد أن يظهر جرأتهم وكذبهم في زعمهم",
+      "en": "He means to expose their daring and their lie",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نداء آخر على وجه التقريع، على رؤوس الأشهاد",
+      "en": "Ibn Kathir: another call of rebuke, before all the witnesses",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

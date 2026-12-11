@@ -1,0 +1,60 @@
+{
+  "id": 3332,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:80",
+  "ayah_text_ar": "وَقَالَ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ وَيْلَكُمْ ثَوَابُ ٱللَّهِ خَيْرٌ لِّمَنْ ءَامَنَ وَعَمِلَ صَـٰلِحًا وَلَا يُلَقَّىٰهَآ إِلَّا ٱلصَّـٰبِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:80, retrieved 2026-12-11.",
+  "translation_en": "But those who had been given knowledge said, \"Woe to you! The reward of Allāh is better for he who believes and does righteousness. And none are granted it except the patient.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثواب الله خير | تفسير القصص (80)",
+  "title_en": "Allah's reward is better | Tafsir of Al-Qasas (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "ونظروا إلى باطن الدنيا، حين نظر أولئك إلى ظاهرها ... الذين حبسوا أنفسهم على طاعة اللّه، وعن معصيته، وعلى أقداره المؤلمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:79, 28:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah has prepared for His righteous servants what no eye has seen,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال الذين أوتوا العلم: الذين نظروا إلى باطن الدنيا حين نظر أولئك إلى ظاهرها",
+      "en": "Those given knowledge said: they looked at the inside of this world while the others looked at its surface",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويلكم ثواب الله خير لمن آمن وعمل صالحا، وفي الحديث: أعددت لعبادي الصالحين ما لا عين رأت",
+      "en": "Woe to you, Allah's reward is better for whoever believes and does good; in the hadith: I have prepared for My righteous servants what no eye has seen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يلقاها إلا الصابرون: على طاعة الله وعن معصيته وعلى أقداره المؤلمة",
+      "en": "And none attain it but the patient: in obeying Allah, avoiding sin and bearing His painful decrees",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

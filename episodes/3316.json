@@ -1,0 +1,60 @@
+{
+  "id": 3316,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:64",
+  "ayah_text_ar": "وَقِيلَ ٱدْعُوا۟ شُرَكَآءَكُمْ فَدَعَوْهُمْ فَلَمْ يَسْتَجِيبُوا۟ لَهُمْ وَرَأَوُا۟ ٱلْعَذَابَ ۚ لَوْ أَنَّهُمْ كَانُوا۟ يَهْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:64, retrieved 2026-12-11.",
+  "translation_en": "And it will be said, \"Invoke your 'partners,'\" and they will invoke them; but they will not respond to them, and they will see the punishment. If only they had followed guidance!",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لو أنهم كانوا يهتدون | تفسير القصص (64)",
+  "title_en": "If only they had been guided | Tafsir of Al-Qasas (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأمروا بدعائهم في ذلك الوقت الحرج، الذي يضطر فيه العابد إلى من عبده ... الذي سيحل بهم عيانا، بأبصارهم بعد ما كانوا مكذبين به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:62, 28:63, 28:64, 28:65, 28:66, 28:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "when they see the punishment with their own eyes, they will wish that they had been among the guided in this world."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقيل ادعوا شركاءكم فدعوهم فلم يستجيبوا لهم: في وقت الحرج الذي يضطر فيه العابد إلى معبوده",
+      "en": "They will be told: call your partners; they call, but are not answered; in the hour of need, when a worshipper most needs his god",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ورأوا العذاب: عيانا بأبصارهم بعد ما كانوا منكرين له",
+      "en": "And they see the punishment: with their own eyes, after having denied it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لو أنهم كانوا يهتدون: ابن كثير: يتمنون حين يعاينون العذاب لو كانوا من المهتدين",
+      "en": "If only they had been guided: Ibn Kathir said, seeing the punishment, they wish they had been among the guided",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

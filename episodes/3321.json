@@ -1,0 +1,60 @@
+{
+  "id": 3321,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:69",
+  "ayah_text_ar": "وَرَبُّكَ يَعْلَمُ مَا تُكِنُّ صُدُورُهُمْ وَمَا يُعْلِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:69, retrieved 2026-12-11.",
+  "translation_en": "And your Lord knows what their breasts conceal and what they declare.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يعلم ما تكن صدورهم | تفسير القصص (69)",
+  "title_en": "He knows what their hearts conceal | Tafsir of Al-Qasas (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه العالم بما أكنته الصدور وما أعلنوه ... وأنه وحده المعبود المحمود في الدنيا والآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:68, 28:69, 28:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "He knows what is hidden in their hearts, just as He knows what they do openly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وربك يعلم ما تكن صدورهم وما يعلنون",
+      "en": "Your Lord knows what their hearts conceal and what they declare",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعلم ما في الضمائر كما يعلم ما يبدونه",
+      "en": "Ibn Kathir: He knows what is hidden in hearts as He knows what they show",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنه وحده المعبود المحمود في الدنيا والآخرة",
+      "en": "And that He alone is the One worshipped and praised in this world and the next",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

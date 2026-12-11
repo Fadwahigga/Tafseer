@@ -1,0 +1,60 @@
+{
+  "id": 3330,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:78",
+  "ayah_text_ar": "قَالَ إِنَّمَآ أُوتِيتُهُۥ عَلَىٰ عِلْمٍ عِندِىٓ ۚ أَوَلَمْ يَعْلَمْ أَنَّ ٱللَّهَ قَدْ أَهْلَكَ مِن قَبْلِهِۦ مِنَ ٱلْقُرُونِ مَنْ هُوَ أَشَدُّ مِنْهُ قُوَّةً وَأَكْثَرُ جَمْعًا ۚ وَلَا يُسْـَٔلُ عَن ذُنُوبِهِمُ ٱلْمُجْرِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:78, retrieved 2026-12-11.",
+  "translation_en": "He said, \"I was only given it because of knowledge I have.\" Did he not know that Allāh had destroyed before him of generations those who were greater than him in power and greater in accumulation [of wealth]? But the criminals, about their sins, will not be asked.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما أوتيته على علم عندي | تفسير القصص (78)",
+  "title_en": "I was given it for knowledge I have | Tafsir of Al-Qasas (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إنما أدركت هذه الأموال بكسبي ومعرفتي بوجوه المكاسب، وحذقي، أو على علم من اللّه بحالي ... مبينا أن عطاءه، ليس دليلا على حسن حالة المعطي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is what those who have little knowledge say when they see a person whom Allah has granted a lot of wealth;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال إنما أوتيته على علم عندي: بكسبي وحذقي، أو بعلم الله أني أهل لذلك",
+      "en": "He said: I was given it only for knowledge I have: my earning and skill, or Allah's knowledge that I deserve it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا قول من قل علمه، إذا رأى من وسع الله عليه قال: لولا أنه يستحق لما أعطي",
+      "en": "Ibn Kathir: this is what the ill informed say on seeing someone given wealth: had he not deserved it, he would not have been given it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أولم يعلم أن الله قد أهلك من قبله من القرون من هو أشد منه قوة وأكثر جمعا",
+      "en": "Did he not know Allah had destroyed before him generations stronger than him and greater in wealth",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
