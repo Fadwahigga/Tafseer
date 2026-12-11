@@ -1,0 +1,67 @@
+{
+  "id": 4280,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:8",
+  "ayah_text_ar": "وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَهُمْ أُمَّةً وَٰحِدَةً وَلَـٰكِن يُدْخِلُ مَن يَشَآءُ فِى رَحْمَتِهِۦ ۚ وَٱلظَّـٰلِمُونَ مَا لَهُم مِّن وَلِىٍّ وَلَا نَصِيرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:8, retrieved 2026-12-11.",
+  "translation_en": "And if Allāh willed, He could have made them [of] one religion, but He admits whom He wills into His mercy. And the wrongdoers have not any protector or helper.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يدخل من يشاء في رحمته | تفسير الشورى (8)",
+  "title_en": "He admits whom He wills | Tafsir of Ash-Shuraa (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأنه القادر الذي لا يمتنع عليه شيء ... ولكنه أراد أن يدخل في رحمته من شاء من خواص خلقه ... يتولاهم، فيحصل لهم المحبوب ... يدفع عنهم المكروه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:7, 42:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "either all following guidance or all following misguidance, but He made them all different"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو شاء الله لجعل الناس أمة واحدة على الهدى، لأنه القادر الذي لا يمتنع عليه شيء",
+      "en": "Had Allah willed, He would have made people one nation on guidance, for nothing is beyond His power",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكنه أراد أن يدخل في رحمته من شاء من خواص خلقه",
+      "en": "But He willed to admit into His mercy whom He wills of His chosen creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والظالمون ما لهم من ولي يحصل لهم المحبوب، ولا نصير يدفع عنهم المكروه",
+      "en": "The wrongdoers have no ally to bring them good, nor helper to ward off harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إما على الهدى كلهم أو على الضلال، ولكنه فاوت بينهم",
+      "en": "Ibn Kathir: either all on guidance or all astray, but He made them different",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

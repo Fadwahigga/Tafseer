@@ -1,0 +1,60 @@
+{
+  "id": 4279,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:7",
+  "ayah_text_ar": "وَكَذَٰلِكَ أَوْحَيْنَآ إِلَيْكَ قُرْءَانًا عَرَبِيًّا لِّتُنذِرَ أُمَّ ٱلْقُرَىٰ وَمَنْ حَوْلَهَا وَتُنذِرَ يَوْمَ ٱلْجَمْعِ لَا رَيْبَ فِيهِ ۚ فَرِيقٌ فِى ٱلْجَنَّةِ وَفَرِيقٌ فِى ٱلسَّعِيرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:7, retrieved 2026-12-11.",
+  "translation_en": "And thus We have revealed to you an Arabic Qur’ān that you may warn the Mother of Cities [i.e., Makkah] and those around it and warn of the Day of Assembly, about which there is no doubt. A party will be in Paradise and a party in the Blaze.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لتنذر أم القرى ومن حولها | تفسير الشورى (7)",
+  "title_en": "Warn the Mother of Cities | Tafsir of Ash-Shuraa (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "بين الألفاظ والمعاني ... ثم يسري هذا الإنذار إلى سائر الخلق ... الذي يجمع الله به الأولين والآخرين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:7, 42:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "because it is nobler than all other lands ... By Allah, you are the best land of Allah, the most beloved land to Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قرآنا عربيا بين الألفاظ والمعاني، لتنذر أم القرى: مكة، ثم يسري الإنذار إلى سائر الخلق",
+      "en": "An Arabic Quran, clear in words and meanings, to warn the Mother of Cities: Makkah; then the warning extends to all creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتنذر يوم الجمع: يجمع الله فيه الأولين والآخرين، فريق في الجنة وفريق في السعير",
+      "en": "Warn of the Day of Assembly: when Allah gathers the first and last; a party in Paradise, a party in the Blaze",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سميت أم القرى لأنها أشرف البلاد، وقال فيها: والله إنك لخير أرض الله وأحب أرض الله إلى الله",
+      "en": "Ibn Kathir: called the Mother of Cities as the noblest land; he said of it: by Allah, you are the best land of Allah, most beloved to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4292,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:20",
+  "ayah_text_ar": "مَن كَانَ يُرِيدُ حَرْثَ ٱلْـَٔاخِرَةِ نَزِدْ لَهُۥ فِى حَرْثِهِۦ ۖ وَمَن كَانَ يُرِيدُ حَرْثَ ٱلدُّنْيَا نُؤْتِهِۦ مِنْهَا وَمَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِن نَّصِيبٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:20, retrieved 2026-12-11.",
+  "translation_en": "Whoever desires the harvest of the Hereafter - We increase for him in his harvest [i.e., reward]. And whoever desires the harvest [i.e., benefits] of this world - We give him thereof, but there is not for him in the Hereafter any share.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من كان يريد حرث الآخرة | تفسير الشورى (20)",
+  "title_en": "The harvest of the Hereafter | Tafsir of Ash-Shuraa (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأن نضاعف عمله وجزاءه أضعافا كثيرة ... فنصيبه من الدنيا لا بد أن يأتيه ... كانت الدنيا هي مقصوده وغاية مطلوبه ... نصيبه الذي قسم له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:19, 42:20, 42:21, 42:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "give him between ten and seven hundred good rewards ... Allah will deny him the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كان يريد حرث الآخرة: أجرها، فآمن بها وسعى لها، نضاعف عمله وجزاءه، ونصيبه من الدنيا يأتيه",
+      "en": "Whoever wants the Hereafter's harvest, believing and striving for it, We multiply his deeds and reward, and his worldly share still comes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن كان يريد حرث الدنيا: كانت مقصوده وغاية مطلوبه، نؤته نصيبه الذي قسم له",
+      "en": "Whoever wants this world's harvest: his aim and goal, We give him the share allotted to him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الحسنة بعشر أمثالها إلى سبعمائة، ومن سعى للدنيا وحدها حرم الآخرة",
+      "en": "Ibn Kathir: each good deed is multiplied from ten to seven hundred; whoever strives only for this world is denied the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

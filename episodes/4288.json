@@ -1,0 +1,67 @@
+{
+  "id": 4288,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:16",
+  "ayah_text_ar": "وَٱلَّذِينَ يُحَآجُّونَ فِى ٱللَّهِ مِنۢ بَعْدِ مَا ٱسْتُجِيبَ لَهُۥ حُجَّتُهُمْ دَاحِضَةٌ عِندَ رَبِّهِمْ وَعَلَيْهِمْ غَضَبٌ وَلَهُمْ عَذَابٌ شَدِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:16, retrieved 2026-12-11.",
+  "translation_en": "And those who argue concerning Allāh after He has been responded to - their argument is invalid with their Lord, and upon them is [His] wrath, and for them is a severe punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حجتهم داحضة عند ربهم | تفسير الشورى (16)",
+  "title_en": "Their argument is void | Tafsir of Ash-Shuraa (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "من بعد ما استجاب للّه أولو الألباب والعقول ... أي: باطلة مدفوعة ... وكل ما خالف الحق، فهو باطل ... فهذه عقوبة كل مجادل للحق بالباطل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:16, 42:17, 42:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "hoping that they would return to Jahiliyyah. ... These were the Jews and Christians who said to them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين يحاجون في الله بالحجج الباطلة من بعد ما استجاب له أولو الألباب",
+      "en": "Those who argue about Allah with false arguments, after people of understanding have responded to Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حجتهم داحضة: باطلة مدفوعة، لأنها رد للحق وكل ما خالف الحق فهو باطل",
+      "en": "Their argument is void: false and rejected, for it rejects the truth, and all that opposes truth is false",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعليهم غضب ولهم عذاب شديد، وهذه عقوبة كل مجادل للحق بالباطل",
+      "en": "Upon them is wrath and theirs a severe punishment: the penalty of all who dispute truth with falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد: يرجون ردهم إلى الجاهلية، وقال قتادة: هم اليهود والنصارى",
+      "en": "Ibn Kathir: Ibn Abbas and Mujahid said: hoping to return them to Jahiliyyah; Qatadah said: they were the Jews and Christians",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
