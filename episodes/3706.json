@@ -1,0 +1,60 @@
+{
+  "id": 3706,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:1",
+  "ayah_text_ar": " يسٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:1, retrieved 2026-12-11.",
+  "translation_en": "Yā, Seen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يس | تفسير يس (1)",
+  "title_en": "Ya Sin | Tafsir of Ya-Sin (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الأسلم فيها السكوت عن التعرض لمعناها من غير مستند شرعي ... مع الجزم بأن الله تعالى لم ينزلها عبثا بل لحكمة لا نعلمها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:1, 36:2, 36:3, 36:4, 36:5, 36:6, 36:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "Which was revealed in Makkah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يس: الأسلم في الحروف المقطعة السكوت عن معناها بغير مستند شرعي",
+      "en": "Ya Sin: with the separate letters, safest is to keep silent on their meaning without a sound basis",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مع الجزم بأن الله لم ينزلها عبثا، بل لحكمة لا نعلمها",
+      "en": "While being certain Allah did not reveal them in vain, but for a wisdom we do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سورة يس مكية",
+      "en": "Ibn Kathir: Surah Ya Sin was revealed in Makkah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3711,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:6",
+  "ayah_text_ar": "لِتُنذِرَ قَوْمًا مَّآ أُنذِرَ ءَابَآؤُهُمْ فَهُمْ غَـٰفِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:6, retrieved 2026-12-11.",
+  "translation_en": "That you may warn a people whose forefathers were not warned, so they are unaware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لتنذر قوما ما أنذر آباؤهم | تفسير يس (6)",
+  "title_en": "To warn a people not warned | Tafsir of Ya-Sin (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهم العرب الأميون، الذين لم يزالوا خالين من الكتب ... فنعمة اللّه به على العرب خصوصا، وعلى غيرهم عموما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:1, 36:2, 36:3, 36:4, 36:5, 36:6, 36:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "The fact that they alone are mentioned does not mean that others are excluded,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لتنذر قوما ما أنذر آباؤهم فهم غافلون: وهم العرب الأميون، الخالون من الكتب",
+      "en": "To warn a people whose fathers were not warned, so they are heedless: the unlettered Arabs, without scriptures",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وذكرهم وحدهم لا ينفي غيرهم، فرسالته عامة",
+      "en": "Ibn Kathir: naming them alone does not exclude others; his message is universal",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنعمة الله به على العرب خصوصا، وعلى غيرهم عموما",
+      "en": "So Allah's favour through him is on the Arabs specially and on others generally",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

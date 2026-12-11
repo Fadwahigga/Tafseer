@@ -1,0 +1,60 @@
+{
+  "id": 3728,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:23",
+  "ayah_text_ar": "ءَأَتَّخِذُ مِن دُونِهِۦٓ ءَالِهَةً إِن يُرِدْنِ ٱلرَّحْمَـٰنُ بِضُرٍّ لَّا تُغْنِ عَنِّى شَفَـٰعَتُهُمْ شَيْـًٔا وَلَا يُنقِذُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:23, retrieved 2026-12-11.",
+  "translation_en": "Should I take other than Him [false] deities [while], if the Most Merciful intends for me some adversity, their intercession will not avail me at all, nor can they save me?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تغن عني شفاعتهم شيئا | تفسير يس (23)",
+  "title_en": "Their intercession will not help me | Tafsir of Ya-Sin (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأنه لا أحد يشفع عند الله إلا بإذنه ... وَلَا هُمْ يُنْقذون من الضر الذي أراده اللّه بي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:20, 36:21, 36:22, 36:23, 36:24, 36:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a rhetorical question intended to rebuke and chastise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أأتخذ من دونه آلهة: ابن كثير: استفهام إنكار وتوبيخ",
+      "en": "Shall I take gods besides Him? Ibn Kathir said, a question of rebuke",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن يردن الرحمن بضر لا تغن عني شفاعتهم شيئا: لأنه لا أحد يشفع عنده إلا بإذنه",
+      "en": "If the Most Merciful intends harm for me, their intercession will not help me at all: none intercedes with Him without His leave",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا ينقذون: من الضر الذي أراده الله بي",
+      "en": "Nor can they save me: from the harm Allah intends for me",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

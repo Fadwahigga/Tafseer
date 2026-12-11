@@ -1,0 +1,60 @@
+{
+  "id": 3707,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:2",
+  "ayah_text_ar": "وَٱلْقُرْءَانِ ٱلْحَكِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:2, retrieved 2026-12-11.",
+  "translation_en": "By the wise Qur’ān,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والقرآن الحكيم | تفسير يس (2)",
+  "title_en": "By the wise Quran | Tafsir of Ya-Sin (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي وصفه الحكمة، وهي وضع كل شيء موضعه ... ومن حكمة هذا القرآن، أنه يجمع بين ذكر الحكم وحكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:1, 36:2, 36:3, 36:4, 36:5, 36:6, 36:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "which falsehood cannot come to from before it or behind it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والقرآن الحكيم: قسم من الله بالقرآن الذي وصفه الحكمة، وضع كل شيء موضعه",
+      "en": "By the wise Quran: Allah swears by the Quran whose quality is wisdom, putting everything in its place",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن حكمته أنه يجمع بين ذكر الحكم وحكمته",
+      "en": "Part of its wisdom: it gives the ruling together with its reason",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: المحكم الذي لا يأتيه الباطل من بين يديه ولا من خلفه",
+      "en": "Ibn Kathir: perfect, falsehood cannot reach it from before or behind",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3730,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:25",
+  "ayah_text_ar": "إِنِّىٓ ءَامَنتُ بِرَبِّكُمْ فَٱسْمَعُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:25, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I have believed in your Lord, so listen to me.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني آمنت بربكم فاسمعون | تفسير يس (25)",
+  "title_en": "I have believed in your Lord | Tafsir of Ya-Sin (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقتله قومه، لما سمعوا منه وراجعهم بما راجعهم به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:20, 36:21, 36:22, 36:23, 36:24, 36:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "Listen to what I say and bear witness to what I say before my Lord, ... This interpretation is more apparent,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني آمنت بربكم فاسمعون: قال ابن جرير: يحتمل أنه خاطب الرسل: اشهدوا لي عند ربي",
+      "en": "I have believed in your Lord, so listen to me: Ibn Jarir said, he may have addressed the messengers: bear witness for me before my Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا أظهر في المعنى",
+      "en": "Ibn Kathir: and this meaning is the more apparent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقتله قومه لما سمعوا منه ما قال",
+      "en": "So his people killed him when they heard what he said",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
