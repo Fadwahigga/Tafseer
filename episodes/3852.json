@@ -1,0 +1,67 @@
+{
+  "id": 3852,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:64",
+  "ayah_text_ar": "إِنَّهَا شَجَرَةٌ تَخْرُجُ فِىٓ أَصْلِ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:64, retrieved 2026-12-11.",
+  "translation_en": "Indeed, it is a tree issuing from the bottom of the Hellfire,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "شجرة تخرج في أصل الجحيم | تفسير الصافات (64)",
+  "title_en": "A tree from the bottom of Hell | Tafsir of As-Saffat (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: وسطه فهذا مخرجها ... ومعدنها أشر المعادن وأسوؤها، وشر المغرس، يدل على شر الغراس وخسته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:62, 37:63, 37:64, 37:65, 37:66, 37:67, 37:68, 37:69, 37:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "its roots grow at the bottom of Hell. ... Your companion tells you that in the Fire there is a tree, but fire consumes trees. ... it is nourished by the fire, for it was created from fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنها شجرة تخرج في أصل الجحيم: أي وسطه، فهذا مخرجها",
+      "en": "It is a tree that grows from the root of Hell: its middle, that is where it springs from",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومعدنها أشر المعادن، وشر المغرس يدل على شر الغراس وخسته",
+      "en": "Its source is the worst of sources, and an evil soil shows how evil and vile its plant is",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أصولها تنبت في قعر جهنم",
+      "en": "Ibn Kathir: its roots grow at the bottom of Hell",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: قالوا: النار تأكل الشجر، فأنزل الله أنها تتغذى من النار وخلقت منها",
+      "en": "Qatadah said: they said fire consumes trees, so Allah revealed that it is fed by the fire and created from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

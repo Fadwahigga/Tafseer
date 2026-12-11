@@ -1,0 +1,60 @@
+{
+  "id": 3840,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:52",
+  "ayah_text_ar": "يَقُولُ أَءِنَّكَ لَمِنَ ٱلْمُصَدِّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:52, retrieved 2026-12-11.",
+  "translation_en": "Who would say, 'Are you indeed of those who believe",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أئنك لمن المصدقين | تفسير الصافات (52)",
+  "title_en": "Do you really believe | Tafsir of As-Saffat (52)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:52/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:52, 37:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "يقول: كيف تصدِّق بالبعث الذي هو في غاية الاستغراب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:50, 37:51, 37:52, 37:53, 37:54, 37:55, 37:56, 37:57, 37:58, 37:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "do you believe in the resurrection after death, and the Reckoning and reward or punishment ... He used to say that by way of astonishment, disbelief and stubbornness."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول: كيف تصدق بالبعث الذي هو في غاية الاستغراب؟",
+      "en": "He would say: how can you believe in a resurrection that is utterly strange?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أتصدق بالبعث بعد الموت والحساب والجزاء؟",
+      "en": "Ibn Kathir: do you believe in the resurrection after death, the reckoning and the recompense?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كان يقول ذلك تعجبا وتكذيبا وعنادا",
+      "en": "He said it in astonishment, disbelief and stubbornness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

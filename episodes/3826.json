@@ -1,0 +1,60 @@
+{
+  "id": 3826,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:38",
+  "ayah_text_ar": "إِنَّكُمْ لَذَآئِقُوا۟ ٱلْعَذَابِ ٱلْأَلِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:38, retrieved 2026-12-11.",
+  "translation_en": "Indeed, you [disbelievers] will be tasters of the painful punishment,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنكم لذائقو العذاب الأليم | تفسير الصافات (38)",
+  "title_en": "You will taste the painful punishment | Tafsir of As-Saffat (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "يحتمل أن يكون صدقا أو غيره ... أخبر تعالى بالقول الفصل الذي لا يحتمل غير الصدق واليقين ... أي: المؤلم الموجع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:38, 37:39, 37:40, 37:41, 37:42, 37:43, 37:44, 37:45, 37:46, 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah says, addressing the people: ... Then He makes an exception in the case of His sincerely believing servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قولهم إنا لذائقون يحتمل الصدق وغيره، فأخبر تعالى بالقول الفصل الذي لا يحتمل إلا الصدق",
+      "en": "Their own words, we shall surely taste it, could be true or not, so Allah gave the decisive word that can only be true",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنكم لذائقو العذاب الأليم: أي المؤلم الموجع",
+      "en": "You will surely taste the painful punishment: the aching, agonising one",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الخطاب للناس، ثم استثنى منه عباده المؤمنين المخلصين",
+      "en": "Ibn Kathir: the address is to people, then He makes an exception of His sincere believing servants",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

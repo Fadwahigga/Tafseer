@@ -1,0 +1,60 @@
+{
+  "id": 3849,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:61",
+  "ayah_text_ar": "لِمِثْلِ هَـٰذَا فَلْيَعْمَلِ ٱلْعَـٰمِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:61, retrieved 2026-12-11.",
+  "translation_en": "For the like of this let the workers [on earth] work.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لمثل هذا فليعمل العاملون | تفسير الصافات (61)",
+  "title_en": "For this let the workers work | Tafsir of As-Saffat (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهو أحق ما أنفقت فيه نفائس الأنفاس ... والحسرة كل الحسرة، أن يمضي على الحازم، وقت من أوقاته، وهو غير مشتغل بالعمل، الذي يقرب لهذه الدار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:50, 37:51, 37:52, 37:53, 37:54, 37:55, 37:56, 37:57, 37:58, 37:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "These are the Words of Allah, and it means: for the like of this pleasure and this success, let the workers work in this world, so that they may attain it in the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لمثل هذا فليعمل العاملون: فهو أحق ما أنفقت فيه نفائس الأنفاس",
+      "en": "For the like of this let the workers work: it is the worthiest thing on which to spend one's precious breaths",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والحسرة كل الحسرة أن يمضي على الحازم وقت وهو غير مشتغل بما يقرب لهذه الدار",
+      "en": "The true regret is for a sensible person to let any moment pass without working for what brings this abode closer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن جرير: هذا من كلام الله، أي لمثل هذا النعيم فليعمل العاملون في الدنيا ليدركوه في الآخرة",
+      "en": "Ibn Kathir: Ibn Jarir said these are Allah's words: for such delight let the workers work in this world to attain it in the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

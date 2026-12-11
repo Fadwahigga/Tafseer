@@ -1,0 +1,60 @@
+{
+  "id": 3848,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:60",
+  "ayah_text_ar": "إِنَّ هَـٰذَا لَهُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:60, retrieved 2026-12-11.",
+  "translation_en": "Indeed, this is the great attainment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هذا لهو الفوز العظيم | تفسير الصافات (60)",
+  "title_en": "The supreme success | Tafsir of As-Saffat (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي حصل لهم به كل خير، وكل ما تهوى النفوس وتشتهي، واندفع عنهم به كل محذور ومكروه ... فهل فوز يطلب فوقه ... حيث حل عليهم رضا رب الأرض والسماوات، وفرحوا بقربه ... وتنعموا بمعرفته واستروا برؤيته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:50, 37:51, 37:52, 37:53, 37:54, 37:55, 37:56, 37:57, 37:58, 37:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "They know that death brings an end to every delight, so they will say,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هذا لهو الفوز العظيم: حصل لهم به كل خير وكل ما تشتهي النفوس، واندفع عنهم كل مكروه",
+      "en": "This is the supreme success: through it they gained every good and all the soul desires, and every harm was kept away",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل فوز يطلب فوقه؟ حل عليهم رضا رب الأرض والسماوات، وفرحوا بقربه، وتنعموا برؤيته",
+      "en": "Is there any success beyond it? The pleasure of the Lord of earth and heavens is upon them; they rejoice in His nearness and the sight of Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن: علموا أن الموت يقطع كل لذة، فقالوا ذلك",
+      "en": "Ibn Kathir: Al-Hasan said: they know death ends every delight, so they say this",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

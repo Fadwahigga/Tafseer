@@ -1,0 +1,67 @@
+{
+  "id": 3830,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:42",
+  "ayah_text_ar": "فَوَٰكِهُ ۖ وَهُم مُّكْرَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:42, retrieved 2026-12-11.",
+  "translation_en": "Fruits; and they will be honored",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فواكه وهم مكرمون | تفسير الصافات (42)",
+  "title_en": "Fruits, and they are honoured | Tafsir of As-Saffat (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "من جميع أنواع الفواكه التي تتفكه بها النفس، للذتها في لونها وطعمها ... لا مهانون محتقرون، بل معظمون مجلون موقرون ... قد أكرم بعضهم بعضا، وأكرمتهم الملائكة الكرام، وصاروا يدخلون عليهم من كل باب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:38, 37:39, 37:40, 37:41, 37:42, 37:43, 37:44, 37:45, 37:46, 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, of different kinds. ... they will be served and will live a life of luxury."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فواكه: من جميع أنواع الفواكه التي تتفكه بها النفس، للذتها في لونها وطعمها",
+      "en": "Fruits: of every kind the soul delights in, for the pleasure of their colour and taste",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم مكرمون: لا مهانون محتقرون، بل معظمون مجلون موقرون",
+      "en": "And they are honoured: not humiliated or despised, but esteemed, revered and respected",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أكرم بعضهم بعضا، وأكرمتهم الملائكة يدخلون عليهم من كل باب",
+      "en": "They honour one another, and the angels honour them, entering upon them from every gate",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فواكه من أنواع شتى، ويخدمون ويعيشون في رفاهية",
+      "en": "Ibn Kathir: fruits of different kinds, and they are served and live in luxury",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

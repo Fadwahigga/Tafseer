@@ -1,0 +1,60 @@
+{
+  "id": 3833,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:45",
+  "ayah_text_ar": "يُطَافُ عَلَيْهِم بِكَأْسٍ مِّن مَّعِينٍۭ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:45, retrieved 2026-12-11.",
+  "translation_en": "There will be circulated among them a cup [of wine] from a flowing spring,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يطاف عليهم بكأس من معين | تفسير الصافات (45)",
+  "title_en": "A cup from a flowing spring | Tafsir of As-Saffat (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "يتردد الولدان المستعدون لخدمتهم بالأشربة اللذيذة ... المترعة من الرحيق المختوم بالمسك، وهي كاسات الخمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:38, 37:39, 37:40, 37:41, 37:42, 37:43, 37:44, 37:45, 37:46, 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "wine from a flowing stream which they do not fear will ever be cut off or cease."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يطاف عليهم بكأس من معين: يتردد عليهم الولدان المستعدون لخدمتهم بالأشربة اللذيذة",
+      "en": "A cup from a flowing spring is passed among them: the youths ready to serve them come and go with delicious drinks",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بكاسات مترعة من الرحيق المختوم بالمسك، وهي كاسات الخمر",
+      "en": "In cups filled with the pure drink sealed with musk: cups of wine",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خمر من نهر جار، لا يخافون انقطاعه ولا نفاده",
+      "en": "Ibn Kathir: wine from a flowing stream they never fear will be cut off or run out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

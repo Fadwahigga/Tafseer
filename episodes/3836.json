@@ -1,0 +1,67 @@
+{
+  "id": 3836,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:48",
+  "ayah_text_ar": "وَعِندَهُمْ قَـٰصِرَٰتُ ٱلطَّرْفِ عِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:48, retrieved 2026-12-11.",
+  "translation_en": "And with them will be women limiting [their] glances, with large, [beautiful] eyes,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وعندهم قاصرات الطرف عين | تفسير الصافات (48)",
+  "title_en": "Women of modest gaze | Tafsir of As-Saffat (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "حور حسان، كاملات الأوصاف ... إما أنها قصرت طرفها على زوجها، لعفتها ... وإما لأنها قصرت طرف زوجها عليها ... وكلا المعنيين محتمل، وكلاهما صحيح ... حسان الأعين جميلاتها، ملاح الحدق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:38, 37:39, 37:40, 37:41, 37:42, 37:43, 37:44, 37:45, 37:46, 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "chaste females, who will not look at anyone other than their husbands,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وعندهم قاصرات الطرف: حور حسان كاملات الأوصاف",
+      "en": "And with them are women of modest gaze: beautiful maidens of perfect qualities",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إما أنها قصرت طرفها على زوجها لعفتها، وإما أنها قصرت طرف زوجها عليها، وكلا المعنيين صحيح",
+      "en": "Either she keeps her gaze on her husband out of chastity, or she keeps his gaze on her alone; both meanings are sound",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عين: حسان الأعين جميلاتها",
+      "en": "With large eyes: beautiful, lovely eyes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عفيفات لا ينظرن إلى غير أزواجهن، قاله ابن عباس ومجاهد وغيرهما",
+      "en": "Ibn Kathir: chaste, looking at none but their husbands, as Ibn Abbas, Mujahid and others said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

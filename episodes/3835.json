@@ -1,0 +1,67 @@
+{
+  "id": 3835,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:47",
+  "ayah_text_ar": "لَا فِيهَا غَوْلٌ وَلَا هُمْ عَنْهَا يُنزَفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:47, retrieved 2026-12-11.",
+  "translation_en": "No bad effect is there in it, nor from it will they be intoxicated.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا فيها غول ولا هم عنها ينزفون | تفسير الصافات (47)",
+  "title_en": "No harm in it, no intoxication | Tafsir of As-Saffat (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنها سالمة من غول العقل وذهابه ... ونزفه، ونزف مال صاحبها، وليس فيها صداع ولا كدر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:38, 37:39, 37:40, 37:41, 37:42, 37:43, 37:44, 37:45, 37:46, 37:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "it will not have any effects on them such as causing stomach aches. ... It will not cause them to lose their minds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا فيها غول: سالمة من غول العقل وذهابه",
+      "en": "No harm in it: it is free of what ruins the mind or takes it away",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا هم عنها ينزفون: لا تذهب بالعقل ولا بمال صاحبها، وليس فيها صداع ولا كدر",
+      "en": "Nor are they intoxicated by it: it takes neither mind nor wealth, and brings no headache or unease",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تصيبهم منها آلام البطن كخمر الدنيا",
+      "en": "Ibn Kathir: it causes them nothing like the stomach aches of this world's wine",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: لا تذهب بعقولهم",
+      "en": "Mujahid said: it will not make them lose their minds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
