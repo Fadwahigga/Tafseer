@@ -1,0 +1,60 @@
+{
+  "id": 3631,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:25",
+  "ayah_text_ar": "قُل لَّا تُسْـَٔلُونَ عَمَّآ أَجْرَمْنَا وَلَا نُسْـَٔلُ عَمَّا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:25, retrieved 2026-12-11.",
+  "translation_en": "Say, \"You will not be asked about what we committed, and we will not be asked about what you do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تسألون عما أجرمنا | تفسير سبإ (25)",
+  "title_en": "You will not be asked of our sins | Tafsir of Saba (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "فليكن المقصود منا ومنكم طلب الحقائق وسلوك طريق الإنصاف ... وأما الأعمال فلها دار أخرى, يحكم فيها أحكم الحاكمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:24, 34:25, 34:26, 34:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "This indicates disowning them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لا تسألون عما أجرمنا ولا نسأل عما تعملون: فليكن المقصود طلب الحق وسلوك الإنصاف",
+      "en": "Say: you will not be asked about our sins, nor we about your deeds: so let the aim be seeking the truth with fairness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفيه البراءة منهم، فإن أجبتم فأنتم منا، وإلا فنحن برآء منكم",
+      "en": "Ibn Kathir: this declares disassociation: if you respond you are with us, and if not we are free of you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأما الأعمال فلها دار أخرى، يحكم فيها أحكم الحاكمين",
+      "en": "As for deeds, they have another home, where the Wisest of judges rules",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

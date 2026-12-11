@@ -1,0 +1,60 @@
+{
+  "id": 3624,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:18",
+  "ayah_text_ar": "وَجَعَلْنَا بَيْنَهُمْ وَبَيْنَ ٱلْقُرَى ٱلَّتِى بَـٰرَكْنَا فِيهَا قُرًى ظَـٰهِرَةً وَقَدَّرْنَا فِيهَا ٱلسَّيْرَ ۖ سِيرُوا۟ فِيهَا لَيَالِىَ وَأَيَّامًا ءَامِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:18, retrieved 2026-12-11.",
+  "translation_en": "And We placed between them and the cities which We had blessed [many] visible cities. And We determined between them the [distances of] journey, [saying], \"Travel between them by night or by day in safety.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سيروا فيها ليالي وأياما آمنين | تفسير سبإ (18)",
+  "title_en": "Travel by night and day in safety | Tafsir of Saba (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "بحيث لا يكون عليهم مشقة، بحمل الزاد والمزاد ... وهذا من تمام نعمة الله عليهم، أن أمنهم من الخوف"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:18, 34:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "all said that this means the towns of Syria."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجعلنا بينهم وبين القرى التي باركنا فيها قرى ظاهرة: قال مجاهد والحسن وقتادة وغيرهم: قرى الشام",
+      "en": "We placed between them and the towns We blessed visible towns: Mujahid, al Hasan, Qatadah and others said, the towns of Syria",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورجح السعدي أنها قرى صنعاء، فهيأ لهم الأمن وتواصل القرى، فلا مشقة بحمل الزاد",
+      "en": "Al Sadi held the more apparent view to be the towns of Sana; He gave them safety and connected towns, so they need not carry provisions",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقدرنا فيها السير سيروا فيها ليالي وأياما آمنين: وهذا من تمام نعمة الله عليهم",
+      "en": "And set the stages of travel: travel in them by night and day in safety; part of Allah's complete favour on them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

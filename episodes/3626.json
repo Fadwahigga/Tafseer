@@ -1,0 +1,60 @@
+{
+  "id": 3626,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:20",
+  "ayah_text_ar": "وَلَقَدْ صَدَّقَ عَلَيْهِمْ إِبْلِيسُ ظَنَّهُۥ فَٱتَّبَعُوهُ إِلَّا فَرِيقًا مِّنَ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:20, retrieved 2026-12-11.",
+  "translation_en": "And Iblees had already confirmed through them his assumption, so they followed him, except for a party of believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد صدق عليهم إبليس ظنه | تفسير سبإ (20)",
+  "title_en": "Iblis proved his assumption true | Tafsir of Saba (20)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/34:20/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 34:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولقد ظن إبليس ظنًا غير يقين أنه سيضل بني آدم ... فإنهم ثبتوا على طاعة الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:20, 34:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "I will surely seize and mislead his offspring all but a few!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد صدق عليهم إبليس ظنه: ظن ظنا غير يقين أنه سيضلهم، فصدق ظنه",
+      "en": "Iblis proved his assumption about them true: he guessed without certainty that he would mislead them, and it came true",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فاتبعوه إلا فريقا من المؤمنين: فإنهم ثبتوا على طاعة الله",
+      "en": "So they followed him, except a party of believers: who held firm in obeying Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقول إبليس: لأحتنكن ذريته إلا قليلا",
+      "en": "Ibn Kathir: as Iblis said: I will seize his offspring, all but a few",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

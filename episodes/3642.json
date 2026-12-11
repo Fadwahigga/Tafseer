@@ -1,0 +1,60 @@
+{
+  "id": 3642,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:36",
+  "ayah_text_ar": "قُلْ إِنَّ رَبِّى يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:36, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Indeed, my Lord extends provision for whom He wills and restricts [it], but most of the people do not know.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يبسط الرزق لمن يشاء ويقدر | تفسير سبإ (36)",
+  "title_en": "He extends and restricts provision | Tafsir of Saba (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأن بسط الرزق وتضييقه, ليس دليلا على ما زعمتم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:34, 34:35, 34:36, 34:37, 34:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, He gives wealth to those whom He loves and those whom He does not love, ... Allah does not look at your outward appearance or your wealth, rather He looks at your hearts and your deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل إن ربي يبسط الرزق لمن يشاء ويقدر: فبسط الرزق وتضييقه ليس دليلا على ما زعمتم",
+      "en": "Say: my Lord extends provision for whom He wills and restricts it: wealth or want is no proof of what you claim",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعطي المال من يحب ومن لا يحب",
+      "en": "Ibn Kathir: He gives wealth to those He loves and those He does not",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: إن الله لا ينظر إلى صوركم وأموالكم، ولكن ينظر إلى قلوبكم وأعمالكم",
+      "en": "In Muslim: Allah does not look at your forms or your wealth, but at your hearts and your deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

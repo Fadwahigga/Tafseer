@@ -1,0 +1,60 @@
+{
+  "id": 3640,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:34",
+  "ayah_text_ar": "وَمَآ أَرْسَلْنَا فِى قَرْيَةٍ مِّن نَّذِيرٍ إِلَّا قَالَ مُتْرَفُوهَآ إِنَّا بِمَآ أُرْسِلْتُم بِهِۦ كَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:34, retrieved 2026-12-11.",
+  "translation_en": "And We did not send into a city any warner except that its affluent said, \"Indeed we, in that with which you were sent, are disbelievers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا قال مترفوها | تفسير سبإ (34)",
+  "title_en": "Its affluent ones said | Tafsir of Saba (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "كفر به مترفوها, وأبطرتهم نعمتهم وفخروا بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:34, 34:35, 34:36, 34:37, 34:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "and the weaker people of the town followed him. ... They are their tyrants, chiefs and leaders in evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أرسلنا في قرية من نذير إلا قال مترفوها إنا بما أرسلتم به كافرون: أبطرتهم نعمتهم",
+      "en": "We never sent a warner to a town but its affluent said: we reject what you were sent with; their luxury made them arrogant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تسلية لنبيه، فما من نبي إلا كذبه مترفو قومه واتبعه الضعفاء",
+      "en": "Ibn Kathir: a consolation to His Prophet; every prophet was denied by his people's affluent and followed by the weak",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: هم جبابرتهم ورؤوسهم وقادتهم في الشر",
+      "en": "Qatadah said: they are their tyrants, chiefs and leaders in evil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

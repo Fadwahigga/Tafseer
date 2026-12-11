@@ -1,0 +1,60 @@
+{
+  "id": 3614,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:8",
+  "ayah_text_ar": "أَفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَم بِهِۦ جِنَّةٌۢ ۗ بَلِ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْـَٔاخِرَةِ فِى ٱلْعَذَابِ وَٱلضَّلَـٰلِ ٱلْبَعِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:8, retrieved 2026-12-11.",
+  "translation_en": "Has he invented about Allāh a lie or is there in him madness?\" Rather, they who do not believe in the Hereafter will be in the punishment and [are in] extreme error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفترى على الله كذبا أم به جنة | تفسير سبإ (8)",
+  "title_en": "A lie, or madness | Tafsir of Saba (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولقد علموا, أنه أصدق خلق اللّه وأعقلهم ... وبذلوا أنفسهم وأموالهم, في صد الناس عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:7, 34:8, 34:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, their disbelief, which will lead them to the torment of Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفترى على الله كذبا أم به جنة: ولقد علموا أنه أصدق خلق الله وأعقلهم",
+      "en": "Has he invented a lie about Allah, or is he mad? Yet they knew him to be the most truthful and sound minded of people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو كان مجنونا لما احتفلتم بدعوته وبذلتم أموالكم في الصد عنه",
+      "en": "Were he mad, you would not have spent your wealth turning people from him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل الذين لا يؤمنون بالآخرة في العذاب والضلال البعيد: ابن كثير: كفرهم يقودهم إلى عذاب الله",
+      "en": "Rather those who do not believe in the Hereafter are in punishment and far error: Ibn Kathir said, their disbelief leads them to Allah's punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

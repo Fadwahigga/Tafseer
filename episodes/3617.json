@@ -1,0 +1,60 @@
+{
+  "id": 3617,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:11",
+  "ayah_text_ar": "أَنِ ٱعْمَلْ سَـٰبِغَـٰتٍ وَقَدِّرْ فِى ٱلسَّرْدِ ۖ وَٱعْمَلُوا۟ صَـٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:11, retrieved 2026-12-11.",
+  "translation_en": "[Commanding him], \"Make full coats of mail and calculate [precisely] the links, and work [all of you] righteousness. Indeed I, of what you do, am Seeing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن اعمل سابغات وقدر في السرد | تفسير سبإ (11)",
+  "title_en": "Make coats of mail | Tafsir of Saba (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يقدره حلقا, ويصنعه كذلك, ثم يدخل بعضها ببعض ... أمره بشكره, وأن يعملوا صالحا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:10, 34:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "but make it just right."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أن اعمل سابغات وقدر في السرد: علمه كيف يقدر الحلق ثم يدخل بعضها في بعض",
+      "en": "Make full coats of mail and measure the links: He taught him to size the rings and fit them into one another",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: لا تدق المسمار فيقلق في الحلقة، ولا تغلظه فيفصمها، بل اجعله بقدر",
+      "en": "Mujahid said: do not make the rivets too loose or too tight, but just right",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واعملوا صالحا إني بما تعملون بصير: أمره بشكره، فإنه مطلع على أعمالهم",
+      "en": "And do good; I see what you do: He told him to give thanks, for He sees all their deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

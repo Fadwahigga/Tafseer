@@ -1,0 +1,67 @@
+{
+  "id": 3629,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:23",
+  "ayah_text_ar": "وَلَا تَنفَعُ ٱلشَّفَـٰعَةُ عِندَهُۥٓ إِلَّا لِمَنْ أَذِنَ لَهُۥ ۚ حَتَّىٰٓ إِذَا فُزِّعَ عَن قُلُوبِهِمْ قَالُوا۟ مَاذَا قَالَ رَبُّكُمْ ۖ قَالُوا۟ ٱلْحَقَّ ۖ وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:23, retrieved 2026-12-11.",
+  "translation_en": "And intercession does not benefit with Him except for one whom He permits. [And those wait] until, when terror is removed from their hearts, they will say [to one another], \"What has your Lord said?\" They will say, \"The truth.\" And He is the Most High, the Grand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالوا الحق وهو العلي الكبير | تفسير سبإ (23)",
+  "title_en": "They say: the truth | Tafsir of Saba (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "قطعها اللّه وبيَّن بطلانها ... وأن ما قال اللّه, وأخبرت به عنه رسله, هو الحق ... بذاته, فوق جميع مخلوقاته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:22, 34:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "the angels beat their wings in submission to His Words,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تنفع الشفاعة عنده إلا لمن أذن له: فقطع الله تعلقات المشركين بأندادهم",
+      "en": "Intercession avails with Him only for whom He permits: so Allah cut off every hope the idolaters placed in their rivals",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حتى إذا فزع عن قلوبهم قالوا ماذا قال ربكم قالوا الحق: وفي البخاري: إذا قضى الله الأمر في السماء ضربت الملائكة بأجنحتها خضعانا لقوله",
+      "en": "Until, when fear leaves their hearts, they say: what did your Lord say? They say: the truth; in al Bukhari, when Allah decrees a matter in heaven, the angels beat their wings in submission to His word",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويحتمل عند السعدي أنها في المشركين يوم القيامة، يقرون أن ما قاله الله هو الحق",
+      "en": "Al Sadi also allows that it refers to the idolaters on Resurrection, admitting that what Allah said is the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو العلي الكبير: العلي بذاته فوق خلقه، الكبير في ذاته وصفاته",
+      "en": "He is the Most High, the Great: high above His creation, great in essence and attributes",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

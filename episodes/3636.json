@@ -1,0 +1,60 @@
+{
+  "id": 3636,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:30",
+  "ayah_text_ar": "قُل لَّكُم مِّيعَادُ يَوْمٍ لَّا تَسْتَـْٔخِرُونَ عَنْهُ سَاعَةً وَلَا تَسْتَقْدِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:30, retrieved 2026-12-11.",
+  "translation_en": "Say, \"For you is the appointment of a Day [when] you will not remain thereafter an hour, nor will you precede [it].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لكم ميعاد يوم | تفسير سبإ (30)",
+  "title_en": "An appointed Day | Tafsir of Saba (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاحذروا ذلك اليوم, وأعدوا له عدته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:28, 34:29, 34:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "you have an appointed time which is fixed and cannot be changed or altered. ... Verily, the term of Allah when it comes, cannot be delayed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل لكم ميعاد يوم لا تستأخرون عنه ساعة ولا تستقدمون: فاحذروا ذلك اليوم وأعدوا له",
+      "en": "Say: you have the appointment of a Day you cannot delay by an hour or bring forward: so beware of it and prepare",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لكم ميعاد محدود لا يزاد ولا ينقص، فإذا جاء لا يؤخر ولا يقدم",
+      "en": "Ibn Kathir: you have a fixed time that cannot be changed; when it comes, it is neither delayed nor advanced",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: إن أجل الله إذا جاء لا يؤخر",
+      "en": "As He said: when Allah's term comes, it cannot be delayed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

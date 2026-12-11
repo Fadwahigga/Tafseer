@@ -1,0 +1,60 @@
+{
+  "id": 3623,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:17",
+  "ayah_text_ar": "ذَٰلِكَ جَزَيْنَـٰهُم بِمَا كَفَرُوا۟ ۖ وَهَلْ نُجَـٰزِىٓ إِلَّا ٱلْكَفُورَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:17, retrieved 2026-12-11.",
+  "translation_en": "[By] that We repaid them because they disbelieved. And do We [thus] repay except the ungrateful?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهل نجازي إلا الكفور | تفسير سبإ (17)",
+  "title_en": "Do We repay any but the ungrateful | Tafsir of Saba (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "فكما بدلوا الشكر الحسن, بالكفر القبيح, بدلوا تلك النعمة بما ذكر ... إلا من كفر باللّه وبطر النعمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:15, 34:16, 34:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "no one will be punished in a manner that befits the sin except the ungrateful disbelievers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك جزيناهم بما كفروا: فكما بدلوا الشكر بالكفر، بدلت نعمتهم",
+      "en": "So We repaid them for their ingratitude: as they exchanged thanks for denial, their blessing was exchanged",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهل نجازي إلا الكفور: جزاء العقوبة إلا من كفر بالله وبطر النعمة",
+      "en": "Do We so repay any but the ungrateful? Repaying with punishment only those who deny Allah and spurn blessings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال الحسن البصري: صدق الله، لا يعاقب بمثل فعله إلا الكفور",
+      "en": "Al Hasan al Basri said: Allah has spoken the truth; none is punished like for like except the ungrateful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

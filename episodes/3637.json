@@ -1,0 +1,60 @@
+{
+  "id": 3637,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:31",
+  "ayah_text_ar": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لَن نُّؤْمِنَ بِهَـٰذَا ٱلْقُرْءَانِ وَلَا بِٱلَّذِى بَيْنَ يَدَيْهِ ۗ وَلَوْ تَرَىٰٓ إِذِ ٱلظَّـٰلِمُونَ مَوْقُوفُونَ عِندَ رَبِّهِمْ يَرْجِعُ بَعْضُهُمْ إِلَىٰ بَعْضٍ ٱلْقَوْلَ يَقُولُ ٱلَّذِينَ ٱسْتُضْعِفُوا۟ لِلَّذِينَ ٱسْتَكْبَرُوا۟ لَوْلَآ أَنتُمْ لَكُنَّا مُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:31, retrieved 2026-12-11.",
+  "translation_en": "And those who disbelieve say, \"We will never believe in this Qur’ān nor in that before it.\" But if you could see when the wrongdoers are made to stand before their Lord, refuting each others' words... Those who were oppressed will say to those who were arrogant, \"If not for you, we would have been believers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لولا أنتم لكنا مؤمنين | تفسير سبإ (31)",
+  "title_en": "But for you, we would have believed | Tafsir of Saba (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "لرأيت أمرا عظيما وهولا جسيما ... ومقصودهم بذلك أن يكون العذاب على الرؤساء دونهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:31, 34:32, 34:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us about the excessive wrongdoing and stubbornness of the disbelievers,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقال الذين كفروا لن نؤمن بهذا القرآن ولا بالذي بين يديه: ابن كثير: عتوا وعنادا",
+      "en": "The disbelievers say: we will never believe in this Quran nor what came before it; Ibn Kathir said, in arrogance and stubbornness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولو ترى إذ الظالمون موقوفون عند ربهم يرجع بعضهم إلى بعض القول: لرأيت أمرا عظيما",
+      "en": "If you could see the wrongdoers stood before their Lord, throwing words back at each other: you would see something terrible",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يقول الذين استضعفوا للذين استكبروا لولا أنتم لكنا مؤمنين: يريدون أن يكون العذاب على الرؤساء دونهم",
+      "en": "The weak say to the arrogant: but for you we would have been believers; wanting the punishment to fall on the leaders, not on them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

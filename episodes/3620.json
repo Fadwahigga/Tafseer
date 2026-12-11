@@ -1,0 +1,60 @@
+{
+  "id": 3620,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:14",
+  "ayah_text_ar": "فَلَمَّا قَضَيْنَا عَلَيْهِ ٱلْمَوْتَ مَا دَلَّهُمْ عَلَىٰ مَوْتِهِۦٓ إِلَّا دَآبَّةُ ٱلْأَرْضِ تَأْكُلُ مِنسَأَتَهُۥ ۖ فَلَمَّا خَرَّ تَبَيَّنَتِ ٱلْجِنُّ أَن لَّوْ كَانُوا۟ يَعْلَمُونَ ٱلْغَيْبَ مَا لَبِثُوا۟ فِى ٱلْعَذَابِ ٱلْمُهِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:14, retrieved 2026-12-11.",
+  "translation_en": "And when We decreed for him [i.e., Solomon] death, nothing indicated to them [i.e., the jinn] his death except a creature of the earth eating his staff. But when he fell, it became clear to the jinn that if they had known the unseen, they would not have remained in humiliating punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما دلهم على موته إلا دابة الأرض | تفسير سبإ (14)",
+  "title_en": "Only a creature revealed his death | Tafsir of Saba (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "فصاروا إذا مروا به وهو متكئ عليها, ظنوه حيا, وهابوه ... فأراد اللّه تعالى أن يُرِيَ العباد كذبهم في هذه الدعوى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "which was a kind of worm, ate through the stick,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما قضينا عليه الموت: مات متكئا على عصاه، فظنته الشياطين حيا فهابوه",
+      "en": "When We decreed his death: he died leaning on his staff, and the devils thought him alive and feared him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما دلهم على موته إلا دابة الأرض تأكل منسأته: ابن كثير: الأرضة، أكلت العصا فسقط",
+      "en": "Nothing showed them his death but a creature of the earth eating his staff: Ibn Kathir said, a kind of worm ate through it and he fell",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما خر تبينت الجن أن لو كانوا يعلمون الغيب ما لبثوا في العذاب المهين: فظهر كذبهم في دعوى علم الغيب",
+      "en": "When he fell, the jinn realised that had they known the unseen they would not have stayed in humiliating toil: their claim to know the unseen was exposed",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
