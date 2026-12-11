@@ -1,0 +1,60 @@
+{
+  "id": 3389,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:49",
+  "ayah_text_ar": "بَلْ هُوَ ءَايَـٰتٌۢ بَيِّنَـٰتٌ فِى صُدُورِ ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ ۚ وَمَا يَجْحَدُ بِـَٔايَـٰتِنَآ إِلَّا ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:49, retrieved 2026-12-11.",
+  "translation_en": "Rather, it [i.e., the Qur’ān] is distinct verses [preserved] within the breasts of those who have been given knowledge. And none reject Our verses except the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في صدور الذين أوتوا العلم | تفسير العنكبوت (49)",
+  "title_en": "In the hearts of those given knowledge | Tafsir of Al-'Ankabut (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإما متجاهل عرف أنه حق فعانده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:47, 29:48, 29:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "It is memorized by the scholars for whom Allah makes it easy to memorize, recite and interpret. ... revealing to you a Book which cannot be washed away by water,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل هو آيات بينات في صدور الذين أوتوا العلم: ابن كثير: يحفظه العلماء، يسر الله عليهم حفظه",
+      "en": "Rather it is clear verses in the hearts of those given knowledge: Ibn Kathir said, scholars memorise it, Allah making it easy for them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: وأنزلت عليك كتابا لا يغسله الماء، تقرؤه نائما ويقظان",
+      "en": "In Muslim: I have sent down to you a Book that water cannot wash away, which you recite asleep and awake",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يجحد بآياتنا إلا الظالمون: جاهل تكلم بغير علم، أو متجاهل عرف الحق فعانده",
+      "en": "None reject Our signs but the wrongdoers: one ignorant speaking without knowledge, or one who knew the truth and opposed it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

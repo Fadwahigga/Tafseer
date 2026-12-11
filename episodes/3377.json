@@ -1,0 +1,60 @@
+{
+  "id": 3377,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:37",
+  "ayah_text_ar": "فَكَذَّبُوهُ فَأَخَذَتْهُمُ ٱلرَّجْفَةُ فَأَصْبَحُوا۟ فِى دَارِهِمْ جَـٰثِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:37, retrieved 2026-12-11.",
+  "translation_en": "But they denied him, so the earthquake seized them, and they became within their home [corpses] fallen prone.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأخذتهم الرجفة | تفسير العنكبوت (37)",
+  "title_en": "The earthquake seized them | Tafsir of Al-'Ankabut (37)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/29:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 29:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأخذتهم الزلزلة الشديدة، فأصبحوا في دارهم صَرْعى هالكين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:36, 29:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "So Allah destroyed them with a mighty earthquake that convulsed their land, ... They were dead."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكذبوه فأخذتهم الرجفة فأصبحوا في دارهم جاثمين: صرعى هالكين",
+      "en": "They denied him, so the earthquake seized them, and they lay fallen in their homes: dead",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أهلكهم الله برجفة عظيمة زلزلت أرضهم، وصيحة أخرجت القلوب من أجسادها",
+      "en": "Ibn Kathir: Allah destroyed them with a mighty quake that shook their land and a blast that tore their hearts from their bodies",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: ميتين",
+      "en": "Qatadah said: dead",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3402,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:62",
+  "ayah_text_ar": "ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُ لَهُۥٓ ۚ إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:62, retrieved 2026-12-11.",
+  "translation_en": "Allāh extends provision for whom He wills of His servants and restricts for him. Indeed Allāh is, of all things, Knowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الله يبسط الرزق لمن يشاء | تفسير العنكبوت (62)",
+  "title_en": "Allah extends provision to whom He wills | Tafsir of Al-'Ankabut (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "وبسط الرزق على من يشاء، وضيقه على من يشاء ... حكمة منه، ولعلمه بما يصلح عباده وما ينبغي لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:61, 29:62, 29:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "He made them and their provision different, so that some were rich and some were poor, and He knew best what was suitable for each of them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الله يبسط الرزق لمن يشاء من عباده ويقدر له",
+      "en": "Allah extends provision to whom He wills of His servants and restricts it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حكمة منه، ولعلمه بما يصلح عباده وما ينبغي لهم",
+      "en": "Out of His wisdom, and His knowledge of what suits His servants and what they need",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فاوت بينهم فجعل بعضهم غنيا وبعضهم فقيرا، وهو أعلم بما يصلح لكل منهم",
+      "en": "Ibn Kathir: He made them differ, some rich and some poor, and He knows best what suits each",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

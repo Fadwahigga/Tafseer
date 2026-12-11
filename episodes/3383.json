@@ -1,0 +1,60 @@
+{
+  "id": 3383,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:43",
+  "ayah_text_ar": "وَتِلْكَ ٱلْأَمْثَـٰلُ نَضْرِبُهَا لِلنَّاسِ ۖ وَمَا يَعْقِلُهَآ إِلَّا ٱلْعَـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:43, retrieved 2026-12-11.",
+  "translation_en": "And these examples We present to the people, but none will understand them except those of knowledge.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما يعقلها إلا العالمون | تفسير العنكبوت (43)",
+  "title_en": "Only the knowing understand them | Tafsir of Al-'Ankabut (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولأنها تقرب الأمور المعقولة بالأمور المحسوسة ... أي: أهل العلم الحقيقي، الذين وصل العلم إلى قلوبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:41, 29:42, 29:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "I never came across an Ayah of the Book of Allah that I did not know, but it grieved me,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتلك الأمثال نضربها للناس: لأنها تقرب المعقول بالمحسوس فيتضح المعنى",
+      "en": "These examples We give for people: they bring the abstract near through the tangible, so the meaning is clear",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما يعقلها إلا العالمون: أهل العلم الحقيقي الذين وصل العلم إلى قلوبهم",
+      "en": "None understand them but those of knowledge: true scholars whose knowledge reached their hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال عمرو بن مرة: ما مررت بآية لا أعرفها إلا أحزنتني، لهذه الآية",
+      "en": "Amr bin Murrah said: I never came across a verse I did not understand but it grieved me, because of this verse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3394,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:54",
+  "ayah_text_ar": "يَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَإِنَّ جَهَنَّمَ لَمُحِيطَةٌۢ بِٱلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:54, retrieved 2026-12-11.",
+  "translation_en": "They urge you to hasten the punishment. And indeed, Hell will be encompassing of the disbelievers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن جهنم لمحيطة بالكافرين | تفسير العنكبوت (54)",
+  "title_en": "Hell surrounds the disbelievers | Tafsir of Al-'Ankabut (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن أمامهم العذاب الأخروي ... قد أحاطت بهم من كل جانب، كما أحاطت بهم ذنوبهم وسيئاتهم وكفرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:53, 29:54, 29:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "but it will undoubtedly befall them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يستعجلونك بالعذاب: وإن لم ينزل عليهم العذاب الدنيوي فأمامهم العذاب الأخروي",
+      "en": "They urge you to hasten the punishment: even if no worldly punishment comes, the punishment of the next life awaits",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن جهنم لمحيطة بالكافرين: أحاطت بهم كما أحاطت بهم ذنوبهم",
+      "en": "Hell surely surrounds the disbelievers: encircling them as their sins encircled them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يستعجلونك بالعذاب، وهو واقع بهم لا محالة",
+      "en": "Ibn Kathir: they urge you to hasten the punishment, yet it will surely fall on them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

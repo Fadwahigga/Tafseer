@@ -1,0 +1,60 @@
+{
+  "id": 3382,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:42",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ يَعْلَمُ مَا يَدْعُونَ مِن دُونِهِۦ مِن شَىْءٍ ۚ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:42, retrieved 2026-12-11.",
+  "translation_en": "Indeed, Allāh knows whatever thing they call upon other than Him. And He is the Exalted in Might, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الله يعلم ما يدعون من دونه | تفسير العنكبوت (42)",
+  "title_en": "Allah knows what they call on | Tafsir of Al-'Ankabut (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنهم ما يدعون من دون اللّه شيئا موجودا، ولا إلها له حقيقة ... الذي له القوة جميعا ... الذي يضع الأشياء مواضعها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:41, 29:42, 29:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then Allah warns those who worship others besides Him and associate others with Him that He knows what they do"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله يعلم ما يدعون من دونه من شيء: أنهم لا يدعون شيئا موجودا ولا إلها حقيقيا",
+      "en": "Allah knows whatever they call on besides Him: that they call on nothing real and no true god",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو العزيز الحكيم: له القوة جميعا، ويضع الأشياء مواضعها",
+      "en": "He is the Almighty, the Wise: all power is His, and He puts things in their place",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتوعد من عبد غيره بأنه يعلم ما يفعلون، وسيجزيهم",
+      "en": "Ibn Kathir: He warns those who worship others that He knows what they do and will repay them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

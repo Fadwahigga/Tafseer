@@ -1,0 +1,60 @@
+{
+  "id": 3397,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:57",
+  "ayah_text_ar": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۖ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:57, retrieved 2026-12-11.",
+  "translation_en": "Every soul will taste death. Then to Us will you be returned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كل نفس ذائقة الموت | تفسير العنكبوت (57)",
+  "title_en": "Every soul will taste death | Tafsir of Al-'Ankabut (57)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/29:57/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 29:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم إلينا ترجعون للحساب والجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:56, 29:57, 29:58, 29:59, 29:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "wherever you are, death with catch up with you, so always obey Allah and be where Allah commands you to be, ... Death is inevitable and there is no escape from it,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل نفس ذائقة الموت ثم إلينا ترجعون: للحساب والجزاء",
+      "en": "Every soul will taste death, then to Us you will be returned: for reckoning and recompense",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حيثما كنتم أدرككم الموت، فكونوا في طاعة الله حيث أمركم",
+      "en": "Ibn Kathir: wherever you are, death will reach you, so be in Allah's obedience wherever He commands",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الموت لا بد منه، ثم المرجع إلى الله",
+      "en": "For death is certain, then the return is to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

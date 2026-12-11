@@ -1,0 +1,60 @@
+{
+  "id": 3398,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:58",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ لَنُبَوِّئَنَّهُم مِّنَ ٱلْجَنَّةِ غُرَفًا تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا ۚ نِعْمَ أَجْرُ ٱلْعَـٰمِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:58, retrieved 2026-12-11.",
+  "translation_en": "And those who have believed and done righteous deeds - We will surely assign to them of Paradise [elevated] chambers beneath which rivers flow, wherein they abide eternally. Excellent is the reward of the [righteous] workers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نعم أجر العاملين | تفسير العنكبوت (58)",
+  "title_en": "Excellent is the reward of the workers | Tafsir of Al-'Ankabut (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "بإنزاله الغرف العالية، والمنازل الأنيقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:56, 29:57, 29:58, 29:59, 29:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "water, wine, honey and milk ... they will remain there forever, never wanting to leave."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين آمنوا وعملوا الصالحات لنبوئنهم من الجنة غرفا: المنازل العالية الأنيقة",
+      "en": "Those who believe and do good, We will settle them in high chambers of Paradise: lofty, elegant dwellings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "تجري من تحتها الأنهار: ابن كثير: من ماء وخمر وعسل ولبن، يصرفونها حيث شاؤوا",
+      "en": "Rivers flowing beneath: Ibn Kathir said, of water, wine, honey and milk, directed wherever they wish",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "خالدين فيها: ابن كثير: مقيمين أبدا لا يبغون عنها حولا، نعم أجر العاملين",
+      "en": "Abiding therein: Ibn Kathir said, staying forever, never wanting to leave; excellent is the reward of the workers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
