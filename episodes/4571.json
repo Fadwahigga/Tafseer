@@ -1,0 +1,60 @@
+{
+  "id": 4571,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:26",
+  "ayah_text_ar": "ذَٰلِكَ بِأَنَّهُمْ قَالُوا۟ لِلَّذِينَ كَرِهُوا۟ مَا نَزَّلَ ٱللَّهُ سَنُطِيعُكُمْ فِى بَعْضِ ٱلْأَمْرِ ۖ وَٱللَّهُ يَعْلَمُ إِسْرَارَهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:26, retrieved 2026-12-11.",
+  "translation_en": "That is because they said to those who disliked what Allāh sent down, \"We will obey you in part of the matter.\" And Allāh knows what they conceal.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سنطيعكم في بعض الأمر | تفسير محمد (26)",
+  "title_en": "We will obey you in part | Tafsir of Muhammad (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك أنهم قد تبين لهم الهدى، فزهدوا فيه ورفضوه ... أي: الذي يوافق أهواءهم ... فلذلك فضحهم، وبينها لعباده المؤمنين، لئلا يغتروا بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:24, 47:25, 47:26, 47:27, 47:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "as is the common practice of the hypocrites who declare the opposite of what they conceal."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تبين لهم الهدى فرفضوه، وقالوا لأعداء الله: سنطيعكم في بعض الأمر، ما يوافق أهواءهم",
+      "en": "Guidance was clear to them yet they rejected it, saying to Allah's enemies: we will obey you in part, what suits their desires",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والله يعلم إسرارهم، فلذلك فضحهم وبينها للمؤمنين لئلا يغتروا",
+      "en": "Allah knows their secrets, so He exposed them and showed them to the believers lest they be deceived",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مالؤوهم سرا كعادة المنافقين يظهرون خلاف ما يبطنون",
+      "en": "Ibn Kathir: they conspired with them in secret, the hypocrites' way of showing the opposite of what they hide",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

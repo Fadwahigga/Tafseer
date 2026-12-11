@@ -1,0 +1,67 @@
+{
+  "id": 4561,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:16",
+  "ayah_text_ar": "وَمِنْهُم مَّن يَسْتَمِعُ إِلَيْكَ حَتَّىٰٓ إِذَا خَرَجُوا۟ مِنْ عِندِكَ قَالُوا۟ لِلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ مَاذَا قَالَ ءَانِفًا ۚ أُو۟لَـٰٓئِكَ ٱلَّذِينَ طَبَعَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ وَٱتَّبَعُوٓا۟ أَهْوَآءَهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:16, retrieved 2026-12-11.",
+  "translation_en": "And among them, [O Muḥammad], are those who listen to you, until when they depart from you, they say to those who were given knowledge, \"What has he said just now?\" Those are the ones of whom Allāh has sealed over their hearts and who have followed their [own] desires.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماذا قال آنفا | تفسير محمد (16)",
+  "title_en": "What did he just say | Tafsir of Muhammad (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "ما تقول استماعا، لا عن قبول وانقياد، بل معرضة قلوبهم عنه ... فإنهم لو كانوا حريصين على الخير لألقوا إليه أسماعهم، ووعته قلوبهم ... أي: ختم عليها، وسد أبواب الخير التي تصل إليها بسبب اتباعهم أهواءهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:16, 47:17, 47:18, 47:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "listen to his words without understanding anything. ... which means that they had neither sound understanding nor correct intentions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن المنافقين من يستمع إليك استماعا لا عن قبول، بل معرضة قلوبهم",
+      "en": "Among the hypocrites are some who listen to you, not to accept, their hearts turned away",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حتى إذا خرجوا قالوا للذين أوتوا العلم: ماذا قال آنفا؟ ولو حرصوا على الخير لوعته قلوبهم",
+      "en": "When they leave they ask the learned: what did he just say? Had they cared for good, their hearts would have retained it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك طبع الله على قلوبهم: ختم عليها بسبب اتباعهم أهواءهم",
+      "en": "Those are the ones whose hearts Allah sealed: closed because they followed their desires",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يجلسون إلى الرسول ويسمعون ولا يفهمون، فلا فهم صحيح ولا قصد صحيح",
+      "en": "Ibn Kathir: they sat with the Messenger and listened without understanding; neither sound understanding nor right intention",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

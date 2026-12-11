@@ -1,0 +1,67 @@
+{
+  "id": 4549,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:4",
+  "ayah_text_ar": "فَإِذَا لَقِيتُمُ ٱلَّذِينَ كَفَرُوا۟ فَضَرْبَ ٱلرِّقَابِ حَتَّىٰٓ إِذَآ أَثْخَنتُمُوهُمْ فَشُدُّوا۟ ٱلْوَثَاقَ فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً حَتَّىٰ تَضَعَ ٱلْحَرْبُ أَوْزَارَهَا ۚ ذَٰلِكَ وَلَوْ يَشَآءُ ٱللَّهُ لَٱنتَصَرَ مِنْهُمْ وَلَـٰكِن لِّيَبْلُوَا۟ بَعْضَكُم بِبَعْضٍ ۗ وَٱلَّذِينَ قُتِلُوا۟ فِى سَبِيلِ ٱللَّهِ فَلَن يُضِلَّ أَعْمَـٰلَهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:4, retrieved 2026-12-11.",
+  "translation_en": "So when you meet those who disbelieve [in battle], strike [their] necks until, when you have inflicted slaughter upon them, then secure [their] bonds, and either [confer] favor afterwards or ransom [them] until the war lays down its burdens. That [is the command]. And if Allāh had willed, He could have taken vengeance upon them [Himself], but [He ordered armed struggle] to test some of you by means of others. And those who are killed in the cause of Allāh - never will He waste their deeds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا لقيتم الذين كفروا | تفسير محمد (4)",
+  "title_en": "When you meet them in battle | Tafsir of Muhammad (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "في الحرب والقتال، فاصدقوهم القتال ... وتكسروا شوكتهم ... فأنتم بالخيار بين المن عليهم ... فلا قتل ولا أسر ... ويتبين بذلك أحوال العباد، الصادق من الكاذب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:4, 47:5, 47:6, 47:7, 47:8, 47:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "after the war ends and the conflict has ceased, you have a choice in regard to the captives ... There will always be a group of my Ummah victorious upon the truth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا لقيتم الكفار في الحرب والقتال فاصدقوهم القتال حتى تكسروا شوكتهم",
+      "en": "When you meet the disbelievers in war and battle, fight them earnestly until you break their strength",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فشدوا الوثاق، فأنتم بالخيار بين المن والفداء، وإذا لم يكن حرب فلا قتل ولا أسر",
+      "en": "Then bind captives firmly; you may free them as a favour or for ransom; when there is no war, there is neither killing nor captivity",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو يشاء الله لانتصر منهم، ولكن ليبلو بعضكم ببعض، ويتبين الصادق من الكاذب",
+      "en": "Had Allah willed, He would have taken vengeance Himself, but He tests some by others, to show the truthful from the liar",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعد انتهاء الحرب يخير في الأسرى بين المن والفداء، وفي الحديث: لا تزال طائفة من أمتي ظاهرين على الحق",
+      "en": "Ibn Kathir: after the war ends, captives may be freed as a favour or for ransom; in the hadith: a group of my Ummah will always prevail upon the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

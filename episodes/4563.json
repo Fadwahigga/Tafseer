@@ -1,0 +1,67 @@
+{
+  "id": 4563,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:18",
+  "ayah_text_ar": "فَهَلْ يَنظُرُونَ إِلَّا ٱلسَّاعَةَ أَن تَأْتِيَهُم بَغْتَةً ۖ فَقَدْ جَآءَ أَشْرَاطُهَا ۚ فَأَنَّىٰ لَهُمْ إِذَا جَآءَتْهُمْ ذِكْرَىٰهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:18, retrieved 2026-12-11.",
+  "translation_en": "Then do they await except that the Hour should come upon them unexpectedly? But already there have come [some of] its indications. Then how [i.e., what good] to them, when it has come, will be their remembrance?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فقد جاء أشراطها | تفسير محمد (18)",
+  "title_en": "Its signs have come | Tafsir of Muhammad (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: علاماتها الدالة على قربها ... قد فات ذلك، وذهب وقت التذكر ... ففي هذا الحث على الاستعداد قبل مفاجأة الموت، فإن موت الإنسان قيام ساعته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:16, 47:17, 47:18, 47:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "is one of the signs of the Hour, because he is the Finality of the Messengers. ... I have been sent before the Hour as these two (fingers)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهل ينتظرون إلا الساعة أن تأتيهم بغتة؟ فقد جاء أشراطها: علاماتها الدالة على قربها",
+      "en": "What do they await but the Hour coming suddenly? Its signs have come: indications of its nearness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأنى لهم إذا جاءتهم ذكراهم؟ قد ذهب وقت التذكر",
+      "en": "How will remembering help them when it comes? The time for remembering will be gone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي هذا الحث على الاستعداد قبل مفاجأة الموت، فإن موت الإنسان قيام ساعته",
+      "en": "This urges preparing before death takes one by surprise, for a person's death is the coming of his own hour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعثته من أشراطها، وفي البخاري: بعثت أنا والساعة كهاتين",
+      "en": "Ibn Kathir: his coming is among its signs; in al-Bukhari: I and the Hour were sent like these two",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

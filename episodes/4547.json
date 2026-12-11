@@ -1,0 +1,67 @@
+{
+  "id": 4547,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:2",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَءَامَنُوا۟ بِمَا نُزِّلَ عَلَىٰ مُحَمَّدٍ وَهُوَ ٱلْحَقُّ مِن رَّبِّهِمْ ۙ كَفَّرَ عَنْهُمْ سَيِّـَٔاتِهِمْ وَأَصْلَحَ بَالَهُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:2, retrieved 2026-12-11.",
+  "translation_en": "And those who believe and do righteous deeds and believe in what has been sent down upon Muḥammad - and it is the truth from their Lord - He will remove from them their misdeeds and amend their condition.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كفر عنهم سيئاتهم وأصلح بالهم | تفسير محمد (2)",
+  "title_en": "He amends their state | Tafsir of Muhammad (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "صغارها وكبارها ... أي: أصلح دينهم ودنياهم، وقلوبهم وأعمالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:1, 47:2, 47:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "This provides proof that after Muhammad ... This means their matter. ... May Allah guide you and rectify your (Bal) affairs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين آمنوا بما أنزل على محمد وعملوا الصالحات، كفر عنهم سيئاتهم صغارها وكبارها",
+      "en": "Those who believe in what was sent to Muhammad and do good deeds, He removes their misdeeds, minor and major",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأصلح بالهم: أصلح دينهم ودنياهم وقلوبهم وأعمالهم، لأنهم اتبعوا الحق",
+      "en": "And amends their state: setting right their religion, worldly life, hearts and deeds, for they followed the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكر الإيمان بمحمد بعد العموم دليل أنه شرط بعد بعثته، وقال ابن عباس: البال الأمر",
+      "en": "Ibn Kathir: naming faith in Muhammad after the general shows it is required after his coming; Ibn Abbas said: bal means their matter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي حديث تشميت العاطس: يهديكم الله ويصلح بالكم",
+      "en": "In the reply to one who sneezes: may Allah guide you and set your affairs right",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

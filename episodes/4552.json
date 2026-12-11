@@ -1,0 +1,60 @@
+{
+  "id": 4552,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:7",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ وَيُثَبِّتْ أَقْدَامَكُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:7, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, if you support Allāh, He will support you and plant firmly your feet.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن تنصروا الله ينصركم | تفسير محمد (7)",
+  "title_en": "Support Allah, He supports you | Tafsir of Muhammad (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن ينصروا الله بالقيام بدينه، والدعوة إليه، وجهاد أعدائه، والقصد بذلك وجه الله ... أي: يربط على قلوبهم بالصبر والطمأنينة والثبات ... ويعينهم على أعدائهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:4, 47:5, 47:6, 47:7, 47:8, 47:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "That is because the reward is comparable to the type of deed that is performed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أن ينصروا الله بالقيام بدينه والدعوة إليه وجهاد أعدائه، يريدون بذلك وجهه",
+      "en": "That they support Allah by upholding His religion, calling to it and striving against its enemies, seeking His Face",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويثبت أقدامكم: يربط على قلوبهم بالصبر والطمأنينة ويعينهم على أعدائهم",
+      "en": "And make your feet firm: steadying hearts with patience and calm, and helping them against their enemies",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الجزاء من جنس العمل",
+      "en": "Ibn Kathir: the reward matches the kind of deed done",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

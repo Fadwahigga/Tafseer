@@ -1,0 +1,67 @@
+{
+  "id": 4567,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:22",
+  "ayah_text_ar": "فَهَلْ عَسَيْتُمْ إِن تَوَلَّيْتُمْ أَن تُفْسِدُوا۟ فِى ٱلْأَرْضِ وَتُقَطِّعُوٓا۟ أَرْحَامَكُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:22, retrieved 2026-12-11.",
+  "translation_en": "So would you perhaps, if you turned away, cause corruption on earth and sever your [ties of] relationship?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتقطعوا أرحامكم | تفسير محمد (22)",
+  "title_en": "And sever your ties of kin | Tafsir of Muhammad (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهما أمران، إما التزام لطاعة الله ... فما ثم إلا الفساد في الأرض بالعمل بالمعاصي وقطيعة الأرحام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:20, 47:21, 47:22, 47:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "Would it not please you that I join whoever joins you and sever whoever severs you ... but it rather means that if one ... This Hadith was also recorded by Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهما أمران: التزام طاعة الله ففيه الخير والفلاح، أو التولي عنها",
+      "en": "There are only two ways: holding to Allah's obedience, where good and success lie, or turning from it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما ثم إلا الفساد في الأرض بالمعاصي وقطيعة الأرحام",
+      "en": "Then nothing remains but corruption on earth through sins and severing kinship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي البخاري: قامت الرحم فاستعاذت من القطيعة، فقال: ألا ترضين أن أصل من وصلك وأقطع من قطعك؟",
+      "en": "Ibn Kathir: in al-Bukhari: the womb stood and sought refuge from severance; He said: would it not please you that I join whoever joins you and sever whoever severs you?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: ليس الواصل بالمكافئ، ولكن الواصل الذي إذا قطعت رحمه وصلها",
+      "en": "In al-Bukhari: the one who keeps ties is not he who reciprocates, but he who joins them when they are cut",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
