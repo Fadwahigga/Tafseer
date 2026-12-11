@@ -24,7 +24,11 @@ Five playlists, each with its own data, renderer and workflow:
 Everything is free: the Quran Foundation v4 API (`https://api.quran.com/api/v4`, no key),
 EveryAyah.com recitations, GitHub Actions. The channel accepts 12 uploads per rolling 24
 hours and refuses the 13th ("exceeded the number of videos", measured 2026-12-11); the
-schedule uses 11, leaving one for a manual run.
+schedule uses 11, leaving one for a manual run. The YouTube API quota is the second limit:
+uploads have their own bucket (100 a day), but each tafseer upload spends about 900 of the
+10,000 daily units (two caption tracks at 400, thumbnail 50, playlist 50) and every other
+upload about 100, so the schedule uses about 5,900. About four more tafseer uploads a day
+would exhaust it.
 
 Where each series stands is never written here (it changes hourly). Read it from the
 state files in section 4 and from `ls episodes | sort -n | tail -1`.
@@ -114,7 +118,9 @@ were uploaded ahead by hand, the run would end "done" without moving the pointer
 scheduler would start an empty run every hour.
 
 **Weekly YouTube check:** on Fridays (UTC) before 03:00, if `youtube_check.yml` has no run
-created today, the scheduler starts it (so 00:07, with 01:07 and 02:07 as retries). It uploads
+created today and no upload run is still going (a catch-up from before midnight would show its
+video in the playlist before its state commit), the scheduler starts it (so 00:07, with 01:07
+and 02:07 as retries; a failed run counts as that day's run). It uploads
 nothing, so it is outside the cap. See section 6.
 
 `surahs.yml` is not scheduled. Missed slots are made up later the same UTC day, never
@@ -163,8 +169,8 @@ All five follow one pattern:
 - `UPLOAD_TO_YOUTUBE: "false"` is a render-only switch for a manual run; see section 3 for why
   it is not a way to pause the schedule.
 
-**`youtube_check.yml` and `scripts/check_youtube.py`** (weekly, read-only, about 5 quota
-units). It finds the playlists by reading `YOUTUBE_PLAYLIST_ID: "..."` and `UPLOADED_FILE: "..."`
+**`youtube_check.yml` and `scripts/check_youtube.py`** (weekly, read-only, about 2 quota
+units per playlist plus 2 per 50 more videos). It finds the playlists by reading `YOUTUBE_PLAYLIST_ID: "..."` and `UPLOADED_FILE: "..."`
 from each workflow (no `UPLOADED_FILE` means `state/uploaded.txt`), then reports: a malformed
 line or a key or video id listed twice in an uploaded list; a video id in two lists; a
 recorded video that is gone, not `processed`, or whose privacy differs from the one recorded;
@@ -357,7 +363,8 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
    three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.
 6. Daily load is 11 of the channel's 12 uploads per rolling 24 hours, and the scheduler's
-   `CAP=12` leaves room for one manual upload a day. A new scheduled playlist needs the slots and `CAP` revisited; an
+   `CAP=12` leaves room for one manual upload a day. A new scheduled playlist needs the slots, `CAP`
+   and the API quota (section 1) revisited; an
    upload YouTube still refuses fails, keeps its pointer and retries the next hour.
 7. Never clear an uploaded list to "retry" an item: it re-uploads and leaves a dead
    playlist row.

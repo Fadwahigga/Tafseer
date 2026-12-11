@@ -16,7 +16,7 @@ uploader), so there is no second copy of the ids to drift. For each one it repor
 A playlist YouTube will not read is reported and the others are still checked.
 
 Prints the report and exits 0 when everything matches, 1 when it found a problem or could not
-ask YouTube. Costs about one quota unit per 50 videos.
+ask YouTube. Costs about 2 quota units per playlist plus 2 per 50 more videos.
 
 Usage:
   python scripts/check_youtube.py
@@ -49,10 +49,12 @@ def playlists():
 
 
 def read_uploaded(path, problems):
-    """{key: (video id, privacy)} from an uploaded list; bad and repeated lines go to problems."""
+    """({key: (video id, privacy)}, every video id in the file) from an uploaded list; bad and
+    repeated lines go to problems. The ids include one a repeated key hid, so it is not also
+    reported as missing from the list."""
     rows, seen_ids = {}, {}
     if not os.path.exists(path):
-        return rows
+        return rows, set()
     with open(path) as f:
         for i, line in enumerate(f, 1):
             parts = line.split()
@@ -67,7 +69,7 @@ def read_uploaded(path, problems):
             if vid in seen_ids:
                 problems.append(f"{path} lists video {vid} twice ({seen_ids[vid]} and {key})")
             rows[key], seen_ids[vid] = (vid, privacy), key
-    return rows
+    return rows, set(seen_ids)
 
 
 def video_status(token, ids):
@@ -93,8 +95,12 @@ def playlist_videos(token, pid):
 
 def check(token):
     problems, lines, owner = [], [], {}
-    for wf, pid, path in playlists():
-        rows = read_uploaded(path, problems)
+    found = playlists()
+    if not found:  # run from another folder, or the env lines changed shape: never a silent pass
+        problems.append("no playlist found in .github/workflows/*.yml (run from the repo root; "
+                        'the workflows must hold YOUTUBE_PLAYLIST_ID: "..." lines)')
+    for wf, pid, path in found:
+        rows, listed = read_uploaded(path, problems)
         for key, (vid, _) in rows.items():
             if vid in owner and owner[vid] != path:
                 problems.append(f"video {vid} is in both {owner[vid]} and {path}")
@@ -103,10 +109,13 @@ def check(token):
         try:
             status = video_status(token, [vid for vid, _ in rows.values()])
             in_playlist = playlist_videos(token, pid)
-            extra = sorted(set(in_playlist) - {vid for vid, _ in rows.values()})
+            extra = sorted(set(in_playlist) - listed)
             extra_status = video_status(token, extra)
         except urllib.error.HTTPError as e:
             problems.append(f"{wf}: YouTube answered {e.code} for playlist {pid}: {error_body(e)}")
+            continue
+        except (*NETWORK_ERRORS, KeyError, ValueError) as e:  # a timeout, or an answer of another shape
+            problems.append(f"{wf}: could not read playlist {pid}: {e!r}")
             continue
         for key, (vid, privacy) in rows.items():
             where = f"{path} {key} ({vid})"

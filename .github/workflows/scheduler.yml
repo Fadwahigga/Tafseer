@@ -108,8 +108,17 @@ jobs:
 
           # The weekly YouTube check: once a Friday, in the hours before the first upload slot (03:00),
           # so no upload is half-recorded while it reads. It uploads nothing, so the cap does not apply.
+          # A run still going (a catch-up started before midnight) has put its video in the playlist
+          # but not committed it yet, so the check waits for an hour with none running.
           if [ "$(date -u +%u)" = 5 ] && [ "$NOW" -lt 0300 ]; then
-            if ! RAN=$(gh run list --workflow youtube_check.yml --created ">=$TODAY" --limit 5 --json status --jq length); then
+            UPLOADING=0
+            for wf in render.yml names.yml duas.yml juz_amma.yml surahs.yml; do
+              n=$(gh run list --workflow "$wf" --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length') || n=1
+              UPLOADING=$((UPLOADING + n))
+            done
+            if [ "$UPLOADING" != 0 ]; then
+              echo "::notice::Weekly YouTube check waits: an upload run is still going (or could not be listed)"
+            elif ! RAN=$(gh run list --workflow youtube_check.yml --created ">=$TODAY" --limit 5 --json status --jq length); then
               echo "::warning::could not list runs of youtube_check.yml; the next hour tries again"
             elif [ "$RAN" = 0 ]; then
               gh workflow run youtube_check.yml --ref main && echo "::notice::Started the weekly YouTube check" \

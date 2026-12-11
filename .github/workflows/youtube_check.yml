@@ -2,7 +2,8 @@ name: Weekly YouTube check
 
 # Compares every playlist's uploaded list in state/ with the channel (scripts/check_youtube.py):
 # each recorded video still exists, is processed, has the recorded privacy and sits in its
-# playlist, and each playlist holds nothing the list does not. Reads only, about 5 quota units.
+# playlist, and each playlist holds nothing the list does not. Reads only, about 2 quota units per
+# playlist plus 2 per 50 more videos (a few dozen at most).
 # Started by scheduler.yml early on Fridays (00:07 to 02:07 UTC, before the first upload slot at
 # 03:00, so no upload is half-recorded while it reads), and by hand. GitHub's own timer is not
 # used: it proved unreliable (see scheduler.yml).
@@ -40,6 +41,7 @@ jobs:
 
       - name: Open, update or close the issue
         if: ${{ !cancelled() }}   # a failed check still reports; a cancelled run does not
+        shell: bash   # with pipefail: a failed issue search must fail the step, not open a second issue
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed

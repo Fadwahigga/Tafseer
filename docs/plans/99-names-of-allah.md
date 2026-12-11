@@ -25,28 +25,35 @@ all other endpoints. An upload costs 1 call from its own bucket, and
 `playlistItems.insert` costs 50 units from the 10,000 pool. Token refresh is
 not a YouTube API call.
 
+Each upload also spends units from the 10,000 pool: `playlistItems.insert` 50,
+`thumbnails.set` 50, the uploader's same-title check about 3 (`channels.list`
+and one or two `playlistItems.list`, 1 each), and on tafseer only two
+`captions.insert` at 400 each (Arabic and English). Costs re-checked against
+the official quota page on 2026-12-11.
+
 | Per day | videos.insert calls (of 100) | units (of 10,000) |
 |---|---|---|
-| Tafseer, 6 uploads | 6 | 300 |
-| Names, 3 uploads | 3 | 150 |
-| Duas, 1 upload | 1 | 50 |
-| Juz Amma, 1 upload | 1 | 50 |
-| Total | 11 | 550 |
+| Tafseer, 6 uploads (with captions) | 6 | 6 x 903 = 5,418 |
+| Names, 3 uploads | 3 | 3 x 103 = 309 |
+| Duas, 1 upload | 1 | 103 |
+| Juz Amma, 1 upload | 1 | 103 |
+| Total | 11 | about 5,930 |
 
-(Tafseer went from 5 to 6 a day and the duas and Juz Amma playlists were added on
-2026-12-10 and 2026-12-11; the table counts today's schedule.)
+(Tafseer went from 5 to 6 a day, and the duas and Juz Amma playlists were added
+on 2026-12-10 and 2026-12-11; the table counts today's schedule. Captions
+dominate: each extra tafseer upload costs about 900 units, so about four more a
+day would reach the 10,000 limit, before the channel's own cap of 12 is even the
+question.)
 
-So 3 names a day fits from day one with no quota request, and a manual re-run
-costs 1 call and 50 units. (An earlier draft of this plan used the old 1600
-units per upload and called this a blocker. That number is no longer what the
-documentation says.)
+So 3 names a day fit from day one with no quota request, and a manual re-run
+costs 1 call and about 100 units (900 for a tafseer episode). (An earlier draft
+of this plan used the old 1600 units per upload and called this a blocker. That
+number is no longer what the documentation says.)
 
-**Verify once before step 9:** open Google Cloud, APIs and Services, YouTube
-Data API v3, Quotas, and confirm the project shows the separate
-"videos.insert per day" quota. If the project still shows only the single
-10,000 unit quota with uploads charged at 1600, then only 1 names upload a day
-fits (5 + 1 uploads = 9900 units) and a quota extension must be requested
-through the YouTube API Services form before enabling the other two crons.
+**Checked before step 9 (done 2026-12-09):** Google Cloud, APIs and Services,
+YouTube Data API v3, Quotas showed the separate "videos.insert per day" quota.
+Had it shown only the single 10,000 unit quota with uploads at 1600, a quota
+extension would have been needed through the YouTube API Services form.
 
 Separate from the API: YouTube caps uploads per channel per day (the API
 error is `uploadLimitExceeded`). The channel must be phone-verified. Measured
