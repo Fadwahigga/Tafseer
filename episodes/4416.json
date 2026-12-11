@@ -1,0 +1,60 @@
+{
+  "id": 4416,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:2",
+  "ayah_text_ar": "وَٱلْكِتَـٰبِ ٱلْمُبِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:2, retrieved 2026-12-11.",
+  "translation_en": "By the clear Book,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والكتاب المبين | تفسير الدخان (2)",
+  "title_en": "By the clear Book | Tafsir of Ad-Dukhan (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:2, 44:3, 44:4, 44:5, 44:6, 44:7, 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "أقسم الله تعالى بالقرآن الواضح لفظًا ومعنى ... إنا أنزلناه في ليلة القدر المباركة كثيرة الخيرات، وهي في رمضان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:1, 44:2, 44:3, 44:4, 44:5, 44:6, 44:7, 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah tells us that He revealed the Magnificent Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالقرآن الواضح لفظا ومعنى",
+      "en": "Allah swears by the Quran, clear in wording and meaning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "والمقسم عليه: إنا أنزلناه في ليلة القدر المباركة كثيرة الخيرات، وهي في رمضان",
+      "en": "What the oath affirms: We sent it down on the Night of Decree, blessed and full of good, in Ramadan",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يخبر تعالى أنه أنزل القرآن العظيم في ليلة مباركة",
+      "en": "Ibn Kathir: Allah tells that He sent down the magnificent Quran on a blessed night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

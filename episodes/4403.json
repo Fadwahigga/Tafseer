@@ -1,0 +1,60 @@
+{
+  "id": 4403,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:78",
+  "ayah_text_ar": "لَقَدْ جِئْنَـٰكُم بِٱلْحَقِّ وَلَـٰكِنَّ أَكْثَرَكُمْ لِلْحَقِّ كَـٰرِهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:78, retrieved 2026-12-11.",
+  "translation_en": "We had certainly brought you the truth, but most of you, to the truth, were averse.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولكن أكثركم للحق كارهون | تفسير الزخرف (78)",
+  "title_en": "Most of you hated the truth | Tafsir of Az-Zukhruf (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي يوجب عليكم أن تتبعوه فلو تبعتموه، لفزتم وسعدتم ... فلذلك شقيتم شقاوة لا سعادة بعدها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:74, 43:75, 43:76, 43:77, 43:78, 43:79, 43:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "We have explained it to you clearly and in detail. ... you followed and venerated falsehood, and you stood in the way of truth and refused it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لقد جئناكم بالحق الذي يوجب عليكم أن تتبعوه، فلو تبعتموه لفزتم وسعدتم",
+      "en": "We brought you the truth that you were bound to follow; had you followed it, you would have won and been happy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكن أكثركم للحق كارهون، فلذلك شقيتم شقاوة لا سعادة بعدها",
+      "en": "But most of you hated the truth, so you fell into misery with no happiness after it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بيناه لكم ووضحناه، فاتبعتم الباطل وعظمتموه وصددتم عن الحق",
+      "en": "Ibn Kathir: We made it clear in detail, yet you followed and venerated falsehood and blocked the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

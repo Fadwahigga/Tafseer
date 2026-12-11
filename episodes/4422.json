@@ -1,0 +1,67 @@
+{
+  "id": 4422,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:8",
+  "ayah_text_ar": "لَآ إِلَـٰهَ إِلَّا هُوَ يُحْىِۦ وَيُمِيتُ ۖ رَبُّكُمْ وَرَبُّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:8, retrieved 2026-12-11.",
+  "translation_en": "There is no deity except Him; He gives life and causes death. [He is] your Lord and the Lord of your first forefathers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا إله إلا هو يحيي ويميت | تفسير الدخان (8)",
+  "title_en": "None worthy but Him | Tafsir of Ad-Dukhan (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا معبود إلا وجهه ... أي: هو المتصرف وحده بالإحياء والإماتة وسيجمعكم بعد موتكم فيجزيكم بعملكم ... أي: رب الأولين والآخرين مربيهم بالنعم الدافع عنهم النقم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:1, 44:2, 44:3, 44:4, 44:5, 44:6, 44:7, 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "La ilaha illa Huwa. He gives life and causes death"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا إله إلا هو: لا معبود إلا وجهه",
+      "en": "None has the right to worship but He: nothing is worshipped but His Face",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يحيي ويميت: المتصرف وحده بالإحياء والإماتة، وسيجمعكم بعد موتكم فيجزيكم",
+      "en": "He gives life and death: He alone controls life and death, and will gather you after death to repay you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ربكم ورب آبائكم الأولين: رب الأولين والآخرين، مربيهم بالنعم",
+      "en": "Your Lord and the Lord of your forefathers: Lord of the first and last, nurturing them with blessings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: لا إله إلا هو يحيي ويميت، في الأعراف",
+      "en": "Ibn Kathir: like His words in Al-A'raf: there is no god but He; He gives life and causes death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

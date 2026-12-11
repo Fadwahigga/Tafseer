@@ -1,0 +1,67 @@
+{
+  "id": 4396,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:71",
+  "ayah_text_ar": "يُطَافُ عَلَيْهِم بِصِحَافٍ مِّن ذَهَبٍ وَأَكْوَابٍ ۖ وَفِيهَا مَا تَشْتَهِيهِ ٱلْأَنفُسُ وَتَلَذُّ ٱلْأَعْيُنُ ۖ وَأَنتُمْ فِيهَا خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:71, retrieved 2026-12-11.",
+  "translation_en": "Circulated among them will be plates and vessels of gold. And therein is whatever the souls desire and [what] delights the eyes, and you will abide therein eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بصحاف من ذهب وأكواب | تفسير الزخرف (71)",
+  "title_en": "Plates of gold and cups | Tafsir of Az-Zukhruf (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تدور عليهم خدامهم، من الولدان المخلدين بطعامهم، بأحسن الأواني وأفخرها ... وهي الأكواب التي لا عرى لها، وهي من أصفى الأواني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:66, 43:67, 43:68, 43:69, 43:70, 43:71, 43:72, 43:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "fine vessels of gold containing food and drink, without spouts or handles. ... of good food, delightful fragrances and beautiful scenes. ... you will never leave it or want to exchange it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يطاف عليهم بصحاف من ذهب: يدور عليهم الولدان المخلدون بطعامهم في أفخر الأواني",
+      "en": "Plates of gold are passed among them: immortal youths go round with their food in the finest vessels",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأكواب: لا عرى لها، من أصفى الأواني",
+      "en": "And cups: without handles, among the clearest of vessels",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: آنية الذهب فيها الطعام والشراب، وفيها ما تشتهيه الأنفس من طعام وروائح ومناظر",
+      "en": "Ibn Kathir: golden vessels of food and drink; there is all souls desire of food, fragrance and scenery",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأنتم فيها خالدون: لا تخرجون منها ولا تبغون عنها حولا",
+      "en": "You will abide in it forever: never leaving it nor wishing to exchange it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

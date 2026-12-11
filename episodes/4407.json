@@ -1,0 +1,60 @@
+{
+  "id": 4407,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:82",
+  "ayah_text_ar": "سُبْحَـٰنَ رَبِّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:82, retrieved 2026-12-11.",
+  "translation_en": "Exalted is the Lord of the heavens and the earth, Lord of the Throne, above what they describe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبحان رب السماوات والأرض | تفسير الزخرف (82)",
+  "title_en": "Glory to the Lord of the Throne | Tafsir of Az-Zukhruf (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "مما نسبه إليه المشركون ... من الشريك والظهير، والعوين، والولد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:81, 43:82, 43:83, 43:84, 43:85, 43:86, 43:87, 43:88, 43:89",
+      "retrieved": "2026-12-11",
+      "excerpt": "exalted and sanctified and glorified be the Creator of all things far above having any offspring ... and He does not have any offspring."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سبحان رب السماوات والأرض رب العرش عما يصفون",
+      "en": "Glory to the Lord of the heavens and earth, Lord of the Throne, above what they describe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من الشريك والظهير والعوين والولد",
+      "en": "Above a partner, a backer, a helper or a child",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تنزه خالق الأشياء عن الولد، فهو الفرد الصمد، لا نظير له ولا ولد",
+      "en": "Ibn Kathir: the Creator of all things is far above having offspring; He is One, Self-Sufficient, with no equal or child",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

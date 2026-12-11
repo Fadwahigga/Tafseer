@@ -1,0 +1,67 @@
+{
+  "id": 4405,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:80",
+  "ayah_text_ar": "أَمْ يَحْسَبُونَ أَنَّا لَا نَسْمَعُ سِرَّهُمْ وَنَجْوَىٰهُم ۚ بَلَىٰ وَرُسُلُنَا لَدَيْهِمْ يَكْتُبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:80, retrieved 2026-12-11.",
+  "translation_en": "Or do they think that We hear not their secrets and their private conversations? Yes, [We do], and Our messengers [i.e., angels] are with them recording.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ورسلنا لديهم يكتبون | تفسير الزخرف (80)",
+  "title_en": "Our messengers record | Tafsir of Az-Zukhruf (80)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:80/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل هو سر في قلوبهم ... أي: كلامهم الخفي الذي يتناجون به ... فلذلك أقدموا على المعاصي، وظنوا أنها لا تبعة لها ... حتى يردوا القيامة، فيجدوا ما عملوا حاضرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:74, 43:75, 43:76, 43:77, 43:78, 43:79, 43:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "We know what they are doing, and the angels are also recording their deeds, major and minor."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم يحسبون أنا لا نسمع سرهم الذي في قلوبهم، ونجواهم: كلامهم الخفي",
+      "en": "Or do they think We do not hear their secret in their hearts and their private talk: their hidden words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلذلك أقدموا على المعاصي وظنوا أنها لا تبعة لها",
+      "en": "So they rushed into sins, thinking they carry no consequence",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بلى، ورسلنا الملائكة لديهم يكتبون كل ما عملوه حتى يردوا القيامة فيجدوه حاضرا",
+      "en": "Yes, and Our messengers, the angels, record all they do, until they reach the Resurrection and find it present",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نعلم ما يعملون، والملائكة تكتب أعمالهم صغيرها وكبيرها",
+      "en": "Ibn Kathir: We know what they do, and the angels record their deeds, minor and major",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

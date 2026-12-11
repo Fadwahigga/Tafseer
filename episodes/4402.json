@@ -1,0 +1,67 @@
+{
+  "id": 4402,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:77",
+  "ayah_text_ar": "وَنَادَوْا۟ يَـٰمَـٰلِكُ لِيَقْضِ عَلَيْنَا رَبُّكَ ۖ قَالَ إِنَّكُم مَّـٰكِثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:77, retrieved 2026-12-11.",
+  "translation_en": "And they will call, \"O Mālik, let your Lord put an end to us!\" He will say, \"Indeed, you will remain.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا مالك ليقض علينا ربك | تفسير الزخرف (77)",
+  "title_en": "O Malik, let your Lord end us | Tafsir of Az-Zukhruf (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ليمتنا فنستريح، فإننا في غم شديد، وعذاب غليظ ... أي: مقيمون فيها، لا تخرجون عنها أبدا ... وزادهم غما إلى غمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:74, 43:75, 43:76, 43:77, 43:78, 43:79, 43:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "who is the keeper of Hell. ... reciting on the Minbar: ... let Him destroy our souls and give us some respite from our predicament. ... you will have no way out from it and no refuge."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونادوا وهم في النار: يا مالك ليقض علينا ربك: ليمتنا فنستريح",
+      "en": "They call from the Fire: O Malik, let your Lord finish us: let Him give us death so we rest",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال إنكم ماكثون: مقيمون فيها لا تخرجون أبدا، فزادهم غما إلى غمهم",
+      "en": "He said: you will remain: staying there, never leaving, adding grief to their grief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مالك خازن النار، وفي البخاري أن الرسول قرأها على المنبر",
+      "en": "Ibn Kathir: Malik is the keeper of Hell; in al-Bukhari the Messenger recited it on the minbar",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يسألون أن يقبض أرواحهم ليستريحوا، فلا مخرج لهم ولا ملجأ",
+      "en": "They ask that their souls be taken so they find rest, but there is no way out or refuge",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

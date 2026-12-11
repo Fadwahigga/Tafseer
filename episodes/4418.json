@@ -1,0 +1,67 @@
+{
+  "id": 4418,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:4",
+  "ayah_text_ar": "فِيهَا يُفْرَقُ كُلُّ أَمْرٍ حَكِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:4, retrieved 2026-12-11.",
+  "translation_en": "Therein [i.e., on that night] is made distinct every precise matter -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيها يفرق كل أمر حكيم | تفسير الدخان (4)",
+  "title_en": "Every wise matter decreed | Tafsir of Ad-Dukhan (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يفصل ويميز ويكتب كل أمر قدري وشرعي حكم الله به ... فتطابق الكتاب الأول الذي كتب الله به مقادير الخلائق ... ثم إنه تعالى يقدر في ليلة القدر ما يكون في السنة، وكل هذا من تمام علمه وكمال حكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:1, 44:2, 44:3, 44:4, 44:5, 44:6, 44:7, 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "the decrees are transferred from Al ... Mujahid, Abu Malik, Ad-Dahhak and others among the Salaf."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يفرق كل أمر حكيم: يفصل ويكتب كل أمر قدري وشرعي حكم الله به",
+      "en": "Every wise matter is made distinct: every matter of decree and law Allah ruled is separated and written",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذه الكتابة تطابق الكتاب الأول الذي كتب الله به مقادير الخلائق",
+      "en": "This writing matches the first Book in which Allah wrote the measures of all creatures",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يقدر في ليلة القدر ما يكون في السنة، وكل هذا من تمام علمه وكمال حكمته",
+      "en": "Then on the Night of Decree He measures what will happen in the year, all from His complete knowledge and perfect wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تنقل المقادير من اللوح المحفوظ إلى الكتبة من آجال وأرزاق، قاله مجاهد وأبو مالك والضحاك وغيرهم",
+      "en": "Ibn Kathir: decrees of lifespans and provision are passed from the Preserved Tablet to the scribes, said Mujahid, Abu Malik, Ad-Dahhak and others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

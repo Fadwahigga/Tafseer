@@ -1,0 +1,60 @@
+{
+  "id": 4399,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:74",
+  "ayah_text_ar": "إِنَّ ٱلْمُجْرِمِينَ فِى عَذَابِ جَهَنَّمَ خَـٰلِدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:74, retrieved 2026-12-11.",
+  "translation_en": "Indeed, the criminals will be in the punishment of Hell, abiding eternally.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن المجرمين في عذاب جهنم خالدون | تفسير الزخرف (74)",
+  "title_en": "The criminals abide in Hell | Tafsir of Az-Zukhruf (74)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:74/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:74",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين أجرموا بكفرهم وتكذيبهم ... أي: منغمرون فيه، محيط بهم العذاب من كل جانب ... فيه، لا يخرجون منه أبدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:74/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:74, 43:75, 43:76, 43:77, 43:78, 43:79, 43:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "The description of the state of the blessed is followed by a description of the state of the doomed. ... not even for one moment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن المجرمين الذين أجرموا بكفرهم وتكذيبهم في عذاب جهنم",
+      "en": "The criminals, guilty of disbelief and denial, are in the punishment of Hell",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "منغمرون فيه، يحيط بهم العذاب من كل جانب، خالدون لا يخرجون",
+      "en": "Immersed in it, punishment surrounding them on every side, abiding there, never leaving",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما ذكر حال السعداء ثنى بذكر الأشقياء، لا يخفف عنهم ولو لحظة",
+      "en": "Ibn Kathir: after the blessed He describes the doomed; it is not lightened for them even for a moment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

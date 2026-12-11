@@ -1,0 +1,60 @@
+{
+  "id": 4421,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:7",
+  "ayah_text_ar": "رَبِّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَآ ۖ إِن كُنتُم مُّوقِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:7, retrieved 2026-12-11.",
+  "translation_en": "Lord of the heavens and the earth and that between them, if you would be certain.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب السماوات والأرض | تفسير الدخان (7)",
+  "title_en": "Lord of the heavens and earth | Tafsir of Ad-Dukhan (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: خالق ذلك ومدبره والمتصرف فيه بما شاء ... فاعلموا أن الرب للمخلوقات هو إلهها الحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:1, 44:2, 44:3, 44:4, 44:5, 44:6, 44:7, 44:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "is the Lord, Creator and Sovereign of the heavens and the earth and everything in between them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رب السماوات والأرض وما بينهما: خالق ذلك ومدبره والمتصرف فيه",
+      "en": "Lord of the heavens and earth and what is between: their Creator, Manager and Controller",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن كنتم موقنين: فاعلموا أن الرب للمخلوقات هو إلهها الحق",
+      "en": "If you are certain: then know that the Lord of creation is its true God",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: منزل القرآن هو رب السماوات والأرض وما بينهما وخالقها ومالكها",
+      "en": "Ibn Kathir: the One who sent down the Quran is the Lord, Creator and Sovereign of the heavens, earth and what is between",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
