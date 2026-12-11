@@ -1,0 +1,60 @@
+{
+  "id": 3964,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:176",
+  "ayah_text_ar": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:176, retrieved 2026-12-11.",
+  "translation_en": "Then for Our punishment are they impatient?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفبعذابنا يستعجلون | تفسير الصافات (176)",
+  "title_en": "Do they hasten Our punishment | Tafsir of As-Saffat (176)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:176/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:176, 37:177",
+      "retrieved": "2026-12-11",
+      "excerpt": "أفبنزول عذابنا بهم يستعجلونك أيها الرسول"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:176/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:171, 37:172, 37:173, 37:174, 37:175, 37:176, 37:177, 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "they seek to hasten on the punishment because they disbelieve in you, ... and because of their disbelief and stubbornness, He will hasten on the punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفبنزول عذابنا بهم يستعجلونك أيها الرسول؟",
+      "en": "Do they urge you, Messenger, to bring Our punishment down on them?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يستعجلون العذاب لتكذيبهم إياك",
+      "en": "Ibn Kathir: they ask to hasten the punishment because they disbelieve in you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وبكفرهم وعنادهم يعجل الله لهم العقوبة",
+      "en": "And for their disbelief and stubbornness, Allah will hasten the punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3969,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:181",
+  "ayah_text_ar": "وَسَلَـٰمٌ عَلَى ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:181, retrieved 2026-12-11.",
+  "translation_en": "And peace upon the messengers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وسلام على المرسلين | تفسير الصافات (181)",
+  "title_en": "Peace upon the messengers | Tafsir of As-Saffat (181)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:181/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:181",
+      "retrieved": "2026-12-11",
+      "excerpt": "لسلامتهم من الذنوب والآفات ... وسلامة ما وصفوا به فاطر الأرض والسماوات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:181/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:180, 37:181, 37:182",
+      "retrieved": "2026-12-11",
+      "excerpt": "may the peace of Allah be upon them in this world and in the Hereafter, because what they say about their Lord is sound, correct and true."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وسلام على المرسلين: لسلامتهم من الذنوب والآفات",
+      "en": "And peace upon the messengers: for they are free of sins and faults",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسلامة ما وصفوا به فاطر الأرض والسماوات",
+      "en": "And what they say of the Originator of earth and heavens is sound",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سلام الله عليهم في الدنيا والآخرة، لأن ما قالوه في ربهم صحيح حق",
+      "en": "Ibn Kathir: Allah's peace be on them in this world and the Hereafter, for what they say about their Lord is sound and true",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

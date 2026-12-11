@@ -1,0 +1,60 @@
+{
+  "id": 3961,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:173",
+  "ayah_text_ar": "وَإِنَّ جُندَنَا لَهُمُ ٱلْغَـٰلِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:173, retrieved 2026-12-11.",
+  "translation_en": "And [that] indeed, Our soldiers [i.e., the believers] will be those who overcome.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن جندنا لهم الغالبون | تفسير الصافات (173)",
+  "title_en": "Our soldiers will overcome | Tafsir of As-Saffat (173)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:173/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:173",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذه بشارة عظيمة لمن اتصف بأنه من جند اللّه ... بأن كانت أحواله مستقيمة، وقاتل من أمر بقتالهم، أنه غالب منصور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:173/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:171, 37:172, 37:173, 37:174, 37:175, 37:176, 37:177, 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "that they would ultimately prevail."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن جندنا لهم الغالبون: بشارة عظيمة لمن كان من جند الله",
+      "en": "Our soldiers will overcome: great glad tidings for whoever is among Allah's soldiers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بأن كانت أحواله مستقيمة، وقاتل من أمر بقتالهم، فإنه غالب منصور",
+      "en": "With his affairs upright, fighting those he was commanded to fight, he will prevail and be helped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تكون لهم العاقبة",
+      "en": "Ibn Kathir: they will prevail in the end",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

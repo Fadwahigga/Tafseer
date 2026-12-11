@@ -1,0 +1,60 @@
+{
+  "id": 3959,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:171",
+  "ayah_text_ar": "وَلَقَدْ سَبَقَتْ كَلِمَتُنَا لِعِبَادِنَا ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:171, retrieved 2026-12-11.",
+  "translation_en": "And Our word [i.e., decree] has already preceded for Our servants, the messengers,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد سبقت كلمتنا لعبادنا المرسلين | تفسير الصافات (171)",
+  "title_en": "Our word to Our messengers | Tafsir of As-Saffat (171)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:171/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:171, 37:172, 37:173",
+      "retrieved": "2026-12-11",
+      "excerpt": "لعبادنا المرسلين، أن لهم النصرة على أعدائهم بالحجة والقوة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:171/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:171, 37:172, 37:173, 37:174, 37:175, 37:176, 37:177, 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "it has already been stated in the first decree that the Messengers and their followers will ultimately prevail in this world and the Hereafter. ... Verily, We will indeed make victorious Our Messengers and those who believe"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد سبقت كلمتنا التي لا مرد لها لعبادنا المرسلين: أن لهم النصرة على أعدائهم بالحجة والقوة",
+      "en": "Our irreversible word has gone forth to Our servants the messengers: that they will triumph over their enemies by proof and power",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سبق في القدر الأول أن الرسل وأتباعهم هم الغالبون في الدنيا والآخرة",
+      "en": "Ibn Kathir: it was stated in the first decree that the messengers and their followers will prevail in this world and the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: إنا لننصر رسلنا والذين آمنوا",
+      "en": "As in: We will surely help Our messengers and those who believe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

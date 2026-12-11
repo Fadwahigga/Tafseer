@@ -1,0 +1,60 @@
+{
+  "id": 3967,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:179",
+  "ayah_text_ar": "وَأَبْصِرْ فَسَوْفَ يُبْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:179, retrieved 2026-12-11.",
+  "translation_en": "And see, for they are going to see.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأبصر فسوف يبصرون | تفسير الصافات (179)",
+  "title_en": "Watch, for they will see | Tafsir of As-Saffat (179)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:179/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأعرض عنهم حتى يأذن الله بعذابهم ... وأنظرهم فسوف يرون ما يحل بهم من العذاب والنكال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:179/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:171, 37:172, 37:173, 37:174, 37:175, 37:176, 37:177, 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a reiteration of the command stated above."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأعرض عنهم حتى يأذن الله بعذابهم",
+      "en": "Turn away from them until Allah permits their punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وأبصر: انظرهم فسوف يرون ما يحل بهم من العذاب والنكال",
+      "en": "And watch: wait for them, for they will see the punishment and exemplary penalty that befalls them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا تأكيد للأمر السابق",
+      "en": "Ibn Kathir: this repeats the earlier command",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

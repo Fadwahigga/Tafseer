@@ -1,0 +1,60 @@
+{
+  "id": 3968,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:180",
+  "ayah_text_ar": "سُبْحَـٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:180, retrieved 2026-12-11.",
+  "translation_en": "Exalted is your Lord, the Lord of might, above what they describe.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبحان ربك رب العزة عما يصفون | تفسير الصافات (180)",
+  "title_en": "Glory be to your Lord, Lord of might | Tafsir of As-Saffat (180)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:180/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:180",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولما ذكر في هذه السورة، كثيرا من أقوالهم الشنيعة، التي وصفوه بها، نزه نفسه عنها ... أي: الذي عز فقهر كل شيء، واعتز عن كل سوء يصفونه به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:180/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:180, 37:181, 37:182",
+      "retrieved": "2026-12-11",
+      "excerpt": "the Owner of might and power Whom none can resist. ... from what these lying fabricators say."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر في السورة كثيرا من أقوالهم الشنيعة التي وصفوه بها، نزه نفسه عنها",
+      "en": "Having mentioned in this surah many of their vile claims about Him, He declares Himself above them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "رب العزة: الذي عز فقهر كل شيء، واعتز عن كل سوء يصفونه به",
+      "en": "Lord of might: who is mighty, subduing all things, and far above every evil they ascribe to Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذو العزة والقوة الذي لا يرام، عما يقوله هؤلاء المفترون",
+      "en": "Ibn Kathir: Owner of might and power whom none can resist, free of what these liars say",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

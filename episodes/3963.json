@@ -1,0 +1,60 @@
+{
+  "id": 3963,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:175",
+  "ayah_text_ar": "وَأَبْصِرْهُمْ فَسَوْفَ يُبْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:175, retrieved 2026-12-11.",
+  "translation_en": "And see [what will befall] them, for they are going to see.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأبصرهم فسوف يبصرون | تفسير الصافات (175)",
+  "title_en": "Watch them, they will see | Tafsir of As-Saffat (175)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:175/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:174, 37:175",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنظرهم وارتقب ماذا يحل بهم من العذاب بمخالفتك ... فسوف يرون ما يحل بهم من عذاب الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:175/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:171, 37:172, 37:173, 37:174, 37:175, 37:176, 37:177, 37:178, 37:179",
+      "retrieved": "2026-12-11",
+      "excerpt": "watch them and see what will happen to them by way of punishment for their opposition towards you and their disbelief in you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأبصرهم: انظرهم وارتقب ماذا يحل بهم من العذاب بمخالفتك",
+      "en": "Watch them: wait and see what punishment befalls them for opposing you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فسوف يبصرون: يرون ما يحل بهم من عذاب الله",
+      "en": "They will see: what punishment from Allah befalls them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انظر ما يحل بهم من العقوبة على مخالفتك وتكذيبك",
+      "en": "Ibn Kathir: watch what punishment befalls them for opposing and disbelieving you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

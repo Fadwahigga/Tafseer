@@ -1,0 +1,60 @@
+{
+  "id": 3948,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:160",
+  "ayah_text_ar": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:160, retrieved 2026-12-11.",
+  "translation_en": "Except the chosen servants of Allāh [who do not share in that sin].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا عباد الله المخلصين | تفسير الصافات (160)",
+  "title_en": "Except Allah's chosen servants | Tafsir of As-Saffat (160)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:160/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:160",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنه لم ينزه نفسه عما وصفوه به ... لأنهم لم يصفوه إلا بما يليق بجلاله، وبذلك كانوا مخلصين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:160/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:149, 37:150, 37:151, 37:152, 37:153, 37:154, 37:155, 37:156, 37:157, 37:158",
+      "retrieved": "2026-12-11",
+      "excerpt": "refers to all of mankind, then He excludes those whom He chooses, who are the ones who follow the truth revealed to every Prophet who was sent."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا عباد الله المخلصين: فلم ينزه نفسه عما وصفوه به",
+      "en": "Except Allah's chosen servants: He did not declare Himself above what they describe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لأنهم لم يصفوه إلا بما يليق بجلاله، وبذلك كانوا مخلصين",
+      "en": "For they describe Him only as befits His majesty, and that is how they were chosen",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الضمير للناس جميعا، ثم استثنى من اختارهم، وهم أتباع الحق الذي جاء به كل نبي",
+      "en": "Ibn Kathir: the pronoun covers all mankind, then He excepts those He chose, the followers of the truth every prophet brought",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3953,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:165",
+  "ayah_text_ar": "وَإِنَّا لَنَحْنُ ٱلصَّآفُّونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:165, retrieved 2026-12-11.",
+  "translation_en": "And indeed, we are those who line up [for prayer].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنا لنحن الصافون | تفسير الصافات (165)",
+  "title_en": "We stand in rows | Tafsir of As-Saffat (165)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:165/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:164, 37:165, 37:166",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإنا لنحن الواقفون صفوفًا في عبادة الله وطاعته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:165/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:161, 37:162, 37:163, 37:164, 37:165, 37:166, 37:167, 37:168, 37:169, 37:170",
+      "retrieved": "2026-12-11",
+      "excerpt": "we stand in rows to worship, ... our rows have been made like the rows of the angels;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت الملائكة: وإنا لنحن الواقفون صفوفا في عبادة الله وطاعته",
+      "en": "The angels say: we stand in rows in the worship and obedience of Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نقف صفوفا في العبادة",
+      "en": "Ibn Kathir: we stand in rows to worship",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: جعلت صفوفنا كصفوف الملائكة",
+      "en": "In Sahih Muslim: our rows have been made like the rows of the angels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3950,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:162",
+  "ayah_text_ar": "مَآ أَنتُمْ عَلَيْهِ بِفَـٰتِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:162, retrieved 2026-12-11.",
+  "translation_en": "You cannot tempt [anyone] away from Him",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أنتم عليه بفاتنين | تفسير الصافات (162)",
+  "title_en": "You cannot lead anyone astray | Tafsir of As-Saffat (162)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:162/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:162",
+      "retrieved": "2026-12-11",
+      "excerpt": "والمقصود من هذا، بيان عجزهم وعجز آلهتهم عن إضلال أحد ... وبيان كمال قدرة اللّه تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:162/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:161, 37:162, 37:163, 37:164, 37:165, 37:166, 37:167, 37:168, 37:169, 37:170",
+      "retrieved": "2026-12-11",
+      "excerpt": "the only ones who will believe what you say and follow your misguided ways of false worship are those who are more misguided than you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أنتم عليه بفاتنين: والمقصود بيان عجزهم وعجز آلهتهم عن إضلال أحد",
+      "en": "You cannot tempt anyone away from Him: the point is to show their helplessness, and their gods', to mislead anyone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبيان كمال قدرة الله تعالى",
+      "en": "And to show the perfection of Allah's power",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يصدقكم ويتبع عبادتكم الباطلة إلا من هو أضل منكم",
+      "en": "Ibn Kathir: only those more misguided than you will believe you and follow your false worship",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

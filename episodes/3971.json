@@ -1,0 +1,67 @@
+{
+  "id": 3971,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:1",
+  "ayah_text_ar": " صٓ ۚ وَٱلْقُرْءَانِ ذِى ٱلذِّكْرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:1, retrieved 2026-12-11.",
+  "translation_en": "Ṣād. By the Qur’ān containing reminder...",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ص والقرآن ذي الذكر | تفسير ص (1)",
+  "title_en": "Sad. By the Quran full of reminder | Tafsir of Sad (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ذي القدر العظيم والشرف، المُذَكِّرِ للعباد كل ما يحتاجون إليه من العلم ... بأسماء اللّه وصفاته وأفعاله ... فهو مذكر لهم في أصول دينهم وفروعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:1, 38:2, 38:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "which includes all that is in it as a reminder and a benefit to people in this life and the Hereafter. ... Full of honor, ... There is no contradiction between the two views, because it is a noble Book which includes reminders"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والقرآن ذي الذكر: ذي القدر العظيم والشرف، المذكر للعباد كل ما يحتاجون إليه من العلم",
+      "en": "By the Quran full of reminder: of great rank and honour, reminding people of all the knowledge they need",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بأسماء الله وصفاته وأفعاله وأحكامه والمعاد، فهو مذكر لهم في أصول دينهم وفروعه",
+      "en": "Of Allah's names, attributes, acts, rulings and the return; it reminds them of their religion's roots and branches",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيه التذكير والنفع للناس في الدنيا والآخرة، وقال ابن عباس وغيره: ذي الشرف",
+      "en": "Ibn Kathir: it holds reminder and benefit for people in this life and the Hereafter; Ibn Abbas and others said: full of honour",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا منافاة بين القولين، فهو كتاب شريف مشتمل على التذكير",
+      "en": "There is no contradiction between the two views: it is a noble Book that contains reminders",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

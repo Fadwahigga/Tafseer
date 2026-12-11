@@ -1,0 +1,60 @@
+{
+  "id": 3954,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:166",
+  "ayah_text_ar": "وَإِنَّا لَنَحْنُ ٱلْمُسَبِّحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:166, retrieved 2026-12-11.",
+  "translation_en": "And indeed, we are those who exalt Allāh.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنا لنحن المسبحون | تفسير الصافات (166)",
+  "title_en": "We glorify Allah | Tafsir of As-Saffat (166)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:166/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:166",
+      "retrieved": "2026-12-11",
+      "excerpt": "لله عما لا يليق به ... يصلحون أن يكونوا شركاء للّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:166/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:161, 37:162, 37:163, 37:164, 37:165, 37:166, 37:167, 37:168, 37:169, 37:170",
+      "retrieved": "2026-12-11",
+      "excerpt": "we stand in rows and glorify the Lord, praising Him, sanctifying Him and declaring Him to be above any faults or shortcomings. ... We are servants of Him and in need of Him, humbling ourselves before Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنا لنحن المسبحون: ننزه الله عما لا يليق به",
+      "en": "And we glorify Allah: declaring Him above all that does not befit Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكيف يصلحون مع هذا أن يكونوا شركاء لله؟ تعالى الله",
+      "en": "How then could they be partners with Allah? Exalted is Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نسبح الرب ونحمده وننزهه عن كل نقص، ونحن عبيد له فقراء إليه خاضعون",
+      "en": "Ibn Kathir: we glorify the Lord, praise Him and declare Him free of all faults; we are His servants, in need of Him, humble before Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

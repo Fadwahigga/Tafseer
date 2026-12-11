@@ -1,0 +1,60 @@
+{
+  "id": 3952,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:164",
+  "ayah_text_ar": "وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٌ مَّعْلُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:164, retrieved 2026-12-11.",
+  "translation_en": "[The angels say], \"There is not among us any except that he has a known position.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما منا إلا له مقام معلوم | تفسير الصافات (164)",
+  "title_en": "Each has a known place | Tafsir of As-Saffat (164)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:164/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:164",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا فيه بيان براءة الملائكة عليهم السلام، عما قاله فيهم المشركون، وأنهم عباد اللّه، لا يعصونه طرفة عين ... فما منهم من أحد إلا له مقام وتدبير قد أمره اللّه به لا يتعداه ولا يتجاوزه، وليس لهم من الأمر شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:164/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:161, 37:162, 37:163, 37:164, 37:165, 37:166, 37:167, 37:168, 37:169, 37:170",
+      "retrieved": "2026-12-11",
+      "excerpt": "each one has his own place in the heavens and in the places of worship, which he does not overstep."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فيه براءة الملائكة مما قاله فيهم المشركون، وأنهم عباد الله لا يعصونه طرفة عين",
+      "en": "This clears the angels of what the idolaters said about them: they are Allah's servants who never disobey Him for an instant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فما منهم أحد إلا له مقام وتدبير أمره الله به لا يتجاوزه، وليس لهم من الأمر شيء",
+      "en": "Each has a station and task Allah assigned that he does not exceed, and the matter is not theirs at all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لكل منهم مكان في السماوات ومواضع العبادة لا يتعداه",
+      "en": "Ibn Kathir: each has his own place in the heavens and places of worship, which he does not overstep",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
