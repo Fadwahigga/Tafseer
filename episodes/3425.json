@@ -1,0 +1,67 @@
+{
+  "id": 3425,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:16",
+  "ayah_text_ar": "وَأَمَّا ٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَا وَلِقَآئِ ٱلْـَٔاخِرَةِ فَأُو۟لَـٰٓئِكَ فِى ٱلْعَذَابِ مُحْضَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:16, retrieved 2026-12-11.",
+  "translation_en": "But as for those who disbelieved and denied Our verses and the meeting of the Hereafter, those will be brought into the punishment [to remain].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأولئك في العذاب محضرون | تفسير الروم (16)",
+  "title_en": "Brought into the punishment | Tafsir of Ar-Rum (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "وجحدوا نعمه وقابلوها بالكفر ... قد أحاطت بهم جهنم من جميع جهاتهم ... فأين الفرق بين الفريقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:11, 30:12, 30:13, 30:14, 30:15, 30:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "when each will be requited according to his deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأما الذين كفروا وكذبوا بآياتنا ولقاء الآخرة: جحدوا نعمه وقابلوها بالكفر",
+      "en": "As for those who disbelieved and denied Our signs and the meeting of the Hereafter: denying His blessings and meeting them with disbelief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأولئك في العذاب محضرون: قد أحاطت بهم جهنم من جميع جهاتهم",
+      "en": "Those will be brought into the punishment: Hell surrounding them on every side",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأين الفرق بين الفريقين، وأين التساوي بين المنعمين والمعذبين",
+      "en": "How great the difference between the two groups; how can the blessed and the punished be equal",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الله يبدأ الخلق ثم يعيده، ثم يجزي كلا بعمله",
+      "en": "Ibn Kathir: Allah begins creation and repeats it, then repays each for his deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

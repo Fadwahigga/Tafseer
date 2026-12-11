@@ -1,0 +1,60 @@
+{
+  "id": 3423,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:14",
+  "ayah_text_ar": "وَيَوْمَ تَقُومُ ٱلسَّاعَةُ يَوْمَئِذٍ يَتَفَرَّقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:14, retrieved 2026-12-11.",
+  "translation_en": "And the Day the Hour appears - that Day they will become separated.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يومئذ يتفرقون | تفسير الروم (14)",
+  "title_en": "That Day they will be separated | Tafsir of Ar-Rum (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/30:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 30:14, 30:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويوم تقوم الساعة يفترق أهل الإيمان به وأهل الكفر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:11, 30:12, 30:13, 30:14, 30:15, 30:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "By Allah, this refers to the separation after which there will be no reunion. ... that is the last they will ever see of one another."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم تقوم الساعة يومئذ يتفرقون: يفترق أهل الإيمان وأهل الكفر",
+      "en": "The Day the Hour comes, they will be separated: the people of faith from the people of disbelief",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال قتادة: هي والله الفرقة التي لا اجتماع بعدها",
+      "en": "Qatadah said: by Allah, it is the parting after which there is no reunion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فإذا رفع هذا إلى أعلى عليين، وهوي هذا إلى أسفل سافلين، فذلك آخر العهد بينهما",
+      "en": "Ibn Kathir: if one is raised to the highest heights and another cast to the lowest depths, that is the last they see of each other",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

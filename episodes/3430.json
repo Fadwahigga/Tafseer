@@ -1,0 +1,60 @@
+{
+  "id": 3430,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:21",
+  "ayah_text_ar": "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:21, retrieved 2026-12-11.",
+  "translation_en": "And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعل بينكم مودة ورحمة | تفسير الروم (21)",
+  "title_en": "Affection and mercy between you | Tafsir of Ar-Rum (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "تناسبكم وتناسبونهن ... فلا تجد بين أحد في الغالب مثل ما بين الزوجين من المودة والرحمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:20, 30:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "there would never have been harmony between them and their spouses."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن آياته أن خلق لكم من أنفسكم أزواجا لتسكنوا إليها: تناسبونهن ويناسبنكم",
+      "en": "Among His signs is that He created for you spouses from yourselves, that you may find rest in them: suited to each other",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو جعلهن من جنس آخر لما حصل الائتلاف بينهم",
+      "en": "Ibn Kathir: had He made them of another kind, there would be no harmony between them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعل بينكم مودة ورحمة: فلا تجد بين أحد مثل ما بين الزوجين من المودة والرحمة",
+      "en": "And placed between you affection and mercy: you find between none the like of the affection and mercy between spouses",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

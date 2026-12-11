@@ -1,0 +1,67 @@
+{
+  "id": 3409,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:69",
+  "ayah_text_ar": "وَٱلَّذِينَ جَـٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:69, retrieved 2026-12-11.",
+  "translation_en": "And those who strive for Us - We will surely guide them to Our ways. And indeed, Allāh is with the doers of good.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين جاهدوا فينا لنهدينهم سبلنا | تفسير العنكبوت (69)",
+  "title_en": "Those who strive for Us, We will guide | Tafsir of Al-'Ankabut (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الطرق الموصلة إلينا، وذلك لأنهم محسنون ... فإن طلب العلم الشرعي من الجهاد في سبيل اللّه ... بالعون والنصر والهداية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:67, 29:68, 29:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning the Messenger and his Companions and those who follow him, until the Day of Resurrection,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين جاهدوا فينا لنهدينهم سبلنا: الطرق الموصلة إلينا، لأنهم محسنون",
+      "en": "Those who strive for Us, We will guide to Our ways: the paths leading to Us, for they are good doers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: النبي وأصحابه ومن تبعهم إلى يوم القيامة",
+      "en": "Ibn Kathir: the Prophet, his Companions and those who follow them until the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن جد في طلب العلم الشرعي يحصل له من الهداية والمعونة ما لا يدركه اجتهاده، فطلب العلم من الجهاد",
+      "en": "Whoever strives in seeking sacred knowledge is given guidance beyond his effort, for seeking knowledge is a kind of striving",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن الله لمع المحسنين: بالعون والنصر والهداية",
+      "en": "And Allah is with the good doers: with help, victory and guidance",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

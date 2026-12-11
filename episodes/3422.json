@@ -1,0 +1,60 @@
+{
+  "id": 3422,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:13",
+  "ayah_text_ar": "وَلَمْ يَكُن لَّهُم مِّن شُرَكَآئِهِمْ شُفَعَـٰٓؤُا۟ وَكَانُوا۟ بِشُرَكَآئِهِمْ كَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:13, retrieved 2026-12-11.",
+  "translation_en": "And there will not be for them among their [alleged] partners any intercessors, and they will [then] be disbelievers in their partners.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولم يكن لهم من شركائهم شفعاء | تفسير الروم (13)",
+  "title_en": "No intercessors among their partners | Tafsir of Ar-Rum (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "تبرأ المشركون ممن أشركوهم مع اللّه وتبرأ المعبودون ... وفي ذلك اليوم يفترق أهل الخير والشر كما افترقت أعمالهم في الدنيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:11, 30:12, 30:13, 30:14, 30:15, 30:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will reject them and betray them despite their desperate need of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولم يكن لهم من شركائهم شفعاء وكانوا بشركائهم كافرين: تبرأ العابدون من المعبودين",
+      "en": "They will have no intercessors among their partners, and will deny their partners: worshippers disowning those worshipped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تشفع لهم آلهتهم، بل يكفرون بهم ويخونونهم أحوج ما كانوا إليهم",
+      "en": "Ibn Kathir: their gods will not intercede; they will reject and betray them when they most need them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي ذلك اليوم يفترق أهل الخير والشر كما افترقت أعمالهم في الدنيا",
+      "en": "That Day the people of good and evil part ways, as their deeds parted in this world",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

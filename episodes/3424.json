@@ -1,0 +1,60 @@
+{
+  "id": 3424,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:15",
+  "ayah_text_ar": "فَأَمَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَهُمْ فِى رَوْضَةٍ يُحْبَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:15, retrieved 2026-12-11.",
+  "translation_en": "And as for those who had believed and done righteous deeds, they will be in a garden [of Paradise], delighted.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فهم في روضة يحبرون | تفسير الروم (15)",
+  "title_en": "In a garden, delighted | Tafsir of Ar-Rum (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "آمنوا بقلوبهم وصدقوا ذلك بالأعمال الصالحة ... مما لا يقدر أحد أن يصفه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:11, 30:12, 30:13, 30:14, 30:15, 30:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means, they will enjoy a life of luxury."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأما الذين آمنوا وعملوا الصالحات: آمنوا بقلوبهم وصدقوا ذلك بالأعمال",
+      "en": "As for those who believed and did good: who believed in their hearts and confirmed it with deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهم في روضة يحبرون: قال مجاهد وقتادة: ينعمون",
+      "en": "They will be in a garden, delighted: Mujahid and Qatadah said, they will enjoy a life of luxury",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يسرون وينعمون بالمآكل اللذيذة والأصوات المطربة والروائح الطيبة، مما لا يقدر أحد أن يصفه",
+      "en": "Gladdened and blessed with delicious food, beautiful sounds and sweet scents, beyond anyone's power to describe",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
