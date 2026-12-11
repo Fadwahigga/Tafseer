@@ -1,0 +1,67 @@
+{
+  "id": 4000,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:30",
+  "ayah_text_ar": "وَوَهَبْنَا لِدَاوُۥدَ سُلَيْمَـٰنَ ۚ نِعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:30, retrieved 2026-12-11.",
+  "translation_en": "And to David We gave Solomon. An excellent servant, indeed he was one repeatedly turning back [to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووهبنا لداود سليمان | تفسير ص (30)",
+  "title_en": "We gave David Solomon | Tafsir of Sad (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أنعمنا به عليه، وأقررنا به عينه ... أي: رجَّاع إلى اللّه في جميع أحواله، بالتأله والإنابة، والمحبة والذكر والدعاء والتضرع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:30, 38:31, 38:32, 38:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, he inherited prophethood from him. ... This is praise for Sulayman, because he was very much obedient, worshipping Allah much and always turning to Allah in repentance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووهبنا لداود سليمان: أنعمنا به عليه وأقررنا به عينه",
+      "en": "We gave David Solomon: a blessing for him and a joy to his eyes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "نعم العبد إنه أواب: رجاع إلى الله في جميع أحواله، بالإنابة والمحبة والذكر والدعاء",
+      "en": "An excellent servant, he constantly turned back: returning to Allah in every state, with devotion, love, remembrance and prayer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ورث عنه النبوة",
+      "en": "Ibn Kathir: he inherited prophethood from him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا ثناء عليه لكثرة طاعته وعبادته وإنابته",
+      "en": "This praises him for his great obedience, worship and repentance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

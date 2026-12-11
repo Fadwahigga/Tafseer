@@ -1,0 +1,67 @@
+{
+  "id": 3997,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:27",
+  "ayah_text_ar": "وَمَا خَلَقْنَا ٱلسَّمَآءَ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا بَـٰطِلًا ۚ ذَٰلِكَ ظَنُّ ٱلَّذِينَ كَفَرُوا۟ ۚ فَوَيْلٌ لِّلَّذِينَ كَفَرُوا۟ مِنَ ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:27, retrieved 2026-12-11.",
+  "translation_en": "And We did not create the heaven and the earth and that between them aimlessly. That is the assumption of those who disbelieve, so woe to those who disbelieve from the Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما خلقنا السماء والأرض باطلا | تفسير ص (27)",
+  "title_en": "Not created without purpose | Tafsir of Sad (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه لم يخلقهما باطلا، أي: عبثا ولعبا من غير فائدة ولا مصلحة ... حيث ظنوا ما لا يليق بجلاله ... فخلقهما ليعلم العباد كمال علمه وقدرته وسعة سلطانه ... وأن البعث حق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:27, 38:28, 38:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "those who do not think that the resurrection and the place of return will occur,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لم يخلق السماوات والأرض باطلا: عبثا ولعبا من غير فائدة ولا مصلحة",
+      "en": "He did not create the heavens and earth in vain: as idle play with no benefit or purpose",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك ظن الذين كفروا: إذ ظنوا بربهم ما لا يليق بجلاله",
+      "en": "That is the assumption of the disbelievers: thinking of their Lord what does not befit His majesty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما خلقهما ليعلم العباد كمال علمه وقدرته وسعة سلطانه، وأن البعث حق",
+      "en": "He created them so His servants know the perfection of His knowledge, power and dominion, and that the resurrection is true",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هم الذين لا يرون بعثا ولا معادا",
+      "en": "Ibn Kathir: they are those who do not think the resurrection and the return will happen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

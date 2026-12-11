@@ -1,0 +1,67 @@
+{
+  "id": 3992,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:22",
+  "ayah_text_ar": "إِذْ دَخَلُوا۟ عَلَىٰ دَاوُۥدَ فَفَزِعَ مِنْهُمْ ۖ قَالُوا۟ لَا تَخَفْ ۖ خَصْمَانِ بَغَىٰ بَعْضُنَا عَلَىٰ بَعْضٍ فَٱحْكُم بَيْنَنَا بِٱلْحَقِّ وَلَا تُشْطِطْ وَٱهْدِنَآ إِلَىٰ سَوَآءِ ٱلصِّرَٰطِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:22, retrieved 2026-12-11.",
+  "translation_en": "When they entered upon David and he was alarmed by them? They said, \"Fear not. [We are] two adversaries, one of whom has wronged the other, so judge between us with truth and do not exceed [it] and guide us to the sound path.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ دخلوا على داود ففزع منهم | تفسير ص (22)",
+  "title_en": "He was alarmed by them | Tafsir of Sad (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولم يدخلوا عليه مع باب، فلذلك لما دخلوا عليه بهذه الصورة، فزع منهم وخاف ... أي: بالعدل، ولا تمل مع أحدنا ... فلم يشمئز نبي اللّه داود من وعظهما له، ولم يؤنبهما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:21, 38:22, 38:23, 38:24, 38:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "This was because he was in his Mihrab (private chamber). ... where he commanded that no one should enter upon him that day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دخلوا عليه من غير باب ففزع منهم، فقالوا: لا تخف، خصمان بغى بعضنا على بعض",
+      "en": "They entered without using the door, so he was alarmed, and they said: do not fear, we are two litigants, one wronged the other",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاحكم بيننا بالحق: بالعدل، ولا تمل مع أحدنا",
+      "en": "So judge between us with truth: with justice, without leaning to either of us",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلم يشمئز داود من وعظهما ولم يؤنبهما",
+      "en": "David did not take offence at their admonition, nor rebuke them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان في محرابه، أشرف مكان في داره، وقد أمر ألا يدخل عليه أحد ذلك اليوم",
+      "en": "Ibn Kathir: he was in his prayer chamber, the noblest part of his house, and had ordered that no one enter that day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

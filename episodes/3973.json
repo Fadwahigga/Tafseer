@@ -1,0 +1,67 @@
+{
+  "id": 3973,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:3",
+  "ayah_text_ar": "كَمْ أَهْلَكْنَا مِن قَبْلِهِم مِّن قَرْنٍ فَنَادَوا۟ وَّلَاتَ حِينَ مَنَاصٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:3, retrieved 2026-12-11.",
+  "translation_en": "How many a generation have We destroyed before them, and they [then] called out; but it was not a time for escape.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فنادوا ولات حين مناص | تفسير ص (3)",
+  "title_en": "No time for escape | Tafsir of Sad (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "فتوعدهم بإهلاك القرون الماضية المكذبة بالرسل ... نادوا واستغاثوا في صرف العذاب عنهم ... أى: وليس الوقت، وقت خلاص مما وقعوا فيه، ولا فرج لما أصابهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:1, 38:2, 38:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "They called for Tawhid when their lives were over, ... It was not the time to flee or escape."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كم أهلكنا من قبلهم من قرن: توعدهم بإهلاك القرون الماضية المكذبة بالرسل",
+      "en": "How many generations We destroyed before them: He warns them with the destruction of past generations who denied the messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فنادوا واستغاثوا في صرف العذاب، ولات حين مناص: ليس الوقت وقت خلاص ولا فرج",
+      "en": "They cried out for the punishment to be lifted, but it was no time for escape: no time for rescue or relief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال محمد بن كعب: نادوا بالتوحيد حين انقضت أعمارهم",
+      "en": "Ibn Kathir: Muhammad bin Kab said: they called out with Tawhid when their lives were over",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: ليس حين فرار ولا إجابة",
+      "en": "Mujahid said: it was not the time to flee or escape",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

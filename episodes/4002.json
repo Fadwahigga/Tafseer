@@ -1,0 +1,67 @@
+{
+  "id": 4002,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:32",
+  "ayah_text_ar": "فَقَالَ إِنِّىٓ أَحْبَبْتُ حُبَّ ٱلْخَيْرِ عَن ذِكْرِ رَبِّى حَتَّىٰ تَوَارَتْ بِٱلْحِجَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:32, retrieved 2026-12-11.",
+  "translation_en": "And he said, \"Indeed, I gave preference to the love of good [things] over the remembrance of my Lord until it [i.e., the sun] disappeared into the curtain [of darkness].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني أحببت حب الخير عن ذكر ربي | تفسير ص (32)",
+  "title_en": "Love of good over remembrance | Tafsir of Sad (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقال ندما على ما مضى منه، وتقربا إلى اللّه بما ألهاه عن ذكره، وتقديما لحب اللّه على حب غيره ... أي: آثرت حب الخير، الذي هو المال عموما، وفي هذا الموضع المراد الخيل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:30, 38:31, 38:32, 38:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "He did not miss it deliberately, but because of forgetfulness, ... By Allah, I did not pray it either."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال ذلك ندما على ما مضى، وتقربا إلى الله، وتقديما لحب الله على حب غيره",
+      "en": "He said it in regret for what passed, seeking nearness to Allah and putting love of Allah above all else",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أحببت: أي آثرت حب الخير، وهو المال، والمراد هنا الخيل",
+      "en": "I loved: meaning I preferred love of the good, which is wealth, here the horses",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يترك الصلاة عمدا بل نسيانا، كما شغل النبي ﷺ يوم الخندق عن العصر",
+      "en": "Ibn Kathir: he did not miss the prayer deliberately but out of forgetfulness, as the Prophet was kept from Asr on the day of the Trench",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين قوله ﷺ يومئذ: والله ما صليتها",
+      "en": "In the two Sahihs he said that day: by Allah, I have not prayed it either",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3975,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:5",
+  "ayah_text_ar": "أَجَعَلَ ٱلْـَٔالِهَةَ إِلَـٰهًا وَٰحِدًا ۖ إِنَّ هَـٰذَا لَشَىْءٌ عُجَابٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:5, retrieved 2026-12-11.",
+  "translation_en": "Has he made the gods [only] one God? Indeed, this is a curious thing.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أجعل الآلهة إلها واحدا | تفسير ص (5)",
+  "title_en": "Made the gods one God | Tafsir of Sad (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "أى: كيف ينهى عن اتخاذ الشركاء والأنداد، ويأمر بإخلاص العبادة للّه وحده ... أي: يقضي منه العجب لبطلانه وفساده"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:4, 38:5, 38:6, 38:7, 38:8, 38:9, 38:10, 38:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "because they had learned from their forefathers to worship idols and their hearts were filled with love for that."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أجعل الآلهة إلها واحدا: كيف ينهى عن الشركاء ويأمر بإخلاص العبادة لله وحده؟",
+      "en": "Has he made the gods one God: how can he forbid partners and command devotion to Allah alone?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن هذا لشيء عجاب: يقضى منه العجب لبطلانه بزعمهم",
+      "en": "This is a strange thing: astonishing, they claimed, for being false",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنكروا ترك الشرك، لأنهم تلقوا عبادة الأوثان عن آبائهم وأشربت قلوبهم حبها",
+      "en": "Ibn Kathir: they rejected giving up shirk, having learned idol worship from their fathers, with hearts full of love for it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
