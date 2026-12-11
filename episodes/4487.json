@@ -1,0 +1,60 @@
+{
+  "id": 4487,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:14",
+  "ayah_text_ar": "قُل لِّلَّذِينَ ءَامَنُوا۟ يَغْفِرُوا۟ لِلَّذِينَ لَا يَرْجُونَ أَيَّامَ ٱللَّهِ لِيَجْزِىَ قَوْمًۢا بِمَا كَانُوا۟ يَكْسِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:14, retrieved 2026-12-11.",
+  "translation_en": "Say, [O Muḥammad], to those who have believed that they [should] forgive those who expect not the days of Allāh [i.e., of His retribution] so that He may recompense a people for what they used to earn.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل للذين آمنوا يغفروا | تفسير الجاثية (14)",
+  "title_en": "Tell the believers to forgive | Tafsir of Al-Jathiyah (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/45:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 45:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "يأمر تعالى عباده المؤمنين بحسن الخلق والصبر على أذية المشركين به ... أي: لا يرجون ثوابه ولا يخافون وقائعه في العاصين ... يجزيكم على إيمانكم وصفحكم وصبركم، ثوابا جزيلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:12, 45:13, 45:14, 45:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "let the believers forgive the disbelievers and endure the harm that they direct against them. ... They do not appreciate Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يأمر المؤمنين بحسن الخلق والصبر على أذية المشركين",
+      "en": "He commands the believers to good character and patience with the idolaters' harm",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الذين لا يرجون أيام الله: لا يرجون ثوابه ولا يخافون وقائعه، وسيجزيكم على صفحكم ثوابا جزيلا",
+      "en": "Who do not hope for Allah's days: neither hoping for reward nor fearing His blows; He will repay your forbearance richly",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يصفح المؤمنون ويحتملون الأذى، وقال مجاهد: لا يرجون أيام الله: لا يبالون بنعمه",
+      "en": "Ibn Kathir: the believers forgive and bear the harm; Mujahid said: who hope not for Allah's days: who do not appreciate His favours",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

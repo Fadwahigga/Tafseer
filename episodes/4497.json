@@ -1,0 +1,67 @@
+{
+  "id": 4497,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:24",
+  "ayah_text_ar": "وَقَالُوا۟ مَا هِىَ إِلَّا حَيَاتُنَا ٱلدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَآ إِلَّا ٱلدَّهْرُ ۚ وَمَا لَهُم بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَظُنُّونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:24, retrieved 2026-12-11.",
+  "translation_en": "And they say, \"There is not but our worldly life; we die and live, and nothing destroys us except time.\" And they have of that no knowledge; they are only assuming.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما يهلكنا إلا الدهر | تفسير الجاثية (24)",
+  "title_en": "Only time destroys us | Tafsir of Al-Jathiyah (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/45:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 45:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إن هي إلا عادات وجري على رسوم الليل والنهار يموت أناس ويحيا أناس ... فأنكروا المعاد وكذبوا الرسل الصادقين من غير دليل دلهم على ذلك ولا برهان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:24, 45:25, 45:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "Do not curse Ad-Dahr (time), for Allah is Ad-Dahr. ... So they used to blame such incidents on Ad-Dahr, cursing Ad-Dahr in the process. ... it was as if they were cursing Allah Himself ... Ibn Hazm and those of the Zahiriyyah like him made an error"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال منكرو البعث: إن هي إلا عادات يموت أناس ويحيا أناس، ولا رجوع ولا جزاء",
+      "en": "The deniers of resurrection said: it is only routine, some die and some live, with no return or recompense",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقولهم صادر عن غير علم، أنكروا المعاد بلا دليل ولا برهان",
+      "en": "Their words come without knowledge; they denied the return with no proof or evidence",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: لا تسبوا الدهر فإن الله هو الدهر، قال الشافعي: كانوا ينسبون المصائب إلى الدهر فيسبونه",
+      "en": "Ibn Kathir: in the two Sahihs: do not curse time, for Allah is time; ash-Shafi'i said: they blamed calamities on time and cursed it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكان سبهم واقعا على الله الذي يقدر الحوادث، وأخطأ ابن حزم إذ عد الدهر من الأسماء الحسنى",
+      "en": "Their cursing fell on Allah who decrees events; Ibn Hazm erred in counting time among the beautiful Names",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

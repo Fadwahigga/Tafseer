@@ -1,0 +1,60 @@
+{
+  "id": 4509,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:36",
+  "ayah_text_ar": "فَلِلَّهِ ٱلْحَمْدُ رَبِّ ٱلسَّمَـٰوَٰتِ وَرَبِّ ٱلْأَرْضِ رَبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:36, retrieved 2026-12-11.",
+  "translation_en": "Then, to Allāh belongs [all] praise - Lord of the heavens and Lord of the earth, Lord of the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلله الحمد رب السماوات | تفسير الجاثية (36)",
+  "title_en": "All praise to the Lord | Tafsir of Al-Jathiyah (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/45:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 45:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "كما ينبغي لجلاله وعظيم سلطانه ... أي: له الحمد على ربوبيته لسائر الخلائق حيث خلقهم ورباهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:30, 45:31, 45:32, 45:33, 45:34, 45:35, 45:36, 45:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "He is their Owner and the Owner of all that is in and on them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلله الحمد كما ينبغي لجلاله وعظيم سلطانه",
+      "en": "All praise is Allah's, as befits His majesty and great authority",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "له الحمد على ربوبيته لسائر الخلائق، خلقهم ورباهم وأنعم عليهم",
+      "en": "His is the praise for His lordship over all creatures, creating, nurturing and blessing them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو مالكهما ومالك ما فيهما وما عليهما",
+      "en": "Ibn Kathir: He is their Owner and Owner of all in and on them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

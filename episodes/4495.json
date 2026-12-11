@@ -1,0 +1,60 @@
+{
+  "id": 4495,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:22",
+  "ayah_text_ar": "وَخَلَقَ ٱللَّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ وَلِتُجْزَىٰ كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ وَهُمْ لَا يُظْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:22, retrieved 2026-12-11.",
+  "translation_en": "And Allāh created the heavens and earth in truth and so that every soul may be recompensed for what it has earned, and they will not be wronged.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وخلق الله السماوات والأرض بالحق | تفسير الجاثية (22)",
+  "title_en": "Created in truth | Tafsir of Al-Jathiyah (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/45:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 45:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: خلق الله السماوات والأرض بالحكمة وليعبد وحده لا شريك له ... هل شكروا الله تعالى وقاموا بالمأمور؟ أم كفروا فاستحقوا جزاء الكفور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:21, 45:22, 45:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, in justice,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق السماوات والأرض بالحكمة، وليعبد وحده لا شريك له",
+      "en": "He created the heavens and earth with wisdom, so that He alone is worshipped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يجازي من أنعم عليهم: هل شكروا وقاموا بالمأمور، أم كفروا فاستحقوا الجزاء؟",
+      "en": "Then He repays those He blessed: did they give thanks and obey, or disbelieve and earn their due?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بالحق أي بالعدل، لتجزى كل نفس بما كسبت",
+      "en": "Ibn Kathir: in truth means in justice, so each soul is repaid for what it earned",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

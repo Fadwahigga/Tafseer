@@ -1,0 +1,60 @@
+{
+  "id": 4502,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:29",
+  "ayah_text_ar": "هَـٰذَا كِتَـٰبُنَا يَنطِقُ عَلَيْكُم بِٱلْحَقِّ ۚ إِنَّا كُنَّا نَسْتَنسِخُ مَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:29, retrieved 2026-12-11.",
+  "translation_en": "This, Our record, speaks about you in truth. Indeed, We were having transcribed whatever you used to do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا كنا نستنسخ | تفسير الجاثية (29)",
+  "title_en": "We recorded what you did | Tafsir of Al-Jathiyah (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/45:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 45:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هذا كتابنا الذي أنزلنا عليكم، يفصل بينكم بالحق الذي هو العدل ... فهذا كتاب الأعمال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:27, 45:28, 45:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "It contains the record of all your actions, without addition or deletion. ... We ordered Our scribe angels to record your deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا كتابنا الذي أنزلنا عليكم يفصل بينكم بالحق الذي هو العدل",
+      "en": "This is Our Book sent down to you, judging between you with truth, which is justice",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنا كنا نستنسخ ما كنتم تعملون، فهذا كتاب الأعمال",
+      "en": "We were recording what you did: this is the record of deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيه جميع أعمالكم بلا زيادة ولا نقص، أمرنا الملائكة الكتبة بكتابتها",
+      "en": "Ibn Kathir: it holds all your deeds without addition or deletion; We ordered the scribe angels to record them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
