@@ -1,0 +1,60 @@
+{
+  "id": 4938,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:37",
+  "ayah_text_ar": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:37, retrieved 2026-12-11.",
+  "translation_en": "And when the heaven is split open and becomes rose-colored like oil -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا انشقت السماء | تفسير الرحمن (37)",
+  "title_en": "When the sky splits | Tafsir of Ar-Rahman (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "يوم القيامة من شدة الأهوال، وكثرة البلبال، وترادف الأوجال ... فانخسفت شمسها وقمرها، وانتثرت نجومها ... أي: كانت كالمهل والرصاص المذاب ونحوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:37, 55:38, 55:39, 55:40, 55:41, 55:42, 55:43, 55:44, 55:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means they will melt just as sediment and silver are melted when heated. ... And they will be colored, just as dies stain something, sometimes red, sometimes yellow, or blue, or green."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم القيامة من شدة الأهوال، تنخسف الشمس والقمر وتنتثر النجوم",
+      "en": "On the Day of Resurrection, from the severity of terrors, sun and moon are eclipsed and the stars scatter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتكون وردة كالدهان: كالمهل والرصاص المذاب",
+      "en": "It becomes rose red like oil: like molten metal and lead",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تذوب كما تذوب الفضة، وتتلون كالأصباغ: حمراء وصفراء وزرقاء وخضراء",
+      "en": "Ibn Kathir: it melts as silver melts, coloured like dyes: red, yellow, blue and green",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

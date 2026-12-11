@@ -1,0 +1,60 @@
+{
+  "id": 4946,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:45",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:45, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: الإنذار بالعذاب | تفسير الرحمن (45)",
+  "title_en": "Which favour: warning of punishment | Tafsir of Ar-Rahman (45)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:45/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "فبأي نِعَم ربكما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:37, 55:38, 55:39, 55:40, 55:41, 55:42, 55:43, 55:44, 55:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Surely, punishing the disobedient criminals as well as favoring those who had Taqwa, is from Allah ... His warnings against His torment and punishment, such as mentioned in these Ayat, should encourage all creatures to abandon the Shirk and disobedience they engage in"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم ربكما أيها الثقلان تكذبان؟",
+      "en": "Which of your Lord's favours, O mankind and jinn, do you deny?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عقاب المجرمين وإكرام المتقين من فضل الله وعدله ورحمته",
+      "en": "Ibn Kathir: punishing the criminals and honouring the God conscious is from Allah's grace, justice and mercy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتحذيره من عذابه يحمل الخلق على ترك الشرك والمعاصي",
+      "en": "His warning of punishment moves creation to leave shirk and sin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

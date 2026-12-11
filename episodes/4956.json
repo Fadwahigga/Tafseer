@@ -1,0 +1,60 @@
+{
+  "id": 4956,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:55",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:55, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: الثمار الدانية | تفسير الرحمن (55)",
+  "title_en": "Which favour: fruit within reach | Tafsir of Ar-Rahman (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فبأي نعم الله الدينية والدنيوية تكذبان؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:54, 55:55, 55:56, 55:57, 55:58, 55:59, 55:60, 55:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "these fruits descend from their branches to those who wish to have them, because they are close at hand ... The fruits in bunches whereof will be low and near at hand."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم الله الدينية والدنيوية تكذبان؟",
+      "en": "Which of Allah's favours, of faith and of this world, do you deny?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تتدلى الثمار من أغصانها لمن أرادها، لأنها قريبة",
+      "en": "Ibn Kathir: the fruits come down from their branches to whoever wants them, being close at hand",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: قطوفها دانية",
+      "en": "As He said: its clusters hang low",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

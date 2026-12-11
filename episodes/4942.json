@@ -1,0 +1,67 @@
+{
+  "id": 4942,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:41",
+  "ayah_text_ar": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَـٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:41, retrieved 2026-12-11.",
+  "translation_en": "The criminals will be known by their marks, and they will be seized by the forelocks and the feet.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يعرف المجرمون بسيماهم | تفسير الرحمن (41)",
+  "title_en": "Known by their marks | Tafsir of Ar-Rahman (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فيؤخذ بنواصي المجرمين وأقدامهم، فيلقون في النار ويسحبون فيها ... وإنما يسألهم تعالى سؤال توبيخ وتقرير بما وقع منهم ... ولكنه تعالى يريد أن تظهر للخلق حجته البالغة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:37, 55:38, 55:39, 55:40, 55:41, 55:42, 55:43, 55:44, 55:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will be known by their dark faces and their blue eyes. ... such as the light that will appear on the parts of the body that they used to wash while performing ablution."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يؤخذ بنواصي المجرمين وأقدامهم فيلقون في النار ويسحبون فيها",
+      "en": "The criminals are seized by forelocks and feet, thrown into the Fire and dragged in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإنما يسألهم سؤال توبيخ وتقرير، لتظهر للخلق حجته البالغة",
+      "en": "He questions them only in rebuke and confirmation, so His conclusive proof is shown to creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن وقتادة: يعرفون بسواد الوجوه وزرقة العيون",
+      "en": "Ibn Kathir: al-Hasan and Qatadah said they are known by darkened faces and blue eyes",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بخلاف المؤمنين فعلامتهم نور مواضع الوضوء",
+      "en": "Unlike the believers, whose mark is light on the places they washed in ablution",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4951,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:50",
+  "ayah_text_ar": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:50, retrieved 2026-12-11.",
+  "translation_en": "In both of them are two springs, flowing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيهما عينان تجريان | تفسير الرحمن (50)",
+  "title_en": "Two flowing springs | Tafsir of Ar-Rahman (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "يفجرونها على ما يريدون ويشتهون."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:46, 55:47, 55:48, 55:49, 55:50, 55:51, 55:52, 55:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "free to water these trees and branches that produce all kinds of fruits ... one of these springs is called Tasnim, and the other called As-Salsabil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في الجنتين عينان تجريان، يفجرونها حيث يريدون ويشتهون",
+      "en": "In the two gardens are two flowing springs, which they make gush wherever they wish",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تسقيان تلك الأشجار والأغصان التي تحمل كل الثمار",
+      "en": "Ibn Kathir: watering those trees and branches that bear every fruit",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الحسن البصري: إحداهما التسنيم والأخرى السلسبيل",
+      "en": "Al-Hasan al-Basri said one is Tasnim and the other Salsabil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4937,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:36",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:36, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: نعمة التحذير | تفسير الرحمن (36)",
+  "title_en": "Which favour: the gift of warning | Tafsir of Ar-Rahman (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولما كان تخويفه لعباده نعمة منه عليهم، وسوطا يسوقهم به إلى أعلى المطالب وأشرف المواهب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:31, 55:32, 55:33, 55:34, 55:35, 55:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "if you, mankind and the Jinns, try to escape on the Day of Resurrection, then the angels, including those among them who guard Hellfire, will bring you back by directing smoke of fire and molten brass on you. ... and you will not be able to defend yourselves."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما كان تخويفه لعباده نعمة، وسوطا يسوقهم إلى أعلى المطالب، امتن عليهم فقال: فبأي آلاء ربكما",
+      "en": "Since His warning is a favour to His servants, a whip driving them to the highest aims, He reminds them: which of your Lord's favours?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إن حاولتم الفرار يوم القيامة ردتكم الملائكة بلهب النار والنحاس",
+      "en": "Ibn Kathir: if you try to flee on the Day, the angels drive you back with flame and molten brass",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا تستطيعون الانتصار لأنفسكم",
+      "en": "And you will not be able to defend yourselves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

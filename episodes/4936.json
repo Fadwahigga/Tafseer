@@ -1,0 +1,60 @@
+{
+  "id": 4936,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:35",
+  "ayah_text_ar": "يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:35, retrieved 2026-12-11.",
+  "translation_en": "There will be sent upon you a flame of fire and smoke, and you will not defend yourselves.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "شواظ من نار ونحاس | تفسير الرحمن (35)",
+  "title_en": "Flame and smoke | Tafsir of Ar-Rahman (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "لهب صاف من النار ... وهو اللهب، الذي قد خالطه الدخان ... ويحيطان بكما فلا تنتصران، لا بناصر من أنفسكم، ولا بأحد ينصركم من دون الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:31, 55:32, 55:33, 55:34, 55:35, 55:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "that Shuwaz is the flame of fire. ... The smoke of the fire. ... Molten brass poured over their heads."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يرسل عليكما لهب صاف من النار، ونحاس: لهب خالطه الدخان",
+      "en": "Sent upon you is a pure flame of fire, and nuhas: a flame mixed with smoke",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يحيطان بكما فلا تنتصران، لا بأنفسكم ولا بأحد من دون الله",
+      "en": "They surround you and you cannot defend yourselves, by yourselves or by anyone besides Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: الشواظ لهب النار، والنحاس دخانها، وقال مجاهد: صفر مذاب يصب على رؤوسهم",
+      "en": "Ibn Kathir: from Ibn Abbas, shuwaz is the flame of fire and nuhas its smoke; Mujahid said molten brass poured on their heads",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

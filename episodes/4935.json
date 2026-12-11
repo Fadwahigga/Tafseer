@@ -1,0 +1,60 @@
+{
+  "id": 4935,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:34",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:34, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: لا مفر من الله | تفسير الرحمن (34)",
+  "title_en": "Which favour: no escape from Allah | Tafsir of Ar-Rahman (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "إن قَدَرْتم على النفاذ من أمر الله وحكمه هاربين من أطراف السموات والأرض فافعلوا ... ولستم قادرين على ذلك إلا بقوة وحجة، وأمر من الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:31, 55:32, 55:33, 55:34, 55:35, 55:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "except with the commandment from Allah ... No! There is no refuge!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن قدرتم على النفاذ من أمر الله هاربين من أطراف السماوات والأرض فافعلوا",
+      "en": "If you can slip out of Allah's command, fleeing through the regions of the heavens and earth, then do it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ولستم قادرين على ذلك إلا بقوة وحجة وأمر من الله",
+      "en": "You cannot, except with power, proof and a command from Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إلا بأمر من الله، كقوله: كلا لا وزر",
+      "en": "Ibn Kathir: except by Allah's command, as He said: no, there is no refuge",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

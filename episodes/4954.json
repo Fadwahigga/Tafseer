@@ -1,0 +1,60 @@
+{
+  "id": 4954,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:53",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:53, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: فاكهة من كل زوج | تفسير الرحمن (53)",
+  "title_en": "Which favour: fruit of every kind | Tafsir of Ar-Rahman (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فبأي نعم الله الدينية والدنيوية تكذبان؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:46, 55:47, 55:48, 55:49, 55:50, 55:51, 55:52, 55:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "There is nothing in the world that is in the Hereafter except in name. ... Meaning there is such an enormous difference and contrast between the two in enjoyment and value."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم الله الدينية والدنيوية تكذبان؟",
+      "en": "Which of Allah's favours, of faith and of this world, do you deny?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: ليس في الدنيا مما في الآخرة إلا الأسماء",
+      "en": "Ibn Kathir: Ibn Abbas said nothing in this world resembles the Hereafter except in name",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي بينهما فرق عظيم في اللذة والقيمة",
+      "en": "Meaning a vast difference between the two in delight and worth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
