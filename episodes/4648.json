@@ -1,0 +1,67 @@
+{
+  "id": 4648,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:18",
+  "ayah_text_ar": "مَّا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:18, retrieved 2026-12-11.",
+  "translation_en": "He [i.e., man] utters no word except that with him is an observer prepared [to record].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما يلفظ من قول | تفسير ق (18)",
+  "title_en": "Not a word unrecorded | Tafsir of Qaf (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: مراقب له، حاضر لحاله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:16, 50:17, 50:18, 50:19, 50:20, 50:21, 50:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "the scribe records every word that is spoken, according to the explanation of Al-Hasan and Qatadah. ... leaving no word or movement unrecorded ... Verily, a man might utter a word that pleases Allah the Exalted, unaware of how highly it will be regarded ... decrees His pleasure of him until the Day he meets Him. ... How many words did I not utter because of the Hadith that Bilal bin Al-Harith narrated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما يلفظ من قول خير أو شر إلا لديه رقيب: مراقب له حاضر لحاله",
+      "en": "He utters no word, good or bad, but a watcher is by him: observing him, present with him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يكتب كل كلمة عند الحسن وقتادة، لا يترك كلمة ولا حركة",
+      "en": "Ibn Kathir: he records every word, per al-Hasan and Qatadah, leaving no word or movement unrecorded",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حديث بلال بن الحارث: إن الرجل ليتكلم بالكلمة من رضوان الله ما يظن أن تبلغ ما بلغت، فيكتب الله له بها رضوانه",
+      "en": "The hadith of Bilal ibn al-Harith: a man may say a word pleasing Allah, unaware of its weight, and Allah decrees His pleasure for him until he meets Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان علقمة يقول: كم من كلام منعنيه حديث بلال بن الحارث",
+      "en": "Alqamah used to say: how many words I left unsaid because of the hadith of Bilal ibn al-Harith",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4658,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:28",
+  "ayah_text_ar": "قَالَ لَا تَخْتَصِمُوا۟ لَدَىَّ وَقَدْ قَدَّمْتُ إِلَيْكُم بِٱلْوَعِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:28, retrieved 2026-12-11.",
+  "translation_en": "[Allāh] will say, \"Do not dispute before Me, while I had already presented to you the threat [i.e., warning].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تختصموا لدي | تفسير ق (28)",
+  "title_en": "Do not dispute before Me | Tafsir of Qaf (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا فائدة في اختصامكم عندي ... أي: جاءتكم رسلي بالآيات البينات، والحجج الواضحات ... فقامت عليكم حجتي، وانقطعت حجتكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:23, 50:24, 50:25, 50:26, 50:27, 50:28, 50:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "This devil has misguided me away from the Remembrance after it came to me ... I have given you sufficient proof by the words of the Messengers, and I have sent down the Divine Books"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا فائدة في اختصامكم عندي، فقد جاءتكم رسلي بالآيات البينات والحجج الواضحات",
+      "en": "Your dispute before Me is of no use; My messengers came to you with clear signs and plain proofs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقامت عليكم حجتي وانقطعت حجتكم",
+      "en": "So My proof stands against you and yours is cut off",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقول الإنسان: هذا الشيطان أضلني عن الذكر بعد إذ جاءني، ويقول الشيطان: ما أطغيته",
+      "en": "Ibn Kathir: the man will say this devil led me from the Reminder after it came to me, and the devil will say: I did not make him transgress",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد أقمت عليكم الحجة بكلام الرسل وأنزلت الكتب",
+      "en": "I gave you sufficient proof through the words of the messengers, and sent down the Books",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

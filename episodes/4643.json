@@ -1,0 +1,60 @@
+{
+  "id": 4643,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:13",
+  "ayah_text_ar": "وَعَادٌ وَفِرْعَوْنُ وَإِخْوَٰنُ لُوطٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:13, retrieved 2026-12-11.",
+  "translation_en": "And ʿAad and Pharaoh and the brothers [i.e., people] of Lot",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وعاد وفرعون وإخوان لوط | تفسير ق (13)",
+  "title_en": "Ad, Pharaoh, Lut's people | Tafsir of Qaf (13)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/50:13/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 50:12, 50:13, 50:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "كذَّبت قبل هؤلاء المشركين من قريش ... وعاد وفرعون وقوم لوط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:12, 50:13, 50:14, 50:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "the people of Sadum (Sodom) and the surrounding areas, to whom Lut was sent ... turned their area into a reeking lake ... as stinking as the disbelief, tyranny and defiance of the Truth that they had"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذبت قبل مشركي قريش أقوام منهم عاد وفرعون وقوم لوط",
+      "en": "Before the idolaters of Quraysh, peoples denied, among them Ad, Pharaoh and the people of Lut",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إخوان لوط أهل سدوم، فجعل الله مكانهم بحيرة منتنة",
+      "en": "Ibn Kathir: Lut's brethren were the people of Sodom; Allah turned their land into a reeking lake",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منتنة كنتن كفرهم وطغيانهم ومعاندتهم للحق",
+      "en": "As foul as their disbelief, tyranny and defiance of the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

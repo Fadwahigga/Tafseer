@@ -1,0 +1,67 @@
+{
+  "id": 4660,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:30",
+  "ayah_text_ar": "يَوْمَ نَقُولُ لِجَهَنَّمَ هَلِ ٱمْتَلَأْتِ وَتَقُولُ هَلْ مِن مَّزِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:30, retrieved 2026-12-11.",
+  "translation_en": "On the Day We will say to Hell, \"Have you been filled?\" and it will say, \"Are there some more,\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل امتلأت وتقول هل من مزيد | تفسير ق (30)",
+  "title_en": "Are you full? | Tafsir of Qaf (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك من كثرة ما ألقي فيها ... أي: لا تزال تطلب الزيادة، من المجرمين العاصين، غضبًا لربها ... وقد وعدها الله ملأها ... حتى يضع رب العزة عليها قدمه الكريمة المنزهة عن التشبيه ... وتقول: قط قط، قد اكتفيت وامتلأت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:30, 50:31, 50:32, 50:33, 50:34, 50:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "Until the Mighty Lord puts His Foot over it ... Muslim also collected this Hadith. ... Al-Bukhari recorded that Abu Hurayrah narrated that the Prophet said ... Allah the Exalted and Most Honored shall not be unjust to any one of His creatures. ... Allah the Exalted and Most Honored will create another creation to fill it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقال لجهنم هل امتلأت من كثرة ما ألقي فيها، وتقول هل من مزيد: لا تزال تطلب الزيادة غضبا لربها",
+      "en": "Hell is asked if it is full, so many are cast in, and says: is there more? It keeps asking for more, in anger for its Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد وعدها الله ملأها، حتى يضع رب العزة عليها قدمه المنزهة عن التشبيه، فتقول: قط قط",
+      "en": "Allah promised to fill it, until the Lord of might places on it His Foot, free of any likeness, and it says: enough, enough",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا في حديث أنس عند أحمد ومسلم، وفي البخاري عن أبي هريرة",
+      "en": "Ibn Kathir: this is in the hadith of Anas in Ahmad and Muslim, and in al-Bukhari from Abu Hurayrah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يظلم الله أحدا من خلقه، وأما الجنة فينشئ الله لها خلقا آخر",
+      "en": "Allah wrongs none of His creatures; as for Paradise, Allah will create another creation to fill it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

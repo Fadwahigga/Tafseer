@@ -1,0 +1,60 @@
+{
+  "id": 4633,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:3",
+  "ayah_text_ar": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًا ۖ ذَٰلِكَ رَجْعٌۢ بَعِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:3, retrieved 2026-12-11.",
+  "translation_en": "When we have died and have become dust, [we will return to life]? That is a distant [i.e., unlikely] return.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلك رجع بعيد | تفسير ق (3)",
+  "title_en": "A far return? | Tafsir of Qaf (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقاسوا قدرة من هو على كل شيء قدير ... وقاسوا الجاهل، الذي لا علم له، بمن هو بكل شيء عليم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:1, 50:2, 50:3, 50:4, 50:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "how can we be brought back to our original shape and bodies ... They thought that Resurrection was far from happening and will never occur."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قاسوا قدرة من هو على كل شيء قدير بقدرة العبد العاجز، وقاسوا الجاهل بمن هو بكل شيء عليم",
+      "en": "They measured the power of the One able over all things by the power of a helpless servant, and the ignorant by the One who knows all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالوا: بعد أن نموت ونصير ترابا، كيف نرد إلى صورنا وأجسادنا الأولى؟",
+      "en": "Ibn Kathir: they said: after we die and become dust, how can we be brought back to our original shape and bodies?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستبعدوا البعث وظنوا أنه لا يقع أبدا",
+      "en": "They thought the Resurrection far off and that it would never happen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

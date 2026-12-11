@@ -1,0 +1,67 @@
+{
+  "id": 4649,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:19",
+  "ayah_text_ar": "وَجَآءَتْ سَكْرَةُ ٱلْمَوْتِ بِٱلْحَقِّ ۖ ذَٰلِكَ مَا كُنتَ مِنْهُ تَحِيدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:19, retrieved 2026-12-11.",
+  "translation_en": "And the intoxication of death will bring the truth; that is what you were trying to avoid.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجاءت سكرة الموت بالحق | تفسير ق (19)",
+  "title_en": "Death's stupor comes | Tafsir of Qaf (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا الغافل المكذب بآيات الله ... الذي لا مرد له ولا مناص ... أي: تتأخر وتنكص عنه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:16, 50:17, 50:18, 50:19, 50:20, 50:21, 50:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "while wiping sweat from his face when the stupor of death overcame him ... Verily, death has its stupor. ... has two possible meanings ... you had no way of escaping or averting this end."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جاءت الغافل المكذب سكرة الموت بالحق الذي لا مرد له ولا مناص",
+      "en": "The stupor of death comes to the heedless denier with the truth, beyond return or escape",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك ما كنت منه تحيد: تتأخر وتنكص عنه",
+      "en": "That is what you used to avoid: hold back and shrink from",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيح قال النبي وهو يمسح العرق عن وجهه عند الموت: سبحان الله، إن للموت لسكرات",
+      "en": "Ibn Kathir: in the Sahih, the Prophet, wiping sweat from his face as death came, said: glory be to Allah, death has its stupor",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وللآية معنيان: ما كنت تفر منه قد حل بك، أو لا مفر لك منه",
+      "en": "The ayah has two meanings: what you fled from has reached you, or you had no escape from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

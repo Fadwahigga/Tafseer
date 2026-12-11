@@ -1,0 +1,60 @@
+{
+  "id": 4656,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:26",
+  "ayah_text_ar": "ٱلَّذِى جَعَلَ مَعَ ٱللَّهِ إِلَـٰهًا ءَاخَرَ فَأَلْقِيَاهُ فِى ٱلْعَذَابِ ٱلشَّدِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:26, retrieved 2026-12-11.",
+  "translation_en": "Who made [as equal] with Allāh another deity; then throw him into the severe punishment.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل مع الله إلها آخر | تفسير ق (26)",
+  "title_en": "Set up another god | Tafsir of Qaf (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: عبد معه غيره، ممن لا يملك لنفسه نفعًا، ولا ضرًا ... أيها الملكان القرينان ... الذي هو معظمها وأشدها وأشنعها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:23, 50:24, 50:25, 50:26, 50:27, 50:28, 50:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "Today, I have been entrusted with three: Every obstinate tyrant, everyone who ascribed another god with Allah, and he who took a life without right."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عبد مع الله غيره ممن لا يملك لنفسه نفعا ولا ضرا",
+      "en": "He worshipped others with Allah, who have no power to benefit or harm even themselves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فألقياه أيها الملكان في العذاب الشديد الذي هو أعظم العذاب وأشده",
+      "en": "So cast him, you two angels, into the severe punishment, the greatest and harshest of it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حديث أبي سعيد عند أحمد: يخرج عنق من النار يقول: وكلت بكل جبار عنيد، ومن جعل مع الله إلها آخر، ومن قتل نفسا بغير حق",
+      "en": "Ibn Kathir: Abu Sa'id's hadith in Ahmad: a neck comes out of the Fire saying: I am charged with every stubborn tyrant, whoever set up another god, and whoever killed unjustly",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4635,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:5",
+  "ayah_text_ar": "بَلْ كَذَّبُوا۟ بِٱلْحَقِّ لَمَّا جَآءَهُمْ فَهُمْ فِىٓ أَمْرٍ مَّرِيجٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:5, retrieved 2026-12-11.",
+  "translation_en": "But they denied the truth when it came to them, so they are in a confused condition.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فهم في أمر مريج | تفسير ق (5)",
+  "title_en": "In confusion | Tafsir of Qaf (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنما هو عناد وتكذيب للحق ... أي: مختلط مشتبه، لا يثبتون على شيء ... فتارة يقولون عنك: إنك ساحر، وتارة مجنون، وتارة شاعر ... كما أن من اتبع الحق وصدق به، قد استقام أمره، واعتدل سبيله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:1, 50:2, 50:3, 50:4, 50:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the state of all those who defy the Truth ... Marij means, in disarray, in a confused state"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلامهم عناد وتكذيب للحق، فهم في أمر مختلط مشتبه لا يثبتون على شيء",
+      "en": "Their words are stubbornness and denial of the truth, so they are in a mixed, confused state, firm on nothing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتارة يقولون عن النبي: ساحر، وتارة مجنون، وتارة شاعر",
+      "en": "At times they call the Prophet a sorcerer, at times mad, at times a poet",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذه حال كل من رد الحق، والمريج المضطرب المختلط",
+      "en": "Ibn Kathir: this is the state of all who reject the truth; marij means in disarray and confusion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن اتبع الحق وصدق به استقام أمره واعتدل سبيله",
+      "en": "Whoever follows the truth and believes it, his affair is set straight and his path even",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

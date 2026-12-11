@@ -1,0 +1,60 @@
+{
+  "id": 4639,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:9",
+  "ayah_text_ar": "وَنَزَّلْنَا مِنَ ٱلسَّمَآءِ مَآءً مُّبَـٰرَكًا فَأَنۢبَتْنَا بِهِۦ جَنَّـٰتٍ وَحَبَّ ٱلْحَصِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:9, retrieved 2026-12-11.",
+  "translation_en": "And We have sent down blessed rain from the sky and made grow thereby gardens and grain from the harvest",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونزلنا من السماء ماء مباركا | تفسير ق (9)",
+  "title_en": "Blessed water | Tafsir of Qaf (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/50:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 50:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "ونزَّلنا من السماء مطرًا كثير المنافع ... فأنبتنا به بساتين كثيرة الأشجار، وحب الزرع المحصود"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:6, 50:7, 50:8, 50:9, 50:10, 50:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning beneficial ... grains that are harvested for food and for storage for later use"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ونزلنا من السماء مطرا كثير المنافع",
+      "en": "We sent down from the sky rain of many benefits",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فأنبتنا به بساتين كثيرة الأشجار، وحب الزرع المحصود",
+      "en": "With it We grew gardens full of trees, and grain of the harvested crop",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مباركا أي نافعا، وحب الحصيد ما يحصد للطعام وللادخار",
+      "en": "Ibn Kathir: blessed means beneficial; the harvest grain is what is reaped for food and for storage",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

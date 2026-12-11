@@ -1,0 +1,67 @@
+{
+  "id": 4634,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:4",
+  "ayah_text_ar": "قَدْ عَلِمْنَا مَا تَنقُصُ ٱلْأَرْضُ مِنْهُمْ ۖ وَعِندَنَا كِتَـٰبٌ حَفِيظٌۢ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:4, retrieved 2026-12-11.",
+  "translation_en": "We know what the earth diminishes [i.e., consumes] of them, and with Us is a retaining record.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد علمنا ما تنقص الأرض منهم | تفسير ق (4)",
+  "title_en": "We know what the earth takes | Tafsir of Qaf (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي يعلم ما تنقص الأرض من أجسادهم مدة مقامهم في برزخهم ... محفوظ عن التغيير والتبديل، كل ما يجري عليهم في حياتهم، ومماتهم ... على قدرته على إحياء الموتى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:1, 50:2, 50:3, 50:4, 50:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "Where and how the bodies disintegrated, what they turned into and how they have become, all of this is never absent from Allah ... and the Book of decrees has everything precisely recorded in it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يعلم ما تنقص الأرض من أجسادهم مدة مقامهم في البرزخ",
+      "en": "He knows what the earth takes of their bodies through their stay in the barzakh",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعنده كتاب محفوظ عن التغيير والتبديل، أحصى فيه كل ما يجري عليهم في حياتهم ومماتهم",
+      "en": "With Him is a Book kept from alteration, recording all that happens to them in life and death",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أين تفرقت الأجساد وإلام صارت، لا يغيب شيء من ذلك عن علم الله، والكتاب قد ضبط كل شيء",
+      "en": "Ibn Kathir: where bodies decayed and what they became never escapes Allah's knowledge, and the Book records everything precisely",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا استدلال بكمال علمه على قدرته على إحياء الموتى",
+      "en": "This argues from the perfection of His knowledge to His power to revive the dead",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

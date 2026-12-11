@@ -1,0 +1,60 @@
+{
+  "id": 4640,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:10",
+  "ayah_text_ar": "وَٱلنَّخْلَ بَاسِقَـٰتٍ لَّهَا طَلْعٌ نَّضِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:10, retrieved 2026-12-11.",
+  "translation_en": "And lofty palm trees having fruit arranged in layers -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والنخل باسقات | تفسير ق (10)",
+  "title_en": "Tall palms | Tafsir of Qaf (10)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/50:10/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 50:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنبتنا النخل طِوالا لها طلع متراكب بعضه فوق بعض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:6, 50:7, 50:8, 50:9, 50:10, 50:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, tall and high ... Al-Hasan, Qatadah and As-Suddi ... producing fruits arranged in clusters"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأنبتنا النخل طوالا لها طلع متراكب بعضه فوق بعض",
+      "en": "We grew tall palms with spathes layered one upon another",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: باسقات طوال عالية، عن ابن عباس ومجاهد وعكرمة والحسن وقتادة والسدي",
+      "en": "Ibn Kathir: basiqat means tall and high, reported from Ibn Abbas, Mujahid, Ikrimah, al-Hasan, Qatadah and as-Suddi",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لها طلع نضيد: ثمر منضود في عناقيد",
+      "en": "With arranged clusters: fruit set in bunches",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
