@@ -1,0 +1,60 @@
+{
+  "id": 4190,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:57",
+  "ayah_text_ar": "لَخَلْقُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَكْبَرُ مِنْ خَلْقِ ٱلنَّاسِ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:57, retrieved 2026-12-11.",
+  "translation_en": "The creation of the heavens and earth is greater than the creation of mankind, but most of the people do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لخلق السماوات والأرض أكبر من خلق الناس | تفسير غافر (57)",
+  "title_en": "The heavens are greater than mankind | Tafsir of Ghafir (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "فالذي خلق الأجرام العظيمة وأتقنها، قادر على إعادة الناس بعد موتهم من باب أولى وأحرى ... وهذا أحد الأدلة العقلية الدالة على البعث، دلالة قاطعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:57, 40:58, 40:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "many of the Arabs recognized that Allah had created the heavens and the earth, but they denied and rejected the idea of the resurrection;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق السماوات والأرض على عظمهما أكبر من خلق الناس، فمن خلقها قادر على إعادة الناس",
+      "en": "Creating the heavens and earth, vast as they are, is greater than creating people, so their Creator can surely bring people back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا أحد الأدلة العقلية القاطعة على البعث",
+      "en": "This is one of the decisive rational proofs of the resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أقر كثير من العرب بخلق السماوات والأرض، وأنكروا البعث، فأقروا بالأعظم وأنكروا ما دونه",
+      "en": "Ibn Kathir: many Arabs acknowledged that Allah created the heavens and earth yet denied the resurrection, accepting the greater and denying the lesser",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

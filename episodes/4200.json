@@ -1,0 +1,67 @@
+{
+  "id": 4200,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:67",
+  "ayah_text_ar": "هُوَ ٱلَّذِى خَلَقَكُم مِّن تُرَابٍ ثُمَّ مِن نُّطْفَةٍ ثُمَّ مِنْ عَلَقَةٍ ثُمَّ يُخْرِجُكُمْ طِفْلًا ثُمَّ لِتَبْلُغُوٓا۟ أَشُدَّكُمْ ثُمَّ لِتَكُونُوا۟ شُيُوخًا ۚ وَمِنكُم مَّن يُتَوَفَّىٰ مِن قَبْلُ ۖ وَلِتَبْلُغُوٓا۟ أَجَلًا مُّسَمًّى وَلَعَلَّكُمْ تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:67, retrieved 2026-12-11.",
+  "translation_en": "It is He who created you from dust, then from a sperm-drop, then from a clinging clot; then He brings you out as a child; then [He develops you] that you reach your [time of] maturity, then [further] that you become elders. And among you is he who is taken in death before [that], so that you reach a specified term; and perhaps you will use reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو الذي خلقكم من تراب | تفسير غافر (67)",
+  "title_en": "He created you from dust | Tafsir of Ghafir (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك بخلقه لأصلكم وأبيكم آدم عليه السلام ... وهذا ابتداء خلق سائر النوع الإنساني ... حتى تبلغوا أشدكم من قوة العقل والبدن ... فتعلمون أن المطور لكم في هذه الأطوار كامل الاقتدار، وأنه الذي لا تنبغي العبادة إلا له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:66, 40:67, 40:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "And there are some who die in infancy or in their youth, or when they are adults but before they reach old age,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي خلقكم من تراب: بخلق أبيكم آدم، ثم من نطفة: ابتداء خلق سائر النوع الإنساني",
+      "en": "He created you from dust: by creating your father Adam; then from a drop: the start of every other human",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يخرجكم طفلا ثم لتبلغوا أشدكم من قوة العقل والبدن، ثم لتكونوا شيوخا",
+      "en": "Then brings you out as a child, then to reach full strength of mind and body, then to become old",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولعلكم تعقلون أن المطور لكم كامل الاقتدار، لا تنبغي العبادة إلا له",
+      "en": "That you may reason that the One who moves you through these stages has perfect power, and none but He deserves worship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ومنكم من يتوفى من قبل: سقطا، أو صغيرا، أو شابا، أو كهلا قبل الشيخوخة",
+      "en": "Ibn Kathir: some of you die before: miscarried, or in infancy, youth or adulthood before old age",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

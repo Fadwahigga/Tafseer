@@ -1,0 +1,60 @@
+{
+  "id": 4204,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:71",
+  "ayah_text_ar": "إِذِ ٱلْأَغْلَـٰلُ فِىٓ أَعْنَـٰقِهِمْ وَٱلسَّلَـٰسِلُ يُسْحَبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:71, retrieved 2026-12-11.",
+  "translation_en": "When the shackles are around their necks and the chains; they will be dragged",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ الأغلال في أعناقهم والسلاسل | تفسير غافر (71)",
+  "title_en": "Shackles and chains | Tafsir of Ghafir (71)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:71/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:71",
+      "retrieved": "2026-12-11",
+      "excerpt": "التي لا يستطيعون معها حركة ... التي يقرنون بها، هم وشياطينهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:71/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "the chains will be attached to the iron collars, and the keepers of Hell will drag them along on their faces,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ الأغلال في أعناقهم: التي لا يستطيعون معها حركة",
+      "en": "When the shackles are on their necks: unable to move with them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والسلاسل: التي يقرنون بها هم وشياطينهم",
+      "en": "And the chains: binding them together with their devils",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تتصل السلاسل بالأغلال، ويسحبهم الزبانية على وجوههم",
+      "en": "Ibn Kathir: the chains are fixed to the collars, and the keepers of Hell drag them on their faces",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

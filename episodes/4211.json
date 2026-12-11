@@ -1,0 +1,67 @@
+{
+  "id": 4211,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:78",
+  "ayah_text_ar": "وَلَقَدْ أَرْسَلْنَا رُسُلًا مِّن قَبْلِكَ مِنْهُم مَّن قَصَصْنَا عَلَيْكَ وَمِنْهُم مَّن لَّمْ نَقْصُصْ عَلَيْكَ ۗ وَمَا كَانَ لِرَسُولٍ أَن يَأْتِىَ بِـَٔايَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۚ فَإِذَا جَآءَ أَمْرُ ٱللَّهِ قُضِىَ بِٱلْحَقِّ وَخَسِرَ هُنَالِكَ ٱلْمُبْطِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:78, retrieved 2026-12-11.",
+  "translation_en": "And We have already sent messengers before you. Among them are those [whose stories] We have related to you, and among them are those [whose stories] We have not related to you. And it was not for any messenger to bring a sign [or verse] except by permission of Allāh. So when the command of Allāh comes, it will be concluded [i.e., judged] in truth, and the falsifiers will thereupon lose [all].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "منهم من قصصنا عليك | تفسير غافر (78)",
+  "title_en": "Some We have told you of | Tafsir of Ghafir (78)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:78/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكل الرسل مدبرون، ليس بيدهم شيء من الأمر ... فاقتراح المقترحين على الرسل الإتيان بالآيات، ظلم منهم، وتعنت ... بإنجاء الرسل وأتباعهم، وإهلاك المكذبين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:77, 40:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "and they are many, many more than those whose stories have been told,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أرسلنا رسلا كثيرين، منهم من قصصنا عليك ومنهم من لم نقصص، وكلهم مدبرون ليس بيدهم شيء",
+      "en": "We sent many messengers; some We told you of and some not, and all are governed, with nothing in their hands",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كان لرسول أن يأتي بآية إلا بإذن الله، فاقتراح الآيات ظلم وتعنت",
+      "en": "No messenger could bring a sign except by Allah's leave, so demanding signs is wrongdoing and obstinacy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا جاء أمر الله قضي بالحق بإنجاء الرسل وأتباعهم وإهلاك المكذبين",
+      "en": "When Allah's command comes, judgement is made with truth: saving the messengers and their followers, destroying the deniers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ومن لم يقصص عليه أكثر بكثير ممن قص",
+      "en": "Ibn Kathir: those not told of are many, many more than those whose stories were told",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

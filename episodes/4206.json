@@ -1,0 +1,60 @@
+{
+  "id": 4206,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:73",
+  "ayah_text_ar": "ثُمَّ قِيلَ لَهُمْ أَيْنَ مَا كُنتُمْ تُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:73, retrieved 2026-12-11.",
+  "translation_en": "Then it will be said to them, \"Where is that which you used to associate [with Him in worship]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أين ما كنتم تشركون | تفسير غافر (73)",
+  "title_en": "Where are your partners | Tafsir of Ghafir (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "هل نفعوكم، أو دفعوا عنكم بعض العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "where are the idols whom you used to worship instead of Allah Can they help you today ... this will be said to them to rebuke and ridicule them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم قيل لهم أين ما كنتم تشركون: هل نفعوكم أو دفعوا عنكم بعض العذاب؟",
+      "en": "Then it is said to them: where are those you associated: did they help you or spare you any punishment?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أين الأصنام التي كنتم تعبدون من دون الله؟ هل ينصرونكم اليوم؟",
+      "en": "Ibn Kathir: where are the idols you worshipped besides Allah? Can they help you today?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويقال لهم ذلك تقريعا وتوبيخا",
+      "en": "It is said to them in rebuke and reproach",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

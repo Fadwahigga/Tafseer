@@ -1,0 +1,67 @@
+{
+  "id": 4183,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:50",
+  "ayah_text_ar": "قَالُوٓا۟ أَوَلَمْ تَكُ تَأْتِيكُمْ رُسُلُكُم بِٱلْبَيِّنَـٰتِ ۖ قَالُوا۟ بَلَىٰ ۚ قَالُوا۟ فَٱدْعُوا۟ ۗ وَمَا دُعَـٰٓؤُا۟ ٱلْكَـٰفِرِينَ إِلَّا فِى ضَلَـٰلٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:50, retrieved 2026-12-11.",
+  "translation_en": "They will say, \"Did there not come to you your messengers with clear proofs?\" They will say, \"Yes.\" They will reply, \"Then supplicate [yourselves], but the supplication of the disbelievers is not except in error [i.e., futility].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما دعاء الكافرين إلا في ضلال | تفسير غافر (50)",
+  "title_en": "The prayer of the disbelievers is lost | Tafsir of Ghafir (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "قد جاءونا بالبينات، وقامت علينا حجة الله البالغة فظلمنا وعاندنا الحق بعد ما تبين ... أي: الخزنة لأهل النار، متبرئين من الدعاء لهم والشفاعة ... أي: باطل لاغ ... لأن الكفر محبط لجميع الأعمال صادّ لإجابة الدعاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:47, 40:48, 40:49, 40:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "We will not pray for you or listen to you; ... meaning, it will not be accepted or responded to."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا: أولم تك تأتيكم رسلكم بالبينات؟ قالوا بلى، قامت علينا الحجة فظلمنا وعاندنا",
+      "en": "They say: did your messengers not come with clear proofs? Yes, the proof stood against us, and we did wrong and resisted",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا فادعوا: تبرأت الخزنة من الدعاء لهم، وما دعاء الكافرين إلا في ضلال: باطل لاغ",
+      "en": "They reply, then call: the keepers disown praying for them; the prayer of the disbelievers is only lost: void and useless",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لأن الكفر محبط لجميع الأعمال صاد لإجابة الدعاء",
+      "en": "For disbelief voids all deeds and blocks the answering of prayer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا نشفع لكم ولا نسمع منكم، ولا يقبل دعاؤكم ولا يستجاب",
+      "en": "Ibn Kathir: we will not pray for you or listen to you; the prayer will not be accepted or answered",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

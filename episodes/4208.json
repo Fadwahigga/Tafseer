@@ -1,0 +1,67 @@
+{
+  "id": 4208,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:75",
+  "ayah_text_ar": "ذَٰلِكُم بِمَا كُنتُمْ تَفْرَحُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ وَبِمَا كُنتُمْ تَمْرَحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:75, retrieved 2026-12-11.",
+  "translation_en": "[The angels will say], \"That was because you used to exult upon the earth without right and you used to behave insolently.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بما كنتم تفرحون في الأرض بغير الحق | تفسير غافر (75)",
+  "title_en": "Exulting without right | Tafsir of Ghafir (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تفرحون بالباطل الذي أنتم عليه، وبالعلوم التي خالفتم بها علوم الرسل ... وتمرحون على عباد الله، بغيًا وعدوانًا ... وهذا هو الفرح المذموم الموجب للعقاب ... وهو الفرح بالعلم النافع، والعمل الصالح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "the angels will say to them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلكم بما كنتم تفرحون في الأرض بغير الحق: بالباطل وبالعلوم التي خالفتم بها علوم الرسل",
+      "en": "That is because you exulted on earth without right: in falsehood and in knowledge by which you opposed the messengers' knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وبما كنتم تمرحون: على عباد الله بغيا وعدوانا، وهذا هو الفرح المذموم",
+      "en": "And because you were insolent: towards Allah's servants in oppression and aggression; this is the blameworthy joy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بخلاف الفرح الممدوح: الفرح بالعلم النافع والعمل الصالح",
+      "en": "Unlike praiseworthy joy: joy in beneficial knowledge and good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تقول لهم الملائكة: هذا جزاء فرحكم بغير الحق وأشركم",
+      "en": "Ibn Kathir: the angels tell them: this is the recompense for your exulting without right and your extravagance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

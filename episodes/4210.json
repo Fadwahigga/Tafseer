@@ -1,0 +1,60 @@
+{
+  "id": 4210,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:77",
+  "ayah_text_ar": "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ ۚ فَإِمَّا نُرِيَنَّكَ بَعْضَ ٱلَّذِى نَعِدُهُمْ أَوْ نَتَوَفَّيَنَّكَ فَإِلَيْنَا يُرْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:77, retrieved 2026-12-11.",
+  "translation_en": "So be patient, [O Muḥammad]; indeed, the promise of Allāh is truth. And whether We show you some of what We have promised them or We take you in death, it is to Us they will be returned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإما نرينك بعض الذي نعدهم | تفسير غافر (77)",
+  "title_en": "We show you or take you | Tafsir of Ghafir (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "على دعوة قومك، وما ينالك منهم، من أذى، واستعن على صبرك بإيمانك ... في الدنيا فذاك ... قبل عقوبتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:77, 40:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "who were killed on the day of Badr, then Allah granted them victory over Makkah and the entire Arabian Peninsula during the lifetime of the Prophet"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاصبر على دعوة قومك وما ينالك منهم، واستعن على صبرك بإيمانك",
+      "en": "Be patient with calling your people and the harm you receive from them, and draw strength for patience from your faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإما نرينك بعض الذي نعدهم في الدنيا، أو نتوفينك قبل عقوبتهم، فإلينا يرجعون",
+      "en": "Whether We show you some of what We promise them in this world, or take you before their punishment, to Us they return",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكذلك كان، فقتل صناديدهم يوم بدر، وفتح الله مكة وجزيرة العرب في حياته ﷺ",
+      "en": "Ibn Kathir: and so it was: their leaders were killed at Badr, and Allah opened Makkah and the whole Peninsula in his lifetime",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

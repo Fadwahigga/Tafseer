@@ -1,0 +1,60 @@
+{
+  "id": 4205,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:72",
+  "ayah_text_ar": "فِى ٱلْحَمِيمِ ثُمَّ فِى ٱلنَّارِ يُسْجَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:72, retrieved 2026-12-11.",
+  "translation_en": "In boiling water; then in the Fire they will be filled [with flame].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في الحميم ثم في النار يسجرون | تفسير غافر (72)",
+  "title_en": "Dragged in boiling water | Tafsir of Ghafir (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الماء الذي اشتد غليانه وحره ... يوقد عليهم اللهب العظيم، فيصلون بها، ثم يوبخون على شركهم وكذبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "They will go between it and the fierce boiling water!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسحبون في الحميم: الماء الذي اشتد غليانه وحره",
+      "en": "They are dragged in boiling water: water whose heat and boiling are intense",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم في النار يسجرون: يوقد عليهم اللهب العظيم، ثم يوبخون على شركهم",
+      "en": "Then in the Fire they are set ablaze: huge flames kindled over them, then they are rebuked for their shirk",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: يطوفون بينها وبين حميم آن",
+      "en": "Ibn Kathir: as in: they go round between it and scalding water",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4201,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:68",
+  "ayah_text_ar": "هُوَ ٱلَّذِى يُحْىِۦ وَيُمِيتُ ۖ فَإِذَا قَضَىٰٓ أَمْرًا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:68, retrieved 2026-12-11.",
+  "translation_en": "He it is who gives life and causes death; and when He decrees a matter, He but says to it, \"Be,\" and it is.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنما يقول له كن فيكون | تفسير غافر (68)",
+  "title_en": "He says Be, and it is | Tafsir of Ghafir (68)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:68/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي هو المنفرد بالإحياء والإماتة، فلا تموت نفس بسبب أو بغير سبب، إلا بإذنه ... جليلاً أو حقيرًا ... لا رد في ذلك، ولا مثنوية، ولا تمنع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:68/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:66, 40:67, 40:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "He cannot be opposed or resisted. Whatever He wills definitely comes to pass."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي يحيي ويميت: المنفرد بالإحياء والإماتة، فلا تموت نفس إلا بإذنه",
+      "en": "He gives life and causes death: alone in doing so; no soul dies except by His leave",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا قضى أمرا جليلا أو حقيرا فإنما يقول له كن فيكون، لا رد في ذلك",
+      "en": "When He decrees a matter, great or small, He only says Be, and it is, with no turning it back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يخالف ولا يمانع، بل ما شاء كان لا محالة",
+      "en": "Ibn Kathir: He cannot be opposed or resisted; whatever He wills definitely comes to pass",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

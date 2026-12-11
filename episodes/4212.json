@@ -1,0 +1,60 @@
+{
+  "id": 4212,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:79",
+  "ayah_text_ar": "ٱللَّهُ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَنْعَـٰمَ لِتَرْكَبُوا۟ مِنْهَا وَمِنْهَا تَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:79, retrieved 2026-12-11.",
+  "translation_en": "It is Allāh who made for you the grazing animals upon which you ride, and some of them you eat.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل لكم الأنعام | تفسير غافر (79)",
+  "title_en": "He made livestock for you | Tafsir of Ghafir (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "منافع الركوب عليها، والحمل ... منافع الأكل من لحومها، والشرب من ألبانها ... منافع الدفء، واتخاذ الآلات والأمتعة، من أصوافها، وأوبارها وأشعارها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:79, 40:80, 40:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "Camels may be ridden or eaten; ... they are also used for plowing the earth. Sheep are eaten"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يمتن على عباده بالأنعام: منافع الركوب والحمل، والأكل من لحومها والشرب من ألبانها",
+      "en": "He reminds His servants of the livestock: riding and carrying, eating their meat and drinking their milk",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والدفء واتخاذ الأمتعة من أصوافها وأوبارها وأشعارها",
+      "en": "And warmth and goods made from their wool, fur and hair",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الإبل تركب وتؤكل وتحمل الأثقال، والبقر تؤكل ويحرث عليها، والغنم تؤكل",
+      "en": "Ibn Kathir: camels are ridden, eaten and carry loads; cattle are eaten and plough; sheep are eaten",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4202,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:69",
+  "ayah_text_ar": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ يُجَـٰدِلُونَ فِىٓ ءَايَـٰتِ ٱللَّهِ أَنَّىٰ يُصْرَفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:69, retrieved 2026-12-11.",
+  "translation_en": "Do you not consider those who dispute concerning the signs of Allāh - how are they averted?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنى يصرفون | تفسير غافر (69)",
+  "title_en": "How are they turned away | Tafsir of Ghafir (69)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:69/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:69",
+      "retrieved": "2026-12-11",
+      "excerpt": "الواضحة البينة متعجبًا من حالهم الشنيعة ... وإلى أي شيء يذهبون بعد البيان التام؟ هل يجدون آيات بينات تعارض آيات الله؟ لا والله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:69/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "at those who deny the signs of Allah and dispute the truth by means of falsehood, how their minds are diverted from the truth and are misguided"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم تر إلى الذين يجادلون في آيات الله الواضحة: تعجبا من حالهم الشنيعة",
+      "en": "Have you not seen those who dispute Allah's clear signs: wondering at their dreadful state",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أنى يصرفون: إلى أي شيء يذهبون بعد البيان التام؟ هل يجدون آيات تعارض آيات الله؟ لا والله",
+      "en": "How are they turned away: where do they go after full clarity? Do they find signs to counter Allah's signs? No, by Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ألا تعجب يا محمد ممن يكذب بآيات الله ويجادل في الحق بالباطل، كيف تصرف عقولهم",
+      "en": "Ibn Kathir: do you not wonder, Muhammad, at those who deny Allah's signs and dispute the truth with falsehood, how their minds are diverted",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

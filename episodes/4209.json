@@ -1,0 +1,60 @@
+{
+  "id": 4209,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:76",
+  "ayah_text_ar": "ٱدْخُلُوٓا۟ أَبْوَٰبَ جَهَنَّمَ خَـٰلِدِينَ فِيهَا ۖ فَبِئْسَ مَثْوَى ٱلْمُتَكَبِّرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:76, retrieved 2026-12-11.",
+  "translation_en": "Enter the gates of Hell to abide eternally therein, and wretched is the residence of the arrogant.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ادخلوا أبواب جهنم | تفسير غافر (76)",
+  "title_en": "Enter the gates of Hell | Tafsir of Ghafir (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "كل بطبقة من طبقاتها، على قدر عمله ... مثوى يخزون فيه، ويهانون، ويحبسون، ويعذبون، ويترددون بين حرها وزمهريرها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:69, 40:70, 40:71, 40:72, 40:73, 40:74, 40:75, 40:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "for those who arrogantly ignored the signs of Allah and refused to accept His proof and evidence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ادخلوا أبواب جهنم: كل بطبقة من طبقاتها على قدر عمله، خالدين فيها",
+      "en": "Enter the gates of Hell: each into a level matching his deeds, to abide forever",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبئس مثوى المتكبرين: يخزون ويهانون، ويترددون بين حرها وزمهريرها",
+      "en": "Wretched is the abode of the arrogant: disgraced and humiliated, between its heat and its bitter cold",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بئس المنزل لمن استكبر عن آيات الله ورد حججه",
+      "en": "Ibn Kathir: a terrible abode for those who arrogantly ignored Allah's signs and refused His proof",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
