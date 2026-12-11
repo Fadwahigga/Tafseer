@@ -1,0 +1,60 @@
+{
+  "id": 3308,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:56",
+  "ayah_text_ar": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَـٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:56, retrieved 2026-12-11.",
+  "translation_en": "Indeed, [O Muḥammad], you do not guide whom you like, but Allāh guides whom He wills. And He is most knowing of the [rightly] guided.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنك لا تهدي من أحببت | تفسير القصص (56)",
+  "title_en": "You cannot guide whom you love | Tafsir of Al-Qasas (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن هذا أمر غير مقدور للخلق هداية للتوفيق ... فتلك هداية البيان والإرشاد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:56, 28:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was recorded in the Two Sahihs that this Ayah was revealed concerning Abu Talib,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنك لا تهدي من أحببت ولكن الله يهدي من يشاء: هداية التوفيق بيد الله وحده",
+      "en": "You cannot guide whom you love, but Allah guides whom He wills: guidance of the heart is in Allah's hand alone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أما قوله: وإنك لتهدي إلى صراط مستقيم، فهي هداية البيان والإرشاد",
+      "en": "As for: and you guide to a straight path, that is guidance of explaining and directing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: نزلت في أبي طالب، قال له النبي ﷺ عند موته: يا عم قل لا إله إلا الله، فأبى",
+      "en": "In the Two Sahihs: it came down about Abu Talib; at his death the Prophet said, uncle, say none has the right to be worshipped but Allah, and he refused",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

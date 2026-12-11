@@ -1,0 +1,67 @@
+{
+  "id": 3311,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:59",
+  "ayah_text_ar": "وَمَا كَانَ رَبُّكَ مُهْلِكَ ٱلْقُرَىٰ حَتَّىٰ يَبْعَثَ فِىٓ أُمِّهَا رَسُولًا يَتْلُوا۟ عَلَيْهِمْ ءَايَـٰتِنَا ۚ وَمَا كُنَّا مُهْلِكِى ٱلْقُرَىٰٓ إِلَّا وَأَهْلُهَا ظَـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:59, retrieved 2026-12-11.",
+  "translation_en": "And never would your Lord have destroyed the cities until He had sent to their mother [i.e., principal city] a messenger reciting to them Our verses. And We would not destroy the cities except while their people were wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حتى يبعث في أمها رسولا | تفسير القصص (59)",
+  "title_en": "Until He sends a messenger to their mother city | Tafsir of Al-Qasas (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن لا يعذب الأمم بمجرد كفرهم قبل إقامة الحجة عليهم ... والمدن الأمهات مظنة الظهور والانتشار ... أن اللّه لا يعذب أحدا إلا بظلمه، وإقامة الحجة عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:58, 28:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "This indicates that the Unlettered Prophet, Muhammad was sent from the Mother of Cities as a Messenger to all cities and towns,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما كان ربك مهلك القرى حتى يبعث في أمها رسولا: لا يعذب الأمم قبل إقامة الحجة",
+      "en": "Your Lord would never destroy the towns until He sent a messenger to their mother city: He punishes none before establishing proof",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي مكة، وفيه أن النبي الأمي بعث من أم القرى إلى جميع القرى",
+      "en": "Ibn Kathir: that is Makkah; the unlettered Prophet was sent from the Mother of Cities to all cities",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمدن الأمهات مظنة الظهور والانتشار",
+      "en": "The mother cities are where a message spreads and becomes known",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كنا مهلكي القرى إلا وأهلها ظالمون: فلا يعذب أحدا إلا بظلمه",
+      "en": "We never destroy towns except while their people are wrongdoers: He punishes no one but for his wrong",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

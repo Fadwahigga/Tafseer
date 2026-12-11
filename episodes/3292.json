@@ -1,0 +1,60 @@
+{
+  "id": 3292,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:40",
+  "ayah_text_ar": "فَأَخَذْنَـٰهُ وَجُنُودَهُۥ فَنَبَذْنَـٰهُمْ فِى ٱلْيَمِّ ۖ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:40, retrieved 2026-12-11.",
+  "translation_en": "So We took him and his soldiers and threw them into the sea. So see how was the end of the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فنبذناهم في اليم | تفسير القصص (40)",
+  "title_en": "We cast them into the sea | Tafsir of Al-Qasas (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "كانت شر العواقب وأخسرها ... أعقبتها العقوبة الدنيوية المستمرة، المتصلة بالعقوبة الأخروية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:38, 28:39, 28:40, 28:41, 28:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "We drowned them in the sea in a single morning, and not one of them was left."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأخذناه وجنوده فنبذناهم في اليم: ابن كثير: أغرقهم في صبيحة واحدة، فلم يبق منهم أحد",
+      "en": "We seized him and his soldiers and cast them into the sea: Ibn Kathir said, drowned in a single morning, not one left",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فانظر كيف كان عاقبة الظالمين: شر العواقب",
+      "en": "See what the end of the wrongdoers was: the worst of ends",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عقوبة دنيوية متصلة بالعقوبة الأخروية",
+      "en": "A punishment in this world joined to the punishment of the next",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

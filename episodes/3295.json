@@ -1,0 +1,61 @@
+{
+  "id": 3295,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:43",
+  "ayah_text_ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ مِنۢ بَعْدِ مَآ أَهْلَكْنَا ٱلْقُرُونَ ٱلْأُولَىٰ بَصَآئِرَ لِلنَّاسِ وَهُدًى وَرَحْمَةً لَّعَلَّهُمْ يَتَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:43, retrieved 2026-12-11.",
+  "translation_en": "And We gave Moses the Scripture, after We had destroyed the former generations, as enlightenment for the people and guidance and mercy that they might be reminded.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بصائر للناس وهدى ورحمة | تفسير القصص (43)",
+  "title_en": "Insight, guidance and mercy | Tafsir of Al-Qasas (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو التوراة ... وهذا دليل على أنه بعد نزول التوراة، انقطع الهلاك العام ... أي: أمور يبصرون بها ما ينفعهم، وما يضرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "After the revelation of the Tawrah, no nation would again be punished with an overwhelming calamity;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد آتينا موسى الكتاب: التوراة، من بعد ما أهلكنا القرون الأولى",
+      "en": "We gave Musa the Book: the Torah, after We destroyed the earlier generations",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفيه أن الهلاك العام انقطع بعد نزول التوراة، وشرع جهاد الكفار",
+      "en": "It shows mass destruction ended after the Torah came down, and striving against disbelievers was ordained",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "بصائر للناس وهدى ورحمة: يبصرون بها ما ينفعهم وما يضرهم",
+      "en": "As insight for people, guidance and mercy: by which they see what benefits and harms them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

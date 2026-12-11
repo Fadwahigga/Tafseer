@@ -1,0 +1,67 @@
+{
+  "id": 3306,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:54",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ يُؤْتَوْنَ أَجْرَهُم مَّرَّتَيْنِ بِمَا صَبَرُوا۟ وَيَدْرَءُونَ بِٱلْحَسَنَةِ ٱلسَّيِّئَةَ وَمِمَّا رَزَقْنَـٰهُمْ يُنفِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:54, retrieved 2026-12-11.",
+  "translation_en": "Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يؤتون أجرهم مرتين | تفسير القصص (54)",
+  "title_en": "Rewarded twice | Tafsir of Al-Qasas (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "أجرا على الإيمان الأول، وأجرا على الإيمان الثاني ... حتى للمسيء إليهم بالقول والفعل، يقابلونه بالقول الحميد والفعل الجميل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:52, 28:53, 28:54, 28:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "There are three who will be given their reward twice: a man among the People of the Book who believed in his Prophet then believed in me; ... they spend on their families and relatives as they are required to do, and they pay Zakah and give voluntary charity."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك يؤتون أجرهم مرتين بما صبروا: أجرا على الإيمان الأول وأجرا على الثاني",
+      "en": "They will be given their reward twice for their patience: for the first faith and for the second",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: ثلاثة يؤتون أجرهم مرتين: رجل من أهل الكتاب آمن بنبيه ثم آمن بي",
+      "en": "In the Sahih: three are given their reward twice, among them a man of the People of the Book who believed in his prophet, then in me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويدرءون بالحسنة السيئة: يحسنون حتى إلى من أساء إليهم",
+      "en": "They repel evil with good: being kind even to those who wrong them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومما رزقناهم ينفقون: ابن كثير: على أهليهم، ويؤدون الزكاة ويتصدقون",
+      "en": "And spend from what We provided: Ibn Kathir said, on their families, paying zakah and giving charity",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

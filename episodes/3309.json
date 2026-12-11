@@ -1,0 +1,67 @@
+{
+  "id": 3309,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:57",
+  "ayah_text_ar": "وَقَالُوٓا۟ إِن نَّتَّبِعِ ٱلْهُدَىٰ مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَآ ۚ أَوَلَمْ نُمَكِّن لَّهُمْ حَرَمًا ءَامِنًا يُجْبَىٰٓ إِلَيْهِ ثَمَرَٰتُ كُلِّ شَىْءٍ رِّزْقًا مِّن لَّدُنَّا وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:57, retrieved 2026-12-11.",
+  "translation_en": "And they [i.e., the Quraysh] say, \"If we were to follow the guidance with you, we would be swept from our land.\" Have We not established for them a safe sanctuary to which are brought the fruits of all things as provision from Us? But most of them do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولم نمكن لهم حرما آمنا | تفسير القصص (57)",
+  "title_en": "Did We not give them a safe sanctuary | Tafsir of Al-Qasas (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالقتل والأسر ونهب الأموال ... وهذا الكلام منهم، يدل على سوء الظن باللّه تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:56, 28:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "how could this sanctuary be safe for them when they believed in disbelief and Shirk, ... all kinds of fruits from the surrounding regions, from At"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقالوا إن نتبع الهدى معك نتخطف من أرضنا: بالقتل والأسر ونهب الأموال",
+      "en": "They said: if we follow the guidance with you, we will be snatched from our land: by killing, capture and plunder",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا يدل على سوء ظنهم بالله وأنه لا ينصر دينه",
+      "en": "This shows their ill opinion of Allah, as if He would not help His religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولم نمكن لهم حرما آمنا: ابن كثير: كيف يكون آمنا لهم وهم على الشرك، ولا يكون آمنا إذا أسلموا",
+      "en": "Did We not establish for them a safe sanctuary? Ibn Kathir said, how could it be safe for them in idolatry, and not if they became Muslim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يجبى إليه ثمرات كل شيء رزقا من لدنا: من الطائف وغيره",
+      "en": "To which fruits of all things are brought as provision from Us: from at Taif and elsewhere",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

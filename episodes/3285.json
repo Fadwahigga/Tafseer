@@ -1,0 +1,60 @@
+{
+  "id": 3285,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:33",
+  "ayah_text_ar": "قَالَ رَبِّ إِنِّى قَتَلْتُ مِنْهُمْ نَفْسًا فَأَخَافُ أَن يَقْتُلُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:33, retrieved 2026-12-11.",
+  "translation_en": "He said, \"My Lord, indeed I killed from among them someone, and I fear they will kill me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني قتلت منهم نفسا | تفسير القصص (33)",
+  "title_en": "I killed one of them | Tafsir of Al-Qasas (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "معتذرا من ربه، وسائلا له المعونة على ما حمله ... وذاكرا له الموانع التي فيه، ليزيل ربه ما يحذره منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:33, 28:34, 28:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, that Coptic, ... when they see me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال رب إني قتلت منهم نفسا فأخاف أن يقتلون: معتذرا وسائلا المعونة",
+      "en": "He said: my Lord, I killed one of them and fear they will kill me; excusing himself and asking for help",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذلك القبطي، أخاف إذا رأوني أن يقتلوني",
+      "en": "Ibn Kathir: that Egyptian; I fear that if they see me they will kill me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر الموانع التي فيه ليزيلها ربه",
+      "en": "He named the obstacles so his Lord would remove them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

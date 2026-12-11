@@ -1,0 +1,60 @@
+{
+  "id": 3300,
+  "surah": 28,
+  "surah_name_ar": "القصص",
+  "surah_name_en": "Al-Qasas",
+  "ayahs": "28:48",
+  "ayah_text_ar": "فَلَمَّا جَآءَهُمُ ٱلْحَقُّ مِنْ عِندِنَا قَالُوا۟ لَوْلَآ أُوتِىَ مِثْلَ مَآ أُوتِىَ مُوسَىٰٓ ۚ أَوَلَمْ يَكْفُرُوا۟ بِمَآ أُوتِىَ مُوسَىٰ مِن قَبْلُ ۖ قَالُوا۟ سِحْرَانِ تَظَـٰهَرَا وَقَالُوٓا۟ إِنَّا بِكُلٍّ كَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 28:48, retrieved 2026-12-11.",
+  "translation_en": "But when the truth came to them from Us, they said, \"Why was he not given like that which was given to Moses?\" Did they not disbelieve in that which was given to Moses before? They said, \"[They are but] two works of magic supporting each other, and indeed we are, in both, disbelievers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سحران تظاهرا | تفسير القصص (48)",
+  "title_en": "Two works of magic supporting each other | Tafsir of Al-Qasas (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/28:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 28:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أنزل عليه كتاب من السماء جملة واحدة ... فكيف يقيسونه على كتاب كفروا به ولم يؤمنوا؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/28:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 28:48, 28:49, 28:50, 28:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "that this refers to the Tawrah and the Qur ... This refers to Musa and Harun,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاءهم الحق من عندنا قالوا لولا أوتي مثل ما أوتي موسى: كتابا جملة واحدة",
+      "en": "When the truth came to them from Us, they said: why was he not given what Musa was given? A book all at once",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولم يكفروا بما أوتي موسى من قبل: فقياسهم على كتاب كفروا به نقض لقولهم",
+      "en": "Did they not disbelieve in what Musa was given before? Comparing to a book they rejected undoes their argument",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا سحران تظاهرا: قال ابن عباس: التوراة والقرآن، وقال مجاهد: موسى وهارون",
+      "en": "They said: two works of magic supporting each other; Ibn Abbas said, the Torah and the Quran; Mujahid said, Musa and Harun",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
