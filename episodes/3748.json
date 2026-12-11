@@ -1,0 +1,60 @@
+{
+  "id": 3748,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:43",
+  "ayah_text_ar": "وَإِن نَّشَأْ نُغْرِقْهُمْ فَلَا صَرِيخَ لَهُمْ وَلَا هُمْ يُنقَذُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:43, retrieved 2026-12-11.",
+  "translation_en": "And if We should will, We could drown them; then no one responding to a cry would there be for them, nor would they be saved",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن نشأ نغرقهم | تفسير يس (43)",
+  "title_en": "If We willed, We could drown them | Tafsir of Ya-Sin (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا أحد يصرخ لهم فيعاونهم على الشدة ... فحملهم اللّه تعالى، ونجاهم بالأسباب التي علمهم اللّه بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:41, 36:42, 36:43, 36:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, from what has befallen them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن نشأ نغرقهم فلا صريخ لهم: لا أحد يصرخ لهم فيعاونهم",
+      "en": "If We willed, We could drown them; there would be none to answer their cry: no one to help them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا هم ينقذون: مما هم فيه",
+      "en": "Nor would they be saved: from what befell them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فحملهم ونجاهم بالأسباب التي علمهم إياها، مع قدرته على إغراقهم",
+      "en": "He carried them and saved them by the means He taught them, though able to drown them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3758,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:53",
+  "ayah_text_ar": "إِن كَانَتْ إِلَّا صَيْحَةً وَٰحِدَةً فَإِذَا هُمْ جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:53, retrieved 2026-12-11.",
+  "translation_en": "It will not be but one blast, and at once they are all brought present before Us.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا هم جميع لدينا محضرون | تفسير يس (53)",
+  "title_en": "All brought before Us | Tafsir of Ya-Sin (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "ينفخ فيها إسرافيل في الصور، فتحيا الأجساد ... الأولون والآخرون، والإنس والجن، ليحاسبوا على أعمالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:51, 36:52, 36:53, 36:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "But it will be only a single Zajrah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كانت إلا صيحة واحدة: ينفخ فيها إسرافيل في الصور فتحيا الأجساد",
+      "en": "It will be only one blast: Israfil blows the Horn and the bodies come to life",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا هم جميع لدينا محضرون: الأولون والآخرون والإنس والجن، ليحاسبوا",
+      "en": "And all are brought before Us: first and last, humans and jinn, to be held to account",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: فإنما هي زجرة واحدة فإذا هم بالساهرة",
+      "en": "Ibn Kathir: like His words: it will be only one cry, and they are on the surface",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

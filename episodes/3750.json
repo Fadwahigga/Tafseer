@@ -1,0 +1,60 @@
+{
+  "id": 3750,
+  "surah": 36,
+  "surah_name_ar": "يس",
+  "surah_name_en": "Ya-Sin",
+  "ayahs": "36:45",
+  "ayah_text_ar": "وَإِذَا قِيلَ لَهُمُ ٱتَّقُوا۟ مَا بَيْنَ أَيْدِيكُمْ وَمَا خَلْفَكُمْ لَعَلَّكُمْ تُرْحَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 36:45, retrieved 2026-12-11.",
+  "translation_en": "But when it is said to them, \"Beware of what is before you and what is behind you; perhaps you will receive mercy...\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اتقوا ما بين أيديكم وما خلفكم | تفسير يس (45)",
+  "title_en": "Fear what is before and behind you | Tafsir of Ya-Sin (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/36:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 36:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: من أحوال البرزخ والقيامة، وما في الدنيا من العقوبات ... أعرضوا عن ذلك، فلم يرفعوا به رأسا، ولو جاءتهم كل آية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/36:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 36:45, 36:46, 36:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "This refers to sins."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا قيل لهم اتقوا ما بين أيديكم وما خلفكم: من أحوال البرزخ والقيامة وعقوبات الدنيا",
+      "en": "When told: fear what is before you and behind you; the barzakh, the Resurrection and worldly punishments",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: الذنوب",
+      "en": "Mujahid said: it means sins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لعلكم ترحمون: أعرضوا، ولو جاءتهم كل آية",
+      "en": "That you may receive mercy: they turned away, even if every sign came to them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
