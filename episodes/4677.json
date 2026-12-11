@@ -1,0 +1,60 @@
+{
+  "id": 4677,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:2",
+  "ayah_text_ar": "فَٱلْحَـٰمِلَـٰتِ وِقْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:2, retrieved 2026-12-11.",
+  "translation_en": "And the [clouds] carrying a load [of water]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فالحاملات وقرا | تفسير الذاريات (2)",
+  "title_en": "The laden clouds | Tafsir of Adh-Dhariyat (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/51:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 51:2, 51:3, 51:4, 51:5, 51:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "أقسم الله تعالى بالرياح المثيرات للتراب، فالسحب الحاملات ثقلا عظيمًا من الماء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:1, 51:2, 51:3, 51:4, 51:5, 51:6, 51:7, 51:8, 51:9, 51:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "The winds bring the clouds ... These Ayat contain a vow from Allah that Resurrection shall come to pass."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالرياح المثيرات للتراب، فالسحب الحاملات ثقلا عظيما من الماء",
+      "en": "Allah swears by the winds raising dust, then by the clouds carrying a great load of water",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفسرها علي بالسحاب، فالرياح تسوق السحاب الحامل للماء",
+      "en": "Ibn Kathir: Ali explained them as the clouds, which the winds drive along",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذه الآيات قسم من الله أن البعث كائن",
+      "en": "These ayat hold an oath from Allah that the Resurrection will come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

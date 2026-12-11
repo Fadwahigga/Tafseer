@@ -1,0 +1,60 @@
+{
+  "id": 4673,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:43",
+  "ayah_text_ar": "إِنَّا نَحْنُ نُحْىِۦ وَنُمِيتُ وَإِلَيْنَا ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:43, retrieved 2026-12-11.",
+  "translation_en": "Indeed, it is We who give life and cause death, and to Us is the destination",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا نحن نحيي ونميت | تفسير ق (43)",
+  "title_en": "We give life and death | Tafsir of Qaf (43)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/50:43/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 50:43, 50:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنَّا نحن نحيي الخلق ونميتهم في الدنيا، وإلينا مصيرهم جميعًا يوم القيامة للحساب والجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:41, 50:42, 50:43, 50:44, 50:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah is He Who starts creation and then brings it back to life, and the latter is easier for Him ... to Him is the final return of all creations. ... He will recompense each according to his or her deeds, good for good and evil for evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نحيي الخلق ونميتهم في الدنيا، وإلينا مصيرهم جميعا يوم القيامة للحساب والجزاء",
+      "en": "We give life to creation and cause death in this world, and to Us they all return on the Day of Resurrection for reckoning and reward",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو الذي يبدأ الخلق ثم يعيده وهو أهون عليه، وإليه مصير الخلائق كلها",
+      "en": "Ibn Kathir: He begins creation then brings it back, which is easier for Him, and to Him all creatures return",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيجازي كلا بعمله، إن خيرا فخير وإن شرا فشر",
+      "en": "He repays each for their deeds: good for good, evil for evil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

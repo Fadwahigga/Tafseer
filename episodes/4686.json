@@ -1,0 +1,60 @@
+{
+  "id": 4686,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:11",
+  "ayah_text_ar": "ٱلَّذِينَ هُمْ فِى غَمْرَةٍ سَاهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:11, retrieved 2026-12-11.",
+  "translation_en": "Who are within a flood [of confusion] and heedless.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في غمرة ساهون | تفسير الذاريات (11)",
+  "title_en": "Heedless in a flood | Tafsir of Adh-Dhariyat (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: في لجة من الكفر، والجهل، والضلال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:1, 51:2, 51:3, 51:4, 51:5, 51:6, 51:7, 51:8, 51:9, 51:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "In disbelief and doubt, they are heedless and playful. ... doubting the coming of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في لجة من الكفر والجهل والضلال، ساهون",
+      "en": "In a deep flood of disbelief, ignorance and error, heedless",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وغيره: في الكفر والشك، غافلون لاهون",
+      "en": "Ibn Kathir: Ibn Abbas and others said: in disbelief and doubt, heedless and playing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم الذين يشكون في مجيء البعث",
+      "en": "They are the ones who doubt the coming of the Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

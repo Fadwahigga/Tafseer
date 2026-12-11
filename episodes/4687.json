@@ -1,0 +1,60 @@
+{
+  "id": 4687,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:12",
+  "ayah_text_ar": "يَسْـَٔلُونَ أَيَّانَ يَوْمُ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:12, retrieved 2026-12-11.",
+  "translation_en": "They ask, \"When is the Day of Recompense?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيان يوم الدين | تفسير الذاريات (12)",
+  "title_en": "When is the Day? | Tafsir of Adh-Dhariyat (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "على وجه الشك والتكذيب ... أي: متى يبعثون، مستبعدين لذلك ... فلا تسأل عن حالهم وسوء مآلهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:1, 51:2, 51:3, 51:4, 51:5, 51:6, 51:7, 51:8, 51:9, 51:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "They utter this statement in denial, stubbornness, doubt and suspicion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسألون على وجه الشك والتكذيب: متى يبعثون؟ مستبعدين لذلك",
+      "en": "They ask in doubt and denial: when will they be raised? Thinking it far off",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقولونه تكذيبا وعنادا وشكا وارتيابا",
+      "en": "Ibn Kathir: they say it in denial, stubbornness, doubt and suspicion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا تسأل عن حالهم وسوء مآلهم",
+      "en": "So ask not about their state and their evil end",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

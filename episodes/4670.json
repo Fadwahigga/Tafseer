@@ -1,0 +1,60 @@
+{
+  "id": 4670,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:40",
+  "ayah_text_ar": "وَمِنَ ٱلَّيْلِ فَسَبِّحْهُ وَأَدْبَـٰرَ ٱلسُّجُودِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:40, retrieved 2026-12-11.",
+  "translation_en": "And [in part] of the night exalt Him and after prostration [i.e., prayer].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن الليل فسبحه وأدبار السجود | تفسير ق (40)",
+  "title_en": "At night and after prostration | Tafsir of Qaf (40)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/50:40/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 50:39, 50:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "وصلِّ من الليل، وسبِّحْ بحمد ربك عقب الصلوات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:36, 50:37, 50:38, 50:39, 50:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "refers to Tasbih, i.e. glorifying Allah ... thirty-three times each after every prayer. ... There is another way of explaining the Ayah. ... after the Maghrib prayer. ... Al-Hasan Al-Basri, Qatadah, and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وصل من الليل، وسبح بحمد ربك عقب الصلوات",
+      "en": "Pray in part of the night, and glorify your Lord's praise after the prayers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: أدبار السجود التسبيح بعد الصلوات، ويشهد له حديث الصحيحين: تسبحون وتحمدون وتكبرون ثلاثا وثلاثين",
+      "en": "Ibn Kathir: from Ibn Abbas, it is glorifying Allah after the prayers, backed by the two Sahihs: say subhan Allah, alhamdulillah and Allahu akbar thirty-three times each",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: هما الركعتان بعد المغرب، وهو قول مجاهد والحسن البصري وقتادة وغيرهم",
+      "en": "Another view: it is the two units after Maghrib, held by Mujahid, al-Hasan al-Basri, Qatadah and others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

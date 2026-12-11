@@ -1,0 +1,60 @@
+{
+  "id": 4692,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:17",
+  "ayah_text_ar": "كَانُوا۟ قَلِيلًا مِّنَ ٱلَّيْلِ مَا يَهْجَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:17, retrieved 2026-12-11.",
+  "translation_en": "They used to sleep but little of the night,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قليلا من الليل ما يهجعون | تفسير الذاريات (17)",
+  "title_en": "Little did they sleep | Tafsir of Adh-Dhariyat (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "كان هجوعهم أي: نومهم بالليل، قليلا ... فإنهم قانتون لربهم، ما بين صلاة، وقراءة، وذكر، ودعاء، وتضرع."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:15, 51:16, 51:17, 51:18, 51:19, 51:20, 51:21, 51:22, 51:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "Every night, they would worship Allah, even during a little part of the night. ... This was preferred by Ibn Jarir. ... Feed with food, keep relations to kith and kin, spread the Salam, pray at night while people are asleep, and you will enter Paradise in peace."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كان نومهم بالليل قليلا، وأكثر الليل قانتون لربهم بين صلاة وقراءة وذكر ودعاء",
+      "en": "Their sleep at night was little; most of the night they stood devoted to their Lord in prayer, recitation, remembrance and supplication",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: كل ليلة يعبدون الله ولو قليلا منها، واختار ابن جرير أنهم ينامون قليلا",
+      "en": "Ibn Kathir: Ibn Abbas said they worshipped Allah every night, if only a little of it; Ibn Jarir preferred that they slept little",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حديث عبد الله بن سلام: أطعموا الطعام، وصلوا الأرحام، وأفشوا السلام، وصلوا بالليل والناس نيام، تدخلوا الجنة بسلام",
+      "en": "Abdullah ibn Salam's hadith: feed others, keep ties of kin, spread salam, pray at night while people sleep, and you will enter Paradise in peace",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

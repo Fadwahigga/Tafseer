@@ -1,0 +1,60 @@
+{
+  "id": 4665,
+  "surah": 50,
+  "surah_name_ar": "ق",
+  "surah_name_en": "Qaf",
+  "ayahs": "50:35",
+  "ayah_text_ar": "لَهُم مَّا يَشَآءُونَ فِيهَا وَلَدَيْنَا مَزِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 50:35, retrieved 2026-12-11.",
+  "translation_en": "They will have whatever they wish therein, and with Us is more.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولدينا مزيد | تفسير ق (35)",
+  "title_en": "And with Us is more | Tafsir of Qaf (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/50:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 50:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كل ما تعلقت به مشيئتهم، فهو حاصل فيها ... مما لا عين رأت، ولا أذن سمعت، ولا خطر على قلب بشر ... وأعظم ذلك، وأجله، وأفضله، النظر إلى وجه الله الكريم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/50:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 50:30, 50:31, 50:32, 50:33, 50:34, 50:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "In the Sahih, Muslim recorded that Suhayb bin Sinan Ar-Rumi said that ... refers to looking at the Most Honorable Face of Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لهم فيها كل ما تعلقت به مشيئتهم",
+      "en": "They have in it all that their wishes reach for",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهم مزيد مما لا عين رأت ولا أذن سمعت، وأعظمه النظر إلى وجه الله الكريم",
+      "en": "And more: what no eye has seen nor ear heard, and greatest of it is beholding the noble Face of Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي صحيح مسلم عن صهيب الرومي أن المزيد النظر إلى وجه الله الكريم",
+      "en": "Ibn Kathir: in Sahih Muslim, Suhayb ar-Rumi said that the \"more\" is looking at the noble Face of Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4682,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:7",
+  "ayah_text_ar": "وَٱلسَّمَآءِ ذَاتِ ٱلْحُبُكِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:7, retrieved 2026-12-11.",
+  "translation_en": "By the heaven containing pathways,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والسماء ذات الحبك | تفسير الذاريات (7)",
+  "title_en": "The sky of pathways | Tafsir of Adh-Dhariyat (7)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/51:7/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 51:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأقسم الله تعالى بالسماء ذات الخَلْق الحسن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:1, 51:2, 51:3, 51:4, 51:5, 51:6, 51:7, 51:8, 51:9, 51:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "Full of beauty, grace, magnificence and perfection. ... The meandering of the water, sand and plants when the wind passes over them ... All of these sayings return to the same meaning, that of beauty and complexity."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالسماء ذات الخلق الحسن",
+      "en": "Allah swears by the sky of beautiful make",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: ذات الجمال والبهاء والحسن والاستواء، وقاله مجاهد وعكرمة وغيرهم",
+      "en": "Ibn Kathir: Ibn Abbas said: full of beauty, grace, splendour and perfection; Mujahid, Ikrimah and others said the same",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الضحاك وغيره: تكسر الماء والرمل إذا مرت به الريح، وكلها ترجع إلى الحسن",
+      "en": "Ad-Dahhak and others said: the ripples in water and sand when the wind passes; all return to the meaning of beauty",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
