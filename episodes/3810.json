@@ -1,0 +1,61 @@
+{
+  "id": 3810,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:22",
+  "ayah_text_ar": "۞ ٱحْشُرُوا۟ ٱلَّذِينَ ظَلَمُوا۟ وَأَزْوَٰجَهُمْ وَمَا كَانُوا۟ يَعْبُدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:22, retrieved 2026-12-11.",
+  "translation_en": "[The angels will be ordered], \"Gather those who committed wrong, their kinds, and what they used to worship",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "احشروا الذين ظلموا وأزواجهم | تفسير الصافات (22)",
+  "title_en": "Gather the wrongdoers and their kind | Tafsir of As-Saffat (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنفسهم بالكفر والشرك والمعاصي ... كل يضم إلى من يجانسه في العمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:20, 37:21, 37:22, 37:23, 37:24, 37:25, 37:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "Their companions means their counterparts, those who are like them. ... their idols and false gods will be gathered together with them in the same place."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "احشروا الذين ظلموا: أنفسهم بالكفر والشرك والمعاصي",
+      "en": "Gather those who did wrong: wronging themselves with disbelief, shirk and sin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأزواجهم: قال النعمان بن بشير: أشباههم، كل يضم إلى من يجانسه في العمل",
+      "en": "And their kinds: an Numan bin Bashir said, their like; each joined to those like him in deeds",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما كانوا يعبدون: ابن كثير: تحشر معهم أصنامهم وأندادهم",
+      "en": "And what they used to worship: Ibn Kathir said, their idols and false gods gathered with them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

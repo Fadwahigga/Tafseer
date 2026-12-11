@@ -1,0 +1,60 @@
+{
+  "id": 3805,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:17",
+  "ayah_text_ar": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:17, retrieved 2026-12-11.",
+  "translation_en": "And our forefathers [as well]?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أوآباؤنا الأولون | تفسير الصافات (17)",
+  "title_en": "And our forefathers too | Tafsir of As-Saffat (17)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:17/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:15, 37:16, 37:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "أو يُبعث آباؤنا الذين مضوا من قبلنا؟ ... أإنا لمبعوثون من قبورنا أحياء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:11, 37:12, 37:13, 37:14, 37:15, 37:16, 37:17, 37:18, 37:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "They thought that this was unlikely to happen,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أوآباؤنا الأولون: أو يبعث آباؤنا الذين مضوا من قبلنا",
+      "en": "And our forefathers too? Will our fathers who passed before us also be raised",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أإذا متنا وصرنا ترابا وعظاما بالية أإنا لمبعوثون من قبورنا أحياء",
+      "en": "When we die and become dust and crumbling bones, will we be raised alive from our graves",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استبعدوا ذلك ولم يصدقوا به",
+      "en": "Ibn Kathir: they thought it unlikely and did not believe it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

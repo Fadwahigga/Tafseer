@@ -1,0 +1,60 @@
+{
+  "id": 3797,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:9",
+  "ayah_text_ar": "دُحُورًا ۖ وَلَهُمْ عَذَابٌ وَاصِبٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:9, retrieved 2026-12-11.",
+  "translation_en": "Repelled; and for them is a constant punishment,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "دحورا ولهم عذاب واصب | تفسير الصافات (9)",
+  "title_en": "Repelled, with lasting punishment | Tafsir of As-Saffat (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "طردًا لهم عن الاستماع ... ولهم في الدار الآخرة عذاب دائم موجع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:10, 37:6, 37:7, 37:8, 37:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will have an ongoing, everlasting and painful torment,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دحورا: طردا لهم عن الاستماع",
+      "en": "Repelled: driven away from listening",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ولهم عذاب واصب: في الدار الآخرة عذاب دائم موجع",
+      "en": "And theirs is a constant punishment: in the Hereafter, a lasting, painful torment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مدحورين مطرودين، ولهم في الآخرة عذاب دائم مستمر",
+      "en": "Ibn Kathir: rejected and driven away, and theirs in the Hereafter is an ongoing, lasting torment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

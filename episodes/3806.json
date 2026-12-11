@@ -1,0 +1,60 @@
+{
+  "id": 3806,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:18",
+  "ayah_text_ar": "قُلْ نَعَمْ وَأَنتُمْ دَٰخِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:18, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Yes, and you will be [rendered] contemptible.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل نعم وأنتم داخرون | تفسير الصافات (18)",
+  "title_en": "Yes, and you will be humbled | Tafsir of As-Saffat (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "ستبعثون، أنتم وآباؤكم الأولون ... ذليلون صاغرون، لا تمتنعون، ولا تستعصون على قدرة اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:11, 37:12, 37:13, 37:14, 37:15, 37:16, 37:17, 37:18, 37:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "And all shall come to Him, humbled"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل نعم: ستبعثون أنتم وآباؤكم الأولون",
+      "en": "Say: yes; you will be raised, you and your forefathers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنتم داخرون: ذليلون صاغرون، لا تستعصون على قدرة الله",
+      "en": "And you will be humbled: abased and lowly, unable to resist Allah's power",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: وكل أتوه داخرين",
+      "en": "Ibn Kathir: like His words: and all shall come to Him humbled",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

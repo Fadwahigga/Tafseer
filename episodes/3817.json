@@ -1,0 +1,60 @@
+{
+  "id": 3817,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:29",
+  "ayah_text_ar": "قَالُوا۟ بَل لَّمْ تَكُونُوا۟ مُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:29, retrieved 2026-12-11.",
+  "translation_en": "They [i.e., the oppressors] will say, \"Rather, you [yourselves] were not believers,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل لم تكونوا مؤمنين | تفسير الصافات (29)",
+  "title_en": "You were not believers | Tafsir of As-Saffat (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ما زلتم مشركين، كما نحن مشركون ... فأي: شيء فضلكم علينا؟ وأي: شيء يوجب لومنا؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:27, 37:28, 37:29, 37:30, 37:31, 37:32, 37:33, 37:34, 37:35, 37:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "your hearts denied faith and were open to disbelief and sin."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا بل لم تكونوا مؤمنين: ما زلتم مشركين كما نحن مشركون",
+      "en": "They say: rather you were not believers; you were idolaters just as we were",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأي شيء فضلكم علينا، وأي شيء يوجب لومنا",
+      "en": "So what made you better than us, and why blame us",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بل كانت قلوبكم منكرة للإيمان، قابلة للكفر والعصيان",
+      "en": "Ibn Kathir: rather your hearts denied faith and were open to disbelief and sin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

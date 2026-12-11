@@ -1,0 +1,60 @@
+{
+  "id": 3813,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:25",
+  "ayah_text_ar": "مَا لَكُمْ لَا تَنَاصَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:25, retrieved 2026-12-11.",
+  "translation_en": "[They will be asked], \"What is [wrong] with you? Why do you not help each other?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما لكم لا تناصرون | تفسير الصافات (25)",
+  "title_en": "Why do you not help each other | Tafsir of As-Saffat (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/37:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 37:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "بعدما كنتم تزعمون في الدنيا، أن آلهتكم ستدفع عنكم العذاب ... لأنهم قد علاهم الذل والصغار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:20, 37:21, 37:22, 37:23, 37:24, 37:25, 37:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "as you claimed that you would all help one another."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما لكم لا تناصرون: لا ينصر بعضكم بعضا، بعدما زعمتم أن آلهتكم ستشفع لكم",
+      "en": "What is wrong with you, why do you not help each other? After you claimed your gods would intercede for you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا يجيبون، لأنهم علاهم الذل والصغار",
+      "en": "They do not answer, for humiliation and abasement have overcome them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما زعمتم أنكم جميع منتصر",
+      "en": "Ibn Kathir: as you claimed you would all help one another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

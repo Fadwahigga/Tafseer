@@ -1,0 +1,60 @@
+{
+  "id": 3814,
+  "surah": 37,
+  "surah_name_ar": "الصافات",
+  "surah_name_en": "As-Saffat",
+  "ayahs": "37:26",
+  "ayah_text_ar": "بَلْ هُمُ ٱلْيَوْمَ مُسْتَسْلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 37:26, retrieved 2026-12-11.",
+  "translation_en": "But they, that Day, are in surrender.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل هم اليوم مستسلمون | تفسير الصافات (26)",
+  "title_en": "Today they surrender | Tafsir of As-Saffat (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل هم اليوم منقادون لأمر الله، لا يخالفونه ولا يحيدون عنه ... غير منتصرين لأنفسهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/37:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:20, 37:21, 37:22, 37:23, 37:24, 37:25, 37:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "they will be subjected to the command of Allah, and they will not be able to resist it or avoid it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل هم اليوم مستسلمون: منقادون لأمر الله لا يخالفونه",
+      "en": "Rather today they are in surrender: yielding to Allah's command, not resisting",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "غير منتصرين لأنفسهم",
+      "en": "Unable to help themselves",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: منقادون لأمر الله، لا يقدرون على مخالفته ولا الامتناع منه",
+      "en": "Ibn Kathir: subject to Allah's command, unable to resist or avoid it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
