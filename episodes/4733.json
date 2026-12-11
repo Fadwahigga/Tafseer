@@ -1,0 +1,60 @@
+{
+  "id": 4733,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:58",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلْقُوَّةِ ٱلْمَتِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:58, retrieved 2026-12-11.",
+  "translation_en": "Indeed, it is Allāh who is the [continual] Provider, the firm possessor of strength.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الرزاق ذو القوة المتين | تفسير الذاريات (58)",
+  "title_en": "The Provider, Firm in Strength | Tafsir of Adh-Dhariyat (58)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:58/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كثير الرزق، الذي ما من دابة في الأرض ولا في السماء إلا على الله رزقها ... أي: الذي له القوة والقدرة كلها ... أنه يبعث الأموات بعد ما مزقهم البلى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:58/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:52, 51:53, 51:54, 51:55, 51:56, 51:57, 51:58, 51:59, 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "Verily, I am the Provider, Owner of power, the Most Strong. ... Abu Dawud, At-Tirmidhi and An-Nasa"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كثير الرزق، ما من دابة في الأرض ولا في السماء إلا على الله رزقها",
+      "en": "Abundant in provision: there is no creature on earth or in the sky but its provision is on Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "له القوة والقدرة كلها، ومن قوته أنه يبعث الأموات بعدما مزقهم البلى",
+      "en": "All strength and power are His; of His strength, He raises the dead after decay has torn them apart",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أقرأ النبي ابن مسعود: إني أنا الرزاق ذو القوة المتين، رواه أبو داود والترمذي وصححه",
+      "en": "Ibn Kathir: in a report by at-Tirmidhi, who graded it sound, and Abu Dawud, the Prophet taught Ibn Mas'ud: I am the Provider, Owner of power, the Most Strong",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

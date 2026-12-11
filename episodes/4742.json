@@ -1,0 +1,60 @@
+{
+  "id": 4742,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:7",
+  "ayah_text_ar": "إِنَّ عَذَابَ رَبِّكَ لَوَٰقِعٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:7, retrieved 2026-12-11.",
+  "translation_en": "Indeed, the punishment of your Lord will occur.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن عذاب ربك لواقع | تفسير الطور (7)",
+  "title_en": "Your Lord's punishment will come | Tafsir of At-Tur (7)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/52:7/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالكفار لَواقع، ليس له مِن مانع يمنعه حين وقوعه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "contains the subject of the vow, indicating that His torment will surely strike the disbelievers ... that His torment will surely befall His enemies; they will have no way of escaping it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن عذاب ربك بالكفار لواقع، ليس له مانع يمنعه حين وقوعه",
+      "en": "Your Lord's punishment of the disbelievers will come, and nothing can stop it when it falls",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا جواب القسم، أن عذابه سيقع بالكافرين لا محالة",
+      "en": "Ibn Kathir: this is what the oath is sworn to: His punishment will certainly strike the disbelievers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أقسم بخلقه أن عذابه سيحل بأعدائه، ولا مهرب لهم منه",
+      "en": "He swore by His creation that His punishment will befall His enemies, with no way of escape",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

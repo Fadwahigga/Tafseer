@@ -1,0 +1,60 @@
+{
+  "id": 4731,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:56",
+  "ayah_text_ar": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:56, retrieved 2026-12-11.",
+  "translation_en": "And I did not create the jinn and mankind except to worship Me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما خلقت الجن والإنس إلا ليعبدون | تفسير الذاريات (56)",
+  "title_en": "Created to worship | Tafsir of Adh-Dhariyat (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذه الغاية، التي خلق الله الجن والإنس لها، وبعث جميع الرسل يدعون إليها، وهي عبادته ... بل كلما ازداد العبد معرفة لربه، كانت عبادته أكمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:52, 51:53, 51:54, 51:55, 51:56, 51:57, 51:58, 51:59, 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "only created them so that I order them to worship Me, not that I need them. ... So that they worship Me, willingly or unwillingly."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه الغاية التي خلق الله لها الجن والإنس، وبعث جميع الرسل يدعون إليها: عبادته",
+      "en": "This is the purpose for which Allah created jinn and mankind, and to which all the messengers called: His worship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكلما ازداد العبد معرفة لربه كانت عبادته أكمل",
+      "en": "The more a servant knows his Lord, the more complete his worship",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلقهم ليأمرهم بعبادته لا لحاجته إليهم، وقال ابن عباس: ليعبدوه طوعا أو كرها",
+      "en": "Ibn Kathir: He created them to command them to worship Him, not from any need of them; Ibn Abbas said: to worship Me, willingly or unwillingly",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

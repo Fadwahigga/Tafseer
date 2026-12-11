@@ -1,0 +1,67 @@
+{
+  "id": 4739,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:4",
+  "ayah_text_ar": "وَٱلْبَيْتِ ٱلْمَعْمُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:4, retrieved 2026-12-11.",
+  "translation_en": "And [by] the frequented House",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والبيت المعمور | تفسير الطور (4)",
+  "title_en": "The frequented House | Tafsir of At-Tur (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو البيت الذي فوق السماء السابعة، المعمور مدى الأوقات بالملائكة الكرام ... الذي يدخله كل يوم سبعون ألف ملك ... وقيل: إن البيت المعمور هو بيت الله الحرام، والمعمور بالطائفين والمصلين والذاكرين كل وقت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "It is visited every day by seventy thousand angels who will not come back to visit it again. ... the Prophet saw Ibrahim Al-Khalil, who was reclining with his back on ... surely, the reward is compatible with the action."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "البيت الذي فوق السماء السابعة، المعمور بالملائكة، يدخله كل يوم سبعون ألف ملك",
+      "en": "The House above the seventh heaven, ever thronged with angels, entered each day by seventy thousand of them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين في حديث الإسراء: يدخله كل يوم سبعون ألف ملك لا يعودون إليه",
+      "en": "Ibn Kathir: in the two Sahihs, in the Night Journey hadith: seventy thousand angels enter it daily and never return to it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ورأى النبي إبراهيم مسندا ظهره إليه، وهو باني الكعبة، والجزاء من جنس العمل",
+      "en": "The Prophet saw Ibrahim leaning his back against it; he built the Kabah, and the reward matches the deed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: هو بيت الله الحرام، المعمور بالطائفين والمصلين والذاكرين",
+      "en": "It is also said to be the Sacred House of Allah, thronged with those circling, praying and remembering",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

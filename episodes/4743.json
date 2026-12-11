@@ -1,0 +1,60 @@
+{
+  "id": 4743,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:8",
+  "ayah_text_ar": "مَّا لَهُۥ مِن دَافِعٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:8, retrieved 2026-12-11.",
+  "translation_en": "Of it there is no preventer.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما له من دافع | تفسير الطور (8)",
+  "title_en": "None can avert it | Tafsir of At-Tur (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "يدفعه، ولا مانع يمنعه ... لأن قدرة الله تعالى لا يغالبهامغالب، ولا يفوتها هارب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "when Allah decides to send the torment upon them, none can prevent it or stop it from striking them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما له دافع يدفعه، ولا مانع يمنعه",
+      "en": "There is no one to avert it, nor anything to hold it back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لأن قدرة الله لا يغالبها مغالب، ولا يفوتها هارب",
+      "en": "For Allah's power is overcome by none, and no fugitive escapes it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا أراد الله إنزال العذاب بهم لم يقدر أحد على منعه",
+      "en": "Ibn Kathir: when Allah decides to send the punishment on them, no one can prevent or stop it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

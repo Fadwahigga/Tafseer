@@ -1,0 +1,61 @@
+{
+  "id": 4741,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:6",
+  "ayah_text_ar": "وَٱلْبَحْرِ ٱلْمَسْجُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:6, retrieved 2026-12-11.",
+  "translation_en": "And [by] the sea set on fire,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والبحر المسجور | تفسير الطور (6)",
+  "title_en": "The sea kindled | Tafsir of At-Tur (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: المملوء ماء، قد سجره الله، ومنعه من أن يفيض على وجه الأرض ... ليعيش من على وجه الأرض ... وقيل: إن المراد بالمسجور، الموقد الذي يوقد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "it will be kindled with fire and become a raging fire that surrounds the people in the gathering area ... Ibn Jarir preferred this explanation saying ... The sea is not lit with fire now, so it is filled."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المملوء ماء، سجره الله ومنعه أن يفيض على وجه الأرض، ليعيش من عليها",
+      "en": "Filled with water, which Allah holds back from flooding the face of the earth, so that those on it may live",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل: المسجور الموقد، يصير يوم القيامة نارا تحيط بالناس في الموقف",
+      "en": "It is also said: kindled, becoming on the Day of Resurrection a fire that surrounds people at the gathering",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وقال قتادة: المملوء، واختاره ابن جرير لأن البحر ليس موقدا الآن",
+      "en": "Ibn Kathir: Qatadah said it is the filled sea; Ibn Jarir preferred this, since the sea is not on fire now",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

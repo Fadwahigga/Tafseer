@@ -1,0 +1,60 @@
+{
+  "id": 4737,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:2",
+  "ayah_text_ar": "وَكِتَـٰبٍ مَّسْطُورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:2, retrieved 2026-12-11.",
+  "translation_en": "And [by] a Book inscribed",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكتاب مسطور | تفسير الطور (2)",
+  "title_en": "A Book inscribed | Tafsir of At-Tur (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "يحتمل أن المراد به اللوح المحفوظ، الذي كتب الله به كل شيء ... ويحتمل أن المراد به القرآن الكريم، الذي هو أفضل كتاب أنزله الله ... محتويا على نبأ الأولين والآخرين، وعلوم السابقين واللاحقين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "it is said that it means Al-Lawh Al-Mahfuz ... the divinely revealed inscribed Books that people recite"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحتمل اللوح المحفوظ الذي كتب الله به كل شيء، ويحتمل القرآن أفضل كتاب أنزله الله",
+      "en": "It may be the Preserved Tablet in which Allah wrote everything, or the Quran, the best Book Allah sent down",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "محتويا على نبأ الأولين والآخرين، وعلوم السابقين واللاحقين",
+      "en": "Holding the news of the first and the last, and the knowledge of earlier and later peoples",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قيل اللوح المحفوظ، وقيل الكتب المنزلة المكتوبة التي يقرؤها الناس",
+      "en": "Ibn Kathir: it is said to be the Preserved Tablet, and it is said to be the revealed, written Books that people recite",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

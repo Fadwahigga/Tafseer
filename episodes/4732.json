@@ -1,0 +1,60 @@
+{
+  "id": 4732,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:57",
+  "ayah_text_ar": "مَآ أُرِيدُ مِنْهُم مِّن رِّزْقٍ وَمَآ أُرِيدُ أَن يُطْعِمُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:57, retrieved 2026-12-11.",
+  "translation_en": "I do not want from them any provision, nor do I want them to feed Me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أريد منهم من رزق | تفسير الذاريات (57)",
+  "title_en": "No provision sought | Tafsir of Adh-Dhariyat (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "تعالى الله الغني المغني عن الحاجة إلى أحد بوجه من الوجوه ... وإنما جميع الخلق، فقراء إليه، في جميع حوائجهم ومطالبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:52, 51:53, 51:54, 51:55, 51:56, 51:57, 51:58, 51:59, 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "they are in need of Him in all conditions. He is alone their Creator and Provider. ... Busy yourself in worshipping Me, and I will fill your chest with riches ... At-Tirmidhi and Ibn Majah collected this Hadith"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تعالى الله الغني عن الحاجة إلى أحد، وجميع الخلق فقراء إليه في كل حوائجهم",
+      "en": "Exalted is Allah, free of need of anyone in any way; all creation is poor before Him in every need",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هم المحتاجون إليه في كل حال، وهو وحده خالقهم ورازقهم",
+      "en": "Ibn Kathir: they need Him in every state; He alone is their Creator and Provider",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث القدسي عند الترمذي: يا ابن آدم تفرغ لعبادتي أملأ صدرك غنى وأسد فقرك",
+      "en": "In the hadith qudsi in at-Tirmidhi: son of Adam, devote yourself to My worship and I will fill your chest with richness and end your poverty",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

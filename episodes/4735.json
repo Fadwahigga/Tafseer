@@ -1,0 +1,60 @@
+{
+  "id": 4735,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:60",
+  "ayah_text_ar": "فَوَيْلٌ لِّلَّذِينَ كَفَرُوا۟ مِن يَوْمِهِمُ ٱلَّذِى يُوعَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:60, retrieved 2026-12-11.",
+  "translation_en": "And woe to those who have disbelieved from their Day which they are promised.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فويل للذين كفروا من يومهم | تفسير الذاريات (60)",
+  "title_en": "Woe from their Day | Tafsir of Adh-Dhariyat (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو يوم القيامة، الذي قد وعدوا فيه بأنواع العذاب والنكال والسلاسل والأغلال ... فلا مغيث لهم، ولا منقذ من عذاب الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:52, 51:53, 51:54, 51:55, 51:56, 51:57, 51:58, 51:59, 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, the Day of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يومهم يوم القيامة، وعدوا فيه بأنواع العذاب والنكال والسلاسل والأغلال",
+      "en": "Their Day is the Day of Resurrection, when they are promised all kinds of punishment, chains and shackles",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا مغيث لهم، ولا منقذ من عذاب الله",
+      "en": "No one will come to their aid, and none will rescue them from Allah's punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يومهم الذي يوعدون يوم القيامة",
+      "en": "Ibn Kathir: the Day they are promised is the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

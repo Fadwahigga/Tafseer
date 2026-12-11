@@ -1,0 +1,67 @@
+{
+  "id": 4730,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:55",
+  "ayah_text_ar": "وَذَكِّرْ فَإِنَّ ٱلذِّكْرَىٰ تَنفَعُ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:55, retrieved 2026-12-11.",
+  "translation_en": "And remind, for indeed, the reminder benefits the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإن الذكرى تنفع المؤمنين | تفسير الذاريات (55)",
+  "title_en": "The reminder benefits believers | Tafsir of Adh-Dhariyat (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "والتذكير نوعان: تذكير بما لم يعرف تفصيله، مما عرف مجمله بالفطر والعقول ... فكل أمر ونهي من الشرع، فإنه من التذكير ... تذكير بما هو معلوم للمؤمنين، ولكن انسحبت عليه الغفلة والذهول ... ويكرر عليهم ليرسخ في أذهانهم ... بمنزلة الأرض السبخة، التي لا يفيدها المطر شيئًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:52, 51:53, 51:54, 51:55, 51:56, 51:57, 51:58, 51:59, 51:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "for only the believing hearts benefit from being reminded."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "التذكير نوعان: تذكير بتفصيل ما عرف مجمله بالفطر والعقول، فكل أمر ونهي من الشرع تذكير",
+      "en": "Reminding is of two kinds: detailing what minds and natures know in general, so every command and prohibition of the law is a reminder",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتذكير بما يعلمه المؤمنون لكن غشيته الغفلة، فيكرر عليهم ليرسخ في أذهانهم",
+      "en": "And reminding of what believers know but heedlessness has covered, repeated so it settles in their minds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنما تنتفع بالتذكير القلوب المؤمنة",
+      "en": "Ibn Kathir: only believing hearts benefit from being reminded",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن لا إيمان معه لا ينفعه التذكير، كالأرض السبخة لا يفيدها المطر شيئا",
+      "en": "One with no faith gains nothing from reminders, like salty ground that rain does not help",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

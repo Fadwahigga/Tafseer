@@ -1,0 +1,60 @@
+{
+  "id": 4746,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:11",
+  "ayah_text_ar": "فَوَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:11, retrieved 2026-12-11.",
+  "translation_en": "Then woe, that Day, to the deniers,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فويل يومئذ للمكذبين | تفسير الطور (11)",
+  "title_en": "Woe to the deniers | Tafsir of At-Tur (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/52:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 52:11, 52:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهلاك في هذا اليوم واقع بالمكذبين ... ويتخذون دينهم هزوًا ولعبًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "woe to them that Day as a result of Allah ... torment, punishment and affliction that He will direct at them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهلاك في هذا اليوم واقع بالمكذبين",
+      "en": "Ruin falls on that Day upon the deniers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ويل لهم يومئذ مما يوجهه الله إليهم من العذاب والعقاب والنكال",
+      "en": "Ibn Kathir: woe to them that Day from the torment, punishment and affliction Allah directs at them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الذين يتخذون دينهم هزوا ولعبا",
+      "en": "Those who take their religion as mockery and play",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
