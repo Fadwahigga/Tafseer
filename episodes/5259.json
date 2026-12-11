@@ -1,0 +1,60 @@
+{
+  "id": 5259,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:18",
+  "ayah_text_ar": "وَلَقَدْ كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ فَكَيْفَ كَانَ نَكِيرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:18, retrieved 2026-12-12.",
+  "translation_en": "And already had those before them denied, and how [terrible] was My reproach.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكيف كان نكير | تفسير الملك (18)",
+  "title_en": "How was My reproach? | Tafsir of Al-Mulk (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإن من قبلكم كذبوا كما كذبتم، فأهلكهم الله تعالى ... فاحذروا أن يصيبكم ما أصابهم. ... عاجلهم بالعقوبة الدنيوية، قبل عقوبة الآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:16, 67:17, 67:18, 67:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "how was My rebuke of them and my punishment of them. ... Meaning, it was great, severe and painful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من قبلكم كذبوا كما كذبتم فأهلكهم الله، فاحذروا أن يصيبكم ما أصابهم",
+      "en": "Those before you denied as you deny, and Allah destroyed them; beware lest what struck them strikes you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "عاجلهم بالعقوبة الدنيوية قبل عقوبة الآخرة",
+      "en": "He hastened worldly punishment upon them before that of the Hereafter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كيف كان إنكاري عليهم وعقابي لهم؟ كان عظيما شديدا أليما",
+      "en": "Ibn Kathir: how was My rebuke and punishment of them? Great, severe and painful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

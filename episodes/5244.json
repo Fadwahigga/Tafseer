@@ -1,0 +1,60 @@
+{
+  "id": 5244,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:3",
+  "ayah_text_ar": "ٱلَّذِى خَلَقَ سَبْعَ سَمَـٰوَٰتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَـٰنِ مِن تَفَـٰوُتٍ ۖ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:3, retrieved 2026-12-12.",
+  "translation_en": "[And] who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما ترى في خلق الرحمن من تفاوت | تفسير الملك (3)",
+  "title_en": "No flaw in His creation | Tafsir of Al-Mulk (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كل واحدة فوق الأخرى ... وخلقها في غاية الحسن والإتقان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:1, 67:2, 67:3, 67:4, 67:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "the most correct opinion seems to be the latter as is proven in the Hadith of Isra ... that it means cracks."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سبع سماوات كل واحدة فوق الأخرى، في غاية الحسن والإتقان، لا خلل فيها ولا نقص",
+      "en": "Seven heavens, each above the other, in utmost beauty and precision, with no flaw or lack",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأصح أن بينها فضاء، كما دل عليه حديث الإسراء",
+      "en": "Ibn Kathir: the soundest view is that there is space between them, as the hadith of the Night Journey shows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فارجع البصر هل ترى من فطور: شقوق، عن ابن عباس ومجاهد والضحاك",
+      "en": "Look again: do you see any rifts? Cracks, said Ibn Abbas, Mujahid and ad-Dahhak",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

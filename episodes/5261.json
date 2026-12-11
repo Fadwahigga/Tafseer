@@ -1,0 +1,60 @@
+{
+  "id": 5261,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:20",
+  "ayah_text_ar": "أَمَّنْ هَـٰذَا ٱلَّذِى هُوَ جُندٌ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَـٰنِ ۚ إِنِ ٱلْكَـٰفِرُونَ إِلَّا فِى غُرُورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:20, retrieved 2026-12-12.",
+  "translation_en": "Or who is it that could be an army for you to aid you other than the Most Merciful? The disbelievers are not but in delusion.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من هذا الذي هو جند لكم | تفسير الملك (20)",
+  "title_en": "Who could be your army? | Tafsir of Al-Mulk (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإنه تعالى هو الناصر المعز المذل ... لو اجتمعوا على نصر عبد، لم ينفعوه مثقال ذرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:20, 67:21, 67:22, 67:23, 67:24, 67:25, 67:26, 67:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "there is no protector or helper for you besides Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من ينصركم إذا أراد بكم الرحمن سوءا؟ هو الناصر المعز المذل",
+      "en": "Who would help you if the Most Merciful intended you harm? He is the Helper, who honours and humbles",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو اجتمع الخلق على نصر عبد لم ينفعوه مثقال ذرة",
+      "en": "Were all creation to unite to help a servant, they could not avail him a speck",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا ولي لكم ولا ناصر غيره، إن الكافرون إلا في غرور",
+      "en": "Ibn Kathir: you have no protector or helper besides Him; the disbelievers are only in delusion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5233,
+  "surah": 66,
+  "surah_name_ar": "التحريم",
+  "surah_name_en": "At-Tahrim",
+  "ayahs": "66:4",
+  "ayah_text_ar": "إِن تَتُوبَآ إِلَى ٱللَّهِ فَقَدْ صَغَتْ قُلُوبُكُمَا ۖ وَإِن تَظَـٰهَرَا عَلَيْهِ فَإِنَّ ٱللَّهَ هُوَ مَوْلَىٰهُ وَجِبْرِيلُ وَصَـٰلِحُ ٱلْمُؤْمِنِينَ ۖ وَٱلْمَلَـٰٓئِكَةُ بَعْدَ ذَٰلِكَ ظَهِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 66:4, retrieved 2026-12-12.",
+  "translation_en": "If you two [wives] repent to Allāh, [it is best], for your hearts have deviated. But if you cooperate against him - then indeed Allāh is his protector, and Gabriel and the righteous of the believers and the angels, moreover, are [his] assistants.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإن الله هو مولاه | تفسير التحريم (4)",
+  "title_en": "Allah is his protector | Tafsir of At-Tahrim (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/66:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 66:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "فعرض الله عليهما التوبة، وعاتبهما على ذلك، وأخبرهما أن قلوبهما قد صغت ... وفي هذا أكبر فضيلة وشرف لسيد المرسلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/66:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 66:1, 66:2, 66:3, 66:4, 66:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "refers to Abu Bakr and ... Al-Hasan Al-Basri added"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الخطاب لعائشة وحفصة، عرض الله عليهما التوبة، وأخبر أن قلوبهما مالت عما ينبغي من الأدب مع الرسول",
+      "en": "Addressed to Aishah and Hafsah: Allah offered them repentance and said their hearts had leaned from the proper courtesy toward the Messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن تظاهرا عليه فالله مولاه وجبريل وصالح المؤمنين والملائكة، وفي هذا أكبر شرف لسيد المرسلين",
+      "en": "If they combine against him, Allah is his protector, with Jibril, the righteous believers and the angels, the highest honour for the master of messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صالح المؤمنين أبو بكر وعمر، وزاد الحسن عثمان",
+      "en": "Ibn Kathir: the righteous believers are Abu Bakr and Umar, and al-Hasan added Uthman",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

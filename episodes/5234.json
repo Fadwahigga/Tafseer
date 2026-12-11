@@ -1,0 +1,60 @@
+{
+  "id": 5234,
+  "surah": 66,
+  "surah_name_ar": "التحريم",
+  "surah_name_en": "At-Tahrim",
+  "ayahs": "66:5",
+  "ayah_text_ar": "عَسَىٰ رَبُّهُۥٓ إِن طَلَّقَكُنَّ أَن يُبْدِلَهُۥٓ أَزْوَٰجًا خَيْرًا مِّنكُنَّ مُسْلِمَـٰتٍ مُّؤْمِنَـٰتٍ قَـٰنِتَـٰتٍ تَـٰٓئِبَـٰتٍ عَـٰبِدَٰتٍ سَـٰٓئِحَـٰتٍ ثَيِّبَـٰتٍ وَأَبْكَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 66:5, retrieved 2026-12-12.",
+  "translation_en": "Perhaps his Lord, if he divorced you [all], would substitute for him wives better than you - submitting [to Allāh], believing, devoutly obedient, repentant, worshipping, and traveling - [ones] previously married and virgins.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أزواجا خيرا منكن | تفسير التحريم (5)",
+  "title_en": "Wives better than you | Tafsir of At-Tahrim (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/66:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 66:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهذا من باب التعليق الذي لم يوجد، ولا يلزم وجوده، فإنه ما طلقهن ... بادرن إلى رضا رسول الله ... فصرن أفضل نساء المؤمنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/66:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 66:1, 66:2, 66:3, 66:4, 66:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Maybe his Lord, if he divorces you, will give him instead of you, wives better than you. ... Thereafter, this Ayah was revealed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو طلقكن لم يضق عليه الأمر، ولأبدله الله أزواجا خيرا منكن، وهذا تعليق لم يقع",
+      "en": "Were he to divorce you, he would not be in want; Allah would give him better wives; a condition that never came to pass",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما سمعن هذا بادرن إلى رضا رسول الله، فصرن أفضل نساء المؤمنين",
+      "en": "When they heard this they hastened to please the Messenger, and became the best of believing women",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في البخاري قال عمر لأزواج النبي: عسى ربه إن طلقكن أن يبدله أزواجا خيرا منكن، فنزلت كذلك",
+      "en": "Ibn Kathir: in al-Bukhari, Umar told the Prophet's wives: perhaps his Lord, if he divorces you, will give him better wives; and the ayah came down in those words",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

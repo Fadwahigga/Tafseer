@@ -1,0 +1,60 @@
+{
+  "id": 5239,
+  "surah": 66,
+  "surah_name_ar": "التحريم",
+  "surah_name_en": "At-Tahrim",
+  "ayahs": "66:10",
+  "ayah_text_ar": "ضَرَبَ ٱللَّهُ مَثَلًا لِّلَّذِينَ كَفَرُوا۟ ٱمْرَأَتَ نُوحٍ وَٱمْرَأَتَ لُوطٍ ۖ كَانَتَا تَحْتَ عَبْدَيْنِ مِنْ عِبَادِنَا صَـٰلِحَيْنِ فَخَانَتَاهُمَا فَلَمْ يُغْنِيَا عَنْهُمَا مِنَ ٱللَّهِ شَيْـًٔا وَقِيلَ ٱدْخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 66:10, retrieved 2026-12-12.",
+  "translation_en": "Allāh presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so they [i.e., those prophets] did not avail them from Allāh at all, and it was said, \"Enter the Fire with those who enter.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "امرأة نوح وامرأة لوط | تفسير التحريم (10)",
+  "title_en": "The wives of Nuh and Lut | Tafsir of At-Tahrim (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/66:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 66:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "ليبين لهم أن اتصال الكافر بالمؤمن وقربه منه لا يفيده شيئًا ... في الدين، بأن كانتا على غير دين زوجيهما ... فإنه ما بغت امرأة نبي قط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/66:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 66:9, 66:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "No wife of a Prophet ever committed adultery and fornication. Rather, they betrayed them by refusing to follow their religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اتصال الكافر بالمؤمن لا يفيده شيئا، وفيه تحذير لزوجات النبي",
+      "en": "A disbeliever's closeness to a believer avails nothing, a warning to the Prophet's wives",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فخانتاهما في الدين، فما بغت امرأة نبي قط",
+      "en": "They betrayed them in religion; no prophet's wife ever committed indecency",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: ما زنت امرأة نبي قط، وإنما خيانتهما ترك اتباع دينهما",
+      "en": "Ibn Kathir: from Ibn Abbas, no prophet's wife ever committed adultery; their betrayal was refusing to follow their religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

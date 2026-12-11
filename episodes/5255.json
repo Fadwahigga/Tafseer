@@ -1,0 +1,60 @@
+{
+  "id": 5255,
+  "surah": 67,
+  "surah_name_ar": "الملك",
+  "surah_name_en": "Al-Mulk",
+  "ayahs": "67:14",
+  "ayah_text_ar": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 67:14, retrieved 2026-12-12.",
+  "translation_en": "Does He who created not know, while He is the Subtle, the Aware?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألا يعلم من خلق | تفسير الملك (14)",
+  "title_en": "Does the Creator not know? | Tafsir of Al-Mulk (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/67:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 67:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "فمن خلق الخلق وأتقنه وأحسنه، كيف لا يعلمه؟ ... فيسوق إليه البر والإحسان من حيث لا يشعر، ويعصمه من الشر، من حيث لا يحتسب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/67:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 67:12, 67:13, 67:14, 67:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "doesn't the Creator know"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دليل عقلي على علمه: من خلق الخلق وأتقنه كيف لا يعلمه؟",
+      "en": "A rational proof of His knowledge: how could the One who created and perfected creation not know it?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واللطيف الذي يسوق البر إلى عبده من حيث لا يشعر، ويعصمه من الشر من حيث لا يحتسب",
+      "en": "Al-Latif drives goodness to His servant from where he does not perceive, and shields him from evil from where he does not expect",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي ألا يعلم الخالق؟",
+      "en": "Ibn Kathir: meaning, does the Creator not know?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
