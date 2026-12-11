@@ -1,0 +1,60 @@
+{
+  "id": 4696,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:21",
+  "ayah_text_ar": "وَفِىٓ أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:21, retrieved 2026-12-11.",
+  "translation_en": "And in yourselves. Then will you not see?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وفي أنفسكم أفلا تبصرون | تفسير الذاريات (21)",
+  "title_en": "And in yourselves | Tafsir of Adh-Dhariyat (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "كذلك في نفس العبد من العبر والحكمة والرحمة ... وأنه لم يخلق الخلق سدى."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:15, 51:16, 51:17, 51:18, 51:19, 51:20, 51:21, 51:22, 51:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "He also created mankind with different languages, colors, intentions and abilities ... Allah put every organ in their bodies in its rightful place where they most need it to be. ... He who thinks about his own creation will realize that he was created with flexible joints so that it is easy for him to perform acts of worship."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في نفس العبد من العبر والحكمة والرحمة ما يدل على وحدانية الله، وأنه لم يخلق الخلق سدى",
+      "en": "In the servant himself are lessons, wisdom and mercy showing Allah is One, and that He did not create creation in vain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق الناس بألسنة وألوان وقدرات مختلفة، ووضع كل عضو في موضعه الذي يحتاجون إليه",
+      "en": "Ibn Kathir: He made people of different tongues, colours and abilities, and put every organ in the place where it is most needed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال قتادة: من تفكر في خلق نفسه عرف أنه خلق ولينت مفاصله ليسهل عليه أداء العبادة",
+      "en": "Qatadah said: whoever reflects on his own creation sees he was made with flexible joints, so that worship is easy for him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

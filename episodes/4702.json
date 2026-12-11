@@ -1,0 +1,60 @@
+{
+  "id": 4702,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:27",
+  "ayah_text_ar": "فَقَرَّبَهُۥٓ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:27, retrieved 2026-12-11.",
+  "translation_en": "And placed it near them; he said, \"Will you not eat?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألا تأكلون | تفسير الذاريات (27)",
+  "title_en": "Will you not eat? | Tafsir of Adh-Dhariyat (27)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/51:27/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 51:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم وضعه أمامهم، وتلَّطف في دعوتهم إلى الطعام قائلا ألا تأكلون؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:24, 51:25, 51:26, 51:27, 51:28, 51:29, 51:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "He did not place the food far from them and invite them to come close to it to eat. ... Instead he invited them using a kind and subtle invitation ... this Ayah indicates proper manners for honoring guests."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم وضعه أمامهم، وتلطف في دعوتهم إلى الطعام قائلا: ألا تأكلون؟",
+      "en": "Then he set it before them, gently inviting them to eat: will you not eat?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قربه إليهم ولم يضعه بعيدا ويدعهم إليه، ولم يأمرهم بالأكل بل عرضه بلطف",
+      "en": "Ibn Kathir: he placed it near them, not far off for them to come to, and did not order them to eat but offered gently",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي هذه الآية أدب إكرام الضيف",
+      "en": "This ayah shows the manners of honouring guests",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

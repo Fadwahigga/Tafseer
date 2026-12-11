@@ -1,0 +1,60 @@
+{
+  "id": 4706,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:31",
+  "ayah_text_ar": "۞ قَالَ فَمَا خَطْبُكُمْ أَيُّهَا ٱلْمُرْسَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:31, retrieved 2026-12-11.",
+  "translation_en": "[Abraham] said, \"Then what is your business [here], O messengers?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فما خطبكم أيها المرسلون | تفسير الذاريات (31)",
+  "title_en": "What is your errand? | Tafsir of Adh-Dhariyat (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/51:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 51:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ما شأنكم وما تريدون؟ لأنه استشعر أنهم رسل، أرسلهم الله لبعض الشئون المهمة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:31, 51:32, 51:33, 51:34, 51:35, 51:36, 51:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "what is the mission that you were sent with ... Verily, Ibrahim was, without doubt forbearing, used to invoke Allah with humility, and was repentant."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما شأنكم وما تريدون؟ لأنه استشعر أنهم رسل أرسلهم الله لأمر مهم",
+      "en": "What is your affair and what do you want? He sensed they were messengers sent by Allah on an important matter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي ما المهمة التي أرسلتم بها؟",
+      "en": "Ibn Kathir: meaning, what is the mission you were sent with?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعل يجادل في قوم لوط، إن إبراهيم لحليم أواه منيب",
+      "en": "He began pleading for the people of Lut; Ibrahim was forbearing, humble in supplication and repentant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

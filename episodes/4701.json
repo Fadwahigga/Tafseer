@@ -1,0 +1,60 @@
+{
+  "id": 4701,
+  "surah": 51,
+  "surah_name_ar": "الذاريات",
+  "surah_name_en": "Adh-Dhariyat",
+  "ayahs": "51:26",
+  "ayah_text_ar": "فَرَاغَ إِلَىٰٓ أَهْلِهِۦ فَجَآءَ بِعِجْلٍ سَمِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 51:26, retrieved 2026-12-11.",
+  "translation_en": "Then he went to his family and came with a fat [roasted] calf.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فجاء بعجل سمين | تفسير الذاريات (26)",
+  "title_en": "A fat calf | Tafsir of Adh-Dhariyat (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/51:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 51:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "فعَدَلَ ومال خفية إلى أهله، فعمد إلى عجل سمين فذبحه، وشواه بالنار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/51:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 51:24, 51:25, 51:26, 51:27, 51:28, 51:29, 51:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "Ibrahim discretely went inside in haste ... from the best of his menu ... For he brought the food to his guests quickly, while they were unaware that it was being prepared for them. ... He did not first mention this favor to them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مال خفية إلى أهله، فعمد إلى عجل سمين فذبحه وشواه بالنار",
+      "en": "He slipped away quietly to his household, took a fat calf, slaughtered it and roasted it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: دخل إلى أهله مسرعا في خفية، وجاء بعجل من خير ما عنده",
+      "en": "Ibn Kathir: he went in discreetly and quickly, and brought a calf from the best he had",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أتى بالطعام سريعا وهم لا يشعرون، ولم يمتن عليهم قبل ذلك بذكره",
+      "en": "He brought the food quickly while they were unaware, and did not first mention the favour to them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
