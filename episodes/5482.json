@@ -1,0 +1,60 @@
+{
+  "id": 5482,
+  "surah": 73,
+  "surah_name_ar": "المزمل",
+  "surah_name_en": "Al-Muzzammil",
+  "ayahs": "73:7",
+  "ayah_text_ar": "إِنَّ لَكَ فِى ٱلنَّهَارِ سَبْحًا طَوِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 73:7, retrieved 2026-12-12.",
+  "translation_en": "Indeed, for you by day is prolonged occupation.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سبحا طويلا | تفسير المزمل (7)",
+  "title_en": "Long occupation by day | Tafsir of Al-Muzzammil (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/73:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 73:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: ترددا على حوائجك ومعاشك، يوجب اشتغال القلب وعدم تفرغه التفرغ التام."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/73:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 73:1, 73:2, 73:3, 73:4, 73:5, 73:6, 73:7, 73:8, 73:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "Leisure time and sleep. ... This means for your needs. Therefore, leave the night open for your religious devotion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ترددا على حوائجك ومعاشك، يوجب اشتغال القلب وعدم تفرغه",
+      "en": "Going about your needs and livelihood, which occupies the heart and leaves it no space",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس وعكرمة وعطاء: فراغا ونوما",
+      "en": "Ibn Kathir: from Ibn Abbas, Ikrimah and Ata: leisure and sleep",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال عبد الرحمن بن زيد: لحوائجك، فأفرغ لدينك الليل",
+      "en": "Abdur Rahman ibn Zayd said: for your needs, so keep the night free for your religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

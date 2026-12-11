@@ -1,0 +1,60 @@
+{
+  "id": 5488,
+  "surah": 73,
+  "surah_name_ar": "المزمل",
+  "surah_name_en": "Al-Muzzammil",
+  "ayahs": "73:13",
+  "ayah_text_ar": "وَطَعَامًا ذَا غُصَّةٍ وَعَذَابًا أَلِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 73:13, retrieved 2026-12-12.",
+  "translation_en": "And food that chokes and a painful punishment -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وطعاما ذا غصة | تفسير المزمل (13)",
+  "title_en": "Food that chokes | Tafsir of Al-Muzzammil (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/73:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 73:13",
+      "retrieved": "2026-12-12",
+      "excerpt": "وذلك لمرارته وبشاعته، وكراهة طعمه وريحه الخبيث المنتن ... أي: موجعا مفظعا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/73:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 73:10, 73:11, 73:12, 73:13, 73:14, 73:15, 73:16, 73:17, 73:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means it will get stuck in the throat and it will not enter or come out."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لمرارته وبشاعته، وكراهة طعمه وريحه الخبيث المنتن",
+      "en": "For its bitterness and vileness, its hateful taste and foul stench",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: ينشب في الحلق فلا يدخل ولا يخرج",
+      "en": "Ibn Kathir: Ibn Abbas said: it sticks in the throat, neither going down nor coming out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعذابا أليما: موجعا مفظعا",
+      "en": "And a painful punishment: aching and dreadful",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

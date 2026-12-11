@@ -1,0 +1,60 @@
+{
+  "id": 5480,
+  "surah": 73,
+  "surah_name_ar": "المزمل",
+  "surah_name_en": "Al-Muzzammil",
+  "ayahs": "73:5",
+  "ayah_text_ar": "إِنَّا سَنُلْقِى عَلَيْكَ قَوْلًا ثَقِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 73:5, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We will cast upon you a heavy word.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قولا ثقيلا | تفسير المزمل (5)",
+  "title_en": "A weighty word | Tafsir of Al-Muzzammil (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/73:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 73:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: نوحي إليك هذا القرآن الثقيل، أي: العظيمة معانيه، الجليلة أوصافه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/73:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 73:1, 73:2, 73:3, 73:4, 73:5, 73:6, 73:7, 73:8, 73:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "The Messenger of Allah ... received some revelation while his thigh was on top of my thigh, and my thigh was almost crushed due to it. ... I noticed the sweat dropping from his forehead on a very cold day as the revelation ended. ... This is the wording recorded by Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نوحي إليك هذا القرآن الثقيل، العظيمة معانيه، الجليلة أوصافه",
+      "en": "We reveal to you this weighty Quran, great in meaning and majestic in description",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال زيد بن ثابت: نزل الوحي وفخذه على فخذي، فكادت ترض فخذي",
+      "en": "Ibn Kathir: Zayd ibn Thabit said revelation came while his thigh was on mine, and my thigh was almost crushed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقالت عائشة: رأيته ينزل عليه الوحي في اليوم الشديد البرد فيتفصد جبينه عرقا، رواه البخاري",
+      "en": "Aishah said: I saw revelation come to him on a very cold day and sweat would drip from his forehead; in al-Bukhari",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

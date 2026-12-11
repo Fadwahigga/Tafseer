@@ -1,0 +1,60 @@
+{
+  "id": 5502,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:7",
+  "ayah_text_ar": "وَلِرَبِّكَ فَٱصْبِرْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:7, retrieved 2026-12-12.",
+  "translation_en": "But for your Lord be patient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولربك فاصبر | تفسير المدثر (7)",
+  "title_en": "Be patient for your Lord | Tafsir of Al-Muddaththir (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: احتسب بصبرك، واقصد به وجه الله تعالى ... فصبر على طاعة الله، وعن معاصي الله، وعلى أقدار الله المؤلمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:1, 74:2, 74:3, 74:4, 74:5, 74:6, 74:7, 74:8, 74:9, 74:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "make your patience with their harms be for the Face of your Lord, the Mighty and Majestic. This was stated by Mujahid. ... Be patient in your giving for the sake of Allah, the Mighty and Majestic."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "احتسب بصبرك واقصد به وجه الله، فصبر النبي على الطاعة وعن المعصية وعلى الأقدار",
+      "en": "Seek reward in your patience for Allah's face; the Prophet was patient in obedience, against sin, and with painful decrees",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: اجعل صبرك على أذاهم لوجه ربك",
+      "en": "Ibn Kathir: Mujahid said: make your patience with their harm for the face of your Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال النخعي: اصبر على عطيتك لله",
+      "en": "An-Nakha'i said: be patient in your giving for Allah's sake",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5484,
+  "surah": 73,
+  "surah_name_ar": "المزمل",
+  "surah_name_en": "Al-Muzzammil",
+  "ayahs": "73:9",
+  "ayah_text_ar": "رَّبُّ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ لَآ إِلَـٰهَ إِلَّا هُوَ فَٱتَّخِذْهُ وَكِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 73:9, retrieved 2026-12-12.",
+  "translation_en": "[He is] the Lord of the East and the West; there is no deity except Him, so take Him as Disposer of [your] affairs.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاتخذه وكيلا | تفسير المزمل (9)",
+  "title_en": "Take Him as Guardian | Tafsir of Al-Muzzammil (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/73:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 73:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "فهو رب كل شيء وخالقه ومدبره. ... أي: حافظا ومدبرا لأمورك كلها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/73:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 73:1, 73:2, 73:3, 73:4, 73:5, 73:6, 73:7, 73:8, 73:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "Just as you single Him out for worship, you should also single Him out for reliance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو رب المشارق والمغارب كلها، فهو رب كل شيء وخالقه ومدبره",
+      "en": "He is Lord of all the easts and wests; Lord, Creator and Disposer of everything",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما أفردته بالعبادة فأفرده بالتوكل",
+      "en": "Ibn Kathir: just as you single Him out in worship, single Him out in reliance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاتخذه حافظا ومدبرا لأمورك كلها",
+      "en": "So take Him as keeper and manager of all your affairs",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

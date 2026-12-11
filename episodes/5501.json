@@ -1,0 +1,60 @@
+{
+  "id": 5501,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:6",
+  "ayah_text_ar": "وَلَا تَمْنُن تَسْتَكْثِرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:6, retrieved 2026-12-12.",
+  "translation_en": "And do not confer favor to acquire more.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تمنن تستكثر | تفسير المدثر (6)",
+  "title_en": "Give without seeking more | Tafsir of Al-Muddaththir (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولا تطلب أجره إلا من الله تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:1, 74:2, 74:3, 74:4, 74:5, 74:6, 74:7, 74:8, 74:9, 74:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Do not give any gift seeking to get (back in return) more than it. ... Do not slacken in seeking more good."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تمنن على الناس بإحسانك، وأحسن إليهم وانس إحسانك، ولا تطلب أجره إلا من الله",
+      "en": "Do not remind people of your kindness; do good to them, forget it, and seek its reward only from Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: لا تعط العطية تلتمس أكثر منها",
+      "en": "Ibn Kathir: Ibn Abbas said: do not give a gift seeking more in return",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: لا تضعف أن تستكثر من الخير",
+      "en": "Mujahid said: do not slacken in seeking more good",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
