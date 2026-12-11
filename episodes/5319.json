@@ -1,0 +1,60 @@
+{
+  "id": 5319,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:48",
+  "ayah_text_ar": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:48, retrieved 2026-12-12.",
+  "translation_en": "Then be patient for the decision of your Lord, [O Muḥammad], and be not like the companion of the fish [i.e., Jonah] when he called out while he was distressed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تكن كصاحب الحوت | تفسير القلم (48)",
+  "title_en": "Not like the man of the fish | Tafsir of Al-Qalam (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:48",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لما حكم به شرعًا وقدرًا ... وهو عدم صبره على قومه الصبر المطلوب منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:48, 68:49, 68:50, 68:51, 68:52",
+      "retrieved": "2026-12-12",
+      "excerpt": "persevere against the harm your people cause you and their rejection. ... and make the final victory for you and your followers ... while he was distressed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاصبر لحكم ربك شرعا وقدرا، ولا تكن كيونس في عدم صبره على قومه",
+      "en": "Be patient with your Lord's decree, in law and in fate, and do not be like Yunus in his impatience with his people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اصبر على أذى قومك، فإن الله سيجعل لك العاقبة",
+      "en": "Ibn Kathir: bear your people's harm patiently, for Allah will give you the final victory",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نادى وهو مكظوم: مغموم، قاله ابن عباس ومجاهد والسدي، فقال: لا إله إلا أنت سبحانك",
+      "en": "Ibn Abbas, Mujahid and as-Suddi said he called out while distressed, saying: none has the right to be worshipped but You, glory be to You",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

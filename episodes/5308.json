@@ -1,0 +1,60 @@
+{
+  "id": 5308,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:37",
+  "ayah_text_ar": "أَمْ لَكُمْ كِتَـٰبٌ فِيهِ تَدْرُسُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:37, retrieved 2026-12-12.",
+  "translation_en": "Or do you have a scripture in which you learn",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أم لكم كتاب فيه تدرسون | تفسير القلم (37)",
+  "title_en": "A book you study? | Tafsir of Al-Qalam (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأن المجرمين إذا ادعوا ذلك، فليس لهم مستند، لا كتاب فيه يدرسون"
+    },
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/68:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "أم لكم كتاب منزل من السماء تجدون فيه المطيع كالعاصي ... فأنتم تدرسون فيه ما تقولون؟"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس للمجرمين مستند، لا كتاب يدرسون فيه أنهم من أهل الجنة",
+      "en": "The criminals have no basis, no book to study saying they are people of Paradise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أم لكم كتاب منزل من السماء تجدون فيه المطيع كالعاصي؟",
+      "en": "Or have you a book sent from the sky in which you find the obedient equal to the disobedient?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فأنتم تدرسون فيه ما تقولون؟",
+      "en": "So that you study in it what you claim?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

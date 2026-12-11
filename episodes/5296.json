@@ -1,0 +1,60 @@
+{
+  "id": 5296,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:25",
+  "ayah_text_ar": "وَغَدَوْا۟ عَلَىٰ حَرْدٍ قَـٰدِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:25, retrieved 2026-12-12.",
+  "translation_en": "And they went early in determination, [assuming themselves] able.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وغدوا على حرد قادرين | تفسير القلم (25)",
+  "title_en": "Set on withholding | Tafsir of Al-Qalam (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "في هذه الحالة الشنيعة، والقسوة، وعدم الرحمة ... أي: على إمساك ومنع لحق الله، جازمين بقدرتهم عليها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:29, 68:30, 68:31, 68:32, 68:33, 68:34, 68:35, 68:36, 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, with strength and power. ... they thought they had power to do what they claimed ... it was afflicted with some heavenly destruction."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "غدوا في هذه الحالة الشنيعة والقسوة على منع حق الله، جازمين بقدرتهم",
+      "en": "They went out in that ugly state and hardness, set on withholding Allah's due, sure of their power",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: على حرد: بقوة وشدة، قادرين: يظنون أنهم قادرون على ما زعموا",
+      "en": "Ibn Kathir: with hard resolve, meaning strength and force; able, thinking they could do what they claimed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد طاف عليها طائف من ربك وهم نائمون",
+      "en": "Yet an affliction from your Lord had passed over it while they slept",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

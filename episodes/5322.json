@@ -1,0 +1,60 @@
+{
+  "id": 5322,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:51",
+  "ayah_text_ar": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُوا۟ لَيُزْلِقُونَكَ بِأَبْصَـٰرِهِمْ لَمَّا سَمِعُوا۟ ٱلذِّكْرَ وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:51, retrieved 2026-12-12.",
+  "translation_en": "And indeed, those who disbelieve would almost make you slip with their eyes [i.e., looks] when they hear the message, and they say, \"Indeed, he is mad.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليزلقونك بأبصارهم | تفسير القلم (51)",
+  "title_en": "The evil eye | Tafsir of Al-Qalam (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:51",
+      "retrieved": "2026-12-12",
+      "excerpt": "حتى إنهم حرصوا على أن يزلقوه بأبصارهم أي: يصيبوه بأعينهم، من حسدهم وغيظهم ... والله حافظه وناصره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:48, 68:49, 68:50, 68:51, 68:52",
+      "retrieved": "2026-12-12",
+      "excerpt": "In this Ayah is a proof that the effect of the evil eye and its affliction by the command of Allah is real. ... Muslim recorded in his Sahih from Ibn ... I seek protection for you two by the perfect Words of Allah from every Shaytan, and dangerous creature, and from every eye that is evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حرصوا أن يصيبوه بأعينهم من حسدهم وغيظهم، والله حافظه وناصره",
+      "en": "They longed to strike him with their eyes out of envy and rage, but Allah was his guardian and helper",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الآية دليل على أن العين حق بأمر الله، وفي مسلم: العين حق",
+      "en": "Ibn Kathir: the ayah proves the evil eye is real by Allah's command; in Muslim: the evil eye is real",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: كان يعوذ الحسن والحسين: أعيذكما بكلمات الله التامة من كل شيطان وهامة ومن كل عين لامة",
+      "en": "In al-Bukhari: he sought protection for al-Hasan and al-Husayn: I seek refuge for you in Allah's perfect words from every devil, every pest and every evil eye",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

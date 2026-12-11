@@ -1,0 +1,60 @@
+{
+  "id": 5295,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:24",
+  "ayah_text_ar": "أَن لَّا يَدْخُلَنَّهَا ٱلْيَوْمَ عَلَيْكُم مِّسْكِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:24, retrieved 2026-12-12.",
+  "translation_en": "[Saying], \"There will surely not enter it today upon you [any] poor person.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يدخلنها اليوم عليكم مسكين | تفسير القلم (24)",
+  "title_en": "No poor person today | Tafsir of Al-Qalam (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/68:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 68:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بكروا قبل انتشار الناس، وتواصوا مع ذلك، بمنع الفقراء والمساكين ... ومن شدة حرصهم وبخلهم، أنهم يتخافتون بهذا الكلام مخافتة، خوفًا أن يسمعهم أحد، فيخبر الفقراء."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:29, 68:30, 68:31, 68:32, 68:33, 68:34, 68:35, 68:36, 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "Do not allow any poor person to enter upon you in it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بكروا قبل انتشار الناس، وتواصوا بمنع الفقراء والمساكين",
+      "en": "They set out before people were about, urging one another to keep out the poor and needy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن شدة حرصهم وبخلهم يتخافتون خوفا أن يسمعهم أحد فيخبر الفقراء",
+      "en": "So greedy and miserly were they that they whispered, fearing someone would hear and tell the poor",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال بعضهم لبعض: لا تدعوا مسكينا يدخلها عليكم اليوم",
+      "en": "Ibn Kathir: they said to one another: do not let any poor person enter it upon you today",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

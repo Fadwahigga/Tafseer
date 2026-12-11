@@ -1,0 +1,60 @@
+{
+  "id": 5294,
+  "surah": 68,
+  "surah_name_ar": "القلم",
+  "surah_name_en": "Al-Qalam",
+  "ayahs": "68:23",
+  "ayah_text_ar": "فَٱنطَلَقُوا۟ وَهُمْ يَتَخَـٰفَتُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 68:23, retrieved 2026-12-12.",
+  "translation_en": "So they set out, while lowering their voices,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فانطلقوا وهم يتخافتون | تفسير القلم (23)",
+  "title_en": "Whispering as they went | Tafsir of Al-Qalam (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/68:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 68:23, 68:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "فاندفعوا مسرعين، وهم يتسارُّون بالحديث فيما بينهم ... بأن لا تمكِّنوا اليوم أحدا من المساكين من دخول حديقتكم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/68:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 68:29, 68:30, 68:31, 68:32, 68:33, 68:34, 68:35, 68:36, 68:37, 68:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "they spoke privately about what they were doing so that no one could hear what they were saying. ... the All-Knower of secrets and private discussions"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اندفعوا مسرعين يتسارون بالحديث فيما بينهم",
+      "en": "They hurried off, whispering among themselves",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تكلموا سرا لئلا يسمعهم أحد، والله عالم السر والنجوى",
+      "en": "Ibn Kathir: they spoke privately so none would hear, yet Allah knows every secret and whisper",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألا تمكنوا اليوم أحدا من المساكين من دخول حديقتكم",
+      "en": "Let no poor person enter your garden today",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
