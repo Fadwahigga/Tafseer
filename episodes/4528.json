@@ -1,0 +1,60 @@
+{
+  "id": 4528,
+  "surah": 46,
+  "surah_name_ar": "الأحقاف",
+  "surah_name_en": "Al-Ahqaf",
+  "ayahs": "46:18",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ حَقَّ عَلَيْهِمُ ٱلْقَوْلُ فِىٓ أُمَمٍ قَدْ خَلَتْ مِن قَبْلِهِم مِّنَ ٱلْجِنِّ وَٱلْإِنسِ ۖ إِنَّهُمْ كَانُوا۟ خَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 46:18, retrieved 2026-12-11.",
+  "translation_en": "Those are the ones upon whom the word [i.e., decree] has come into effect, [who will be] among nations which had passed on before them of jinn and men. Indeed, they [all] were losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حق عليهم القول | تفسير الأحقاف (18)",
+  "title_en": "The word came true against them | Tafsir of Al-Ahqaf (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/46:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 46:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حقت عليهم كلمة العذاب ... والخسران فوات رأس مال الإنسان ... فهم قد فاتهم الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/46:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 46:17, 46:18, 46:19, 46:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "This applies to the disbelieving, sinful person who is undutiful to his parents and who denies resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك حقت عليهم كلمة العذاب في جملة أمم خلت من الجن والإنس",
+      "en": "Against them the word of punishment came true, among nations of jinn and men who passed before",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنهم كانوا خاسرين: والخسران فوات رأس المال، وقد فاتهم الإيمان",
+      "en": "They were losers: loss is losing one's capital, and they lost faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن وقتادة: هذا في الكافر الفاجر العاق لوالديه المكذب بالبعث",
+      "en": "Ibn Kathir: al-Hasan and Qatadah said: this is the sinful disbeliever, undutiful to his parents, denying resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

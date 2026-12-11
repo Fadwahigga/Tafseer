@@ -1,0 +1,67 @@
+{
+  "id": 4518,
+  "surah": 46,
+  "surah_name_ar": "الأحقاف",
+  "surah_name_en": "Al-Ahqaf",
+  "ayahs": "46:8",
+  "ayah_text_ar": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ ۖ قُلْ إِنِ ٱفْتَرَيْتُهُۥ فَلَا تَمْلِكُونَ لِى مِنَ ٱللَّهِ شَيْـًٔا ۖ هُوَ أَعْلَمُ بِمَا تُفِيضُونَ فِيهِ ۖ كَفَىٰ بِهِۦ شَهِيدًۢا بَيْنِى وَبَيْنَكُمْ ۖ وَهُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 46:8, retrieved 2026-12-11.",
+  "translation_en": "Or do they say, \"He has invented it\"? Say, \"If I have invented it, you will not possess for me [the power of protection] from Allāh at all. He is most knowing of that in which you are involved. Sufficient is He as Witness between me and you, and He is the Forgiving, the Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل إن افتريته | تفسير الأحقاف (8)",
+  "title_en": "If I invented it | Tafsir of Al-Ahqaf (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/46:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 46:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "فالله علي قادر وبما تفيضون فيه عالم، فكيف لم يعاقبني على افترائي الذي زعمتم ... فلو كنت متقولا عليه لأخذ مني باليمين ولعاقبني عقابا يراه كل أحد ... أي: فتوبوا إليه وأقلعوا عما أنتم فيه يغفر لكم ذنوبكم ويرحمكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/46:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 46:7, 46:8, 46:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "then He would punish me with a severe punishment. ... This is an encouragement for them to repent and turn to Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم يقولون افتراه؟ قل: إن افتريته فالله قادر علي وعالم بما تفيضون فيه، فكيف لم يعاقبني؟",
+      "en": "Or do they say he invented it? Say: if I did, Allah has power over me and knows what you say; why then has He not punished me?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو كنت متقولا عليه لأخذ مني باليمين وعاقبني عقابا يراه كل أحد",
+      "en": "Had I fabricated against Him, He would seize me by the right hand and punish me for all to see",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهو الغفور الرحيم: فتوبوا إليه يغفر لكم ويرحمكم",
+      "en": "He is the Forgiving, the Merciful: so repent to Him; He will forgive you and have mercy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو كذبت على الله لعاقبني أشد العقاب، وختمها بالمغفرة ترغيبا لهم في التوبة",
+      "en": "Ibn Kathir: had I lied about Allah He would punish me severely; ending with forgiveness encourages them to repent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

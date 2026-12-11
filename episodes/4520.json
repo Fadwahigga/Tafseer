@@ -1,0 +1,67 @@
+{
+  "id": 4520,
+  "surah": 46,
+  "surah_name_ar": "الأحقاف",
+  "surah_name_en": "Al-Ahqaf",
+  "ayahs": "46:10",
+  "ayah_text_ar": "قُلْ أَرَءَيْتُمْ إِن كَانَ مِنْ عِندِ ٱللَّهِ وَكَفَرْتُم بِهِۦ وَشَهِدَ شَاهِدٌ مِّنۢ بَنِىٓ إِسْرَٰٓءِيلَ عَلَىٰ مِثْلِهِۦ فَـَٔامَنَ وَٱسْتَكْبَرْتُمْ ۖ إِنَّ ٱللَّهَ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 46:10, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Have you considered: if it [i.e., the Qur’ān] was from Allāh, and you disbelieved in it while a witness from the Children of Israel has testified to something similar and believed while you were arrogant...?\" Indeed, Allāh does not guide the wrongdoing people.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وشهد شاهد من بني إسرائيل | تفسير الأحقاف (10)",
+  "title_en": "A witness from Israel | Tafsir of Al-Ahqaf (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/46:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 46:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "وشهد على صحته الموفقون من أهل الكتاب الذين عندهم من الحق ما يعرفون أنه الحق ... فهل هذا إلا أعظم الظلم وأشد الكفر ... ومن الظلم الاستكبار عن الحق بعد التمكن منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/46:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 46:10, 46:11, 46:12, 46:13, 46:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "The witness here refers to any witness in general. ... For indeed, this Ayah was revealed in Makkah before ... This has been recorded in the Two Sahihs and An ... That witness believed in his Prophet and Book, while you disbelieved in your Prophet and Book."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخبروني لو كان القرآن من عند الله، وشهد له الموفقون من أهل الكتاب فآمنوا، واستكبرتم",
+      "en": "Tell me: if the Quran is from Allah, and the guided among the People of the Book testified and believed, while you were arrogant",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل هذا إلا أعظم الظلم؟ ومن الظلم الاستكبار عن الحق بعد التمكن منه",
+      "en": "Is that not the greatest wrong? Among wrongs is arrogance to truth after being able to reach it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الشاهد اسم جنس، والآية مكية قبل إسلام عبد الله بن سلام",
+      "en": "Ibn Kathir: the witness is general, and the ayah is Makkan, before Abdullah ibn Salam accepted Islam",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين عن سعد أنها نزلت فيه، وقال مسروق: آمن بنبيه وكتابه وكفرتم بنبيكم وكتابكم",
+      "en": "In the two Sahihs, Sa'd said it was revealed about him; Masruq said: he believed in his Prophet and Book, while you disbelieved in yours",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

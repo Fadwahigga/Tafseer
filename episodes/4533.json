@@ -1,0 +1,60 @@
+{
+  "id": 4533,
+  "surah": 46,
+  "surah_name_ar": "الأحقاف",
+  "surah_name_en": "Al-Ahqaf",
+  "ayahs": "46:23",
+  "ayah_text_ar": "قَالَ إِنَّمَا ٱلْعِلْمُ عِندَ ٱللَّهِ وَأُبَلِّغُكُم مَّآ أُرْسِلْتُ بِهِۦ وَلَـٰكِنِّىٓ أَرَىٰكُمْ قَوْمًا تَجْهَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 46:23, retrieved 2026-12-11.",
+  "translation_en": "He said, \"Knowledge [of its time] is only with Allāh, and I convey to you that with which I was sent; but I see you [to be] a people behaving ignorantly.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما العلم عند الله | تفسير الأحقاف (23)",
+  "title_en": "Knowledge is with Allah | Tafsir of Al-Ahqaf (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/46:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 46:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهو الذي بيده أزمة الأمور ومقاليدها وهو الذي يأتيكم بالعذاب إن شاء ... أي: ليس علي إلا البلاغ المبين ... فلذلك صدر منكم ما صدر من هذه الجرأة الشديدة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/46:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 46:21, 46:22, 46:23, 46:24, 46:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah knows best about you. If you deserve the punishment to be hastened, He will do that to you. ... you have no comprehension or understanding."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما العلم عند الله: بيده أزمة الأمور، وهو الذي يأتي بالعذاب إن شاء",
+      "en": "Knowledge is only with Allah: the reins of all matters are in His hand; He brings punishment if He wills",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأبلغكم ما أرسلت به، ولكني أراكم قوما تجهلون، فلذلك صدرت منكم هذه الجرأة",
+      "en": "I convey what I was sent with, but I see you are an ignorant people, hence this audacity from you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الله أعلم بكم، إن استحققتم التعجيل عجله لكم، ولا فهم عندكم ولا عقل",
+      "en": "Ibn Kathir: Allah knows you best; if you deserve it hastened, He will hasten it; you have no comprehension",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
