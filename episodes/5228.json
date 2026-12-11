@@ -1,0 +1,60 @@
+{
+  "id": 5228,
+  "surah": 65,
+  "surah_name_ar": "الطلاق",
+  "surah_name_en": "At-Talaq",
+  "ayahs": "65:11",
+  "ayah_text_ar": "رَّسُولًا يَتْلُوا۟ عَلَيْكُمْ ءَايَـٰتِ ٱللَّهِ مُبَيِّنَـٰتٍ لِّيُخْرِجَ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ ۚ وَمَن يُؤْمِنۢ بِٱللَّهِ وَيَعْمَلْ صَـٰلِحًا يُدْخِلْهُ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَآ أَبَدًا ۖ قَدْ أَحْسَنَ ٱللَّهُ لَهُۥ رِزْقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 65:11, retrieved 2026-12-12.",
+  "translation_en": "[He sent] a Messenger [i.e., Muḥammad (ﷺ)] reciting to you the distinct verses of Allāh that He may bring out those who believe and do righteous deeds from darknesses into the light. And whoever believes in Allāh and does righteousness - He will admit him into gardens beneath which rivers flow to abide therein forever. Allāh will have perfected for him a provision.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رسولا يتلو عليكم آيات الله | تفسير الطلاق (11)",
+  "title_en": "A messenger reciting | Tafsir of At-Talaq (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/65:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 65:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "ليخرج الخلق من ظلمات الكفر والجهل والمعصية، إلى نور العلم والإيمان والطاعة ... فيها من النعيم المقيم، ما لا عين رأت ولا أذن سمعت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/65:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 65:8, 65:9, 65:10, 65:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah the Exalted called the revelation that He has sent down, light, on account of the guidance that it brings. Allah also called it Ruh, in that, it brings life to the hearts"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنزل كتابه على رسوله ليخرج الخلق من ظلمات الكفر والجهل إلى نور العلم والإيمان",
+      "en": "He sent down His Book to His Messenger to bring creation out of the darkness of disbelief and ignorance into the light of knowledge and faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سمى الوحي نورا لما فيه من الهدى، وسماه روحا لأنه تحيا به القلوب",
+      "en": "Ibn Kathir: He called revelation light for the guidance it brings, and a spirit because hearts come alive by it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يؤمن ويعمل صالحا يدخله جنات خالدين فيها، قد أحسن الله له رزقا",
+      "en": "Whoever believes and does good, He admits to Gardens forever; Allah has made his provision excellent",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

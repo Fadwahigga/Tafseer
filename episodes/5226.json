@@ -1,0 +1,60 @@
+{
+  "id": 5226,
+  "surah": 65,
+  "surah_name_ar": "الطلاق",
+  "surah_name_en": "At-Talaq",
+  "ayahs": "65:9",
+  "ayah_text_ar": "فَذَاقَتْ وَبَالَ أَمْرِهَا وَكَانَ عَـٰقِبَةُ أَمْرِهَا خُسْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 65:9, retrieved 2026-12-12.",
+  "translation_en": "And it tasted the bad consequence of its affair [i.e., rebellion], and the outcome of its affair was loss.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فذاقت وبال أمرها | تفسير الطلاق (9)",
+  "title_en": "It tasted the result | Tafsir of At-Talaq (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/65:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 65:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأن الله أذاقهم من العذاب ما هو موجب أعمالهم السيئة. ... حين جاءهم الحساب الشديد، والعذاب الأليم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/65:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 65:8, 65:9, 65:10, 65:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "they tasted the evil consequences of defiance and they regretted their actions when regret does not avail"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أذاقهم الله من العذاب ما هو موجب أعمالهم السيئة",
+      "en": "Allah made them taste the punishment their evil deeds called for",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذاقوا عاقبة المخالفة، وندموا حين لا ينفع الندم",
+      "en": "Ibn Kathir: they tasted the outcome of defiance and regretted it when regret no longer helps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حين جاءهم الحساب الشديد والعذاب الأليم",
+      "en": "When the severe reckoning and painful punishment came upon them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

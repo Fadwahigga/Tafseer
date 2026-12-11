@@ -1,0 +1,60 @@
+{
+  "id": 5214,
+  "surah": 64,
+  "surah_name_ar": "التغابن",
+  "surah_name_en": "At-Taghabun",
+  "ayahs": "64:15",
+  "ayah_text_ar": "إِنَّمَآ أَمْوَٰلُكُمْ وَأَوْلَـٰدُكُمْ فِتْنَةٌ ۚ وَٱللَّهُ عِندَهُۥٓ أَجْرٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 64:15, retrieved 2026-12-12.",
+  "translation_en": "Your wealth and your children are but a trial, and Allāh has with Him a great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما أموالكم وأولادكم فتنة | تفسير التغابن (15)",
+  "title_en": "Wealth and children, a trial | Tafsir of At-Taghabun (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/64:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 64:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "ما أموالكم ولا أولادكم إلا بلاء واختبار لكم. ... والله عنده ثواب عظيم لمن آثر طاعته على طاعة غيره، وأدَّى حق الله في ماله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/64:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 64:14, 64:15, 64:16, 64:17, 64:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "so that He knows those who obey Him and those who disobey Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أموالكم ولا أولادكم إلا بلاء واختبار لكم",
+      "en": "Your wealth and children are only a test and a trial for you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "والله عنده ثواب عظيم لمن آثر طاعته وأدى حقه في ماله",
+      "en": "With Allah is a great reward for whoever puts His obedience first and gives His due from his wealth",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اختبار من الله لخلقه ليعلم من يطيعه ممن يعصيه",
+      "en": "Ibn Kathir: a test from Allah for His creation, so that He knows who obeys Him and who disobeys",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5232,
+  "surah": 66,
+  "surah_name_ar": "التحريم",
+  "surah_name_en": "At-Tahrim",
+  "ayahs": "66:3",
+  "ayah_text_ar": "وَإِذْ أَسَرَّ ٱلنَّبِىُّ إِلَىٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثًا فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ ٱللَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْضٍ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنْ أَنۢبَأَكَ هَـٰذَا ۖ قَالَ نَبَّأَنِىَ ٱلْعَلِيمُ ٱلْخَبِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 66:3, retrieved 2026-12-12.",
+  "translation_en": "And [remember] when the Prophet confided to one of his wives a statement; and when she informed [another] of it and Allāh showed it to him, he made known part of it and ignored a part. And when he informed her about it, she said, \"Who told you this?\" He said, \"I was informed by the Knowing, the Aware.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نبأني العليم الخبير | تفسير التحريم (3)",
+  "title_en": "The Knowing told me | Tafsir of At-Tahrim (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/66:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 66:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "قال كثير من المفسرين: هي حفصة أم المؤمنين ... فحدثت به عائشة ... فعرفها صلى الله عليه وسلم، ببعض ما قالت، وأعرض عن بعضه، كرمًا منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/66:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 66:1, 66:2, 66:3, 66:4, 66:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Who are the two women who helped each other (or plotted) against the Prophet ... Al-Bukhari and Muslim also collected it from Ibn"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال كثير من المفسرين: هي حفصة، أسر إليها النبي حديثا فحدثت به عائشة",
+      "en": "Many commentators said it was Hafsah; the Prophet confided something to her and she told Aishah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعرفها ببعض ما قالت وأعرض عن بعضه، كرما منه وحلما",
+      "en": "He told her part of what she said and passed over part, out of generosity and forbearance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: سأل ابن عباس عمر عن المرأتين، فقال: عائشة وحفصة",
+      "en": "Ibn Kathir: in the two Sahihs, Ibn Abbas asked Umar about the two women, and he said: Aishah and Hafsah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
