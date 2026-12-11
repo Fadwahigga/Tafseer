@@ -1,0 +1,67 @@
+{
+  "id": 3568,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:35",
+  "ayah_text_ar": "إِنَّ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَـٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَٱلْقَـٰنِتِينَ وَٱلْقَـٰنِتَـٰتِ وَٱلصَّـٰدِقِينَ وَٱلصَّـٰدِقَـٰتِ وَٱلصَّـٰبِرِينَ وَٱلصَّـٰبِرَٰتِ وَٱلْخَـٰشِعِينَ وَٱلْخَـٰشِعَـٰتِ وَٱلْمُتَصَدِّقِينَ وَٱلْمُتَصَدِّقَـٰتِ وَٱلصَّـٰٓئِمِينَ وَٱلصَّـٰٓئِمَـٰتِ وَٱلْحَـٰفِظِينَ فُرُوجَهُمْ وَٱلْحَـٰفِظَـٰتِ وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًا وَٱلذَّٰكِرَٰتِ أَعَدَّ ٱللَّهُ لَهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:35, retrieved 2026-12-11.",
+  "translation_en": "Indeed, the Muslim men and Muslim women, the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so, and the men who remember Allāh often and the women who do so - for them Allāh has prepared forgiveness and a great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن المسلمين والمسلمات | تفسير الأحزاب (35)",
+  "title_en": "Muslim men and Muslim women | Tafsir of Al-Ahzab (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا في الشرائع الظاهرة ... وهذا في الأمور الباطنة، من عقائد القلب وأعماله ... في مقالهم وفعالهم ... على الشدائد والمصائب ... خصوصًا في صلواتهم ... الذي من قام بهن، فقد قام بالدين كله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "he was calling from the Minbar"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت أم سلمة: سألت النبي لم لا نذكر في القرآن كالرجال، فسمعته ينادي على المنبر بهذه الآية",
+      "en": "Umm Salamah said: I asked the Prophet why women are not mentioned in the Quran as men are, then heard him proclaim this verse from the pulpit",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن المسلمين والمسلمات والمؤمنين والمؤمنات: هذا في الشرائع الظاهرة، وذاك في الأمور الباطنة",
+      "en": "Muslim men and women, believing men and women: the first in outward practice, the second in inner belief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والصادقين: في مقالهم وفعالهم، والصابرين: على الشدائد والمصائب، والخاشعين: خصوصا في صلواتهم",
+      "en": "The truthful: in word and deed; the patient: through hardship and calamity; the humble: above all in their prayers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أعد الله لهم مغفرة وأجرا عظيما: من قام بهن فقد قام بالدين كله",
+      "en": "Allah has prepared for them forgiveness and a great reward: whoever lives by these has lived the whole religion",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 3555,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:22",
+  "ayah_text_ar": "وَلَمَّا رَءَا ٱلْمُؤْمِنُونَ ٱلْأَحْزَابَ قَالُوا۟ هَـٰذَا مَا وَعَدَنَا ٱللَّهُ وَرَسُولُهُۥ وَصَدَقَ ٱللَّهُ وَرَسُولُهُۥ ۚ وَمَا زَادَهُمْ إِلَّآ إِيمَـٰنًا وَتَسْلِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:22, retrieved 2026-12-11.",
+  "translation_en": "And when the believers saw the companies, they said, \"This is what Allāh and His Messenger had promised us, and Allāh and His Messenger spoke the truth.\" And it increased them only in faith and acceptance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا ما وعدنا الله ورسوله | تفسير الأحزاب (22)",
+  "title_en": "This is what Allah promised us | Tafsir of Al-Ahzab (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنا رأينا، ما أخبرنا به ... في جوارحهم، وانقيادًا لأمر اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:21, 33:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "this is the trial and test that Allah and His Messenger promised us would be followed by the help and victory of Allah that is near. ... faith can increase and decrease."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولما رأى المؤمنون الأحزاب قالوا هذا ما وعدنا الله ورسوله: ابتلاء وعدنا أن يعقبه نصر الله القريب",
+      "en": "When the believers saw the Confederates they said: this is what Allah and His Messenger promised us; a trial they were promised would be followed by Allah's near help",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وصدق الله ورسوله: فإنا رأينا ما أخبرنا به",
+      "en": "And Allah and His Messenger spoke the truth: we have seen what we were told",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما زادهم إلا إيمانا وتسليما: إيمانا في قلوبهم وتسليما في جوارحهم",
+      "en": "It only increased them in faith and submission: faith in their hearts and submission in their limbs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفيه دليل على أن الإيمان يزيد وينقص",
+      "en": "Ibn Kathir: this shows that faith increases and decreases",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3567,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:34",
+  "ayah_text_ar": "وَٱذْكُرْنَ مَا يُتْلَىٰ فِى بُيُوتِكُنَّ مِنْ ءَايَـٰتِ ٱللَّهِ وَٱلْحِكْمَةِ ۚ إِنَّ ٱللَّهَ كَانَ لَطِيفًا خَبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:34, retrieved 2026-12-11.",
+  "translation_en": "And remember what is recited in your houses of the verses of Allāh and wisdom. Indeed, Allāh is ever Subtle and Aware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واذكرن ما يتلى في بيوتكن | تفسير الأحزاب (34)",
+  "title_en": "Remember what is recited in your houses | Tafsir of Al-Ahzab (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "والمراد بآيات اللّه، القرآن. والحكمة، أسراره. وسنة رسوله ... الذي يسوق عبده إلى الخير، ويعصمه من الشر، بطرق خفية لا يشعر بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:32, 33:33, 33:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "that the revelation comes down in your houses and not those of other people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكرن ما يتلى في بيوتكن من آيات الله والحكمة: القرآن والسنة",
+      "en": "Remember what is recited in your houses of Allah's verses and wisdom: the Quran and the Sunnah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: واذكرن هذه النعمة، أن الوحي ينزل في بيوتكن دون الناس",
+      "en": "Ibn Kathir: and remember this favour, that revelation comes down in your houses and not in others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله كان لطيفا خبيرا: يسوق عبده إلى الخير بطرق خفية لا يشعر بها",
+      "en": "Allah is Subtle, Aware: guiding His servant to good by hidden ways he does not perceive",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

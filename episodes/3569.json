@@ -1,0 +1,67 @@
+{
+  "id": 3569,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:36",
+  "ayah_text_ar": "وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى ٱللَّهُ وَرَسُولُهُۥٓ أَمْرًا أَن يَكُونَ لَهُمُ ٱلْخِيَرَةُ مِنْ أَمْرِهِمْ ۗ وَمَن يَعْصِ ٱللَّهَ وَرَسُولَهُۥ فَقَدْ ضَلَّ ضَلَـٰلًا مُّبِينًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:36, retrieved 2026-12-11.",
+  "translation_en": "It is not for a believing man or a believing woman, when Allāh and His Messenger have decided a matter, that they should [thereafter] have any choice about their affair. And whoever disobeys Allāh and His Messenger has certainly strayed into clear error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا قضى الله ورسوله أمرا | تفسير الأحزاب (36)",
+  "title_en": "When Allah and His Messenger decide | Tafsir of Al-Ahzab (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل يعلم المؤمن والمؤمنة، أن الرسول أولى به من نفسه ... لأنه ترك الصراط المستقيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "Follow his command, for I will not come to any harm. ... This Ayah is general in meaning and applies to all matters,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما كان لمؤمن ولا مؤمنة إذا قضى الله ورسوله أمرا أن يكون لهم الخيرة من أمرهم: فالرسول أولى به من نفسه",
+      "en": "No believing man or woman has a choice once Allah and His Messenger decide: the Messenger is closer to him than himself",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي قصة جليبيب قالت الفتاة: أتردون على رسول الله أمره؟ فإنه لن يضيعني",
+      "en": "In the story of Julaybib, the young woman said: will you refuse the Messenger of Allah? He will not let me come to harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الآية عامة في جميع الأمور، فلا اختيار لأحد ولا رأي",
+      "en": "Ibn Kathir: the verse is general in all matters; no one has a choice or opinion against it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يعص الله ورسوله فقد ضل ضلالا مبينا: لأنه ترك الصراط المستقيم",
+      "en": "Whoever disobeys Allah and His Messenger has gone clearly astray: leaving the straight path",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3579,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:46",
+  "ayah_text_ar": "وَدَاعِيًا إِلَى ٱللَّهِ بِإِذْنِهِۦ وَسِرَاجًا مُّنِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:46, retrieved 2026-12-11.",
+  "translation_en": "And one who invites to Allāh, by His permission, and an illuminating lamp.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وسراجا منيرا | تفسير الأحزاب (46)",
+  "title_en": "A light-giving lamp | Tafsir of Al-Ahzab (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإخلاص الدعوة إلى اللّه، لا إلى نفسه وتعظيمها ... فأضاء اللّه به تلك الظلمات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:45, 33:46, 33:47, 33:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "the Message that you bring is as clear as the sun shining brightly, and no one can deny it except those who are stubborn."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وداعيا إلى الله بإذنه: يدعو الخلق إلى ربهم، مخلصا الدعوة لله لا لنفسه",
+      "en": "And calling to Allah by His leave: calling people to their Lord, sincerely for Allah and not for himself",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسراجا منيرا: كان الخلق في ظلمة عظيمة، فأضاء الله به تلك الظلمات",
+      "en": "And a light-giving lamp: people were in great darkness, and Allah lit it up through him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ما جئت به من الحق واضح كالشمس، لا يجحده إلا معاند",
+      "en": "Ibn Kathir: the truth you bring is as clear as the sun; only the stubborn deny it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

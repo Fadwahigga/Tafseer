@@ -1,0 +1,60 @@
+{
+  "id": 3580,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:47",
+  "ayah_text_ar": "وَبَشِّرِ ٱلْمُؤْمِنِينَ بِأَنَّ لَهُم مِّنَ ٱللَّهِ فَضْلًا كَبِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:47, retrieved 2026-12-11.",
+  "translation_en": "And give good tidings to the believers that they will have from Allāh great bounty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فضلا كبيرا | تفسير الأحزاب (47)",
+  "title_en": "A great bounty | Tafsir of Al-Ahzab (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "من النصر في الدنيا، وهداية القلوب، وغفران الذنوب ... والفوز برضا ربهم وثوابه، والنجاة من سخطه وعقابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:45, 33:46, 33:47, 33:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, a bearer of glad tidings to the believers of a great reward, and a warner to the disbelievers of a great punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبشر المؤمنين بأن لهم من الله فضلا كبيرا: النصر وهداية القلوب وغفران الذنوب",
+      "en": "Give good news to the believers of a great bounty from Allah: victory, guided hearts and forgiven sins",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والفوز برضا ربهم وثوابه، والنجاة من سخطه وعقابه",
+      "en": "And winning their Lord's pleasure and reward, and safety from His anger and punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مبشرا للمؤمنين بجزيل الثواب، ونذيرا للكافرين من وبيل العقاب",
+      "en": "Ibn Kathir: bringing the believers news of a great reward, and warning the disbelievers of a great punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

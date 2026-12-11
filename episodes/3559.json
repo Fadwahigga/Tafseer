@@ -1,0 +1,60 @@
+{
+  "id": 3559,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:26",
+  "ayah_text_ar": "وَأَنزَلَ ٱلَّذِينَ ظَـٰهَرُوهُم مِّنْ أَهْلِ ٱلْكِتَـٰبِ مِن صَيَاصِيهِمْ وَقَذَفَ فِى قُلُوبِهِمُ ٱلرُّعْبَ فَرِيقًا تَقْتُلُونَ وَتَأْسِرُونَ فَرِيقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:26, retrieved 2026-12-11.",
+  "translation_en": "And He brought down those who supported them among the People of the Scripture from their fortresses and cast terror into their hearts [so that] a party [i.e., their men] you killed, and you took captive a party [i.e., the women and children].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنزل الذين ظاهروهم من صياصيهم | تفسير الأحزاب (26)",
+  "title_en": "Brought down from their fortresses | Tafsir of Al-Ahzab (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أنزلهم من حصونهم، نزولاً مظفورًا بهم، مجعولين تحت حكم الإسلام ... وهم الرجال المقاتلون ... مَنْ عداهم من النساء والصبيان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:26, 33:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "Banu Qurayzah broke the covenant that existed between them and the Messenger of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأنزل الذين ظاهروهم من أهل الكتاب من صياصيهم: أنزلهم من حصونهم تحت حكم الإسلام",
+      "en": "He brought down those of the People of the Book who backed them from their fortresses: under the rule of Islam",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكانوا قد نقضوا عهدهم مع رسول الله وانضموا إلى الأحزاب",
+      "en": "Ibn Kathir: they had broken their covenant with the Messenger of Allah and joined the Confederates",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقذف في قلوبهم الرعب فريقا تقتلون وتأسرون فريقا: المقاتلة، ومن عداهم من النساء والصبيان",
+      "en": "He cast terror into their hearts; some you killed and some you took captive: the fighters, and the women and children besides",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

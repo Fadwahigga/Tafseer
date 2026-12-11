@@ -1,0 +1,60 @@
+{
+  "id": 3562,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:29",
+  "ayah_text_ar": "وَإِن كُنتُنَّ تُرِدْنَ ٱللَّهَ وَرَسُولَهُۥ وَٱلدَّارَ ٱلْـَٔاخِرَةَ فَإِنَّ ٱللَّهَ أَعَدَّ لِلْمُحْسِنَـٰتِ مِنكُنَّ أَجْرًا عَظِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:29, retrieved 2026-12-11.",
+  "translation_en": "But if you should desire Allāh and His Messenger and the home of the Hereafter - then indeed, Allāh has prepared for the doers of good among you a great reward.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن كنتن تردن الله ورسوله | تفسير الأحزاب (29)",
+  "title_en": "If you want Allah and His Messenger | Tafsir of Al-Ahzab (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "رتب الأجر على وصفهن بالإحسان، لأنه السبب الموجب لذلك، لا لكونهن زوجات للرسول ... فاخترن اللّه ورسوله، والدار الآخرة، كلهن، ولم يتخلف منهن واحدة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:28, 33:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "I choose Allah and His Messenger and the Home of the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن كنتن تردن الله ورسوله والدار الآخرة: فقالت عائشة: أفي هذا أستأمر أبوي؟ فإني أريد الله ورسوله والدار الآخرة",
+      "en": "If you want Allah, His Messenger and the Hereafter: Aishah said, should I consult my parents on this? I choose Allah, His Messenger and the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الله أعد للمحسنات منكن أجرا عظيما: رتب الأجر على الإحسان، لا على مجرد كونهن زوجات",
+      "en": "Allah has prepared for the good among you a great reward: tied to doing good, not merely to being his wives",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاخترن الله ورسوله والدار الآخرة كلهن، ولم يتخلف منهن واحدة",
+      "en": "All of them chose Allah, His Messenger and the Hereafter; not one held back",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

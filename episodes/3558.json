@@ -1,0 +1,60 @@
+{
+  "id": 3558,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:25",
+  "ayah_text_ar": "وَرَدَّ ٱللَّهُ ٱلَّذِينَ كَفَرُوا۟ بِغَيْظِهِمْ لَمْ يَنَالُوا۟ خَيْرًا ۚ وَكَفَى ٱللَّهُ ٱلْمُؤْمِنِينَ ٱلْقِتَالَ ۚ وَكَانَ ٱللَّهُ قَوِيًّا عَزِيزًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:25, retrieved 2026-12-11.",
+  "translation_en": "And Allāh repelled those who disbelieved, in their rage, not having obtained any good. And sufficient was Allāh for the believers in battle, and ever is Allāh Powerful and Exalted in Might.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ورد الله الذين كفروا بغيظهم | تفسير الأحزاب (25)",
+  "title_en": "Allah turned back the disbelievers | Tafsir of Al-Ahzab (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهي ريح الصبا، فزعزعت مراكزهم، وقوَّضت خيامهم، وكفأت قدورهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "and defeated the Confederates alone ... Now we will attack them and they will not attack us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ورد الله الذين كفروا بغيظهم لم ينالوا خيرا: أرسل عليهم ريح الصبا فقوضت خيامهم وكفأت قدورهم",
+      "en": "Allah turned back the disbelievers in their rage, gaining nothing: He sent the east wind that tore down their tents and overturned their pots",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكفى الله المؤمنين القتال: وكان النبي ﷺ يقول: لا إله إلا الله وحده، صدق وعده، ونصر عبده، وهزم الأحزاب وحده",
+      "en": "Allah spared the believers fighting: the Prophet would say: none is worshipped but Allah alone; He kept His promise, helped His servant, and alone defeated the Confederates",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال يوم الأحزاب: الآن نغزوهم ولا يغزوننا",
+      "en": "And he said on the day of the Confederates: now we will go out to them, and they will not come against us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 3556,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:23",
+  "ayah_text_ar": "مِّنَ ٱلْمُؤْمِنِينَ رِجَالٌ صَدَقُوا۟ مَا عَـٰهَدُوا۟ ٱللَّهَ عَلَيْهِ ۖ فَمِنْهُم مَّن قَضَىٰ نَحْبَهُۥ وَمِنْهُم مَّن يَنتَظِرُ ۖ وَمَا بَدَّلُوا۟ تَبْدِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:23, retrieved 2026-12-11.",
+  "translation_en": "Among the believers are men true to what they promised Allāh. Among them is he who has fulfilled his vow [to the death], and among them is he who awaits [his chance]. And they did not alter [the terms of their commitment] by any alteration -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رجال صدقوا ما عاهدوا الله عليه | تفسير الأحزاب (23)",
+  "title_en": "Men true to their covenant | Tafsir of Al-Ahzab (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: وفوا به، وأتموه، وأكملوه، فبذلوا مهجهم في مرضاته ... فقتل في سبيل اللّه، أو مات مؤديًا لحقه ... فهؤلاء، الرجال على الحقيقة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:23, 33:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "I long for the fragrance of Paradise and I have found it near the mountain of Uhud."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من المؤمنين رجال صدقوا ما عاهدوا الله عليه: وفوا به وبذلوا مهجهم في مرضاته",
+      "en": "Among the believers are men true to their covenant with Allah: fulfilling it, giving their lives for His pleasure",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال أنس: نزلت في عمي أنس بن النضر، غاب عن بدر، فقاتل يوم أحد حتى قتل، وقال: إني أجد ريح الجنة دون أحد",
+      "en": "Anas said: it came down about my uncle Anas bin an Nadr; he missed Badr, then fought at Uhud until killed, saying: I find the scent of Paradise near Uhud",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمنهم من قضى نحبه ومنهم من ينتظر: فمنهم من قتل في سبيل الله، ومنهم الساعي في التكميل",
+      "en": "Some have fulfilled their vow and some still wait: some killed in Allah's way, and some striving to complete it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما بدلوا تبديلا: فهؤلاء الرجال على الحقيقة",
+      "en": "And they did not change at all: these are the true men",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

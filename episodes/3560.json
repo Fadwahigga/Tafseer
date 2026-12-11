@@ -1,0 +1,67 @@
+{
+  "id": 3560,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:27",
+  "ayah_text_ar": "وَأَوْرَثَكُمْ أَرْضَهُمْ وَدِيَـٰرَهُمْ وَأَمْوَٰلَهُمْ وَأَرْضًا لَّمْ تَطَـُٔوهَا ۚ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:27, retrieved 2026-12-11.",
+  "translation_en": "And He caused you to inherit their land and their homes and their properties and a land which you have not trodden. And ever is Allāh, over all things, competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأورثكم أرضهم وديارهم | تفسير الأحزاب (27)",
+  "title_en": "Their land and homes | Tafsir of Al-Ahzab (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكانت هذه الطائفة من أهل الكتاب، هم بنو قريظة ... فحاصرهم في حصنهم، فنزلوا على حكم سعد بن معاذ ... لا يعجزه شيء، ومن قدرته، قدَّر لكم ما قدر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:26, 33:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "It was said that this was Khaybar, or that it was the lands of the Persians and Romans."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأورثكم أرضهم وديارهم وأموالهم: وهم بنو قريظة، وادعهم النبي حين هاجر فلم يقاتلهم",
+      "en": "He made you inherit their land, homes and wealth: they were Banu Qurayzah, with whom the Prophet made peace when he came to Madinah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما رأوا الأحزاب نقضوا العهد، فلما خذل الله المشركين حاصرهم، فنزلوا على حكم سعد بن معاذ",
+      "en": "When they saw the Confederates they broke the treaty; when Allah forsook the idolaters, he besieged them, and they accepted the judgement of Sad bin Muadh",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأرضا لم تطئوها: قيل خيبر، وقيل أرض فارس والروم، وقال ابن جرير: يحتمل الجميع",
+      "en": "And a land you had not trodden: said to be Khaybar, or the lands of Persia and Rome; Ibn Jarir said, all may be meant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكان الله على كل شيء قديرا: لا يعجزه شيء",
+      "en": "Allah has power over all things: nothing escapes His power",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

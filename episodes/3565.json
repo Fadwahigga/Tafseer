@@ -1,0 +1,67 @@
+{
+  "id": 3565,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:32",
+  "ayah_text_ar": "يَـٰنِسَآءَ ٱلنَّبِىِّ لَسْتُنَّ كَأَحَدٍ مِّنَ ٱلنِّسَآءِ ۚ إِنِ ٱتَّقَيْتُنَّ فَلَا تَخْضَعْنَ بِٱلْقَوْلِ فَيَطْمَعَ ٱلَّذِى فِى قَلْبِهِۦ مَرَضٌ وَقُلْنَ قَوْلًا مَّعْرُوفًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:32, retrieved 2026-12-11.",
+  "translation_en": "O wives of the Prophet, you are not like anyone among women. If you fear Allāh, then do not be soft in speech [to men], lest he in whose heart is disease should covet, but speak with appropriate speech.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا تخضعن بالقول | تفسير الأحزاب (32)",
+  "title_en": "Do not be soft in speech | Tafsir of Al-Ahzab (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنكن بذلك، تفقن النساء ... فهذا دليل على أن الوسائل، لها أحكام المقاصد ... أي: غير غليظ، ولا جاف كما أنه ليس بِلَيِّنٍ خاضع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:32, 33:33, 33:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "in the same way that she addresses her husband."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا نساء النبي لستن كأحد من النساء إن اتقيتن: فبالتقوى تفقن النساء",
+      "en": "Wives of the Prophet, you are not like other women if you fear Allah: by mindfulness you surpass them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا تخضعن بالقول فيطمع الذي في قلبه مرض: وهذا دليل على أن الوسائل لها أحكام المقاصد",
+      "en": "Do not be soft in speech, lest one with disease in his heart desire: means take the ruling of their ends",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقلن قولا معروفا: ابن كثير: لا تخاطب المرأة الأجنبي كما تخاطب زوجها",
+      "en": "Speak appropriate words: Ibn Kathir said, a woman should not speak to an unrelated man as she speaks to her husband",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال السعدي: غير غليظ ولا جاف، كما أنه ليس بلين خاضع",
+      "en": "Al Sadi: neither harsh nor coarse, just as it is not soft and yielding",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
