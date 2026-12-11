@@ -1,0 +1,60 @@
+{
+  "id": 3044,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:112",
+  "ayah_text_ar": "قَالَ وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:112, retrieved 2026-12-11.",
+  "translation_en": "He said, \"And what is my knowledge of what they used to do?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما علمي بما كانوا يعملون | تفسير الشعراء (112)",
+  "title_en": "What do I know of what they did | Tafsir of Ash-Shu'ara (112)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:112/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:112",
+      "retrieved": "2026-12-11",
+      "excerpt": "لست مكلفًا بمعرفة أعمالهم، إنما كُلفت أن أدعوهم إلى الإيمان ... والاعتبار بالإيمان لا بالحسب والنسب والحِرف والصنائع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:112/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:111, 26:112, 26:113, 26:114, 26:115",
+      "retrieved": "2026-12-11",
+      "excerpt": "I do not have to check on them and examine their background;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال وما علمي بما كانوا يعملون: لست مكلفا بمعرفة أعمالهم، إنما كلفت أن أدعوهم إلى الإيمان",
+      "en": "He said: what do I know of what they used to do? I am not charged with knowing their deeds, only with calling them to faith",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "والاعتبار بالإيمان لا بالحسب والنسب والحرف والصنائع",
+      "en": "What counts is faith, not rank, lineage, trade or craft",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يلزمني أن أفتش عن ماضيهم، إنما أقبل إيمانهم، وما في قلوبهم إلى الله",
+      "en": "Ibn Kathir: I need not examine their past; I accept their faith, and what is in their hearts is for Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

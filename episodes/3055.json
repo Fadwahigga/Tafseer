@@ -1,0 +1,60 @@
+{
+  "id": 3055,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:123",
+  "ayah_text_ar": "كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:123, retrieved 2026-12-11.",
+  "translation_en": "ʿAad denied the messengers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذبت عاد المرسلين | تفسير الشعراء (123)",
+  "title_en": "Aad denied the messengers | Tafsir of Ash-Shu'ara (123)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:123/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:123",
+      "retrieved": "2026-12-11",
+      "excerpt": "فكانوا بهذا مكذِّبين لجميع الرسل؛ لاتحاد دعوتهم في أصولها وغايتها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:123/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:123, 26:124, 26:125, 26:126, 26:127, 26:128, 26:129, 26:130, 26:131, 26:132",
+      "retrieved": "2026-12-11",
+      "excerpt": "near Hadramawt, on the borders of Yemen. ... Yet despite all of that, they worshipped others besides Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذبت عاد المرسلين: كذبوا هودا فكانوا مكذبين لجميع الرسل، لاتحاد دعوتهم",
+      "en": "Aad denied the messengers: denying Hud made them deniers of all messengers, whose call is one",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا يسكنون الأحقاف قرب حضرموت على حدود اليمن",
+      "en": "Ibn Kathir: they lived in al Ahqaf near Hadramawt, on the borders of Yemen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا بعد قوم نوح، أشداء طوالا، أوتوا أموالا وجنات وأنهارا، ومع ذلك عبدوا غير الله",
+      "en": "They came after Nuh's people, strong and tall, given wealth, gardens and rivers, yet they worshipped others than Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

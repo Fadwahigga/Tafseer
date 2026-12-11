@@ -1,0 +1,60 @@
+{
+  "id": 3066,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:134",
+  "ayah_text_ar": "وَجَنَّـٰتٍ وَعُيُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:134, retrieved 2026-12-11.",
+  "translation_en": "And gardens and springs.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجنات وعيون | تفسير الشعراء (134)",
+  "title_en": "Gardens and springs | Tafsir of Ash-Shu'ara (134)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:134/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:131, 26:132, 26:133, 26:134",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأعطاكم البساتين المثمرة، وفجَّر لكم الماء من العيون الجارية ... واخشوا الله الذي أعطاكم من أنواع النعم ما لا خفاء فيه عليكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:134/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:123, 26:124, 26:125, 26:126, 26:127, 26:128, 26:129, 26:130, 26:131, 26:132",
+      "retrieved": "2026-12-11",
+      "excerpt": "they had also been given a great deal of provisions, wealth, gardens, rivers, sons, crops and fruits."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجنات وعيون: البساتين المثمرة، وفجر لكم الماء من العيون الجارية",
+      "en": "And gardens and springs: fruitful orchards, and water He made gush from flowing springs",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أعطاكم من أنواع النعم ما لا خفاء فيه عليكم",
+      "en": "He gave you kinds of blessings that are plain to you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكانوا قد أوتوا أموالا وجنات وأنهارا وأبناء وزروعا وثمارا",
+      "en": "Ibn Kathir: they had been given wealth, gardens, rivers, sons, crops and fruits",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

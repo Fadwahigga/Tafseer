@@ -1,0 +1,60 @@
+{
+  "id": 3048,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:116",
+  "ayah_text_ar": "قَالُوا۟ لَئِن لَّمْ تَنتَهِ يَـٰنُوحُ لَتَكُونَنَّ مِنَ ٱلْمَرْجُومِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:116, retrieved 2026-12-11.",
+  "translation_en": "They said, \"If you do not desist, O Noah, you will surely be of those who are stoned.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لتكونن من المرجومين | تفسير الشعراء (116)",
+  "title_en": "You will surely be stoned | Tafsir of Ash-Shu'ara (116)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:116/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:116",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاستمر نوح عليه الصلاة والسلام على دعوتهم ليلا ونهارا سرا وجهارا فلم يزدادوا إلا نفورا ... ما أقبح هذه المقابلة يقابلون الناصح الأمين الذي هو أشفق عليهم من أنفسهم بشر مقابلة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:116/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:116, 26:117, 26:118, 26:119, 26:120, 26:121, 26:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "we will stone you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاستمر نوح على دعوتهم ليلا ونهارا، سرا وجهارا، فلم يزدادوا إلا نفورا",
+      "en": "Nuh kept calling them night and day, secretly and openly, and they only fled further",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا لئن لم تنته يا نوح لتكونن من المرجومين: ابن كثير: لنرجمنك",
+      "en": "They said: if you do not stop, O Nuh, you will surely be stoned; Ibn Kathir said, we will stone you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما أقبح هذه المقابلة، يقابلون الناصح الأمين الأشفق عليهم من أنفسهم بشر مقابلة",
+      "en": "How vile a response: they met the trustworthy adviser, kinder to them than they were to themselves, in the worst way",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3049,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:117",
+  "ayah_text_ar": "قَالَ رَبِّ إِنَّ قَوْمِى كَذَّبُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:117, retrieved 2026-12-11.",
+  "translation_en": "He said, \"My Lord, indeed my people have denied me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب إن قومي كذبون | تفسير الشعراء (117)",
+  "title_en": "My Lord, my people have denied me | Tafsir of Ash-Shu'ara (117)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:117/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:117",
+      "retrieved": "2026-12-11",
+      "excerpt": "رب إن قومي أصروا على تكذيبي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:117/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:116, 26:117, 26:118, 26:119, 26:120, 26:121, 26:122",
+      "retrieved": "2026-12-11",
+      "excerpt": "At that point, he prayed against them, and Allah responded to his prayer. ... I have been overcome, so help (me)!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال رب إن قومي كذبون: أصروا على تكذيبي",
+      "en": "He said: my Lord, my people have denied me; they persisted in denying me",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فدعا عليهم، فاستجاب الله دعاءه",
+      "en": "Ibn Kathir: he prayed against them, and Allah answered his prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما قال: فدعا ربه أني مغلوب فانتصر",
+      "en": "As He said: he called his Lord, I am overcome, so help me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

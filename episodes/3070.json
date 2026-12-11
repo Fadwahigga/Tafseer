@@ -1,0 +1,60 @@
+{
+  "id": 3070,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:138",
+  "ayah_text_ar": "وَمَا نَحْنُ بِمُعَذَّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:138, retrieved 2026-12-11.",
+  "translation_en": "And we are not to be punished.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما نحن بمعذبين | تفسير الشعراء (138)",
+  "title_en": "We will not be punished | Tafsir of Ash-Shu'ara (138)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:138/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:138",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا إنكار منهم للبعث ... فإننا كما أدرَّت علينا النعم في الدنيا, كذلك لا تزال مستمرة علينا إذا بعثنا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:138/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:136, 26:137, 26:138, 26:139, 26:140",
+      "retrieved": "2026-12-11",
+      "excerpt": "and there will be no resurrection and no judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما نحن بمعذبين: إنكار منهم للبعث",
+      "en": "And we will not be punished: a denial of the resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أو تهكم بنبيهم: لو بعثنا لدامت علينا النعم كما في الدنيا",
+      "en": "Or mockery of their prophet: if we were raised, our blessings would continue as in this world",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا بعث ولا حساب",
+      "en": "Ibn Kathir: no resurrection and no judgement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

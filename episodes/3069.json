@@ -1,0 +1,60 @@
+{
+  "id": 3069,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:137",
+  "ayah_text_ar": "إِنْ هَـٰذَآ إِلَّا خُلُقُ ٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:137, retrieved 2026-12-11.",
+  "translation_en": "This is not but the custom of the former peoples,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هذا إلا خلق الأولين | تفسير الشعراء (137)",
+  "title_en": "This is only the way of the ancients | Tafsir of Ash-Shu'ara (137)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:137/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:137",
+      "retrieved": "2026-12-11",
+      "excerpt": "عادة الأولين, تارة يستغنون, وتارة يفتقرون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:137/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:136, 26:137, 26:138, 26:139, 26:140",
+      "retrieved": "2026-12-11",
+      "excerpt": "What you have brought to us is nothing but the tales ... we will live as they lived and die as they died,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هذا إلا خلق الأولين: قال ابن مسعود وابن عباس ومجاهد: ما جئت به إلا أخلاق الأولين، أي أساطيرهم",
+      "en": "This is only the custom of the ancients: Ibn Masud, Ibn Abbas and Mujahid said, what you bring is only the tales of the ancients",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقرأ آخرون: خلق الأولين، أي دين آبائنا، نحيا كما حيوا ونموت كما ماتوا",
+      "en": "Others read it as the religion of our fathers: we live as they lived and die as they died",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال السعدي: أي هذه الأحوال عادة الأولين، تارة يستغنون وتارة يفتقرون",
+      "en": "Al Sa'di said: these conditions are the way of the ancients, sometimes rich and sometimes poor",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

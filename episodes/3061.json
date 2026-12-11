@@ -1,0 +1,60 @@
+{
+  "id": 3061,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:129",
+  "ayah_text_ar": "وَتَتَّخِذُونَ مَصَانِعَ لَعَلَّكُمْ تَخْلُدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:129, retrieved 2026-12-11.",
+  "translation_en": "And take for yourselves constructions [i.e., palaces and fortresses] that you might abide eternally?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتتخذون مصانع لعلكم تخلدون | تفسير الشعراء (129)",
+  "title_en": "Structures as if you would live forever | Tafsir of Ash-Shu'ara (129)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:129/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:129",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بركا ومجابي للحياة ... والحال أنه لا سبيل إلى الخلود لأحد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:129/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:123, 26:124, 26:125, 26:126, 26:127, 26:128, 26:129, 26:130, 26:131, 26:132",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means fortresses built up strong and high and structures that are built to last."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتتخذون مصانع: قال مجاهد: قصورا مشيدة وبنيانا مخلدا",
+      "en": "And you take for yourselves structures: Mujahid said, high fortresses and buildings made to last",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال السعدي: بركا ومجابي للماء",
+      "en": "Al Sa'di said: pools and cisterns for water",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لعلكم تخلدون: ولا سبيل إلى الخلود لأحد",
+      "en": "As if you would live forever: yet no one can live forever",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
