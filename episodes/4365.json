@@ -1,0 +1,60 @@
+{
+  "id": 4365,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:40",
+  "ayah_text_ar": "أَفَأَنتَ تُسْمِعُ ٱلصُّمَّ أَوْ تَهْدِى ٱلْعُمْىَ وَمَن كَانَ فِى ضَلَـٰلٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:40, retrieved 2026-12-11.",
+  "translation_en": "Then will you make the deaf hear, [O Muḥammad], or guide the blind or he who is in clear error?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفأنت تسمع الصم | تفسير الزخرف (40)",
+  "title_en": "Can you make the deaf hear | Tafsir of Az-Zukhruf (40)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:40/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "تُسمع مَن أصمَّه الله عن سماع الحق ... مَن أعمى قلبه عن إبصاره ... ليس ذلك إليك، إنما عليك البلاغ، وليس عليك هداهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "All you have to do is convey the Message, but you do not have to guide them. ... and He is Wise and Just in doing so."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفأنت تسمع من أصمه الله عن سماع الحق، أو تهدي من أعمى قلبه عن إبصاره؟",
+      "en": "Can you make hear one whom Allah deafened to the truth, or guide one whose heart He blinded to seeing it?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ليس ذلك إليك، إنما عليك البلاغ، والله يهدي من يشاء ويضل من يشاء",
+      "en": "That is not up to you; your duty is conveying, and Allah guides whom He wills and leaves astray whom He wills",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عليك البلاغ وليس عليك هدايتهم، والله حكيم عادل في ذلك",
+      "en": "Ibn Kathir: you must convey the Message, not guide them; Allah is Wise and Just in this",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

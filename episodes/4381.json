@@ -1,0 +1,60 @@
+{
+  "id": 4381,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:56",
+  "ayah_text_ar": "فَجَعَلْنَـٰهُمْ سَلَفًا وَمَثَلًا لِّلْـَٔاخِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:56, retrieved 2026-12-11.",
+  "translation_en": "And We made them a precedent and an example for the later peoples.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سلفا ومثلا للآخرين | تفسير الزخرف (56)",
+  "title_en": "A precedent and an example | Tafsir of Az-Zukhruf (56)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:56/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجعلنا هؤلاء الذين أغرقناهم في البحر سلفًا لمن يعمل مثل عملهم ممن يأتي بعدهم ... في استحقاق العذاب، وعبرة وعظة للآخرين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:51, 43:52, 43:53, 43:54, 43:55, 43:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "Precedent for others who do the same as they did. ... An example, i.e., a lesson to those who come after them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجعلنا الذين أغرقناهم سلفا لمن يعمل مثل عملهم ممن يأتي بعدهم",
+      "en": "We made those We drowned a precedent for whoever after them does as they did",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "في استحقاق العذاب، وعبرة وعظة للآخرين",
+      "en": "In deserving punishment, and a lesson and warning for later peoples",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال أبو مجلز: سلفا لمن عمل عملهم، وقال هو ومجاهد: مثلا: عبرة لمن بعدهم",
+      "en": "Ibn Kathir: Abu Mijlaz said: a precedent for those who do as they did; he and Mujahid said: an example, a lesson for those after",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

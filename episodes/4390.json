@@ -1,0 +1,60 @@
+{
+  "id": 4390,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:65",
+  "ayah_text_ar": "فَٱخْتَلَفَ ٱلْأَحْزَابُ مِنۢ بَيْنِهِمْ ۖ فَوَيْلٌ لِّلَّذِينَ ظَلَمُوا۟ مِنْ عَذَابِ يَوْمٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:65, retrieved 2026-12-11.",
+  "translation_en": "But the denominations from among them differed [and separated], so woe to those who have wronged from the punishment of a painful Day.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاختلف الأحزاب من بينهم | تفسير الزخرف (65)",
+  "title_en": "The sects differed | Tafsir of Az-Zukhruf (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "المتحزبون على التكذيب ... كل قال بعيسى عليه السلام مقالة باطلة ... إلا من هدى الله من المؤمنين ... وقالوا: إنه عبد الله ورسوله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:57, 43:58, 43:59, 43:60, 43:61, 43:62, 43:63, 43:64, 43:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "they differed and became parties and factions ... while others claimed that he was the son of Allah or that he himself was Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاختلف الأحزاب المتحزبون على التكذيب، كل قال في عيسى مقالة باطلة",
+      "en": "The factions united in denial differed, each saying something false about Isa",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلا من هدى الله من المؤمنين الذين قالوا: إنه عبد الله ورسوله",
+      "en": "Except the believers Allah guided, who said: he is Allah's servant and messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صاروا فرقا، منهم من قال عبد الله ورسوله وهو الحق، ومنهم من ادعى أنه ابن الله أو أنه الله",
+      "en": "Ibn Kathir: they became factions; some said servant and messenger of Allah, the truth, others claimed he was Allah's son or Allah himself",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4364,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:39",
+  "ayah_text_ar": "وَلَن يَنفَعَكُمُ ٱلْيَوْمَ إِذ ظَّلَمْتُمْ أَنَّكُمْ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:39, retrieved 2026-12-11.",
+  "translation_en": "And never will it benefit you that Day, when you have wronged, that you are [all] sharing in the punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنكم في العذاب مشتركون | تفسير الزخرف (39)",
+  "title_en": "Sharing the punishment avails not | Tafsir of Az-Zukhruf (39)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:39/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنكم في العذاب مشتركون أنتم وقرناؤكم ... فلكل واحد نصيبه الأوفر من العذاب، كما اشتركتم في الكفر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "your being together in the Fire will not help you in the slightest, and you will both partake of the painful punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولن ينفعكم اليوم إذ أشركتم أنكم في العذاب مشتركون أنتم وقرناؤكم",
+      "en": "It will not benefit you today, since you associated partners, that you share the punishment with your companions",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فلكل واحد نصيبه الأوفر من العذاب، كما اشتركتم في الكفر",
+      "en": "Each has his full share of the punishment, just as you shared in disbelief",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اجتماعكم في النار لا ينفعكم شيئا، وكلاكما يذوق العذاب الأليم",
+      "en": "Ibn Kathir: being together in the Fire will not help you at all; both of you taste the painful punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

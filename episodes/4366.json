@@ -1,0 +1,60 @@
+{
+  "id": 4366,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:41",
+  "ayah_text_ar": "فَإِمَّا نَذْهَبَنَّ بِكَ فَإِنَّا مِنْهُم مُّنتَقِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:41, retrieved 2026-12-11.",
+  "translation_en": "And whether [or not] We take you away [in death], indeed, We will take retribution upon them.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنا منهم منتقمون | تفسير الزخرف (41)",
+  "title_en": "We will take retribution | Tafsir of Az-Zukhruf (41)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:41/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنَّا منهم منتقمون في الآخرة ... قبل نصرك على المكذبين من قومك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "We will inevitably wreak vengeance upon them and punish them, even if you pass away."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإن توفيناك قبل نصرك على المكذبين، فإنا منهم منتقمون في الآخرة",
+      "en": "If We take you before your victory over the deniers, We will still take retribution from them in the Hereafter",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ولو جاءك الأجل قبل نصرك على المكذبين من قومك فالانتقام منهم واقع",
+      "en": "Even if your term comes before your victory over the deniers among your people, retribution on them is certain",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سننتقم منهم ونعاقبهم ولو مت",
+      "en": "Ibn Kathir: We will surely take vengeance on them and punish them, even if you pass away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

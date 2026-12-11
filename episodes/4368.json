@@ -1,0 +1,67 @@
+{
+  "id": 4368,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:43",
+  "ayah_text_ar": "فَٱسْتَمْسِكْ بِٱلَّذِىٓ أُوحِىَ إِلَيْكَ ۖ إِنَّكَ عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:43, retrieved 2026-12-11.",
+  "translation_en": "So adhere to that which is revealed to you. Indeed, you are on a straight path.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاستمسك بالذي أوحي إليك | تفسير الزخرف (43)",
+  "title_en": "Hold fast to the revelation | Tafsir of Az-Zukhruf (43)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:43/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "بما يأمرك به الله في هذا القرآن الذي أوحاه إليك ... وذلك هو دين الله الذي أمر به، وهو الإسلام ... وثناء عليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "that shows the way to the straight path that leads to Gardens of Delight"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاستمسك بما يأمرك به الله في هذا القرآن الذي أوحاه إليك",
+      "en": "Hold fast to what Allah commands you in this Quran He revealed to you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إنك على صراط مستقيم: دين الله الذي أمر به، وهو الإسلام",
+      "en": "You are on a straight path: Allah's religion that He commanded, which is Islam",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وفي هذا تثبيت للرسول وثناء عليه",
+      "en": "This steadies the Messenger and praises him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تمسك بالقرآن فإنه حق، يهدي إلى صراط يوصل إلى جنات النعيم",
+      "en": "Ibn Kathir: hold fast to the Quran, for it is truth, guiding to a path that leads to the Gardens of Delight",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

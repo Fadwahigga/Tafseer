@@ -1,0 +1,67 @@
+{
+  "id": 4363,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:38",
+  "ayah_text_ar": "حَتَّىٰٓ إِذَا جَآءَنَا قَالَ يَـٰلَيْتَ بَيْنِى وَبَيْنَكَ بُعْدَ ٱلْمَشْرِقَيْنِ فَبِئْسَ ٱلْقَرِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:38, retrieved 2026-12-11.",
+  "translation_en": "Until, when he comes to Us [at Judgement], he says [to his companion], \"How I wish there was between me and you the distance between the east and west; and what a wretched companion.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ليت بيني وبينك بعد المشرقين | تفسير الزخرف (38)",
+  "title_en": "Would there were a vast distance | Tafsir of Az-Zukhruf (38)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:38/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "حتى إذا جاءنا الذي أعرض عن ذكر الرحمن للحساب والجزاء ... قال لقرينه: وددت أن بيني وبينك بُعْدَ ما بين المشرق والمغرب ... فبئس القرين لي أنت؛ حيث أغويتني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "referring to the companion Shaytan and the one whom he accompanies."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حتى إذا جاءنا المعرض عن ذكر الرحمن للحساب والجزاء",
+      "en": "Until, when the one who turned from the Merciful's remembrance comes to Us for reckoning and recompense",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال لقرينه: وددت أن بيني وبينك بعد ما بين المشرق والمغرب",
+      "en": "He says to his companion: I wish there were between us the distance of east and west",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فبئس القرين لي أنت حيث أغويتني",
+      "en": "What a wretched companion you were, for you misled me",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وقرأ بعضهم: حتى إذا جاءانا، أي القرين والمقرون به",
+      "en": "Ibn Kathir: some recited: until when they both come to Us, the devil companion and the one he accompanied",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

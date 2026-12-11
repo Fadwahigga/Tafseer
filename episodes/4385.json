@@ -1,0 +1,60 @@
+{
+  "id": 4385,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:60",
+  "ayah_text_ar": "وَلَوْ نَشَآءُ لَجَعَلْنَا مِنكُم مَّلَـٰٓئِكَةً فِى ٱلْأَرْضِ يَخْلُفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:60, retrieved 2026-12-11.",
+  "translation_en": "And if We willed, We could have made [instead] of you angels succeeding [one another] on the earth.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لجعلنا منكم ملائكة | تفسير الزخرف (60)",
+  "title_en": "We could have made angels | Tafsir of Az-Zukhruf (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لجعلنا بدلكم ملائكة يخلفونكم في الأرض ... فمن رحمة الله بكم، أن أرسل إليكم رسلا من جنسكم، تتمكنون من الأخذ عنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:57, 43:58, 43:59, 43:60, 43:61, 43:62, 43:63, 43:64, 43:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "They would have succeeded one another just as you succeed one another. ... They would have populated the earth instead of you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو نشاء لجعلنا بدلكم ملائكة يخلفونكم في الأرض",
+      "en": "Had We willed, We would have put angels in your place, succeeding you on earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أما أنتم فلا تطيقون أن ترسل إليكم الملائكة، فمن رحمته أن أرسل إليكم رسلا من جنسكم",
+      "en": "But you could not bear angels sent to you, so of His mercy He sent you messengers of your own kind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وقتادة: يخلف بعضهم بعضا كما تخلفون، وقال مجاهد: يعمرون الأرض بدلكم",
+      "en": "Ibn Kathir: Ibn Abbas and Qatadah said: succeeding one another as you do; Mujahid said: populating the earth instead of you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4374,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:49",
+  "ayah_text_ar": "وَقَالُوا۟ يَـٰٓأَيُّهَ ٱلسَّاحِرُ ٱدْعُ لَنَا رَبَّكَ بِمَا عَهِدَ عِندَكَ إِنَّنَا لَمُهْتَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:49, retrieved 2026-12-11.",
+  "translation_en": "And they said [to Moses], \"O magician, invoke for us your Lord by what He has promised you. Indeed, we will be guided.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا أيها الساحر ادع لنا ربك | تفسير الزخرف (49)",
+  "title_en": "O sorcerer, pray for us | Tafsir of Az-Zukhruf (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا، إما من باب التهكم به، وإما أن يكون هذا الخطاب عندهم مدحا ... أي: بما خصك الله به، وفضلك به، من الفضائل والمناقب، أن يكشف عنا العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:46, 43:47, 43:48, 43:49, 43:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, expert or knowledgeable one ... so this was not a slight on their part."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا عند نزول العذاب: يا أيها الساحر، إما تهكما، وإما مدحا عندهم كما يخاطبون علماءهم",
+      "en": "When the punishment fell they said: O sorcerer, either mocking him or, to them, praising him as they addressed their scholars",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ادع لنا ربك بما عهد عندك: بما خصك الله به أن يكشف عنا العذاب، إننا لمهتدون",
+      "en": "Pray to your Lord by what He pledged you: by what Allah favoured you with, to lift the punishment; we will be guided",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الساحر عندهم العالم، قاله ابن جرير، ولم يكن السحر مذموما عندهم فليس ذلك تنقصا",
+      "en": "Ibn Kathir: the sorcerer to them meant the learned one, said Ibn Jarir; magic was not blamed among them, so it was no insult",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

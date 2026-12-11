@@ -1,0 +1,60 @@
+{
+  "id": 4375,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:50",
+  "ayah_text_ar": "فَلَمَّا كَشَفْنَا عَنْهُمُ ٱلْعَذَابَ إِذَا هُمْ يَنكُثُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:50, retrieved 2026-12-11.",
+  "translation_en": "But when We removed from them the affliction, at once they broke their word.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا هم ينكثون | تفسير الزخرف (50)",
+  "title_en": "They broke their word | Tafsir of Az-Zukhruf (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لم يفوا بما قالوا، بل غدروا ... واستمروا على كفرهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:46, 43:47, 43:48, 43:49, 43:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "On each occasion, they promised Musa that if the torment was lifted from them, they would believe in him ... but on each occasion they went back on their word."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما كشفنا عنهم العذاب إذا هم ينكثون: لم يفوا بما قالوا بل غدروا",
+      "en": "When We lifted the punishment, they broke their word: not keeping what they said, but betraying",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واستمروا على كفرهم",
+      "en": "And they persisted in their disbelief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا يعدون موسى إن رفع العذاب أن يؤمنوا ويرسلوا بني إسرائيل، وفي كل مرة ينقضون",
+      "en": "Ibn Kathir: they promised Musa, if the torment was lifted, to believe and free the Children of Israel, and each time broke their word",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

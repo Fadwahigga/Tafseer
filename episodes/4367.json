@@ -1,0 +1,60 @@
+{
+  "id": 4367,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:42",
+  "ayah_text_ar": "أَوْ نُرِيَنَّكَ ٱلَّذِى وَعَدْنَـٰهُمْ فَإِنَّا عَلَيْهِم مُّقْتَدِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:42, retrieved 2026-12-11.",
+  "translation_en": "Or whether [or not] We show you that which We have promised them, indeed, We are Perfect in Ability.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أو نرينك الذي وعدناهم | تفسير الزخرف (42)",
+  "title_en": "Or We show you what We promised | Tafsir of Az-Zukhruf (42)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:42/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أو نرينك الذي وعدناهم من العذاب النازل بهم كيوم ... فإنا عليهم مقتدرون ... نُظهِرك عليهم، ونخزيهم بيدك وأيدي المؤمنين بك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:36, 43:37, 43:38, 43:39, 43:40, 43:41, 43:42, 43:43, 43:44, 43:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah will not take His Messenger (in death) until He gives him the joy of seeing his enemies brought low ... This was the view of As-Suddi and was the opinion favored by Ibn Jarir."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أو نرينك الذي وعدناهم من العذاب كيوم بدر، فإنا عليهم مقتدرون",
+      "en": "Or We show you the punishment We promised them, like the Day of Badr, for We have full power over them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "نظهرك عليهم ونخزيهم بيدك وأيدي المؤمنين بك",
+      "en": "We give you victory over them and disgrace them by your hand and the hands of your believers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يقبض رسوله حتى أقر عينه بذل أعدائه، قاله السدي واختاره ابن جرير",
+      "en": "Ibn Kathir: He did not take His Messenger until he saw his enemies humbled, the view of As-Suddi favoured by Ibn Jarir",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
