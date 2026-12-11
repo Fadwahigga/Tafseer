@@ -1,0 +1,60 @@
+{
+  "id": 3036,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:104",
+  "ayah_text_ar": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:104, retrieved 2026-12-11.",
+  "translation_en": "And indeed, your Lord - He is the Exalted in Might, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "العزيز الرحيم | تفسير الشعراء (104)",
+  "title_en": "The Almighty, the Merciful | Tafsir of Ash-Shu'ara (104)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:104/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:103, 26:104",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإن ربك لهو العزيز القادر على الانتقام من المكذبين ... الرحيم بعباده المؤمنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:104/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:90, 26:91, 26:92, 26:93, 26:94, 26:95, 26:96, 26:97, 26:98, 26:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "yet most of them are not believers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن ربك لهو العزيز: القادر على الانتقام من المكذبين",
+      "en": "Your Lord is the Almighty: able to take revenge on the deniers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "الرحيم بعباده المؤمنين",
+      "en": "The Merciful to His believing servants",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وما كان أكثرهم مؤمنين، وإن ربك لهو العزيز الرحيم",
+      "en": "Ibn Kathir: yet most were not believers, and your Lord is the Almighty, the Merciful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

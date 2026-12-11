@@ -1,0 +1,60 @@
+{
+  "id": 3013,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:81",
+  "ayah_text_ar": "وَٱلَّذِى يُمِيتُنِى ثُمَّ يُحْيِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:81, retrieved 2026-12-11.",
+  "translation_en": "And who will cause me to die and then bring me to life",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذي يميتني ثم يحيين | تفسير الشعراء (81)",
+  "title_en": "He causes me to die, then gives me life | Tafsir of Ash-Shu'ara (81)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:81/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:75, 26:76, 26:77, 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو الذي يميتني في الدينا بقبض روحي، ثم يحييني يوم القيامة ... لا يقدر على ذلك أحد سواه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "for He is the One Who originates and repeats."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذي يميتني ثم يحيين: يميتني في الدنيا بقبض روحي، ثم يحييني يوم القيامة",
+      "en": "Who will cause me to die and then give me life: taking my soul in this world, then reviving me on the Day of Resurrection",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "لا يقدر على ذلك أحد سواه",
+      "en": "None but He is able to do that",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو المحيي المميت، المبدئ المعيد",
+      "en": "Ibn Kathir: He gives life and death, the One who originates and brings back",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

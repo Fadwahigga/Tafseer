@@ -1,0 +1,67 @@
+{
+  "id": 3014,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:82",
+  "ayah_text_ar": "وَٱلَّذِىٓ أَطْمَعُ أَن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:82, retrieved 2026-12-11.",
+  "translation_en": "And who I aspire that He will forgive me my sin on the Day of Recompense.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن يغفر لي خطيئتي يوم الدين | تفسير الشعراء (82)",
+  "title_en": "That He will forgive my faults | Tafsir of Ash-Shu'ara (82)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:82/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهذا هو وحده المنفرد بذلك, فيجب أن يفرد بالعبادة والطاعة ... التي لا تخلق, ولا تهدي ... فهذا دليل قاطع, وحجة باهرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:82/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:78, 26:79, 26:80, 26:81, 26:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, no one is able to forgive sins in this world or the Hereafter except Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذي أطمع أن يغفر لي خطيئتي يوم الدين: ابن كثير: لا يقدر على غفران الذنوب إلا هو",
+      "en": "Who, I hope, will forgive my faults on the Day of Recompense: Ibn Kathir said, none can forgive sins but Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو المنفرد بذلك كله، فيجب أن يفرد بالعبادة، وتترك الأصنام",
+      "en": "He alone does all this, so He alone must be worshipped, and the idols abandoned",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "التي لا تخلق ولا تهدي ولا تشفي ولا تطعم ولا تميت ولا تحيي",
+      "en": "Idols that do not create, guide, heal, feed, give death or give life",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهذا دليل قاطع وحجة باهرة، لا يقدرون هم وآباؤهم على معارضتها",
+      "en": "This is a decisive proof and a dazzling argument, which neither they nor their fathers could answer",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

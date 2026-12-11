@@ -1,0 +1,60 @@
+{
+  "id": 3026,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:94",
+  "ayah_text_ar": "فَكُبْكِبُوا۟ فِيهَا هُمْ وَٱلْغَاوُۥنَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:94, retrieved 2026-12-11.",
+  "translation_en": "So they will be overturned into it [i.e., Hellfire], they and the deviators",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكبكبوا فيها هم والغاوون | تفسير الشعراء (94)",
+  "title_en": "Thrown into it, they and the deviators | Tafsir of Ash-Shu'ara (94)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:94/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:94, 26:95",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجُمِعوا وألقُوا في جهنم، هم والذين أضلوهم ... لم يُفْلِت منهم أحد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:94/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:90, 26:91, 26:92, 26:93, 26:94, 26:95, 26:96, 26:97, 26:98, 26:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means, they will be hurled into it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكبكبوا فيها هم والغاوون: جمعوا وألقوا في جهنم، هم والذين أضلوهم",
+      "en": "They will be thrown into it, they and the deviators: gathered and cast into Hell, with those who led them astray",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: دهوروا فيها، وقال غيره: بعضهم فوق بعض",
+      "en": "Mujahid said: hurled into it; others said: thrown on top of one another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لم يفلت منهم أحد",
+      "en": "Not one of them will escape",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

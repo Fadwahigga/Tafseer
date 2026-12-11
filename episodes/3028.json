@@ -1,0 +1,60 @@
+{
+  "id": 3028,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:96",
+  "ayah_text_ar": "قَالُوا۟ وَهُمْ فِيهَا يَخْتَصِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:96, retrieved 2026-12-11.",
+  "translation_en": "They will say while they dispute therein,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالوا وهم فيها يختصمون | تفسير الشعراء (96)",
+  "title_en": "They will dispute in it | Tafsir of Ash-Shu'ara (96)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:96/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:96",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي جنود إبليس الغاوون لأصنامهم وأوثانهم التي عبدوها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:96/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:90, 26:91, 26:92, 26:93, 26:94, 26:95, 26:96, 26:97, 26:98, 26:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "The weak ones among them will say to their arrogant leaders: ... Then they will realize that themselves are to blame"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا وهم فيها يختصمون: جنود إبليس الغاوون لأصنامهم التي عبدوها",
+      "en": "They will say, disputing in it: Iblis's misguided soldiers, to the idols they worshipped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقول الضعفاء للذين استكبروا: إنا كنا لكم تبعا، فهل أنتم مغنون عنا",
+      "en": "Ibn Kathir: the weak will say to the arrogant: we followed you, can you help us now",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم يعلمون أن اللوم عليهم",
+      "en": "Then they realise the blame is their own",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

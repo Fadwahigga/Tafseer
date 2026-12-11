@@ -1,0 +1,60 @@
+{
+  "id": 3022,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:90",
+  "ayah_text_ar": "وَأُزْلِفَتِ ٱلْجَنَّةُ لِلْمُتَّقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:90, retrieved 2026-12-11.",
+  "translation_en": "And Paradise will be brought near [that Day] to the righteous.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأزلفت الجنة للمتقين | تفسير الشعراء (90)",
+  "title_en": "Paradise brought near to the mindful | Tafsir of Ash-Shu'ara (90)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:90/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:90",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي قربت ... الذين امتثلوا أوامره واجتنبوا زواجره واتقوا سخطه وعقابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:90/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:90, 26:91, 26:92, 26:93, 26:94, 26:95, 26:96, 26:97, 26:98, 26:99",
+      "retrieved": "2026-12-11",
+      "excerpt": "it will be brought close to its people, adorned and decorated for them to behold it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأزلفت الجنة للمتقين: قربت لهم",
+      "en": "Paradise will be brought near to the mindful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الذين امتثلوا أوامره واجتنبوا زواجره واتقوا سخطه وعقابه",
+      "en": "Those who obeyed His commands, avoided His prohibitions and guarded against His anger and punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تقرب لأهلها مزخرفة مزينة لناظريها، وهم الذين آثروها على الدنيا",
+      "en": "Ibn Kathir: it is brought near its people, adorned for them to behold, those who preferred it to this world",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

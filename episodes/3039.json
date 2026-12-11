@@ -1,0 +1,60 @@
+{
+  "id": 3039,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:107",
+  "ayah_text_ar": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:107, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I am to you a trustworthy messenger.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني لكم رسول أمين | تفسير الشعراء (107)",
+  "title_en": "I am a trustworthy messenger to you | Tafsir of Ash-Shu'ara (107)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:107/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:107",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكونه أمينا يقتضي أنه لا يتقول على الله ... وهذا يوجب لهم التصديق بخبره والطاعة لأمره ... وأن يشكروا الله تعالى, على أن خصهم بهذا الرسول الكريم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:107/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:105, 26:106, 26:107, 26:108, 26:109, 26:110",
+      "retrieved": "2026-12-11",
+      "excerpt": "I convey the Messages of my Lord to you, and I do not add anything to them or take anything away from them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني لكم رسول أمين: لا أزيد في وحي ربي ولا أنقص منه",
+      "en": "I am a trustworthy messenger to you: I add nothing to my Lord's revelation and take nothing from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكونه أمينا يقتضي أنه لا يتقول على الله، فيجب تصديق خبره وطاعة أمره",
+      "en": "Being trustworthy means he says nothing false of Allah, so his news must be believed and his command obeyed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكونه رسولا إليهم خاصة يوجب عليهم شكر الله على ذلك",
+      "en": "Being sent to them in particular obliges them to thank Allah for it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
