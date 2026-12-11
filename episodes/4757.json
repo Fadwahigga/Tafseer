@@ -1,0 +1,60 @@
+{
+  "id": 4757,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:22",
+  "ayah_text_ar": "وَأَمْدَدْنَـٰهُم بِفَـٰكِهَةٍ وَلَحْمٍ مِّمَّا يَشْتَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:22, retrieved 2026-12-11.",
+  "translation_en": "And We will provide them with fruit and meat from whatever they desire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بفاكهة ولحم مما يشتهون | تفسير الطور (22)",
+  "title_en": "Fruit and meat as they desire | Tafsir of At-Tur (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أمددنا أهل الجنة من فضلنا الواسع ورزقنا العميم ... من العنب والرمان والتفاح، وأصناف الفواكه اللذيذة ... من كل ما طلبوه واشتهته أنفسهم، من لحم الطير وغيرها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "We shall provide them with various types and kinds of fruits and meat, whatever they wish for and desire"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمددناهم من فضلنا الواسع بفاكهة من العنب والرمان والتفاح وأصناف الفواكه",
+      "en": "We supplied them from Our vast bounty with fruit: grapes, pomegranates, apples and every delicious kind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولحم مما اشتهته أنفسهم من لحم الطير وغيره",
+      "en": "And meat of whatever their souls desire, of birds and more",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنواع الفواكه واللحوم، مهما تمنوا واشتهوا",
+      "en": "Ibn Kathir: every kind of fruit and meat, whatever they wish and desire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

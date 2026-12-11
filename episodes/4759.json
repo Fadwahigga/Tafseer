@@ -1,0 +1,60 @@
+{
+  "id": 4759,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:24",
+  "ayah_text_ar": "۞ وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَّهُمْ كَأَنَّهُمْ لُؤْلُؤٌ مَّكْنُونٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:24, retrieved 2026-12-11.",
+  "translation_en": "There will circulate among them [servant] boys [especially] for them, as if they were pearls well-protected.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كأنهم لؤلؤ مكنون | تفسير الطور (24)",
+  "title_en": "Like hidden pearls | Tafsir of At-Tur (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "من حسنهم وبهائهم، يدورون عليهم بالخدمة وقضاء ما يحتاجون إليه ... وهذا يدل على كثرة نعيمهم وسعته، وكمال راحتهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "Their servants will be beautiful, graceful in appearance, clean and neat as well-preserved pearls"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خدم شباب كأنهم لؤلؤ مكنون من حسنهم، يدورون عليهم بالخدمة وقضاء حوائجهم",
+      "en": "Young servants like hidden pearls in their beauty, going round to serve them and meet their needs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا يدل على كثرة نعيمهم وسعته وكمال راحتهم",
+      "en": "This shows how abundant and wide their bliss is, and how complete their ease",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خدم حسان، نظاف كاللؤلؤ المصون",
+      "en": "Ibn Kathir: servants beautiful and graceful, clean and neat as carefully kept pearls",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

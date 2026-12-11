@@ -1,0 +1,67 @@
+{
+  "id": 4753,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:18",
+  "ayah_text_ar": "فَـٰكِهِينَ بِمَآ ءَاتَىٰهُمْ رَبُّهُمْ وَوَقَىٰهُمْ رَبُّهُمْ عَذَابَ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:18, retrieved 2026-12-11.",
+  "translation_en": "Enjoying what their Lord has given them, and their Lord protected them from the punishment of Hellfire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاكهين بما آتاهم ربهم | تفسير الطور (18)",
+  "title_en": "Delighting in His gifts | Tafsir of At-Tur (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: معجبين به، متمتعين على وجه الفرح والسرور بما أعطاهم الله من النعيم الذي لا يمكن وصفه ... فرزقهم المحبوب، ونجاهم من المرهوب، لما فعلوا ما أحبه الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:17, 52:18, 52:19, 52:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as various types of foods, drinks, clothes, dwelling places, mounts, and so forth ... He saved them from the torment of the Fire, which is a bounty itself. ... Added to this blessing is the fact that they were entered into Paradise"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "معجبين متمتعين بفرح وسرور بما أعطاهم الله من النعيم الذي لا يمكن وصفه",
+      "en": "Delighted and enjoying, in joy and gladness, the bliss Allah gave them, beyond description",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فرزقهم المحبوب ونجاهم من المرهوب، لما فعلوا ما أحبه الله",
+      "en": "He gave them what they love and saved them from what they feared, for doing what Allah loves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتنعمون بأنواع الطعام والشراب واللباس والمساكن والمراكب",
+      "en": "Ibn Kathir: they enjoy all kinds of food, drink, clothing, dwellings and mounts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونجاتهم من النار نعمة بذاتها، وأضيف إليها دخول الجنة",
+      "en": "Their rescue from the Fire is itself a blessing, and entry into Paradise is added to it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

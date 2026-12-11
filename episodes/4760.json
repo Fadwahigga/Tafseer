@@ -1,0 +1,60 @@
+{
+  "id": 4760,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:25",
+  "ayah_text_ar": "وَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَآءَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:25, retrieved 2026-12-11.",
+  "translation_en": "And they will approach one another, inquiring of each other.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأقبل بعضهم على بعض يتساءلون | تفسير الطور (25)",
+  "title_en": "Asking one another | Tafsir of At-Tur (25)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/52:25/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 52:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأقبل أهل الجنة، يسأل بعضهم بعضًا عن عظيم ما هم فيه وسببه ... خائفين ربنا، مشفقين من عذابه وعقابه يوم القيامة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "the believers will draw near to each other talking and remembering their actions and conditions in this life"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقبل أهل الجنة يسأل بعضهم بعضا عن عظيم ما هم فيه وسببه",
+      "en": "The people of Paradise turn to one another, asking about the greatness of what they are in and its cause",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتحدثون ويتذاكرون أعمالهم وأحوالهم في الدنيا",
+      "en": "Ibn Kathir: they draw near, talking and recalling their deeds and states in worldly life",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فذكروا سببه: كانوا خائفين ربهم مشفقين من عذابه يوم القيامة",
+      "en": "They name its cause: they feared their Lord and dreaded His punishment on the Day of Resurrection",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

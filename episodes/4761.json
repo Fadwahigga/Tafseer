@@ -1,0 +1,60 @@
+{
+  "id": 4761,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:26",
+  "ayah_text_ar": "قَالُوٓا۟ إِنَّا كُنَّا قَبْلُ فِىٓ أَهْلِنَا مُشْفِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:26, retrieved 2026-12-11.",
+  "translation_en": "They will say, \"Indeed, we were previously among our people fearful [of displeasing Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا كنا قبل في أهلنا مشفقين | تفسير الطور (26)",
+  "title_en": "Fearful among our families | Tafsir of At-Tur (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: في دار الدنيا ... أي: خائفين وجلين ... فتركنا من خوفه الذنوب، وأصلحنا لذلك العيوب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "in the life of world and in the midst of our families, we were afraid of our Lord and fearful of His torment and punishment"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا: كنا في دار الدنيا خائفين وجلين",
+      "en": "They say: in the worldly abode we were fearful and anxious",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتركنا من خوفه الذنوب، وأصلحنا لذلك العيوب",
+      "en": "Out of fear of Him we left sins and set right our faults",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كنا في الدنيا بين أهلنا خائفين من ربنا ومن عذابه وعقابه",
+      "en": "Ibn Kathir: in worldly life, among our families, we feared our Lord and His torment and punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4779,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:44",
+  "ayah_text_ar": "وَإِن يَرَوْا۟ كِسْفًا مِّنَ ٱلسَّمَآءِ سَاقِطًا يَقُولُوا۟ سَحَابٌ مَّرْكُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:44, retrieved 2026-12-11.",
+  "translation_en": "And if they were to see a fragment from the sky falling, they would say, \"[It is merely] clouds heaped up.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يقولوا سحاب مركوم | تفسير الطور (44)",
+  "title_en": "Heaped-up clouds | Tafsir of At-Tur (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأنه لو قام على الحق كل دليل لما اتبعوه، ولخالفوه وعاندوه ... أي: قطع كبار من العذاب ... أي: هذا سحاب متراكم على العادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:44, 52:45, 52:46, 52:47, 52:48, 52:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "they would not believe it is coming their way, saying that, these are layers of clouds on top of each other."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو قام على الحق كل دليل لما اتبعوه، ولخالفوه وعاندوه",
+      "en": "Were every proof raised for the truth, they would not follow it, but oppose and resist it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لو سقطت عليهم قطع كبار من العذاب لقالوا: سحاب متراكم على العادة",
+      "en": "If great pieces of punishment fell on them, they would say: just clouds piled up as usual",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يصدقون أنه عذاب قادم إليهم، ويقولون: طبقات سحاب بعضها فوق بعض",
+      "en": "Ibn Kathir: they would not believe it was coming for them, saying: layers of cloud on top of one another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

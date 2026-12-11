@@ -1,0 +1,60 @@
+{
+  "id": 4769,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:34",
+  "ayah_text_ar": "فَلْيَأْتُوا۟ بِحَدِيثٍ مِّثْلِهِۦٓ إِن كَانُوا۟ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:34, retrieved 2026-12-11.",
+  "translation_en": "Then let them produce a statement like it, if they should be truthful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فليأتوا بحديث مثله | تفسير الطور (34)",
+  "title_en": "Let them bring one like it | Tafsir of At-Tur (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنكم العرب الفصحاء، والفحول البلغاء، وقد تحداكم أن تأتوا بمثله ... فحينئذ أنتم بين أمرين: إما مؤمنون به، مهتدون بهديه، وإما معاندون متبعون لما علمتم من الباطل."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:29, 52:30, 52:31, 52:32, 52:33, 52:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "Jinns and mankind alike ... or ten Surahs like it, or even one Surah!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنتم العرب الفصحاء والفحول البلغاء، وقد تحداكم أن تأتوا بمثله",
+      "en": "You are the eloquent Arabs, masters of rhetoric, and he challenged you to bring its like",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو اجتمعوا مع الجن والإنس لم يأتوا بمثله، ولا بعشر سور، ولا بسورة",
+      "en": "Ibn Kathir: even joined by jinn and mankind they could not bring its like, nor ten surahs, nor even one",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأنتم بين أمرين: إما مؤمنون به مهتدون بهديه، وإما معاندون متبعون للباطل",
+      "en": "So you stand between two: believers in it, guided by it, or stubborn followers of falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

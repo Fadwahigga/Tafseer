@@ -1,0 +1,67 @@
+{
+  "id": 4758,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:23",
+  "ayah_text_ar": "يَتَنَـٰزَعُونَ فِيهَا كَأْسًا لَّا لَغْوٌ فِيهَا وَلَا تَأْثِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:23, retrieved 2026-12-11.",
+  "translation_en": "They will exchange with one another a cup [of wine] wherein [results] no ill speech or commission of sin.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا لغو فيها ولا تأثيم | تفسير الطور (23)",
+  "title_en": "No idle talk, no sin | Tafsir of At-Tur (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تدور كاسات الرحيق والخمر عليهم، ويتعاطونها فيما بينهم ... وهو أن كلامهم فيها سلام طيب طاهر، مسر للنفوس، مفرح للقلوب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "They do not curse each other nor sin. ... Allah purified the wine of the Hereafter from the ills and harm caused by the wine of this life. ... from causing headaches, stomachaches and intoxication"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تدور عليهم كاسات الرحيق، ويتعاطونها فيما بينهم",
+      "en": "Cups of pure drink go round among them, passed from hand to hand",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا لغو فيها ولا إثم، فكلامهم سلام طيب طاهر، مسر للنفوس مفرح للقلوب",
+      "en": "No idle talk and no sin; their speech is peace, good and pure, pleasing souls and gladdening hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: لا يستبون ولا يأثمون",
+      "en": "Ibn Kathir: Mujahid said: they do not curse one another nor sin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: طهر الله خمر الآخرة من آفات خمر الدنيا، فلا صداع ولا سكر",
+      "en": "Qatadah said: Allah purified the drink of the Hereafter from the harms of worldly wine: no headache, no intoxication",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

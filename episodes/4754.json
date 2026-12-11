@@ -1,0 +1,60 @@
+{
+  "id": 4754,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:19",
+  "ayah_text_ar": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:19, retrieved 2026-12-11.",
+  "translation_en": "[They will be told], \"Eat and drink in satisfaction for what you used to do.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلوا واشربوا هنيئا | تفسير الطور (19)",
+  "title_en": "Eat and drink in joy | Tafsir of At-Tur (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: متهنئين بتلك المآكل والمشارب على وجه الفرح والسرور والبهجة والحبور. ... أي: نلتم ما نلتم بسبب أعمالكم الحسنة، وأقوالكم المستحسنة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:17, 52:18, 52:19, 52:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning this is the just reward for your deeds; surely, all this is a favor from Allah and a reward from Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلوا واشربوا مما تشتهيه أنفسكم متهنئين بفرح وسرور وبهجة",
+      "en": "Eat and drink what your souls desire, savouring it in joy, gladness and delight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بما كنتم تعملون: نلتم ما نلتم بأعمالكم الحسنة وأقوالكم المستحسنة",
+      "en": "For what you used to do: you gained it through your good deeds and fine words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا جزاء أعمالكم العادل، وكله فضل من الله وثواب منه",
+      "en": "Ibn Kathir: this is the just reward for your deeds, and all of it is favour and reward from Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

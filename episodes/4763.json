@@ -1,0 +1,60 @@
+{
+  "id": 4763,
+  "surah": 52,
+  "surah_name_ar": "الطور",
+  "surah_name_en": "At-Tur",
+  "ayahs": "52:28",
+  "ayah_text_ar": "إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ إِنَّهُۥ هُوَ ٱلْبَرُّ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 52:28, retrieved 2026-12-11.",
+  "translation_en": "Indeed, we used to supplicate Him before. Indeed, it is He who is the Beneficent, the Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه هو البر الرحيم | تفسير الطور (28)",
+  "title_en": "He is the Kind, the Merciful | Tafsir of At-Tur (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/52:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن يقينا عذاب السموم، ويوصلنا إلى النعيم ... وهذا شامل لدعاء العبادة ودعاء المسألة ... فمن بره بنا ورحمته إيانا، أنالنا رضاه والجنة، ووقانا سخطه والنار."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/52:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:21, 52:22, 52:23, 52:24, 52:25, 52:26, 52:27, 52:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "we used to invoke Him with submission and humility, and He accepted our invocation and gave us what we wished"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كنا ندعوه أن يقينا عذاب السموم، وهذا يشمل دعاء العبادة ودعاء المسألة",
+      "en": "We used to call on Him to shield us from the scorching punishment; this covers worship and asking alike",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كنا ندعوه بخضوع وتذلل، فاستجاب لنا وأعطانا ما سألنا",
+      "en": "Ibn Kathir: we called on Him in submission and humility, and He answered and gave us what we asked",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن بره بنا ورحمته أنالنا رضاه والجنة، ووقانا سخطه والنار",
+      "en": "Out of His kindness and mercy He granted us His pleasure and Paradise, and shielded us from His anger and the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
