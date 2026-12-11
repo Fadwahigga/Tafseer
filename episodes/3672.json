@@ -1,0 +1,67 @@
+{
+  "id": 3672,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:12",
+  "ayah_text_ar": "وَمَا يَسْتَوِى ٱلْبَحْرَانِ هَـٰذَا عَذْبٌ فُرَاتٌ سَآئِغٌ شَرَابُهُۥ وَهَـٰذَا مِلْحٌ أُجَاجٌ ۖ وَمِن كُلٍّ تَأْكُلُونَ لَحْمًا طَرِيًّا وَتَسْتَخْرِجُونَ حِلْيَةً تَلْبَسُونَهَا ۖ وَتَرَى ٱلْفُلْكَ فِيهِ مَوَاخِرَ لِتَبْتَغُوا۟ مِن فَضْلِهِۦ وَلَعَلَّكُمْ تَشْكُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:12, retrieved 2026-12-11.",
+  "translation_en": "And not alike are the two seas [i.e., bodies of water]. One is fresh and sweet, palatable for drinking, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear, and you see the ships plowing through [them] that you might seek of His bounty; and perhaps you will be grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما يستوي البحران | تفسير فاطر (12)",
+  "title_en": "The two seas are not alike | Tafsir of Fatir (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "لينتفع بها الشاربون والغارسون والزارعون ... لئلا يفسد الهواء المحيط بالأرض بروائح ما يموت في البحر من الحيوانات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "Out of them both come out pearl and coral. ... through your journeys to engage in trade from one land to another."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما يستوي البحران هذا عذب فرات سائغ شرابه وهذا ملح أجاج: لمصالح الخلق، فالأنهار للشرب والزرع",
+      "en": "The two seas are not alike: one fresh, sweet and good to drink, the other salty and bitter; for people's benefit, rivers for drinking and farming",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والبحر ملح لئلا يفسد الهواء بما يموت فيه من الحيوان",
+      "en": "And the sea is salty so the air is not spoiled by the creatures that die in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن كل تأكلون لحما طريا وتستخرجون حلية تلبسونها: ابن كثير: السمك، واللؤلؤ والمرجان",
+      "en": "From each you eat tender meat and extract ornaments to wear: Ibn Kathir said, fish, and pearls and coral",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وترى الفلك فيه مواخر لتبتغوا من فضله: بالتجارة من بلد إلى بلد، ولعلكم تشكرون",
+      "en": "You see ships ploughing through it, so you may seek His bounty: trading from land to land, that you may give thanks",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

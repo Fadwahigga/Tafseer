@@ -1,0 +1,60 @@
+{
+  "id": 3646,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:40",
+  "ayah_text_ar": "وَيَوْمَ يَحْشُرُهُمْ جَمِيعًا ثُمَّ يَقُولُ لِلْمَلَـٰٓئِكَةِ أَهَـٰٓؤُلَآءِ إِيَّاكُمْ كَانُوا۟ يَعْبُدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:40, retrieved 2026-12-11.",
+  "translation_en": "And [mention] the Day when He will gather them all and then say to the angels, \"Did these [people] used to worship you?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أهؤلاء إياكم كانوا يعبدون | تفسير سبإ (40)",
+  "title_en": "Did these worship you | Tafsir of Saba (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: العابدين لغير اللّه والمعبودين من دونه, من الملائكة ... على وجه التوبيخ لمن عبدهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:40, 34:41, 34:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "He will rebuke the idolators before all of creation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويوم يحشرهم جميعا: العابدين لغير الله والمعبودين من دونه من الملائكة",
+      "en": "The Day He gathers them all: those who worshipped other than Allah and the angels they worshipped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يقول للملائكة أهؤلاء إياكم كانوا يعبدون: توبيخا لمن عبدهم",
+      "en": "Then He says to the angels: did these worship you? As a rebuke to those who worshipped them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقرع المشركين على رؤوس الخلائق، كما يقول لعيسى: أأنت قلت للناس اتخذوني وأمي إلهين",
+      "en": "Ibn Kathir: He rebukes the idolaters before all creation, as He will say to Isa: did you tell people to take you and your mother as gods",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

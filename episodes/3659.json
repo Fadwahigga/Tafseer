@@ -1,0 +1,60 @@
+{
+  "id": 3659,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:53",
+  "ayah_text_ar": "وَقَدْ كَفَرُوا۟ بِهِۦ مِن قَبْلُ ۖ وَيَقْذِفُونَ بِٱلْغَيْبِ مِن مَّكَانٍۭ بَعِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:53, retrieved 2026-12-11.",
+  "translation_en": "And they had already disbelieved in it before and would assault the unseen from a place far away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويقذفون بالغيب من مكان بعيد | تفسير سبإ (53)",
+  "title_en": "Hurling guesses from afar | Tafsir of Saba (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "كما لا سبيل للرامي, من مكان بعيد إلى إصابة الغرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:51, 34:52, 34:53, 34:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "By guessing. ... Sometimes they said he was a poet,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقد كفروا به من قبل ويقذفون بالغيب من مكان بعيد: قال زيد بن أسلم: بالظن",
+      "en": "They had disbelieved in it before, and hurled guesses at the unseen from afar: Zayd bin Aslam said, by conjecture",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تارة قالوا شاعر، وتارة كاهن، وتارة ساحر أو مجنون",
+      "en": "Ibn Kathir: sometimes they said poet, sometimes soothsayer, or sorcerer, or madman",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكما لا سبيل للرامي من بعيد إلى إصابة الغرض، فكذلك الباطل لا يغلب الحق",
+      "en": "As one shooting from afar cannot hit the target, so falsehood cannot overcome truth",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

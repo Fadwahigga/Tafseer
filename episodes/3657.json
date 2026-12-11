@@ -1,0 +1,60 @@
+{
+  "id": 3657,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:51",
+  "ayah_text_ar": "وَلَوْ تَرَىٰٓ إِذْ فَزِعُوا۟ فَلَا فَوْتَ وَأُخِذُوا۟ مِن مَّكَانٍ قَرِيبٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:51, retrieved 2026-12-11.",
+  "translation_en": "And if you could see when they are terrified but there is no escape, and they will be seized from a place nearby.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا فوت وأخذوا من مكان قريب | تفسير سبإ (51)",
+  "title_en": "No escape | Tafsir of Saba (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "لرأيت أمرا هائلا, ومنظرا مفظعا ... بل يؤخذون, ثم يقذفون في النار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:51, 34:52, 34:53, 34:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "When they come forth from their graves."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولو ترى إذ فزعوا فلا فوت: حين رأوا العذاب، لرأيت أمرا هائلا",
+      "en": "If you could see when they are terrified with no escape: on seeing the punishment, you would see something dreadful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأخذوا من مكان قريب: قال الحسن: حين يخرجون من قبورهم",
+      "en": "And seized from a near place: al Hasan said, as they come out of their graves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليس بعيدا عن محل العذاب، بل يؤخذون ثم يقذفون في النار",
+      "en": "Not far from the place of punishment; they are taken and thrown into the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

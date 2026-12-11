@@ -1,0 +1,60 @@
+{
+  "id": 3651,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:45",
+  "ayah_text_ar": "وَكَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ وَمَا بَلَغُوا۟ مِعْشَارَ مَآ ءَاتَيْنَـٰهُمْ فَكَذَّبُوا۟ رُسُلِى ۖ فَكَيْفَ كَانَ نَكِيرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:45, retrieved 2026-12-11.",
+  "translation_en": "And those before them denied, and they [i.e., the people of Makkah] have not attained a tenth of what We had given them. But they [i.e., the former peoples] denied My messengers, so how [terrible] was My reproach.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما بلغوا معشار ما آتيناهم | تفسير سبإ (45)",
+  "title_en": "Not a tenth of what We gave | Tafsir of Saba (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأن منهم من أغرقه, ومنهم من أهلكه بالريح العقيم, وبالصيحة ... فاحذروا يا هؤلاء المكذبون, أن تدوموا على التكذيب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:43, 34:44, 34:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Of the power of this world."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكذب الذين من قبلهم وما بلغوا معشار ما آتيناهم: قال ابن عباس: من القوة في الدنيا",
+      "en": "Those before them denied, and these have not reached a tenth of what We gave them: Ibn Abbas said, of worldly power",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكذبوا رسلي فكيف كان نكير: فمنهم من أغرق، ومنهم من أهلك بالريح والصيحة والخسف",
+      "en": "They denied My messengers, so how was My reproach: some drowned, some destroyed by wind, blast or the earth swallowing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فاحذروا أن تدوموا على التكذيب فيأخذكم كما أخذ من قبلكم",
+      "en": "So beware of persisting in denial, lest He seize you as He seized those before",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

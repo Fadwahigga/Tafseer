@@ -1,0 +1,60 @@
+{
+  "id": 3664,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:4",
+  "ayah_text_ar": "وَإِن يُكَذِّبُوكَ فَقَدْ كُذِّبَتْ رُسُلٌ مِّن قَبْلِكَ ۚ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:4, retrieved 2026-12-11.",
+  "translation_en": "And if they deny you, [O Muḥammad] - already were messengers denied before you. And to Allāh are returned [all] matters.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فقد كذبت رسل من قبلك | تفسير فاطر (4)",
+  "title_en": "Messengers were denied before you | Tafsir of Fatir (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلك أسوة بمن قبلك من المرسلين ... فأهلك المكذبون، ونجى اللّه الرسل وأتباعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:4, 35:5, 35:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "We will requite them for that in full."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن يكذبوك فقد كذبت رسل من قبلك: فلك أسوة بمن قبلك من المرسلين",
+      "en": "If they deny you, messengers before you were denied: you have an example in those before you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأهلك المكذبون، ونجى الله الرسل وأتباعهم",
+      "en": "The deniers were destroyed, and Allah saved the messengers and their followers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإلى الله ترجع الأمور: ابن كثير: فنجزيهم على ذلك أوفر الجزاء",
+      "en": "And to Allah all matters return: Ibn Kathir said, and We will repay them for it in full",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

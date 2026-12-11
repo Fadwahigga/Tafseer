@@ -1,0 +1,60 @@
+{
+  "id": 3670,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:10",
+  "ayah_text_ar": "مَن كَانَ يُرِيدُ ٱلْعِزَّةَ فَلِلَّهِ ٱلْعِزَّةُ جَمِيعًا ۚ إِلَيْهِ يَصْعَدُ ٱلْكَلِمُ ٱلطَّيِّبُ وَٱلْعَمَلُ ٱلصَّـٰلِحُ يَرْفَعُهُۥ ۚ وَٱلَّذِينَ يَمْكُرُونَ ٱلسَّيِّـَٔاتِ لَهُمْ عَذَابٌ شَدِيدٌ ۖ وَمَكْرُ أُو۟لَـٰٓئِكَ هُوَ يَبُورُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:10, retrieved 2026-12-11.",
+  "translation_en": "Whoever desires honor [through power] - then to Allāh belongs all honor. To Him ascends good speech, and righteous work raises it. But they who plot evil deeds will have a severe punishment, and the plotting of those - it will perish.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إليه يصعد الكلم الطيب | تفسير فاطر (10)",
+  "title_en": "Good words rise to Him | Tafsir of Fatir (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن العزة بيد اللّه، ولا تنال إلا بطاعته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:10, 35:11, 35:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "Whoever remembers Allah when doing an obligatory duty, his deed carries his remembrance of Allah and takes it up to Allah, ... This refers to those who show off by their actions,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من كان يريد العزة فلله العزة جميعا: فاطلبها ممن هي بيده، ولا تنال إلا بطاعته",
+      "en": "Whoever wants honour, all honour belongs to Allah: so seek it from the One who holds it; it is gained only by obeying Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إليه يصعد الكلم الطيب والعمل الصالح يرفعه: قال ابن عباس: من ذكر الله وأدى فرائضه حمل عمله ذكره إلى الله",
+      "en": "To Him rise good words, and righteous deeds raise them: Ibn Abbas said, whoever remembers Allah and does his duties, his deed carries his remembrance up to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين يمكرون السيئات لهم عذاب شديد ومكر أولئك هو يبور: قال مجاهد: هم المراؤون",
+      "en": "Those who plot evil have a severe punishment, and their plotting will perish: Mujahid said, they are those who show off",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

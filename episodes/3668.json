@@ -1,0 +1,60 @@
+{
+  "id": 3668,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:8",
+  "ayah_text_ar": "أَفَمَن زُيِّنَ لَهُۥ سُوٓءُ عَمَلِهِۦ فَرَءَاهُ حَسَنًا ۖ فَإِنَّ ٱللَّهَ يُضِلُّ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۖ فَلَا تَذْهَبْ نَفْسُكَ عَلَيْهِمْ حَسَرَٰتٍ ۚ إِنَّ ٱللَّهَ عَلِيمٌۢ بِمَا يَصْنَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:8, retrieved 2026-12-11.",
+  "translation_en": "Then is one to whom the evil of his deed has been made attractive so he considers it good [like one rightly guided]? For indeed, Allāh sends astray whom He wills and guides whom He wills. So do not let yourself perish over them in regret. Indeed, Allāh is Knowing of what they do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا تذهب نفسك عليهم حسرات | تفسير فاطر (8)",
+  "title_en": "Do not grieve yourself over them | Tafsir of Fatir (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "فالأول: عمل السيئ، ورأى الحق باطلا، والباطل حقا ... فليس عليك إلا البلاغ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:7, 35:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "for Allah is Wise in His decree"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفمن زين له سوء عمله فرآه حسنا: زينه له الشيطان، فرأى الحق باطلا والباطل حقا",
+      "en": "Is one whose evil deed is made fair to him so he sees it as good: Satan made it fair, so he sees truth as falsehood and falsehood as truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن الله يضل من يشاء ويهدي من يشاء فلا تذهب نفسك عليهم حسرات: فليس عليك إلا البلاغ",
+      "en": "Allah leaves astray whom He wills and guides whom He wills, so do not grieve yourself to death over them: your duty is only to convey",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فإن الله حكيم في قدره، له العلم والحكمة في الهداية والإضلال",
+      "en": "Ibn Kathir: Allah is wise in His decree, with full knowledge and wisdom in guiding and leaving astray",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3649,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:43",
+  "ayah_text_ar": "وَإِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَـٰتُنَا بَيِّنَـٰتٍ قَالُوا۟ مَا هَـٰذَآ إِلَّا رَجُلٌ يُرِيدُ أَن يَصُدَّكُمْ عَمَّا كَانَ يَعْبُدُ ءَابَآؤُكُمْ وَقَالُوا۟ مَا هَـٰذَآ إِلَّآ إِفْكٌ مُّفْتَرًى ۚ وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لِلْحَقِّ لَمَّا جَآءَهُمْ إِنْ هَـٰذَآ إِلَّا سِحْرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:43, retrieved 2026-12-11.",
+  "translation_en": "And when Our verses are recited to them as clear evidences, they say, \"This is not but a man who wishes to avert you from that which your fathers were worshipping.\" And they say, \"This is not except a lie invented.\" And those who disbelieve say of the truth when it has come to them, \"This is not but obvious magic.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما هذا إلا رجل يريد أن يصدكم | تفسير سبإ (43)",
+  "title_en": "Just a man turning you away | Tafsir of Saba (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "فردوا الحق, بقول الضالين, ولم يوردوا برهانا, ولا شبهة ... تكذيبا بالحق, وترويجا على السفهاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:43, 34:44, 34:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "that the religion of their fathers was the truth and that what the Messenger brought to them was false"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا تتلى عليهم آياتنا بينات قالوا ما هذا إلا رجل يريد أن يصدكم عما كان يعبد آباؤكم: فردوا الحق بقول الضالين",
+      "en": "When Our clear verses are recited they say: this is only a man who wants to turn you from what your fathers worshipped; rejecting truth with the words of the misguided",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: زعموا أن دين آبائهم هو الحق، وأن ما جاء به الرسول باطل",
+      "en": "Ibn Kathir: they claimed their fathers' religion was the truth and what the Messenger brought was false",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الذين كفروا للحق لما جاءهم إن هذا إلا سحر مبين: تكذيبا بالحق وترويجا على السفهاء",
+      "en": "The disbelievers said of the truth when it came: this is only obvious magic; denying the truth and selling it to the foolish",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

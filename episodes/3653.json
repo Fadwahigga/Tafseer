@@ -1,0 +1,60 @@
+{
+  "id": 3653,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:47",
+  "ayah_text_ar": "قُلْ مَا سَأَلْتُكُم مِّنْ أَجْرٍ فَهُوَ لَكُمْ ۖ إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:47, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Whatever payment I might have asked of you - it is yours. My payment is only from Allāh, and He is, over all things, Witness.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن أجري إلا على الله | تفسير سبإ (47)",
+  "title_en": "My reward is only from Allah | Tafsir of Saba (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأشهدكم أن ذلك الأجر ... فلو كنت كاذبا, لأخذني بعقوبته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:47, 34:48, 34:49, 34:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "I do not want anything for conveying the Message of Allah to you,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل ما سألتكم من أجر فهو لكم: فأشهدكم أن ذلك الأجر لكم",
+      "en": "Say: whatever payment I asked of you is yours: I call you to witness it is yours",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا أريد منكم جزاء على إبلاغ رسالة الله ونصحكم",
+      "en": "Ibn Kathir: I want nothing from you for conveying Allah's message and advising you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن أجري إلا على الله وهو على كل شيء شهيد: فلو كنت كاذبا لأخذني بعقوبته",
+      "en": "My reward is only from Allah, and He witnesses all things: were I lying, He would seize me with punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
