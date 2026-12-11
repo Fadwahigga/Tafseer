@@ -1,0 +1,67 @@
+{
+  "id": 3447,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:38",
+  "ayah_text_ar": "فَـَٔاتِ ذَا ٱلْقُرْبَىٰ حَقَّهُۥ وَٱلْمِسْكِينَ وَٱبْنَ ٱلسَّبِيلِ ۚ ذَٰلِكَ خَيْرٌ لِّلَّذِينَ يُرِيدُونَ وَجْهَ ٱللَّهِ ۖ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:38, retrieved 2026-12-11.",
+  "translation_en": "So give the relative his right, as well as the needy and the traveler. That is best for those who desire the face [i.e., approval] of Allāh, and it is they who will be the successful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فآت ذا القربى حقه | تفسير الروم (38)",
+  "title_en": "Give the relative his right | Tafsir of Ar-Rum (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "والعفو عن زلته والمسامحة عن هفوته ... الغريب المنقطع به في غير بلده ... الفائزون بثواب اللّه الناجون من عقابه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:38, 30:39, 30:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning; to look upon Him on the Day of Resurrection, which is the ultimate aim."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فآت ذا القربى حقه: من النفقة والصدقة والبر والعفو عن زلته",
+      "en": "Give the relative his right: from support, charity and kindness to forgiving his slips",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والمسكين وابن السبيل: الغريب المنقطع به في غير بلده",
+      "en": "And the needy and the traveller: the stranger stranded far from home",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك خير للذين يريدون وجه الله: ابن كثير: النظر إليه يوم القيامة، وهو الغاية القصوى",
+      "en": "That is best for those who seek Allah's face: Ibn Kathir said, to look upon Him on the Day of Resurrection, the ultimate aim",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأولئك هم المفلحون: الفائزون بثواب الله، الناجون من عقابه",
+      "en": "It is they who will succeed: winning Allah's reward, saved from His punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

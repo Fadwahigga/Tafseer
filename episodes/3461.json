@@ -1,0 +1,60 @@
+{
+  "id": 3461,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:52",
+  "ayah_text_ar": "فَإِنَّكَ لَا تُسْمِعُ ٱلْمَوْتَىٰ وَلَا تُسْمِعُ ٱلصُّمَّ ٱلدُّعَآءَ إِذَا وَلَّوْا۟ مُدْبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:52, retrieved 2026-12-11.",
+  "translation_en": "So indeed, you will not make the dead hear, nor will you make the deaf hear the call when they turn their backs, retreating.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنك لا تسمع الموتى | تفسير الروم (52)",
+  "title_en": "You cannot make the dead hear | Tafsir of Ar-Rum (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهؤلاء لا ينفع فيهم وعظ ولا زجر ... كتوفر هذه الموانع المذكورة عن سماع الصوت الحسي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:52, 30:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "That is a matter which rests with Allah, for by His power He can make the dead hear the voices of the living if He wills."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فإنك لا تسمع الموتى ولا تسمع الصم الدعاء إذا ولوا مدبرين: لا ينفع فيهم وعظ ولا زجر",
+      "en": "You cannot make the dead hear, nor the deaf hear the call when they turn their backs: no counsel or warning helps them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فقد توفرت فيهم موانع السماع النافع كتوفرها عن سماع الصوت الحسي",
+      "en": "The barriers to beneficial hearing are complete in them, as with the barriers to hearing a sound",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وذلك إلى الله، فهو القادر على أن يسمع الأموات إذا شاء",
+      "en": "Ibn Kathir: that is up to Allah, who by His power can make the dead hear if He wills",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

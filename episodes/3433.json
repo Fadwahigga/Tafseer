@@ -1,0 +1,67 @@
+{
+  "id": 3433,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:24",
+  "ayah_text_ar": "وَمِنْ ءَايَـٰتِهِۦ يُرِيكُمُ ٱلْبَرْقَ خَوْفًا وَطَمَعًا وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مَآءً فَيُحْىِۦ بِهِ ٱلْأَرْضَ بَعْدَ مَوْتِهَآ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:24, retrieved 2026-12-11.",
+  "translation_en": "And of His signs is [that] He shows you the lightning [causing] fear and aspiration, and He sends down rain from the sky by which He brings to life the earth after its lifelessness. Indeed in that are signs for a people who use reason.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريكم البرق خوفا وطمعا | تفسير الروم (24)",
+  "title_en": "Lightning, in fear and hope | Tafsir of Ar-Rum (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويريكم قبل نزوله مقدماته من الرعد والبرق الذي يُخَاف ويُطْمَع فيه ... وأنه يحيي الموتى كما أحيا الأرض بعد موتها ... أي: لهم عقول تعقل بها ما تسمعه وتراه وتحفظه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:24, 30:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "Sometimes you fear the heavy rain and destructive thunderbolts that follow it,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن آياته يريكم البرق خوفا وطمعا: يريكم قبل نزول المطر مقدماته من الرعد والبرق",
+      "en": "Among His signs, He shows you lightning in fear and hope: showing you the thunder and lightning that come before rain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تخافون كثرة المطر والصواعق، وتطمعون في الغيث المحتاج إليه",
+      "en": "Ibn Kathir: you fear heavy rain and thunderbolts, and hope for the rain you need",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وينزل من السماء ماء فيحيي به الأرض بعد موتها: وأنه يحيي الموتى كما أحيا الأرض",
+      "en": "He sends rain from the sky, reviving the earth after its death: and He revives the dead as He revived the earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن في ذلك لآيات لقوم يعقلون: لهم عقول يستدلون بها",
+      "en": "In that are signs for people who reason: who have minds to draw conclusions",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

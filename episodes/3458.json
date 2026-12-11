@@ -1,0 +1,60 @@
+{
+  "id": 3458,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:49",
+  "ayah_text_ar": "وَإِن كَانُوا۟ مِن قَبْلِ أَن يُنَزَّلَ عَلَيْهِم مِّن قَبْلِهِۦ لَمُبْلِسِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:49, retrieved 2026-12-11.",
+  "translation_en": "Although they were, before it was sent down upon them - before that, in despair.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من قبله لمبلسين | تفسير الروم (49)",
+  "title_en": "Before it, they were in despair | Tafsir of Ar-Rum (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: آيسين قانطين لتأخر وقت مجيئه ... فلما نزل في تلك الحال صار له موقع عظيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:48, 30:49, 30:50, 30:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "When it came to them, it came at the time of greatest need,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن كانوا من قبل أن ينزل عليهم من قبله لمبلسين: آيسين قانطين لتأخر مجيئه",
+      "en": "Though before it was sent down they were in despair: hopeless, as it came late",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلما نزل في تلك الحال صار له موقع عظيم وفرح",
+      "en": "So when it came in that state, it meant a great deal to them and brought joy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جاءهم على فاقة، بعد أن أجدبت أرضهم، فاهتزت وربت",
+      "en": "Ibn Kathir: it came at their time of need, after their land had dried, and it stirred to life",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

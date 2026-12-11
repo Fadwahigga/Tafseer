@@ -1,0 +1,67 @@
+{
+  "id": 3448,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:39",
+  "ayah_text_ar": "وَمَآ ءَاتَيْتُم مِّن رِّبًا لِّيَرْبُوَا۟ فِىٓ أَمْوَٰلِ ٱلنَّاسِ فَلَا يَرْبُوا۟ عِندَ ٱللَّهِ ۖ وَمَآ ءَاتَيْتُم مِّن زَكَوٰةٍ تُرِيدُونَ وَجْهَ ٱللَّهِ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُضْعِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:39, retrieved 2026-12-11.",
+  "translation_en": "And whatever you give for interest [i.e., advantage] to increase within the wealth of people will not increase with Allāh. But what you give in zakāh, desiring the face [i.e., approval] of Allāh - those are the multipliers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأولئك هم المضعفون | تفسير الروم (39)",
+  "title_en": "They are the multipliers | Tafsir of Ar-Rum (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهذا العمل لا يربو أجره عند اللّه لكونه معدوم الشرط الذي هو الإخلاص ... ويربيها اللّه لهم حتى تكون شيئا كثيرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:38, 30:39, 30:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "This means, that which is given as a gift to others in the hope that they will give back more than they were given. ... until the date becomes the size of Mount Uhud."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما آتيتم من ربا ليربو في أموال الناس فلا يربو عند الله: ابن كثير: الهدية يرجو صاحبها أن يرد عليه أكثر منها",
+      "en": "What you give to increase in people's wealth does not increase with Allah: Ibn Kathir said, a gift given in hope of getting more back",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهذا لا يربو أجره عند الله لفقد شرط الإخلاص",
+      "en": "Its reward does not grow with Allah, lacking the condition of sincerity",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما آتيتم من زكاة تريدون وجه الله فأولئك هم المضعفون: يربيها الله لهم حتى تكون كثيرا",
+      "en": "What you give in zakah seeking Allah's face, they are the multipliers: Allah grows it for them until it becomes much",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: من تصدق بعدل تمرة من كسب طيب، يربيها الله كما يربي أحدكم فلوه حتى تكون مثل أحد",
+      "en": "In the Sahih: whoever gives a date's worth from lawful earnings, Allah grows it as you raise a foal, until it is like Mount Uhud",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3456,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:47",
+  "ayah_text_ar": "وَلَقَدْ أَرْسَلْنَا مِن قَبْلِكَ رُسُلًا إِلَىٰ قَوْمِهِمْ فَجَآءُوهُم بِٱلْبَيِّنَـٰتِ فَٱنتَقَمْنَا مِنَ ٱلَّذِينَ أَجْرَمُوا۟ ۖ وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:47, retrieved 2026-12-11.",
+  "translation_en": "And We have already sent messengers before you to their peoples, and they came to them with clear evidences; then We took retribution from those who committed crimes, and incumbent upon Us was support of the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكان حقا علينا نصر المؤمنين | تفسير الروم (47)",
+  "title_en": "Helping the believers is a right upon Us | Tafsir of Ar-Rum (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أوجبنا ذلك على أنفسنا وجعلناه من جملة الحقوق المتعينة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:46, 30:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "These are words of consolation from Allah to His servant and Messenger Muhammad ... No Muslim man defends the honor of his brother except that there would be a right upon Allah to defend him from the fire of Hell on the Day of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد أرسلنا من قبلك رسلا إلى قومهم فجاءوهم بالبينات: ابن كثير: تسلية للنبي، فقد كذبت الرسل قبله",
+      "en": "We sent messengers before you to their peoples with clear proofs: Ibn Kathir said, a consolation to the Prophet; messengers before him were denied too",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فانتقمنا من الذين أجرموا وكان حقا علينا نصر المؤمنين: أوجبه على نفسه ووعدهم به، فلا بد من وقوعه",
+      "en": "We took retribution on the criminals, and helping the believers was a right upon Us: He made it binding on Himself, so it must happen",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعن أبي الدرداء: ما من مسلم يرد عن عرض أخيه إلا كان حقا على الله أن يرد عنه نار جهنم، ثم تلا هذه الآية",
+      "en": "Abu ad Darda reported: no Muslim defends his brother's honour but Allah takes it upon Himself to shield him from Hell; then he recited this verse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3445,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:36",
+  "ayah_text_ar": "وَإِذَآ أَذَقْنَا ٱلنَّاسَ رَحْمَةً فَرِحُوا۟ بِهَا ۖ وَإِن تُصِبْهُمْ سَيِّئَةٌۢ بِمَا قَدَّمَتْ أَيْدِيهِمْ إِذَا هُمْ يَقْنَطُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:36, retrieved 2026-12-11.",
+  "translation_en": "And when We let the people taste mercy, they rejoice therein, but if evil afflicts them for what their hands have put forth, immediately they despair.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا هم يقنطون | تفسير الروم (36)",
+  "title_en": "They fall into despair | Tafsir of Ar-Rum (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "فرحوا بذلك فرح بطر، لا فرح شكر ... ييأسون من زوال ذلك الفقر والمرض ونحوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:33, 30:34, 30:35, 30:36, 30:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "How wonderful is the affair of the believer."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا أذقنا الناس رحمة فرحوا بها: فرح بطر لا فرح شكر",
+      "en": "When We give people a taste of mercy, they rejoice in it: the joy of arrogance, not of thanks",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن تصبهم سيئة بما قدمت أيديهم إذا هم يقنطون: ييأسون من زوال الفقر والمرض",
+      "en": "If harm strikes them for what their hands sent ahead, they despair: losing hope that poverty or illness will lift",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: عجبا لأمر المؤمن، إن أصابته سراء شكر فكان خيرا له، وإن أصابته ضراء صبر فكان خيرا له",
+      "en": "In the Sahih: how wonderful is the believer's affair: if good comes he gives thanks, and that is good for him; if harm comes he is patient, and that is good for him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

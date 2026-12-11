@@ -1,0 +1,60 @@
+{
+  "id": 3462,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:53",
+  "ayah_text_ar": "وَمَآ أَنتَ بِهَـٰدِ ٱلْعُمْىِ عَن ضَلَـٰلَتِهِمْ ۖ إِن تُسْمِعُ إِلَّا مَن يُؤْمِنُ بِـَٔايَـٰتِنَا فَهُم مُّسْلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:53, retrieved 2026-12-11.",
+  "translation_en": "And you cannot guide the blind away from their error. You will only make hear those who believe in Our verses so they are Muslims [in submission to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن تسمع إلا من يؤمن بآياتنا | تفسير الروم (53)",
+  "title_en": "Only believers will hear | Tafsir of Ar-Rum (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأنهم لا يقبلون الإبصار بسبب عماهم ... لأن معهم الداعي القوي لقبول النصائح والمواعظ"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:52, 30:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "These are the ones who will listen to the truth and follow it;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أنت بهادي العمي عن ضلالتهم: لأنهم لا يقبلون الإبصار",
+      "en": "You cannot guide the blind from their error: for they do not accept sight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن تسمع إلا من يؤمن بآياتنا فهم مسلمون: معهم الداعي القوي لقبول المواعظ",
+      "en": "You will only make hear those who believe in Our signs and submit: they have a strong drive to accept counsel",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الخاضعون المستجيبون المطيعون، يسمعون الحق ويتبعونه",
+      "en": "Ibn Kathir: those who are humble, respond and obey; they hear the truth and follow it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3438,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:29",
+  "ayah_text_ar": "بَلِ ٱتَّبَعَ ٱلَّذِينَ ظَلَمُوٓا۟ أَهْوَآءَهُم بِغَيْرِ عِلْمٍ ۖ فَمَن يَهْدِى مَنْ أَضَلَّ ٱللَّهُ ۖ وَمَا لَهُم مِّن نَّـٰصِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:29, retrieved 2026-12-11.",
+  "translation_en": "But those who wrong follow their [own] desires without knowledge. Then who can guide one whom Allāh has sent astray? And for them there are no helpers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل اتبع الذين ظلموا أهواءهم | تفسير الروم (29)",
+  "title_en": "The wrongdoers follow their desires | Tafsir of Ar-Rum (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "بغير علم دلهم عليه ولا برهان قادهم إليه ... فإن اللّه تعالى أضلهم بظلمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:28, 30:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "for what He wills, happens and what He does not will, does not happen."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بل اتبع الذين ظلموا أهواءهم بغير علم: بلا علم دلهم ولا برهان قادهم",
+      "en": "Rather the wrongdoers follow their desires without knowledge: with no knowledge to guide them and no proof to lead them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن يهدي من أضل الله: أضلهم بظلمهم، ولا أحد ينازعه في ملكه",
+      "en": "Who can guide one whom Allah sent astray? He sent them astray for their wrong, and none contests His dominion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما لهم من ناصرين: ابن كثير: لا منقذ لهم من بأس الله، فما شاء كان وما لم يشأ لم يكن",
+      "en": "They will have no helpers: Ibn Kathir said, none can save them from Allah's might; what He wills happens and what He does not will does not",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
