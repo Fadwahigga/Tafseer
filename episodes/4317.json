@@ -1,0 +1,67 @@
+{
+  "id": 4317,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:45",
+  "ayah_text_ar": "وَتَرَىٰهُمْ يُعْرَضُونَ عَلَيْهَا خَـٰشِعِينَ مِنَ ٱلذُّلِّ يَنظُرُونَ مِن طَرْفٍ خَفِىٍّ ۗ وَقَالَ ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ ٱلْخَـٰسِرِينَ ٱلَّذِينَ خَسِرُوٓا۟ أَنفُسَهُمْ وَأَهْلِيهِمْ يَوْمَ ٱلْقِيَـٰمَةِ ۗ أَلَآ إِنَّ ٱلظَّـٰلِمِينَ فِى عَذَابٍ مُّقِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:45, retrieved 2026-12-11.",
+  "translation_en": "And you will see them being exposed to it [i.e., the Fire], humbled from humiliation, looking from [behind] a covert glance. And those who had believed will say, \"Indeed, the [true] losers are the ones who lost themselves and their families on the Day of Resurrection. Unquestionably, the wrongdoers are in an enduring punishment.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خاشعين من الذل | تفسير الشورى (45)",
+  "title_en": "Humbled by disgrace | Tafsir of Ash-Shuraa (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ترى أجسامهم خاشعة للذل الذي في قلوبهم ... أي: ينظرون إلى النار مسارقة وشزرا، من هيبتها وخوفها ... حيث فوتوا أنفسهم جزيل الثواب ... منغمرين لا يخرجون منه أبدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:44, 42:45, 42:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "In a humiliated manner. ... they will steal glances at it, because they will be afraid of it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وتراهم يعرضون على النار خاشعين: أجسامهم خاشعة للذل الذي في قلوبهم",
+      "en": "You see them exposed to the Fire, humbled: their bodies bowed by the disgrace in their hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ينظرون من طرف خفي: ينظرون إلى النار مسارقة من هيبتها وخوفها",
+      "en": "Looking with a stealthy glance: stealing looks at the Fire out of awe and fear of it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الخاسرين: فوتوا أنفسهم الثواب وفرق بينهم وبين أهليهم، والظالمون في عذاب مقيم لا يخرجون منه",
+      "en": "The losers: they lost the reward and were parted from their families; the wrongdoers are in lasting torment, never leaving",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: ذليلين، يسارقون النظر إليها خوفا منها",
+      "en": "Ibn Kathir: Mujahid said: humiliated; they steal glances at it out of fear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

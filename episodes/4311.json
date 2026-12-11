@@ -1,0 +1,67 @@
+{
+  "id": 4311,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:39",
+  "ayah_text_ar": "وَٱلَّذِينَ إِذَآ أَصَابَهُمُ ٱلْبَغْىُ هُمْ يَنتَصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:39, retrieved 2026-12-11.",
+  "translation_en": "And those who, when tyranny strikes them, they retaliate [in a just manner].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا أصابهم البغي هم ينتصرون | تفسير الشورى (39)",
+  "title_en": "They defend themselves | Tafsir of Ash-Shuraa (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "لقوتهم وعزتهم، ولم يكونوا أذلاء عاجزين عن الانتصار ... فهذه خصال الكمال قد جمعوها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:36, 42:37, 42:38, 42:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "they prefer to forgive, as when Yusuf, peace be upon him, said to his brothers: ... forgave the eighty people who intended to do him harm during the year of Al-Hudaybiyah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين إذا أصابهم البغي من أعدائهم هم ينتصرون لقوتهم وعزتهم، لا أذلاء عاجزين",
+      "en": "Those who, when wronged by enemies, defend themselves by their strength and honour, not humiliated or helpless",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهذه خصال الكمال قد جمعوها: الإيمان والتوكل واجتناب الكبائر والصلاة والإنفاق والشورى والقوة",
+      "en": "They gathered the traits of perfection: faith, reliance, shunning major sins, prayer, spending, consultation and strength",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قادرون على الانتصار، ومع ذلك يؤثرون العفو، كيوسف إذ قال: لا تثريب عليكم اليوم",
+      "en": "Ibn Kathir: able to retaliate, yet they prefer to forgive, like Yusuf saying: no blame on you today",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعفا الرسول عن الثمانين الذين أرادوا به السوء عام الحديبية، وقد قدر عليهم",
+      "en": "The Messenger forgave the eighty who intended him harm in the year of Al-Hudaybiyah, when he had overpowered them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4314,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:42",
+  "ayah_text_ar": "إِنَّمَا ٱلسَّبِيلُ عَلَى ٱلَّذِينَ يَظْلِمُونَ ٱلنَّاسَ وَيَبْغُونَ فِى ٱلْأَرْضِ بِغَيْرِ ٱلْحَقِّ ۚ أُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:42, retrieved 2026-12-11.",
+  "translation_en": "The cause is only against the ones who wrong the people and tyrannize upon the earth without right. Those will have a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما السبيل على الذين يظلمون الناس | تفسير الشورى (42)",
+  "title_en": "Blame lies on the oppressors | Tafsir of Ash-Shuraa (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/42:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 42:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إنما تتوجه الحجة بالعقوبة الشرعية ... وهذا شامل للظلم والبغي على الناس، في دمائهم وأموالهم وأعراضهم ... أي: موجع للقلوب والأبدان، بحسب ظلمهم وبغيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:40, 42:41, 42:42, 42:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "those who initiate wrongful actions against others ... the one who initiated the wrongful action is to blame, unless the one who was wronged oversteps the mark in retaliation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما السبيل: تتوجه الحجة بالعقوبة الشرعية على الذين يظلمون الناس",
+      "en": "The way of blame: the case for lawful punishment is only against those who wrong people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا شامل للظلم والبغي على الناس في دمائهم وأموالهم وأعراضهم",
+      "en": "This covers wrong and aggression against people in their lives, wealth and honour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك لهم عذاب أليم: موجع للقلوب والأبدان بحسب ظلمهم",
+      "en": "Theirs is a painful punishment: hurting hearts and bodies according to their wrongdoing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الذين يبدؤون بالظلم، وفي الحديث الصحيح: المستبان ما قالا فعلى البادئ ما لم يعتد المظلوم",
+      "en": "Ibn Kathir: those who start the wrong; in the sound hadith: when two trade insults, the blame is on the one who began, unless the wronged oversteps",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

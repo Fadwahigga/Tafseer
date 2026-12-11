@@ -1,0 +1,67 @@
+{
+  "id": 4306,
+  "surah": 42,
+  "surah_name_ar": "الشورى",
+  "surah_name_en": "Ash-Shuraa",
+  "ayahs": "42:34",
+  "ayah_text_ar": "أَوْ يُوبِقْهُنَّ بِمَا كَسَبُوا۟ وَيَعْفُ عَن كَثِيرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 42:34, retrieved 2026-12-11.",
+  "translation_en": "Or He could destroy them for what they earned; but He pardons much.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أو يوبقهن بما كسبوا | تفسير الشورى (34)",
+  "title_en": "Or He could wreck them | Tafsir of Ash-Shuraa (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/42:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 42:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "أو يهلكِ السفن بالغرق بسبب ذنوب أهلها ... ويعفُ عن كثير من الذنوب فلا يعاقب عليها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/42:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:32, 42:33, 42:34, 42:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "if He were to punish them for all of their sins, He would destroy everyone who sails on the sea. ... He sends the wind according to their needs, just as He sends rain that is sufficient."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أو يوبقهن: يهلك السفن بالغرق بسبب ذنوب أهلها",
+      "en": "Or He could wreck them: destroying the ships by drowning because of their people's sins",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ويعف عن كثير من الذنوب فلا يعاقب عليها",
+      "en": "And He pardons much of the sins, not punishing them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو عاقبهم بكل ذنوبهم لأهلك كل من ركب البحر",
+      "en": "Ibn Kathir: had He punished them for all their sins, He would destroy all who sail the sea",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولكنه برحمته يرسل الريح بقدر حاجتهم، كما ينزل المطر بقدر الكفاية",
+      "en": "But by His mercy He sends wind as they need, as He sends rain in sufficient measure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

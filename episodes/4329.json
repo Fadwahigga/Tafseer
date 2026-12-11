@@ -1,0 +1,60 @@
+{
+  "id": 4329,
+  "surah": 43,
+  "surah_name_ar": "الزخرف",
+  "surah_name_en": "Az-Zukhruf",
+  "ayahs": "43:4",
+  "ayah_text_ar": "وَإِنَّهُۥ فِىٓ أُمِّ ٱلْكِتَـٰبِ لَدَيْنَا لَعَلِىٌّ حَكِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 43:4, retrieved 2026-12-11.",
+  "translation_en": "And indeed it is, in the Mother of the Book with Us, exalted and full of wisdom.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنه في أم الكتاب لدينا | تفسير الزخرف (4)",
+  "title_en": "In the Mother of the Book | Tafsir of Az-Zukhruf (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/43:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 43:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "في الملأ الأعلى في أعلى الرتب وأفضلها ... أي: لعلي في قدره وشرفه ومحله ... فليس فيه حكم مخالف للحكمة والعدل والميزان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/43:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:1, 43:2, 43:3, 43:4, 43:5, 43:6, 43:7, 43:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, Al-Lawh Al-Mahfuz (the Preserved Tablet). ... so that the people of earth will respect it, venerate it and obey it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنه لدينا في الملأ الأعلى في أعلى الرتب، لعلي في قدره وشرفه",
+      "en": "It is with Us among the highest assembly, in the loftiest rank, exalted in worth and honour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حكيم: فليس فيه حكم مخالف للحكمة والعدل والميزان",
+      "en": "Full of wisdom: it holds no ruling contrary to wisdom, justice and balance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أم الكتاب اللوح المحفوظ عند ابن عباس ومجاهد، وذكر علوه ليعظمه أهل الأرض",
+      "en": "Ibn Kathir: the Mother of the Book is the Preserved Tablet, per Ibn Abbas and Mujahid; its rank is told so the people of earth revere it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
