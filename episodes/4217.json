@@ -1,0 +1,60 @@
+{
+  "id": 4217,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:84",
+  "ayah_text_ar": "فَلَمَّا رَأَوْا۟ بَأْسَنَا قَالُوٓا۟ ءَامَنَّا بِٱللَّهِ وَحْدَهُۥ وَكَفَرْنَا بِمَا كُنَّا بِهِۦ مُشْرِكِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:84, retrieved 2026-12-11.",
+  "translation_en": "And when they saw Our punishment, they said, \"We believe in Allāh alone and disbelieve in that which we used to associate with Him.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلما رأوا بأسنا قالوا آمنا | تفسير غافر (84)",
+  "title_en": "When they saw Our punishment | Tafsir of Ghafir (84)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:84/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:84",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: عذابنا، أقروا حيث لا ينفعهم الإقرار ... وتبرأنا من كل ما خالف الرسل، من علم أو عمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:84/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:82, 40:83, 40:84, 40:85",
+      "retrieved": "2026-12-11",
+      "excerpt": "but this was at the time when excuses were to no avail. This is like what Fir"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما رأوا بأسنا: عذابنا، أقروا حيث لا ينفعهم الإقرار",
+      "en": "When they saw Our might: Our punishment, they confessed when confessing no longer helped",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا آمنا بالله وحده، وكفرنا بالأصنام، وتبرأنا من كل ما خالف الرسل",
+      "en": "They said: we believe in Allah alone, reject the idols, and disown all that opposed the messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وحدوا الله حين لا تنفع المعذرة، كقول فرعون حين أدركه الغرق",
+      "en": "Ibn Kathir: they affirmed Allah's oneness when excuses were of no avail, like Pharaoh as he drowned",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

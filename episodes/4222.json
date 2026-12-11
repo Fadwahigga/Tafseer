@@ -1,0 +1,60 @@
+{
+  "id": 4222,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:4",
+  "ayah_text_ar": "بَشِيرًا وَنَذِيرًا فَأَعْرَضَ أَكْثَرُهُمْ فَهُمْ لَا يَسْمَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:4, retrieved 2026-12-11.",
+  "translation_en": "As a giver of good tidings and a warner; but most of them turn away, so they do not hear.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بشيرا ونذيرا فأعرض أكثرهم | تفسير فصلت (4)",
+  "title_en": "Glad tidings and warning | Tafsir of Fussilat (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: بشيرًا بالثواب العاجل والآجل، ونذيرًا بالعقاب العاجل والآجل ... ولكن أعرض أكثر الخلق عنه إعراض المستكبرين ... له سماع قبول وإجابة، وإن كانوا قد سمعوه سماعًا، تقوم عليهم به الحجة الشرعية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:1, 41:2, 41:3, 41:4, 41:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "most of the Quraysh did not understand anything of it at all, despite the fact that it was so clear."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بشيرا بالثواب العاجل والآجل، ونذيرا بالعقاب العاجل والآجل",
+      "en": "Bringing glad tidings of reward now and later, and warning of punishment now and later",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأعرض أكثرهم إعراض المستكبرين، فهم لا يسمعون سماع قبول، وإن سمعوه سماعا تقوم به الحجة",
+      "en": "Most turned away in arrogance; they do not hear with acceptance, though they heard enough for the proof to stand",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أكثر قريش لا يفهمون منه شيئا مع بيانه ووضوحه",
+      "en": "Ibn Kathir: most of Quraysh understood nothing of it, though it was so clear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

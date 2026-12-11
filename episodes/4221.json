@@ -1,0 +1,60 @@
+{
+  "id": 4221,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:3",
+  "ayah_text_ar": "كِتَـٰبٌ فُصِّلَتْ ءَايَـٰتُهُۥ قُرْءَانًا عَرَبِيًّا لِّقَوْمٍ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:3, retrieved 2026-12-11.",
+  "translation_en": "A Book whose verses have been detailed, an Arabic Qur’ān for a people who know,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كتاب فصلت آياته | تفسير فصلت (3)",
+  "title_en": "A Book whose verses are detailed | Tafsir of Fussilat (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فصل كل شيء من أنواعه على حدته، وهذا يستلزم البيان التام ... أي: باللغة الفصحى أكمل اللغات ... أي: لأجل أن يتبين لهم معناه، كما تبين لفظه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:1, 41:2, 41:3, 41:4, 41:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "its meanings are precise and detailed and its words are clear and not confusing. ... meaning, it is miraculous in its wording and in its meanings."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فصلت آياته: فصل كل شيء على حدته، وهذا يستلزم البيان التام وتمييز الحقائق",
+      "en": "Its verses are detailed: each matter set out on its own, requiring complete clarity and distinguishing truths",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قرآنا عربيا: باللغة الفصحى أكمل اللغات، لقوم يعلمون: ليتبين لهم معناه كما تبين لفظه",
+      "en": "An Arabic Quran: in the most eloquent, most complete language, for people who know: so its meaning is as clear to them as its words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: معانيه مفصلة وألفاظه واضحة، معجز في لفظه ومعناه",
+      "en": "Ibn Kathir: its meanings are detailed and its words clear; it is miraculous in wording and meaning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

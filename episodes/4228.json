@@ -1,0 +1,60 @@
+{
+  "id": 4228,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:10",
+  "ayah_text_ar": "وَجَعَلَ فِيهَا رَوَٰسِىَ مِن فَوْقِهَا وَبَـٰرَكَ فِيهَا وَقَدَّرَ فِيهَآ أَقْوَٰتَهَا فِىٓ أَرْبَعَةِ أَيَّامٍ سَوَآءً لِّلسَّآئِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:10, retrieved 2026-12-11.",
+  "translation_en": "And He placed on it [i.e., the earth] firmly set mountains over its surface, and He blessed it and determined therein its [creatures'] sustenance in four days without distinction - for [the information of] those who ask.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقدر فيها أقواتها | تفسير فصلت (10)",
+  "title_en": "He measured its provisions | Tafsir of Fussilat (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأن جعل فيها رواسي من فوقها، ترسيها عن الزوال والتزلزل وعدم الاستقرار ... فكمل خلقها، ودحاها، وأخرج أقواتها، وتوابع ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:9, 41:10, 41:11, 41:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "He placed in every land that which is not suited for any other land."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم دحاها في يومين، بأن جعل فيها رواسي ترسيها عن الزوال والتزلزل",
+      "en": "Then He spread it in two days, placing in it firm mountains to keep it from shifting and quaking",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكمل خلقها وأخرج أقواتها في أربعة أيام، سواء للسائلين",
+      "en": "He completed its creation and brought out its provisions in four days, equal for those who ask",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال عكرمة ومجاهد: جعل في كل أرض ما لا يصلح في غيرها",
+      "en": "Ibn Kathir: Ikrimah and Mujahid said: He placed in every land what suits no other land",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

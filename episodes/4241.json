@@ -1,0 +1,60 @@
+{
+  "id": 4241,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:23",
+  "ayah_text_ar": "وَذَٰلِكُمْ ظَنُّكُمُ ٱلَّذِى ظَنَنتُم بِرَبِّكُمْ أَرْدَىٰكُمْ فَأَصْبَحْتُم مِّنَ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:23, retrieved 2026-12-11.",
+  "translation_en": "And that was your assumption which you assumed about your Lord. It has brought you to ruin, and you have become among the losers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذلكم ظنكم الذي ظننتم بربكم أرداكم | تفسير فصلت (23)",
+  "title_en": "Your thought about your Lord ruined you | Tafsir of Fussilat (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "الظن السيئ، حيث ظننتم به، ما لا يليق بجلاله ... أي: أهلككم ... لأنفسهم وأهليهم وأديانهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:19, 41:20, 41:21, 41:22, 41:23, 41:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "your belief that Allah did not know much of what you were doing, is what has caused you to be doomed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وذلكم ظنكم الذي ظننتم بربكم: الظن السيئ بما لا يليق بجلاله أرداكم: أهلككم",
+      "en": "That thought you held about your Lord: the evil thought unworthy of His majesty ruined you: destroyed you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأصبحتم من الخاسرين لأنفسهم وأهليهم وأديانهم",
+      "en": "So you became losers of yourselves, your families and your religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اعتقادكم أن الله لا يعلم كثيرا مما تعملون هو الذي أرداكم",
+      "en": "Ibn Kathir: your belief that Allah did not know much of what you did is what doomed you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

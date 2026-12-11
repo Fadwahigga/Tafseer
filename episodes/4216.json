@@ -1,0 +1,60 @@
+{
+  "id": 4216,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:83",
+  "ayah_text_ar": "فَلَمَّا جَآءَتْهُمْ رُسُلُهُم بِٱلْبَيِّنَـٰتِ فَرِحُوا۟ بِمَا عِندَهُم مِّنَ ٱلْعِلْمِ وَحَاقَ بِهِم مَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:83, retrieved 2026-12-11.",
+  "translation_en": "And when their messengers came to them with clear proofs, they [merely] rejoiced in what they had of knowledge, but they were enveloped by what they used to ridicule.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فرحوا بما عندهم من العلم | تفسير غافر (83)",
+  "title_en": "Rejoicing in their own knowledge | Tafsir of Ghafir (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "المناقض لدين الرسل ... أن فرحهم به، يدل على شدة رضاهم به، وتمسكهم، ومعاداة الحق ... وهذا عام لجميع العلوم، التي نوقض بها، ما جاءت به الرسل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:82, 40:83, 40:84, 40:85",
+      "retrieved": "2026-12-11",
+      "excerpt": "They said, we know better than them, we will not be resurrected and we will not be punished."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاءتهم رسلهم بالبينات فرحوا بما عندهم من العلم المناقض لدين الرسل",
+      "en": "When their messengers came with clear proofs, they rejoiced in their own knowledge that contradicted the messengers' religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفرحهم به يدل على رضاهم به ومعاداة الحق، وهذا عام في كل علم عورض به ما جاءت به الرسل",
+      "en": "Their joy in it shows their contentment with it and enmity to the truth; this covers every knowledge used to oppose the messengers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: قالوا نحن أعلم منهم، لن نبعث ولن نعذب",
+      "en": "Ibn Kathir: Mujahid said: they said we know better than them; we will not be resurrected or punished",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
