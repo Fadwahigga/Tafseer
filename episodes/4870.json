@@ -1,0 +1,60 @@
+{
+  "id": 4870,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:24",
+  "ayah_text_ar": "فَقَالُوٓا۟ أَبَشَرًا مِّنَّا وَٰحِدًا نَّتَّبِعُهُۥٓ إِنَّآ إِذًا لَّفِى ضَلَـٰلٍ وَسُعُرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:24, retrieved 2026-12-11.",
+  "translation_en": "And said, \"Is it one human being among us that we should follow? Indeed, we would then be in error and madness.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أبشرا منا واحدا نتبعه | تفسير القمر (24)",
+  "title_en": "Follow one man among us? | Tafsir of Al-Qamar (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كيف نتبع بشرا، لا ملكا منا، لا من غيرنا، ممن هو أكبر عند الناس منا، ومع ذلك فهو شخص واحد ... فإنهم أنفوا أن يتبعوا رسولا من البشر، ولم يأنفوا أن يكونوا عابدين للشجر والحجر والصور."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:23, 54:24, 54:25, 54:26, 54:27, 54:28, 54:29, 54:30, 54:31, 54:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "We would have earned failure and loss if we all submitted to a man from among us."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كيف نتبع بشرا لا ملكا، منا لا من غيرنا، وهو مع ذلك شخص واحد؟",
+      "en": "How can we follow a human, not an angel, one of us, not an outsider, and a single man at that?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أنفوا أن يتبعوا رسولا من البشر، ولم يأنفوا أن يعبدوا الشجر والحجر والصور",
+      "en": "They scorned following a human messenger, yet did not scorn worshipping trees, stones and images",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قالوا: نكون قد خبنا وخسرنا إن انقدنا كلنا لرجل منا",
+      "en": "Ibn Kathir: they said: we would have failed and lost if we all submitted to a man from among us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

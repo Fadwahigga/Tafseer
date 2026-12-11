@@ -1,0 +1,67 @@
+{
+  "id": 4855,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:9",
+  "ayah_text_ar": "۞ كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ فَكَذَّبُوا۟ عَبْدَنَا وَقَالُوا۟ مَجْنُونٌ وَٱزْدُجِرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:9, retrieved 2026-12-11.",
+  "translation_en": "The people of Noah denied before them, and they denied Our servant and said, \"A madman,\" and he was repelled.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذبت قبلهم قوم نوح | تفسير القمر (9)",
+  "title_en": "Nuh's people denied | Tafsir of Al-Qamar (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "أنذرهم وخوفهم بعقوبات الأمم الماضية المكذبة للرسل ... فذكر قوم نوح، أول رسول بعثه الله إلى قوم يعبدون الأصنام ... لزعمهم أن ما هم عليه وآباؤهم من الشرك والضلال هو الذي يدل عليه العقل ... وقلبوا الحقائق الثابتة شرعا وعقلا ... وهكذا جميع أعداء الرسل، هذه حالهم مع أنبيائهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:9, 54:10, 54:11, 54:12, 54:13, 54:14, 54:15, 54:16, 54:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "He was driven out accused on account of madness. ... This was said by Ibn Zayd, and it is sound."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنذرهم بعقوبات الأمم المكذبة، فذكر قوم نوح، أول رسول بعث إلى قوم يعبدون الأصنام",
+      "en": "He warns them with the punishment of past nations who denied, starting with Nuh, the first messenger sent to idol worshippers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقالوا مجنون، زاعمين أن شركهم هو ما يدل عليه العقل، فقلبوا الحقائق",
+      "en": "They called him mad, claiming their shirk was what reason supports, turning the facts upside down",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: وازدجر: طرد متهما بالجنون، وقال ابن زيد: زجر وتوعد بالرجم، وهو صحيح",
+      "en": "Ibn Kathir: Mujahid said he was driven out as a madman; Ibn Zayd said he was rebuked and threatened with stoning, which is sound",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهكذا حال جميع أعداء الرسل مع أنبيائهم",
+      "en": "Such is the way of all the messengers' enemies with their prophets",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

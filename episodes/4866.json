@@ -1,0 +1,60 @@
+{
+  "id": 4866,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:20",
+  "ayah_text_ar": "تَنزِعُ ٱلنَّاسَ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ مُّنقَعِرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:20, retrieved 2026-12-11.",
+  "translation_en": "Extracting the people as if they were trunks of palm trees uprooted.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كأنهم أعجاز نخل منقعر | تفسير القمر (20)",
+  "title_en": "Like uprooted palm trunks | Tafsir of Al-Qamar (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "فترفعهم إلى جو السماء، ثم تدفعهم بالأرض فتهلكهم ... أي: كأن جثثهم بعد هلاكهم مثل جذوع النخل الخاوي ... فما أهون الخلق على الله إذا عصوا أمره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:18, 54:19, 54:20, 54:21, 54:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "The wind would pluck one of them and raise him high, until he could no longer be seen ... His head would be smashed and only his body would be left, headless"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ترفعهم من شدتها إلى جو السماء ثم تدفعهم بالأرض فتهلكهم",
+      "en": "Its force lifted them into the sky, then dashed them to the ground and destroyed them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كأن جثثهم جذوع النخل الخاوي، فما أهون الخلق على الله إذا عصوا أمره",
+      "en": "Their bodies were like hollow palm trunks; how little creation weighs with Allah when it defies His command",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ترفع أحدهم حتى يغيب، ثم تلقيه على رأسه فيبقى جسده بلا رأس",
+      "en": "Ibn Kathir: it lifted a man until he vanished from sight, then threw him on his head, leaving his body headless",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

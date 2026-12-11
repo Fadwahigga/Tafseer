@@ -1,0 +1,60 @@
+{
+  "id": 4872,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:26",
+  "ayah_text_ar": "سَيَعْلَمُونَ غَدًا مَّنِ ٱلْكَذَّابُ ٱلْأَشِرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:26, retrieved 2026-12-11.",
+  "translation_en": "They will know tomorrow who is the insolent liar.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سيعلمون غدا من الكذاب الأشر | تفسير القمر (26)",
+  "title_en": "They will know tomorrow | Tafsir of Al-Qamar (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:25, 54:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "سَيَرون عند نزول العذاب بهم في الدنيا ويوم القيامة مَنِ الكذاب المتجبر؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:23, 54:24, 54:25, 54:26, 54:27, 54:28, 54:29, 54:30, 54:31, 54:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "Tomorrow they will come to know who is the liar, the insolent one! ... thus warning and threatening them and delivering a sure promise to them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سيرون عند نزول العذاب في الدنيا ويوم القيامة من الكذاب المتجبر",
+      "en": "They will see, when punishment falls in this world and on the Day of Resurrection, who is the arrogant liar",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سيعلمون غدا من الكذاب الأشر",
+      "en": "Ibn Kathir: tomorrow they will come to know who is the insolent liar",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا تهديد ووعيد أكيد لهم",
+      "en": "This is a threat and a certain warning to them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

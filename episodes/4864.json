@@ -1,0 +1,60 @@
+{
+  "id": 4864,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:18",
+  "ayah_text_ar": "كَذَّبَتْ عَادٌ فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:18, retrieved 2026-12-11.",
+  "translation_en": "ʿAad denied; and how [severe] were My punishment and warning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذبت عاد | تفسير القمر (18)",
+  "title_en": "Ad denied | Tafsir of Al-Qamar (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "هي القبيلة المعروفة باليمن، أرسل الله إليهم هودا عليه السلام يدعوهم إلى توحيد الله وعبادته، فكذبوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:18, 54:19, 54:20, 54:21, 54:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "denied their Messenger, just as the people of Nuh did. ... Then, how was My torment and My warnings"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عاد القبيلة المعروفة باليمن، أرسل الله إليهم هودا يدعوهم إلى توحيده فكذبوه",
+      "en": "Ad, the well known tribe in Yemen: Allah sent them Hud to call them to His Oneness, and they denied him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذبوا رسولهم كما كذب قوم نوح",
+      "en": "Ibn Kathir: they denied their messenger, just as the people of Nuh did",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكيف كان عذابي ونذر",
+      "en": "Then how was My punishment and My warning?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

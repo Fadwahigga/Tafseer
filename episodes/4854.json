@@ -1,0 +1,60 @@
+{
+  "id": 4854,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:8",
+  "ayah_text_ar": "مُّهْطِعِينَ إِلَى ٱلدَّاعِ ۖ يَقُولُ ٱلْكَـٰفِرُونَ هَـٰذَا يَوْمٌ عَسِرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:8, retrieved 2026-12-11.",
+  "translation_en": "Racing ahead toward the Caller. The disbelievers will say, \"This is a difficult Day.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا يوم عسر | تفسير القمر (8)",
+  "title_en": "A hard Day | Tafsir of Al-Qamar (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: مسرعين لإجابة النداء الداعي ... فيلبون دعوته، ويسرعون إلى إجابته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:6, 54:7, 54:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "without being able to hesitate or slow down ... this is a hard, terrible, horrifying and distressful Day"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مسرعين لإجابة الداعي، يلبون دعوته إلى موقف القيامة",
+      "en": "Hurrying to answer the caller, responding to his call to the standing of Resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يستطيعون التأخر ولا الإبطاء",
+      "en": "Ibn Kathir: unable to hesitate or slow down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يقول الكافرون: هذا يوم صعب شديد مفزع",
+      "en": "The disbelievers say: this is a hard, terrible, terrifying Day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

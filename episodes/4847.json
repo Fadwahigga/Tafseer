@@ -1,0 +1,74 @@
+{
+  "id": 4847,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:1",
+  "ayah_text_ar": " ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:1, retrieved 2026-12-11.",
+  "translation_en": "The Hour has come near, and the moon has split [in two].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اقتربت الساعة وانشق القمر | تفسير القمر (1)",
+  "title_en": "The moon split | Tafsir of Al-Qamar (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى أن الساعة وهي القيامة اقتربت وآن أوانها ... غير مستعدين لنزولها ... أشار صلى الله عليه وسلم إلى القمر بإذن الله تعالى، فانشق فلقتين، فلقة على جبل أبي قبيس، وفلقة على جبل قعيقعان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:1, 54:2, 54:3, 54:4, 54:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "according to the authentic Mutawatir Hadiths the scholars agree that the moon was cleft asunder during the lifetime of the Prophet ... and he showed them the splitting of the moon into two parts, until they saw (the mount of) Hira ... This Hadith is recorded in the Two Sahihs with various chains of narration. ... I was sent like this with the Last Hour. ... he pointed with his middle and index finger. The Two Sahihs also recorded this Hadith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الساعة اقتربت وآن أوانها، والمكذبون غير مستعدين لنزولها",
+      "en": "The Hour has drawn near and its time has come, yet the deniers are unprepared for it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لما طلبوا آية أشار النبي إلى القمر بإذن الله فانشق فلقتين: فلقة على أبي قبيس وفلقة على قعيقعان",
+      "en": "When they asked for a sign, the Prophet pointed to the moon by Allah's leave and it split in two: one half over Abu Qubays, the other over Qu'ayqi'an",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انشق القمر في زمن النبي، ثبت ذلك بالأحاديث المتواترة الصحيحة",
+      "en": "Ibn Kathir: the moon split in the Prophet's lifetime, established by authentic hadiths reported by many",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين عن أنس: سأل أهل مكة آية، فأراهم انشقاق القمر حتى رأوا حراء بينهما",
+      "en": "In the two Sahihs, Anas said the people of Makkah asked for a sign, and he showed them the moon split until they saw Hira between the halves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: بعثت أنا والساعة هكذا، وأشار بالسبابة والوسطى",
+      "en": "In the two Sahihs: I was sent with the Hour like this, pointing with his index and middle fingers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4861,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:15",
+  "ayah_text_ar": "وَلَقَد تَّرَكْنَـٰهَآ ءَايَةً فَهَلْ مِن مُّدَّكِرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:15, retrieved 2026-12-11.",
+  "translation_en": "And We left it as a sign, so is there any who will remember?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد تركناها آية | تفسير القمر (15)",
+  "title_en": "Left as a sign | Tafsir of Al-Qamar (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ولقد تركنا قصة نوح مع قومه آية يتذكر بها المتذكرون ... أو أن الضمير يعود إلى السفينة وجنسها ... ثم أبقى الله تعالى صنعتها وجنسها بين الناس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:9, 54:10, 54:11, 54:12, 54:13, 54:14, 54:15, 54:16, 54:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "it appears that the meaning here is that Allah kept ships as a sign. ... Al-Bukhari collected a similar Hadith from"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تركنا قصة نوح مع قومه آية يتذكر بها المتذكرون",
+      "en": "We left the story of Nuh and his people as a sign for those who would take heed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أو الضمير للسفينة: أبقى الله صنعتها وجنسها بين الناس دليلا على رحمته",
+      "en": "Or it refers to the ship: Allah kept its craft and kind among people as a sign of His mercy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الظاهر أن الله أبقى جنس السفن آية",
+      "en": "Ibn Kathir: the apparent meaning is that Allah kept ships as a sign",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري عن ابن مسعود: قرأها على النبي فقال له النبي: فهل من مدكر",
+      "en": "In al-Bukhari, Ibn Mas'ud recited it to the Prophet, who taught him: fa hal min muddakir",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
