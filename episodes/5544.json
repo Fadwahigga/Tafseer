@@ -1,0 +1,60 @@
+{
+  "id": 5544,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:49",
+  "ayah_text_ar": "فَمَا لَهُمْ عَنِ ٱلتَّذْكِرَةِ مُعْرِضِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:49, retrieved 2026-12-12.",
+  "translation_en": "Then what is [the matter] with them that they are, from the reminder, turning away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عن التذكرة معرضين | تفسير المدثر (49)",
+  "title_en": "Turning from the reminder | Tafsir of Al-Muddaththir (49)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:49/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:49, 74:50, 74:51",
+      "retrieved": "2026-12-12",
+      "excerpt": "فما لهؤلاء المشركين عن القرآن وما فيه من المواعظ منصرفين؟ ... كأنهم حمر وحشية شديدة النِّفار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "what is wrong with these disbelievers who are turning away from what you are calling them to and reminding them of"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فما لهؤلاء المشركين عن القرآن وما فيه من المواعظ منصرفين؟",
+      "en": "What is wrong with these idolaters, turning away from the Quran and its admonitions?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ما لهؤلاء الكفرة معرضين عما تدعوهم إليه وتذكرهم به؟",
+      "en": "Ibn Kathir: what is wrong with these disbelievers, turning from what you call them to and remind them of?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كأنهم حمر وحشية شديدة النفار",
+      "en": "As if they were wild donkeys, fleeing hard",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

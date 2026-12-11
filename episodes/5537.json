@@ -1,0 +1,60 @@
+{
+  "id": 5537,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:42",
+  "ayah_text_ar": "مَا سَلَكَكُمْ فِى سَقَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:42, retrieved 2026-12-12.",
+  "translation_en": "[And asking them], \"What put you into Saqar?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما سلككم في سقر | تفسير المدثر (42)",
+  "title_en": "What put you in Saqar? | Tafsir of Al-Muddaththir (42)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:42/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "ما الذي أدخلكم جهنم، وجعلكم تذوقون سعيرها؟ ... يسأل بعضهم بعضًا عن الكافرين الذين أجرموا في حق أنفسهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "they will ask the criminals, who will be in the lowest levels"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسألونهم: ما الذي أدخلكم جهنم، وجعلكم تذوقون سعيرها؟",
+      "en": "They ask them: what brought you into Hell and made you taste its blaze?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "يسأل بعضهم بعضا عن الكافرين الذين أجرموا في حق أنفسهم",
+      "en": "They ask one another about the disbelievers who wronged their own souls",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يسأل أهل الغرفات أهل الدركات",
+      "en": "Ibn Kathir: the people of the lofty rooms ask those in the lowest levels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

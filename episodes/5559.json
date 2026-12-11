@@ -1,0 +1,60 @@
+{
+  "id": 5559,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:8",
+  "ayah_text_ar": "وَخَسَفَ ٱلْقَمَرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:8, retrieved 2026-12-12.",
+  "translation_en": "And the moon darkens.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وخسف القمر | تفسير القيامة (8)",
+  "title_en": "The moon eclipsed | Tafsir of Al-Qiyamah (8)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:8/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "وذهب نور القمر ... فإذا تحيَّر البصر ودُهش فزعًا مما رأى من أهوال يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, its light will go away."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وذهب نور القمر",
+      "en": "The moon's light goes",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي ذهب ضوؤه",
+      "en": "Ibn Kathir: that is, its light goes away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إذا تحير البصر ودهش فزعا مما رأى من أهوال يوم القيامة",
+      "en": "When the sight is bewildered and stunned with fear at the terrors of the Day of Resurrection",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

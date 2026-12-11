@@ -1,0 +1,60 @@
+{
+  "id": 5540,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:45",
+  "ayah_text_ar": "وَكُنَّا نَخُوضُ مَعَ ٱلْخَآئِضِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:45, retrieved 2026-12-12.",
+  "translation_en": "And we used to enter into vain discourse with those who engaged [in it],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكنا نخوض مع الخائضين | تفسير المدثر (45)",
+  "title_en": "Vain talk with the vain | Tafsir of Al-Muddaththir (45)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:45/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "وكنا نتحدث بالباطل مع أهل الغَواية والضلالة ... ولم نكن نتصدق ونحسن للفقراء والمساكين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "we used to speak about what we had no knowledge of. ... It means that every time someone went astray we would go astray with them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كنا نتحدث بالباطل مع أهل الغواية والضلالة",
+      "en": "We used to talk falsehood with the people of error and misguidance",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نتكلم فيما لا نعلم، وقال قتادة: كلما غوى غاو غوينا معه",
+      "en": "Ibn Kathir: we spoke of what we did not know; Qatadah said: whenever someone went astray we went astray with him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولم نكن نتصدق ونحسن للفقراء والمساكين",
+      "en": "We did not give charity or do good to the poor and needy",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

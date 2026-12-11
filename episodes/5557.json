@@ -1,0 +1,60 @@
+{
+  "id": 5557,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:6",
+  "ayah_text_ar": "يَسْـَٔلُ أَيَّانَ يَوْمُ ٱلْقِيَـٰمَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:6, retrieved 2026-12-12.",
+  "translation_en": "He asks, \"When is the Day of Resurrection?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيان يوم القيامة | تفسير القيامة (6)",
+  "title_en": "When is the Day? | Tafsir of Al-Qiyamah (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:5, 75:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "بل ينكر الإنسان البعث، يريد أن يبقى على الفجور فيما يستقبل من أيام عمره ... يسأل هذا الكافر مستبعدًا قيام الساعة: متى يكون يوم القيامة؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "His question is only a question of denying its occurrence, and rejecting its existence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينكر الإنسان البعث، يريد أن يبقى على الفجور فيما يستقبل من عمره",
+      "en": "Man denies the resurrection, wanting to remain in sin for the rest of his life",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سؤاله سؤال استبعاد لوقوعه وتكذيب لوجوده",
+      "en": "Ibn Kathir: his question only denies it will happen and rejects its existence",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يسأل هذا الكافر مستبعدا قيام الساعة: متى يكون يوم القيامة؟",
+      "en": "This disbeliever asks, thinking the Hour far fetched: when will the Day of Resurrection be?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5550,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:55",
+  "ayah_text_ar": "فَمَن شَآءَ ذَكَرَهُۥ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:55, retrieved 2026-12-12.",
+  "translation_en": "Then whoever wills will remember it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن شاء ذكره | تفسير المدثر (55)",
+  "title_en": "Whoever wills remembers | Tafsir of Al-Muddaththir (55)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:55/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:54, 74:55, 74:56",
+      "retrieved": "2026-12-12",
+      "excerpt": "حقًّا أنَّ القرآن موعظة بليغة كافية لاتِّعاظهم، فمن أراد الاتعاظ اتعظ بما فيه وانتفع بهداه ... وما يتعظون به إلا أن يشاء الله لهم الهدى."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "So, whosoever wills receives admonition (from it)! And they will not receive admonition unless Allah wills"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حقا إن القرآن موعظة بليغة كافية، فمن أراد الاتعاظ اتعظ بما فيه وانتفع بهداه",
+      "en": "Truly the Quran is an eloquent, sufficient admonition; whoever wishes takes heed of it and benefits from its guidance",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فمن شاء ذكره، ولا يذكرون إلا أن يشاء الله",
+      "en": "Ibn Kathir: whoever wills receives admonition, and they will not unless Allah wills",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يتعظون به إلا أن يشاء الله لهم الهدى",
+      "en": "They do not take heed unless Allah wills guidance for them",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

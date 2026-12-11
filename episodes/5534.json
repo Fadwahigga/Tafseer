@@ -1,0 +1,60 @@
+{
+  "id": 5534,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:39",
+  "ayah_text_ar": "إِلَّآ أَصْحَـٰبَ ٱلْيَمِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:39, retrieved 2026-12-12.",
+  "translation_en": "Except the companions of the right,.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا أصحاب اليمين | تفسير المدثر (39)",
+  "title_en": "Except those on the right | Tafsir of Al-Muddaththir (39)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:39/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "إلا المسلمين المخلصين أصحاب اليمين الذين فكُّوا رقابهم بالطاعة ... محبوسة مرهونة بكسبها، لا تُفَكُّ حتى تؤدي ما عليها من الحقوق والعقوبات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "Except those on the Right.) For verily, they will be"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا المسلمين المخلصين أصحاب اليمين الذين فكوا رقابهم بالطاعة",
+      "en": "Except the sincere Muslims, the companions of the right, who freed their necks by obedience",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "كل نفس محبوسة مرهونة بكسبها، لا تفك حتى تؤدي ما عليها",
+      "en": "Every soul is held, pledged for what it earned, not released until it pays what it owes",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إلا أصحاب اليمين، فإنهم في جنات",
+      "en": "Ibn Kathir: except those on the right, for they will be in gardens",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

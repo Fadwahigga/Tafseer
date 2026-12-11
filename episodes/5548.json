@@ -1,0 +1,60 @@
+{
+  "id": 5548,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:53",
+  "ayah_text_ar": "كَلَّا ۖ بَل لَّا يَخَافُونَ ٱلْـَٔاخِرَةَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:53, retrieved 2026-12-12.",
+  "translation_en": "No! But they do not fear the Hereafter.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل لا يخافون الآخرة | تفسير المدثر (53)",
+  "title_en": "They fear not the Hereafter | Tafsir of Al-Muddaththir (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:53",
+      "retrieved": "2026-12-12",
+      "excerpt": "أن نعطيهم ما طلبوا، وهم ما قصدوا بذلك إلا التعجيز ... فلو كانوا يخافونها لما جرى منهم ما جرى."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "they were only corrupted by their lack of faith in it and their rejection of its occurrence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كلا أن نعطيهم ما طلبوا، فما قصدوا إلا التعجيز",
+      "en": "No, We will not give what they asked; they only meant to challenge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلو كانوا يخافون الآخرة لما جرى منهم ما جرى",
+      "en": "Had they feared the Hereafter, they would not have done what they did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنما أفسدهم عدم إيمانهم بها وتكذيبهم بوقوعها",
+      "en": "Ibn Kathir: what corrupted them was their lack of faith in it and their denial that it will come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

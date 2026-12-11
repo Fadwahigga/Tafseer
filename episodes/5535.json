@@ -1,0 +1,60 @@
+{
+  "id": 5535,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:40",
+  "ayah_text_ar": "فِى جَنَّـٰتٍ يَتَسَآءَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:40, retrieved 2026-12-12.",
+  "translation_en": "[Who will be] in gardens, questioning each other",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في جنات يتساءلون | تفسير المدثر (40)",
+  "title_en": "In gardens, asking | Tafsir of Al-Muddaththir (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: في جنات قد حصل لهم بها جميع مطلوباتهم، وتمت لهم الراحة والطمأنينة، حتى أقبلوا يتساءلون ... وتمت لهم الراحة والطمأنينة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:38, 74:39, 74:40, 74:41, 74:42, 74:43, 74:44, 74:45, 74:46, 74:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "while they are in lofty rooms they will ask the criminals, who will be in the lowest levels"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في جنات حصلت لهم فيها مطلوباتهم وتمت لهم الراحة، حتى أقبلوا يتساءلون",
+      "en": "In gardens where all their wishes are met and their rest complete, they turn to asking one another",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهم في الغرفات يسألون المجرمين وهم في الدركات",
+      "en": "Ibn Kathir: from lofty rooms they ask the criminals in the lowest levels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هم في جنات قد تمت لهم فيها الطمأنينة",
+      "en": "In gardens where their peace is complete",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

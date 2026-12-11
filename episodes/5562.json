@@ -1,0 +1,60 @@
+{
+  "id": 5562,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:11",
+  "ayah_text_ar": "كَلَّا لَا وَزَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:11, retrieved 2026-12-12.",
+  "translation_en": "No! There is no refuge.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلا لا وزر | تفسير القيامة (11)",
+  "title_en": "No refuge | Tafsir of Al-Qiyamah (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "لا ملجأ لك ولا منجى."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "There will be no salvation. ... there will be no place for you to seek shelter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا ملجأ لك ولا منجى",
+      "en": "There is no refuge for you and no rescue",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن مسعود وابن عباس وسعيد بن جبير وغيرهم: لا نجاة",
+      "en": "Ibn Kathir: Ibn Mas'ud, Ibn Abbas, Sa'id ibn Jubayr and others said: no salvation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: ما لكم من ملجأ يومئذ، أي لا مكان تتحصنون فيه",
+      "en": "As He said: you will have no refuge that Day, no place to take shelter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

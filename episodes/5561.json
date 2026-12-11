@@ -1,0 +1,60 @@
+{
+  "id": 5561,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:10",
+  "ayah_text_ar": "يَقُولُ ٱلْإِنسَـٰنُ يَوْمَئِذٍ أَيْنَ ٱلْمَفَرُّ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:10, retrieved 2026-12-12.",
+  "translation_en": "Man will say on that Day, \"Where is the [place of] escape?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أين المفر | تفسير القيامة (10)",
+  "title_en": "Where to flee? | Tafsir of Al-Qiyamah (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/75:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "حين يرى تلك القلاقل المزعجات ... أي: أين الخلاص والفكاك مما طرقنا وأصابنا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "the human will see these horrors on the Day of Judgement and he will want to flee. ... This means, where is the escape or refuge"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حين يرى تلك القلاقل المزعجات يقول: أين الخلاص والفكاك مما أصابنا؟",
+      "en": "Seeing those alarming upheavals he says: where is release and escape from what has struck us?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرى هذه الأهوال فيريد الفرار، فيقول: أين المهرب والملجأ؟",
+      "en": "Ibn Kathir: he sees these terrors and wants to flee, saying: where is the escape or refuge?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي: أين الخلاص والفكاك",
+      "en": "That is: where is deliverance?",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
