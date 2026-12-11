@@ -1,0 +1,67 @@
+{
+  "id": 4004,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:34",
+  "ayah_text_ar": "وَلَقَدْ فَتَنَّا سُلَيْمَـٰنَ وَأَلْقَيْنَا عَلَىٰ كُرْسِيِّهِۦ جَسَدًا ثُمَّ أَنَابَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:34, retrieved 2026-12-11.",
+  "translation_en": "And We certainly tried Solomon and placed on his throne a body; then he returned.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد فتنا سليمان | تفسير ص (34)",
+  "title_en": "We tested Solomon | Tafsir of Sad (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ابتليناه واختبرناه ... سليمان إلى اللّه تعالى وتاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:34, 38:35, 38:36, 38:37, 38:38, 38:39, 38:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "We tested him. ... after this test, he turned back to Him and asked for forgiveness and to be given a kingdom such as shall not belong to any other after him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولقد فتنا سليمان: ابتليناه واختبرناه",
+      "en": "We tested Solomon: We tried and examined him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم أناب سليمان إلى الله تعالى وتاب",
+      "en": "Then Solomon turned back to Allah in repentance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي اختبرناه",
+      "en": "Ibn Kathir: that is, We tested him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أناب: رجع بعد هذا الابتلاء، واستغفر وسأل ملكا لا ينبغي لأحد من بعده",
+      "en": "Then he turned back: after the test he returned to Allah, sought forgiveness and asked for a kingdom like no one after him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

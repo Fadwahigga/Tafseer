@@ -1,0 +1,60 @@
+{
+  "id": 4021,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:51",
+  "ayah_text_ar": "مُتَّكِـِٔينَ فِيهَا يَدْعُونَ فِيهَا بِفَـٰكِهَةٍ كَثِيرَةٍ وَشَرَابٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:51, retrieved 2026-12-11.",
+  "translation_en": "Reclining within them, they will call therein for abundant fruit and drink.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يدعون فيها بفاكهة كثيرة وشراب | تفسير ص (51)",
+  "title_en": "Abundant fruit and drink | Tafsir of Sad (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "على الأرائك المزينات، والمجالس المزخرفات ... أي: يأمرون خدامهم، أن يأتوا ... من كل ما تشتهيه نفوسهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:49, 38:50, 38:51, 38:52, 38:53, 38:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "whatever they ask for, they will find it, and it will be prepared just as they wanted it. ... whatever kind of drink they want, the servants will bring it to them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "متكئين فيها: على الأرائك المزينات والمجالس المزخرفات",
+      "en": "Reclining therein: on adorned couches and decorated seats",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يدعون فيها: يأمرون خدامهم أن يأتوا بفاكهة كثيرة وشراب مما تشتهيه نفوسهم",
+      "en": "They call therein: telling their servants to bring abundant fruit and drink, whatever they desire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مهما طلبوا وجدوه كما أرادوا، وأي شراب أرادوا أتاهم به الخدم",
+      "en": "Ibn Kathir: whatever they ask for they find as they wished, and the servants bring any drink they want",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

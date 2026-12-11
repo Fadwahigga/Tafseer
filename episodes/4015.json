@@ -1,0 +1,67 @@
+{
+  "id": 4015,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:45",
+  "ayah_text_ar": "وَٱذْكُرْ عِبَـٰدَنَآ إِبْرَٰهِيمَ وَإِسْحَـٰقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَـٰرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:45, retrieved 2026-12-11.",
+  "translation_en": "And remember Our servants, Abraham, Isaac and Jacob - those of strength and [religious] vision.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولي الأيدي والأبصار | تفسير ص (45)",
+  "title_en": "Men of strength and vision | Tafsir of Sad (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين أخلصوا لنا العبادة ذكرا حسنا ... أي: القوة على عبادة اللّه تعالى ... أي: البصيرة في دين اللّه ... فوصفهم بالعلم النافع، والعمل الصالح الكثير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:45, 38:46, 38:47, 38:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "They were given strength in worship and understanding of the religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "واذكر عبادنا إبراهيم وإسحاق ويعقوب: الذين أخلصوا لنا العبادة، ذكرا حسنا",
+      "en": "Remember Our servants Abraham, Isaac and Jacob: who were sincere in worship, with a fine mention",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولي الأيدي: القوة على عبادة الله، والأبصار: البصيرة في دين الله",
+      "en": "Of strength: strength in worshipping Allah; and vision: insight into Allah's religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فوصفهم بالعلم النافع والعمل الصالح الكثير",
+      "en": "So He described them with beneficial knowledge and abundant good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة والسدي: أعطوا قوة في العبادة وبصرا في الدين",
+      "en": "Ibn Kathir: Qatadah and As-Suddi said they were given strength in worship and understanding of the religion",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

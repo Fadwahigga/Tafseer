@@ -1,0 +1,67 @@
+{
+  "id": 4003,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:33",
+  "ayah_text_ar": "رُدُّوهَا عَلَىَّ ۖ فَطَفِقَ مَسْحًۢا بِٱلسُّوقِ وَٱلْأَعْنَاقِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:33, retrieved 2026-12-11.",
+  "translation_en": "[He said], \"Return them to me,\" and set about striking [their] legs and necks.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ردوها علي فطفق مسحا بالسوق والأعناق | تفسير ص (33)",
+  "title_en": "Bring them back to me | Tafsir of Sad (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: جعل يعقرها بسيفه، في سوقها وأعناقها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:30, 38:31, 38:32, 38:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "then he ordered that they should be slaughtered. ... He began patting the horses ... This is the view that was favored by Ibn Jarir. ... This view which Ibn Jarir thought more correct is subject to further review, because such action may have been permissible according to their law, ... Allah compensated him with something better, the wind ... You do not give up anything for the sake of Allah, but Allah will give you something better than it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ردوها علي فردوها، فطفق مسحا بالسوق والأعناق: جعل يعقرها بسيفه في سوقها وأعناقها",
+      "en": "Bring them back to me; so they did, and he began wiping their legs and necks: al-Sa'di says he struck them with his sword",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن وقتادة: ذبحها، وقال ابن عباس: جعل يمسح رءوسها وأرجلها حبا لها، واختاره ابن جرير",
+      "en": "Ibn Kathir: Al-Hasan and Qatadah said he slaughtered them; Ibn Abbas said he stroked their heads and legs out of love, favoured by Ibn Jarir",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن كثير: في اختيار ابن جرير نظر، فقد يكون ذلك جائزا في شرعهم، غضبا لله",
+      "en": "Ibn Kathir said Ibn Jarir's choice needs review, since this may have been allowed in their law, done in anger for Allah's sake",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولما تركها لله عوضه الله الريح، وفي الحديث: إنك لا تدع شيئا اتقاء الله إلا أعطاك الله خيرا منه",
+      "en": "Leaving them for Allah, he was given the wind instead; in the hadith: you do not give up anything out of fear of Allah but He gives you better",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

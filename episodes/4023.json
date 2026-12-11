@@ -1,0 +1,60 @@
+{
+  "id": 4023,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:53",
+  "ayah_text_ar": "هَـٰذَا مَا تُوعَدُونَ لِيَوْمِ ٱلْحِسَابِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:53, retrieved 2026-12-11.",
+  "translation_en": "This is what you, [the righteous], are promised for the Day of Account.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا ما توعدون ليوم الحساب | تفسير ص (53)",
+  "title_en": "What you are promised | Tafsir of Sad (53)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/38:53/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 38:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا النعيم هو ما توعدون به ... إنه لَرزقنا لكم، ليس له فناء ولا انقطاع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:49, 38:50, 38:51, 38:52, 38:53, 38:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "is what He has prepared for His pious servants who will reach it after they have been resurrected from their graves and been saved from the Fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا النعيم هو ما توعدون به أيها المتقون يوم القيامة",
+      "en": "This bliss is what you, the pious, are promised on the Day of Resurrection",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إنه لرزقنا لكم، ليس له فناء ولا انقطاع",
+      "en": "It is Our provision for you, never ending, never cut off",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذه صفة الجنة التي أعدها لعباده المتقين بعد البعث والنجاة من النار",
+      "en": "Ibn Kathir: this is Paradise, prepared for His pious servants after their resurrection and rescue from the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

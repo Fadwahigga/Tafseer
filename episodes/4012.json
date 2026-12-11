@@ -1,0 +1,67 @@
+{
+  "id": 4012,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:42",
+  "ayah_text_ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَـٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:42, retrieved 2026-12-11.",
+  "translation_en": "[So he was told], \"Strike [the ground] with your foot; this is a [spring for a] cool bath and drink.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اركض برجلك هذا مغتسل بارد وشراب | تفسير ص (42)",
+  "title_en": "Strike with your foot | Tafsir of Sad (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: اضرب الأرض بها، لينبع لك منها عين تغتسل منها وتشرب ... ففعل ذلك، فذهب عنه الضر، وشفاه اللّه تعالى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:41, 38:42, 38:43, 38:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "and he became healthy again, inside and out. ... locusts of gold fell upon him. ... But I cannot do without Your blessing!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اركض برجلك: اضرب الأرض بها لتنبع عين تغتسل منها وتشرب",
+      "en": "Strike with your foot: strike the ground so a spring gushes out to wash in and drink from",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ففعل، فذهب عنه الضر وشفاه الله تعالى",
+      "en": "He did, and the harm left him and Allah healed him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اغتسل فذهب ما في ظاهره، وشرب فذهب ما في باطنه، فصح ظاهرا وباطنا",
+      "en": "Ibn Kathir: he washed and his outer pain left, he drank and his inner ills left, and he was healthy inside and out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: خر عليه جراد من ذهب فقال: لا غنى بي عن بركتك",
+      "en": "In al-Bukhari: locusts of gold fell on him, and he said: I cannot do without Your blessing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

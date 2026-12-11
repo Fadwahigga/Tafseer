@@ -1,0 +1,60 @@
+{
+  "id": 4016,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:46",
+  "ayah_text_ar": "إِنَّآ أَخْلَصْنَـٰهُم بِخَالِصَةٍ ذِكْرَى ٱلدَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:46, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We chose them for an exclusive quality: remembrance of the home [of the Hereafter].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أخلصناهم بخالصة ذكرى الدار | تفسير ص (46)",
+  "title_en": "Remembrance of the Home | Tafsir of Sad (46)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:46/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "عظيمة، وخصيصة جسيمة ... جعلنا ذكرى الدار الآخرة في قلوبهم، والعمل لها صفوة وقتهم، والإخلاص والمراقبة للّه وصفهم الدائم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:45, 38:46, 38:47, 38:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "We made them strive for the Hereafter, and there is nothing else for them besides that. ... Allah removed the love of this world from their hearts,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنا أخلصناهم بخالصة: خصيصة عظيمة، وهي ذكرى الدار",
+      "en": "We singled them out with a pure quality: a great distinction, remembrance of the Home",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جعلنا ذكرى الآخرة في قلوبهم، والعمل لها صفوة وقتهم، والإخلاص والمراقبة وصفهم الدائم",
+      "en": "We placed remembrance of the Hereafter in their hearts, working for it the best of their time, sincerity and mindfulness their constant trait",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: جعلناهم يعملون للآخرة ليس لهم غيرها، وقال مالك بن دينار: نزع الله من قلوبهم حب الدنيا",
+      "en": "Ibn Kathir: Mujahid said: We made them strive for the Hereafter alone; Malik bin Dinar said: Allah removed love of this world from their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

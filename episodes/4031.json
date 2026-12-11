@@ -1,0 +1,60 @@
+{
+  "id": 4031,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:61",
+  "ayah_text_ar": "قَالُوا۟ رَبَّنَا مَن قَدَّمَ لَنَا هَـٰذَا فَزِدْهُ عَذَابًا ضِعْفًا فِى ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:61, retrieved 2026-12-11.",
+  "translation_en": "They will say, \"Our Lord, whoever brought this upon us - increase for him double punishment in the Fire.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فزده عذابا ضعفا في النار | تفسير ص (61)",
+  "title_en": "Double his punishment | Tafsir of Sad (61)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:61/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:61",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم دعوا على المغوين لهم ... وقال في الآية الأخرى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:61/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:55, 38:56, 38:57, 38:58, 38:59, 38:60, 38:61, 38:62, 38:63, 38:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "which means that each of them will be punished as he deserves."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم دعوا على من أغواهم: ربنا من قدم لنا هذا فزده عذابا ضعفا في النار",
+      "en": "Then they pray against those who misled them: our Lord, whoever brought this on us, double his punishment in the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال في الآية الأخرى: لكل ضعف ولكن لا تعلمون",
+      "en": "And in another ayah: each has double, but you do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: ربنا هؤلاء أضلونا فآتهم عذابا ضعفا من النار، أي كل يعذب بما يستحق",
+      "en": "Ibn Kathir: as in: our Lord, these misled us, so give them double punishment; meaning each is punished as he deserves",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

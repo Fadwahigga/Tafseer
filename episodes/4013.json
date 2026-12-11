@@ -1,0 +1,67 @@
+{
+  "id": 4013,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:43",
+  "ayah_text_ar": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:43, retrieved 2026-12-11.",
+  "translation_en": "And We granted him his family and a like [number] with them as mercy from Us and a reminder for those of understanding.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووهبنا له أهله ومثلهم معهم | تفسير ص (43)",
+  "title_en": "His family and as many more | Tafsir of Sad (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "قيل: إن اللّه تعالى أحياهم له ... وأغناه اللّه، وأعطاه مالا عظيما ... حيث صبر فأثبناه من رحمتنا ثوابا عاجلا وآجلا ... فيعلموا أن من صبر على الضر، أن اللّه تعالى يثيبه ثوابا عاجلا وآجلا، ويستجيب دعاءه إذا دعاه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:41, 38:42, 38:43, 38:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah brought his family themselves back to life, and added others like them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووهبنا له أهله: قيل أحياهم الله له، ومثلهم معهم، وأغناه وأعطاه مالا عظيما",
+      "en": "We gave him his family, said to be brought back to life, and as many more, and enriched him with great wealth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "رحمة منا: صبر فأثبناه ثوابا عاجلا وآجلا",
+      "en": "A mercy from Us: he was patient, so We rewarded him now and later",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذكرى لأولي الألباب: ليعلموا أن من صبر على الضر أثابه الله واستجاب دعاءه",
+      "en": "A reminder for people of understanding: whoever bears harm patiently, Allah rewards him and answers his prayer",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن وقتادة: أحيا الله أهله بأعيانهم وزاده مثلهم",
+      "en": "Ibn Kathir: Al-Hasan and Qatadah said Allah brought his family back to life and added as many again",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

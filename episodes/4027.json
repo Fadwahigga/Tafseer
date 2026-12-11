@@ -1,0 +1,60 @@
+{
+  "id": 4027,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:57",
+  "ayah_text_ar": "هَـٰذَا فَلْيَذُوقُوهُ حَمِيمٌ وَغَسَّاقٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:57, retrieved 2026-12-11.",
+  "translation_en": "This - so let them taste it - is scalding water and [foul] purulence.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فليذوقوه حميم وغساق | تفسير ص (57)",
+  "title_en": "Scalding water and ghassaq | Tafsir of Sad (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "ماء حار، قد اشتد حره، يشربونه فَيقَطعُ أمعاءهم ... وهو أكره ما يكون من الشراب، من قيح وصديد، مر المذاق، كريه الرائحة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:55, 38:56, 38:57, 38:58, 38:59, 38:60, 38:61, 38:62, 38:63, 38:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "Hamim is something that has been heated to the ultimate degree, and Ghassaq is the opposite, something that is so intensely cold that it is unbearable."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فليذوقوه حميم: ماء حار قد اشتد حره، يشربونه فيقطع أمعاءهم",
+      "en": "Let them taste it, scalding water: boiling hot, cutting their bowels when they drink it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وغساق عند السعدي: أكره الشراب من قيح وصديد، مر المذاق كريه الرائحة",
+      "en": "Ghassaq, for al-Sa'di: the vilest drink of pus and discharge, bitter and foul smelling",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الحميم ما انتهى حره، والغساق ضده: البارد الذي لا يطاق برده",
+      "en": "Ibn Kathir: hamim is heated to the extreme, and ghassaq its opposite: unbearably cold",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

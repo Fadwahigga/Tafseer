@@ -1,0 +1,67 @@
+{
+  "id": 4014,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:44",
+  "ayah_text_ar": "وَخُذْ بِيَدِكَ ضِغْثًا فَٱضْرِب بِّهِۦ وَلَا تَحْنَثْ ۗ إِنَّا وَجَدْنَـٰهُ صَابِرًا ۚ نِّعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:44, retrieved 2026-12-11.",
+  "translation_en": "[We said], \"And take in your hand a bunch [of grass] and strike with it and do not break your oath.\" Indeed, We found him patient, an excellent servant. Indeed, he was one repeatedly turning back [to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وخذ بيدك ضغثا فاضرب به ولا تحنث | تفسير ص (44)",
+  "title_en": "Take a bundle and strike | Tafsir of Sad (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي حزمة شماريخ ... قال المفسرون ... فأفتاه أن يضربها بضغث فيه مائة شمراخ ضربة واحدة، فيبر في يمينه ... الذي كمل مراتب العبودية، في حال السراء والضراء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:41, 38:42, 38:43, 38:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "how could her service, mercy, compassion and kindness be repaid with a beating ... So Allah showed him a way out,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وخذ بيدك ضغثا: حزمة شماريخ، فاضرب به ولا تحنث",
+      "en": "Take in your hand a bundle: a bunch of stalks, strike with it and do not break your oath",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال المفسرون: حلف في مرضه ليضربن زوجته مائة، فأفتاه الله أن يضربها بضغث فيه مائة شمراخ ضربة واحدة",
+      "en": "The exegetes said: in his illness he swore to strike his wife a hundred times, so Allah let him strike her once with a bundle of a hundred stalks",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فكيف تجزى خدمتها ورحمتها وإحسانها بالضرب؟ فجعل الله له مخرجا",
+      "en": "Ibn Kathir: how could her service, mercy and kindness be repaid with beating? So Allah gave him a way out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنا وجدناه صابرا نعم العبد إنه أواب: كمل مراتب العبودية في السراء والضراء",
+      "en": "We found him patient, an excellent servant, constantly turning back: he perfected servitude in ease and hardship",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
