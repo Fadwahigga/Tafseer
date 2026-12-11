@@ -1,0 +1,67 @@
+{
+  "id": 3471,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:2",
+  "ayah_text_ar": "تِلْكَ ءَايَـٰتُ ٱلْكِتَـٰبِ ٱلْحَكِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:2, retrieved 2026-12-11.",
+  "translation_en": "These are verses of the wise Book,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تلك آيات الكتاب الحكيم | تفسير لقمان (2)",
+  "title_en": "Verses of the wise Book | Tafsir of Luqman (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: آياته محكمة، صدرت من حكيم خبير ... ومن إحكامها، أنها محفوظة من التغيير والتبديل، والزيادة والنقص، والتحريف ... ومن إحكامها: أنها ما أمرت بشيء، إلا وهو خالص المصلحة، أو راجحها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:1, 31:2, 31:3, 31:4, 31:5, 31:6, 31:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "He connect that with mention of the doomed,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تلك آيات الكتاب الحكيم: آياته محكمة، صدرت من حكيم خبير",
+      "en": "These are the verses of the wise Book: precise verses from One wise and aware",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن إحكامها أنها محفوظة من التغيير والتبديل والزيادة والنقص",
+      "en": "Part of their precision: they are guarded from change, alteration, addition and loss",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنها ما أمرت بشيء إلا وهو خالص المصلحة أو راجحها",
+      "en": "And they command nothing but what is wholly or mostly beneficial",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكر السعداء الذين ينتفعون بسماع كلام الله، ثم الأشقياء المعرضين عنه",
+      "en": "Ibn Kathir: He mentions the blessed, who benefit from hearing Allah's words, then the doomed who turn away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

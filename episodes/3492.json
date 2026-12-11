@@ -1,0 +1,60 @@
+{
+  "id": 3492,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:23",
+  "ayah_text_ar": "وَمَن كَفَرَ فَلَا يَحْزُنكَ كُفْرُهُۥٓ ۚ إِلَيْنَا مَرْجِعُهُمْ فَنُنَبِّئُهُم بِمَا عَمِلُوٓا۟ ۚ إِنَّ ٱللَّهَ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:23, retrieved 2026-12-11.",
+  "translation_en": "And whoever has disbelieved - let not his disbelief grieve you. To Us is their return, and We will inform them of what they did. Indeed, Allāh is Knowing of that within the breasts.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن كفر فلا يحزنك كفره | تفسير لقمان (23)",
+  "title_en": "Let not his disbelief grieve you | Tafsir of Luqman (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأنك أديت ما عليك، من الدعوة والبلاغ ... لأنه لو كان فيه خير، لهداه اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:22, 31:23, 31:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "He will punish them for it. ... and nothing whatsoever is hidden from Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن كفر فلا يحزنك كفره: لأنك أديت ما عليك من الدعوة والبلاغ",
+      "en": "Whoever disbelieves, let not his disbelief grieve you: you have done your duty of calling and conveying",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولو كان فيه خير لهداه الله",
+      "en": "Had there been good in him, Allah would have guided him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إلينا مرجعهم فننبئهم بما عملوا إن الله عليم بذات الصدور: ابن كثير: فيجزيهم عليه، ولا يخفى عليه شيء",
+      "en": "To Us is their return, and We will tell them what they did; Allah knows what is in hearts: Ibn Kathir said, He will punish them for it, and nothing is hidden from Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

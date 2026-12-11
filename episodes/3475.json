@@ -1,0 +1,67 @@
+{
+  "id": 3475,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:6",
+  "ayah_text_ar": "وَمِنَ ٱلنَّاسِ مَن يَشْتَرِى لَهْوَ ٱلْحَدِيثِ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِ بِغَيْرِ عِلْمٍ وَيَتَّخِذَهَا هُزُوًا ۚ أُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ مُّهِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:6, retrieved 2026-12-11.",
+  "translation_en": "And of the people is he who buys the amusement of speech to mislead [others] from the way of Allāh without knowledge and who takes it [i.e., His way] in ridicule. Those will have a humiliating punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن الناس من يشتري لهو الحديث | تفسير لقمان (6)",
+  "title_en": "One who buys idle talk | Tafsir of Luqman (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الأحاديث الملهية للقلوب، الصادَّة لها عن أجلِّ مطلوب ... أي: بعدما ضل بفعله، أضل غيره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:1, 31:2, 31:3, 31:4, 31:5, 31:6, 31:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "This -- by Allah -- refers to singing. ... Ibn Jarir said that it means all speech that hinders people from seeing the signs of Allah ... Just as they showed no respect to the signs and path of Allah, so they will be shown no respect on the Day of Resurrection,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الناس من يشتري لهو الحديث: الأحاديث الملهية للقلوب، الصادة عن أجل مطلوب",
+      "en": "Among people is one who buys idle talk: talk that distracts hearts and turns them from the highest aim",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: هو والله الغناء، وقال ابن جرير: كل كلام يصد عن آيات الله",
+      "en": "Ibn Masud said: by Allah, it is singing; Ibn Jarir said, all speech that turns people from Allah's signs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ليضل عن سبيل الله بغير علم: فبعد أن ضل بفعله أضل غيره",
+      "en": "To mislead from Allah's path without knowledge: having gone astray himself, he leads others astray",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويتخذها هزوا أولئك لهم عذاب مهين: ابن كثير: كما لم يعظموا آيات الله أهينوا يوم القيامة",
+      "en": "And takes it in mockery; theirs is a humiliating punishment: Ibn Kathir said, as they did not honour Allah's signs, they are shown no honour on Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

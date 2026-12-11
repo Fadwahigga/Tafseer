@@ -1,0 +1,67 @@
+{
+  "id": 3487,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:18",
+  "ayah_text_ar": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:18, retrieved 2026-12-11.",
+  "translation_en": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allāh does not like everyone self-deluded and boastful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تصعر خدك للناس | تفسير لقمان (18)",
+  "title_en": "Do not turn your cheek in contempt | Tafsir of Luqman (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا تُمِلْهُ وتعبس بوجهك الناس، تكبُّرًا عليهم ... أي: بطرا، فخرا بالنعم، ناسيا المنعم، معجبا بنفسك ... في نفسه وهيئته وتعاظمه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:16, 31:17, 31:18, 31:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "Rather be gentle towards them and greet them with a cheerful face,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تصعر خدك للناس: لا تمله وتعبس بوجهك تكبرا عليهم",
+      "en": "Do not turn your cheek from people: do not turn it and frown at them in arrogance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بل ألن جانبك وابسط وجهك إليهم",
+      "en": "Ibn Kathir: rather be gentle with them and greet them with a cheerful face",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تمش في الأرض مرحا: بطرا فخرا بالنعم ناسيا المنعم",
+      "en": "Do not walk the earth exultantly: arrogant, boasting of blessings, forgetting the Giver",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله لا يحب كل مختال فخور: مختال في نفسه وهيئته، فخور بقوله",
+      "en": "Allah does not love any self-admiring boaster: vain in himself and his look, boastful in his words",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

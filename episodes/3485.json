@@ -1,0 +1,67 @@
+{
+  "id": 3485,
+  "surah": 31,
+  "surah_name_ar": "لقمان",
+  "surah_name_en": "Luqman",
+  "ayahs": "31:16",
+  "ayah_text_ar": "يَـٰبُنَىَّ إِنَّهَآ إِن تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُن فِى صَخْرَةٍ أَوْ فِى ٱلسَّمَـٰوَٰتِ أَوْ فِى ٱلْأَرْضِ يَأْتِ بِهَا ٱللَّهُ ۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 31:16, retrieved 2026-12-11.",
+  "translation_en": "[And Luqmān said], \"O my son, indeed if it [i.e., a wrong] should be the weight of a mustard seed and should be within a rock or [anywhere] in the heavens or in the earth, Allāh will bring it forth. Indeed, Allāh is Subtle and Aware.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن تك مثقال حبة من خردل | تفسير لقمان (16)",
+  "title_en": "The weight of a mustard seed | Tafsir of Luqman (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/31:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 31:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "لسعة علمه، وتمام خبرته وكمال قدرته ... والمقصود من هذا، الحث على مراقبة اللّه ... والترهيب من عمل القبيح، قَلَّ أو كَثُر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/31:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 31:16, 31:17, 31:18, 31:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "He will bring it forth on the Day of Resurrection, when it is placed in the Scales of justice ... even of the footsteps of an ant in the darkest night."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا بني إنها إن تك مثقال حبة من خردل فتكن في صخرة أو في السماوات أو في الأرض يأت بها الله: لسعة علمه وكمال قدرته",
+      "en": "My son, if it be the weight of a mustard seed, inside a rock, in the heavens or the earth, Allah will bring it forth: for His vast knowledge and perfect power",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يأتي بها يوم القيامة حين توضع الموازين",
+      "en": "Ibn Kathir: He will bring it forth on the Day of Resurrection when it is placed in the scales",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله لطيف خبير: حتى بدبيب النملة في الليلة الظلماء",
+      "en": "Allah is Subtle, Aware: even of an ant's steps in the darkest night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمقصود الحث على مراقبة الله، والترهيب من عمل القبيح قل أو كثر",
+      "en": "The aim is to urge awareness of Allah, and to warn against wrong, little or much",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

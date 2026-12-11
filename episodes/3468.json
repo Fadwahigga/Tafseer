@@ -1,0 +1,60 @@
+{
+  "id": 3468,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:59",
+  "ayah_text_ar": "كَذَٰلِكَ يَطْبَعُ ٱللَّهُ عَلَىٰ قُلُوبِ ٱلَّذِينَ لَا يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:59, retrieved 2026-12-11.",
+  "translation_en": "Thus does Allāh seal the hearts of those who do not know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذلك يطبع الله على قلوب الذين لا يعلمون | تفسير الروم (59)",
+  "title_en": "Allah seals the hearts | Tafsir of Ar-Rum (59)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:59/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "فلا يدخلها خير ... بل ترى الحق باطلا والباطل حقا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:59/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:58, 30:59, 30:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "Truly, those, against whom the Word of your Lord has been justified, will not believe."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذلك يطبع الله على قلوب الذين لا يعلمون: فلا يدخلها خير",
+      "en": "Thus Allah seals the hearts of those who do not know: no good enters them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تدرك الأشياء على حقيقتها، بل ترى الحق باطلا والباطل حقا",
+      "en": "Nor do they grasp things as they are; they see truth as falsehood and falsehood as truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما قال: إن الذين حقت عليهم كلمة ربك لا يؤمنون ولو جاءتهم كل آية",
+      "en": "Ibn Kathir: as He said: those against whom your Lord's word is fulfilled will not believe, even if every sign came to them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

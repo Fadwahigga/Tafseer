@@ -1,0 +1,67 @@
+{
+  "id": 3469,
+  "surah": 30,
+  "surah_name_ar": "الروم",
+  "surah_name_en": "Ar-Rum",
+  "ayahs": "30:60",
+  "ayah_text_ar": "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ ۖ وَلَا يَسْتَخِفَّنَّكَ ٱلَّذِينَ لَا يُوقِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 30:60, retrieved 2026-12-11.",
+  "translation_en": "So be patient. Indeed, the promise of Allāh is truth. And let them not disquiet you who are not certain [in faith].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاصبر إن وعد الله حق | تفسير الروم (60)",
+  "title_en": "Be patient, Allah's promise is true | Tafsir of Ar-Rum (60)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/30:60/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 30:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن العبد إذا علم أن عمله غير ضائع بل سيجده كاملا هان عليه ما يلقاه من المكاره ... قد ضعف إيمانهم وقل يقينهم فخفت لذلك أحلامهم وقل صبرهم ... وهذا مما يدل على أن كل مؤمن موقن رزين العقل يسهل عليه الصبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/30:60/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:58, 30:59, 30:60",
+      "retrieved": "2026-12-11",
+      "excerpt": "for Allah will fulfill His promise to grant you victory over them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاصبر إن وعد الله حق: فالعبد إذا علم أن عمله غير ضائع هان عليه ما يلقاه",
+      "en": "So be patient; Allah's promise is true: when a servant knows his work is not lost, what he faces becomes light",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اصبر على عنادهم، فإن الله منجز لك ما وعدك من النصر",
+      "en": "Ibn Kathir: bear their stubbornness patiently, for Allah will fulfil His promise of victory",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يستخفنك الذين لا يوقنون: ضعف يقينهم فخفت أحلامهم وقل صبرهم",
+      "en": "Let not those without certainty unsettle you: their certainty is weak, so their minds are light and their patience short",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكل مؤمن موقن رزين العقل يسهل عليه الصبر",
+      "en": "Every believer with certainty and a steady mind finds patience easy",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
