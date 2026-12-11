@@ -1,0 +1,60 @@
+{
+  "id": 5387,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:12",
+  "ayah_text_ar": "وَصَـٰحِبَتِهِۦ وَأَخِيهِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:12, retrieved 2026-12-12.",
+  "translation_en": "And his wife and his brother",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وصاحبته وأخيه | تفسير المعارج (12)",
+  "title_en": "His wife and his brother | Tafsir of Al-Ma'arij (12)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/70:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 70:11, 70:12, 70:13, 70:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "يتمنى الكافر لو يفدي نفسه من عذاب يوم القيامة بأبنائه، وزوجه وأخيه ... ولا يستطيع أحد أن ينفع أحدًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:8, 70:9, 70:10, 70:11, 70:12, 70:13, 70:14, 70:15, 70:16, 70:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "Even the child that he had who was dearer to him than the last beat of his heart in the life of this world ... However, even this child would not be accepted from him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يتمنى الكافر لو يفدي نفسه من عذاب يوم القيامة بأبنائه وزوجه وأخيه",
+      "en": "The disbeliever wishes he could ransom himself from that Day's punishment with his children, wife and brother",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حتى الولد الذي كان أحب إليه من حشاشة كبده يود لو افتدى به، فلا يقبل منه",
+      "en": "Ibn Kathir: even the child dearer to him than his last heartbeat he would wish to give as ransom, and it would not be accepted",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يستطيع أحد أن ينفع أحدا",
+      "en": "No one can benefit anyone",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

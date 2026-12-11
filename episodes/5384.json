@@ -1,0 +1,60 @@
+{
+  "id": 5384,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:9",
+  "ayah_text_ar": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:9, retrieved 2026-12-12.",
+  "translation_en": "And the mountains will be like wool,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتكون الجبال كالعهن | تفسير المعارج (9)",
+  "title_en": "Mountains like wool | Tafsir of Al-Ma'arij (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهو الصوف المنفوش، ثم تكون بعد ذاك هباء منثورا فتضمحل ... فما ظنك بالعبد الضعيف الذي قد أثقل ظهره بالذنوب والأوزار؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:8, 70:9, 70:10, 70:11, 70:12, 70:13, 70:14, 70:15, 70:16, 70:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, like fluffed wool. This was said by Mujahid, Qatadah and As-Suddi."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الجبال كالعهن، وهو الصوف المنفوش، ثم تكون بعد ذلك هباء منثورا",
+      "en": "The mountains become like ihn, fluffed wool, and after that scattered dust",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإذا كان هذا حال الأجرام الكبيرة، فما ظنك بالعبد الضعيف الذي أثقل ظهره بالذنوب؟",
+      "en": "If such is the state of these huge bodies, what of the weak servant whose back is heavy with sins?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كالصوف المنفوش، قاله مجاهد وقتادة والسدي، كقوله: كالعهن المنفوش",
+      "en": "Ibn Kathir: like fluffed wool, as Mujahid, Qatadah and as-Suddi said, as in: like carded wool",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

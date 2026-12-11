@@ -1,0 +1,60 @@
+{
+  "id": 5409,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:34",
+  "ayah_text_ar": "وَٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ يُحَافِظُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:34, retrieved 2026-12-12.",
+  "translation_en": "And those who [carefully] maintain their prayer:",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على صلاتهم يحافظون | تفسير المعارج (34)",
+  "title_en": "Guarding their prayer | Tafsir of Al-Ma'arij (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/70:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 70:31, 70:32, 70:33, 70:34, 70:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "والذين يحافظون على أداء الصلاة ولا يخلُّون بشيء من واجباتها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "So Allah begins this discussion (of the believers ... attributes) with prayer and He concludes it with prayer. This proves the importance of it ... meaning, they maintain its proper times, its pillars, its obligations and its recommended acts."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحافظون على أداء الصلاة ولا يخلون بشيء من واجباتها",
+      "en": "They keep up the prayer and neglect none of its obligations",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بدأ الله ذكر صفاتهم بالصلاة وختمها بالصلاة، دلالة على الاهتمام بها",
+      "en": "Ibn Kathir: Allah began their qualities with prayer and ended with prayer, showing its importance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يحافظون على مواقيتها وأركانها وواجباتها ومستحباتها",
+      "en": "They keep its times, pillars, obligations and recommended acts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

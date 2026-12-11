@@ -1,0 +1,60 @@
+{
+  "id": 5388,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:13",
+  "ayah_text_ar": "وَفَصِيلَتِهِ ٱلَّتِى تُـْٔوِيهِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:13, retrieved 2026-12-12.",
+  "translation_en": "And his nearest kindred who shelter him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وفصيلته التي تؤويه | تفسير المعارج (13)",
+  "title_en": "The kin who sheltered him | Tafsir of Al-Ma'arij (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:13",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: التي جرت عادتها في الدنيا أن تتناصر ويعين بعضها بعضا، ففي يوم القيامة، لا ينفع أحد أحدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:8, 70:9, 70:10, 70:11, 70:12, 70:13, 70:14, 70:15, 70:16, 70:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means his tribe and his kin. ... This means the subdivision of his tribe that he is from. ... His Fasilah is his mother."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فصيلته: قرابته التي جرت عادتها في الدنيا أن تتناصر، وفي يوم القيامة لا ينفع أحد أحدا",
+      "en": "His fasilah: his kin who in this world stood by each other; on the Day of Resurrection no one benefits anyone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد والسدي: قبيلته وعشيرته، وقال عكرمة: فخذه الذي هو منه",
+      "en": "Ibn Kathir: Mujahid and as-Suddi said his tribe and kin; Ikrimah said the branch of the tribe he is from",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعن مالك: فصيلته أمه",
+      "en": "From Malik: his fasilah is his mother",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

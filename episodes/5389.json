@@ -1,0 +1,60 @@
+{
+  "id": 5389,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:14",
+  "ayah_text_ar": "وَمَن فِى ٱلْأَرْضِ جَمِيعًا ثُمَّ يُنجِيهِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:14, retrieved 2026-12-12.",
+  "translation_en": "And whoever is on earth entirely [so] then it could save him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن في الأرض جميعا | تفسير المعارج (14)",
+  "title_en": "All on earth as ransom | Tafsir of Al-Ma'arij (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/70:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 70:11, 70:12, 70:13, 70:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبجميع مَن في الأرض مِنَ البشر وغيرهم، ثم ينجو من عذاب الله. ... وعشيرته التي تضمه وينتمي إليها في القرابة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:8, 70:9, 70:10, 70:11, 70:12, 70:13, 70:14, 70:15, 70:16, 70:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "no ransom will be accepted from him even if he brought all of the people of the earth ... even if it was enough gold to fill the entire earth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويتمنى لو افتدى بجميع من في الأرض من البشر وغيرهم، ثم ينجو من عذاب الله",
+      "en": "He wishes to be ransomed with all on earth, people and others, then be saved from Allah's punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقبل منه فداء ولو جاء بأهل الأرض جميعا، أو بملء الأرض ذهبا",
+      "en": "Ibn Kathir: no ransom will be accepted even if he brought all the people of the earth, or gold to fill the earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "عشيرته التي تضمه وينتمي إليها في القرابة",
+      "en": "His clan that gathers him in, to which he belongs by kinship",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

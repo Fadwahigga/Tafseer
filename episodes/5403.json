@@ -1,0 +1,60 @@
+{
+  "id": 5403,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:28",
+  "ayah_text_ar": "إِنَّ عَذَابَ رَبِّهِمْ غَيْرُ مَأْمُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:28, retrieved 2026-12-12.",
+  "translation_en": "Indeed, the punishment of their Lord is not that from which one is safe -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "غير مأمون | تفسير المعارج (28)",
+  "title_en": "None is safe from it | Tafsir of Al-Ma'arij (28)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/70:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "إن عذاب ربهم لا ينبغي أن يأمنه أحد. ... والذين هم خائفون من عذاب الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "no one is safe from it (Allah's torment) of those who understand the command from Allah, except by the security of Allah Himself."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن عذاب ربهم لا ينبغي أن يأمنه أحد",
+      "en": "No one should feel safe from their Lord's punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يأمنه أحد ممن عقل عن الله أمره إلا بأمان من الله",
+      "en": "Ibn Kathir: none who understands Allah's command is safe from it, except by security from Allah Himself",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين هم خائفون من عذاب الله",
+      "en": "And those who fear Allah's punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

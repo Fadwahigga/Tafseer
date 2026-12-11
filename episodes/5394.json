@@ -1,0 +1,60 @@
+{
+  "id": 5394,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:19",
+  "ayah_text_ar": "۞ إِنَّ ٱلْإِنسَـٰنَ خُلِقَ هَلُوعًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:19, retrieved 2026-12-12.",
+  "translation_en": "Indeed, mankind was created anxious:",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الإنسان خلق هلوعا | تفسير المعارج (19)",
+  "title_en": "Created anxious | Tafsir of Al-Ma'arij (19)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/70:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "إن الإنسان جُبِلَ على الجزع وشدة الحرص"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "The worst thing that can be in a man is greedy impatience and unrestrained cowardice. ... Abu Dawud recorded this Hadith ... Then, Allah explains this statement by saying"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جبل الإنسان على الجزع وشدة الحرص",
+      "en": "Man was made with anxiety and intense greed in his nature",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن أبي هريرة مرفوعا: شر ما في رجل شح هالع وجبن خالع، رواه أحمد وأبو داود",
+      "en": "Ibn Kathir: from Abu Hurayrah, from the Prophet: the worst in a man is greedy impatience and unrestrained cowardice; Ahmad and Abu Dawud",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم فسر الله الهلوع بما بعده",
+      "en": "Then Allah explained this anxiety in what follows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

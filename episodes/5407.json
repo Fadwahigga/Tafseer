@@ -1,0 +1,60 @@
+{
+  "id": 5407,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:32",
+  "ayah_text_ar": "وَٱلَّذِينَ هُمْ لِأَمَـٰنَـٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:32, retrieved 2026-12-12.",
+  "translation_en": "And those who are to their trusts and promises attentive.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لأماناتهم وعهدهم راعون | تفسير المعارج (32)",
+  "title_en": "Keepers of trusts and promises | Tafsir of Al-Ma'arij (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهذا شامل لجميع الأمانات التي بين العبد وبين ربه، كالتكاليف السرية ... والأمانات التي بين العبد وبين الخلق، في الأموال والأسرار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "if they are given a trust they do not deceit and when they make a covenant they do not break it. These are the characteristics of the believers which are opposite of the characteristics of the hypocrites. ... The signs of the hypocrites are three. When he speaks he lies, when he promises he breaks his promise"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يشمل الأمانات بين العبد وربه كالتكاليف السرية، والأمانات بين العبد والخلق في الأموال والأسرار",
+      "en": "This covers trusts between servant and Lord, like duties only Allah sees, and trusts with people in wealth and secrets",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا اؤتمنوا لم يخونوا، وإذا عاهدوا لم يغدروا، خلاف صفات المنافقين",
+      "en": "Ibn Kathir: when trusted they do not betray, when they pledge they do not break it, unlike the hypocrites",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان",
+      "en": "In the hadith: the signs of the hypocrite are three: he lies when he speaks, breaks his promise, and betrays a trust",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

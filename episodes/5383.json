@@ -1,0 +1,60 @@
+{
+  "id": 5383,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:8",
+  "ayah_text_ar": "يَوْمَ تَكُونُ ٱلسَّمَآءُ كَٱلْمُهْلِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:8, retrieved 2026-12-12.",
+  "translation_en": "On the Day the sky will be like murky oil,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم تكون السماء كالمهل | تفسير المعارج (8)",
+  "title_en": "The sky like molten metal | Tafsir of Al-Ma'arij (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهو الرصاص المذاب من تشققها وبلوغ الهول منها كل مبلغ."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:8, 70:9, 70:10, 70:11, 70:12, 70:13, 70:14, 70:15, 70:16, 70:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "Like the residue of oil. ... Allah says that the torment will befall the disbelievers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم القيامة تكون السماء كالمهل، وهو الرصاص المذاب، من تشققها وبلوغ الهول منها كل مبلغ",
+      "en": "On the Day of Resurrection the sky becomes like muhl, molten lead, as it splits and the terror reaches its utmost",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد وعطاء وسعيد بن جبير وعكرمة والسدي: كدردي الزيت",
+      "en": "Ibn Kathir: Ibn Abbas, Mujahid, Ata, Sa'id ibn Jubayr, Ikrimah and as-Suddi said: like the residue of oil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والعذاب واقع بالكافرين في ذلك اليوم",
+      "en": "The punishment will fall on the disbelievers on that Day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

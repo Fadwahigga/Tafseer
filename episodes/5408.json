@@ -1,0 +1,60 @@
+{
+  "id": 5408,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:33",
+  "ayah_text_ar": "وَٱلَّذِينَ هُم بِشَهَـٰدَٰتِهِمْ قَآئِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:33, retrieved 2026-12-12.",
+  "translation_en": "And those who are in their testimonies upright",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بشهاداتهم قائمون | تفسير المعارج (33)",
+  "title_en": "Upright in testimony | Tafsir of Al-Ma'arij (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لا يشهدون إلا بما يعلمونه، من غير زيادة ولا نقص ولا كتمان، ولا يحابي فيها قريبا ولا صديقا ... ويكون القصد بها وجه الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:19, 70:20, 70:21, 70:22, 70:23, 70:24, 70:25, 70:26, 70:27, 70:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means that they guard their testimonies. ... Who hides it, surely, his heart is sinful."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يشهدون إلا بما يعلمون، من غير زيادة ولا نقص ولا كتمان، ولا يحابون قريبا ولا صديقا",
+      "en": "They testify only to what they know, adding nothing, omitting nothing, hiding nothing, favouring no relative or friend",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحفظون شهاداتهم، كقوله: ومن يكتمها فإنه آثم قلبه",
+      "en": "Ibn Kathir: they guard their testimony, as He said: whoever hides it, his heart is sinful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويكون القصد بها وجه الله",
+      "en": "Seeking only the face of Allah by it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
