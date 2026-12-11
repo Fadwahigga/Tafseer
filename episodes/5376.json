@@ -1,0 +1,60 @@
+{
+  "id": 5376,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:1",
+  "ayah_text_ar": " سَأَلَ سَآئِلٌۢ بِعَذَابٍ وَاقِعٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:1, retrieved 2026-12-12.",
+  "translation_en": "A supplicant asked for a punishment bound to happen",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سأل سائل بعذاب واقع | تفسير المعارج (1)",
+  "title_en": "Asking for punishment | Tafsir of Al-Ma'arij (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "استهزاء وتعنتا وتعجيزا ... أي: دعا داع، واستفتح مستفتح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:1, 70:2, 70:3, 70:4, 70:5, 70:6, 70:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "That is the questioning of the disbelievers about the torment of Allah and it will occur to them. ... A person called out (requesting) for the torment that will occur in the Hereafter to happen."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دعا داع واستفتح مستفتح بعذاب واقع، استهزاء وتعنتا وتعجيزا",
+      "en": "A caller called for and sought a punishment bound to fall, in mockery, stubbornness and challenge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: سؤال الكفار عن عذاب الله وهو واقع بهم",
+      "en": "Ibn Kathir: from Ibn Abbas, the disbelievers asking about Allah's punishment, which will befall them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: هو قولهم: اللهم إن كان هذا هو الحق من عندك فأمطر علينا حجارة",
+      "en": "Mujahid said it is their saying: O Allah, if this is the truth from You, rain stones upon us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

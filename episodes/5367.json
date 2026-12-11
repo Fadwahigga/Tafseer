@@ -1,0 +1,60 @@
+{
+  "id": 5367,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:44",
+  "ayah_text_ar": "وَلَوْ تَقَوَّلَ عَلَيْنَا بَعْضَ ٱلْأَقَاوِيلِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:44, retrieved 2026-12-12.",
+  "translation_en": "And if he [i.e., Muḥammad] had made up about Us some [false] sayings,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولو تقول علينا | تفسير الحاقة (44)",
+  "title_en": "Had he forged sayings | Tafsir of Al-Haqqah (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/69:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 69:44",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإن هذا ظن منهم بما لا يليق بالله وحكمته فإنه لو تقول عليه وافترى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:44, 69:45, 69:46, 69:47, 69:48, 69:49, 69:50, 69:51, 69:52",
+      "retrieved": "2026-12-12",
+      "excerpt": "and added or removed anything from the Message ... then We would surely be swift in punishing him. And of course, Muhammad ... Allah helps him with fantastic miracles and definite proofs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ظنهم هذا لا يليق بالله وحكمته، فلو تقول عليه وافترى بعض الأقاويل الكاذبة",
+      "en": "This thought of theirs is unworthy of Allah and His wisdom, for had he forged false sayings against Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو كذب علينا فزاد في الرسالة أو نقص لعاجلناه بالعقوبة، ولم يفعل",
+      "en": "Ibn Kathir: had he lied against Us, adding to the message or taking from it, We would have punished him swiftly; and he never did",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو صادق بار راشد، أيده الله بالمعجزات والبراهين",
+      "en": "He is truthful, righteous and guided, supported by Allah with miracles and proofs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5370,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:47",
+  "ayah_text_ar": "فَمَا مِنكُم مِّنْ أَحَدٍ عَنْهُ حَـٰجِزِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:47, retrieved 2026-12-12.",
+  "translation_en": "And there is no one of you who could prevent [Us] from him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فما منكم من أحد عنه حاجزين | تفسير الحاقة (47)",
+  "title_en": "None could prevent it | Tafsir of Al-Haqqah (47)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/69:47/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 69:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لو أهلكه، ما امتنع هو بنفسه، ولا قدر أحد أن يمنعه من عذاب الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:44, 69:45, 69:46, 69:47, 69:48, 69:49, 69:50, 69:51, 69:52",
+      "retrieved": "2026-12-12",
+      "excerpt": "none of you would be able to come between Us and him if We wanted to do any of this to him. ... is truthful, righteous and guided because Allah determined what he is to convey from Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو أهلكه ما امتنع هو بنفسه، ولا قدر أحد أن يمنعه من عذاب الله",
+      "en": "Had He destroyed him, he could not shield himself, nor could anyone protect him from Allah's punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقدر أحد منكم أن يحول بيننا وبينه",
+      "en": "Ibn Kathir: none of you could come between Us and him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمعنى أنه صادق بار راشد",
+      "en": "The point: he is truthful, righteous and guided",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

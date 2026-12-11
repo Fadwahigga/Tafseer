@@ -1,0 +1,60 @@
+{
+  "id": 5354,
+  "surah": 69,
+  "surah_name_ar": "الحاقة",
+  "surah_name_en": "Al-Haqqah",
+  "ayahs": "69:31",
+  "ayah_text_ar": "ثُمَّ ٱلْجَحِيمَ صَلُّوهُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 69:31, retrieved 2026-12-12.",
+  "translation_en": "Then into Hellfire drive him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم الجحيم صلوه | تفسير الحاقة (31)",
+  "title_en": "Into Hellfire | Tafsir of Al-Haqqah (31)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/69:31/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 69:30, 69:31, 69:32, 69:33, 69:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "فاجمعوا يديه إلى عنقه بالأغلال، ثم أدخلوه الجحيم ليقاسي حرها ... خذوا هذا المجرم الأثيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/69:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 69:25, 69:26, 69:27, 69:28, 69:29, 69:30, 69:31, 69:32, 69:33, 69:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "then carry him off to Hell and cast him into it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقال لخزنة جهنم: اجمعوا يديه إلى عنقه بالأغلال، ثم أدخلوه الجحيم ليقاسي حرها",
+      "en": "Hell's keepers are told: bind his hands to his neck with collars, then put him into the Blaze to suffer its heat",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحملونه إلى جهنم فيلقونه فيها",
+      "en": "Ibn Kathir: they carry him off to Hell and cast him into it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "خذوا هذا المجرم الأثيم",
+      "en": "Take this sinful criminal",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
