@@ -1,0 +1,60 @@
+{
+  "id": 5564,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:13",
+  "ayah_text_ar": "يُنَبَّؤُا۟ ٱلْإِنسَـٰنُ يَوْمَئِذٍۭ بِمَا قَدَّمَ وَأَخَّرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:13, retrieved 2026-12-12.",
+  "translation_en": "Man will be informed that Day of what he sent ahead and kept back.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بما قدم وأخر | تفسير القيامة (13)",
+  "title_en": "What he sent ahead and kept back | Tafsir of Al-Qiyamah (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/75:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 75:13",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بجميع عمله الحسن والسيء، في أول وقته وآخره، وينبأ بخبر لا ينكره."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "the old of them and the recent of them, the first of them and the last of them, the small of them and the large of them. ... And they will find all that they did, placed before them, and your Lord treats no one with injustice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينبأ بجميع عمله الحسن والسيء، في أول وقته وآخره، بخبر لا ينكره",
+      "en": "He is told all his deeds, good and bad, early and late, in a report he cannot deny",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قديمها وحديثها، أولها وآخرها، صغيرها وكبيرها",
+      "en": "Ibn Kathir: old and recent, first and last, small and great",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: ووجدوا ما عملوا حاضرا ولا يظلم ربك أحدا",
+      "en": "As He said: they will find what they did present, and your Lord wrongs no one",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

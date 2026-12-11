@@ -1,0 +1,60 @@
+{
+  "id": 5590,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:39",
+  "ayah_text_ar": "فَجَعَلَ مِنْهُ ٱلزَّوْجَيْنِ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:39, retrieved 2026-12-12.",
+  "translation_en": "And made of him two mates, the male and the female.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذكر والأنثى | تفسير القيامة (39)",
+  "title_en": "Male and female | Tafsir of Al-Qiyamah (39)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:39/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:37, 75:38, 75:39, 75:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "فجعل من هذا الإنسان الصنفين: الذكر والأنثى ... فخلقه الله بقدرته وسوَّى صورته في أحسن تقويم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:26, 75:27, 75:28, 75:29, 75:30, 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "And made of him two sexes, male and female."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجعل من هذا الإنسان الصنفين: الذكر والأنثى",
+      "en": "He made of this human both kinds, male and female",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فجعل منه الزوجين الذكر والأنثى",
+      "en": "Ibn Kathir: and made of him two sexes, male and female",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فخلقه الله بقدرته وسوى صورته في أحسن تقويم",
+      "en": "Allah created him by His power and fashioned his form in the best stature",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

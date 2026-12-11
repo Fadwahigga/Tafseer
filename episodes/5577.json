@@ -1,0 +1,60 @@
+{
+  "id": 5577,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:26",
+  "ayah_text_ar": "كَلَّآ إِذَا بَلَغَتِ ٱلتَّرَاقِىَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:26, retrieved 2026-12-12.",
+  "translation_en": "No! When it [i.e., the soul] has reached the collar bones",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا بلغت التراقي | تفسير القيامة (26)",
+  "title_en": "When it reaches the collarbones | Tafsir of Al-Qiyamah (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/75:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 75:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "يعظ تعالى عباده بذكر حال المحتضر ... فحينئذ يشتد الكرب ... وهي العظام المكتنفة لثغرة النحر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:26, 75:27, 75:28, 75:29, 75:30, 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "your soul will be pulled out of your body and it will reach your collarbones. ... This will become something witnessed by you with your own eyes."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يعظ الله عباده بحال المحتضر، إذا بلغت روحه التراقي اشتد الكرب",
+      "en": "Allah admonishes His servants with the dying person: when his soul reaches the collarbones, the anguish grows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تنتزع روحك من جسدك وتبلغ تراقيك، فتشاهد ما أخبرتك به عيانا",
+      "en": "Ibn Kathir: your soul is drawn out of your body and reaches your collarbones, and you see with your own eyes what I told you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي العظام المكتنفة لثغرة النحر",
+      "en": "The bones surrounding the hollow of the throat",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

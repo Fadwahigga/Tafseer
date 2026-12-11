@@ -1,0 +1,60 @@
+{
+  "id": 5588,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:37",
+  "ayah_text_ar": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّ يُمْنَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:37, retrieved 2026-12-12.",
+  "translation_en": "Had he not been a sperm from semen emitted?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألم يك نطفة | تفسير القيامة (37)",
+  "title_en": "Was he not a drop? | Tafsir of Al-Qiyamah (37)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:37, 75:38, 75:39, 75:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "ألم يك هذا الإنسان نطفة ضعيفة من ماء مهين يراق ويصب في الأرحام ... أيظنُّ هذا الإنسان المنكر للبعث أن يُترك هَمَلا لا يُؤمر ولا يُنْهى، ولا يحاسب ولا يعاقب؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:26, 75:27, 75:28, 75:29, 75:30, 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah uses the beginning of creation as a proof for the repetition of the creation"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم يك هذا الإنسان نطفة ضعيفة من ماء مهين يصب في الأرحام؟",
+      "en": "Was this man not a weak drop of despised fluid poured into wombs?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استدل بابتداء الخلق على إعادته",
+      "en": "Ibn Kathir: He used the beginning of creation as proof of its repetition",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أيظن هذا المنكر للبعث أن يترك هملا لا يحاسب ولا يعاقب؟",
+      "en": "Does this denier of resurrection think he will be left unattended, not reckoned or punished?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5565,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:14",
+  "ayah_text_ar": "بَلِ ٱلْإِنسَـٰنُ عَلَىٰ نَفْسِهِۦ بَصِيرَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:14, retrieved 2026-12-12.",
+  "translation_en": "Rather, man, against himself, will be a witness,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على نفسه بصيرة | تفسير القيامة (14)",
+  "title_en": "A witness against himself | Tafsir of Al-Qiyamah (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:14, 75:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "بل الإنسان حجة واضحة على نفسه تلزمه بما فعل أو ترك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:1, 75:2, 75:3, 75:4, 75:5, 75:6, 75:7, 75:8, 75:9, 75:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "His hearing, his sight, his two hands, his two legs and his limbs. ... This means he is a witness against himself. ... someone who sees the shortcomings of the people and their sins, yet he is heedless of his own sins."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الإنسان حجة واضحة على نفسه تلزمه بما فعل أو ترك",
+      "en": "Man is clear proof against himself, binding him to what he did or left",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: سمعه وبصره ويداه ورجلاه وجوارحه، وقال قتادة: شاهد على نفسه",
+      "en": "Ibn Kathir: from Ibn Abbas: his hearing, sight, hands, feet and limbs; Qatadah said: a witness against himself",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: يبصر عيوب الناس وذنوبهم وهو غافل عن ذنوبه",
+      "en": "Qatadah also said: he sees people's faults and sins while heedless of his own",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

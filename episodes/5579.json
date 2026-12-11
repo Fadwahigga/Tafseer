@@ -1,0 +1,60 @@
+{
+  "id": 5579,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:28",
+  "ayah_text_ar": "وَظَنَّ أَنَّهُ ٱلْفِرَاقُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:28, retrieved 2026-12-12.",
+  "translation_en": "And he [i.e., the dying one] is certain that it is the [time of] separation",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وظن أنه الفراق | تفسير القيامة (28)",
+  "title_en": "Certain of parting | Tafsir of Al-Qiyamah (28)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:26, 75:27, 75:28, 75:29, 75:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأيقن المحتضر أنَّ الذي نزل به هو فراق الدنيا؛ لمعاينته ملائكة الموت ... وقال بعض الحاضرين لبعض: هل مِن راق يَرْقيه ويَشْفيه مما هو فيه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:26, 75:27, 75:28, 75:29, 75:30, 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "May Allah make us firm at that time with the Firm Statement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأيقن المحتضر أن الذي نزل به فراق الدنيا، لمعاينته ملائكة الموت",
+      "en": "The dying man is certain that what has come is parting from the world, as he sees the angels of death",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نسأل الله أن يثبتنا عند ذلك بالقول الثابت",
+      "en": "Ibn Kathir: may Allah make us firm at that time with the firm word",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال بعض الحاضرين لبعض: هل من راق يشفيه؟",
+      "en": "Those present say to each other: is there anyone to cure him?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

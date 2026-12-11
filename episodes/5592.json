@@ -1,0 +1,60 @@
+{
+  "id": 5592,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:1",
+  "ayah_text_ar": " هَلْ أَتَىٰ عَلَى ٱلْإِنسَـٰنِ حِينٌ مِّنَ ٱلدَّهْرِ لَمْ يَكُن شَيْـًٔا مَّذْكُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:1, retrieved 2026-12-12.",
+  "translation_en": "Has there [not] come upon man a period of time when he was not a thing [even] mentioned?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل أتى على الإنسان حين | تفسير الانسان (1)",
+  "title_en": "Not even mentioned | Tafsir of Al-Insan (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "فذكر أنه مر عليه دهر طويل وهو الذي قبل وجوده، وهو معدوم بل ليس مذكورا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:1, 76:2, 76:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah informs that He brought man into existence after he was not even a thing worth mentioning, due to his lowliness and weakness. ... used to recite in the Morning prayer on Friday"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مر على الإنسان دهر طويل قبل وجوده، وهو معدوم ليس مذكورا",
+      "en": "A long age passed over man before he existed, when he was nothing, not even mentioned",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أوجده بعد أن لم يكن شيئا يذكر لحقارته وضعفه",
+      "en": "Ibn Kathir: He brought him into being when he was nothing worth mentioning, for his lowliness and weakness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم عن ابن عباس: كان النبي يقرأ في صبح الجمعة الم تنزيل وهل أتى على الإنسان",
+      "en": "In Muslim from Ibn Abbas: the Prophet recited Alif Lam Mim Tanzil and Hal ata ala al-insan in the Friday dawn prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

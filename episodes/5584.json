@@ -1,0 +1,60 @@
+{
+  "id": 5584,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:33",
+  "ayah_text_ar": "ثُمَّ ذَهَبَ إِلَىٰٓ أَهْلِهِۦ يَتَمَطَّىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:33, retrieved 2026-12-12.",
+  "translation_en": "And then he went to his people, swaggering [in pride].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ذهب إلى أهله يتمطى | تفسير القيامة (33)",
+  "title_en": "Strutting to his family | Tafsir of Al-Qiyamah (33)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/75:33/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم مضى إلى أهله يتبختر مختالا في مشيته."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:26, 75:27, 75:28, 75:29, 75:30, 75:31, 75:32, 75:33, 75:34, 75:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means arrogantly. ... Qatadah and Zayd bin Aslam both said ... stubborn, cruel, obstinate, wanton, lazy, having no concern and doing no deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم مضى إلى أهله يتبختر مختالا في مشيته",
+      "en": "Then he went off to his family, strutting proudly in his walk",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: مختالا، وقال قتادة وزيد بن أسلم: يتبختر",
+      "en": "Ibn Kathir: from Ibn Abbas: arrogantly; Qatadah and Zayd ibn Aslam: strutting",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أشرا بطرا كسلانا، لا همة له ولا عمل",
+      "en": "Insolent, wanton and lazy, with no concern and no deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

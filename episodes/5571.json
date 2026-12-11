@@ -1,0 +1,60 @@
+{
+  "id": 5571,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:20",
+  "ayah_text_ar": "كَلَّا بَلْ تُحِبُّونَ ٱلْعَاجِلَةَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:20, retrieved 2026-12-12.",
+  "translation_en": "No! But you [i.e., mankind] love the immediate",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تحبون العاجلة | تفسير القيامة (20)",
+  "title_en": "You love the fleeting | Tafsir of Al-Qiyamah (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/75:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 75:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "وتسعون فيما يحصلها، وفي لذاتها وشهواتها، وتؤثرونها على الآخرة ... والإنسان مولع بحب العاجل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:16, 75:17, 75:18, 75:19, 75:20, 75:21, 75:22, 75:23, 75:24, 75:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "their only concern is the present worldly life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي أوجب لكم الغفلة أنكم تحبون العاجلة وتؤثرونها على الآخرة",
+      "en": "What made you heedless is that you love the fleeting world and prefer it to the Hereafter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إنما حملهم على التكذيب أن همتهم الدنيا العاجلة",
+      "en": "Ibn Kathir: what drove them to deny was that their only concern was this present world",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والإنسان مولع بحب العاجل",
+      "en": "Man is fond of what is near at hand",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

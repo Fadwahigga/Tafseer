@@ -1,0 +1,60 @@
+{
+  "id": 5569,
+  "surah": 75,
+  "surah_name_ar": "القيامة",
+  "surah_name_en": "Al-Qiyamah",
+  "ayahs": "75:18",
+  "ayah_text_ar": "فَإِذَا قَرَأْنَـٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 75:18, retrieved 2026-12-12.",
+  "translation_en": "So when We have recited it [through Gabriel], then follow its recitation.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاتبع قرآنه | تفسير القيامة (18)",
+  "title_en": "Follow its recitation | Tafsir of Al-Qiyamah (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/75:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 75:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: إذا كمل جبريل قراءة ما أوحى الله إليك، فحينئذ اتبع ما قرأه وأقرأه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/75:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 75:16, 75:17, 75:18, 75:19, 75:20, 75:21, 75:22, 75:23, 75:24, 75:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "listen to it then recite it as he taught you to recite it. ... meaning, listen to it and pay attention."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا كمل جبريل قراءة ما أوحى الله إليك، فحينئذ اتبع ما قرأه وأقرأه",
+      "en": "When Jibril finishes reciting what Allah revealed to you, then follow what he recited",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استمع له ثم اقرأه كما أقرأك",
+      "en": "Ibn Kathir: listen to it, then recite it as he taught you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: فاستمع له وأنصت",
+      "en": "Ibn Abbas said: listen to it and pay attention",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
