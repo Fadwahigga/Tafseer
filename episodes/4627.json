@@ -1,0 +1,68 @@
+{
+  "id": 4627,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:15",
+  "ayah_text_ar": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:15, retrieved 2026-12-11.",
+  "translation_en": "The believers are only the ones who have believed in Allāh and His Messenger and then doubt not but strive with their properties and their lives in the cause of Allāh. It is those who are the truthful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك هم الصادقون | تفسير الحجرات (15)",
+  "title_en": "Those are the truthful | Tafsir of Al-Hujurat (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: من جمعوا بين الإيمان والجهاد في سبيله ... فجهاده لنفسه على ذلك، من باب أولى وأحرى ... وشرط تعالى في الإيمان عدم الريب، وهو الشك ... لأن الإيمان النافع هو الجزم اليقيني ... أي: الذين صدقوا إيمانهم بأعمالهم الجميلة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:14, 49:15, 49:16, 49:17, 49:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "They do not have doubts and their Faith was not shaken. ... they gladly gave away their life and the most precious of their wealth in obedience to Allah ... unlike some bedouins who are faithful only by words outwardly!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المؤمنون حقا من جمعوا بين الإيمان والجهاد، فمن جاهد غيره على الإسلام فجهاده لنفسه أولى",
+      "en": "True believers combine faith and striving; whoever strives with others for Islam strives with himself all the more",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وشرط في الإيمان عدم الريب، فالإيمان النافع هو الجزم اليقيني",
+      "en": "He made freedom from doubt a condition of faith, for beneficial faith is firm certainty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يشكوا ولم يتزلزل إيمانهم، وبذلوا أنفسهم ونفائس أموالهم طاعة لله",
+      "en": "Ibn Kathir: they did not doubt and their faith was not shaken; they gave their lives and their most precious wealth in obedience to Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الصادقون الذين صدقوا إيمانهم بأعمالهم، لا كبعض الأعراب المؤمنين بالقول ظاهرا",
+      "en": "The truthful prove their faith by their deeds, unlike some bedouins whose faith is outward words",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

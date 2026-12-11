@@ -1,0 +1,60 @@
+{
+  "id": 4629,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:17",
+  "ayah_text_ar": "يَمُنُّونَ عَلَيْكَ أَنْ أَسْلَمُوا۟ ۖ قُل لَّا تَمُنُّوا۟ عَلَىَّ إِسْلَـٰمَكُم ۖ بَلِ ٱللَّهُ يَمُنُّ عَلَيْكُمْ أَنْ هَدَىٰكُمْ لِلْإِيمَـٰنِ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:17, retrieved 2026-12-11.",
+  "translation_en": "They consider it a favor to you that they have accepted Islām. Say, \"Do not consider your Islām a favor to me. Rather, Allāh has conferred favor upon you that He has guided you to the faith, if you should be truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يمنون عليك أن أسلموا | تفسير الحجرات (17)",
+  "title_en": "Your Islam is no favour to him | Tafsir of Al-Hujurat (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا تجمل بما لا يجمل، وفخر بما لا ينبغي لهم ... فإن المنة لله تعالى عليهم ... ومنته عليهم بالإيمان، أعظم من كل شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:14, 49:15, 49:16, 49:17, 49:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "for the benefit of your Islam will only be yours ... Have I not found you astray and Allah guided you through me"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "منوا على الرسول بإسلامهم، وهذا تجمل بما لا يجمل وفخر بما لا ينبغي",
+      "en": "They counted their Islam a favour to the Messenger: adorning themselves with what does not adorn, boasting of what they should not",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل المنة لله عليهم، ومنته بهدايتهم إلى الإسلام والإيمان أعظم من كل شيء",
+      "en": "Rather the favour is Allah's upon them, and His favour of guiding them to Islam and faith is greater than anything",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نفع إسلامكم لكم، وقال النبي للأنصار يوم حنين: ألم أجدكم ضلالا فهداكم الله بي؟",
+      "en": "Ibn Kathir: the benefit of your Islam is yours; the Prophet told the Ansar at Hunayn: did I not find you astray, and Allah guided you through me?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

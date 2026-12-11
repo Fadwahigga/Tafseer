@@ -1,0 +1,67 @@
+{
+  "id": 4618,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:6",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَـٰلَةٍ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَـٰدِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:6, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن جاءكم فاسق بنبإ فتبينوا | تفسير الحجرات (6)",
+  "title_en": "Verify the news | Tafsir of Al-Hujurat (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "إذا أخبرهم فاسق بخبر أن يتثبتوا في خبره، ولا يأخذوه مجردًا ... فحصل من تلف النفوس والأموال، بغير حق ... أن خبر الصادق مقبول، وخبر الكاذب، مردود، وخبر الفاسق متوقف فيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:4, 49:5, 49:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is why groups of the scholars of Hadith refuse to accept narrations from narrators whose reliability is unknown"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا أخبرهم فاسق بخبر أن يتثبتوا ولا يأخذوه مجردا، ففي ذلك خطر كبير",
+      "en": "When a sinful person brings news, they must verify it and not take it as it is; there is great danger in that",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإن جعل خبره كخبر العدل حصل من تلف النفوس والأموال بغير حق ما يوجب الندامة",
+      "en": "If his report is treated as an upright man's, lives and wealth may be lost unjustly, leading to regret",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "خبر الصادق مقبول، وخبر الكاذب مردود، وخبر الفاسق متوقف فيه حتى تدل القرائن",
+      "en": "A truthful man's report is accepted, a liar's rejected, and a sinner's held until the evidence shows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ولهذا رد طوائف من المحدثين رواية من لا تعرف حاله",
+      "en": "Ibn Kathir: this is why groups of hadith scholars reject reports from narrators of unknown reliability",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,75 @@
+{
+  "id": 4610,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:27",
+  "ayah_text_ar": "لَّقَدْ صَدَقَ ٱللَّهُ رَسُولَهُ ٱلرُّءْيَا بِٱلْحَقِّ ۖ لَتَدْخُلُنَّ ٱلْمَسْجِدَ ٱلْحَرَامَ إِن شَآءَ ٱللَّهُ ءَامِنِينَ مُحَلِّقِينَ رُءُوسَكُمْ وَمُقَصِّرِينَ لَا تَخَافُونَ ۖ فَعَلِمَ مَا لَمْ تَعْلَمُوا۟ فَجَعَلَ مِن دُونِ ذَٰلِكَ فَتْحًا قَرِيبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:27, retrieved 2026-12-11.",
+  "translation_en": "Certainly has Allāh showed to His Messenger the vision [i.e., dream] in truth. You will surely enter al-Masjid al-Ḥarām, if Allāh wills, in safety, with your heads shaved and [hair] shortened, not fearing [anyone]. He knew what you did not know and has arranged before that a conquest near [at hand].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لقد صدق الله رسوله الرؤيا | تفسير الفتح (27)",
+  "title_en": "The vision fulfilled | Tafsir of Al-Fath (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "رأى في المدينة رؤيا أخبر بها أصحابه، أنهم سيدخلون مكة ويطوفون بالبيت ... أي: لا بد من وقوعها وصدقها، ولا يقدح في ذلك تأخر تأويلها ... من المصلحة والمنافع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:27, 48:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "Have I told you that you will go to it this year ... Then you will go to it and perform Tawaf around it. ... on the seventh year of Hijrah ... He granted a close victory, i.e. the treaty of peace that you conducted between you and your idolator enemies."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رأى النبي في المدينة رؤيا أخبر بها أصحابه: أنهم يدخلون مكة ويطوفون بالبيت",
+      "en": "In Madinah the Prophet saw a vision and told his companions: they would enter Makkah and circle the House",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سأل عمر بعد الصلح، فقال النبي: أفأخبرتك أنك تأتيه عامك هذا؟ فإنك آتيه ومطوف به",
+      "en": "Ibn Kathir: Umar asked after the treaty, and the Prophet said: did I tell you that you would go this year? You will go and circle it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلا بد من وقوعها وصدقها، ولا يقدح في ذلك تأخر تأويلها",
+      "en": "It must come true; its fulfilment being delayed does not discredit it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتحقق ذلك في العمرة التي في العام التالي، السنة السابعة من الهجرة",
+      "en": "It came true in the Umrah of the following year, the seventh year of Hijrah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فعلم ما لم تعلموا من المصلحة، فجعل من دون الدخول فتحا قريبا: صلح الحديبية",
+      "en": "He knew the benefit you did not, so before the entry He granted a near victory: the treaty of Hudaybiyyah",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

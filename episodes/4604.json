@@ -1,0 +1,67 @@
+{
+  "id": 4604,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:21",
+  "ayah_text_ar": "وَأُخْرَىٰ لَمْ تَقْدِرُوا۟ عَلَيْهَا قَدْ أَحَاطَ ٱللَّهُ بِهَا ۚ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍ قَدِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:21, retrieved 2026-12-11.",
+  "translation_en": "And [He promises] other [victories] that you were [so far] unable to [realize] which Allāh has already encompassed. And ever is Allāh, over all things, competent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأخرى لم تقدروا عليها | تفسير الفتح (21)",
+  "title_en": "Other gains yet beyond you | Tafsir of Al-Fath (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: وعدكم أيضا غنيمة أخرى ... أي: هو قادر عليها، وتحت تدبيره وملكه، وقد وعدكموها، فلا بد من وقوع ما وعد به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:20, 48:21, 48:22, 48:23, 48:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "Qatadah said that this part of the Ayah refers to the conquest of Makkah, and this opinion was preferred by Ibn Jarir. ... Ibn Abi Layla and Al-Hasan Al-Basri said that it refers to victories over the Persians and the Romans ... while Mujahid said that it refers to every victory and all spoils of war, until the Day of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووعدكم غنيمة أخرى لم تقدروا عليها وقت هذا الخطاب",
+      "en": "He also promised you other spoils, beyond your reach at the time these words came",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قد أحاط الله بها: هو قادر عليها وتحت تدبيره وملكه، فلا بد من وقوع ما وعد به",
+      "en": "Allah has encompassed them: He is able over them, they are under His control, so what He promised must come",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: هي فتح مكة واختاره ابن جرير، وقال ابن أبي ليلى والحسن: فتوح فارس والروم",
+      "en": "Ibn Kathir: Qatadah said it is the conquest of Makkah, preferred by Ibn Jarir; Ibn Abi Layla and al-Hasan said the victories over Persia and Rome",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: هي كل فتح وكل غنيمة إلى يوم القيامة",
+      "en": "Mujahid said it is every victory and all spoils, until the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

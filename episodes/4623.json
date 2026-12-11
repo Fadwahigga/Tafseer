@@ -1,0 +1,74 @@
+{
+  "id": 4623,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:11",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَـٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَـٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:11, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, let not a people ridicule [another] people; perhaps they may be better than them; nor let women ridicule [other] women; perhaps they may be better than them. And do not insult one another and do not call each other by [offensive] nicknames. Wretched is the name [i.e., mention] of disobedience after [one's] faith. And whoever does not repent - then it is those who are the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يسخر قوم من قوم | تفسير الحجرات (11)",
+  "title_en": "Do not mock one another | Tafsir of Al-Hujurat (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "بكل كلام، وقول، وفعل دال على تحقير الأخ المسلم، فإن ذلك حرام ... أي: لا يعب بعضكم على بعض ... لأن المؤمنين ينبغي أن يكون هكذا حالهم كالجسد الواحد ... فالناس قسمان: ظالم لنفسه غير تائب، وتائب مفلح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "Arrogance is refusing the truth and belittling people. ... for the injured party could be more honored and dearer to Allah the Exalted than those who ridicule and belittle them. ... This Ayah was revealed about us, Banu Salamah ... every man among us had two or three nicknames."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "السخرية بكل قول وفعل دال على تحقير الأخ المسلم حرام، وعسى أن يكون المسخور به خيرا",
+      "en": "Mockery by any word or act that belittles a Muslim brother is forbidden; the mocked may well be better",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الكبر بطر الحق وغمص الناس، وقد يكون المسخور منه أكرم على الله من الساخر",
+      "en": "Ibn Kathir: arrogance is rejecting truth and belittling people; the one mocked may be more honoured by Allah than the mocker",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تلمزوا أنفسكم: لا يعب بعضكم بعضا، فالمؤمنون كالجسد الواحد",
+      "en": "Do not defame yourselves: let none of you fault another, for believers are like one body",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال أبو جبيرة بن الضحاك: نزلت فينا بني سلمة، كان للرجل منا لقبان أو ثلاثة",
+      "en": "Abu Jabirah ibn al-Dahhak said: it came down about us, Banu Salamah; each man among us had two or three nicknames",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن لم يتب فأولئك هم الظالمون، فالناس ظالم لنفسه غير تائب، أو تائب مفلح",
+      "en": "Whoever does not repent is a wrongdoer: people are either wronging themselves unrepentant, or repentant and successful",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

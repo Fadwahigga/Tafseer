@@ -1,0 +1,67 @@
+{
+  "id": 4622,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:10",
+  "ayah_text_ar": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:10, retrieved 2026-12-11.",
+  "translation_en": "The believers are but brothers, so make settlement between your brothers. And fear Allāh that you may receive mercy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما المؤمنون إخوة | تفسير الحجرات (10)",
+  "title_en": "Believers are brothers | Tafsir of Al-Hujurat (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا عقد، عقده الله بين المؤمنين ... في مشرق الأرض ومغربها ... أخوة توجب أن يحب له المؤمنون، ما يحبون لأنفسهم، ويكرهون له، ما يكرهون لأنفسهم ... أن الاقتتال بين المؤمنين مناف للأخوة الإيمانية ... وعلى ذلك مذهب أهل السنة والجماعة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:9, 49:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Muslim is the brother of the Muslim, he is not unjust with him nor does he forsake him. ... Allah helps the servant as long as the servant helps his brother."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عقد عقده الله بين المؤمنين: كل من آمن في مشرق الأرض ومغربها فهو أخ للمؤمنين",
+      "en": "A bond Allah tied between the believers: whoever believes, east or west of the earth, is their brother",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أخوة توجب أن يحبوا له ما يحبون لأنفسهم، ويكرهوا له ما يكرهون لأنفسهم",
+      "en": "A brotherhood requiring them to love for him what they love for themselves, and dislike for him what they dislike for themselves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: المسلم أخو المسلم لا يظلمه ولا يسلمه، والله في عون العبد ما كان العبد في عون أخيه",
+      "en": "Ibn Kathir: a Muslim is a Muslim's brother, he neither wrongs him nor forsakes him; Allah helps the servant as long as he helps his brother",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والاقتتال مناف للأخوة الإيمانية، لكن الإيمان لا يزول به، وهو مذهب أهل السنة والجماعة",
+      "en": "Fighting contradicts the brotherhood of faith, yet faith does not vanish by it: the position of Ahl al-Sunnah wal-Jama'ah",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 4624,
+  "surah": 49,
+  "surah_name_ar": "الحجرات",
+  "surah_name_en": "Al-Hujurat",
+  "ayahs": "49:12",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 49:12, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allāh; indeed, Allāh is Accepting of Repentance and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اجتنبوا كثيرا من الظن | تفسير الحجرات (12)",
+  "title_en": "Avoid much suspicion | Tafsir of Al-Hujurat (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/49:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 49:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل لا يزال به، حتى يقول ما لا ينبغي، ويفعل ما لا ينبغي ... أي: لا تفتشوا عن عورات المسلمين، ولا تتبعوها، واتركوا المسلم على حاله ... وأن الغيبة من الكبائر، لأن الله شبهها بأكل لحم الميت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/49:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 49:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "Beware of suspicion, for suspicion is the worst of false tales ... servants! Be brothers! ... Mentioning about your brother in a manner that he dislikes. ... If he was as you mentioned, you will have committed backbiting. But if he was not as you say about him, you will have falsely accused him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ظن السوء لا يبقى في القلب وحده، بل يدفع صاحبه حتى يقول ما لا ينبغي ويفعل ما لا ينبغي",
+      "en": "Ill suspicion does not stay in the heart alone; it pushes its owner until he says and does what he should not",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إياكم والظن فإن الظن أكذب الحديث، ولا تجسسوا، وكونوا عباد الله إخوانا",
+      "en": "Ibn Kathir: beware of suspicion, for suspicion is the falsest talk; do not spy, and be brothers, servants of Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تجسسوا: لا تفتشوا عن عورات المسلمين، واتركوا المسلم على حاله",
+      "en": "Do not spy: do not search out Muslims' faults; leave a Muslim as he is",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والغيبة ذكرك أخاك بما يكره، فإن كان فيه فقد اغتبته، وإن لم يكن فيه فقد بهته",
+      "en": "Backbiting is mentioning your brother in a way he dislikes; if it is true you backbit him, and if not you slandered him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "شبهها الله بأكل لحم الميت، فالغيبة من الكبائر",
+      "en": "Allah likened it to eating dead flesh, so backbiting is a major sin",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
