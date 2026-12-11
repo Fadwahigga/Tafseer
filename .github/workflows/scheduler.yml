@@ -7,7 +7,7 @@ name: Scheduler (starts the upload workflows)
 # since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
 # the next item and moves its pointer. A missed hour is made up the next time this fires; an
 # upload still missing at midnight UTC is not carried into the next day, so the daily count
-# never goes over 5 tafseer + 3 names + 1 dua (the channel can upload about 11 in 24 hours).
+# never goes over 5 tafseer + 3 names + 1 dua + 1 Juz Amma (the channel can upload about 11 in 24 hours).
 # It uses the built-in GITHUB_TOKEN, which GitHub allows to start workflow_dispatch runs.
 # What starts THIS workflow: since 2026-12-11 a cron-job.org job ("Tafseer scheduler", hourly at
 # :07) calls the workflow_dispatch API with a fine-grained token (this repo only, Actions: read
@@ -66,3 +66,6 @@ jobs:
 
           [ "$(cat state/duas_next.txt)" -le 36 ] && LEFT=yes || LEFT=no
           run_if_behind duas.yml "1630" "Update duas state after dua " "$LEFT"
+
+          [ "$(cat state/juz_amma_next.txt)" -le 37 ] && LEFT=yes || LEFT=no
+          run_if_behind juz_amma.yml "1700" "Update juz amma state after video " "$LEFT"

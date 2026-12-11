@@ -22,9 +22,9 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `state/uploaded.txt`: created by the workflow, lists uploaded episodes so none is uploaded twice
 - `state/next_episode.txt`: which episode the schedule renders next
 - `.github/workflows/scheduler.yml`: the only timer. GitHub's own timer is best effort and dropped
-  most fires on 2026-12-10, so this runs every hour and starts render, names or duas when one has
+  most fires on 2026-12-10, so this runs every hour and starts render, names, duas or juz_amma when one has
   fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
-  slots are made up later the same day, never carried over, so the daily counts (5, 3, 1) hold.
+  slots are made up later the same day, never carried over, so the daily counts (5, 3, 1, 1) hold.
   It uses the built-in `GITHUB_TOKEN`: no personal token to expire
 - `tests/fails_one_source.json`: an example that must fail the check
 
@@ -174,3 +174,27 @@ Quran, recited by Mishary Rashid Alafasy, one video a day at 7:30 PM Riyadh time
   `state/duas_next.txt`, uploaded list in `state/duas_uploaded.txt`. One a day because the
   channel can upload about 11 videos in 24 hours and the tafseer and names workflows already use
   8. After video 36 the scheduler stops starting it.
+
+## The Juz Amma Memorization playlist
+
+A fifth playlist, "حفظ جزء عم للمبتدئين | Juz Amma Memorization for Beginners" (`PLEl6U5x6L_8Y`): one video
+per surah of Juz Amma, in the order they are usually learnt (video 1 is An-Nas,
+video 37 is An-Naba), recited by Mahmoud Khalil al-Husary in his teaching recitation (Muallim,
+`Husary_Muallim_128kbps` on EveryAyah.com). Each of its ayah files ends with a pause of about three
+seconds for the learner to repeat.
+
+- Slides: a title slide, the Bismillah once, every ayah three times in a row (the top corners say
+  which ayah and which repetition), a silent slide announcing the whole surah, the Bismillah and the
+  whole surah once, a credits slide. The description has a chapter per ayah (merged where one would
+  be under YouTube's 10 s minimum) and one for the whole surah. Videos run
+  from about 3.5 minutes (An-Nas) to about 31 (An-Naba).
+- `scripts/make_juz_amma.py fetch` writes `juz_amma/juz_amma.json`; `check` (run before every
+  render) fails on a wrong ayah count or a recitation file missing on EveryAyah.com.
+- `scripts/render_juz_amma.py N OUT_DIR`: the MP4, metadata, tags and thumbnail (`out/juz_amma_<NNN>.*`).
+- `.github/workflows/juz_amma.yml`: one run a day at 8:00 PM Riyadh time (17:00 UTC, started by
+  `scheduler.yml`) and a manual button; playlist `PLEl6U5x6L_8Y`, sorted oldest first. Next video in
+  `state/juz_amma_next.txt`, uploaded list in `state/juz_amma_uploaded.txt`. One a day because the
+  channel can upload about 11 videos in 24 hours and the other workflows use 9. After video 37 the
+  scheduler stops starting it.
+- Uploaded as not made for kids (the uploader's setting for every playlist), so the titles, tags and
+  series name do not say the videos are for children.
