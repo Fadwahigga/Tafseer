@@ -1,0 +1,60 @@
+{
+  "id": 5593,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:2",
+  "ayah_text_ar": "إِنَّا خَلَقْنَا ٱلْإِنسَـٰنَ مِن نُّطْفَةٍ أَمْشَاجٍ نَّبْتَلِيهِ فَجَعَلْنَـٰهُ سَمِيعًۢا بَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:2, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We created man from a sperm-drop mixture that We may try him; and We made him hearing and seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من نطفة أمشاج نبتليه | تفسير الانسان (2)",
+  "title_en": "A mingled drop, to test him | Tafsir of Al-Insan (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "بذلك لنعلم هل يرى حاله الأولى ويتفطن لها أم ينساها وتغره نفسه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:1, 76:2, 76:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means the fluid of the man and the fluid of the woman when they meet and mix. ... We gave him the faculties of hearing and sight so that he would be able to use them for obedience and disobedience."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق آدم من طين، ثم جعل نسله من ماء مهين، ليبتليه: هل يذكر حاله الأولى أم ينساها؟",
+      "en": "He made Adam from clay, then his descendants from a lowly fluid, to test whether man remembers his first state or forgets it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: ماء الرجل وماء المرأة إذا اجتمعا واختلطا",
+      "en": "Ibn Kathir: from Ibn Abbas: the fluid of the man and of the woman when they meet and mix",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجعل له السمع والبصر ليتمكن بها من الطاعة والمعصية",
+      "en": "He gave him hearing and sight, with which he can obey or disobey",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

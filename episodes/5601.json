@@ -1,0 +1,60 @@
+{
+  "id": 5601,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:10",
+  "ayah_text_ar": "إِنَّا نَخَافُ مِن رَّبِّنَا يَوْمًا عَبُوسًا قَمْطَرِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:10, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We fear from our Lord a Day austere and distressful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوما عبوسا قمطريرا | تفسير الانسان (10)",
+  "title_en": "A grim, distressing Day | Tafsir of Al-Insan (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: شديد الجهمة والشر ... أي: ضنكا ضيقا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 76:10, 76:11, 76:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "Abus means difficult and Qamtarir means long. ... Faces will be made to frown due to dismay."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عبوسا: شديد الجهمة والشر، وقمطريرا: ضنكا ضيقا",
+      "en": "Abus: severely grim and evil; qamtarir: narrow and distressing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: عبوس ضيق، وقمطرير طويل",
+      "en": "Ibn Kathir: from Ibn Abbas: abus is hard and qamtarir is long",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال سعيد بن جبير وقتادة: تعبس فيه الوجوه من الهول",
+      "en": "Sa'id ibn Jubayr and Qatadah said: faces frown on it from dismay",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

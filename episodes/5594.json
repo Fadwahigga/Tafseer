@@ -1,0 +1,60 @@
+{
+  "id": 5594,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:3",
+  "ayah_text_ar": "إِنَّا هَدَيْنَـٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:3, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We guided him to the way, be he grateful or be he ungrateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا هديناه السبيل | تفسير الانسان (3)",
+  "title_en": "Shown the way | Tafsir of Al-Insan (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم أرسل إليه الرسل، وأنزل عليه الكتب، وهداه الطريق الموصلة إلى الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:1, 76:2, 76:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "We explained to him the path of good and the path of evil. ... All of mankind wakes up in the morning the merchant of his own soul. So he either imprisons it or sets it free."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسل إليه الرسل وأنزل الكتب، وهداه الطريق الموصلة إلى الله، وحذره طريق الهلاك",
+      "en": "He sent him messengers and books, showed him the road to Allah, and warned him of the road to ruin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بينا له طريق الخير وطريق الشر، كقوله: وهديناه النجدين",
+      "en": "Ibn Kathir: We explained to him the path of good and of evil, as in: We showed him the two ways",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: كل الناس يغدو فبائع نفسه فمعتقها أو موبقها",
+      "en": "In Muslim: all people go out in the morning selling their souls, freeing them or ruining them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5615,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:24",
+  "ayah_text_ar": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تُطِعْ مِنْهُمْ ءَاثِمًا أَوْ كَفُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:24, retrieved 2026-12-12.",
+  "translation_en": "So be patient for the decision of your Lord and do not obey from among them a sinner or ungrateful [disbeliever].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاصبر لحكم ربك | تفسير الانسان (24)",
+  "title_en": "Be patient for your Lord's decree | Tafsir of Al-Insan (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: اصبر لحكمه القدري، فلا تسخطه، ولحكمه الديني، فامض عليه ... فإن طاعة الكفار والفجار والفساق، لا بد أن تكون في المعاصي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:23, 76:24, 76:25, 76:26, 76:27, 76:28, 76:29, 76:30, 76:31",
+      "retrieved": "2026-12-12",
+      "excerpt": "The Athim is the sinner in his deeds and the Kafur is the disbeliever in his heart."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اصبر لحكمه القدري فلا تسخطه، ولحكمه الديني فامض عليه",
+      "en": "Be patient with His decree of fate, not resenting it, and with His law, going forward with it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الآثم الفاجر في أفعاله، والكفور الكافر بقلبه",
+      "en": "Ibn Kathir: the athim is the sinner in deeds, the kafur the disbeliever at heart",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن طاعة الكفار والفساق لا تكون إلا في المعاصي",
+      "en": "Obeying disbelievers and sinners can only be in disobedience",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

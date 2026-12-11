@@ -1,0 +1,60 @@
+{
+  "id": 5604,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:13",
+  "ayah_text_ar": "مُّتَّكِـِٔينَ فِيهَا عَلَى ٱلْأَرَآئِكِ ۖ لَا يَرَوْنَ فِيهَا شَمْسًا وَلَا زَمْهَرِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:13, retrieved 2026-12-12.",
+  "translation_en": "[They will be] reclining therein on adorned couches. They will not see therein any [burning] sun or [freezing] cold.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يرون فيها شمسا ولا زمهريرا | تفسير الانسان (13)",
+  "title_en": "No scorching sun, no bitter cold | Tafsir of Al-Insan (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:13",
+      "retrieved": "2026-12-12",
+      "excerpt": "والأرائك هي السرر التي عليها اللباس المزين ... بل جميع أوقاتهم في ظل ظليل، لا حر ولا برد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:13, 76:14, 76:15, 76:16, 76:17, 76:18, 76:19, 76:20, 76:21, 76:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "rather there will only be one climate that will be always and eternal and they will not want it to be changed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الاتكاء التمكن من الجلوس في حال الرفاهية، والأرائك السرر عليها اللباس المزين",
+      "en": "Reclining is sitting at ease in comfort; the ara'ik are couches spread with adorned covers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جميع أوقاتهم في ظل ظليل، لا حر ولا برد",
+      "en": "All their time is in deep shade, with no heat and no cold",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هواء واحد دائم سرمدي لا يبغون عنه حولا",
+      "en": "Ibn Kathir: one climate, constant and eternal, which they never wish changed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5603,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:12",
+  "ayah_text_ar": "وَجَزَىٰهُم بِمَا صَبَرُوا۟ جَنَّةً وَحَرِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:12, retrieved 2026-12-12.",
+  "translation_en": "And will reward them for what they patiently endured [with] a garden [in Paradise] and silk [garments].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنة وحريرا | تفسير الانسان (12)",
+  "title_en": "A garden and silk | Tafsir of Al-Insan (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "على طاعة الله، فعملوا ما أمكنهم منها، وعن معاصي الله، فتركوها، وعلى أقدار الله المؤلمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:4, 76:5, 76:6, 76:7, 76:8, 76:9, 76:10, 76:11, 76:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means a home that is spacious, a delightful life and fine clothing. ... Because they were patient in leaving off their desires in the world."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بما صبروا على طاعة الله، وعن معاصيه، وعلى أقداره المؤلمة",
+      "en": "For their patience in obeying Allah, refraining from sin, and with His painful decrees",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: منزلا رحبا وعيشا رغدا ولباسا حسنا",
+      "en": "Ibn Kathir: a spacious home, a delightful life and fine clothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال أبو سليمان الداراني: بما صبروا عن الشهوات في الدنيا",
+      "en": "Abu Sulayman ad-Darani said: for their patience in leaving desires in this world",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

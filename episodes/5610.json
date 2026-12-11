@@ -1,0 +1,60 @@
+{
+  "id": 5610,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:19",
+  "ayah_text_ar": "۞ وَيَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ إِذَا رَأَيْتَهُمْ حَسِبْتَهُمْ لُؤْلُؤًا مَّنثُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:19, retrieved 2026-12-12.",
+  "translation_en": "There will circulate among them young boys made eternal. When you see them, you would think them [as beautiful as] scattered pearls.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لؤلؤا منثورا | تفسير الانسان (19)",
+  "title_en": "Like scattered pearls | Tafsir of Al-Insan (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: خلقوا من الجنة للبقاء، لا يتغيرون ولا يكبرون، وهم في غاية الحسن ... وهذا من تمام لذة أهل الجنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:13, 76:14, 76:15, 76:16, 76:17, 76:18, 76:19, 76:20, 76:21, 76:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "when you see them dispersing to fulfill the needs of their masters, their great number, their beautiful faces ... you would think that they were scattered pearls."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولدان خلقوا للبقاء، لا يتغيرون ولا يكبرون، في غاية الحسن",
+      "en": "Youths created to remain, never changing or aging, in utmost beauty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا رأيتهم منتشرين في خدمة سادتهم وكثرتهم وصباحة وجوههم حسبتهم لؤلؤا منثورا",
+      "en": "Ibn Kathir: seeing them spread out serving their masters, with their numbers and fair faces, you would think them scattered pearls",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من تمام لذة أهل الجنة",
+      "en": "This is part of the full delight of Paradise's people",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

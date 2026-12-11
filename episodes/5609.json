@@ -1,0 +1,60 @@
+{
+  "id": 5609,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:18",
+  "ayah_text_ar": "عَيْنًا فِيهَا تُسَمَّىٰ سَلْسَبِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:18, retrieved 2026-12-12.",
+  "translation_en": "[From] a fountain within it [i.e., Paradise] named Salsabeel.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تسمى سلسبيلا | تفسير الانسان (18)",
+  "title_en": "A spring named Salsabil | Tafsir of Al-Insan (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "سميت بذلك لسلاستها ولذتها وحسنها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:13, 76:14, 76:15, 76:16, 76:17, 76:18, 76:19, 76:20, 76:21, 76:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "It (Salsabil) is the name of a spring in Paradise. ... It is called this due to its continuous flowing and the severity of its current."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عين في الجنة سميت سلسبيلا لسلاستها ولذتها وحسنها",
+      "en": "A spring in Paradise called Salsabil for its smoothness, delight and beauty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال عكرمة: اسم عين في الجنة",
+      "en": "Ibn Kathir: Ikrimah said: the name of a spring in Paradise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: سميت بذلك لسلاسة سيلها وحدة جريها",
+      "en": "Mujahid said: so named for its continuous flow and strong current",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5619,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:28",
+  "ayah_text_ar": "نَّحْنُ خَلَقْنَـٰهُمْ وَشَدَدْنَآ أَسْرَهُمْ ۖ وَإِذَا شِئْنَا بَدَّلْنَآ أَمْثَـٰلَهُمْ تَبْدِيلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:28, retrieved 2026-12-12.",
+  "translation_en": "We have created them and strengthened their forms, and when We will, We can change their likenesses with [complete] alteration.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وشددنا أسرهم | تفسير الانسان (28)",
+  "title_en": "We strengthened their frames | Tafsir of Al-Insan (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أحكمنا خلقتهم بالأعصاب، والعروق، والأوتار ... فالذي أوجدهم على هذه الحالة، قادر على أن يعيدهم بعد موتهم لجزائهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:23, 76:24, 76:25, 76:26, 76:27, 76:28, 76:29, 76:30, 76:31",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means their creation. ... This means, if We wish We can bring another group of people besides them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أحكمنا خلقتهم بالأعصاب والعروق والقوى، فالذي أوجدهم قادر على أن يعيدهم",
+      "en": "We made their frames firm with sinews, veins and strength; the One who made them can bring them back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد: أسرهم أي خلقهم",
+      "en": "Ibn Kathir: Ibn Abbas and Mujahid said: their frames means their creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن زيد وابن جرير: إذا شئنا أتينا بقوم آخرين غيرهم",
+      "en": "Ibn Zayd and Ibn Jarir said: if We willed We could bring another people in their place",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

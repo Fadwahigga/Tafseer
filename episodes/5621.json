@@ -1,0 +1,60 @@
+{
+  "id": 5621,
+  "surah": 76,
+  "surah_name_ar": "الانسان",
+  "surah_name_en": "Al-Insan",
+  "ayahs": "76:30",
+  "ayah_text_ar": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ ۚ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 76:30, retrieved 2026-12-12.",
+  "translation_en": "And you do not will except that Allāh wills. Indeed, Allāh is ever Knowing and Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما تشاؤون إلا أن يشاء الله | تفسير الانسان (30)",
+  "title_en": "Only if Allah wills | Tafsir of Al-Insan (30)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/76:30/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 76:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإن مشيئة الله نافذة ... فله الحكمة في هداية المهتدي، وإضلال الضال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/76:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 76:23, 76:24, 76:25, 76:26, 76:27, 76:28, 76:29, 76:30, 76:31",
+      "retrieved": "2026-12-12",
+      "excerpt": "no one is able to guide himself, enter into faith or bring about any benefit for himself ... He is Most Knowledgeable of who deserves to be guided. So, He makes guidance easy for him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مشيئة الله نافذة، وله الحكمة في هداية المهتدي وإضلال الضال",
+      "en": "Allah's will prevails, and His is the wisdom in guiding the guided and leaving astray the astray",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقدر أحد أن يهدي نفسه ولا يدخل في الإيمان إلا بمشيئة الله",
+      "en": "Ibn Kathir: no one can guide himself or enter faith except by Allah's will",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو أعلم بمن يستحق الهداية فييسرها له",
+      "en": "He knows best who deserves guidance and makes it easy for him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
