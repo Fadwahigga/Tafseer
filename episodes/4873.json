@@ -1,0 +1,60 @@
+{
+  "id": 4873,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:27",
+  "ayah_text_ar": "إِنَّا مُرْسِلُوا۟ ٱلنَّاقَةِ فِتْنَةً لَّهُمْ فَٱرْتَقِبْهُمْ وَٱصْطَبِرْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:27, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We are sending the she-camel as trial for them, so watch them and be patient.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا مرسلو الناقة فتنة لهم | تفسير القمر (27)",
+  "title_en": "The she camel as a test | Tafsir of Al-Qamar (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأرسل الله الناقة التي هي من أكبر النعم عليهم، آية من آيات الله، ونعمة يحتلبون من ضرعها ما يكفيهم أجمعين ... أي: اختبارا منه لهم وامتحانا ... أي: اصبر على دعوتك إياهم، وارتقب ما يحل بهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:23, 54:24, 54:25, 54:26, 54:27, 54:28, 54:29, 54:30, 54:31, 54:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "await, O Salih, and see what will become of them and be patient; verily the better end will be yours"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسل الله الناقة آية ونعمة، يحتلبون من ضرعها ما يكفيهم أجمعين",
+      "en": "Allah sent the she camel as a sign and a blessing; they milked from her enough for them all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتنة: اختبارا وامتحانا، فاصبر على دعوتك وارتقب ما يحل بهم",
+      "en": "A test and trial for them; so be patient in your call and watch what befalls them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ارتقب يا صالح واصبر، فإن العاقبة لك",
+      "en": "Ibn Kathir: wait, Salih, see what becomes of them and be patient; the good end will be yours",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

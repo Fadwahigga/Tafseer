@@ -1,0 +1,60 @@
+{
+  "id": 4887,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:41",
+  "ayah_text_ar": "وَلَقَدْ جَآءَ ءَالَ فِرْعَوْنَ ٱلنُّذُرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:41, retrieved 2026-12-11.",
+  "translation_en": "And there certainly came to the people of Pharaoh warning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد جاء آل فرعون النذر | تفسير القمر (41)",
+  "title_en": "Warnings to Pharaoh's people | Tafsir of Al-Qamar (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأرسل الله إليهم موسى الكليم، وأيده بالآيات الباهرات، والمعجزات القاهرات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:41, 54:42, 54:43, 54:44, 54:45, 54:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "Musa supported by his brother Harun. Their Messengers delivered good news if they believe, and a warning if they rejected the Message. ... Allah supported Musa and Harun with tremendous miracles and great signs"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسل الله إليهم موسى الكليم، وأيده بالآيات الباهرات والمعجزات القاهرات",
+      "en": "Allah sent them Musa, to whom He spoke, and backed him with dazzling signs and overpowering miracles",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جاءهم موسى ومعه أخوه هارون، يبشرون إن آمنوا وينذرون إن كفروا",
+      "en": "Ibn Kathir: Musa came with his brother Harun, bringing good news if they believed and a warning if they rejected",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأيدهما الله بمعجزات عظيمة وآيات كبيرة",
+      "en": "Allah supported them both with tremendous miracles and great signs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

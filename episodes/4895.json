@@ -1,0 +1,67 @@
+{
+  "id": 4895,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:49",
+  "ayah_text_ar": "إِنَّا كُلَّ شَىْءٍ خَلَقْنَـٰهُ بِقَدَرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:49, retrieved 2026-12-11.",
+  "translation_en": "Indeed, all things We created with predestination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا كل شيء خلقناه بقدر | تفسير القمر (49)",
+  "title_en": "Everything by decree | Tafsir of Al-Qamar (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "وخلقها بقضاء سبق به علمه، وجرى به قلمه، بوقتها ومقدارها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:47, 54:48, 54:49, 54:50, 54:51, 54:52, 54:53, 54:54, 54:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah created the creation with destined limits before they were created. ... to refute the Qadariyyah sect ... The idolators of the Quraysh came to the Messenger of Allah ... Muslim, At-Tirmidhi and Ibn Majah collected this Hadith. ... Every thing is predetermined, even laziness and intelligence. ... Verily, Allah recorded the measurements for the creatures fifty thousand years before He created the heavens and earth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق الله كل شيء وحده بقضاء سبق به علمه، وجرى به قلمه، بوقته ومقداره",
+      "en": "Allah alone created everything by a decree His knowledge preceded and His pen recorded, in its time and measure",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استدل بها أئمة السنة على أن الله قدر المقادير قبل الخلق، ردا على القدرية",
+      "en": "Ibn Kathir: the imams of the Sunnah used it to show Allah set all measures before creating, refuting the Qadariyyah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم عن أبي هريرة: جاء مشركو قريش يخاصمون النبي في القدر فنزلت",
+      "en": "In Muslim, Abu Hurayrah said the idolaters of Quraysh came disputing with the Prophet about decree, and this was revealed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: كل شيء بقدر حتى العجز والكيس، وكتب الله المقادير قبل خلق السماوات بخمسين ألف سنة",
+      "en": "In Muslim: everything is by decree, even weakness and ability; Allah wrote all measures fifty thousand years before creating the heavens",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4877,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:31",
+  "ayah_text_ar": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَٰحِدَةً فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:31, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We sent upon them one shriek [i.e., blast from the sky], and they became like the dry twig fragments of an [animal] pen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كهشيم المحتظر | تفسير القمر (31)",
+  "title_en": "Like dry fence twigs | Tafsir of Al-Qamar (31)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:31/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنا أرسلنا عليهم جبريل، فصاح بهم صيحة واحدة، فبادوا عن آخرهم ... فكانوا كالزرع اليابس سريع الانكسار الذي يُجْعل حِظارًا على الإبل والمواشي."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:23, 54:24, 54:25, 54:26, 54:27, 54:28, 54:29, 54:30, 54:31, 54:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "they became like the dry grass in the desert when it becomes burned and the wind scatters it all about. ... made of dried bushes, around their camels and cattle"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسلنا عليهم جبريل فصاح بهم صيحة واحدة، فبادوا عن آخرهم",
+      "en": "We sent Jibril upon them; he gave one shout and they perished to the last",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فكانوا كالزرع اليابس سريع الانكسار، الذي يجعل حظارا على الإبل والمواشي",
+      "en": "They became like dry, brittle stalks used as a fence around camels and cattle",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال السدي: كيبيس الحشيش احترق فذرته الريح، وقال ابن زيد: الحظار سياج من الشجر اليابس",
+      "en": "Ibn Kathir: as-Suddi said like dry desert grass burnt and scattered by wind; Ibn Zayd said the hizar is a fence of dried bushes",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

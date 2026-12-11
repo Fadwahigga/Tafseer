@@ -1,0 +1,60 @@
+{
+  "id": 4894,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:48",
+  "ayah_text_ar": "يَوْمَ يُسْحَبُونَ فِى ٱلنَّارِ عَلَىٰ وُجُوهِهِمْ ذُوقُوا۟ مَسَّ سَقَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:48, retrieved 2026-12-11.",
+  "translation_en": "The Day they are dragged into the Fire on their faces [it will be said], \"Taste the touch of Saqar.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يسحبون في النار على وجوههم | تفسير القمر (48)",
+  "title_en": "Dragged on their faces | Tafsir of Al-Qamar (48)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:48/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "التي هي أشرف ما بهم من الأعضاء، وألمها أشد من ألم غيرها، فيهانون بذلك ويخزون ... أي: ذوقوا ألم النار وأسفها وغيظها ولهبها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:47, 54:48, 54:49, 54:50, 54:51, 54:52, 54:53, 54:54, 54:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "just as they were misguided, they will end up being dragged on their faces, unaware of where they will be taken."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "على وجوههم، وهي أشرف أعضائهم وألمها أشد، فيهانون ويخزون",
+      "en": "On their faces, their noblest part where pain is sharpest, so they are humiliated and disgraced",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذوقوا مس سقر: ذوقوا ألم النار وغيظها ولهبها",
+      "en": "Taste the touch of Saqar: taste the pain, fury and flame of the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما ضلوا يسحبون على وجوههم، لا يدرون أين يذهب بهم",
+      "en": "Ibn Kathir: as they went astray, they are dragged on their faces, not knowing where they are taken",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4885,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:39",
+  "ayah_text_ar": "فَذُوقُوا۟ عَذَابِى وَنُذُرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:39, retrieved 2026-12-11.",
+  "translation_en": "So taste My punishment and warning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فذوقوا عذابي ونذر | تفسير القمر (39)",
+  "title_en": "Taste My punishment | Tafsir of Al-Qamar (39)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:39/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:38, 54:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولقد جاءهم وقت الصباح عذاب دائم استقر فيهم حتى يُفضي بهم إلى عذاب الآخرة ... فقيل لهم: ذوقوا عذابي الذي أنزلته بكم؛ لكفركم وتكذيبكم ... وإنذاري الذي أنذركم به لوط عليه السلام."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:33, 54:34, 54:35, 54:36, 54:37, 54:38, 54:39, 54:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then taste you My torment and My warnings."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جاءهم وقت الصباح عذاب دائم استقر فيهم حتى يفضي بهم إلى عذاب الآخرة",
+      "en": "At morning came a lasting punishment that stays with them until it leads them to the punishment of the Hereafter",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فقيل لهم: ذوقوا عذابي لكفركم وتكذيبكم، وإنذاري الذي أنذركم به لوط",
+      "en": "They were told: taste My punishment for your disbelief and denial, and the warning Lut gave you",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فذوقوا عذابي ونذري",
+      "en": "Ibn Kathir: so taste My punishment and My warnings",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4902,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:1",
+  "ayah_text_ar": " ٱلرَّحْمَـٰنُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:1, retrieved 2026-12-11.",
+  "translation_en": "The Most Merciful",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الرحمن | تفسير الرحمن (1)",
+  "title_en": "The Most Merciful | Tafsir of Ar-Rahman (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الدال على سعة رحمته، وعموم إحسانه، وجزيل بره، وواسع فضله ... ثم ذكر ما يدل على رحمته وأثرها الذي أوصله الله إلى عباده من النعم الدينية والدنيوية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:1, 55:2, 55:3, 55:4, 55:5, 55:6, 55:7, 55:8, 55:9, 55:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "He made memorizing and understanding of it easy for those on whom He has bestowed His mercy ... considered Surat Ar-Rahman to be the beginning of the Mufassal section."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "افتتح السورة باسمه الرحمن، الدال على سعة رحمته وعموم إحسانه وواسع فضله",
+      "en": "He opened the surah with His name the Most Merciful, showing the breadth of His mercy, His wide kindness and vast grace",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم ذكر آثار رحمته التي أوصلها إلى عباده من النعم الدينية والدنيوية",
+      "en": "Then He names the fruits of His mercy that reached His servants, blessings of faith and of this world",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ومن رحمته أنه يسر حفظ القرآن وفهمه لمن رحمه",
+      "en": "Ibn Kathir: of His mercy, He made memorising and understanding the Quran easy for those He favours",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعد ابن مسعود سورة الرحمن أول المفصل",
+      "en": "Ibn Mas'ud counted Surah ar-Rahman as the start of the Mufassal",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4881,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:35",
+  "ayah_text_ar": "نِّعْمَةً مِّنْ عِندِنَا ۚ كَذَٰلِكَ نَجْزِى مَن شَكَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:35, retrieved 2026-12-11.",
+  "translation_en": "As favor from Us. Thus do We reward he who is grateful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نعمة من عندنا | تفسير القمر (35)",
+  "title_en": "A grace from Us | Tafsir of Al-Qamar (35)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:35/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:34, 54:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "نعمة من عندنا عليهم، كما أثبنا لوطًا وآله وأنعمنا عليهم ... نُثيب مَن آمن بنا وشكرنا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:33, 54:34, 54:35, 54:36, 54:37, 54:38, 54:39, 54:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "Thus do We reward him who gives thanks."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نعمة من عندنا عليهم، كما أثبنا لوطا وآله وأنعمنا عليهم",
+      "en": "A grace from Us upon them, as We rewarded Lut and his family and favoured them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "نثيب من آمن بنا وشكرنا",
+      "en": "We reward whoever believes in Us and gives thanks",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذلك نجزي من شكر",
+      "en": "Ibn Kathir: thus do We reward the one who gives thanks",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

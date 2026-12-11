@@ -1,0 +1,60 @@
+{
+  "id": 4880,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:34",
+  "ayah_text_ar": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍ ۖ نَّجَّيْنَـٰهُم بِسَحَرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:34, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We sent upon them a storm of stones, except the family of Lot - We saved them before dawn.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نجيناهم بسحر | تفسير القمر (34)",
+  "title_en": "Saved before dawn | Tafsir of Al-Qamar (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:34, 54:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "إنا أرسلنا عليهم حجارةً إلا آل لوط، نجَّيناهم من العذاب في آخر الليل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:33, 54:34, 54:35, 54:36, 54:37, 54:38, 54:39, 54:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "They left the city in the last part of the night and were saved from the torment that struck their people, none of whom believed in Lut. ... suffered the same end as her people. ... left Sodom with his daughters in safety, unharmed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسلنا عليهم حجارة إلا آل لوط، نجيناهم من العذاب في آخر الليل",
+      "en": "We sent stones upon them, except the family of Lut, whom We saved from the punishment in the last part of the night",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خرجوا آخر الليل فنجوا، ولم يؤمن بلوط أحد من قومه",
+      "en": "Ibn Kathir: they left in the last part of the night and were saved; none of his people had believed in Lut",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأصاب امرأته ما أصاب قومها، وخرج لوط ببناته سالما",
+      "en": "His wife met the same end as her people, and Lut left Sodom with his daughters, safe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

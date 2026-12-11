@@ -1,0 +1,60 @@
+{
+  "id": 4897,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:51",
+  "ayah_text_ar": "وَلَقَدْ أَهْلَكْنَآ أَشْيَاعَكُمْ فَهَلْ مِن مُّدَّكِرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:51, retrieved 2026-12-11.",
+  "translation_en": "And We have already destroyed your kinds, so is there any who will remember?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد أهلكنا أشياعكم | تفسير القمر (51)",
+  "title_en": "We destroyed your kind | Tafsir of Al-Qamar (51)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:51/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "من الأمم السابقين الذين عملوا كما عملتم، وكذبوا كما كذبتم ... أي: متذكر يعلم أن سنة الله في الأولين والآخرين واحدة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:51/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:47, 54:48, 54:49, 54:50, 54:51, 54:52, 54:53, 54:54, 54:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "is there any that will receive admonition by remembering the humiliation and torment that Allah decreed for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أهلكنا أمثالكم من الأمم الذين عملوا كعملكم وكذبوا كتكذيبكم",
+      "en": "We destroyed your like among past nations, who did as you do and denied as you deny",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهل من متذكر يعلم أن سنة الله في الأولين والآخرين واحدة",
+      "en": "Is there anyone who will remember that Allah's way with the first and the last is one?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هل من متعظ بما قدر الله عليهم من الخزي والعذاب؟",
+      "en": "Ibn Kathir: is there anyone who will take heed of the disgrace and punishment Allah decreed for them?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

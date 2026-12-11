@@ -1,0 +1,60 @@
+{
+  "id": 4891,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:45",
+  "ayah_text_ar": "سَيُهْزَمُ ٱلْجَمْعُ وَيُوَلُّونَ ٱلدُّبُرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:45, retrieved 2026-12-11.",
+  "translation_en": "[Their] assembly will be defeated, and they will turn their backs [in retreat].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سيهزم الجمع ويولون الدبر | تفسير القمر (45)",
+  "title_en": "The host will be routed | Tafsir of Al-Qamar (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "فوقع كما أخبر، هزم الله جمعهم الأكبر يوم بدر، وقتل من صناديدهم وكبرائهم ما ذلوا به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:41, 54:42, 54:43, 54:44, 54:45, 54:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "while in a dome-shaped tent on the day of the battle of Badr ... O Allah! I ask you for the fulfillment of Your covenant and promise. ... Abu Bakr caught him by the hand and said ... The Prophet was clad in his armor at that time and went out, saying"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فوقع كما أخبر، هزم الله جمعهم الأكبر يوم بدر، وقتل من صناديدهم ما ذلوا به",
+      "en": "It happened as foretold: Allah routed their great host at Badr and killed enough of their chiefs to humble them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي البخاري عن ابن عباس: قال النبي يوم بدر في قبته: اللهم أنشدك عهدك ووعدك",
+      "en": "Ibn Kathir: in al-Bukhari, Ibn Abbas said the Prophet, in his tent at Badr, prayed: O Allah, I ask You to fulfil Your covenant and promise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأخذ أبو بكر بيده، فخرج في درعه وهو يقول: سيهزم الجمع ويولون الدبر",
+      "en": "Abu Bakr took his hand, and he went out in his armour reciting: the host will be routed and turn their backs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

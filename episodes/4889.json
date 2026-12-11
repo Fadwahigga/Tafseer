@@ -1,0 +1,60 @@
+{
+  "id": 4889,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:43",
+  "ayah_text_ar": "أَكُفَّارُكُمْ خَيْرٌ مِّنْ أُو۟لَـٰٓئِكُمْ أَمْ لَكُم بَرَآءَةٌ فِى ٱلزُّبُرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:43, retrieved 2026-12-11.",
+  "translation_en": "Are your disbelievers better than those [former ones], or have you immunity in the scriptures?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أكفاركم خير من أولئكم | تفسير القمر (43)",
+  "title_en": "Are your disbelievers better? | Tafsir of Al-Qamar (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/54:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 54:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنهم إن لم يكونوا شرا منهم، فليسوا بخير منهم ... أي: أم أعطاكم الله عهدا وميثاقا في الكتب التي أنزلها على الأنبياء ... وهذا غير واقع، بل غير ممكن عقلا وشرعا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:41, 54:42, 54:43, 54:44, 54:45, 54:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "do you have immunity from Allah that the torment and punishment will not touch you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أهؤلاء المكذبون خير من الهالكين؟ إن لم يكونوا شرا منهم فليسوا بخير منهم",
+      "en": "Are these deniers better than those destroyed? If not worse than them, they are certainly no better",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أم لكم براءة في الكتب المنزلة؟ وهذا غير واقع، بل غير ممكن عقلا وشرعا",
+      "en": "Or have you a pledge of immunity in the revealed books? That is not so; it is impossible by reason and revelation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يا مشركي قريش، أعندكم براءة من الله ألا يصيبكم العذاب؟",
+      "en": "Ibn Kathir: O idolaters of Quraysh, have you immunity from Allah that punishment will not touch you?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

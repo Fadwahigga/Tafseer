@@ -1,0 +1,60 @@
+{
+  "id": 4890,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:44",
+  "ayah_text_ar": "أَمْ يَقُولُونَ نَحْنُ جَمِيعٌ مُّنتَصِرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:44, retrieved 2026-12-11.",
+  "translation_en": "Or do they say, \"We are an assembly supporting [each other]\"?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أم يقولون نحن جميع منتصر | تفسير القمر (44)",
+  "title_en": "A victorious host? | Tafsir of Al-Qamar (44)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:44/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "نحن أولو حزم ورأي وأمرنا مجتمع، فنحن جماعة منتصرة لا يغلبنا من أرادنا بسوء؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:41, 54:42, 54:43, 54:44, 54:45, 54:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "stating that they believed they will support each other and their great gathering will avail them against those who intend to harm them. ... affirming that their gathering shall scatter, and they shall be defeated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أيقول كفار مكة: نحن أولو حزم ورأي وأمرنا مجتمع، فلا يغلبنا من أرادنا بسوء؟",
+      "en": "Do the disbelievers of Makkah say: we are resolute and united, a host no one meaning us harm can defeat?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ظنوا أن تناصرهم وكثرتهم تدفع عنهم من أرادهم بسوء",
+      "en": "Ibn Kathir: they thought their mutual support and great numbers would protect them from any who meant them harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأخبر الله أن جمعهم سيتفرق وينهزمون",
+      "en": "Allah told that their host would scatter and be defeated",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

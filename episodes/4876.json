@@ -1,0 +1,60 @@
+{
+  "id": 4876,
+  "surah": 54,
+  "surah_name_ar": "القمر",
+  "surah_name_en": "Al-Qamar",
+  "ayahs": "54:30",
+  "ayah_text_ar": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 54:30, retrieved 2026-12-11.",
+  "translation_en": "And how [severe] were My punishment and warning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكيف كان عذابي ونذر | تفسير القمر (30)",
+  "title_en": "How was My punishment? | Tafsir of Al-Qamar (30)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:30/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "فنادوا صاحبهم بالحض على عقرها، فتناول الناقة بيده، فنحرها ... فكيف كان عقابي لهم على كفرهم، وإنذاري لمن عصى رسلي؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/54:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:23, 54:24, 54:25, 54:26, 54:27, 54:28, 54:29, 54:30, 54:31, 54:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "I tormented them, so how was the torment I sent on them because of their"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نادوا صاحبهم يحضونه على عقرها، فتناول الناقة بيده فنحرها",
+      "en": "They called their companion, urging him to kill her, and he took the she camel and slaughtered her",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فكيف كان عقابي لهم على كفرهم، وإنذاري لمن عصى رسلي؟",
+      "en": "So how was My punishment of them for their disbelief, and My warning to those who defy My messengers?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عذبتهم، فكيف كان العذاب الذي أنزلته بهم",
+      "en": "Ibn Kathir: I punished them, so how was the punishment I sent upon them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
