@@ -1,0 +1,60 @@
+{
+  "id": 5532,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:37",
+  "ayah_text_ar": "لِمَن شَآءَ مِنكُمْ أَن يَتَقَدَّمَ أَوْ يَتَأَخَّرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:37, retrieved 2026-12-12.",
+  "translation_en": "To whoever wills among you to proceed or stay behind.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن يتقدم أو يتأخر | تفسير المدثر (37)",
+  "title_en": "Go forward or lag behind | Tafsir of Al-Muddaththir (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "فمن شاء منكم أن يتقدم، فيعمل بما يقربه من ربه ... فيعمل بالمعاصي، ويتقرب إلى نار جهنم ... فَمَنْ شَاءَ فَلْيُؤْمِنْ وَمَنْ شَاءَ فَلْيَكْفُر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:31, 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "for whoever wishes to accept the warning and be guided to the truth, or hold back from accepting it, turn away from it and reject it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فمن شاء أن يتقدم فيعمل بما يقربه من ربه، أو يتأخر فيعمل بالمعاصي ويتقرب إلى النار",
+      "en": "Whoever wills may go forward, doing what brings him near his Lord, or lag behind, doing sins and drawing near the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لمن شاء أن يقبل النذارة ويهتدي للحق، أو يتأخر عنها ويردها",
+      "en": "Ibn Kathir: for whoever wishes to accept the warning and be guided to the truth, or hold back from it and reject it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: فمن شاء فليؤمن ومن شاء فليكفر",
+      "en": "As He said: whoever wills, let him believe, and whoever wills, let him disbelieve",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

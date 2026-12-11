@@ -1,0 +1,60 @@
+{
+  "id": 5504,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:9",
+  "ayah_text_ar": "فَذَٰلِكَ يَوْمَئِذٍ يَوْمٌ عَسِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:9, retrieved 2026-12-12.",
+  "translation_en": "That Day will be a difficult day",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم عسير | تفسير المدثر (9)",
+  "title_en": "A difficult Day | Tafsir of Al-Muddaththir (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:9, 74:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "غير سهل أن يخلصوا مما هم فيه من مناقشة الحساب وغيره من الأهوال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:1, 74:2, 74:3, 74:4, 74:5, 74:6, 74:7, 74:8, 74:9, 74:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Truly, that Day will be a Hard Day.) meaning, severe. ... This a Hard Day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ذلك اليوم شديد على الكافرين، غير سهل أن يخلصوا من مناقشة الحساب وغيره من الأهوال",
+      "en": "That Day is severe on the disbelievers; it is not easy for them to escape the close reckoning and other terrors",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عسير أي شديد",
+      "en": "Ibn Kathir: difficult, that is, severe",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: يقول الكافرون هذا يوم عسر",
+      "en": "As He said: the disbelievers will say, this is a hard day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

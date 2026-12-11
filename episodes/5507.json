@@ -1,0 +1,60 @@
+{
+  "id": 5507,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:12",
+  "ayah_text_ar": "وَجَعَلْتُ لَهُۥ مَالًا مَّمْدُودًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:12, retrieved 2026-12-12.",
+  "translation_en": "And to whom I granted extensive wealth",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "مالا ممدودا | تفسير المدثر (12)",
+  "title_en": "Extensive wealth | Tafsir of Al-Muddaththir (12)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:12, 74:13, 74:14, 74:15, 74:16, 74:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "وجعلت له مالا مبسوطًا واسعًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:11, 74:12, 74:13, 74:14, 74:15, 74:16, 74:17, 74:18, 74:19, 74:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, vast and abundant. ... he meets them with disbelief (in Allah) and rejection of His Ayat."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلت له مالا مبسوطا واسعا",
+      "en": "I gave him wealth spread wide and vast",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: واسعا كثيرا",
+      "en": "Ibn Kathir: vast and abundant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قابل نعم الله بالكفر والجحود بآياته",
+      "en": "Ibn Kathir: he met Allah's blessings with disbelief and rejection of His ayat",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

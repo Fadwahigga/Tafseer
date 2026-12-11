@@ -1,0 +1,60 @@
+{
+  "id": 5518,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:23",
+  "ayah_text_ar": "ثُمَّ أَدْبَرَ وَٱسْتَكْبَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:23, retrieved 2026-12-12.",
+  "translation_en": "Then he turned back and was arrogant",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم أدبر واستكبر | تفسير المدثر (23)",
+  "title_en": "Turned away in pride | Tafsir of Al-Muddaththir (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:20, 74:21, 74:22, 74:23, 74:24, 74:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم رجع معرضًا عن الحق، وتعاظم أن يعترف به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:11, 74:12, 74:13, 74:14, 74:15, 74:16, 74:17, 74:18, 74:19, 74:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "he turned away from the truth and arrogantly refused to accept and submit to the Qur'an. ... The person who is mentioned in this discussion is Al ... He was one of the chiefs of the Quraysh"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم رجع معرضا عن الحق، وتعاظم أن يعترف به",
+      "en": "Then he turned away from the truth and was too proud to admit it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صرف عن الحق، واستكبر عن الانقياد للقرآن",
+      "en": "Ibn Kathir: he turned from the truth and arrogantly refused to submit to the Quran",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهو الوليد بن المغيرة المخزومي، أحد رؤساء قريش",
+      "en": "Ibn Kathir: he is al-Walid ibn al-Mughirah al-Makhzumi, one of the chiefs of Quraysh",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

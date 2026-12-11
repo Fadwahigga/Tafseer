@@ -1,0 +1,60 @@
+{
+  "id": 5530,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:35",
+  "ayah_text_ar": "إِنَّهَا لَإِحْدَى ٱلْكُبَرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:35, retrieved 2026-12-12.",
+  "translation_en": "Indeed, it [i.e., the Fire] is of the greatest [afflictions].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنها لإحدى الكبر | تفسير المدثر (35)",
+  "title_en": "One of the greatest | Tafsir of Al-Muddaththir (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لإحدى العظائم الطامة والأمور الهامة ... فإذا أعلمناكم بها، وكنتم على بصيرة من أمرها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:31, 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "This refers to the Hellfire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنها، أي النار، لإحدى العظائم الطامة والأمور الهامة",
+      "en": "It, the Fire, is one of the overwhelming calamities and grave matters",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي النار، قاله ابن عباس ومجاهد وقتادة والضحاك وغيرهم من السلف",
+      "en": "Ibn Kathir: that is, the Fire, as Ibn Abbas, Mujahid, Qatadah, ad-Dahhak and others of the Salaf said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا أعلمناكم بها كنتم على بصيرة من أمرها",
+      "en": "Having told you of it, you are aware of its matter",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

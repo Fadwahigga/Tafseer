@@ -1,0 +1,60 @@
+{
+  "id": 5527,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:32",
+  "ayah_text_ar": "كَلَّا وَٱلْقَمَرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:32, retrieved 2026-12-12.",
+  "translation_en": "No! By the moon.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلا والقمر | تفسير المدثر (32)",
+  "title_en": "By the moon | Tafsir of Al-Muddaththir (32)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:32/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "ليس الأمر كما ذكروا من التكذيب للرسول فيما جاء به، أقسم الله سبحانه بالقمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:31, 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "Nay! And by the moon. And by the night when it withdraws. ... This means the Hellfire which has been described."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس الأمر كما ذكروا من التكذيب للرسول، وأقسم الله بالقمر",
+      "en": "It is not as they claim in denying the Messenger; Allah swore by the moon",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كلا والقمر والليل إذ أدبر",
+      "en": "Ibn Kathir: nay, by the moon, and the night as it withdraws",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما هي إلا ذكرى للبشر: قال مجاهد: أي النار الموصوفة",
+      "en": "It is only a reminder to mankind: Mujahid said, that is, the Fire described",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

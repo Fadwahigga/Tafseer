@@ -1,0 +1,60 @@
+{
+  "id": 5512,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:17",
+  "ayah_text_ar": "سَأُرْهِقُهُۥ صَعُودًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:17, retrieved 2026-12-12.",
+  "translation_en": "I will cover him with arduous torment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سأرهقه صعودا | تفسير المدثر (17)",
+  "title_en": "An arduous climb | Tafsir of Al-Muddaththir (17)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:17/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:12, 74:13, 74:14, 74:15, 74:16, 74:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "سأكلفه مشقة من العذاب والإرهاق لا راحة له منها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:11, 74:12, 74:13, 74:14, 74:15, 74:16, 74:17, 74:18, 74:19, 74:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is a harsh portion of the torment. ... It is a torment that contains no relaxation ... because he was far away from faith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سأكلفه مشقة من العذاب والإرهاق لا راحة له منها",
+      "en": "I will burden him with hard punishment and exhaustion with no relief from it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: مشقة من العذاب، وقال قتادة: عذاب لا راحة فيه",
+      "en": "Ibn Kathir: Mujahid said: a harsh portion of punishment; Qatadah said: punishment with no relief",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك لبعده عن الإيمان",
+      "en": "That is because he was far from faith",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

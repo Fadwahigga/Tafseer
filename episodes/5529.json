@@ -1,0 +1,60 @@
+{
+  "id": 5529,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:34",
+  "ayah_text_ar": "وَٱلصُّبْحِ إِذَآ أَسْفَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:34, retrieved 2026-12-12.",
+  "translation_en": "And [by] the morning when it brightens,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والصبح إذا أسفر | تفسير المدثر (34)",
+  "title_en": "By the dawn as it brightens | Tafsir of Al-Muddaththir (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "والنهار وقت إسفاره، لاشتمال المذكورات على آيات الله العظيمة ... الدالة على كمال قدرة الله وحكمته ... وعموم رحمته، وإحاطة علمه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:31, 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, when it shines."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والنهار وقت إسفاره، لاشتمال المذكورات على آيات الله العظيمة",
+      "en": "And the day as it shines, for these contain Allah's great signs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الدالة على كمال قدرته وحكمته وعموم رحمته وإحاطة علمه",
+      "en": "Pointing to His perfect power and wisdom, His all embracing mercy and encompassing knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا أسفر أي أشرق",
+      "en": "Ibn Kathir: as it brightens, that is, shines",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5516,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:21",
+  "ayah_text_ar": "ثُمَّ نَظَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:21, retrieved 2026-12-12.",
+  "translation_en": "Then he considered [again];",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم نظر | تفسير المدثر (21)",
+  "title_en": "Then he looked again | Tafsir of Al-Muddaththir (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:20, 74:21, 74:22, 74:23, 74:24, 74:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم تأمَّل فيما قدَّر وهيَّأ من الطعن في القرآن ... إنه فكَّر في نفسه، وهيَّأ ما يقوله من الطعن في محمد والقرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:11, 74:12, 74:13, 74:14, 74:15, 74:16, 74:17, 74:18, 74:19, 74:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, he thought again and deliberated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم تأمل فيما قدر وهيأ من الطعن في القرآن",
+      "en": "Then he reflected on the attack he had plotted against the Quran",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أعاد النظر والتروي",
+      "en": "Ibn Kathir: he thought again and deliberated",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنه فكر في نفسه وهيأ ما يقوله",
+      "en": "He thought within himself and prepared what to say",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

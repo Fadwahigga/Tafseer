@@ -1,0 +1,60 @@
+{
+  "id": 5522,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:27",
+  "ayah_text_ar": "وَمَآ أَدْرَىٰكَ مَا سَقَرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:27, retrieved 2026-12-12.",
+  "translation_en": "And what can make you know what is Saqar?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أدراك ما سقر | تفسير المدثر (27)",
+  "title_en": "What is Saqar? | Tafsir of Al-Muddaththir (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لا تبقي من الشدة، ولا على المعذب شيئا إلا وبلغته."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:11, 74:12, 74:13, 74:14, 74:15, 74:16, 74:17, 74:18, 74:19, 74:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is to give fright and emphasis to its matter. ... Then Allah explains this by His saying"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: تهويل لأمرها وتفخيم",
+      "en": "Ibn Kathir: to frighten and stress how grave it is",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم فسرها بقوله: لا تبقي ولا تذر",
+      "en": "Then He explained it: it spares nothing and leaves nothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لا تبقي من الشدة ولا على المعذب شيئا إلا بلغته",
+      "en": "It leaves no severity unspent and nothing of the tormented untouched",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

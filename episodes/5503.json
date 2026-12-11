@@ -1,0 +1,60 @@
+{
+  "id": 5503,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:8",
+  "ayah_text_ar": "فَإِذَا نُقِرَ فِى ٱلنَّاقُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:8, retrieved 2026-12-12.",
+  "translation_en": "And when the trumpet is blown,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا نقر في الناقور | تفسير المدثر (8)",
+  "title_en": "When the Horn is blown | Tafsir of Al-Muddaththir (8)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/74:8/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 74:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "نفخة البعث والنشور ... فذلك الوقت يومئذ شديد على الكافرين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:1, 74:2, 74:3, 74:4, 74:5, 74:6, 74:7, 74:8, 74:9, 74:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "It is the Trumpet. ... It is in the shape of a horn."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا نفخ في القرن نفخة البعث والنشور",
+      "en": "When the Horn is blown with the blast of resurrection and raising",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد والشعبي وقتادة وغيرهم: الناقور الصور، وقال مجاهد: هو كهيئة القرن",
+      "en": "Ibn Kathir: Ibn Abbas, Mujahid, ash-Sha'bi, Qatadah and others said: the naqur is the Trumpet; Mujahid said it is shaped like a horn",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فذلك الوقت شديد على الكافرين",
+      "en": "That time will be severe for the disbelievers",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

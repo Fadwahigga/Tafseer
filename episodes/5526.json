@@ -1,0 +1,67 @@
+{
+  "id": 5526,
+  "surah": 74,
+  "surah_name_ar": "المدثر",
+  "surah_name_en": "Al-Muddaththir",
+  "ayahs": "74:31",
+  "ayah_text_ar": "وَمَا جَعَلْنَآ أَصْحَـٰبَ ٱلنَّارِ إِلَّا مَلَـٰٓئِكَةً ۙ وَمَا جَعَلْنَا عِدَّتَهُمْ إِلَّا فِتْنَةً لِّلَّذِينَ كَفَرُوا۟ لِيَسْتَيْقِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ وَيَزْدَادَ ٱلَّذِينَ ءَامَنُوٓا۟ إِيمَـٰنًا ۙ وَلَا يَرْتَابَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ وَٱلْمُؤْمِنُونَ ۙ وَلِيَقُولَ ٱلَّذِينَ فِى قُلُوبِهِم مَّرَضٌ وَٱلْكَـٰفِرُونَ مَاذَآ أَرَادَ ٱللَّهُ بِهَـٰذَا مَثَلًا ۚ كَذَٰلِكَ يُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ ۚ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ ۚ وَمَا هِىَ إِلَّا ذِكْرَىٰ لِلْبَشَرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 74:31, retrieved 2026-12-12.",
+  "translation_en": "And We have not made the keepers of the Fire except angels. And We have not made their number except as a trial for those who disbelieve - that those who were given the Scripture will be convinced and those who have believed will increase in faith and those who were given the Scripture and the believers will not doubt and that those in whose hearts is disease [i.e., hypocrisy] and the disbelievers will say, \"What does Allāh intend by this as an example?\" Thus does Allāh send astray whom He wills and guide whom He wills. And none knows the soldiers of your Lord except Him. And it [i.e., mention of the Fire] is not but a reminder to humanity.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما جعلنا عدتهم إلا فتنة | تفسير المدثر (31)",
+  "title_en": "Their number a test | Tafsir of Al-Muddaththir (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/74:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 74:31",
+      "retrieved": "2026-12-12",
+      "excerpt": "وذلك لشدتهم وقوتهم ... إلا لنعلم من يصدق ومن يكذب ... والواجب أن يتلقى ما أخبر الله به ورسوله بالتسليم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/74:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 74:31, 74:32, 74:33, 74:34, 74:35, 74:36, 74:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is a refutation of the idolators of the Quraysh when they mentioned the number of guardian angels. ... none knows their number and their count except Allah. ... Seventy thousand angels enter into it every day"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلناهم ملائكة لشدتهم وقوتهم، وعدتهم ليعلم من يصدق ومن يكذب، فيستيقن أهل الكتاب ويزداد المؤمنون إيمانا",
+      "en": "We made them angels for their strength; their number shows who believes and who denies, so the People of the Book gain certainty and believers grow in faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: رد على مشركي قريش حين قال أبو جهل: أما يستطيع كل عشرة منكم لواحد منهم؟",
+      "en": "Ibn Kathir: a reply to Quraysh when Abu Jahl said: can not every ten of you overcome one of them?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما يعلم جنود ربك إلا هو، وفي الصحيحين: يدخل البيت المعمور كل يوم سبعون ألف ملك",
+      "en": "None knows your Lord's soldiers but Him; in the two Sahihs: seventy thousand angels enter the Frequented House every day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والواجب أن يتلقى ما أخبر الله به ورسوله بالتسليم",
+      "en": "What Allah and His Messenger tell must be received with acceptance",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
