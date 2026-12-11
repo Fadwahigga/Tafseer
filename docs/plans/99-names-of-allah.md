@@ -5,6 +5,14 @@ the workflow and the official YouTube quota documentation. Status: steps 1 to 7
 implemented and verified on 2026-12-09 (see "Status"); steps 8 to 11 are the
 owner's.
 
+> **Superseded in part (noted 2026-12-11).** This is the design record as written; the
+> running setup differs. `names.yml` has no `schedule:` block: `scheduler.yml` starts it at
+> 07:30, 10:30 and 13:30 UTC and stops on its own after name 99, so there is no schedule to
+> remove. It has its own concurrency group (`tafseer-names`, `queue: max`), not the shared
+> `tafseer-daily`. `UPLOAD_TO_YOUTUBE` is `"true"`, the videos are public, `NAMES_VIDEO_LICENCE`
+> is set, and the artifact includes the thumbnail. The pointer moves on any run started
+> without a number that really uploads. For how it runs now, read `docs/BEHAVIOR.md`.
+
 ## Goal
 
 A second playlist, one video per name: the name in Arabic, its transliteration

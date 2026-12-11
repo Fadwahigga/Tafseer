@@ -37,7 +37,7 @@ python3 scripts/make_episodes.py fetch SURAH FIRST LAST
 
 One draft per ayah with the Uthmani text, Saheeh International, al-Sa'di
 (Arabic) and Ibn Kathir abridged (English); al-Muyassar replaces a source that
-is missing or shorter than 100 characters. A 404 from a tafsir endpoint is
+is missing or shorter than 90 characters (`MIN_SOURCE_CHARS`). A 404 from a tafsir endpoint is
 treated as empty text. Watch the printed lengths. If the fetch dies part way
 (network), rerun it for the remaining ayat only.
 
@@ -145,7 +145,7 @@ docker run --rm -v "$PWD":/w:ro -v "$S":/s python:3.12-bookworm bash -c \
 4. Load the `change-log` skill, then add an entry at the top of
    `docs/change-log/<YYYY-MM>.md` (format in `docs/change-log/README.md`):
    range, checks run, what was fixed, any trap.
-5. Commit: `Episodes N to M (Al-Baqarah A to B), reviewed`, ending with the
+5. Commit: `Episodes N to M (<Surah> A to B), reviewed` (the surah or surahs the batch covers), ending with the
    attribution line the session asks for. Then tell the user to run
    `! git push origin main` and report: coverage date at five a day
    (episodes remaining / 5 from today), what was fixed, the next range.

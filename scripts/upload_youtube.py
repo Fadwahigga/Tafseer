@@ -8,7 +8,7 @@ Other environment variables:
   YOUTUBE_PRIVACY      private (default if unset) | unlisted | public. The workflow sets it.
   YOUTUBE_PLAYLIST_ID  if set, the uploaded video is added to this playlist. Needs a refresh
                        token with the youtube.force-ssl scope (upload alone is not enough).
-  UPLOADED_FILE        the dedupe list, default state/uploaded.txt (the names workflow sets its own).
+  UPLOADED_FILE        the dedupe list, default state/uploaded.txt (every other workflow sets its own).
   YOUTUBE_TAGS         comma-separated tags, default "Quran,Tafsir"; per-episode tags from
                        <video stem>_tags.txt (written by render.py) are added to them.
   YOUTUBE_CHANNEL_URL  channel link for the description footer, default the channel's handle URL.
@@ -37,6 +37,7 @@ title. That covers the case where an earlier run uploaded the video but died bef
 list was committed: the video is recorded and not uploaded again. To re-upload an episode on
 purpose, delete or rename the old video first.
 """
+import http.client
 import json
 import os
 import sys
@@ -260,6 +261,15 @@ def record(episode, vid, privacy):
         f.write(f"{episode} {vid} {privacy}\n")
 
 
+def error_body(e):
+    """The first 300 characters of an HTTPError's body, for a warning after record(). Reading it is
+    network I/O too; a timeout here must not fail the run any more than the request itself."""
+    try:
+        return e.read().decode("utf-8", "replace")[:300]
+    except (OSError, http.client.HTTPException):
+        return ""
+
+
 def add_to_playlist(token, playlist_id, vid):
     """Append the video to the playlist. Returns True on success, prints a warning otherwise."""
     body = {"snippet": {"playlistId": playlist_id,
@@ -275,7 +285,10 @@ def add_to_playlist(token, playlist_id, vid):
         # Not fatal: the video is already uploaded and recorded, failing here would make the
         # next run upload it again. The warning shows in the Actions summary.
         print(f"::warning::uploaded, but could not add to playlist {playlist_id} ({e.code}): "
-              f"{e.read().decode('utf-8', 'replace')[:300]}")
+              f"{error_body(e)}")
+        return False
+    except (urllib.error.URLError, OSError) as e:
+        print(f"::warning::uploaded, but could not add to playlist {playlist_id}: {e}")
         return False
 
 
@@ -319,7 +332,10 @@ def set_thumbnail(token, vid, path):
             return True
     except urllib.error.HTTPError as e:
         print(f"::warning::uploaded, but could not set the thumbnail ({e.code}): "
-              f"{e.read().decode('utf-8', 'replace')[:300]}")
+              f"{error_body(e)}")
+        return False
+    except (urllib.error.URLError, OSError) as e:
+        print(f"::warning::uploaded, but could not set the thumbnail: {e}")
         return False
 
 
@@ -345,7 +361,10 @@ def add_caption(token, vid, lang, path):
             return True
     except urllib.error.HTTPError as e:
         print(f"::warning::uploaded, but could not add the {lang} captions ({e.code}): "
-              f"{e.read().decode('utf-8', 'replace')[:300]}")
+              f"{error_body(e)}")
+        return False
+    except (urllib.error.URLError, OSError) as e:
+        print(f"::warning::uploaded, but could not add the {lang} captions: {e}")
         return False
 
 

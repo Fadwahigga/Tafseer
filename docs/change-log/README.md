@@ -16,3 +16,7 @@ Entry format, one bullet, four parts:
 Write the entry once the change is done and verified, not when it is planned.
 State the trap, not just the fix. Correct entries that turn out wrong.
 Before changing code, search history: `grep -rn "<symbol>" docs/change-log/`.
+
+The log says what changed and why; `docs/BEHAVIOR.md` says how the project behaves
+now. When an entry changes anything that file describes, update it in the same change
+(section 14 of that file has the rule).

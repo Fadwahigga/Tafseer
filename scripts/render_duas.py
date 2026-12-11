@@ -69,7 +69,7 @@ def slide_title_all(data, rec):
     img, dr = R.new_frame()
     y = R.draw_ar(dr, ALL_AR, 220, 100, R.GOLD)
     y = R.draw_en(dr, ALL_EN, y + 10, 56, R.WHITE)
-    y = R.draw_en(dr, f"{len(data['duas'])} ayat, each recited once, in the order of the Quran", y + 10, 36, R.MUTED)
+    y = R.draw_en(dr, f"{n_ayat(data)} ayat, each recited once, in the order of the Quran", y + 10, 36, R.MUTED)
     y = R.draw_ar(dr, f"بصوت القارئ {rec['name_ar']}", y + 60, 56, R.WHITE)
     R.draw_en(dr, f"Recited by {rec['name_en']}", y + 4, 40, R.MUTED)
     _series_footer(dr)
@@ -167,20 +167,29 @@ def clock(sec):
     return f"{sec // 3600}:{sec // 60 % 60:02d}:{sec % 60:02d}" if sec >= 3600 else f"{sec // 60}:{sec % 60:02d}"
 
 
+def n_ayat(data):
+    """Distinct ayat in the list: 38, more than the 35 entries, since 10:85-86, 25:65-66 and
+    40:8-9 are one entry each."""
+    return len({a["key"] for x in data["duas"] for a in x["ayahs"]})
+
+
 def build_metadata(data, d, rec, starts=None):
-    """starts: for the video of all the duas, the second each dua begins at (for the timestamps)."""
+    """starts: for the video of all the duas, the second each dua begins at (for the timestamps).
+    The first dua's chapter starts at 0:00 and covers the title slide: YouTube shows chapters only
+    when the first is 0:00 and none is under 10 s, so a separate 4 s intro chapter hid them all.
+    Every dua is recited for 12 s or more, so no other chapter is that short."""
     credits = [f"Recitation: {rec['name_en']} (EveryAyah.com)",
                f"Translation of the meanings: {data['translation_edition']}", R.CREDIT_EN, "",
                f"{SERIES_AR} | {SERIES_EN}"]
     tags_line = "#Dua #Rabbana #Quran #" + "".join(c for c in rec["name_en"] if c.isalnum())
     if d is None:
         body = [title(None, rec), "",
-                f"أدعية ربنا الأربعون من القرآن الكريم في {len(data['duas'])} آية، بصوت القارئ {rec['name_ar']}، "
+                f"أدعية ربنا الأربعون من القرآن الكريم في {n_ayat(data)} آية، بصوت القارئ {rec['name_ar']}، "
                 "كل آية مرة واحدة بترتيب المصحف، مع ترجمة معانيها إلى الإنجليزية",
-                f"The forty Rabbana duas of the Quran in {len(data['duas'])} ayat, recited once each in the order of "
-                f"the Quran by {rec['name_en']}, with the English translation of the meanings", "",
-                f"{clock(0)} المقدمة | Intro"]
-        body += [f"{clock(s)} {x['label_ar']} ({ref(x)})" for x, s in zip(data["duas"], starts)]
+                f"The forty Rabbana duas of the Quran in {n_ayat(data)} ayat, recited once each in the order of "
+                f"the Quran by {rec['name_en']}, with the English translation of the meanings", ""]
+        body += [f"{clock(0 if k == 0 else s)} {x['label_ar']} ({ref(x)})"
+                 for k, (x, s) in enumerate(zip(data["duas"], starts))]
         body += ["", *credits, "", tags_line]
     else:
         link = f"https://quran.com/{d['surah']}/{d['first']}" + (f"-{d['last']}" if d["last"] != d["first"] else "")

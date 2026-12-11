@@ -18,7 +18,8 @@ clips (Commons, Ogg stereo), the word clips (MP3, 16 or 44.1 kHz) and the recita
 come from three recordings. Downloads happen at render time and any failure stops the render.
 
 Environment: NAMES_VIDEO_LICENCE, if set (for example "CC BY-SA 4.0"), adds a licence line for
-the video itself to the description; leave it unset while the clip author's answer is pending.
+the video itself to the description. names.yml sets it, since the Commons clips are used
+without a CC BY release from their author.
 
 Usage: python scripts/render_names.py names/002.json out/
        python scripts/render_names.py names/002.json out/ --frames-only   (no audio, no network)

@@ -1,5 +1,11 @@
 # Tafseer
 
+## How it works
+
+Read `docs/BEHAVIOR.md` first: what every playlist, script, workflow and state file does,
+the scheduler contract and the traps. Whenever a change-log entry changes something it
+describes, update it in the same change (a hook reminds you).
+
 ## Change log
 
 Entries live in `docs/change-log/<YYYY-MM>.md` (newest first), convention in

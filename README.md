@@ -4,7 +4,7 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 
 ## Rules for every episode
 1. Explanations come only from named tafsir. Nothing in a summary line is the channel's own opinion.
-2. At least 2 different tafsirs per episode. Default pair: Ibn Kathir (abridged, English) and al-Sa'di (Arabic). Al-Muyassar is the fallback when one of them has no text for the ayah.
+2. At least 2 different tafsirs per episode. Default pair: Ibn Kathir (abridged, English) and al-Sa'di (Arabic). Al-Muyassar is the fallback when one of them has no text for the ayah, or under 90 characters (`MIN_SOURCE_CHARS` in `scripts/make_episodes.py`).
 3. Every summary line lists its `source_ids`. `scripts/check_sources.py` fails the run if a line has no source, a source is unused, or there are fewer than 2 sources.
 4. Each source stores a verbatim `excerpt` so a reviewer can compare it to the line.
 5. Arabic lines drawn from an English source (and the reverse) are the channel's translations. Say so in `translation_note`.
@@ -19,13 +19,15 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
 - `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
 - `docs/YOUTUBE_SETUP_AR.md`: Arabic setup guide for Google Cloud and the GitHub secrets
-- `state/uploaded.txt`: created by the workflow, lists uploaded episodes so none is uploaded twice
+- `state/uploaded.txt`: written by `upload_youtube.py` and committed by the workflow, lists uploaded episodes so none is uploaded twice
 - `state/next_episode.txt`: which episode the schedule renders next
-- `.github/workflows/scheduler.yml`: the only timer. GitHub's own timer is best effort and dropped
+- `.github/workflows/scheduler.yml`: the only scheduled workflow. GitHub's own timer is best effort and dropped
   most fires on 2026-12-10, so this runs every hour and starts render, names, duas or juz_amma when one has
   fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
   slots are made up later the same day, never carried over, so the daily counts (5, 3, 1, 1) hold.
-  It uses the built-in `GITHUB_TOKEN`: no personal token to expire
+  A cron-job.org job starts it every hour at :07 with a fine-grained token that expires
+  2027-12-10 (renew it then); GitHub's own timer stays as a backup. Inside, it uses the
+  built-in `GITHUB_TOKEN` to start the other workflows
 - `tests/fails_one_source.json`: an example that must fail the check
 
 ## Episode file format
@@ -55,7 +57,7 @@ If `translation_en` is used, also add `translation_edition` and `translation_tra
 
 Three steps, no API key needed (the Quran Foundation v4 API is public):
 
-1. `python scripts/make_episodes.py fetch SURAH FIRST LAST` writes `drafts/S_A.json` per ayah with the Uthmani text, the Saheeh International translation and two tafsirs: al-Sa'di (Arabic) and Ibn Kathir abridged (English), with al-Muyassar replacing either one that has no text for that ayah.
+1. `python scripts/make_episodes.py fetch SURAH FIRST LAST` writes `drafts/S_A.json` per ayah with the Uthmani text, the Saheeh International translation and two tafsirs: al-Sa'di (Arabic) and Ibn Kathir abridged (English), with al-Muyassar replacing either one that has no text for that ayah or under 90 characters.
 2. Write `drafts/S_A.lines.json` by hand: a title hook in both languages and 3 to 5 line pairs, each naming its `source_ids` and quoting the exact passages it relies on (format in the script's `LINES_EXAMPLE`).
 3. `python scripts/make_episodes.py build SURAH FIRST LAST` checks every quote verbatim against the fetched text (diacritics and whitespace ignored), writes `episodes/NNN.json` with the verified quotes as the excerpts, and runs `check_sources.py`. A failed check deletes the file.
 
@@ -64,7 +66,7 @@ Three steps, no API key needed (the Quran Foundation v4 API is public):
 The full batch routine (where the series stands, reading the sources, writing, building, the review with slide measurement, the change-log entry and commit) is the `episode-batch` skill in `.claude/skills/episode-batch/SKILL.md`, with its helpers in `scripts/batch_tools.py`. In Claude Code, `/episode-batch` runs it and resumes from the last episode file.
 
 ## Run it
-- On GitHub: Actions, "Render daily episode", Run workflow. Download the artifact (MP4 + metadata text). If the YouTube secrets are set and `UPLOAD_TO_YOUTUBE` is "true", the run also uploads it. Otherwise upload by hand in YouTube Studio.
+- On GitHub: Actions, "Render and upload daily episode", Run workflow. Download the artifact (MP4 + metadata text). If the YouTube secrets are set and `UPLOAD_TO_YOUTUBE` is "true", the run also uploads it. Otherwise upload by hand in YouTube Studio.
 - Locally: `pip install -r requirements.txt`, install ffmpeg, libraqm and Noto Naskh Arabic, then `python scripts/check_sources.py episodes/001.json` and `python scripts/render.py episodes/001.json out`.
 
 ## Credit and licensing notes
@@ -76,7 +78,7 @@ The full batch routine (where the series stands, reading the sources, writing, b
 ## Not included
 Beside the MP4 and the metadata file, `render.py` writes a 1280x720 thumbnail (`episode_NNN_thumb.jpg`: the Arabic hook, surah and ayah, the lamp mark) and two subtitle files timed to the slides (`episode_NNN.ar.srt`, `episode_NNN.en.srt`). `upload_youtube.py` applies them after a successful upload, each best-effort: a failure prints a warning and never fails the run, since the video is already uploaded and recorded. The thumbnail needs a phone-verified channel; captions need the youtube.force-ssl scope.
 
-What happens when a run fails: the state files move only in the last step, so a failed render or upload leaves `state/next_episode.txt` (or `state/names_next.txt`) where it was and the next scheduler run retries the same episode; nothing is ever skipped, but a lasting failure stalls the pipeline on that episode until it is fixed. The upload itself is retried up to three times on network errors and YouTube 5xx answers, checking the resumable session between tries so a video that did arrive is never uploaded twice. Before every upload the channel's newest 100 uploads are checked for the same title, so a video from a run that died before its state was committed is recorded rather than uploaded again (to re-upload on purpose, delete or rename the old video first). The state push rebases on main and retries three times. A failed run opens a GitHub issue titled "Scheduled run failed: episode N" (or "name N"), adds a comment on each further failure, and the issue closes itself when a run for that episode succeeds.
+What happens when a run fails: the state files move only in the last step, so a failed render or upload leaves `state/next_episode.txt` (or `names_next.txt`, `duas_next.txt`, `juz_amma_next.txt`) where it was and the next scheduler run retries the same item; nothing is ever skipped, but a lasting failure stalls the pipeline on that episode until it is fixed. The upload itself is retried up to three times on network errors and YouTube 5xx, 429 and 408 answers, checking the resumable session between tries so a video that did arrive is never uploaded twice. Before every upload the channel's newest 100 uploads are checked for the same title, so a video from a run that died before its state was committed is recorded rather than uploaded again (to re-upload on purpose, delete or rename the old video first). The state push rebases on main and retries three times. A failed run opens a GitHub issue titled "Scheduled run failed: episode N" (or "name N", "dua N", "juz amma N", "surahs <item>"), adds a comment on each further failure, and the issue closes itself when a run for that episode succeeds.
 
 `render.py` also writes `episode_NNN_tags.txt`, bilingual search tags for the episode (surah name, ayah reference, the two tafsirs), which `upload_youtube.py` adds to `YOUTUBE_TAGS` under YouTube's 500-character limit. `upload_youtube.py` also appends a bilingual footer to every description: the channel link (`YOUTUBE_CHANNEL_URL`, default the @TheLightMisbah URL), the playlist link when `YOUTUBE_PLAYLIST_ID` is set, and the previous episode's link read from the uploaded list.
 
@@ -112,9 +114,9 @@ is the channel's translation and is labelled so.
 
 Sound: no music. The name is heard twice on the title slide (normal, then slow), then for a
 name that stands verbatim in the verse the Quran.com word clip plays before the Alafasy
-recitation. Credits for the clips are on the sources slide and in every description; if the
-Commons clips are used without a CC BY release from their author, set `NAMES_VIDEO_LICENCE`
-in the workflow so every description carries the CC BY-SA 4.0 statement.
+recitation. Credits for the clips are on the sources slide and in every description. Since the
+Commons clips are used without a CC BY release from their author, `names.yml` sets
+`NAMES_VIDEO_LICENCE` and every description carries the CC BY-SA 4.0 statement.
 
 ## The Daily & Weekly Surahs playlist
 
@@ -140,9 +142,10 @@ references and the channel's translations live in `WHEN` in `scripts/render_sura
 - `surahs/reciters.json`: the reciters a round can pick (round N uses entry N - 1, wrapping);
   every one has every ayah on EveryAyah.com, checked with `python scripts/make_surahs.py reciters`
 - `scripts/render_surahs.py ITEM ROUND OUT_DIR`: the MP4, metadata, tags and thumbnail
-  (`out/surah_<item>_<round>.mp4`, `_thumb.jpg`: the title, the reciter, the series name, the
+  (`out/surah_<item>_<RRR>.mp4`, the round zero-padded to three digits, `_thumb.jpg`: the title, the reciter, the series name, the
   lamp mark)
-- `.github/workflows/surahs.yml`: manual runs only (item and round), in its own concurrency
+- `.github/workflows/surahs.yml`: manual runs only, item and round both required (round 1 is the
+  live video; there is no "next round", since the playlist is one video per surah), in its own concurrency
   group, which queues up to 100 pending runs; uploaded list in `state/surahs_uploaded.txt`
   (keys like `mulk-1`), so the same round never uploads twice. A failed run opens a
   "Scheduled run failed: surahs <item>" issue that closes itself on the next success.

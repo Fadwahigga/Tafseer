@@ -22,7 +22,7 @@
 2. اختاري نوع المستخدم **Personal** إذا ظهر لك (هذا النوع لحسابك الشخصي فقط، وما ينتهي فيه الـ refresh token بعد 7 أيام، ولا يحتاج مراجعة تطبيق). إذا ما ظهر لك خيار Personal، اختاري **External**.
 3. اكتبي اسم التطبيق (مثلاً Tafseer uploader) وبريدك.
 4. إذا اخترتِ **External**: في **Audience** ضغطي **Publish app** عشان تصير الحالة **In production**. إذا تركتيها **Testing** فالـ refresh token ينتهي بعد 7 أيام وبيتوقف الرفع. (تطلع لك شاشة تحذير "Google hasn't verified this app" وقت الموافقة، تضغطين Advanced ثم Continue، لأن التطبيق حقك أنتِ.)
-5. في **Scopes** أضيفي الصلاحيتين: `https://www.googleapis.com/auth/youtube.upload` و`https://www.googleapis.com/auth/youtube.force-ssl` (الثانية لازمة لإضافة الفيديو إلى قائمة التشغيل).
+5. في **Scopes** أضيفي الصلاحيتين: `https://www.googleapis.com/auth/youtube.upload` و`https://www.googleapis.com/auth/youtube.force-ssl` (الثانية لازمة لإضافة الفيديو إلى قائمة التشغيل، ولرفع الترجمات، ولفحص القناة قبل الرفع عن فيديو بنفس العنوان).
 
 ## الخطوة 4: إنشاء OAuth client
 1. **APIs & Services** ثم **Credentials** ثم **Create credentials** ثم **OAuth client ID**.
@@ -35,7 +35,7 @@
 ## الخطوة 6: الحصول على الـ refresh token (مرة وحدة)
 1. شغّلي: `python scripts/get_refresh_token.py`
 2. الصقي Client ID، ثم Client secret (ما يظهر وأنتِ تكتبينه، هذا طبيعي).
-3. يفتح المتصفح: اختاري حساب القناة ووافقي على صلاحية رفع الفيديو.
+3. يفتح المتصفح: اختاري حساب القناة ووافقي على الصلاحيتين (رفع الفيديو وإدارة حساب YouTube).
 4. يطبع السكربت **refresh token** في الطرفية. انسخيه.
 5. إذا ما طلع refresh token: افتحي https://myaccount.google.com/permissions وأزيلي وصول التطبيق، ثم أعيدي التشغيل.
 
@@ -54,6 +54,7 @@
 ```
 YOUTUBE_PRIVACY: "public"
 ```
+(نفس الأسرار الثلاثة تخدم كل الـ workflows الخمسة: `render.yml` و`names.yml` و`surahs.yml` و`duas.yml` و`juz_amma.yml`، ولكل واحد منها سطر `YOUTUBE_PRIVACY` و`UPLOAD_TO_YOUTUBE` خاص فيه في أعلاه.)
 القيم الممكنة: `public` (علني)، `unlisted` (غير مدرج)، `private` (خاص). غيّريه من هنا متى تبين.
 وللإيقاف المؤقت للرفع فقط: `UPLOAD_TO_YOUTUBE: "false"` (يبقى الرندر شغال والفيديو يتحمل من Artifacts).
 
@@ -63,7 +64,7 @@ YOUTUBE_PRIVACY: "public"
 3. نصيحة: أول تجربة غيّري `YOUTUBE_PRIVACY` إلى `private` أو `unlisted` عشان تتأكدين من شكل الفيديو، ثم رجّعيها `public`.
 
 ## ملاحظات
-- الحصة: الرفع عبر `videos.insert` له حد يومي افتراضي 100 رفع، وكل رفع يحسب 1 (حسب صفحة الحصص في توثيق YouTube، التاريخ في آخر قسم). رفع فيديو واحد يومياً بعيد جداً عن الحد.
+- الحصة: الرفع عبر `videos.insert` له حد يومي افتراضي 100 رفع، وكل رفع يحسب 1 (حسب صفحة الحصص في توثيق YouTube، التاريخ في آخر قسم). لكن القناة نفسها لها حد أضيق: بعد حوالي 11 إلى 12 رفع خلال 24 ساعة يرفض YouTube الرفع برسالة "The user has exceeded the number of videos they may upload" (تم قياسه في 2026-12-11). الجدول الحالي يرفع 10 يومياً (5 تفسير، 3 أسماء، 1 دعاء، 1 جزء عم)، فأي تشغيل يدوي إضافي ممكن يوصل الحد. الرفع المرفوض ما يحرّك المؤشر، فيعاد لاحقاً.
 - مشاريع API غير الموثّقة ما عادت تُقفل على الخاص (حسب سجل التحديثات في توثيق YouTube)، فما تحتاجين تدقيق (audit) عشان ترفعين علني ضمن الحصة الافتراضية.
 - لو فشلت خطوة الرفع برسالة `invalid_grant`: انتهى الـ token أو انلغى الوصول. كرري الخطوة 6 وحدّثي السر `YT_REFRESH_TOKEN`.
 - لو فشل التشغيل برسالة "a YouTube secret is missing": الأسرار ما انحفظت بالأسماء الصحيحة.

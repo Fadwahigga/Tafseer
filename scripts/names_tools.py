@@ -7,7 +7,8 @@
                                  Needs Pillow with libraqm and the Noto fonts: run it in Docker
                                  the way the episode-batch skill does for tafseer batches.
   review                         offline checks over names/*.json: ids 1..99 in order, no gaps,
-                                 all pass check_names, no em dashes, titles under 100 chars.
+                                 all pass check_names (which is what checks em dashes and
+                                 the 100-character titles).
 
 The measure is the proof; check_names.py's word limits are only the estimate.
 """

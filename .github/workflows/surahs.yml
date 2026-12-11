@@ -16,8 +16,10 @@ on:
         type: choice
         options: [kursi, mulk, baqarah_end, kahf]
       round:
-        description: "Round number (picks the reciter); leave empty for the next one in state/surahs_next_<item>.txt"
-        required: false
+        # Required: one video per surah (decided 2026-12-10), so there is no "next round" to
+        # fall back on; an empty round used to upload a second video with a new reciter.
+        description: "Round number (picks the reciter from surahs/reciters.json; round 1 is the live video)"
+        required: true
         default: ""
 
 # ---- Settings you can change ------------------------------------------------
@@ -30,7 +32,7 @@ env:
 # -----------------------------------------------------------------------------
 
 permissions:
-  contents: write   # to save state/surahs_next_<item>.txt and state/surahs_uploaded.txt after a run
+  contents: write   # to save state/surahs_uploaded.txt after a run
   issues: write     # to open "Scheduled run failed" issues and close them on recovery
 
 concurrency:
@@ -70,8 +72,7 @@ jobs:
           ITEM: ${{ github.event.inputs.item }}
           INPUT_ROUND: ${{ github.event.inputs.round }}
         run: |
-          STATE="state/surahs_next_${ITEM}.txt"
-          if [ -n "$INPUT_ROUND" ]; then R="$INPUT_ROUND"; else R="$(cat "$STATE")"; fi
+          R="$INPUT_ROUND"
           case "$R" in
             ""|*[!0-9]*|0*) echo "Round must be a whole number from 1 (no leading zero), got '$R'." >&2; exit 1 ;;
           esac
@@ -137,7 +138,7 @@ jobs:
           ITEM: ${{ steps.pick.outputs.item }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          # One issue per item, not per round: a failed round is what the next slot retries.
+          # One issue per item, not per round: the item is what someone reruns by hand.
           TITLE="Scheduled run failed: surahs $ITEM"
           for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
             gh issue close "$NUM" --comment "A run for $ITEM succeeded: $RUN"
