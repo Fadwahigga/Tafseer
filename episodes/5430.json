@@ -1,0 +1,60 @@
+{
+  "id": 5430,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:11",
+  "ayah_text_ar": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:11, retrieved 2026-12-12.",
+  "translation_en": "He will send [rain from] the sky upon you in [continuing] showers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يرسل السماء عليكم مدرارا | تفسير نوح (11)",
+  "title_en": "Rain in abundance | Tafsir of Nuh (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/71:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 71:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: مطرا متتابعا، يروي الشعاب والوهاد، ويحيي البلاد والعباد."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "He ascended the Minbar to perform the prayer for rain, and he did not do more than seeking Allah's forgiveness and reciting the Ayat that mention seeking Allah's forgiveness. ... Thus, it is recommended to recite this Surah in the prayer for rain due to this Ayah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ورغبهم بخير الدنيا العاجل: مطرا متتابعا يروي الشعاب ويحيي البلاد والعباد",
+      "en": "He also drew them with worldly good: steady rain that waters the valleys and revives lands and people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: صعد عمر المنبر يستسقي فلم يزد على الاستغفار وتلاوة آياته",
+      "en": "Ibn Kathir: Umar climbed the pulpit to pray for rain and did no more than seek forgiveness and recite its ayat",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولهذا تستحب قراءة هذه السورة في صلاة الاستسقاء",
+      "en": "So reciting this surah in the prayer for rain is recommended",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

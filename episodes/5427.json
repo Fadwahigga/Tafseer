@@ -1,0 +1,60 @@
+{
+  "id": 5427,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:8",
+  "ayah_text_ar": "ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:8, retrieved 2026-12-12.",
+  "translation_en": "Then I invited them publicly.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم إني دعوتهم جهارا | تفسير نوح (8)",
+  "title_en": "Calling them openly | Tafsir of Nuh (8)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:8/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:6, 71:7, 71:8, 71:9, 71:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم إني دعوتهم إلى الإيمان ظاهرًا علنًا في غير خفاء ... وتغطَّوا بثيابهم؛ كي لا يروني ... واستكبروا عن قَبول الإيمان استكبارًا شديدًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, openly among the people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم دعاهم إلى الإيمان ظاهرا علنا في غير خفاء",
+      "en": "Then he called them to faith openly and publicly, without concealment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جهارا أي ظاهرا بين الناس",
+      "en": "Ibn Kathir: openly, that is, in front of the people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وتغطوا بثيابهم كي لا يروه، واستكبروا عن قبول الإيمان",
+      "en": "They covered themselves with their garments so as not to see him, and were too proud to accept faith",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

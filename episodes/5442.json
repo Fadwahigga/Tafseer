@@ -1,0 +1,60 @@
+{
+  "id": 5442,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:23",
+  "ayah_text_ar": "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:23, retrieved 2026-12-12.",
+  "translation_en": "And said, 'Never leave your gods and never leave Wadd or Suwāʿ or Yaghūth and Yaʿūq and Nasr.'",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ودا وسواعا ويغوث ويعوق ونسرا | تفسير نوح (23)",
+  "title_en": "Wadd, Suwa, Yaghuth, Ya'uq, Nasr | Tafsir of Nuh (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/71:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 71:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "فدعوهم إلى التعصب على ما هم عليه من الشرك، وأن لا يدعوا ما عليه آباؤهم الأقدمون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:21, 71:22, 71:23, 71:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "These idols were all named after righteous men from the people of Nuh. Then when these men died, Shaytan inspired ... but these statues were not worshipped until after those people (the ones who built them) had died and the knowledge was lost. Then, those statues were later worshipped."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دعوهم إلى التعصب لما هم عليه من الشرك، وألا يدعوا ما عليه آباؤهم الأقدمون",
+      "en": "They called them to cling to their shirk and not to leave what their ancient forefathers followed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: روى البخاري عن ابن عباس: أسماء رجال صالحين، لما هلكوا أوحى الشيطان إلى قومهم أن انصبوا لهم تماثيل",
+      "en": "Ibn Kathir: al-Bukhari from Ibn Abbas: names of righteous men; when they died, Satan inspired their people to set up statues of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم تعبد حتى هلك أولئك ونسي العلم، فعبدت",
+      "en": "They were not worshipped until those people died and knowledge was lost; then they were worshipped",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

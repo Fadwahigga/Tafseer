@@ -1,0 +1,60 @@
+{
+  "id": 5416,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:41",
+  "ayah_text_ar": "عَلَىٰٓ أَن نُّبَدِّلَ خَيْرًا مِّنْهُمْ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:41, retrieved 2026-12-12.",
+  "translation_en": "To replace them with better than them; and We are not to be outdone.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على أن نبدل خيرا منهم | تفسير المعارج (41)",
+  "title_en": "Replacing them with better | Tafsir of Al-Ma'arij (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:41",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: ما أحد يسبقنا ويفوتنا ويعجزنا إذا أردنا أن نعيده."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:36, 70:37, 70:38, 70:39, 70:40, 70:41, 70:42, 70:43, 70:44",
+      "retrieved": "2026-12-12",
+      "excerpt": "on the Day of Judgement We will bring them back (to life) in bodies that are better than these bodies that they have now. ... a nation who will obey Us and not disobey Us. ... However, the first interpretation is more obvious"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: نعيدهم يوم القيامة بأبدان خير من أبدانهم هذه",
+      "en": "Ibn Kathir: on the Day of Resurrection We will bring them back in bodies better than these",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واختار ابن جرير: أمة تطيعنا ولا تعصينا، والأول أظهر",
+      "en": "Ibn Jarir preferred: a nation that obeys Us and does not disobey; the first view is more evident",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما نحن بمسبوقين: ما أحد يسبقنا ويفوتنا ويعجزنا إذا أردنا أن نعيده",
+      "en": "We are not outrun: no one can outstrip, escape or thwart Us when We will to bring him back",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

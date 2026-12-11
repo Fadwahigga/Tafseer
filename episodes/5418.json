@@ -1,0 +1,60 @@
+{
+  "id": 5418,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:43",
+  "ayah_text_ar": "يَوْمَ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ سِرَاعًا كَأَنَّهُمْ إِلَىٰ نُصُبٍ يُوفِضُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:43, retrieved 2026-12-12.",
+  "translation_en": "The Day they will emerge from the graves rapidly as if they were, toward an erected idol, hastening.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كأنهم إلى نصب يوفضون | تفسير المعارج (43)",
+  "title_en": "Rushing from the graves | Tafsir of Al-Ma'arij (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:43",
+      "retrieved": "2026-12-12",
+      "excerpt": "مجيبين لدعوة الداعي، مهطعين إليها ... بل يأتون أذلاء مقهورين للقيام بين يدي رب العالمين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:36, 70:37, 70:38, 70:39, 70:40, 70:41, 70:42, 70:43, 70:44",
+      "retrieved": "2026-12-12",
+      "excerpt": "As if they were rushing towards a flag. ... as if their rushing to this place was like when they used to hurry in the worldly life to the idol when they saw it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخرجون من القبور سراعا مجيبين لدعوة الداعي، يأتون أذلاء مقهورين للقيام بين يدي رب العالمين",
+      "en": "They come out of the graves rushing, answering the caller, humbled and subdued, to stand before the Lord of the worlds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد والضحاك: كأنهم يسرعون إلى علم",
+      "en": "Ibn Kathir: Ibn Abbas, Mujahid and ad-Dahhak said: as if rushing towards a flag",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعلى قراءة الحسن: كما كانوا يسرعون في الدنيا إلى الصنم إذا رأوه",
+      "en": "On al-Hasan's reading: as they used to hurry to the idol in this world when they saw it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

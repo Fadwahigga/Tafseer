@@ -1,0 +1,60 @@
+{
+  "id": 5432,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:13",
+  "ayah_text_ar": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:13, retrieved 2026-12-12.",
+  "translation_en": "What is [the matter] with you that you do not attribute to Allāh [due] grandeur",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما لكم لا ترجون لله وقارا | تفسير نوح (13)",
+  "title_en": "No awe of Allah? | Tafsir of Nuh (13)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:13/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:12, 71:13, 71:14, 71:15, 71:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "لا تخافون عظمة الله وسلطانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "That you all do not magnify Allah in the proper manner that He deserves to be magnified. Meaning, you do not fear His punishment and His vengeance. ... Then He made it balanced for them by using intimidation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما لكم لا تخافون عظمة الله وسلطانه؟",
+      "en": "What is wrong with you, that you do not fear Allah's greatness and authority?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: لا تعظمون الله حق عظمته، أي لا تخافون عقابه ونقمته",
+      "en": "Ibn Kathir: Ibn Abbas said: you do not magnify Allah as He deserves, that is, you do not fear His punishment and vengeance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قرن الترغيب بالترهيب",
+      "en": "Then he balanced encouragement with warning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

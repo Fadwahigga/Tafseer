@@ -1,0 +1,60 @@
+{
+  "id": 5441,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:22",
+  "ayah_text_ar": "وَمَكَرُوا۟ مَكْرًا كُبَّارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:22, retrieved 2026-12-12.",
+  "translation_en": "And they conspired an immense conspiracy",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومكروا مكرا كبارا | تفسير نوح (22)",
+  "title_en": "A mighty plot | Tafsir of Nuh (22)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:22, 71:23, 71:24, 71:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "ومكر رؤساء الضلال بتابعيهم من الضعفاء مكرًا عظيمًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:21, 71:22, 71:23, 71:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "they plotted a deceptive plot for their followers tricking them into believing that they were following the truth and correct guidance. ... Nay, but it was your plotting by night and day"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مكر رؤساء الضلال بتابعيهم من الضعفاء مكرا عظيما",
+      "en": "The leaders of misguidance plotted a mighty plot against their weak followers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خدعوا أتباعهم وأوهموهم أنهم على الحق والهدى",
+      "en": "Ibn Kathir: they deceived their followers into believing they were on truth and guidance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كما يقول الأتباع يوم القيامة: بل مكر الليل والنهار",
+      "en": "As the followers will say on the Day of Judgement: rather it was your plotting by night and day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

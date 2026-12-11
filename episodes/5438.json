@@ -1,0 +1,60 @@
+{
+  "id": 5438,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:19",
+  "ayah_text_ar": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلْأَرْضَ بِسَاطًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:19, retrieved 2026-12-12.",
+  "translation_en": "And Allāh has made for you the earth an expanse",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل لكم الأرض بساطا | تفسير نوح (19)",
+  "title_en": "The earth spread out | Tafsir of Nuh (19)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:17, 71:18, 71:19, 71:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "والله جعل لكم الأرض ممهدة كالبساط"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "He spread it out, leveled it, settled it, and stabilized it with firm and lofty mountains. ... Who made the heaven as a building and the earth as a bed ... Therefore, He is the One Who it is obligatory to worship"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعل لكم الأرض ممهدة كالبساط",
+      "en": "He made the earth smooth for you, like a carpet",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بسطها ومهدها وقررها وثبتها بالجبال الراسيات الشم الشامخات",
+      "en": "Ibn Kathir: He spread it out, levelled it, settled it and fixed it with firm, lofty mountains",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "جعل السماء بناء والأرض فراشا، فهو المستحق للعبادة وحده",
+      "en": "He made the sky a structure and the earth a bed, so He alone deserves worship",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

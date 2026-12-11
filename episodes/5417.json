@@ -1,0 +1,60 @@
+{
+  "id": 5417,
+  "surah": 70,
+  "surah_name_ar": "المعارج",
+  "surah_name_en": "Al-Ma'arij",
+  "ayahs": "70:42",
+  "ayah_text_ar": "فَذَرْهُمْ يَخُوضُوا۟ وَيَلْعَبُوا۟ حَتَّىٰ يُلَـٰقُوا۟ يَوْمَهُمُ ٱلَّذِى يُوعَدُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 70:42, retrieved 2026-12-12.",
+  "translation_en": "So leave them to converse vainly and amuse themselves until they meet their Day which they are promised -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فذرهم يخوضوا ويلعبوا | تفسير المعارج (42)",
+  "title_en": "Leave them to their play | Tafsir of Al-Ma'arij (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/70:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 70:42",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: يخوضوا بالأقوال الباطلة، والعقائد الفاسدة، ويلعبوا بدينهم، ويأكلوا ويشربوا، ويتمتعوا ... فإن الله قد أعد لهم فيه من النكال والوبال ما هو عاقبة خوضهم ولعبهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/70:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 70:36, 70:37, 70:38, 70:39, 70:40, 70:41, 70:42, 70:43, 70:44",
+      "retrieved": "2026-12-12",
+      "excerpt": "leave them in their denial, disbelief and obstinance. ... they are going to know the outcome of that and taste its evil consequences."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يخوضوا بالأقوال الباطلة والعقائد الفاسدة، ويلعبوا بدينهم، ويأكلوا ويتمتعوا",
+      "en": "Let them wade in false words and corrupt beliefs, play with their religion, eat and enjoy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حتى يلاقوا يومهم الذي أعد الله لهم فيه النكال عاقبة خوضهم ولعبهم",
+      "en": "Until they meet their Day, when Allah has prepared for them punishment as the end of their vain talk and play",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: دعهم في تكذيبهم وكفرهم وعنادهم، فسيعلمون عاقبة ذلك",
+      "en": "Ibn Kathir: leave them in their denial, disbelief and obstinacy; they will come to know its outcome",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

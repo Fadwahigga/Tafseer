@@ -1,0 +1,60 @@
+{
+  "id": 5439,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:20",
+  "ayah_text_ar": "لِّتَسْلُكُوا۟ مِنْهَا سُبُلًا فِجَاجًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:20, retrieved 2026-12-12.",
+  "translation_en": "That you may follow therein roads of passage.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لتسلكوا منها سبلا فجاجا | تفسير نوح (20)",
+  "title_en": "Broad roads | Tafsir of Nuh (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/71:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 71:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "فلولا أنه بسطها، لما أمكن ذلك، بل ولا أمكنهم حرثها وغرسها وزرعها، والبناء، والسكون على ظهرها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "He created it so that you may settle in it and travel in it wherever you wish, from its different sides, areas and regions. ... and He enlarged His provisions for His creatures."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لولا أنه بسطها لما أمكن ذلك، ولا أمكنهم حرثها وغرسها والبناء والسكون عليها",
+      "en": "Had He not spread it, that would not be possible, nor ploughing, planting, building and living on it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لتستقروا عليها وتسلكوا فيها أين شئتم من نواحيها وأرجائها",
+      "en": "Ibn Kathir: so you may settle on it and travel wherever you wish across its sides and regions",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ووسع على خلقه أرزاقهم",
+      "en": "And He made wide the provision of His creatures",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

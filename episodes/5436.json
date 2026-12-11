@@ -1,0 +1,60 @@
+{
+  "id": 5436,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:17",
+  "ayah_text_ar": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:17, retrieved 2026-12-12.",
+  "translation_en": "And Allāh has caused you to grow from the earth a [progressive] growth.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنبتكم من الأرض نباتا | تفسير نوح (17)",
+  "title_en": "Grown from the earth | Tafsir of Nuh (17)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:17/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:17, 71:18, 71:19, 71:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "والله أنشأ أصلكم من الأرض إنشاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "is a verbal noun (for emphasis) and its usage here is most excellent. ... All of this is from what Nuh informed them of concerning Allah's power and His greatness"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الله أنشأ أصلكم من الأرض إنشاء",
+      "en": "Allah brought forth your origin from the earth",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نباتا مصدر للتأكيد، واستعماله هنا في غاية الحسن",
+      "en": "Ibn Kathir: nabatan is a verbal noun for emphasis, and its use here is most excellent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكل هذا مما ذكرهم نوح به من قدرة الله وعظمته",
+      "en": "All this is from what Nuh reminded them of Allah's power and greatness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

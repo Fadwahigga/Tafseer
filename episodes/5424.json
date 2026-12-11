@@ -1,0 +1,60 @@
+{
+  "id": 5424,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:5",
+  "ayah_text_ar": "قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًا وَنَهَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:5, retrieved 2026-12-12.",
+  "translation_en": "He said, \"My Lord, indeed I invited my people [to truth] night and day.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "دعوت قومي ليلا ونهارا | تفسير نوح (5)",
+  "title_en": "Night and day | Tafsir of Nuh (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/71:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 71:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "قال نوح: رب إني دعوت قومي إلى الإيمان بك وطاعتك في الليل والنهار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:5, 71:6, 71:7, 71:8, 71:9, 71:10, 71:11, 71:12, 71:13, 71:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "which was nine hundred and fifty years. ... I did not abandon calling them night and day, carrying out Your command and in obediance to You."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال نوح: رب إني دعوت قومي إلى الإيمان بك وطاعتك في الليل والنهار",
+      "en": "Nuh said: my Lord, I called my people to faith in You and obedience to You night and day",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: شكا إلى ربه ما لقي من قومه، وصبره عليهم تسعمائة وخمسين سنة",
+      "en": "Ibn Kathir: he complained to his Lord of what he met from his people and his patience with them for nine hundred and fifty years",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لم أترك دعاءهم ليلا ونهارا امتثالا لأمرك",
+      "en": "I never stopped calling them night and day, carrying out Your command",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
