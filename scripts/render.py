@@ -15,6 +15,7 @@ import subprocess
 import sys
 import textwrap
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 
@@ -64,7 +65,15 @@ def font(path, size):
 
 def wrap_arabic(draw, text, fnt, max_w):
     """Greedy word wrap measured with the real font so shaping widths are right."""
-    words = text.split()
+    words = []
+    for w in text.split():
+        # a Quranic pause mark (e.g. ۚ) is its own space-separated token; alone at the start
+        # of a row it has no letter to sit on and draws over a dotted circle, so keep it with
+        # the word before it
+        if words and all(unicodedata.category(c) == "Mn" for c in w):
+            words[-1] += " " + w
+        else:
+            words.append(w)
     lines, cur = [], ""
     for w in words:
         trial = (cur + " " + w).strip()
