@@ -1,0 +1,60 @@
+{
+  "id": 3192,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:33",
+  "ayah_text_ar": "قَالُوا۟ نَحْنُ أُو۟لُوا۟ قُوَّةٍ وَأُو۟لُوا۟ بَأْسٍ شَدِيدٍ وَٱلْأَمْرُ إِلَيْكِ فَٱنظُرِى مَاذَا تَأْمُرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:33, retrieved 2026-12-11.",
+  "translation_en": "They said, \"We are men of strength and of great military might, but the command is yours, so see what you will command.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والأمر إليك فانظري ماذا تأمرين | تفسير النمل (33)",
+  "title_en": "The command is yours | Tafsir of An-Naml (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إن رددت عليه قوله ولم تدخلي في طاعته فإنا أقوياء على القتال ... لعلمهم بعقلها وحزمها ونصحها لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:32, 27:33, 27:34, 27:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "They reminded her of their great numbers, preparedness and strength, then they referred the matter to her"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا نحن أولو قوة وأولو بأس شديد: إن رددت عليه فإنا أقوياء على القتال",
+      "en": "They said: we are men of strength and great might; if you reject him, we are strong enough to fight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والأمر إليك: لعلمهم بعقلها وحزمها ونصحها لهم",
+      "en": "But the command is yours: knowing her intelligence, prudence and care for them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذكروا عددهم وعدتهم وقوتهم، ثم فوضوا الأمر إليها",
+      "en": "Ibn Kathir: they reminded her of their numbers, readiness and strength, then left the matter to her",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

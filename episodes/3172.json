@@ -1,0 +1,60 @@
+{
+  "id": 3172,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:13",
+  "ayah_text_ar": "فَلَمَّا جَآءَتْهُمْ ءَايَـٰتُنَا مُبْصِرَةً قَالُوا۟ هَـٰذَا سِحْرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:13, retrieved 2026-12-11.",
+  "translation_en": "But when there came to them Our visible signs, they said, \"This is obvious magic.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا سحر مبين | تفسير النمل (13)",
+  "title_en": "This is plain magic | Tafsir of An-Naml (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "مضيئة تدل على الحق ويبصر بها كما تبصر الأبصار بالشمس ... لم يكفهم مجرد القول بأنه سحر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:10, 27:11, 27:12, 27:13, 27:14, 27:7, 27:8, 27:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "They wanted to oppose it with their own magic, but they were defeated and were returned disgraced."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاءتهم آياتنا مبصرة: مضيئة تدل على الحق كما تبصر الأبصار بالشمس",
+      "en": "When Our signs came to them, plain to see: shining proof of the truth, as eyes see by the sun",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قالوا هذا سحر مبين: لم يكفهم قول إنه سحر، بل قالوا ظاهر",
+      "en": "They said: this is plain magic; not content with calling it magic, they called it obvious",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أرادوا معارضته بسحرهم، فغلبوا وانقلبوا صاغرين",
+      "en": "Ibn Kathir: they wanted to counter it with their magic, but were defeated and turned back disgraced",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

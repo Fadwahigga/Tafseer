@@ -1,0 +1,60 @@
+{
+  "id": 3186,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:27",
+  "ayah_text_ar": "۞ قَالَ سَنَنظُرُ أَصَدَقْتَ أَمْ كُنتَ مِنَ ٱلْكَـٰذِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:27, retrieved 2026-12-11.",
+  "translation_en": "[Solomon] said, \"We will see whether you were truthful or were of the liars.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سننظر أصدقت أم كنت من الكاذبين | تفسير النمل (27)",
+  "title_en": "We will see whether you told the truth | Tafsir of An-Naml (27)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/27:27/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 27:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "سنتأمل فيما جئتنا به من الخبر أصدقت في ذلك أم كنت من الكاذبين فيه؟ ... اذهب بكتابي هذا إلى أهل «سبأ» فأعطهم إياه، ثم تنحَّ عنهم قريبًا منهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:27, 27:28, 27:29, 27:30, 27:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "or are you telling a lie in order to save yourself from the threat I made against you"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال سننظر أصدقت أم كنت من الكاذبين: سنتأمل فيما جئتنا به من الخبر",
+      "en": "He said: we will see whether you told the truth or are a liar; we will look into the news you brought",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أم تكذب لتنجو من الوعيد الذي توعدتك به",
+      "en": "Ibn Kathir: or are you lying to escape the threat I made against you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أمره أن يذهب بكتابه إلى أهل سبأ ويتنحى قريبا منهم",
+      "en": "Then he told him to take his letter to the people of Saba and stand aside near them",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

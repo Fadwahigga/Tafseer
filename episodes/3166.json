@@ -1,0 +1,67 @@
+{
+  "id": 3166,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:7",
+  "ayah_text_ar": "إِذْ قَالَ مُوسَىٰ لِأَهْلِهِۦٓ إِنِّىٓ ءَانَسْتُ نَارًا سَـَٔاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ ءَاتِيكُم بِشِهَابٍ قَبَسٍ لَّعَلَّكُمْ تَصْطَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:7, retrieved 2026-12-11.",
+  "translation_en": "[Mention] when Moses said to his family, \"Indeed, I have perceived a fire. I will bring you from there information or will bring you a burning torch that you may warm yourselves.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني آنست نارا | تفسير النمل (7)",
+  "title_en": "I have seen a fire | Tafsir of An-Naml (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "وسار بأهله من مدين متوجها إلى مصر ... وكان في ليلة مظلمة باردة ... أي: أبصرت نارا من بعيد ... أي: تستدفئون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:10, 27:11, 27:12, 27:13, 27:14, 27:7, 27:8, 27:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "He came back with great news, and a great light."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذ قال موسى لأهله: لما سار بأهله من مدين إلى مصر، فضل الطريق في ليلة مظلمة باردة",
+      "en": "When Musa said to his family: travelling with them from Madyan to Egypt, he lost the way on a dark, cold night",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إني آنست نارا: أبصرت نارا من بعيد، سآتيكم منها بخبر عن الطريق",
+      "en": "I have seen a fire: I see a fire in the distance; I will bring you news of the way",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أو آتيكم بشهاب قبس لعلكم تصطلون: تستدفئون",
+      "en": "Or bring you a burning brand so you may warm yourselves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكان كما قال، فرجع بخبر عظيم ونور عظيم",
+      "en": "Ibn Kathir: it was as he said: he came back with great news and a great light",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3180,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:21",
+  "ayah_text_ar": "لَأُعَذِّبَنَّهُۥ عَذَابًا شَدِيدًا أَوْ لَأَا۟ذْبَحَنَّهُۥٓ أَوْ لَيَأْتِيَنِّى بِسُلْطَـٰنٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:21, retrieved 2026-12-11.",
+  "translation_en": "I will surely punish him with a severe punishment or slaughter him unless he brings me clear authorization.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أو ليأتيني بسلطان مبين | تفسير النمل (21)",
+  "title_en": "Unless he brings a clear reason | Tafsir of An-Naml (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: حجة واضحة على تخلفه ... وهذا من كمال ورعه وإنصافه ... وغيبته قد تحتمل أنها لعذر واضح"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:20, 27:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "He meant, by plucking his feathers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لأعذبنه عذابا شديدا: قال ابن عباس: بنتف ريشه",
+      "en": "I will punish him severely: Ibn Abbas said, by plucking his feathers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أو لأذبحنه أو ليأتيني بسلطان مبين: حجة واضحة على تخلفه",
+      "en": "Or slaughter him, unless he brings me a clear reason: a plain excuse for his absence",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا من كمال ورعه وإنصافه، فغيبته قد تكون لعذر",
+      "en": "This shows his piety and fairness, for his absence might have had an excuse",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

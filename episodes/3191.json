@@ -1,0 +1,60 @@
+{
+  "id": 3191,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:32",
+  "ayah_text_ar": "قَالَتْ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟ أَفْتُونِى فِىٓ أَمْرِى مَا كُنتُ قَاطِعَةً أَمْرًا حَتَّىٰ تَشْهَدُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:32, retrieved 2026-12-11.",
+  "translation_en": "She said, \"O eminent ones, advise me in my affair. I would not decide a matter until you witness [for] me.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفتوني في أمري | تفسير النمل (32)",
+  "title_en": "Advise me in my affair | Tafsir of An-Naml (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "فمن حزمها وعقلها أن جمعت كبار دولتها ورجال مملكتها ... أي: ما كنت مستبدة بأمر دون رأيكم ومشورتكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:32, 27:33, 27:34, 27:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "until you come together and offer me your advice."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالت يا أيها الملأ أفتوني في أمري: فمن حزمها وعقلها جمعت كبار دولتها",
+      "en": "She said: O chiefs, advise me in my affair; with prudence and good sense she gathered the leaders of her state",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما كنت قاطعة أمرا حتى تشهدون: ما كنت مستبدة بأمر دون مشورتكم",
+      "en": "I decide nothing until you are present: I do not act alone without your counsel",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حتى تجتمعوا وتشيروا علي",
+      "en": "Ibn Kathir: until you gather and give me your advice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

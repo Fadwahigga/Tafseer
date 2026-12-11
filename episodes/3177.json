@@ -1,0 +1,60 @@
+{
+  "id": 3177,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:18",
+  "ayah_text_ar": "حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ قَالَتْ نَمْلَةٌ يَـٰٓأَيُّهَا ٱلنَّمْلُ ٱدْخُلُوا۟ مَسَـٰكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَـٰنُ وَجُنُودُهُۥ وَهُمْ لَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:18, retrieved 2026-12-11.",
+  "translation_en": "Until, when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالت نملة | تفسير النمل (18)",
+  "title_en": "An ant said | Tafsir of An-Naml (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "منبهة لرفقتها وبني جنسها ... واعتذرت عنهم أنهم إن حطموكم فليس عن قصد منهم ولا شعور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:15, 27:16, 27:17, 27:18, 27:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "Sulayman, peace be upon him, understood what the ant said,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حتى إذا أتوا على وادي النمل قالت نملة يا أيها النمل ادخلوا مساكنكم",
+      "en": "When they came to the valley of the ants, an ant said: O ants, enter your dwellings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا يحطمنكم سليمان وجنوده وهم لا يشعرون: فاعتذرت عنهم أنه ليس عن قصد",
+      "en": "Lest Sulayman and his soldiers crush you unaware: she excused them, that it would not be deliberate",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ففهم سليمان ما قالت",
+      "en": "Ibn Kathir: Sulayman understood what the ant said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

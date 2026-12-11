@@ -1,0 +1,60 @@
+{
+  "id": 3164,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:5",
+  "ayah_text_ar": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ لَهُمْ سُوٓءُ ٱلْعَذَابِ وَهُمْ فِى ٱلْـَٔاخِرَةِ هُمُ ٱلْأَخْسَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:5, retrieved 2026-12-11.",
+  "translation_en": "Those are the ones for whom there will be the worst of punishment, and in the Hereafter they are the greatest losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هم الأخسرون | تفسير النمل (5)",
+  "title_en": "They are the greatest losers | Tafsir of An-Naml (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أشده وأسوأه وأعظمه ... لكونهم خسروا أنفسهم وأهليهم يوم القيامة وخسروا الإيمان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:1, 27:2, 27:3, 27:4, 27:5, 27:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "no one but they, among all the people who will be gathered, will lose their souls and their wealth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولئك الذين لهم سوء العذاب: أشده وأسوأه",
+      "en": "Those are the ones for whom is the worst punishment: the harshest and most dreadful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهم في الآخرة هم الأخسرون: خسروا أنفسهم وأهليهم والإيمان",
+      "en": "And in the Hereafter they are the greatest losers: they lost themselves, their families and faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الدنيا والآخرة، ولا يخسر أنفسهم وأموالهم غيرهم من أهل المحشر",
+      "en": "Ibn Kathir: in this world and the next; none at the gathering but they lose their souls and wealth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

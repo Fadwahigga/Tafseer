@@ -1,0 +1,60 @@
+{
+  "id": 3182,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:23",
+  "ayah_text_ar": "إِنِّى وَجَدتُّ ٱمْرَأَةً تَمْلِكُهُمْ وَأُوتِيَتْ مِن كُلِّ شَىْءٍ وَلَهَا عَرْشٌ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:23, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I found [there] a woman ruling them, and she has been given of all things, and she has a great throne.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولها عرش عظيم | تفسير النمل (23)",
+  "title_en": "She has a great throne | Tafsir of An-Naml (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "يؤتاه الملوك من الأموال والسلاح والجنود والحصون والقلاع ... وعظم العروش تدل على عظمة المملكة وقوة السلطان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:22, 27:23, 27:24, 27:25, 27:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is Bilqis bint Sharahil, the queen of Saba"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني وجدت امرأة تملكهم: قال الحسن البصري: هي بلقيس بنت شراحيل ملكة سبأ",
+      "en": "I found a woman ruling them: al Hasan al Basri said, Bilqis daughter of Sharahil, queen of Saba",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأوتيت من كل شيء: مما يؤتاه الملوك من الأموال والسلاح والجنود",
+      "en": "And she has been given of all things: what kings are given of wealth, arms and soldiers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولها عرش عظيم: يدل على عظمة المملكة وقوة السلطان",
+      "en": "And she has a great throne: showing the greatness of the kingdom and the strength of its rule",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
