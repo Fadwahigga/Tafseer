@@ -1,0 +1,60 @@
+{
+  "id": 4929,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:28",
+  "ayah_text_ar": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:28, retrieved 2026-12-11.",
+  "translation_en": "So which of the favors of your Lord would you deny?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي آلاء ربكما: الباقي بعد الفناء | تفسير الرحمن (28)",
+  "title_en": "Which favour: He remains when all perish | Tafsir of Ar-Rahman (28)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "فبأي نِعَم ربكما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:26, 55:27, 55:28, 55:29, 55:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "After Allah stated that all of the inhabitants of the earth will die and end up in the Hereafter when He ... will judge them by His fair judgement ... O You the Ever Living Who sustains all that exists! ... O You, Who Owns the glory and the honor"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبأي نعم ربكما أيها الثقلان تكذبان؟",
+      "en": "Which of your Lord's favours, O mankind and jinn, do you deny?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما ذكر فناء أهل الأرض ومصيرهم إلى الآخرة حيث يحكم بينهم بعدله",
+      "en": "Ibn Kathir: having said all on earth will die and go to the Hereafter, where He will judge them with justice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن الدعاء: يا حي يا قيوم، يا ذا الجلال والإكرام",
+      "en": "Among the supplications: O Ever Living, O Sustainer of all, O Owner of majesty and honour",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

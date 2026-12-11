@@ -1,0 +1,60 @@
+{
+  "id": 4916,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:15",
+  "ayah_text_ar": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:15, retrieved 2026-12-11.",
+  "translation_en": "And He created the jinn from a smokeless flame of fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من مارج من نار | تفسير الرحمن (15)",
+  "title_en": "From smokeless flame | Tafsir of Ar-Rahman (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أبا الجن، وهو إبليس اللعين ... أي: من لهب النار الصافي، أو الذي قد خالطه الدخان ... وهذا يدل على شرف عنصر الآدمي المخلوق من الطين والتراب، الذي هو محل الرزانة والثقل والمنافع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:14, 55:15, 55:16, 55:17, 55:18, 55:19, 55:20, 55:21, 55:22, 55:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "created the Jinns from the tip of the flame of a smokeless fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق أبا الجن إبليس من لهب النار الصافي، أو الذي خالطه الدخان",
+      "en": "He created the father of the jinn, Iblis, from a pure flame of fire, or one mixed with smoke",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا يدل على شرف عنصر الآدمي من الطين، محل الرزانة والثقل والمنافع",
+      "en": "This shows the nobility of man's element, clay, the seat of steadiness, weight and benefit",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق الجن من طرف لهب النار الخالي من الدخان",
+      "en": "Ibn Kathir: He created the jinn from the tip of a smokeless flame",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

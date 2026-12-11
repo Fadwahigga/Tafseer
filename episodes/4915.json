@@ -1,0 +1,60 @@
+{
+  "id": 4915,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:14",
+  "ayah_text_ar": "خَلَقَ ٱلْإِنسَـٰنَ مِن صَلْصَـٰلٍ كَٱلْفَخَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:14, retrieved 2026-12-11.",
+  "translation_en": "He created man from clay like [that of] pottery.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من صلصال كالفخار | تفسير الرحمن (14)",
+  "title_en": "From clay like pottery | Tafsir of Ar-Rahman (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "أبا الإنس وهو آدم عليه السلام ... أي: من طين مبلول، قد أحكم بله وأتقن، حتى جف، فصار له صلصلة وصوت يشبه صوت الفخار ... حيث أراهم من آثار قدرته وبديع صنعته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:14, 55:15, 55:16, 55:17, 55:18, 55:19, 55:20, 55:21, 55:22, 55:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "The angels were created from light, the Jinns from a smokeless flame of fire, and ... Muslim also collected this Hadith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق أبا الإنس آدم من طين مبلول أحكم بله حتى جف، فصار له صوت يشبه صوت الفخار",
+      "en": "He created Adam, father of mankind, from wet clay worked until dry, ringing like baked pottery",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا مما أراهم الله من آثار قدرته وبديع صنعته",
+      "en": "This is among the signs of His power and wondrous making that He showed them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي مسلم: خلقت الملائكة من نور، وخلق الجان من مارج من نار، وخلق آدم مما وصف لكم",
+      "en": "Ibn Kathir: in Muslim: angels were created from light, jinn from smokeless flame, and Adam from what you were told",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

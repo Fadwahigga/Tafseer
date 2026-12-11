@@ -1,0 +1,60 @@
+{
+  "id": 4932,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:31",
+  "ayah_text_ar": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:31, retrieved 2026-12-11.",
+  "translation_en": "We will attend to you, O prominent beings.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سنفرغ لكم أيها الثقلان | تفسير الرحمن (31)",
+  "title_en": "We will attend to you | Tafsir of Ar-Rahman (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: سنفرغ لحسابكم ومجازاتكم بأعمالكم التي عملتموها في دار الدنيا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:31, 55:32, 55:33, 55:34, 55:35, 55:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "We shall recompense you. Surely, nothing will busy Allah from attending to anything else. ... This type of speech pattern is common in the Arabic language. ... refers to the humans and the Jinns ... Everyone will be able to hear it, except the Thaqalayn."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سنفرغ لحسابكم ومجازاتكم بأعمالكم التي عملتموها في الدنيا",
+      "en": "We will attend to your reckoning and repay you for the deeds you did in this world",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال البخاري: سنحاسبكم، ولا يشغله شيء عن شيء، وهذا أسلوب معروف في العربية",
+      "en": "Ibn Kathir: al-Bukhari said: We will recompense you; nothing keeps Allah busy from anything, and this is a known Arabic usage",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والثقلان الإنس والجن، وفي الحديث: يسمعها كل شيء إلا الثقلين",
+      "en": "The two weighty kinds are mankind and jinn; in the hadith: everything hears it except the two weighty kinds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

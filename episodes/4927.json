@@ -1,0 +1,60 @@
+{
+  "id": 4927,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:26",
+  "ayah_text_ar": "كُلُّ مَنْ عَلَيْهَا فَانٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:26, retrieved 2026-12-11.",
+  "translation_en": "Everyone upon it [i.e., the earth] will perish,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كل من عليها فان | تفسير الرحمن (26)",
+  "title_en": "All on earth will perish | Tafsir of Ar-Rahman (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/55:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 55:26, 55:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "كل مَن على وجه الأرض مِن الخلق هالك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:26, 55:27, 55:28, 55:29, 55:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "all the residents of earth will perish and die. The residents of the heavens will die, except whomever Allah wills. ... is the Ever Living Who never dies. ... When you have recited ... do not stop, continue reading"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل من على وجه الأرض من الخلق هالك",
+      "en": "Every creature on the face of the earth will perish",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يموت أهل الأرض، وأهل السماوات إلا من شاء الله، ويبقى الحي الذي لا يموت",
+      "en": "Ibn Kathir: the people of earth will die, and those of the heavens save whom Allah wills; the Ever Living who never dies remains",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الشعبي: إذا قرأت كل من عليها فان فلا تقف، واقرأ ما بعدها",
+      "en": "Ash-Sha'bi said: when you recite all on it will perish, do not stop; read on to what follows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

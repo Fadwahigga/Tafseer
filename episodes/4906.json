@@ -1,0 +1,60 @@
+{
+  "id": 4906,
+  "surah": 55,
+  "surah_name_ar": "الرحمن",
+  "surah_name_en": "Ar-Rahman",
+  "ayahs": "55:5",
+  "ayah_text_ar": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 55:5, retrieved 2026-12-11.",
+  "translation_en": "The sun and the moon [move] by precise calculation,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الشمس والقمر بحسبان | تفسير الرحمن (5)",
+  "title_en": "Sun and moon by reckoning | Tafsir of Ar-Rahman (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/55:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 55:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "وسخرهما يجريان بحساب مقنن، وتقدير مقدر، رحمة بالعباد ... وليعرف العباد عدد السنين والحساب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/55:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 55:1, 55:2, 55:3, 55:4, 55:5, 55:6, 55:7, 55:8, 55:9, 55:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "They move in their orbit in perfect succession, according to precise calculation that is never delayed nor disturbed"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سخرهما يجريان بحساب مقنن وتقدير مقدر، رحمة بالعباد",
+      "en": "He set them running by exact reckoning and fixed measure, a mercy to His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وليعرف العباد عدد السنين والحساب",
+      "en": "And so people know the count of years and the reckoning of time",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يجريان في فلكهما بحساب دقيق لا يتأخر ولا يضطرب",
+      "en": "Ibn Kathir: they move in their orbits by precise reckoning, never delayed or disturbed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
