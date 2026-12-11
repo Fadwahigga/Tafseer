@@ -1,0 +1,60 @@
+{
+  "id": 5055,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:76",
+  "ayah_text_ar": "وَإِنَّهُۥ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:76, retrieved 2026-12-11.",
+  "translation_en": "And indeed, it is an oath - if you could know - [most] great.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإنه لقسم لو تعلمون عظيم | تفسير الواقعة (76)",
+  "title_en": "A mighty oath | Tafsir of Al-Waqi'ah (76)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:76/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:76",
+      "retrieved": "2026-12-11",
+      "excerpt": "وإنما كان القسم عظيما، لأن في النجوم وجريانها، وسقوطها عند مغاربها، آيات وعبرا لا يمكن حصرها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:76/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:75, 56:76, 56:77, 56:78, 56:79, 56:80, 56:81, 56:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "if you knew the greatness of this vow, you will know the greatness of the subject of the vow ... that it is a result of magic or sorcery, rather it is an Honorable Qur'an."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإنما كان القسم عظيما لأن في النجوم وجريانها وسقوطها آيات وعبرا لا تحصى",
+      "en": "The oath is great because the stars, their courses and their setting hold countless signs and lessons",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو علمتم عظمة هذا القسم لعلمتم عظمة المقسم عليه",
+      "en": "Ibn Kathir: if you knew the greatness of this oath, you would know the greatness of what is sworn to",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والمعنى: ليس الأمر كما تزعمون في القرآن أنه سحر، بل هو قرآن كريم",
+      "en": "The meaning: the matter is not as you claim of the Quran, that it is sorcery; rather it is a noble Quran",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

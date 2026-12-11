@@ -1,0 +1,60 @@
+{
+  "id": 5062,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:83",
+  "ayah_text_ar": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:83, retrieved 2026-12-11.",
+  "translation_en": "Then why, when it [i.e., the soul at death] reaches the throat",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلولا إذا بلغت الحلقوم | تفسير الواقعة (83)",
+  "title_en": "When the soul reaches the throat | Tafsir of Al-Waqi'ah (83)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:83/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:83",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فهلا إذا بلغت الروح الحلقوم، وأنتم تنظرون المحتضر في هذه الحالة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:83/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:83, 56:84, 56:85, 56:86, 56:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "i.e., the throat, at the time of death. ... Nay, when (the soul) reaches to the collar bone"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهلا إذا بلغت الروح الحلقوم، وأنتم تنظرون المحتضر في هذه الحالة",
+      "en": "Why not, when the soul reaches the throat while you watch the dying one in that state?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الحلقوم الحلق عند الموت",
+      "en": "Ibn Kathir: al-hulqum is the throat at the time of death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: كلا إذا بلغت التراقي، وقيل من راق",
+      "en": "As He said: when it reaches the collarbones, and it is said, who can cure him?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

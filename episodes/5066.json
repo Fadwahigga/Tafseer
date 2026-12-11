@@ -1,0 +1,60 @@
+{
+  "id": 5066,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:87",
+  "ayah_text_ar": "تَرْجِعُونَهَآ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:87, retrieved 2026-12-11.",
+  "translation_en": "Bring it back, if you should be truthful?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ترجعونها إن كنتم صادقين | تفسير الواقعة (87)",
+  "title_en": "Bring it back | Tafsir of Al-Waqi'ah (87)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:87/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "ترجعون الروح إلى بدنها ... وأنتم تقرون أنكم عاجزون عن ردها إلى موضعها ... فحينئذ إما أن تقروا بالحق الذي جاءكم به محمد ... وإما أن تعاندوا وتعلم حالكم وسوء مآلكم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:87/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:83, 56:84, 56:85, 56:86, 56:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "that has reached the throat, to its body as it used to be, if you are exempt from the reckoning and recompense"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ترجعون الروح إلى بدنها إن كنتم صادقين، وأنتم تقرون بعجزكم",
+      "en": "Return the soul to its body if you are truthful, while you admit you cannot",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإما أن تقروا بالحق الذي جاء به الرسول، وإما أن تعاندوا",
+      "en": "So either accept the truth the Messenger brought, or remain stubborn",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ألا تعيدون هذه الروح إلى جسدها إن كنتم لا تدانون ولا تجازون؟",
+      "en": "Ibn Kathir: will you not return this soul to its body, if you are exempt from reckoning and recompense?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5056,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:77",
+  "ayah_text_ar": "إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:77, retrieved 2026-12-11.",
+  "translation_en": "Indeed, it is a noble Qur’ān.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه لقرآن كريم | تفسير الواقعة (77)",
+  "title_en": "A noble Quran | Tafsir of Al-Waqi'ah (77)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:77/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:77",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأما المقسم عليه، فهو إثبات القرآن، وأنه حق لا ريب فيه ... وأنه كريم أي: كثير الخير، غزير العلم، فكل خير وعلم، فإنما يستفاد من كتاب الله ويستنبط منه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:77/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:75, 56:76, 56:77, 56:78, 56:79, 56:80, 56:81, 56:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "is a Glorious Book"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والمقسم عليه إثبات القرآن، وأنه حق لا ريب فيه",
+      "en": "What is sworn to is the truth of the Quran, beyond all doubt",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كريم: كثير الخير غزير العلم، فكل خير وعلم يستفاد من كتاب الله",
+      "en": "Noble: abundant in good and rich in knowledge; every good and every knowledge is drawn from Allah's Book",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا القرآن المنزل على محمد كتاب عظيم",
+      "en": "Ibn Kathir: this Quran revealed to Muhammad is a glorious Book",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

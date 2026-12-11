@@ -1,0 +1,60 @@
+{
+  "id": 5065,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:86",
+  "ayah_text_ar": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:86, retrieved 2026-12-11.",
+  "translation_en": "Then why do you not, if you are not to be recompensed,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلولا إن كنتم غير مدينين | تفسير الواقعة (86)",
+  "title_en": "If you will not be judged | Tafsir of Al-Waqi'ah (86)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:86/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: فهلا إذا كنتم تزعمون، أنكم غير مبعوثين ولا محاسبين ومجازين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:86/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:83, 56:84, 56:85, 56:86, 56:87",
+      "retrieved": "2026-12-11",
+      "excerpt": "If you do not believe that you will be reckoned, recompensed, resurrected and punished, then why do you not return this soul to its body ... if you are not certain."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فهلا إذ تزعمون أنكم غير مبعوثين ولا محاسبين ولا مجازين",
+      "en": "Why not, if you claim you will not be raised, reckoned or repaid?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال سعيد بن جبير والحسن: إن كنتم لا تؤمنون بالحساب والجزاء فلم لا تردون الروح؟",
+      "en": "Ibn Kathir: Sa'id ibn Jubayr and al-Hasan said: if you do not believe in reckoning and recompense, why not return the soul?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: غير مدينين: غير موقنين",
+      "en": "Mujahid said: if you are not certain",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 5058,
+  "surah": 56,
+  "surah_name_ar": "الواقعة",
+  "surah_name_en": "Al-Waqi'ah",
+  "ayahs": "56:79",
+  "ayah_text_ar": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 56:79, retrieved 2026-12-11.",
+  "translation_en": "None touch it except the purified [i.e., the angels].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يمسه إلا المطهرون | تفسير الواقعة (79)",
+  "title_en": "Only the purified touch it | Tafsir of Al-Waqi'ah (79)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/56:79/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 56:79",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يمس القرآن إلا الملائكة الكرام، الذين طهرهم الله تعالى من الآفات، والذنوب والعيوب ... دلت الآية بتنبيهها على أنه لا يجوز أن يمس القرآن إلا طاهر، كما ورد بذلك الحديث"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/56:79/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 56:75, 56:76, 56:77, 56:78, 56:79, 56:80, 56:81, 56:82",
+      "retrieved": "2026-12-11",
+      "excerpt": "Similar was said by Anas, Mujahid ... The Quraysh disbelievers claimed that the devils brought down the Qur'an."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يمسه إلا الملائكة الكرام الذين طهرهم الله من الآفات والذنوب",
+      "en": "None touch it but the noble angels whom Allah has purified of faults and sins",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: المطهرون الملائكة، وقاله أنس ومجاهد وعكرمة وغيرهم",
+      "en": "Ibn Kathir: from Ibn Abbas, the pure ones are the angels; Anas, Mujahid, Ikrimah and others said the same",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ودلت الآية بتنبيهها على أنه لا يجوز أن يمس القرآن إلا طاهر، كما ورد في الحديث",
+      "en": "By its hint the ayah shows that only one who is pure may touch the Quran, as the hadith states",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ابن زيد: زعمت قريش أن الشياطين تنزلت به، فبين الله أنه لا يمسه إلا المطهرون",
+      "en": "Ibn Zayd said: Quraysh claimed devils brought it down, so Allah declared only the pure touch it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
