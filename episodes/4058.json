@@ -1,0 +1,60 @@
+{
+  "id": 4058,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:88",
+  "ayah_text_ar": "وَلَتَعْلَمُنَّ نَبَأَهُۥ بَعْدَ حِينٍۭ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:88, retrieved 2026-12-11.",
+  "translation_en": "And you will surely know [the truth of] its information after a time.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولتعلمن نبأه بعد حين | تفسير ص (88)",
+  "title_en": "You will know its news | Tafsir of Sad (88)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:88/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: خبره ... وذلك حين يقع عليهم العذاب وتتقطع عنهم الأسباب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:88/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:86, 38:87, 38:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "After death. ... It means, on the Day of Resurrection. ... There is no contradiction between the two views,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولتعلمن نبأه: خبره، بعد حين",
+      "en": "You will surely know its news: its account, after a while",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذلك حين يقع عليهم العذاب وتتقطع عنهم الأسباب",
+      "en": "When the punishment falls on them and every means is cut off from them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: بعد الموت، وقال عكرمة: يوم القيامة، ولا منافاة بينهما",
+      "en": "Ibn Kathir: Qatadah said after death, Ikrimah said on the Day of Resurrection; there is no contradiction between them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

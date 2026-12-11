@@ -1,0 +1,60 @@
+{
+  "id": 4050,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:80",
+  "ayah_text_ar": "قَالَ فَإِنَّكَ مِنَ ٱلْمُنظَرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:80, retrieved 2026-12-11.",
+  "translation_en": "[Allāh] said, \"So indeed, you are of those reprieved",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإنك من المنظرين | تفسير ص (80)",
+  "title_en": "You are among the reprieved | Tafsir of Sad (80)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/38:80/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 38:80, 38:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال الله له: فإنك من المؤخَّرين ... إلى يوم الوقت المعلوم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:80/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:71, 38:72, 38:73, 38:74, 38:75, 38:76, 38:77, 38:78, 38:79, 38:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "When he knew that he was safe from destruction until the Day of Resurrection, he rebelled and transgressed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الله له: فإنك من المؤخرين",
+      "en": "Allah said to him: you are among those given respite",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إلى يوم الوقت المعلوم",
+      "en": "Until the Day of the known time",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فلما أمن الهلاك إلى يوم القيامة تمرد وطغى",
+      "en": "Ibn Kathir: once he knew he was safe from destruction until the Day of Resurrection, he rebelled and transgressed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4048,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:78",
+  "ayah_text_ar": "وَإِنَّ عَلَيْكَ لَعْنَتِىٓ إِلَىٰ يَوْمِ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:78, retrieved 2026-12-11.",
+  "translation_en": "And indeed, upon you is My curse until the Day of Recompense.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن عليك لعنتي إلى يوم الدين | تفسير ص (78)",
+  "title_en": "My curse until the Day of Judgement | Tafsir of Sad (78)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/38:78/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 38:78",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال الله له: فاخرج من الجنة فإنك مرجوم بالقول، مدحور ملعون ... وإن عليك طردي وإبعادي إلى يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:78/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:71, 38:72, 38:73, 38:74, 38:75, 38:76, 38:77, 38:78, 38:79, 38:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "that there was no hope for him of mercy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الله له: فاخرج فإنك مرجوم بالقول، مدحور ملعون",
+      "en": "Allah said to him: get out, for you are reviled, repelled and cursed",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وإن عليك طردي وإبعادي إلى يوم القيامة",
+      "en": "And upon you is My expulsion and banishment until the Day of Resurrection",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وسمي إبليس لأنه أبلس من الرحمة، فلا رجاء له فيها",
+      "en": "Ibn Kathir: he was called Iblis because he despaired of mercy, with no hope of it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,74 @@
+{
+  "id": 4061,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:3",
+  "ayah_text_ar": "أَلَا لِلَّهِ ٱلدِّينُ ٱلْخَالِصُ ۚ وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ إِنَّ ٱللَّهَ يَحْكُمُ بَيْنَهُمْ فِى مَا هُمْ فِيهِ يَخْتَلِفُونَ ۗ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ كَـٰذِبٌ كَفَّارٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:3, retrieved 2026-12-11.",
+  "translation_en": "Unquestionably, for Allāh is the pure religion. And those who take protectors besides Him [say], \"We only worship them that they may bring us nearer to Allāh in position.\" Indeed, Allāh will judge between them concerning that over which they differ. Indeed, Allāh does not guide he who is a liar and [confirmed] disbeliever.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألا لله الدين الخالص | تفسير الزمر (3)",
+  "title_en": "The pure religion is Allah's | Tafsir of Az-Zumar (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "فكذلك له الدين الخالص الصافي من جميع الشوائب، فهو الدين الذي ارتضاه لنفسه ... وقاسوا الذي ليس كمثله شيء، الملك العظيم، بالملوك ... لأنهم لا يعلمون أحوالهم ... وهو تعالى أرحم الراحمين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:1, 39:2, 39:3, 39:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "At Your service, You have no partner except the partner You have; he and all that he owns belong to You. ... He will not show true guidance to one who deliberately tells lies about Allah and whose heart rejects the signs and proof of Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألا لله الدين الخالص: الصافي من جميع الشوائب، وهو الدين الذي ارتضاه لنفسه",
+      "en": "The pure religion belongs to Allah: clear of every blemish, the religion He chose for Himself",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما نعبدهم إلا ليقربونا إلى الله زلفى: قاسوا الملك العظيم بملوك يحتاجون إلى الوسطاء",
+      "en": "We only worship them to bring us near to Allah: they likened the Mighty King to kings who need go-betweens",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والملوك يحتاجون الوساطة لجهلهم بأحوال رعاياهم، والله أحاط علمه بكل شيء، وهو أرحم الراحمين",
+      "en": "Kings need go-betweens as they do not know their subjects' affairs; Allah's knowledge encompasses all, and He is the Most Merciful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا يقولون في تلبيتهم في الجاهلية: لبيك لا شريك لك إلا شريكا هو لك، تملكه وما ملك",
+      "en": "Ibn Kathir: in their pre-Islamic Talbiyah they said: at Your service, You have no partner except a partner You own, with all he owns",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله لا يهدي من هو كاذب كفار: من يكذب على الله متعمدا ويجحد آياته",
+      "en": "Allah does not guide one who is a liar and ungrateful: who deliberately lies about Allah and rejects His signs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

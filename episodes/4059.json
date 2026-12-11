@@ -1,0 +1,67 @@
+{
+  "id": 4059,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:1",
+  "ayah_text_ar": " تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:1, retrieved 2026-12-11.",
+  "translation_en": "The revelation of the Book [i.e., the Qur’ān] is from Allāh, the Exalted in Might, the Wise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تنزيل الكتاب من الله العزيز الحكيم | تفسير الزمر (1)",
+  "title_en": "Revelation from the Almighty, the Wise | Tafsir of Az-Zumar (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى عن عظمة القرآن، وجلالة من تكلم به ونزل منه ... والكلام وصف للمتكلم ... فكما أن اللّه تعالى هو الكامل من كل وجه، الذي لا مثيل له، فكذلك كلامه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:1, 39:2, 39:3, 39:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, the Almighty, All-Powerful. ... meaning, in all that He says, does, legislates and decrees. ... And he used to recite Bani Isra ... and Az-Zumar every night."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تنزيل الكتاب من الله العزيز الحكيم: يخبر عن عظمة القرآن وجلالة من تكلم به",
+      "en": "The revelation of the Book is from Allah, the Almighty, the Wise: He tells of the Quran's greatness and the majesty of the One who spoke it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والكلام وصف للمتكلم، فكما أن الله كامل لا مثيل له فكذلك كلامه",
+      "en": "Speech is an attribute of the speaker: as Allah is perfect and without equal, so is His speech",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العزيز المنيع الجناب، الحكيم في أقواله وأفعاله وشرعه وقدره",
+      "en": "Ibn Kathir: the Almighty, All Powerful; the Wise in all He says, does, legislates and decrees",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند النسائي عن عائشة: كان النبي ﷺ يقرأ كل ليلة بني إسرائيل والزمر",
+      "en": "In An-Nasai, from Aishah: the Prophet used to recite Bani Israil and Az-Zumar every night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

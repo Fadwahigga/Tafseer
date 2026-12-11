@@ -1,0 +1,60 @@
+{
+  "id": 4051,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:81",
+  "ayah_text_ar": "إِلَىٰ يَوْمِ ٱلْوَقْتِ ٱلْمَعْلُومِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:81, retrieved 2026-12-11.",
+  "translation_en": "Until the Day of the time well-known.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلى يوم الوقت المعلوم | تفسير ص (81)",
+  "title_en": "Until the known time | Tafsir of Sad (81)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/38:81/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 38:80, 38:81",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو يوم النفخة الأولى ... عندما تموت الخلائق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:81/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:71, 38:72, 38:73, 38:74, 38:75, 38:76, 38:77, 38:78, 38:79, 38:80",
+      "retrieved": "2026-12-11",
+      "excerpt": "Who does not hasten to punish those who disobey Him, gave him a reprieve."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلى يوم الوقت المعلوم: وهو يوم النفخة الأولى",
+      "en": "Until the Day of the known time: the day of the first Trumpet blast",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "عندما تموت الخلائق",
+      "en": "When all creatures die",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنظره الله ولم يعجل عقوبته",
+      "en": "Ibn Kathir: Allah gave him respite and did not hasten his punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

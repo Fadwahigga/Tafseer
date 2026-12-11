@@ -1,0 +1,60 @@
+{
+  "id": 4062,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:4",
+  "ayah_text_ar": "لَّوْ أَرَادَ ٱللَّهُ أَن يَتَّخِذَ وَلَدًا لَّٱصْطَفَىٰ مِمَّا يَخْلُقُ مَا يَشَآءُ ۚ سُبْحَـٰنَهُۥ ۖ هُوَ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:4, retrieved 2026-12-11.",
+  "translation_en": "If Allāh had intended to take a son, He could have chosen from what He creates whatever He willed. Exalted is He; He is Allāh, the One, the Prevailing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لو أراد الله أن يتخذ ولدا | تفسير الزمر (4)",
+  "title_en": "Had Allah willed to take a son | Tafsir of Az-Zumar (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لاصطفى بعض مخلوقاته التي يشاء اصطفاءه ... ولم يكن حاجة إلى اتخاذ الصاحبة ... أي: الواحد في ذاته، وفي أسمائه، وفي صفاته، وفي أفعاله ... لأنه بعضه، وجزء منه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:1, 39:2, 39:3, 39:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is a conditional sentence which does not imply that this happened or that it is permitted; indeed, it is impossible. ... The aim is only to point out the ignorance of their claims."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو أراد الله أن يتخذ ولدا لاصطفى مما يخلق ما يشاء، ولم يكن حاجة إلى الصاحبة",
+      "en": "Had Allah willed to take a son, He would have chosen what He willed of His creation, with no need of a consort",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هو الله الواحد القهار: واحد في ذاته وأسمائه وصفاته وأفعاله، والولد بعض أبيه فينافي وحدته",
+      "en": "He is Allah, the One, the Subduer: One in His essence, names, attributes and acts; a son is part of his father, contrary to oneness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا شرط لا يقتضي الوقوع ولا الجواز، بل هو محال، والمقصود بيان جهلهم",
+      "en": "Ibn Kathir: a conditional that implies neither that it happened nor that it is possible; it is impossible, and shows their ignorance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4056,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:86",
+  "ayah_text_ar": "قُلْ مَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ وَمَآ أَنَا۠ مِنَ ٱلْمُتَكَلِّفِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:86, retrieved 2026-12-11.",
+  "translation_en": "Say, [O Muḥammad], \"I do not ask you for it [i.e., the Qur’ān] any payment, and I am not of the pretentious.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أنا من المتكلفين | تفسير ص (86)",
+  "title_en": "Nor am I a pretender | Tafsir of Sad (86)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:86/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:86",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: على دعائي إياكم ... أدعي أمرا ليس لي، وأقفو ما ليس لي به علم، لا أتبع إلا ما يوحى إلي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:86/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:86, 38:87, 38:88",
+      "retrieved": "2026-12-11",
+      "excerpt": "Whatever I am commanded to do, I do it, and I do not add anything or take anything away. ... Whoever knows a thing should say it, and whoever does not know should say,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل ما أسألكم عليه من أجر: على دعائي إياكم",
+      "en": "Say: I ask you no payment for it: for my calling you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أنا من المتكلفين: أدعي ما ليس لي، وأقفو ما ليس لي به علم، لا أتبع إلا ما يوحى إلي",
+      "en": "Nor am I a pretender: claiming what is not mine, or following what I do not know; I follow only what is revealed to me",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا أزيد على ما أمرني الله به شيئا ولا أنقص",
+      "en": "Ibn Kathir: I add nothing to what Allah commanded me, nor take anything away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن مسعود: من علم شيئا فليقل به، ومن لم يعلم فليقل: الله أعلم",
+      "en": "Ibn Masud said: whoever knows something, let him say it; whoever does not, let him say: Allah knows best",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

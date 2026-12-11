@@ -1,0 +1,60 @@
+{
+  "id": 4037,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:67",
+  "ayah_text_ar": "قُلْ هُوَ نَبَؤٌا۟ عَظِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:67, retrieved 2026-12-11.",
+  "translation_en": "Say, \"It is great news",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل هو نبأ عظيم | تفسير ص (67)",
+  "title_en": "It is great news | Tafsir of Sad (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ما أنبأتكم به من البعث والنشور والجزاء على الأعمال، خبر عظيم ... ينبغي الاهتمام الشديد بشأنه، ولا ينبغي إغفاله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:65, 38:66, 38:67, 38:68, 38:69, 38:70",
+      "retrieved": "2026-12-11",
+      "excerpt": "something very important, which is that Allah has sent me to you."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل هو نبأ عظيم: ما أنبأتكم به من البعث والجزاء خبر عظيم",
+      "en": "Say: it is great news: what I have told you of resurrection and recompense is momentous news",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ينبغي الاهتمام الشديد بشأنه، ولا ينبغي إغفاله",
+      "en": "It deserves the greatest attention and must not be neglected",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمر عظيم، وهو أن الله أرسلني إليكم",
+      "en": "Ibn Kathir: something very important: that Allah has sent me to you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

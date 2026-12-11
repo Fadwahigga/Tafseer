@@ -1,0 +1,60 @@
+{
+  "id": 4034,
+  "surah": 38,
+  "surah_name_ar": "ص",
+  "surah_name_en": "Sad",
+  "ayahs": "38:64",
+  "ayah_text_ar": "إِنَّ ذَٰلِكَ لَحَقٌّ تَخَاصُمُ أَهْلِ ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 38:64, retrieved 2026-12-11.",
+  "translation_en": "Indeed, that is truth [i.e., reality] - the quarreling of the people of the Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ذلك لحق تخاصم أهل النار | تفسير ص (64)",
+  "title_en": "The quarrel of the people of the Fire | Tafsir of Sad (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/38:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 38:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "قال تعالى مؤكدا ما أخبر به، وهو أصدق القائلين ... ما فيه شك ولا مرية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/38:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:55, 38:56, 38:57, 38:58, 38:59, 38:60, 38:61, 38:62, 38:63, 38:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "about the dispute among the people of Hell and their cursing one another, is true and there is no doubt concerning it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن ذلك لحق: أكد الله ما أخبر به، وهو أصدق القائلين",
+      "en": "That is truly real: Allah confirms what He has told, and He is the most truthful of speakers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ما فيه شك ولا مرية: تخاصم أهل النار",
+      "en": "There is no doubt or uncertainty in it: the quarrel of the people of the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا الذي أخبرناك به يا محمد من تخاصمهم وتلاعنهم حق لا شك فيه",
+      "en": "Ibn Kathir: what We have told you, Muhammad, of their quarrelling and cursing is true beyond doubt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
