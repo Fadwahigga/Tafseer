@@ -1,0 +1,60 @@
+{
+  "id": 4125,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:67",
+  "ayah_text_ar": "وَمَا قَدَرُوا۟ ٱللَّهَ حَقَّ قَدْرِهِۦ وَٱلْأَرْضُ جَمِيعًا قَبْضَتُهُۥ يَوْمَ ٱلْقِيَـٰمَةِ وَٱلسَّمَـٰوَٰتُ مَطْوِيَّـٰتٌۢ بِيَمِينِهِۦ ۚ سُبْحَـٰنَهُۥ وَتَعَـٰلَىٰ عَمَّا يُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:67, retrieved 2026-12-11.",
+  "translation_en": "They have not appraised Allāh with true appraisal, while the earth entirely will be [within] His grip on the Day of Resurrection, and the heavens will be folded in His right hand. Exalted is He and high above what they associate with Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما قدروا الله حق قدره | تفسير الزمر (67)",
+  "title_en": "They did not esteem Allah rightly | Tafsir of Az-Zumar (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "وما قدر هؤلاء المشركون ربهم حق قدره، ولا عظموه حق تعظيمه ... أن جميع الأرض يوم القيامة قبضة للرحمن، وأن السماوات - على سعتها وعظمها - مطويات بيمينه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah will grasp the earth and roll up the heavens in His Right Hand, then He will say:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما قدر المشركون ربهم حق قدره ولا عظموه حق تعظيمه، إذ أشركوا به الناقص",
+      "en": "The idolaters did not esteem their Lord rightly nor revere Him as due, associating with Him what is deficient",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن عظمته أن الأرض جميعا قبضته يوم القيامة، والسماوات على سعتها مطويات بيمينه",
+      "en": "Of His greatness: the whole earth is in His grip on the Day of Resurrection, and the heavens, vast as they are, folded in His right hand",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في البخاري: يقبض الله الأرض ويطوي السماء بيمينه ثم يقول: أنا الملك، أين ملوك الأرض",
+      "en": "Ibn Kathir: in al-Bukhari: Allah grasps the earth and rolls up the heavens in His right hand, then says: I am the King, where are the kings of the earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

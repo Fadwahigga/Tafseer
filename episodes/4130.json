@@ -1,0 +1,60 @@
+{
+  "id": 4130,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:72",
+  "ayah_text_ar": "قِيلَ ٱدْخُلُوٓا۟ أَبْوَٰبَ جَهَنَّمَ خَـٰلِدِينَ فِيهَا ۖ فَبِئْسَ مَثْوَى ٱلْمُتَكَبِّرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:72, retrieved 2026-12-11.",
+  "translation_en": "[To them] it will be said, \"Enter the gates of Hell to abide eternally therein, and wretched is the residence of the arrogant.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبئس مثوى المتكبرين | تفسير الزمر (72)",
+  "title_en": "A wretched abode for the arrogant | Tafsir of Az-Zumar (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "على وجه الإهانة والإذلال ... كل طائفة تدخل من الباب الذي يناسبها ويوافق عملها ... وذلك لأنهم تكبروا على الحق، فجازاهم اللّه من جنس عملهم، بالإهانة والذل، والخزي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:71, 39:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "These words are not attributed to any specific person, but they are said as an indication that the entire universe will bear witness that they deserve what they are suffering,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قيل ادخلوا أبواب جهنم: على وجه الإهانة، كل طائفة من الباب الذي يناسب عملها",
+      "en": "It is said: enter the gates of Hell: in humiliation, each group through the gate that suits its deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبئس مثوى المتكبرين: تكبروا على الحق فجازاهم الله بالإهانة والذل",
+      "en": "Wretched is the abode of the arrogant: they were proud before the truth, so Allah repaid them with humiliation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم ينسب القول لقائل معين، دلالة على أن الكون كله يشهد عليهم باستحقاق العذاب",
+      "en": "Ibn Kathir: the words are not attributed to a speaker, showing the whole universe testifies that they deserve the punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4143,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:10",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ يُنَادَوْنَ لَمَقْتُ ٱللَّهِ أَكْبَرُ مِن مَّقْتِكُمْ أَنفُسَكُمْ إِذْ تُدْعَوْنَ إِلَى ٱلْإِيمَـٰنِ فَتَكْفُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:10, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who disbelieve will be addressed, \"The hatred of Allāh for you was [even] greater than your hatred of yourselves [this Day in Hell] when you were invited to faith, but you disbelieved [i.e., refused].\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لمقت الله أكبر من مقتكم أنفسكم | تفسير غافر (10)",
+  "title_en": "Allah's hatred was greater | Tafsir of Ghafir (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيمقتون أنفسهم لذلك أشد المقت ... أي: حين دعتكم الرسل وأتباعهم إلى الإيمان، وأقاموا لكم من البينات ما تبين به الحق، فكفرتم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:10, 40:11, 40:12, 40:13, 40:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "is greater than their hatred for themselves when they see the punishment of Allah with their own eyes on the Day of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا دخلوا النار مقتوا أنفسهم أشد المقت، فينادون: لمقت الله إياكم أكبر",
+      "en": "When they enter the Fire they loathe themselves intensely, and are called: Allah's loathing of you was greater",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إذ تدعون إلى الإيمان فتكفرون: دعتكم الرسل وأقاموا البينات فكفرتم",
+      "en": "When you were called to faith and refused: the messengers called you with clear proofs and you disbelieved",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: مقت الله لأهل الضلالة حين عرض عليهم الإيمان في الدنيا أكبر من مقتهم أنفسهم حين رأوا العذاب",
+      "en": "Ibn Kathir: Qatadah said: Allah's hatred for the misguided when faith was offered to them in this world is greater than their hatred for themselves on seeing the punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

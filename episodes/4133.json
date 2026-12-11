@@ -1,0 +1,60 @@
+{
+  "id": 4133,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:75",
+  "ayah_text_ar": "وَتَرَى ٱلْمَلَـٰٓئِكَةَ حَآفِّينَ مِنْ حَوْلِ ٱلْعَرْشِ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ ۖ وَقُضِىَ بَيْنَهُم بِٱلْحَقِّ وَقِيلَ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:75, retrieved 2026-12-11.",
+  "translation_en": "And you will see the angels surrounding the Throne, exalting [Allāh] with praise of their Lord. And it will be judged between them in truth, and it will be said, \"[All] praise to Allāh, Lord of the worlds.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وترى الملائكة حافين من حول العرش | تفسير الزمر (75)",
+  "title_en": "Angels surrounding the Throne | Tafsir of Az-Zumar (75)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:75/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد قاموا في خدمة ربهم، واجتمعوا حول عرشه، خاضعين لجلاله ... لم يذكر القائل من هو، ليدل ذلك على أن جميع الخلق نطقوا بحمد ربهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:75/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:75",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah began His creation with praise, ... and He ended it with praise,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وترى الملائكة حافين من حول العرش: قاموا في خدمة ربهم خاضعين لجلاله، يسبحون بحمده",
+      "en": "You will see the angels surrounding the Throne: standing in their Lord's service, humble before His majesty, glorifying His praise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقيل الحمد لله رب العالمين: لم يذكر القائل، دلالة على أن الخلق كلهم نطقوا بحمده",
+      "en": "And it is said: praise be to Allah, Lord of the worlds: no speaker is named, showing all creation spoke His praise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: افتتح الخلق بالحمد في قوله: الحمد لله الذي خلق السماوات والأرض، وختمه بالحمد",
+      "en": "Ibn Kathir: Qatadah said: Allah began creation with praise, in: praise be to Allah who created the heavens and earth, and ended it with praise",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

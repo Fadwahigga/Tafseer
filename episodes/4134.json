@@ -1,0 +1,60 @@
+{
+  "id": 4134,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:1",
+  "ayah_text_ar": " حمٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:1, retrieved 2026-12-11.",
+  "translation_en": "Ḥā, Meem.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حم | تفسير غافر (1)",
+  "title_en": "Ha Mim | Tafsir of Ghafir (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "الأسلم فيها السكوت عن التعرض لمعناها من غير مستند شرعي ... مع الجزم بأن الله تعالى لم ينزلها عبثا بل لحكمة لا نعلمها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:1, 40:2, 40:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "When I reach the family of Ha Mim, it is like reaching a beautiful garden, so I take my time."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حم: الحروف المقطعة الأسلم فيها السكوت عن معناها من غير مستند شرعي",
+      "en": "Ha Mim: with the separate letters, the safest course is to refrain from assigning a meaning without a basis in revelation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مع الجزم بأن الله لم ينزلها عبثا، بل لحكمة لا نعلمها",
+      "en": "While being certain Allah did not reveal them in vain, but for a wisdom we do not know",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن مسعود: إذا وقعت في آل حم وقعت في روضات أتأنق فيهن",
+      "en": "Ibn Kathir: Ibn Masud said: when I reach the family of Ha Mim, it is like reaching a beautiful garden, so I take my time",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

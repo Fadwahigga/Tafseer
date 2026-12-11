@@ -1,0 +1,67 @@
+{
+  "id": 4123,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:65",
+  "ayah_text_ar": "وَلَقَدْ أُوحِىَ إِلَيْكَ وَإِلَى ٱلَّذِينَ مِن قَبْلِكَ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ وَلَتَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:65, retrieved 2026-12-11.",
+  "translation_en": "And it was already revealed to you and to those before you that if you should associate [anything] with Allāh, your work would surely become worthless, and you would surely be among the losers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لئن أشركت ليحبطن عملك | تفسير الزمر (65)",
+  "title_en": "Shirk voids all deeds | Tafsir of Az-Zumar (65)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:65/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:65",
+      "retrieved": "2026-12-11",
+      "excerpt": "وذلك لأن الشرك باللّه محبط للأعمال، مفسد للأحوال ... من جميع الأنبياء ... هذا مفرد مضاف، يعم كل عمل ... دينك وآخرتك، فبالشرك تحبط الأعمال، ويستحق العقاب والنكال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:65/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:62, 39:63, 39:64, 39:65, 39:66",
+      "retrieved": "2026-12-11",
+      "excerpt": "But if they had joined in worship others with Allah, all that they used to do would have been of no benefit to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الشرك بالله محبط للأعمال مفسد للأحوال، وقد أوحي هذا إلى جميع الأنبياء",
+      "en": "Shirk with Allah voids deeds and corrupts states, and this was revealed to all the prophets",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ليحبطن عملك: مفرد مضاف يعم كل عمل",
+      "en": "Your deeds will surely be voided: a singular noun in construct, covering every deed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولتكونن من الخاسرين دينك وآخرتك، فبالشرك يستحق العقاب والنكال",
+      "en": "And you would be among the losers of your religion and Hereafter; through shirk one earns punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: ولو أشركوا لحبط عنهم ما كانوا يعملون",
+      "en": "Ibn Kathir: as in: had they associated partners, all they did would have come to nothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4145,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:12",
+  "ayah_text_ar": "ذَٰلِكُم بِأَنَّهُۥٓ إِذَا دُعِىَ ٱللَّهُ وَحْدَهُۥ كَفَرْتُمْ ۖ وَإِن يُشْرَكْ بِهِۦ تُؤْمِنُوا۟ ۚ فَٱلْحُكْمُ لِلَّهِ ٱلْعَلِىِّ ٱلْكَبِيرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:12, retrieved 2026-12-11.",
+  "translation_en": "[They will be told], \"That is because, when Allāh was called upon alone, you disbelieved; but if others were associated with Him, you believed. So the judgement is with Allāh, the Most High, the Grand.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فالحكم لله العلي الكبير | تفسير غافر (12)",
+  "title_en": "Judgement belongs to Allah | Tafsir of Ghafir (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "ترضون بما هو شر وفساد في الدنيا والآخرة، وتكرهون ما هو خير وصلاح ... الذي له العلو المطلق من جميع الوجوه، علو الذات، وعلو القدر، وعلو القهر ... الذي له الكبرياء والعظمة والمجد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:10, 40:11, 40:12, 40:13, 40:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "if you were to go back, this is how you would be."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا دعي الله وحده كفرتم، وإن يشرك به تؤمنوا: تكرهون الخير وترضون بالشر",
+      "en": "When Allah alone was called upon you disbelieved, and when partners were joined you believed: hating good and content with evil",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالحكم لله العلي: الذي له العلو المطلق، علو الذات والقدر والقهر، الكبير: له الكبرياء والعظمة",
+      "en": "Judgement belongs to Allah, the Most High: with absolute highness of essence, rank and might; the Great: His is grandeur and majesty",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لو ردوا لكانوا هكذا، كقوله: ولو ردوا لعادوا لما نهوا عنه",
+      "en": "Ibn Kathir: were they sent back, this is how they would be, as in: if they were sent back they would return to what was forbidden",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

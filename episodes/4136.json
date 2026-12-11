@@ -1,0 +1,60 @@
+{
+  "id": 4136,
+  "surah": 40,
+  "surah_name_ar": "غافر",
+  "surah_name_en": "Ghafir",
+  "ayahs": "40:3",
+  "ayah_text_ar": "غَافِرِ ٱلذَّنۢبِ وَقَابِلِ ٱلتَّوْبِ شَدِيدِ ٱلْعِقَابِ ذِى ٱلطَّوْلِ ۖ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ إِلَيْهِ ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 40:3, retrieved 2026-12-11.",
+  "translation_en": "The forgiver of sin, acceptor of repentance, severe in punishment, owner of abundance. There is no deity except Him; to Him is the destination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "غافر الذنب وقابل التوب | تفسير غافر (3)",
+  "title_en": "Forgiver of sin, Acceptor of repentance | Tafsir of Ghafir (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/40:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 40:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "للمذنبين ... من التائبين ... على من تجرأ على الذنوب ولم يتب منها ... أن هذه الأوصاف مستلزمة لجميع ما يشتمل عليه القرآن، من المعاني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/40:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 40:1, 40:2, 40:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "He forgives sins that have been committed in the past, and He accepts repentance for sins that may be committed in the future, ... so that people will remain in a state of both hope and fear."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "غافر الذنب للمذنبين، وقابل التوب من التائبين، شديد العقاب على من تجرأ ولم يتب",
+      "en": "Forgiver of sin for sinners, Acceptor of repentance from those who repent, severe in punishment for those who dare and do not repent",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذه الأوصاف تجمع كل ما في القرآن: أسماء الله، والغيوب، والنعم، والنقم، والدعوة إلى التوبة، والتوحيد، والجزاء",
+      "en": "These attributes gather all the Quran contains: Allah's names, the unseen, blessings, punishments, calling to repentance, Tawhid and recompense",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يغفر ما سلف، ويقبل التوبة فيما يستقبل، ويقرن بين الرحمة والعقاب ليبقى العبد بين الرجاء والخوف",
+      "en": "Ibn Kathir: He forgives the past and accepts repentance in the future, pairing mercy and punishment so people stay between hope and fear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
