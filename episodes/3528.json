@@ -1,0 +1,60 @@
+{
+  "id": 3528,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:25",
+  "ayah_text_ar": "إِنَّ رَبَّكَ هُوَ يَفْصِلُ بَيْنَهُمْ يَوْمَ ٱلْقِيَـٰمَةِ فِيمَا كَانُوا۟ فِيهِ يَخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:25, retrieved 2026-12-11.",
+  "translation_en": "Indeed, your Lord will judge between them on the Day of Resurrection concerning that over which they used to differ.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ربك هو يفصل بينهم | تفسير السجدة (25)",
+  "title_en": "Your Lord will judge between them | Tafsir of As-Sajdah (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "منهم من أصاب فيها الحق، ومنهم من أخطأه خطأ، أو عمدًا ... فكل خلاف وقع بينهم، ووجد في القرآن تصديق لأحد القولين، فهو الحق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:23, 32:24, 32:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, with regard to beliefs and actions."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن ربك هو يفصل بينهم يوم القيامة فيما كانوا فيه يختلفون: ابن كثير: في الاعتقادات والأعمال",
+      "en": "Your Lord will judge between them on the Day of Resurrection in what they differed over: Ibn Kathir said, in beliefs and deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "منهم من أصاب الحق، ومنهم من أخطأه خطأ أو عمدا",
+      "en": "Some of them hit the truth, and some missed it, by error or on purpose",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فكل خلاف وقع بينهم ووجد في القرآن تصديق أحد القولين، فهو الحق",
+      "en": "In any dispute among them, the view the Quran confirms is the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

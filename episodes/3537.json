@@ -1,0 +1,67 @@
+{
+  "id": 3537,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:4",
+  "ayah_text_ar": "مَّا جَعَلَ ٱللَّهُ لِرَجُلٍ مِّن قَلْبَيْنِ فِى جَوْفِهِۦ ۚ وَمَا جَعَلَ أَزْوَٰجَكُمُ ٱلَّـٰٓـِٔى تُظَـٰهِرُونَ مِنْهُنَّ أُمَّهَـٰتِكُمْ ۚ وَمَا جَعَلَ أَدْعِيَآءَكُمْ أَبْنَآءَكُمْ ۚ ذَٰلِكُمْ قَوْلُكُم بِأَفْوَٰهِكُمْ ۖ وَٱللَّهُ يَقُولُ ٱلْحَقَّ وَهُوَ يَهْدِى ٱلسَّبِيلَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:4, retrieved 2026-12-11.",
+  "translation_en": "Allāh has not made for a man two hearts in his interior. And He has not made your wives whom you declare unlawful your mothers. And He has not made your claimed [i.e., adopted] sons your [true] sons. That is [merely] your saying by your mouths, but Allāh says the truth, and He guides to the [right] way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما جعل الله لرجل من قلبين في جوفه | تفسير الأحزاب (4)",
+  "title_en": "No man has two hearts | Tafsir of Al-Ahzab (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذا لا يوجد، فإياكم أن تقولوا عن أحد: إن له قلبين في جوفه ... أمك من ولدتك، وصارت أعظم النساء عليك، حرمة وتحريمًا، وزوجتك أحل النساء لك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:4, 33:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "This was revealed concerning Zayd bin Harithah, ... and a child cannot have two fathers just as a man cannot have two hearts in one body."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما جعل الله لرجل من قلبين في جوفه: هذا لا يوجد، فإياكم أن تقولوه",
+      "en": "Allah has not given any man two hearts in his body: no such thing exists, so do not claim it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما جعل أزواجكم اللائي تظاهرون منهن أمهاتكم: فأمك من ولدتك، وزوجتك أحل النساء لك",
+      "en": "Nor made your wives whom you declare like your mothers your mothers: your mother bore you, and your wife is the most lawful to you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما جعل أدعياءكم أبناءكم: ابن كثير: نزلت في زيد بن حارثة، كان يدعى زيد بن محمد",
+      "en": "Nor made your adopted sons your sons: Ibn Kathir said, it came down about Zayd bin Harithah, who was called Zayd bin Muhammad",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذلكم قولكم بأفواهكم والله يقول الحق: فلا يكون للولد أبوان كما لا يكون للرجل قلبان",
+      "en": "That is only your saying with your mouths, and Allah speaks the truth: a child cannot have two fathers, as a man cannot have two hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

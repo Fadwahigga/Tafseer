@@ -1,0 +1,67 @@
+{
+  "id": 3542,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:9",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ جَآءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا ۚ وَكَانَ ٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:9, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, remember the favor of Allāh upon you when armies came to [attack] you and We sent upon them a wind and armies [of angels] you did not see. And ever is Allāh, of what you do, Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأرسلنا عليهم ريحا وجنودا لم تروها | تفسير الأحزاب (9)",
+  "title_en": "A wind and unseen armies | Tafsir of Al-Ahzab (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتعاقدوا وتعاهدوا على استئصال الرسول والصحابة، وذلك في وقعة الخندق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:10, 33:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "In all they numbered nearly ten thousand. ... This was on the advice of Salman ... Then Allah sent an intensely cold wind with strong gusts against the Confederates, ... This refers to the angels who shook them and cast fear and terror into their hearts. ... They besieged the Prophet and his Companions for almost a month,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يا أيها الذين آمنوا اذكروا نعمة الله عليكم إذ جاءتكم جنود: في وقعة الخندق، تعاهدوا على استئصال الرسول والصحابة",
+      "en": "Believers, remember Allah's favour when armies came against you: at the Trench, sworn to wipe out the Messenger and his Companions",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانت في شوال سنة خمس على الصحيح، وكانوا قريبا من عشرة آلاف، وحفر الخندق بإشارة سلمان",
+      "en": "Ibn Kathir: it was in Shawwal of year five by the sound view; they were near ten thousand, and the trench was dug on Salman's advice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأرسلنا عليهم ريحا وجنودا لم تروها: ريحا باردة شديدة، والملائكة ألقت في قلوبهم الرعب",
+      "en": "We sent a wind against them and armies you did not see: a fierce cold wind, and angels casting terror into their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حاصروهم قريبا من شهر، ولم يكن بينهم قتال إلا مبارزة قتل فيها علي عمرو بن عبد ود",
+      "en": "Ibn Kathir: they besieged them nearly a month with no fighting, except a duel in which Ali killed Amr bin Abd Wadd",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

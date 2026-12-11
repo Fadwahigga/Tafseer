@@ -1,0 +1,60 @@
+{
+  "id": 3529,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:26",
+  "ayah_text_ar": "أَوَلَمْ يَهْدِ لَهُمْ كَمْ أَهْلَكْنَا مِن قَبْلِهِم مِّنَ ٱلْقُرُونِ يَمْشُونَ فِى مَسَـٰكِنِهِمْ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ ۖ أَفَلَا يَسْمَعُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:26, retrieved 2026-12-11.",
+  "translation_en": "Has it not become clear to them how many generations We destroyed before them, [as] they walk among their dwellings? Indeed in that are signs; then do they not hear?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يمشون في مساكنهم | تفسير السجدة (26)",
+  "title_en": "Walking in their dwellings | Tafsir of As-Sajdah (26)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:26/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:26",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيشاهدونها عيانًا، كقوم هود، وصالح، وقوم لوط ... فلو كان لهم سمع صحيح، وعقل رجيح، لم يقيموا على حالة يجزم بها، بالهلاك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:26, 32:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "but they do not see any of those who used to live there, for they have gone"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولم يهد لهم كم أهلكنا من قبلهم من القرون يمشون في مساكنهم: يشاهدونها عيانا، كقوم هود وصالح ولوط",
+      "en": "Is it not clear to them how many generations We destroyed, in whose homes they walk? Seeing them plainly, like the people of Hud, Salih and Lut",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يمشون فيها فلا يرون أحدا ممن كان يسكنها، كأن لم يغنوا فيها",
+      "en": "Ibn Kathir: they walk there but see none who once lived there, as if they had never been",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن في ذلك لآيات أفلا يسمعون: فلو كان لهم سمع صحيح، لم يقيموا على حال يجزم معها بالهلاك",
+      "en": "In that are signs; will they not listen? Had they sound hearing, they would not stay on a path sure to ruin them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

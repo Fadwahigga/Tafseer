@@ -1,0 +1,60 @@
+{
+  "id": 3531,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:28",
+  "ayah_text_ar": "وَيَقُولُونَ مَتَىٰ هَـٰذَا ٱلْفَتْحُ إِن كُنتُمْ صَـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:28, retrieved 2026-12-11.",
+  "translation_en": "And they say, \"When will be this conquest, if you should be truthful?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "متى هذا الفتح | تفسير السجدة (28)",
+  "title_en": "When is this victory | Tafsir of As-Sajdah (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يستعجل المجرمون بالعذاب، الذي وعدوا به على التكذيب، جهلاً منهم ومعاندة ... الذي يفتح بيننا وبينكم، بتعذيبنا على زعمكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:28, 32:29, 32:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "All we see of you and your companions is that you are hiding, afraid and humiliated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويقولون متى هذا الفتح إن كنتم صادقين: يستعجلون العذاب جهلا ومعاندة",
+      "en": "They say: when is this decision, if you are truthful? Hastening the punishment out of ignorance and stubbornness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقولون: متى تظهر علينا يا محمد، ولا نرى أصحابك إلا مستخفين خائفين",
+      "en": "Ibn Kathir: they said, when will you prevail over us, Muhammad, when we see your companions only hiding in fear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الذي يفتح بيننا وبينكم، بتعذيبنا على زعمكم",
+      "en": "The decision between us and you, punishing us, as you claim",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 3539,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:6",
+  "ayah_text_ar": "ٱلنَّبِىُّ أَوْلَىٰ بِٱلْمُؤْمِنِينَ مِنْ أَنفُسِهِمْ ۖ وَأَزْوَٰجُهُۥٓ أُمَّهَـٰتُهُمْ ۗ وَأُو۟لُوا۟ ٱلْأَرْحَامِ بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍ فِى كِتَـٰبِ ٱللَّهِ مِنَ ٱلْمُؤْمِنِينَ وَٱلْمُهَـٰجِرِينَ إِلَّآ أَن تَفْعَلُوٓا۟ إِلَىٰٓ أَوْلِيَآئِكُم مَّعْرُوفًا ۚ كَانَ ذَٰلِكَ فِى ٱلْكِتَـٰبِ مَسْطُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:6, retrieved 2026-12-11.",
+  "translation_en": "The Prophet is more worthy of the believers than themselves, and his wives are [in the position of] their mothers. And those of [blood] relationship are more entitled [to inheritance] in the decree of Allāh than the [other] believers and the emigrants, except that you may do to your close associates a kindness [through bequest]. That was in the Book inscribed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "النبي أولى بالمؤمنين من أنفسهم | تفسير الأحزاب (6)",
+  "title_en": "The Prophet is closer to the believers | Tafsir of Al-Ahzab (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "بذل لهم من النصح، والشفقة، والرأفة، ما كان به أرحم الخلق ... أي: في الحرمة والاحترام، والإكرام، لا في الخلوة والمحرمية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "none of you truly believes until I am dearer to him than his own self, his wealth, his children and all the people. ... This is an abrogation of the rule that existed previously, whereby they could inherit from one another by virtue of the oath of brotherhood among them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "النبي أولى بالمؤمنين من أنفسهم: لأنه بذل لهم من النصح والشفقة ما كان به أرحم الخلق بهم",
+      "en": "The Prophet is closer to the believers than themselves: he gave them such care and compassion that he was the most merciful to them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: لا يؤمن أحدكم حتى أكون أحب إليه من نفسه وماله وولده والناس أجمعين",
+      "en": "In the Sahih: none of you truly believes until I am dearer to him than himself, his wealth, his children and all people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأزواجه أمهاتهم: في الحرمة والاحترام والإكرام، لا في الخلوة والمحرمية",
+      "en": "And his wives are their mothers: in sanctity, respect and honour, not in being alone with them or as close kin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأولو الأرحام بعضهم أولى ببعض: ابن كثير: نسخ التوارث بالأخوة والحلف، إلا أن تفعلوا معروفا",
+      "en": "Blood relatives are closer to one another: Ibn Kathir said, this abrogated inheriting through sworn brotherhood, except for kindness you choose to show",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

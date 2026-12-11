@@ -1,0 +1,67 @@
+{
+  "id": 3530,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:27",
+  "ayah_text_ar": "أَوَلَمْ يَرَوْا۟ أَنَّا نَسُوقُ ٱلْمَآءَ إِلَى ٱلْأَرْضِ ٱلْجُرُزِ فَنُخْرِجُ بِهِۦ زَرْعًا تَأْكُلُ مِنْهُ أَنْعَـٰمُهُمْ وَأَنفُسُهُمْ ۖ أَفَلَا يُبْصِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:27, retrieved 2026-12-11.",
+  "translation_en": "Have they not seen that We drive water [in clouds] to barren land and bring forth thereby crops from which their livestock eat and [they] themselves? Then do they not see?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نسوق الماء إلى الأرض الجرز | تفسير السجدة (27)",
+  "title_en": "Water driven to barren land | Tafsir of As-Sajdah (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "التي لا نبات فيها ... وهو نبات البهائم ... وهو طعام الآدميين ... وإنما نظروا إلى ذلك، نظر الغفلة، ومجرد العادة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:26, 32:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then let man look at his food: We pour forth water in abundance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولم يروا أنا نسوق الماء إلى الأرض الجرز: التي لا نبات فيها، من السحاب أو من الأنهار",
+      "en": "Have they not seen how We drive water to barren land: land without plants, from the clouds or the rivers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فنخرج به زرعا تأكل منه أنعامهم وأنفسهم: نبات البهائم وطعام الآدميين",
+      "en": "And bring forth crops from which their livestock and they themselves eat: fodder for animals and food for people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما قال: فلينظر الإنسان إلى طعامه، أنا صببنا الماء صبا",
+      "en": "Ibn Kathir: as He said: let man look at his food; We pour down water in abundance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أفلا يبصرون: ولكن نظروا نظر الغفلة ومجرد العادة",
+      "en": "Will they not see? But they looked with heedlessness and mere habit",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3525,
+  "surah": 32,
+  "surah_name_ar": "السجدة",
+  "surah_name_en": "As-Sajdah",
+  "ayahs": "32:22",
+  "ayah_text_ar": "وَمَنْ أَظْلَمُ مِمَّن ذُكِّرَ بِـَٔايَـٰتِ رَبِّهِۦ ثُمَّ أَعْرَضَ عَنْهَآ ۚ إِنَّا مِنَ ٱلْمُجْرِمِينَ مُنتَقِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 32:22, retrieved 2026-12-11.",
+  "translation_en": "And who is more unjust than one who is reminded of the verses of his Lord; then he turns away from them? Indeed We, from the criminals, will take retribution.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن أظلم ممن ذكر بآيات ربه | تفسير السجدة (22)",
+  "title_en": "Reminded, then turning away | Tafsir of As-Sajdah (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/32:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 32:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "بل أعرض عنها وتركها وراء ظهره ... فهذا من أكبر المجرمين، الذين يستحقون شديد النقمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/32:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 32:18, 32:19, 32:20, 32:21, 32:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "Beware of turning away from the remembrance of Allah, for whoever turns away from remembering Him will be the most misguided"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن أظلم ممن ذكر بآيات ربه ثم أعرض عنها: قابلها بضد ما ينبغي، فتركها وراء ظهره",
+      "en": "Who does more wrong than one reminded of his Lord's signs who turns away? Meeting them with the opposite of their due, leaving them behind his back",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال قتادة: إياكم والإعراض عن ذكر الله، فإن من أعرض عن ذكره كان أضل الناس",
+      "en": "Qatadah said: beware of turning away from Allah's remembrance; whoever turns away from it is the most misguided",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنا من المجرمين منتقمون: فهذا من أكبر المجرمين، المستحقين شديد النقمة",
+      "en": "We will take retribution on the criminals: such a one is among the worst, deserving severe retribution",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
