@@ -1,0 +1,60 @@
+{
+  "id": 4819,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:35",
+  "ayah_text_ar": "أَعِندَهُۥ عِلْمُ ٱلْغَيْبِ فَهُوَ يَرَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:35, retrieved 2026-12-11.",
+  "translation_en": "Does he have knowledge of the unseen, so he sees?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أعنده علم الغيب فهو يرى | تفسير النجم (35)",
+  "title_en": "Does he see the unseen? | Tafsir of An-Najm (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "أم هو متقول على الله، متجرئ على الجمع بين الإساءة والتزكية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:33, 53:34, 53:35, 53:36, 53:37, 53:38, 53:39, 53:40, 53:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "stopped giving in charity for righteous causes and did not keep relations with kith and kin because of his miserliness, being stingy and out of fear of poverty. ... spend and fear not less provisions from the Owner of the Thone."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أعنده علم الغيب فيخبر به، أم هو متقول على الله، جامع بين الإساءة وتزكية نفسه؟",
+      "en": "Does he know the unseen and report it, or is he inventing about Allah, daring to join wrongdoing with praising himself?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمسك عن الصدقة وقطع رحمه بخلا وخوفا من الفقر",
+      "en": "Ibn Kathir: he stopped giving and cut his kin out of miserliness and fear of poverty",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: أنفق بلال، ولا تخش من ذي العرش إقلالا",
+      "en": "In the hadith: spend, Bilal, and fear no lack from the Owner of the Throne",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

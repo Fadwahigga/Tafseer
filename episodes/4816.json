@@ -1,0 +1,74 @@
+{
+  "id": 4816,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:32",
+  "ayah_text_ar": "ٱلَّذِينَ يَجْتَنِبُونَ كَبَـٰٓئِرَ ٱلْإِثْمِ وَٱلْفَوَٰحِشَ إِلَّا ٱللَّمَمَ ۚ إِنَّ رَبَّكَ وَٰسِعُ ٱلْمَغْفِرَةِ ۚ هُوَ أَعْلَمُ بِكُمْ إِذْ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَإِذْ أَنتُمْ أَجِنَّةٌ فِى بُطُونِ أُمَّهَـٰتِكُمْ ۖ فَلَا تُزَكُّوٓا۟ أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ ٱتَّقَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:32, retrieved 2026-12-11.",
+  "translation_en": "Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا اللمم | تفسير النجم (32)",
+  "title_en": "Except small faults | Tafsir of An-Najm (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "ويتركون المحرمات الكبار، كالزنا، وشرب الخمر، وأكل الربا، والقتل ... وهي الذنوب الصغار، التي لا يصر صاحبها عليها ... فلولا مغفرته لهلكت البلاد والعباد ... وما جبلكم عليه، من الضعف والخور ... أن يتغمدكم برحمته ومغفرته وعفوه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:31, 53:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Zina of the eye is by looking, the Zina of the tongue is by talking ... the sexual organ either substantiates all this or not. ... This Hadith is recorded in the Two Sahihs. ... Do not ascribe purity to yourselves; Allah knows best who the pious people among you are"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يجتنبون الكبائر كالزنا والخمر والربا والقتل، إلا اللمم: الذنوب الصغار التي لا يصر عليها",
+      "en": "They avoid major sins such as fornication, wine, usury and murder, except small faults: minor sins not persisted in",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: أشبه شيء باللمم حديث الصحيحين: زنا العين النظر وزنا اللسان النطق، والفرج يصدق ذلك أو يكذبه",
+      "en": "Ibn Kathir: Ibn Abbas said the closest thing to lamam is the hadith in the two Sahihs: the eye's zina is looking, the tongue's is speech, and the private part confirms it or not",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن ربك واسع المغفرة، فلولا مغفرته لهلكت البلاد والعباد",
+      "en": "Your Lord is vast in forgiveness; without His forgiveness lands and people would perish",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "هو أعلم بما جبلكم عليه من الضعف، فناسب أن يتغمدكم برحمته ومغفرته وعفوه",
+      "en": "He knows the weakness He made you with, so it befits Him to cover you with His mercy, forgiveness and pardon",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا تزكوا أنفسكم، وفي مسلم: لا تزكوا أنفسكم، الله أعلم بأهل البر منكم",
+      "en": "So do not claim purity; in Muslim: do not praise yourselves as pure, Allah knows best who among you is righteous",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

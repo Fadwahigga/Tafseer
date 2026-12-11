@@ -1,0 +1,67 @@
+{
+  "id": 4840,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:56",
+  "ayah_text_ar": "هَـٰذَا نَذِيرٌ مِّنَ ٱلنُّذُرِ ٱلْأُولَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:56, retrieved 2026-12-11.",
+  "translation_en": "This [Prophet (ﷺ)] is a warner from [i.e., like] the former warners.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا نذير من النذر الأولى | تفسير النجم (56)",
+  "title_en": "A warner like those before | Tafsir of An-Najm (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "ليس ببدع من الرسل، بل قد تقدمه من الرسل السابقين، ودعوا إلى ما دعا إليه، فلأي شيء تنكر رسالته؟ ... ألم يهلك الله من كذب من قبله من الرسل الكرام؟ فما الذي يمنع العذاب عن المكذبين لمحمد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:56, 53:57, 53:58, 53:59, 53:60, 53:61, 53:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "just like the warners of old, he was sent as a Messenger as they were sent as Messengers. ... I am the naked warner ... I was in such a hurry to warn against the evil I saw coming, that I did not wear anything."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا الرسول ليس ببدع من الرسل، بل تقدمه رسل دعوا إلى ما دعا إليه، فلأي شيء تنكر رسالته؟",
+      "en": "This Messenger is nothing new among messengers; others before him called to what he calls to, so why deny his message?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو رسول كما أرسل المنذرون الأولون",
+      "en": "Ibn Kathir: he was sent as a messenger just as the warners of old were sent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ألم يهلك الله من كذب الرسل قبله؟ فما الذي يمنع العذاب عن المكذبين لمحمد؟",
+      "en": "Did Allah not destroy those who denied the messengers before him? What then keeps punishment from those who deny Muhammad?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: أنا النذير العريان، أي أسرع إلى الإنذار من شدة الخطر",
+      "en": "In the hadith: I am the naked warner, hurrying to warn of the danger he sees coming",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4815,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:31",
+  "ayah_text_ar": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ لِيَجْزِىَ ٱلَّذِينَ أَسَـٰٓـُٔوا۟ بِمَا عَمِلُوا۟ وَيَجْزِىَ ٱلَّذِينَ أَحْسَنُوا۟ بِٱلْحُسْنَى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:31, retrieved 2026-12-11.",
+  "translation_en": "And to Allāh belongs whatever is in the heavens and whatever is in the earth - that He may recompense those who do evil with [the penalty of] what they have done and recompense those who do good with the best [reward] -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليجزي الذين أساؤوا بما عملوا | تفسير النجم (31)",
+  "title_en": "That He may repay | Tafsir of An-Najm (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "يخبر تعالى أنه مالك الملك، المتفرد بملك الدنيا والآخرة ... ينفذ فيهم قدره، ويجري عليهم شرعه ... أي: بالحالة الحسنة في الدنيا والآخرة، وأكبر ذلك وأجله رضا ربهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:31, 53:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "He recompenses each according to his or her deeds, good for good and evil for evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو مالك الملك المتفرد بملك الدنيا والآخرة، ينفذ في عباده قدره ويجري عليهم شرعه",
+      "en": "He is Owner of all dominion, alone in ruling this world and the next, carrying out His decree and law on His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويجزي المحسنين بالحالة الحسنة في الدنيا والآخرة، وأكبرها رضا ربهم",
+      "en": "He rewards the doers of good with a good state in this world and the next, the greatest being their Lord's pleasure",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يجزي كلا بعمله، إن خيرا فخير وإن شرا فشر",
+      "en": "Ibn Kathir: He repays each by their deeds: good for good, evil for evil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

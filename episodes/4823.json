@@ -1,0 +1,60 @@
+{
+  "id": 4823,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:39",
+  "ayah_text_ar": "وَأَن لَّيْسَ لِلْإِنسَـٰنِ إِلَّا مَا سَعَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:39, retrieved 2026-12-11.",
+  "translation_en": "And that there is not for man except that [good] for which he strives",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأن ليس للإنسان إلا ما سعى | تفسير النجم (39)",
+  "title_en": "Only what he strove for | Tafsir of An-Najm (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: كل عامل له عمله الحسن والسيئ، فليس له من عمل غيره وسعيهم شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:33, 53:34, 53:35, 53:36, 53:37, 53:38, 53:39, 53:40, 53:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "These three things are, in reality, a result of one ... Whoever invites to guidance, he will earn as much reward as those who follow him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل عامل له عمله الحسن والسيئ، فليس له من عمل غيره وسعيهم شيء",
+      "en": "Every doer has his own good and bad deeds; nothing of others' deeds and efforts is his",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وما في حديث مسلم من الولد الصالح والصدقة الجارية والعلم النافع هو في الحقيقة من سعيه",
+      "en": "Ibn Kathir: the righteous child, ongoing charity and beneficial knowledge in the hadith of Muslim are, in truth, the fruit of one's own effort",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: من دعا إلى هدى كان له من الأجر مثل أجور من تبعه",
+      "en": "In the Sahih: whoever calls to guidance has a reward like the rewards of those who follow him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

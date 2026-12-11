@@ -1,0 +1,60 @@
+{
+  "id": 4838,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:54",
+  "ayah_text_ar": "فَغَشَّىٰهَا مَا غَشَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:54, retrieved 2026-12-11.",
+  "translation_en": "And covered them by that which He covered.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فغشاها ما غشى | تفسير النجم (54)",
+  "title_en": "Covered by what covered | Tafsir of An-Najm (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: غشيها من العذاب الأليم الوخيم ما غشى أي: شيء عظيم لا يمكن وصفه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:42, 53:43, 53:44, 53:45, 53:46, 53:47, 53:48, 53:49, 53:50, 53:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "is like the case with the stones of Sijjil that He sent on them ... And We rained on them a rain (of torment)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "غشيها من العذاب الأليم الوخيم شيء عظيم لا يمكن وصفه",
+      "en": "A painful, grievous punishment covered it, something too vast to describe",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كحجارة السجيل التي أرسلها عليهم",
+      "en": "Ibn Kathir: like the stones of baked clay He sent on them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأمطرنا عليهم مطرا",
+      "en": "And We rained on them a rain of punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

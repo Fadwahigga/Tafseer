@@ -1,0 +1,60 @@
+{
+  "id": 4827,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:43",
+  "ayah_text_ar": "وَأَنَّهُۥ هُوَ أَضْحَكَ وَأَبْكَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:43, retrieved 2026-12-11.",
+  "translation_en": "And that it is He who makes [one] laugh and weep",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنه هو أضحك وأبكى | تفسير النجم (43)",
+  "title_en": "He makes laugh and weep | Tafsir of An-Najm (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هو الذي أوجد أسباب الضحك والبكاء، وهو الخير والشر، والفرح والسرور والهم ... وهو سبحانه له الحكمة البالغة في ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:42, 53:43, 53:44, 53:45, 53:46, 53:47, 53:48, 53:49, 53:50, 53:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "He created in His creatures the ability to laugh or weep and the causes for each of these opposites"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي أوجد أسباب الضحك والبكاء: الخير والشر، والفرح والسرور والهم",
+      "en": "He brought about the causes of laughter and tears: good and evil, joy, gladness and grief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وله سبحانه الحكمة البالغة في ذلك",
+      "en": "And His is the perfect wisdom in that",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق في عباده القدرة على الضحك والبكاء وأسباب كل منهما",
+      "en": "Ibn Kathir: He created in His creatures the ability to laugh and weep and the causes of each",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

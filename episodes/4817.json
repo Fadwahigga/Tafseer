@@ -1,0 +1,60 @@
+{
+  "id": 4817,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:33",
+  "ayah_text_ar": "أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:33, retrieved 2026-12-11.",
+  "translation_en": "Have you seen the one who turned away",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفرأيت الذي تولى | تفسير النجم (33)",
+  "title_en": "The one who turned away | Tafsir of An-Najm (33)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:33/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:33, 53:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي أعرض عن طاعة الله وأعطى قليلا مِن ماله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:33, 53:34, 53:35, 53:36, 53:37, 53:38, 53:39, 53:40, 53:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah the Exalted chastises those who turn away from His obedience ... So he (the disbeliever) neither believed nor prayed! But on the contrary, he belied and turned away!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفرأيت الذي أعرض عن طاعة الله، وأعطى قليلا من ماله",
+      "en": "Have you seen the one who turned from Allah's obedience and gave a little of his wealth?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يوبخ الله من أعرض عن طاعته",
+      "en": "Ibn Kathir: Allah rebukes those who turn away from obeying Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: فلا صدق ولا صلى، ولكن كذب وتولى",
+      "en": "As He said: he neither believed nor prayed, but denied and turned away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

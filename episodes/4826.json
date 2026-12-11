@@ -1,0 +1,60 @@
+{
+  "id": 4826,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:42",
+  "ayah_text_ar": "وَأَنَّ إِلَىٰ رَبِّكَ ٱلْمُنتَهَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:42, retrieved 2026-12-11.",
+  "translation_en": "And that to your Lord is the finality",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأن إلى ربك المنتهى | تفسير النجم (42)",
+  "title_en": "To your Lord is the end | Tafsir of An-Najm (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/53:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 53:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: إليه تنتهي الأمور، وإليه تصير الأشياء والخلائق بالبعث والنشور ... فإليه ينتهي العلم والحكم، والرحمة وسائر الكمالات."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:42, 53:43, 53:44, 53:45, 53:46, 53:47, 53:48, 53:49, 53:50, 53:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "the return of everything on the Day of Resurrection. ... know that the Return is to Allah, either to Paradise or the Fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إليه تنتهي الأمور، وإليه تصير الخلائق بالبعث والنشور",
+      "en": "To Him all matters end, and to Him all creatures return at the Resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فإليه ينتهي العلم والحكم والرحمة وسائر الكمالات",
+      "en": "To Him belong the utmost knowledge, judgement, mercy and every perfection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: المرجع يوم القيامة، وقال معاذ لبني أود: المعاد إلى الله، إلى الجنة أو إلى النار",
+      "en": "Ibn Kathir: the return on the Day of Resurrection; Mu'adh told the tribe of Awd: the return is to Allah, to Paradise or the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

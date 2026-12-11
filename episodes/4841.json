@@ -1,0 +1,60 @@
+{
+  "id": 4841,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:57",
+  "ayah_text_ar": "أَزِفَتِ ٱلْـَٔازِفَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:57, retrieved 2026-12-11.",
+  "translation_en": "The Approaching Day has approached.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أزفت الآزفة | تفسير النجم (57)",
+  "title_en": "The Approaching has approached | Tafsir of An-Najm (57)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:57/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:57, 53:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "قربت القيامة ودنا وقتها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:56, 53:57, 53:58, 53:59, 53:60, 53:61, 53:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "that which is near, the Day of Resurrection, has drawn nearer ... The Hour has drawn near. ... Beware of small sins! ... small sins will destroy its companion, if one is held accountable for them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قربت القيامة ودنا وقتها",
+      "en": "The Resurrection has come near and its time is close",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قرب يوم القيامة، كقوله: اقتربت الساعة",
+      "en": "Ibn Kathir: the Day of Resurrection has drawn near, as He said: the Hour has drawn near",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي حديث سهل بن سعد: إياكم ومحقرات الذنوب، فإنها متى يؤخذ بها صاحبها تهلكه",
+      "en": "In the hadith of Sahl ibn Sa'd: beware of sins thought small, for when a person is held to account for them they destroy him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

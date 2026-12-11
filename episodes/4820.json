@@ -1,0 +1,60 @@
+{
+  "id": 4820,
+  "surah": 53,
+  "surah_name_ar": "النجم",
+  "surah_name_en": "An-Najm",
+  "ayahs": "53:36",
+  "ayah_text_ar": "أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 53:36, retrieved 2026-12-11.",
+  "translation_en": "Or has he not been informed of what was in the scriptures of Moses",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بما في صحف موسى | تفسير النجم (36)",
+  "title_en": "The scrolls of Musa | Tafsir of An-Najm (36)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:36/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:36, 53:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "أم لم يُخَبَّر بما جاء في أسفار التوراة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/53:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:33, 53:34, 53:35, 53:36, 53:37, 53:38, 53:39, 53:40, 53:41",
+      "retrieved": "2026-12-11",
+      "excerpt": "Or is he not informed with what is in the Suhuf of Musa. ... Allah the Exalted explained what He has revealed in the Scripture of Ibrahim and Musa"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم لم يخبر بما جاء في أسفار التوراة",
+      "en": "Or has he not been told of what came in the books of the Torah?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أم لم ينبأ بما في صحف موسى",
+      "en": "Ibn Kathir: or has he not been informed of what is in the scrolls of Musa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم بين الله ما أنزله في صحف إبراهيم وموسى",
+      "en": "Then Allah sets out what He revealed in the scrolls of Ibrahim and Musa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
