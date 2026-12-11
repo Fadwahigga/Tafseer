@@ -1,0 +1,60 @@
+{
+  "id": 4589,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:6",
+  "ayah_text_ar": "وَيُعَذِّبَ ٱلْمُنَـٰفِقِينَ وَٱلْمُنَـٰفِقَـٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَـٰتِ ٱلظَّآنِّينَ بِٱللَّهِ ظَنَّ ٱلسَّوْءِ ۚ عَلَيْهِمْ دَآئِرَةُ ٱلسَّوْءِ ۖ وَغَضِبَ ٱللَّهُ عَلَيْهِمْ وَلَعَنَهُمْ وَأَعَدَّ لَهُمْ جَهَنَّمَ ۖ وَسَآءَتْ مَصِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:6, retrieved 2026-12-11.",
+  "translation_en": "And [that] He may punish the hypocrite men and hypocrite women, and the polytheist men and polytheist women - those who assume about Allāh an assumption of evil nature. Upon them is a misfortune of evil nature; and Allāh has become angry with them and has cursed them and prepared for them Hell, and evil it is as a destination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الظانين بالله ظن السوء | تفسير الفتح (6)",
+  "title_en": "Thinking ill of Allah | Tafsir of Al-Fath (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "وظنوا بالله الظن السوء، أنه لا ينصر دينه، ولا يعلي كلمته ... فأدار الله عليهم ظنهم، وكانت دائرة السوء عليهم في الدنيا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:4, 48:5, 48:6, 48:7",
+      "retrieved": "2026-12-11",
+      "excerpt": "and think that the Messenger and his Companions, may Allah be pleased with them, might be killed and exterminated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويعذب المنافقين والمشركين، إذ ظنوا أن الله لا ينصر دينه وأن الدائرة لأهل الباطل",
+      "en": "And punishes the hypocrites and idolaters, who thought Allah would not help His religion and the turn would go to falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأدار الله عليهم ظنهم، فكانت دائرة السوء عليهم في الدنيا",
+      "en": "Allah turned their thought back on them, and the evil turn fell upon them in this world",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتهمون الله في حكمه، ويظنون أن الرسول وأصحابه سيقتلون ويستأصلون",
+      "en": "Ibn Kathir: they suspect Allah in His rulings and think the Messenger and his Companions will be killed and wiped out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

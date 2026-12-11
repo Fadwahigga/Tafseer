@@ -1,0 +1,60 @@
+{
+  "id": 4585,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:2",
+  "ayah_text_ar": "لِّيَغْفِرَ لَكَ ٱللَّهُ مَا تَقَدَّمَ مِن ذَنۢبِكَ وَمَا تَأَخَّرَ وَيُتِمَّ نِعْمَتَهُۥ عَلَيْكَ وَيَهْدِيَكَ صِرَٰطًا مُّسْتَقِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:2, retrieved 2026-12-11.",
+  "translation_en": "That Allāh may forgive for you what preceded of your sin [i.e., errors] and what will follow and complete His favor upon you and guide you to a straight path",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليغفر لك الله ما تقدم من ذنبك | تفسير الفتح (2)",
+  "title_en": "Forgiveness for the Prophet | Tafsir of Al-Fath (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "بسبب ما حصل بسببه من الطاعات الكثيرة ... وبما تحمل صلى الله عليه وسلم من تلك الشروط ... بإعزاز دينك، ونصرك على أعدائك، واتساع كلمتك ... تنال به السعادة الأبدية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:1, 48:2, 48:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "contains one of the special virtues of the Messenger ... Should I not be a thankful servant"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رتب على الفتح أمورا: المغفرة بسبب ما حصل من الطاعات وتحمله تلك الشروط",
+      "en": "He tied outcomes to the victory: forgiveness, through the obedience it brought and his bearing those terms",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويتم نعمته عليك بإعزاز دينك ونصرك، ويهديك صراطا مستقيما تنال به السعادة الأبدية",
+      "en": "And completes His favour on you by honouring your religion and helping you, and guides you to a straight path of eternal happiness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا من خصائصه، وفي الصحيحين: كان يقوم حتى تتفطر قدماه ويقول: أفلا أكون عبدا شكورا؟",
+      "en": "Ibn Kathir: this is special to him; in the two Sahihs he prayed until his feet swelled, saying: should I not be a grateful servant?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

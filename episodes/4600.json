@@ -1,0 +1,60 @@
+{
+  "id": 4600,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:17",
+  "ayah_text_ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌ وَلَا عَلَى ٱلْمَرِيضِ حَرَجٌ ۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ يُدْخِلْهُ جَنَّـٰتٍ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۖ وَمَن يَتَوَلَّ يُعَذِّبْهُ عَذَابًا أَلِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:17, retrieved 2026-12-11.",
+  "translation_en": "There is not upon the blind any guilt or upon the lame any guilt or upon the ill any guilt [for remaining behind]. And whoever obeys Allāh and His Messenger - He will admit him to gardens beneath which rivers flow; but whoever turns away - He will punish him with a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليس على الأعمى حرج | تفسير الفتح (17)",
+  "title_en": "No blame on the blind | Tafsir of Al-Fath (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: في التخلف عن الجهاد لعذرهم المانع ... فالسعادة كلها في طاعة الله، والشقاوة في معصيته ومخالفته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:16, 48:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as blindness and being lame, and various illnesses that strike one and are remedied in few days."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ذكر الأعذار: ليس على الأعمى ولا الأعرج ولا المريض حرج في التخلف لعذرهم المانع",
+      "en": "Then He names the excuses: no blame on the blind, lame or sick for staying behind, given their preventing excuse",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن يطع الله ورسوله يدخله جنات، فالسعادة كلها في طاعة الله والشقاوة في معصيته",
+      "en": "Whoever obeys Allah and His Messenger enters gardens; all happiness lies in obeying Allah and misery in disobeying",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من الأعذار العمى والعرج والأمراض التي تطرأ وتزول بعد أيام",
+      "en": "Ibn Kathir: excuses include blindness, lameness, and illnesses that strike and pass within days",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

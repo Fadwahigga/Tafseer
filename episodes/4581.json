@@ -1,0 +1,67 @@
+{
+  "id": 4581,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:36",
+  "ayah_text_ar": "إِنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌ وَلَهْوٌ ۚ وَإِن تُؤْمِنُوا۟ وَتَتَّقُوا۟ يُؤْتِكُمْ أُجُورَكُمْ وَلَا يَسْـَٔلْكُمْ أَمْوَٰلَكُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:36, retrieved 2026-12-11.",
+  "translation_en": "[This] worldly life is only amusement and diversion. And if you believe and fear Allāh, He will give you your rewards and not ask you for your properties.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما الحياة الدنيا لعب ولهو | تفسير محمد (36)",
+  "title_en": "Worldly life is play | Tafsir of Muhammad (36)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:36/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:36",
+      "retrieved": "2026-12-11",
+      "excerpt": "لعب في الأبدان ولهو في القلوب ... ولم يحصل العبد منها على طائل ... فهذا الذي ينفع العبد، وهو الذي ينبغي أن يتنافس فيه ... أي: لا يريد تعالى أن يكلفكم ما يشق عليكم، ويعنتكم من أخذ أموالكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:36/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:36, 47:37, 47:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "such is its outcome, except for that which is done for the sake of Allah. ... He only ordained giving charity from your wealth so that you would help your needy brothers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تزهيد في الدنيا: لعب في الأبدان ولهو في القلوب، تنقضي ولا يحصل منها العبد على طائل",
+      "en": "Detachment from the world: play for bodies and diversion for hearts; it ends and the servant gains nothing of worth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن تؤمنوا وتتقوا يؤتكم أجوركم، فهذا الذي ينبغي أن يتنافس فيه",
+      "en": "If you believe and fear Allah, He will give you your rewards; this is what deserves competing for",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا يسألكم أموالكم: لا يكلفكم ما يشق عليكم من أخذ أموالكم",
+      "en": "He does not ask your wealth: He does not burden you by taking your wealth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا حاصلها إلا ما كان لله، وإنما شرع الصدقة ليواسي بها المحتاجين",
+      "en": "Ibn Kathir: such is its outcome except what is done for Allah; charity was prescribed only to help the needy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4582,
+  "surah": 47,
+  "surah_name_ar": "محمد",
+  "surah_name_en": "Muhammad",
+  "ayahs": "47:37",
+  "ayah_text_ar": "إِن يَسْـَٔلْكُمُوهَا فَيُحْفِكُمْ تَبْخَلُوا۟ وَيُخْرِجْ أَضْغَـٰنَكُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 47:37, retrieved 2026-12-11.",
+  "translation_en": "If He should ask you for them and press you, you would withhold, and He would expose your hatred [i.e., unwillingness].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيحفكم تبخلوا | تفسير محمد (37)",
+  "title_en": "Pressed, you would withhold | Tafsir of Muhammad (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/47:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 47:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "إِنْ يَسْأَلْكُمُوهَا فَيُحْفِكُمْ تَبْخَلُوا ... أي: ما في قلوبكم من الضغن، إذا طلب منكم ما تكرهون بذله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/47:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 47:36, 47:37, 47:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah knows that extracting wealth (i.e., money from people) brings about ill ... because money is dear to the people"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن يسألكموها فيحفكم: يلح عليكم، تبخلوا",
+      "en": "If He asked you for it and pressed you: insisting, you would withhold",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويخرج أضغانكم: ما في قلوبكم من الضغن إذا طلب ما تكرهون بذله",
+      "en": "And bring out your ill will: the resentment in your hearts when asked for what you dislike to give",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: علم الله أن في إخراج الأموال إخراج الأضغان، والمال محبوب إلى النفوس",
+      "en": "Ibn Kathir: Qatadah said: Allah knows that extracting wealth brings out resentment; wealth is dear to souls",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

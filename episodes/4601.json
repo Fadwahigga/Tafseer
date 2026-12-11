@@ -1,0 +1,67 @@
+{
+  "id": 4601,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:18",
+  "ayah_text_ar": "۞ لَّقَدْ رَضِىَ ٱللَّهُ عَنِ ٱلْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِى قُلُوبِهِمْ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيْهِمْ وَأَثَـٰبَهُمْ فَتْحًا قَرِيبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:18, retrieved 2026-12-11.",
+  "translation_en": "Certainly was Allāh pleased with the believers when they pledged allegiance to you, [O Muḥammad], under the tree, and He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لقد رضي الله عن المؤمنين | تفسير الفتح (18)",
+  "title_en": "Allah was pleased with them | Tafsir of Al-Fath (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجاء خبر غير صادق، أن عثمان قتله المشركون ... وعلم ما في قلوبهم من الجزع من تلك الشروط ... فأنزل عليهم السكينة تثبتهم ... وهو: فتح خيبر، لم يحضره سوى أهل الحديبية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:18, 48:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "The following year, when we went out, we forgot its place and could not agree which tree it was. ... of truthfulness, trustworthiness, obedience and adherence,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "رضي الله عنهم إذ بايعوا تحت الشجرة، وسببها خبر غير صادق أن عثمان قتل",
+      "en": "Allah was pleased with them when they pledged under the Tree, after a false report that Uthman had been killed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فعلم ما في قلوبهم من الإيمان والجزع من الشروط، فأنزل عليهم السكينة تثبتهم",
+      "en": "He knew the faith in their hearts and their distress at the terms, so He sent tranquillity to steady them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأثابهم فتحا قريبا: فتح خيبر، لم يحضره سوى أهل الحديبية",
+      "en": "And rewarded them with a near victory: Khaybar, which only the people of Al-Hudaybiyah attended",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في البخاري عن المسيب: لما خرجنا العام المقبل أنسيناها فلم نقدر عليها، وعلم ما في قلوبهم من الصدق والوفاء",
+      "en": "Ibn Kathir: in al-Bukhari, al-Musayyib said: the next year we forgot its place and could not find it; He knew the truthfulness and loyalty in their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4586,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:3",
+  "ayah_text_ar": "وَيَنصُرَكَ ٱللَّهُ نَصْرًا عَزِيزًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:3, retrieved 2026-12-11.",
+  "translation_en": "And [that] Allāh may aid you with a mighty victory.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وينصرك الله نصرا عزيزا | تفسير الفتح (3)",
+  "title_en": "A mighty victory | Tafsir of Al-Fath (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قويا لا يتضعضع فيه الإسلام ... بل يحصل الانتصار التام ... مع توفر قوى المسلمين ونموهم، ونمو أموالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:1, 48:2, 48:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah will elevate your status and give you victory above your enemies. ... none humbles himself for Allah except that Allah the exalted and sublime raises him (in rank)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وينصرك الله نصرا عزيزا: قويا لا يتضعضع فيه الإسلام",
+      "en": "Allah helps you with a mighty victory: strong, in which Islam does not falter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل يحصل الانتصار التام، مع نمو قوى المسلمين وأموالهم",
+      "en": "Rather a complete victory, with the growth of the Muslims' strength and wealth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بطاعتك لأمر الله يرفع قدرك، وفي الحديث: وما تواضع أحد لله إلا رفعه الله",
+      "en": "Ibn Kathir: by obeying Allah's command your rank is raised; in the hadith: none humbles himself for Allah but Allah raises him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

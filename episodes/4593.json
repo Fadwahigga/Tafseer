@@ -1,0 +1,67 @@
+{
+  "id": 4593,
+  "surah": 48,
+  "surah_name_ar": "الفتح",
+  "surah_name_en": "Al-Fath",
+  "ayahs": "48:10",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ ٱللَّهَ يَدُ ٱللَّهِ فَوْقَ أَيْدِيهِمْ ۚ فَمَن نَّكَثَ فَإِنَّمَا يَنكُثُ عَلَىٰ نَفْسِهِۦ ۖ وَمَنْ أَوْفَىٰ بِمَا عَـٰهَدَ عَلَيْهُ ٱللَّهَ فَسَيُؤْتِيهِ أَجْرًا عَظِيمًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 48:10, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who pledge allegiance to you, [O Muḥammad] - they are actually pledging allegiance to Allāh. The hand of Allāh is over their hands. So he who breaks his word only breaks it to the detriment of himself. And he who fulfills that which he has promised Allāh - He will give him a great reward.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما يبايعون الله | تفسير الفتح (10)",
+  "title_en": "They pledge to Allah | Tafsir of Al-Fath (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/48:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 48:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "على أن لا يفروا عنه ... أن الذين بايعوك حقيقة الأمر أنهم ... أي: لأن وبال ذلك راجع إليه ... لا يعلم عظمه وقدره إلا الذي آتاه إياه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/48:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 48:8, 48:9, 48:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "We numbered one thousand and four hundred on the day of Hudaybiyyah. ... We gave the pledge to him not to run away (from battle). ... Allah willing, none of the Companions of the tree, who gave the pledge under it, will ever enter Hellfire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بيعة الرضوان: بايعوا الرسول على ألا يفروا، فهم في الحقيقة يبايعون الله",
+      "en": "The Pledge of Ridwan: they pledged to the Messenger not to flee, and in truth they were pledging to Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن نكث فإنما ينكث على نفسه، ومن أوفى فسيؤتيه أجرا عظيما لا يعلم قدره إلا الله",
+      "en": "Whoever breaks it breaks it against himself; whoever fulfils it, Allah will give a great reward whose measure only He knows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا ألفا وأربعمائة، وفي مسلم عن جابر: بايعناه على ألا نفر، ولم نبايعه على الموت",
+      "en": "Ibn Kathir: they were fourteen hundred; in Muslim, Jabir said: we pledged not to flee, not to die",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند مسلم: لا يدخل النار إن شاء الله من أصحاب الشجرة أحد",
+      "en": "In Muslim: Allah willing, none of the people of the Tree who pledged under it will enter the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
