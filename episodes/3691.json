@@ -1,0 +1,60 @@
+{
+  "id": 3691,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:31",
+  "ayah_text_ar": "وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ مِنَ ٱلْكِتَـٰبِ هُوَ ٱلْحَقُّ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ ۗ إِنَّ ٱللَّهَ بِعِبَادِهِۦ لَخَبِيرٌۢ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:31, retrieved 2026-12-11.",
+  "translation_en": "And that which We have revealed to you, [O Muḥammad], of the Book is the truth, confirming what was before it. Indeed Allāh, of His servants, is Aware and Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو الحق مصدقا لما بين يديه | تفسير فاطر (31)",
+  "title_en": "The truth, confirming what came before | Tafsir of Fatir (31)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:31/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "كأن الحق منحصر فيه ... ولهذا لا يمكن أحدا أن يؤمن بالكتب السابقة، وهو كافر بالقرآن أبدا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:31",
+      "retrieved": "2026-12-11",
+      "excerpt": "and some of the Prophets were given more than others"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذي أوحينا إليك من الكتاب هو الحق: كأن الحق منحصر فيه",
+      "en": "What We revealed to you of the Book is the truth: as if all truth were contained in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مصدقا لما بين يديه: فلا يمكن أحدا أن يؤمن بالكتب السابقة وهو كافر بالقرآن",
+      "en": "Confirming what came before it: no one can believe in the earlier scriptures while rejecting the Quran",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن الله بعباده لخبير بصير: ابن كثير: يعلم من يستحق ما يعطيه، وفضل بعض النبيين على بعض",
+      "en": "Allah is Aware and Seeing of His servants: Ibn Kathir said, knowing who deserves what He gives, and favouring some prophets over others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

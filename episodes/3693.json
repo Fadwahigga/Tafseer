@@ -1,0 +1,60 @@
+{
+  "id": 3693,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:33",
+  "ayah_text_ar": "جَنَّـٰتُ عَدْنٍ يَدْخُلُونَهَا يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍ وَلُؤْلُؤًا ۖ وَلِبَاسُهُمْ فِيهَا حَرِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:33, retrieved 2026-12-11.",
+  "translation_en": "[For them are] gardens of perpetual residence which they will enter. They will be adorned therein with bracelets of gold and pearls, and their garments therein will be silk.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جنات عدن يدخلونها | تفسير فاطر (33)",
+  "title_en": "Gardens of Eden they will enter | Tafsir of Fatir (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:33",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأن الإقامة والخلود وصفها ووصف أهلها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:33, 35:34, 35:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "The ornaments of the believer will reach as far as his Wudu ... For this reason it is forbidden for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جنات عدن يدخلونها: والعدن الإقامة، لأن الخلود وصفها ووصف أهلها",
+      "en": "Gardens of Eden they will enter: adn means residing, for permanence is their mark and their people's",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يحلون فيها من أساور من ذهب ولؤلؤا: وفي الصحيح: تبلغ الحلية من المؤمن حيث يبلغ الوضوء",
+      "en": "Adorned with bracelets of gold and pearls: in the Sahih, the believer's adornment reaches as far as his wudu",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولباسهم فيها حرير: ابن كثير: حرم على الرجال في الدنيا، وأبيح لهم في الآخرة",
+      "en": "Their garments there will be silk: Ibn Kathir said, forbidden to men in this world, permitted in the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

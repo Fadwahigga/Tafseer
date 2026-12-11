@@ -1,0 +1,60 @@
+{
+  "id": 3689,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:29",
+  "ayah_text_ar": "إِنَّ ٱلَّذِينَ يَتْلُونَ كِتَـٰبَ ٱللَّهِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَأَنفَقُوا۟ مِمَّا رَزَقْنَـٰهُمْ سِرًّا وَعَلَانِيَةً يَرْجُونَ تِجَـٰرَةً لَّن تَبُورَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:29, retrieved 2026-12-11.",
+  "translation_en": "Indeed, those who recite the Book of Allāh and establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a transaction [i.e., profit] that will never perish -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تجارة لن تبور | تفسير فاطر (29)",
+  "title_en": "A trade that never fails | Tafsir of Fatir (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: يتبعونه في أوامره فيمتثلونها ... وهذا فيه أنهم يخلصون بأعمالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:29, 35:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as establishing regular prayer at the prescribed times, night and day,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الذين يتلون كتاب الله: يتبعونه في أوامره ونواهيه وأخباره، ويتلون ألفاظه",
+      "en": "Those who recite the Book of Allah: following its commands, prohibitions and reports, and reciting its words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأقاموا الصلاة وأنفقوا مما رزقناهم سرا وعلانية: ابن كثير: في أوقاتها ليلا ونهارا",
+      "en": "And establish prayer and spend from what We provided, secretly and openly: Ibn Kathir said, at their times night and day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يرجون تجارة لن تبور: رضا ربهم والفوز بثوابه، وفيه أنهم يخلصون بأعمالهم",
+      "en": "They hope for a trade that will never fail: their Lord's pleasure and reward, showing their deeds are sincere",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

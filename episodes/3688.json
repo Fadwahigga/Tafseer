@@ -1,0 +1,67 @@
+{
+  "id": 3688,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:28",
+  "ayah_text_ar": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ وَٱلْأَنْعَـٰمِ مُخْتَلِفٌ أَلْوَٰنُهُۥ كَذَٰلِكَ ۗ إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَـٰٓؤُا۟ ۗ إِنَّ ٱللَّهَ عَزِيزٌ غَفُورٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:28, retrieved 2026-12-11.",
+  "translation_en": "And among people and moving creatures and grazing livestock are various colors similarly. Only those fear Allāh, from among His servants, who have knowledge. Indeed, Allāh is Exalted in Might and Forgiving.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما يخشى الله من عباده العلماء | تفسير فاطر (28)",
+  "title_en": "Only the knowing truly fear Allah | Tafsir of Fatir (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "والكل من أصل واحد ومادة واحدة ... فكل من كان باللّه أعلم، كان أكثر له خشية ... { غَفُورٌ } لذنوب التائبين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:27, 35:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "Fear is what stands between you and disobeying Allah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الناس والدواب والأنعام مختلف ألوانه كذلك: والكل من أصل واحد، دليل على مشيئة الله وحكمته",
+      "en": "And people, creatures and cattle are of many colours too: all from one origin, proof of Allah's will and wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إنما يخشى الله من عباده العلماء: فكل من كان بالله أعلم كان أكثر له خشية",
+      "en": "Only those of His servants with knowledge fear Allah: the more one knows Allah, the more one fears Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال سعيد بن جبير: الخشية هي التي تحول بينك وبين معصية الله",
+      "en": "Said bin Jubayr said: fear is what stands between you and disobeying Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله عزيز غفور: ومن عزته خلق هذه المتضادات، غفور لذنوب التائبين",
+      "en": "Allah is Mighty, Forgiving: by His might He made these opposites, forgiving those who repent",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

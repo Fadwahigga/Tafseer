@@ -1,0 +1,60 @@
+{
+  "id": 3699,
+  "surah": 35,
+  "surah_name_ar": "فاطر",
+  "surah_name_en": "Fatir",
+  "ayahs": "35:39",
+  "ayah_text_ar": "هُوَ ٱلَّذِى جَعَلَكُمْ خَلَـٰٓئِفَ فِى ٱلْأَرْضِ ۚ فَمَن كَفَرَ فَعَلَيْهِ كُفْرُهُۥ ۖ وَلَا يَزِيدُ ٱلْكَـٰفِرِينَ كُفْرُهُمْ عِندَ رَبِّهِمْ إِلَّا مَقْتًا ۖ وَلَا يَزِيدُ ٱلْكَـٰفِرِينَ كُفْرُهُمْ إِلَّا خَسَارًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 35:39, retrieved 2026-12-11.",
+  "translation_en": "It is He who has made you successors upon the earth. And whoever disbelieves - upon him will be [the consequence of] his disbelief. And the disbelief of the disbelievers does not increase them in the sight of their Lord except in hatred; and the disbelief of the disbelievers does not increase them except in loss.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعلكم خلائف في الأرض | تفسير فاطر (39)",
+  "title_en": "Successors on earth | Tafsir of Fatir (39)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/35:39/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 35:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن يجعل بعضهم يخلف بعضا في الأرض ... وأي: عقوبة أعظم من مقت الرب الكريم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/35:39/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:38, 35:39",
+      "retrieved": "2026-12-11",
+      "excerpt": "for the longer they live and do good deeds, the higher their status in Paradise will be,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هو الذي جعلكم خلائف في الأرض: يخلف بعضكم بعضا، ويرسل لكل أمة النذر",
+      "en": "It is He who made you successors on earth: generation after generation, sending warners to every nation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فمن كفر فعليه كفره ولا يزيد الكافرين كفرهم عند ربهم إلا مقتا: وأي عقوبة أعظم من مقت الرب",
+      "en": "Whoever disbelieves bears his disbelief; disbelief only adds to Allah's hatred for them: what punishment is greater than that",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بخلاف المؤمن، كلما طال عمره وحسن عمله ارتفعت درجته",
+      "en": "Ibn Kathir: unlike the believer, whose rank rises the longer he lives and does good",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
