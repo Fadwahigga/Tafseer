@@ -1,0 +1,60 @@
+{
+  "id": 5087,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:12",
+  "ayah_text_ar": "يَوْمَ تَرَى ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ يَسْعَىٰ نُورُهُم بَيْنَ أَيْدِيهِمْ وَبِأَيْمَـٰنِهِم بُشْرَىٰكُمُ ٱلْيَوْمَ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا ۚ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:12, retrieved 2026-12-11.",
+  "translation_en": "On the Day you see the believing men and believing women, their light proceeding before them and on their right, [it will be said], \"Your good tidings today are [of] gardens beneath which rivers flow, wherein you will abide eternally.\" That is what is the great attainment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يسعى نورهم بين أيديهم | تفسير الحديد (12)",
+  "title_en": "Their light runs before them | Tafsir of Al-Hadid (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "وصار الناس في الظلمة، ونصب الصراط على متن جهنم ... كل على قدر إيمانه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:12, 57:13, 57:14, 57:15",
+      "retrieved": "2026-12-11",
+      "excerpt": "Some of them will have a light as large as a mountain ... it is lit at times and extinguished at other times. ... Their Books of Records."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا صار الناس في الظلمة ونصب الصراط، يسعى نور المؤمنين بين أيديهم، كل على قدر إيمانه",
+      "en": "When people are in darkness and the Bridge is set, the believers' light runs before them, each by the measure of his faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن مسعود: منهم من نوره مثل الجبل، وأدناهم نورا على إبهامه يطفأ مرة ويتقد أخرى",
+      "en": "Ibn Kathir: from Ibn Mas'ud, some have light like a mountain, and the least has light on his finger, now lit, now out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الضحاك: وبأيمانهم: كتبهم",
+      "en": "Ad-Dahhak said: in their right hands are their records",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

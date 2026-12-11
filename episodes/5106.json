@@ -1,0 +1,67 @@
+{
+  "id": 5106,
+  "surah": 58,
+  "surah_name_ar": "المجادلة",
+  "surah_name_en": "Al-Mujadila",
+  "ayahs": "58:2",
+  "ayah_text_ar": "ٱلَّذِينَ يُظَـٰهِرُونَ مِنكُم مِّن نِّسَآئِهِم مَّا هُنَّ أُمَّهَـٰتِهِمْ ۖ إِنْ أُمَّهَـٰتُهُمْ إِلَّا ٱلَّـٰٓـِٔى وَلَدْنَهُمْ ۚ وَإِنَّهُمْ لَيَقُولُونَ مُنكَرًا مِّنَ ٱلْقَوْلِ وَزُورًا ۚ وَإِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 58:2, retrieved 2026-12-11.",
+  "translation_en": "Those who pronounce ẓihār among you [to separate] from their wives - they are not [consequently] their mothers. Their mothers are none but those who gave birth to them. And indeed, they are saying an objectionable statement and a falsehood. But indeed, Allāh is Pardoning and Forgiving.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما هن أمهاتهم | تفسير المجادلة (2)",
+  "title_en": "They are not their mothers | Tafsir of Al-Mujadila (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/58:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 58:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيشبهون أزواجهم بأمهاتهم اللاتي ولدنهم؟ ... أي: قولا شنيعا ... عمن صدر منه بعض المخالفات، فتداركها بالتوبة النصوح."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/58:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 58:2, 58:3, 58:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah allowed this Ummah to pay expiation for this statement and did not render it as a divorce"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الظهار أن يقول الرجل لزوجته: أنت علي كظهر أمي، فكيف يشبهها بأمه التي ولدته؟",
+      "en": "Zihar is a man telling his wife she is to him like his mother's back; how can he liken her to the mother who bore him?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان طلاقا في الجاهلية، فجعل الله فيه كفارة ولم يجعله طلاقا",
+      "en": "Ibn Kathir: it was a form of divorce before Islam; Allah gave this nation an expiation for it and did not make it divorce",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنهم ليقولون منكرا من القول وزورا: قولا شنيعا وكذبا",
+      "en": "They say an evil word and a lie: a shameful statement and a falsehood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن الله لعفو غفور عمن تاب منه توبة نصوحا",
+      "en": "And Allah pardons and forgives whoever repents of it sincerely",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 5100,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:25",
+  "ayah_text_ar": "لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَـٰتِ وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَـٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَـٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:25, retrieved 2026-12-11.",
+  "translation_en": "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice. And We sent down iron, wherein is great military might and benefits for the people, and so that Allāh may make evident those who support Him and His messengers unseen. Indeed, Allāh is Powerful and Exalted in Might.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنزلنا الحديد | تفسير الحديد (25)",
+  "title_en": "We sent down iron | Tafsir of Al-Hadid (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو العدل في الأقوال والأفعال ... من آلات الحرب، كالسلاح والدروع وغير ذلك. ... حتى إنه قل أن يوجد شيء إلا وهو يحتاج إلى الحديد. ... وقرن تعالى في هذا الموضع بين الكتاب والحديد، لأن بهذين الأمرين ينصر الله دينه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "that is, justice, according to Mujahid, Qatadah and others. ... However, Allah does not need mankind's help, but He ordered Jihad to test people with each other."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرسل الرسل بالبينات، وأنزل الكتاب والميزان، وهو العدل، ليقوم الناس بالقسط",
+      "en": "He sent the messengers with clear proofs, and sent down the Book and the Balance, which is justice, so people uphold fairness",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيه بأس شديد من آلات الحرب، ومنافع في الصناعات والحرف حتى قل شيء إلا ويحتاج إليه",
+      "en": "In it is great might for weapons, and benefits in crafts and trades, so that little exists that does not need it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقرن الكتاب بالحديد لأن بهما ينصر الله دينه: الحجة والبرهان، والسيف الناصر",
+      "en": "He paired the Book with iron, for by these He aids His religion: the proof and argument, and the sword that defends",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: والله غني عن نصر الخلق، وإنما شرع الجهاد ليبتلي بعضهم ببعض",
+      "en": "Ibn Kathir: Allah does not need mankind's help; He ordained striving to test people by one another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

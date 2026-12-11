@@ -1,0 +1,60 @@
+{
+  "id": 5103,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:28",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَءَامِنُوا۟ بِرَسُولِهِۦ يُؤْتِكُمْ كِفْلَيْنِ مِن رَّحْمَتِهِۦ وَيَجْعَل لَّكُمْ نُورًا تَمْشُونَ بِهِۦ وَيَغْفِرْ لَكُمْ ۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:28, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, fear Allāh and believe in His Messenger; He will [then] give you a double portion of His mercy and make for you a light by which you will walk and forgive you; and Allāh is Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يؤتكم كفلين من رحمته | تفسير الحديد (28)",
+  "title_en": "A double portion | Tafsir of Al-Hadid (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:28",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: نصيبين من الأجر ... ويحتمل أن يكون الأمر عاما يدخل فيه أهل الكتاب وغيرهم، وهذا الظاهر ... أي: يعطيكم علما وهدى ونورا تمشون به في ظلمات الجهل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:28, 57:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "Three will get their reward twice. ... This Hadith is recorded in the Two Sahihs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن اتقيتم الله وآمنتم برسوله أعطاكم نصيبين من الأجر",
+      "en": "If you fear Allah and believe in His Messenger, He gives you two portions of reward",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: ثلاثة يؤتون أجرهم مرتين، منهم رجل من أهل الكتاب آمن بنبيه وآمن بي",
+      "en": "Ibn Kathir: in the two Sahihs: three get their reward twice, among them one of the People of the Book who believed in his prophet and in me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والظاهر أن الأمر عام، ويجعل لكم علما وهدى ونورا تمشون به في ظلمات الجهل",
+      "en": "The command seems general, and He gives you knowledge, guidance and light to walk by in the darkness of ignorance",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

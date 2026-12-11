@@ -1,0 +1,67 @@
+{
+  "id": 5095,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:20",
+  "ayah_text_ar": "ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَـٰمًا ۖ وَفِى ٱلْـَٔاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرِضْوَٰنٌ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَـٰعُ ٱلْغُرُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:20, retrieved 2026-12-11.",
+  "translation_en": "Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children - like the example of a rain whose [resulting] plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness from Allāh and approval. And what is the worldly life except the enjoyment of delusion.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما الحياة الدنيا لعب ولهو | تفسير الحديد (20)",
+  "title_en": "This life is play | Tafsir of Al-Hadid (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأنها لعب ولهو، تلعب بها الأبدان، وتلهو بها القلوب ... بخلاف من عرف الدنيا وحقيقتها، فجعلها معبرا ولم يجعلها مستقرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:20, 57:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning that farmers admire the vegetation that grows in the aftermath of rain. ... it starts young, then matures and then turns old and feeble. ... contains two things either severe punishment or forgiveness from Allah and His good pleasure."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الدنيا لعب تلعب به الأبدان، ولهو تلهو به القلوب، وزينة وتفاخر وتكاثر",
+      "en": "This world is play for the body and diversion for the heart, adornment, boasting and rivalry",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كمثل غيث أعجب الزراع نباته، ثم يصفر ثم يصير حطاما، وكذلك الإنسان شاب ثم كهل ثم هرم",
+      "en": "Ibn Kathir: like rain whose plants please the farmers, then yellow and become chaff; so man is young, then grows old and frail",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآخرة إما عذاب شديد وإما مغفرة من الله ورضوان",
+      "en": "In the Hereafter there is either severe punishment or forgiveness from Allah and His pleasure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن عرف الدنيا جعلها معبرا ولم يجعلها مستقرا",
+      "en": "Whoever knows this world makes it a crossing, not a dwelling",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

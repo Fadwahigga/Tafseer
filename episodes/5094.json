@@ -1,0 +1,67 @@
+{
+  "id": 5094,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:19",
+  "ayah_text_ar": "وَٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرُسُلِهِۦٓ أُو۟لَـٰٓئِكَ هُمُ ٱلصِّدِّيقُونَ ۖ وَٱلشُّهَدَآءُ عِندَ رَبِّهِمْ لَهُمْ أَجْرُهُمْ وَنُورُهُمْ ۖ وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَـٰتِنَآ أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:19, retrieved 2026-12-11.",
+  "translation_en": "And those who have believed in Allāh and His messengers - those are [in the ranks of] the supporters of truth and the martyrs, with their Lord. For them is their reward and their light. But those who have disbelieved and denied Our verses - those are the companions of Hellfire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك هم الصديقون والشهداء | تفسير الحديد (19)",
+  "title_en": "The truthful and the martyrs | Tafsir of Al-Hadid (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذين مرتبتهم فوق مرتبة عموم المؤمنين، ودون مرتبة الأنبياء. ... وأصحاب الجحيم هم الكفار الذين كذبوا بآيات الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:18, 57:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "these are for men who believe in Allah and believe in the Messengers. ... Al-Bukhari and Muslim also collected this Hadith. ... The souls of the martyrs live in the bodies of green birds, who fly wherever they wish in Paradise"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الصديقون الذين كملوا مراتب الإيمان والعمل الصالح، فوق عموم المؤمنين ودون الأنبياء",
+      "en": "The truthful perfected the levels of faith and good deeds: above believers in general, below the prophets",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: أهل الغرف رجال آمنوا بالله وصدقوا المرسلين",
+      "en": "Ibn Kathir: in the two Sahihs: the lofty mansions are for men who believed in Allah and believed the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والشهداء عند ربهم، أرواحهم في أجواف طير خضر تسرح في الجنة حيث شاءت",
+      "en": "The martyrs are with their Lord, their souls in green birds roaming Paradise wherever they wish",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذين كفروا وكذبوا بآياتنا أولئك أصحاب الجحيم",
+      "en": "And those who disbelieve and deny Our signs are the companions of Hellfire",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,68 @@
+{
+  "id": 5112,
+  "surah": 58,
+  "surah_name_ar": "المجادلة",
+  "surah_name_en": "Al-Mujadila",
+  "ayahs": "58:8",
+  "ayah_text_ar": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ نُهُوا۟ عَنِ ٱلنَّجْوَىٰ ثُمَّ يَعُودُونَ لِمَا نُهُوا۟ عَنْهُ وَيَتَنَـٰجَوْنَ بِٱلْإِثْمِ وَٱلْعُدْوَٰنِ وَمَعْصِيَتِ ٱلرَّسُولِ وَإِذَا جَآءُوكَ حَيَّوْكَ بِمَا لَمْ يُحَيِّكَ بِهِ ٱللَّهُ وَيَقُولُونَ فِىٓ أَنفُسِهِمْ لَوْلَا يُعَذِّبُنَا ٱللَّهُ بِمَا نَقُولُ ۚ حَسْبُهُمْ جَهَنَّمُ يَصْلَوْنَهَا ۖ فَبِئْسَ ٱلْمَصِيرُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 58:8, retrieved 2026-12-11.",
+  "translation_en": "Have you not considered those who were forbidden from private conversation [i.e., ridicule and conspiracy] and then return to that which they were forbidden and converse among themselves about sin and aggression and disobedience to the Messenger? And when they come to you, they greet you with that [word] by which Allāh does not greet you and say among themselves, \"Why does Allāh not punish us for what we say?\" Sufficient for them is Hell, which they will [enter to] burn, and wretched is the destination.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نهوا عن النجوى ثم يعودون | تفسير المجادلة (8)",
+  "title_en": "Forbidden whispers | Tafsir of Al-Mujadila (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/58:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 58:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "النجوى هي: التناجي بين اثنين فأكثر، وقد تكون في الخير، وتكون في الشر. ... يعنون بذلك الموت. ... قال تعالى في بيان أنه يمهل ولا يهمل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/58:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 58:8, 58:9, 58:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "prompting the believer to think that they were plotting to kill or harm him. ... When the people of the Book greet you, say"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "النجوى التناجي بين اثنين فأكثر، تكون في الخير وتكون في الشر",
+      "en": "Najwa is private talk between two or more; it can be for good or for evil",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: هم اليهود، وكانوا يتناجون إذا مر بهم المؤمن فيظن أنهم يريدون قتله",
+      "en": "Ibn Kathir: Mujahid said they were the Jews; they whispered when a believer passed, so he feared they meant to kill him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا يقولون: السام عليك، يعنون الموت، فقال النبي: إذا سلم عليكم أهل الكتاب فقولوا: وعليكم",
+      "en": "They would say as-sam alayk, meaning death; the Prophet said: when the People of the Book greet you, say: and upon you",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حسبهم جهنم: تكفيهم، فهو يمهل ولا يهمل",
+      "en": "Hell suffices for them: He gives respite but does not neglect",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

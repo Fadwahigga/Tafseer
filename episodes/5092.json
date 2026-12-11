@@ -1,0 +1,60 @@
+{
+  "id": 5092,
+  "surah": 57,
+  "surah_name_ar": "الحديد",
+  "surah_name_en": "Al-Hadid",
+  "ayahs": "57:17",
+  "ayah_text_ar": "ٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ يُحْىِ ٱلْأَرْضَ بَعْدَ مَوْتِهَا ۚ قَدْ بَيَّنَّا لَكُمُ ٱلْـَٔايَـٰتِ لَعَلَّكُمْ تَعْقِلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 57:17, retrieved 2026-12-11.",
+  "translation_en": "Know that Allāh gives life to the earth after its lifelessness. We have made clear to you the signs; perhaps you will understand.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يحيي الأرض بعد موتها | تفسير الحديد (17)",
+  "title_en": "Life to dead earth | Tafsir of Al-Hadid (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/57:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 57:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "والذي أحيا الأرض بعد موتها قادر على أن يحيي الأموات بعد موتهم ... قادر على أن يحيي القلوب الميتة بما أنزله من الحق على رسوله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/57:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 57:16, 57:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "He brings subtleness to hearts after they have become hard, guides the confused after they were led astray"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي أحيا الأرض بعد موتها قادر على إحياء الموتى ومجازاتهم",
+      "en": "He who revives the earth after its death is able to raise the dead and repay them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقادر على أن يحيي القلوب الميتة بما أنزله من الحق على رسوله",
+      "en": "And able to revive dead hearts with the truth He sent down to His Messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يلين القلوب بعد قسوتها، ويهدي الحيارى بعد ضلالهم",
+      "en": "Ibn Kathir: He softens hearts after their hardness and guides the confused after they strayed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
