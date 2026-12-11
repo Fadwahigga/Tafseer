@@ -1,0 +1,67 @@
+{
+  "id": 5443,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:24",
+  "ayah_text_ar": "وَقَدْ أَضَلُّوا۟ كَثِيرًا ۖ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا ضَلَـٰلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:24, retrieved 2026-12-12.",
+  "translation_en": "And already they have misled many. And, [my Lord], do not increase the wrongdoers except in error.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقد أضلوا كثيرا | تفسير نوح (24)",
+  "title_en": "They misled many | Tafsir of Nuh (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/71:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 71:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: وقد أضل الكبار والرؤساء بدعوتهم كثيرا من الخلق ... فلم يبق محل لنجاحهم ولا لصلاحهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:21, 71:22, 71:23, 71:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "by the idols that they took for worship, they mislead a large number of people. For verily, the worship of those idols continued throughout many generations ... This is a supplication from him (Nuh) against his people due to their rebellion, disbelief and obstinacy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أضل الكبار والرؤساء بدعوتهم كثيرا من الخلق",
+      "en": "The great ones and leaders misled many people by their call",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أضلوا خلقا كثيرا بالأصنام التي اتخذوها، واستمرت عبادتها أجيالا",
+      "en": "Ibn Kathir: by the idols they took they misled many, and their worship went on for generations",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تزد الظالمين إلا ضلالا: دعاء من نوح على قومه لتمردهم وكفرهم وعنادهم",
+      "en": "Increase the wrongdoers only in error: a prayer of Nuh against his people for their rebellion, disbelief and obstinacy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم يبق محل لنجاحهم ولا لصلاحهم",
+      "en": "No room was left for their success or reform",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

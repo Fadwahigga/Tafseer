@@ -1,0 +1,60 @@
+{
+  "id": 5447,
+  "surah": 71,
+  "surah_name_ar": "نوح",
+  "surah_name_en": "Nuh",
+  "ayahs": "71:28",
+  "ayah_text_ar": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 71:28, retrieved 2026-12-12.",
+  "translation_en": "My Lord, forgive me and my parents and whoever enters my house a believer and the believing men and believing women. And do not increase the wrongdoers except in destruction.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رب اغفر لي ولوالدي | تفسير نوح (28)",
+  "title_en": "Forgive me and my parents | Tafsir of Nuh (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/71:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 71:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "خص المذكورين لتأكد حقهم وتقديم برهم، ثم عمم الدعاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/71:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 71:25, 71:26, 71:27, 71:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "that includes those of them who were living and those of them who were dead. For this reason, it is recommended to supplicate like this, in following the example of Nuh ... But destruction. ... This means in both this life and in the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خص والديه ومن دخل بيته مؤمنا لتأكد حقهم، ثم عمم الدعاء للمؤمنين والمؤمنات",
+      "en": "He named his parents and the believers in his house for their stronger right, then prayed for all believing men and women",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: دعا للأحياء والأموات من المؤمنين، ويستحب مثل هذا الدعاء اقتداء بنوح",
+      "en": "Ibn Kathir: he prayed for the believers living and dead, and it is recommended to pray like this, following Nuh",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تزد الظالمين إلا تبارا: قال السدي: هلاكا، وذلك في الدنيا والآخرة",
+      "en": "Increase the wrongdoers only in ruin: as-Suddi said destruction, in this life and the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

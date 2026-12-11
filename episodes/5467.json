@@ -1,0 +1,60 @@
+{
+  "id": 5467,
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayahs": "72:20",
+  "ayah_text_ar": "قُلْ إِنَّمَآ أَدْعُوا۟ رَبِّى وَلَآ أُشْرِكُ بِهِۦٓ أَحَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:20, retrieved 2026-12-12.",
+  "translation_en": "Say, [O Muḥammad], \"I only invoke my Lord and do not associate with Him anyone.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما أدعو ربي | تفسير الجن (20)",
+  "title_en": "I call only on my Lord | Tafsir of Al-Jinn (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/72:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 72:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أوحده وحده لا شريك له، وأخلع ما دونه من الأنداد والأوثان ... مبينا حقيقة ما تدعو إليه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/72:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 72:18, 72:19, 72:20, 72:21, 72:22, 72:23, 72:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "I only worship my Lord alone, and He has no partners. I seek His help and I put my trust in Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أوحده وحده لا شريك له، وأخلع ما دونه من الأنداد والأوثان",
+      "en": "I worship Him alone with no partner, and cast off all rivals and idols besides Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما آذوه وخالفوه، قال: إنما أعبد ربي وحده، وأستجير به وأتوكل عليه",
+      "en": "Ibn Kathir: when they harmed and opposed him, he said: I worship my Lord alone, seek His help and rely on Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مبينا حقيقة ما يدعو إليه",
+      "en": "Making clear the reality of what he calls to",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

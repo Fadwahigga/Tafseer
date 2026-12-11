@@ -1,0 +1,60 @@
+{
+  "id": 5453,
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayahs": "72:6",
+  "ayah_text_ar": "وَأَنَّهُۥ كَانَ رِجَالٌ مِّنَ ٱلْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ ٱلْجِنِّ فَزَادُوهُمْ رَهَقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:6, retrieved 2026-12-12.",
+  "translation_en": "And there were men from mankind who sought refuge in men from the jinn, so they [only] increased them in burden [i.e., sin].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يعوذون برجال من الجن | تفسير الجن (6)",
+  "title_en": "Seeking refuge with jinn | Tafsir of Al-Jinn (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/72:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 72:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كان الإنس يعبدون الجن ويستعيذون بهم عند المخاوف والأفزاع ... فزاد الإنس الجن رهقا أي: طغيانا وتكبرا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/72:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 72:1, 72:2, 72:3, 72:4, 72:5, 72:6, 72:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "This was the custom of the Arabs in the pre ... They used to seek refuge with the greatest Jinn of a particular place so that no harm or evil would afflict them. ... When they sought refuge with them instead of Allah, the Jinns would overcome them with harm because of that."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كان الإنس يعبدون الجن ويستعيذون بهم عند المخاوف، فزادوهم طغيانا وتكبرا",
+      "en": "People used to worship the jinn and seek their refuge in times of fear, which increased the jinn in tyranny and pride",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانت عادة العرب في الجاهلية أن يستعيذوا بعظيم الجن إذا نزلوا واديا",
+      "en": "Ibn Kathir: it was the custom of the Arabs before Islam to seek refuge with the chief jinn of a valley they stopped in",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: لما استعاذوا بهم دون الله رهقتهم الجن بالأذى",
+      "en": "Qatadah said: when they sought refuge with them instead of Allah, the jinn overwhelmed them with harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

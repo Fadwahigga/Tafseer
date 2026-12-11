@@ -1,0 +1,60 @@
+{
+  "id": 5459,
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayahs": "72:12",
+  "ayah_text_ar": "وَأَنَّا ظَنَنَّآ أَن لَّن نُّعْجِزَ ٱللَّهَ فِى ٱلْأَرْضِ وَلَن نُّعْجِزَهُۥ هَرَبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:12, retrieved 2026-12-12.",
+  "translation_en": "And we have become certain that we will never cause failure to Allāh upon earth, nor can we escape Him by flight.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لن نعجز الله في الأرض | تفسير الجن (12)",
+  "title_en": "No escaping Allah | Tafsir of Al-Jinn (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/72:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 72:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "تبين لنا كمال قدرة الله وكمال عجزنا، وأن نواصينا بيد الله ... لا ملجأ منه إلا إليه. ... ولن نعجزه إن هربنا وسعينا بأسباب الفرار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/72:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 72:11, 72:12, 72:13, 72:14, 72:15, 72:16, 72:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "we know that the power of Allah is decisive over us ... Even if we try to flee, we know that He has complete control over us"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تبين لنا كمال قدرة الله وكمال عجزنا، وأن نواصينا بيده، لا ملجأ منه إلا إليه",
+      "en": "Allah's perfect power and our total weakness became clear; our forelocks are in His hand, and there is no refuge from Him but to Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قدرة الله حاكمة علينا، ولو هربنا فهو قادر علينا",
+      "en": "Ibn Kathir: Allah's power is decisive over us; even if we flee, He has full control over us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلن نعجزه إن هربنا وسعينا بأسباب الفرار",
+      "en": "We cannot thwart Him even if we run and seek means of escape",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

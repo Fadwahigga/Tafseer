@@ -1,0 +1,60 @@
+{
+  "id": 5472,
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayahs": "72:25",
+  "ayah_text_ar": "قُلْ إِنْ أَدْرِىٓ أَقَرِيبٌ مَّا تُوعَدُونَ أَمْ يَجْعَلُ لَهُۥ رَبِّىٓ أَمَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:25, retrieved 2026-12-12.",
+  "translation_en": "Say, \"I do not know if what you are promised is near or if my Lord will grant for it a [long] period.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أقريب ما توعدون | تفسير الجن (25)",
+  "title_en": "Is it near? | Tafsir of Al-Jinn (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/72:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 72:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: غاية طويلة، فعلم ذلك عند الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/72:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 72:25, 72:26, 72:27, 72:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "is a baseless lie. We have not seen it in any of the Books ... Then you will be with whomever you love."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن سألوك متى هذا الوعد، فقل: لا أدري أقريب أم يجعل له ربي غاية طويلة، فعلمه عند الله",
+      "en": "If they ask when this promise is, say: I do not know if it is near or if my Lord sets it a long term; its knowledge is with Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حديث أن النبي لا يمكث في قبره ألف سنة كذب لا أصل له",
+      "en": "Ibn Kathir: the saying that the Prophet will not stay under the earth a thousand years is a baseless lie",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسئل عن الساعة فقال: ما أعددت لها؟ قال: حب الله ورسوله، فقال: أنت مع من أحببت",
+      "en": "Asked about the Hour, he said: what have you prepared for it? The man said: love of Allah and His Messenger; he said: you will be with whom you love",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

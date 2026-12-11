@@ -1,0 +1,60 @@
+{
+  "id": 5462,
+  "surah": 72,
+  "surah_name_ar": "الجن",
+  "surah_name_en": "Al-Jinn",
+  "ayahs": "72:15",
+  "ayah_text_ar": "وَأَمَّا ٱلْقَـٰسِطُونَ فَكَانُوا۟ لِجَهَنَّمَ حَطَبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 72:15, retrieved 2026-12-12.",
+  "translation_en": "But as for the unjust, they will be, for Hell, firewood.'",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكانوا لجهنم حطبا | تفسير الجن (15)",
+  "title_en": "Firewood for Hell | Tafsir of Al-Jinn (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/72:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 72:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "وذلك جزاء على أعمالهم، لا ظلم من الله لهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/72:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 72:11, 72:12, 72:13, 72:14, 72:15, 72:16, 72:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, fuel, for they will be used to kindle it ... meaning, they sought salvation for themselves."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وذلك جزاء على أعمالهم، لا ظلم من الله لهم",
+      "en": "That is a recompense for their deeds, not wrong from Allah to them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وقودا تسعر بهم النار",
+      "en": "Ibn Kathir: fuel, with which the Fire is kindled",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأما من أسلم فتحرى لنفسه النجاة",
+      "en": "Whereas whoever submits seeks salvation for himself",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
