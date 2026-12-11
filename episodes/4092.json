@@ -1,0 +1,60 @@
+{
+  "id": 4092,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:34",
+  "ayah_text_ar": "لَهُم مَّا يَشَآءُونَ عِندَ رَبِّهِمْ ۚ ذَٰلِكَ جَزَآءُ ٱلْمُحْسِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:34, retrieved 2026-12-11.",
+  "translation_en": "They will have whatever they desire with their Lord. That is the reward of the doers of good -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لهم ما يشاءون عند ربهم | تفسير الزمر (34)",
+  "title_en": "Whatever they wish | Tafsir of Az-Zumar (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:34",
+      "retrieved": "2026-12-11",
+      "excerpt": "مما لا عين رأت، ولا أذن سمعت، ولا خطر على قلب بشر ... الذين يعبدون اللّه كأنهم يرونه ... إلى عباد اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:32, 39:33, 39:34, 39:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, in Paradise; whatever they ask for they will have."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لهم ما يشاءون عند ربهم: مما لا عين رأت ولا أذن سمعت ولا خطر على قلب بشر",
+      "en": "They have whatever they wish with their Lord: what no eye has seen, no ear heard, and no heart imagined",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ذلك جزاء المحسنين: الذين يعبدون الله كأنهم يرونه، والمحسنين إلى عباد الله",
+      "en": "That is the reward of those who do good: who worship Allah as though they see Him, and do good to His servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الجنة، مهما طلبوا وجدوا",
+      "en": "Ibn Kathir: in Paradise; whatever they ask for they will have",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

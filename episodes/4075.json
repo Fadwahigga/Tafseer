@@ -1,0 +1,67 @@
+{
+  "id": 4075,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:17",
+  "ayah_text_ar": "وَٱلَّذِينَ ٱجْتَنَبُوا۟ ٱلطَّـٰغُوتَ أَن يَعْبُدُوهَا وَأَنَابُوٓا۟ إِلَى ٱللَّهِ لَهُمُ ٱلْبُشْرَىٰ ۚ فَبَشِّرْ عِبَادِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:17, retrieved 2026-12-11.",
+  "translation_en": "But those who have avoided ṭāghūt, lest they worship it, and turned back to Allāh - for them are good tidings. So give good tidings to My servants",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والذين اجتنبوا الطاغوت | تفسير الزمر (17)",
+  "title_en": "Those who shun false gods | Tafsir of Az-Zumar (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:17",
+      "retrieved": "2026-12-11",
+      "excerpt": "والمراد بالطاغوت في هذا الموضع، عبادة غير اللّه ... فانصرفت دواعيهم من عبادة الأصنام إلى عبادة الملك العلام ... وهذا شامل للبشرى في الحياة الدنيا بالثناء الحسن، والرؤيا الصالحة ... ولهم البشرى في الآخرة عند الموت، وفي القبر، وفي القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:17, 39:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "The correct view is that it includes them and all others who avoided worshipping idols and turned to the worship of Ar-Rahman."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين اجتنبوا الطاغوت أن يعبدوها: والمراد بها عبادة غير الله",
+      "en": "Those who shun false gods, not worshipping them: meaning the worship of anything besides Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأنابوا إلى الله: فانصرفت دواعيهم من عبادة الأصنام إلى عبادة الملك العلام",
+      "en": "And turned to Allah: their longings turned from worshipping idols to worshipping the All Knowing King",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لهم البشرى: في الدنيا بالثناء الحسن والرؤيا الصالحة، وعند الموت وفي القبر وفي القيامة",
+      "en": "Theirs are glad tidings: in this world through good praise and true dreams, and at death, in the grave and on the Day",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الصحيح أنها تعم كل من اجتنب عبادة الأوثان وأناب إلى عبادة الرحمن",
+      "en": "Ibn Kathir: the correct view is that it covers all who avoided idol worship and turned to the worship of the Most Merciful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

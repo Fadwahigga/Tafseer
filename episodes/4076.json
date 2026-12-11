@@ -1,0 +1,67 @@
+{
+  "id": 4076,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:18",
+  "ayah_text_ar": "ٱلَّذِينَ يَسْتَمِعُونَ ٱلْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُۥٓ ۚ أُو۟لَـٰٓئِكَ ٱلَّذِينَ هَدَىٰهُمُ ٱللَّهُ ۖ وَأُو۟لَـٰٓئِكَ هُمْ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:18, retrieved 2026-12-11.",
+  "translation_en": "Who listen to speech and follow the best of it. Those are the ones Allāh has guided, and those are people of understanding.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يستمعون القول فيتبعون أحسنه | تفسير الزمر (18)",
+  "title_en": "They listen and follow the best | Tafsir of Az-Zumar (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "فهم يستمعون جنس القول ليميزوا بين ما ينبغي إيثاره مما ينبغي اجتنابه ... وأحسنه على الإطلاق كلام اللّه وكلام رسوله ... وهذا علامة العقل ... فبقي عقله تابعا لشهوته فلم يؤثر الأحسن، كان ناقص العقل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:17, 39:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "those who understand it and act in accordance with it. ... and enjoin your people to take the better therein"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين يستمعون القول ليميزوا بين ما يؤثر وما يجتنب، فيتبعون أحسنه",
+      "en": "Those who listen to speech to tell what to prefer from what to avoid, and follow the best of it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وأحسنه على الإطلاق كلام الله وكلام رسوله",
+      "en": "And the best of all is the speech of Allah and of His Messenger",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا علامة العقل، فمن لا يميز بين الأقوال، أو غلبت شهوته عقله، ناقص العقل",
+      "en": "This is the sign of reason; whoever cannot tell sayings apart, or lets desire overrule reason, is lacking in reason",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يفهمونه ويعملون بما فيه، كقوله لموسى: وأمر قومك يأخذوا بأحسنها",
+      "en": "Ibn Kathir: they understand it and act on it, as Allah told Moses: command your people to take the best of it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

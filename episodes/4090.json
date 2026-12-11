@@ -1,0 +1,60 @@
+{
+  "id": 4090,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:32",
+  "ayah_text_ar": "۞ فَمَنْ أَظْلَمُ مِمَّن كَذَبَ عَلَى ٱللَّهِ وَكَذَّبَ بِٱلصِّدْقِ إِذْ جَآءَهُۥٓ ۚ أَلَيْسَ فِى جَهَنَّمَ مَثْوًى لِّلْكَـٰفِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:32, retrieved 2026-12-11.",
+  "translation_en": "So who is more unjust than one who lies about Allāh and denies the truth when it has come to him? Is there not in Hell a residence for the disbelievers?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فمن أظلم ممن كذب على الله | تفسير الزمر (32)",
+  "title_en": "Who lies against Allah | Tafsir of Az-Zumar (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "إما بنسبته إلى ما لا يليق بجلاله، أو بادعاء النبوة ... أو الإخبار بأن اللّه تعالى قال كذا ... لأنه رد الحق بعد ما تبين له، فإن كان جامعا بين الكذب على اللّه والتكذيب بالحق، كان ظلما على ظلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:32, 39:33, 39:34, 39:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "because he combines the two aspects of falsehood, disbelief in Allah and disbelief in the Messenger of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا أظلم ممن كذب على الله: بنسبته إلى ما لا يليق بجلاله، أو بادعاء النبوة، أو بالقول عليه بغير علم",
+      "en": "None is more unjust than one who lies about Allah: ascribing what does not befit Him, claiming prophethood, or speaking of Him without knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وكذب بالصدق إذ جاءه: رد الحق بعد ما تبين له، فإن جمع بين الأمرين كان ظلما على ظلم",
+      "en": "And denies the truth when it comes: rejecting it after it was clear; doing both is wrong upon wrong",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جمع بين الكذب على الله والتكذيب برسوله",
+      "en": "Ibn Kathir: he combines both falsehoods, lying about Allah and rejecting His Messenger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

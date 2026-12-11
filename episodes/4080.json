@@ -1,0 +1,60 @@
+{
+  "id": 4080,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:22",
+  "ayah_text_ar": "أَفَمَن شَرَحَ ٱللَّهُ صَدْرَهُۥ لِلْإِسْلَـٰمِ فَهُوَ عَلَىٰ نُورٍ مِّن رَّبِّهِۦ ۚ فَوَيْلٌ لِّلْقَـٰسِيَةِ قُلُوبُهُم مِّن ذِكْرِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ فِى ضَلَـٰلٍ مُّبِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:22, retrieved 2026-12-11.",
+  "translation_en": "So is one whose breast Allāh has expanded to [accept] Islām and he is upon [i.e., guided by] a light from his Lord [like one whose heart rejects it]? Then woe to those whose hearts are hardened against the remembrance of Allāh. Those are in manifest error.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفمن شرح الله صدره للإسلام | تفسير الزمر (22)",
+  "title_en": "One whose chest is opened to Islam | Tafsir of Az-Zumar (22)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:22/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاتسع لتلقي أحكام اللّه والعمل بها، منشرحا قرير العين، على بصيرة من أمره ... أي: لا تلين لكتابه، ولا تتذكر آياته، ولا تطمئن بذكره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:21, 39:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "they do not become soft when Allah is mentioned, and they do not feel humility or fear, and they do not understand."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفمن شرح الله صدره للإسلام: فاتسع لتلقي أحكام الله والعمل بها، على بصيرة من أمره",
+      "en": "Is one whose chest Allah opened to Islam: so it widened to receive and act on Allah's rulings, with insight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فويل للقاسية قلوبهم من ذكر الله: لا تلين لكتابه، ولا تطمئن بذكره",
+      "en": "Woe to those whose hearts are hardened against Allah's remembrance: they do not soften to His Book or find rest in His remembrance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تلين عند ذكر الله، ولا تخشع ولا تفهم",
+      "en": "Ibn Kathir: they do not soften when Allah is mentioned, nor feel humility, nor understand",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

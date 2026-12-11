@@ -1,0 +1,67 @@
+{
+  "id": 4079,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:21",
+  "ayah_text_ar": "أَلَمْ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءً فَسَلَكَهُۥ يَنَـٰبِيعَ فِى ٱلْأَرْضِ ثُمَّ يُخْرِجُ بِهِۦ زَرْعًا مُّخْتَلِفًا أَلْوَٰنُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَجْعَلُهُۥ حُطَـٰمًا ۚ إِنَّ فِى ذَٰلِكَ لَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:21, retrieved 2026-12-11.",
+  "translation_en": "Do you not see that Allāh sends down rain from the sky and makes it flow as springs [and rivers] in the earth; then He produces thereby crops of varying colors; then they dry and you see them turned yellow; then He makes them [scattered] debris. Indeed in that is a reminder for those of understanding.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسلكه ينابيع في الأرض | تفسير الزمر (21)",
+  "title_en": "Springs in the earth | Tafsir of Az-Zumar (21)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:21/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:21",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أودعه فيها ينبوعا، يستخرج بسهولة ويسر ... من بر وذرة، وشعير وأرز ... ويذكرون به كمال قدرته، وأنه يحيي الموتى، كما أحيا الأرض بعد موتها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:21, 39:22",
+      "retrieved": "2026-12-11",
+      "excerpt": "The young man will become a weak, senile old man, and after all of that comes death."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنزل من السماء ماء فسلكه ينابيع في الأرض: أودعه فيها ينبوعا يستخرج بسهولة",
+      "en": "He sends rain from the sky and makes it flow as springs in the earth: storing it there to be drawn out with ease",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يخرج به زرعا مختلفا ألوانه: من بر وذرة وشعير وأرز، ثم يهيج فيصفر ثم يصير حطاما",
+      "en": "Then brings forth crops of various colours: wheat, sorghum, barley and rice; then they wither, turn yellow and become debris",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يتذكر به أولو الألباب رحمته وكمال قدرته وأنه يحيي الموتى كما أحيا الأرض",
+      "en": "People of understanding are reminded of His mercy, His perfect power, and that He gives life to the dead as He revives the earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهكذا الدنيا، خضرة نضرة ثم تهرم، والشاب يصير شيخا ضعيفا، ثم الموت",
+      "en": "Ibn Kathir: so is this world: green and fresh, then old; the young man becomes a weak old man, then comes death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

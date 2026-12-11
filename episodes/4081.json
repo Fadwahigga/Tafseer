@@ -1,0 +1,67 @@
+{
+  "id": 4081,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:23",
+  "ayah_text_ar": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَـٰبًا مُّتَشَـٰبِهًا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:23, retrieved 2026-12-11.",
+  "translation_en": "Allāh has sent down the best statement: a consistent Book wherein is reiteration. The skins shiver therefrom of those who fear their Lord; then their skins and their hearts relax at the remembrance [i.e., mention] of Allāh. That is the guidance of Allāh by which He guides whom He wills. And one whom Allāh sends astray - for him there is no guide.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الله نزل أحسن الحديث | تفسير الزمر (23)",
+  "title_en": "The best of speech | Tafsir of Az-Zumar (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "متشابها في الحسن والائتلاف وعدم الاختلاف ... أي: تثنى فيه القصص والأحكام، والوعد والوعيد ... فكذلك القلب يحتاج دائما إلى تكرر معاني كلام اللّه تعالى عليه ... لما فيه من التخويف والترهيب المزعج ... أي: عند ذكر الرجاء والترغيب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the characteristic of the friends of Allah; ... He did not say that they lose their minds and swoon;"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أحسن الحديث: كلام الله، متشابها في الحسن والائتلاف وعدم الاختلاف",
+      "en": "The best of speech: Allah's word, consistent in beauty and harmony, without contradiction",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "مثاني: تثنى فيه القصص والأحكام والوعد والوعيد، والقلب يحتاج إلى تكرارها كالشجر إلى السقي",
+      "en": "Oft repeated: stories, rulings, promises and warnings recur, and the heart needs them repeated as trees need watering",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "تقشعر منه جلود الذين يخشون ربهم: للتخويف، ثم تلين قلوبهم عند ذكر الرجاء",
+      "en": "The skins of those who fear their Lord shiver at it: from warning, then their hearts soften at mention of hope",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: هذا نعت أولياء الله، تقشعر جلودهم وتبكي أعينهم، ولم ينعتهم بذهاب العقول والغشيان",
+      "en": "Ibn Kathir: Qatadah said: this is the mark of Allah's friends, their skin shivers and eyes weep; He did not describe them as losing their minds and swooning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

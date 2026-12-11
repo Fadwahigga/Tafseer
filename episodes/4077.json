@@ -1,0 +1,60 @@
+{
+  "id": 4077,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:19",
+  "ayah_text_ar": "أَفَمَنْ حَقَّ عَلَيْهِ كَلِمَةُ ٱلْعَذَابِ أَفَأَنتَ تُنقِذُ مَن فِى ٱلنَّارِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:19, retrieved 2026-12-11.",
+  "translation_en": "Then, is one who has deserved the decree of punishment [to be guided]? Then, can you save one who is in the Fire?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفأنت تنقذ من في النار | تفسير الزمر (19)",
+  "title_en": "Can you save one in the Fire | Tafsir of Az-Zumar (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أفمن وجبت عليه كلمة العذاب باستمراره على غيه وعناده وكفره ... فإنه لا حيلة لك في هدايته، ولا تقدر تنقذ من في النار لا محالة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:19, 39:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "are built lofty rooms, one above another"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفمن حق عليه كلمة العذاب: وجبت عليه باستمراره على غيه وعناده وكفره",
+      "en": "Is one against whom the word of punishment is due: made due by persisting in error, stubbornness and disbelief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فلا حيلة لك في هدايته، ولا تقدر أن تنقذ من في النار",
+      "en": "You have no means to guide him, and you cannot save one in the Fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ويقابله بعده: لكن الذين اتقوا ربهم لهم غرف من فوقها غرف",
+      "en": "Ibn Kathir: set against it right after: but those who fear their Lord have lofty rooms built one above another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

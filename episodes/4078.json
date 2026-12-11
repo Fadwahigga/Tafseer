@@ -1,0 +1,67 @@
+{
+  "id": 4078,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:20",
+  "ayah_text_ar": "لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ لَهُمْ غُرَفٌ مِّن فَوْقِهَا غُرَفٌ مَّبْنِيَّةٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۖ وَعْدَ ٱللَّهِ ۖ لَا يُخْلِفُ ٱللَّهُ ٱلْمِيعَادَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:20, retrieved 2026-12-11.",
+  "translation_en": "But those who have feared their Lord - for them are chambers, above them chambers built high, beneath which rivers flow. [This is] the promise of Allāh. Allāh does not fail in [His] promise.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لهم غرف من فوقها غرف | تفسير الزمر (20)",
+  "title_en": "Rooms above rooms | Tafsir of Az-Zumar (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "لكن الغنى كل الغنى، والفوز كل الفوز، للمتقين ... أنه يرى ظاهرها من باطنها وباطنها من ظاهرها ... فليوفوا بخصال التقوى، ليوفيهم أجورهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:19, 39:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "The people of Paradise will look towards each other in raised places of Paradise as you look towards the stars on the horizons of the sky. ... It was also recorded in the Two Sahihs. ... they are the abodes of people who believed in Allah and in the Messengers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لكن الفوز كل الفوز للمتقين: لهم غرف، منازل عالية يرى ظاهرها من باطنها وباطنها من ظاهرها",
+      "en": "But true success is for the pious: rooms, high abodes whose outside is seen from inside and inside from outside",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وعد الله لا يخلف الله الميعاد: فليوفوا بخصال التقوى ليوفيهم أجورهم",
+      "en": "The promise of Allah, and Allah does not break His promise: so let them fulfil the traits of piety, and He will pay them their reward",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين: أهل الجنة يتراءون أهل الغرف كما تتراءون الكوكب في الأفق",
+      "en": "Ibn Kathir: in the two Sahihs: the people of Paradise see those in the rooms as you see a star on the horizon",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي منازل قوم آمنوا بالله وصدقوا المرسلين",
+      "en": "They are the abodes of people who believed in Allah and in the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

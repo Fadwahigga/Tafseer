@@ -1,0 +1,60 @@
+{
+  "id": 4072,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:14",
+  "ayah_text_ar": "قُلِ ٱللَّهَ أَعْبُدُ مُخْلِصًا لَّهُۥ دِينِى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:14, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Allāh [alone] do I worship, sincere to Him in my religion,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل الله أعبد مخلصا له ديني | تفسير الزمر (14)",
+  "title_en": "Allah alone I worship | Tafsir of Az-Zumar (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/39:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 39:14",
+      "retrieved": "2026-12-11",
+      "excerpt": "إني أعبد الله وحده لا شريك له مخلصًا له عبادتي وطاعتي ... فلا يضرني ذلك شيئًا. وهذا تهديد ووعيد لمن عبد غير الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:13, 39:14, 39:15, 39:16",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is also a threat, and a disowning of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل إني أعبد الله وحده لا شريك له مخلصا له عبادتي وطاعتي",
+      "en": "Say: I worship Allah alone, with no partner, devoting my worship and obedience to Him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فاعبدوا أنتم ما شئتم من دونه فلا يضرني ذلك، وهذا تهديد ووعيد",
+      "en": "So worship what you will besides Him; it does not harm me; and this is a threat and warning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا أيضا تهديد وتبرؤ منهم",
+      "en": "Ibn Kathir: this too is a threat and a disowning of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

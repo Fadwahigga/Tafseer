@@ -1,0 +1,60 @@
+{
+  "id": 4069,
+  "surah": 39,
+  "surah_name_ar": "الزمر",
+  "surah_name_en": "Az-Zumar",
+  "ayahs": "39:11",
+  "ayah_text_ar": "قُلْ إِنِّىٓ أُمِرْتُ أَنْ أَعْبُدَ ٱللَّهَ مُخْلِصًا لَّهُ ٱلدِّينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 39:11, retrieved 2026-12-11.",
+  "translation_en": "Say, [O Muḥammad], \"Indeed, I have been commanded to worship Allāh, [being] sincere to Him in religion.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أمرت أن أعبد الله مخلصا له الدين | تفسير الزمر (11)",
+  "title_en": "Commanded to worship sincerely | Tafsir of Az-Zumar (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/39:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 39:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "يا أيها الرسول للناس ... في قوله في أول السورة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/39:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:10, 39:11, 39:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "I am commanded to worship Allah alone in all sincerity, with no partner or associate."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل يا أيها الرسول للناس: إني أمرت أن أعبد الله مخلصا له الدين",
+      "en": "Say, Messenger, to people: I have been commanded to worship Allah, sincere to Him in religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "كما أمر في أول السورة: فاعبد الله مخلصا له الدين",
+      "en": "As He commanded at the start of the surah: so worship Allah, sincere to Him in religion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمرت أن أعبد الله وحده مخلصا، لا شريك له",
+      "en": "Ibn Kathir: I am commanded to worship Allah alone in all sincerity, with no partner or associate",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
