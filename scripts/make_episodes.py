@@ -128,7 +128,7 @@ def fetch_ayah(surah, ayah):
             if e.code != 404:
                 raise
             d = {}  # no entry for this ayah (e.g. al-Sa'di on 2:107); the fallback source covers it
-        sources[sid] = dict(text=strip_html(d.get("text") or ""), verses=sorted(d.get("verses", {}).keys()))
+        sources[sid] = dict(text=strip_html(d.get("text") or ""), verses=sorted(d.get("verses", {}), key=lambda k: int(k.split(":")[1])))  # 2:99 before 2:100
     chosen = []
     for sid in PRIMARY:
         chosen.append(sid if len(sources[sid]["text"]) >= MIN_SOURCE_CHARS else FALLBACK)

@@ -149,8 +149,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}   # so gh works even if the checkout step was what failed
-          ITEM: ${{ steps.pick.outputs.item }}
-          ROUND: ${{ steps.pick.outputs.round }}
+          # From the inputs, not the pick step: a run that failed in pick (a bad round) has no outputs
+          ITEM: ${{ github.event.inputs.item }}
+          ROUND: ${{ github.event.inputs.round }}
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           ITEM="${ITEM:-unknown}"

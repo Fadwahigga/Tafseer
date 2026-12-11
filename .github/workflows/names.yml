@@ -82,6 +82,18 @@ jobs:
           case "$N" in
             ""|*[!0-9]*|0*) echo "Name number must be a whole number from 1 (no leading zero), got '$N'." >&2; exit 1 ;;
           esac
+          # A run that takes the next item steps past any already uploaded by a hand run: otherwise
+          # the uploader skips it, this run still commits its state, and the scheduler counts that
+          # skip as the slot's upload, so nothing new goes up.
+          if [ -z "$INPUT_NUMBER" ]; then
+            while [ -f "$UPLOADED_FILE" ] && grep -q "^$N " "$UPLOADED_FILE"; do N=$((N + 1)); done
+          fi
+          if [ "$N" -gt 99 ]; then
+            if [ -n "$INPUT_NUMBER" ]; then echo "Name number must be 1 to 99, got $N." >&2; exit 1; fi
+            echo "::notice::All 99 names are published; nothing to do."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           F="$(printf 'names/%03d.json' "$N")"
           if [ ! -f "$F" ]; then
             echo "No names file $F." >&2

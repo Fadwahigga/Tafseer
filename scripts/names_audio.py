@@ -15,11 +15,13 @@ render.py for the EveryAyah recitation).
 
 Usage (manual check): python scripts/names_audio.py 59:22 "الرحمن" out/
 """
+import http.client
 import json
 import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -104,6 +106,24 @@ def url_exists(url):
         return False
 
 
+def download(url, path, attempts=3):
+    """One file, three tries with a 5 s then 10 s wait (as render.download does for the
+    recitation): one dropped connection must not cost the slot. SystemExit after the last try."""
+    for attempt in range(1, attempts + 1):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
+                f.write(r.read())
+            if os.path.getsize(path) > 0:
+                return
+            err = "empty file"
+        except (urllib.error.URLError, OSError, http.client.HTTPException) as e:
+            err = e
+        if attempt < attempts:
+            time.sleep(5 * attempt)
+    raise SystemExit(f"Could not download {url} after {attempts} tries: {err}")
+
+
 def fetch_word_clips(urls, dest_dir):
     """Download the clips, join them if several, return (path, seconds).
 
@@ -114,14 +134,7 @@ def fetch_word_clips(urls, dest_dir):
     parts = []
     for url in urls:
         path = os.path.join(dest_dir, url.rsplit("/", 1)[1])
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
-                f.write(r.read())
-        except (urllib.error.URLError, OSError) as e:
-            raise SystemExit(f"Could not download word clip {url}: {e}")
-        if os.path.getsize(path) == 0:
-            raise SystemExit(f"Word clip is empty: {url}")
+        download(url, path)
         parts.append(path)
     audio = parts[0]
     if len(parts) > 1:

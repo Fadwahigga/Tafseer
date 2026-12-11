@@ -139,12 +139,17 @@ def access_token():
              "the refresh token expired or was revoked: create a new one (see docs).")
 
 
+# What a dropped or garbled connection can raise. http.client's IncompleteRead and BadStatusLine
+# are not OSErrors, so they are named separately.
+NETWORK_ERRORS = (urllib.error.URLError, OSError, http.client.HTTPException)
+
+
 def transient(e):
     """Network trouble or a YouTube-side error, worth another attempt. Auth, quota and bad
     request errors are not: they come back the same every time."""
     if isinstance(e, urllib.error.HTTPError):
         return e.code in TRANSIENT_CODES
-    return isinstance(e, (urllib.error.URLError, OSError))
+    return isinstance(e, NETWORK_ERRORS)
 
 
 def start_session(token, body, size):
@@ -178,7 +183,9 @@ def send(session, data, offset):
 def session_status(session, size):
     """Ask the session what it holds, the resumable protocol's status query. Returns
     ("done", video resource) when the upload already completed, ("partial", offset) when
-    `offset` bytes arrived, ("gone", None) when the session expired or cannot be reached."""
+    `offset` bytes arrived, ("gone", None) when YouTube says the session no longer exists (404 or
+    410), and ("unknown", None) when the query itself failed. Unknown is not gone: the upload may
+    have finished, so starting a new session then would send the video a second time."""
     req = urllib.request.Request(
         session, data=b"", method="PUT",
         headers={"Content-Type": "video/mp4", "Content-Length": "0", "Content-Range": f"bytes */{size}"},
@@ -190,9 +197,9 @@ def session_status(session, size):
         if e.code == 308:  # Resume Incomplete; Range is "bytes=0-N", absent when nothing arrived
             rng = e.headers.get("Range")
             return "partial", (int(rng.split("-")[-1]) + 1) if rng else 0
-        return "gone", None
-    except (urllib.error.URLError, OSError):
-        return "gone", None
+        return ("gone", None) if e.code in (404, 410) else ("unknown", None)
+    except NETWORK_ERRORS:
+        return "unknown", None
 
 
 def upload_video(token, body, video, size):
@@ -202,13 +209,24 @@ def upload_video(token, body, video, size):
     repeat (auth, quota, bad request) fail at once, as before."""
     with open(video, "rb") as f:
         data = f.read()
-    session, offset = None, 0
+    session, offset, unsure = None, 0, False
     for attempt in range(1, UPLOAD_ATTEMPTS + 1):
         try:
+            if unsure:  # the last status query failed: ask again before sending anything
+                state, info = session_status(session, size)
+                if state == "unknown":
+                    raise OSError("could not ask the upload session what it holds")
+                unsure = False
+                if state == "done":
+                    return info
+                if state == "partial":
+                    offset = info
+                else:
+                    session = None
             if session is None:
                 session, offset = start_session(token, body, size), 0
             return send(session, data, offset)
-        except (urllib.error.URLError, OSError) as e:  # HTTPError is a URLError
+        except NETWORK_ERRORS as e:  # HTTPError is a URLError
             if not transient(e):
                 detail = e.read().decode("utf-8", "replace")[:500] if isinstance(e, urllib.error.HTTPError) else str(e)
                 fail(f"upload failed ({getattr(e, 'code', type(e).__name__)}): {detail}")
@@ -217,12 +235,16 @@ def upload_video(token, body, video, size):
                 state, info = session_status(session, size)
                 if state == "done":
                     return info
-                offset = info if state == "partial" else 0
-                if state == "gone":
+                if state == "partial":
+                    offset = info
+                elif state == "gone":
                     session = None
+                else:
+                    unsure = True
             if attempt < UPLOAD_ATTEMPTS:
                 time.sleep(RETRY_WAIT_SEC * attempt)
-    fail(f"upload failed after {UPLOAD_ATTEMPTS} attempts; nothing was recorded, the next run retries this episode")
+    fail(f"upload failed after {UPLOAD_ATTEMPTS} attempts; nothing was recorded, the next run retries this "
+         "episode (its title check finds the video if it did arrive)")
 
 
 def api_get(token, url):
@@ -248,7 +270,7 @@ def already_on_channel(token, title):
             page = d.get("nextPageToken")
             if not page:
                 break
-    except (urllib.error.URLError, OSError, KeyError, IndexError, ValueError) as e:
+    except (*NETWORK_ERRORS, KeyError, IndexError, ValueError) as e:
         print(f"::warning::could not check the channel for an earlier upload of this title: {e}")
     return None
 
@@ -287,7 +309,7 @@ def add_to_playlist(token, playlist_id, vid):
         print(f"::warning::uploaded, but could not add to playlist {playlist_id} ({e.code}): "
               f"{error_body(e)}")
         return False
-    except (urllib.error.URLError, OSError) as e:
+    except NETWORK_ERRORS as e:
         print(f"::warning::uploaded, but could not add to playlist {playlist_id}: {e}")
         return False
 
@@ -334,7 +356,7 @@ def set_thumbnail(token, vid, path):
         print(f"::warning::uploaded, but could not set the thumbnail ({e.code}): "
               f"{error_body(e)}")
         return False
-    except (urllib.error.URLError, OSError) as e:
+    except NETWORK_ERRORS as e:
         print(f"::warning::uploaded, but could not set the thumbnail: {e}")
         return False
 
@@ -363,7 +385,7 @@ def add_caption(token, vid, lang, path):
         print(f"::warning::uploaded, but could not add the {lang} captions ({e.code}): "
               f"{error_body(e)}")
         return False
-    except (urllib.error.URLError, OSError) as e:
+    except NETWORK_ERRORS as e:
         print(f"::warning::uploaded, but could not add the {lang} captions: {e}")
         return False
 

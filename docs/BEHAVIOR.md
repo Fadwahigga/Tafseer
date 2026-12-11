@@ -26,7 +26,7 @@ EveryAyah.com recitations, GitHub Actions. The channel accepts only about 11 to 
 per rolling 24 hours ("exceeded the number of videos"); the schedule uses 10.
 
 Where each series stands is never written here (it changes hourly). Read it from the
-state files in section 4 and from `ls episodes | tail`.
+state files in section 4 and from `ls episodes | sort -n | tail -1`.
 
 ## 2. Repo map
 
@@ -38,6 +38,8 @@ state files in section 4 and from `ls episodes | tail`.
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
 - `.github/workflows/` one workflow per playlist plus `scheduler.yml`
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
+- `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
+  (the log convention)
 - `docs/` change log, setup guide (`YOUTUBE_SETUP_AR.md`), channel identity HTML, 99 Names plan,
   `PLAYLIST_IDEAS.md` (ideas for further playlists)
 - Ignored by git: `drafts/` (fetched sources and hand-written lines), `out/` (renders), `.playwright-mcp/`
@@ -55,9 +57,14 @@ state files in section 4 and from `ls episodes | tail`.
 4. **`upload_youtube.py`** uploads, records `N videoId privacy` in the uploaded list, then
    sets thumbnail, captions and playlist (section 6).
 
-The pointer moves only in the last step, only after a real upload. A failed render or upload
-leaves the pointer where it was, so the next run retries the same item: nothing is skipped,
-but a lasting failure stalls that playlist until fixed.
+The pointer moves only in the last step, only after the upload step succeeded. A failed
+render or upload leaves the pointer where it was, so the next run retries the same item:
+nothing is skipped, but a lasting failure stalls that playlist until fixed.
+
+**Pausing uploads:** disable the workflow (Actions, the workflow, Disable workflow), not
+`UPLOAD_TO_YOUTUBE: "false"`. With the flag off a scheduled run renders but commits no state,
+so the scheduler sees the playlist still behind and starts it again every hour, all day,
+rendering the same item each time.
 
 ## 4. State files
 
@@ -70,8 +77,9 @@ but a lasting failure stalls that playlist until fixed.
 | `state/juz_amma_next.txt`, `state/juz_amma_uploaded.txt` | same for Juz Amma (uploaded list is created on first upload) | `juz_amma.yml` |
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
 
-The uploaded lists are the dedupe record: a key already listed is skipped (exit 0, run green).
-Clearing a line re-uploads that item and leaves a dead row in the playlist.
+The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
+(exit 0, run green), and a run with no number steps past listed items before rendering
+(section 6). Clearing a line re-uploads that item and leaves a dead row in the playlist.
 
 ## 5. The scheduler contract
 
@@ -79,16 +87,24 @@ Clearing a line re-uploads that item and leaves a dead row in the playlist.
 `GITHUB_TOKEN`) runs `run_if_behind WORKFLOW "SLOTS" "COMMIT PREFIX" LEFT` for each playlist:
 
 - `due` = number of slots (UTC `HHMM`) at or before now.
-- `done_today` = commits on `origin/main` since 00:00 UTC whose subject starts with the prefix.
-- `busy` = runs of that workflow not yet `completed`.
-- Starts the workflow once if `LEFT=yes`, `busy=0` and `done_today < due`.
+- `done_today` = commits among the newest 500 on `origin/main` whose own committer date (UTC)
+  is today and whose subject starts with the prefix. Each commit's date is read, not
+  `git log --since`, which stops at the first older commit: one commit with a skewed clock on
+  top would hide the day's commits and read 0.
+- `busy` = runs of that workflow, among its newest 10, not yet `completed`.
+- Starts the workflow once if `LEFT=yes`, `busy=0` and `done_today < due`. A failed `gh` call
+  warns and skips that playlist for the hour; the others still run.
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
-| `render.yml` | 0600 0900 1200 1500 1800 | 9, 12, 15, 18, 21 | `Update state after episode ` | `episodes/<next>.json` exists |
-| `names.yml` | 0730 1030 1330 | 10:30, 13:30, 16:30 | `Update names state after name ` | `names_next <= 99` |
-| `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | `duas_next <= 36` |
-| `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | `juz_amma_next <= 37` |
+| `render.yml` | 0600 0900 1200 1500 1800 | 9, 12, 15, 18, 21 | `Update state after episode ` | some episode from the pointer to the highest file is not in `state/uploaded.txt` |
+| `names.yml` | 0730 1030 1330 | 10:30, 13:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
+| `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
+| `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
+
+`LEFT` skips uploaded items (`items_left`) because the workflow does: if the only items left
+were uploaded ahead by hand, the run would end "done" without moving the pointer and the
+scheduler would start an empty run every hour.
 
 `surahs.yml` is not scheduled. Missed slots are made up later the same UTC day, never
 carried past midnight. Consequences:
@@ -96,6 +112,9 @@ carried past midnight. Consequences:
 - **Renaming a state commit message breaks scheduling**: the count stays at zero, so the
   scheduler starts that workflow every hour all day and runs into the channel cap.
 - A manual run that uploads also commits the prefix, so it uses up one of the day's slots.
+- The cap is per UTC day, not per rolling 24 hours: after an outage the scheduler can catch up
+  late in the day, and the next morning's slots may then pass the channel cap. Refused
+  uploads fail, keep their pointer and retry the next hour; nothing is skipped or doubled.
 - The `juz_amma.yml` line must ship together with `juz_amma.yml`, its data, scripts and
   `state/juz_amma_next.txt`; otherwise `gh run list --workflow juz_amma.yml` fails the step
   (it is the last call, so earlier starts are unaffected).
@@ -113,7 +132,10 @@ All five follow one pattern:
 - Checkout `github.ref_name` with `fetch-depth: 0`, so a queued run reads the latest state.
 - Python 3.12; apt via a cache action: ffmpeg, libraqm0, Noto fonts; `pip install -r requirements.txt` (only Pillow).
 - Pick: input number must be digits with no leading zero (`printf %03d` reads `010` as octal);
-  past the end with no input, names, duas and juz amma set `done=true` and exit 0, while
+  with no input, the pointer's item is taken and then any item already in the uploaded list
+  is stepped past (a hand run may have uploaded it; without this the uploader would skip it,
+  the run would still commit its state, and the scheduler would count that slot as done).
+  Past the end with no input, names, duas and juz amma set `done=true` and exit 0, while
   tafseer fails ("No episode file": add episodes); surahs has no pointer.
 - Gate (none for surahs, whose text is fetched once and committed), render, artifact (30 days;
   surahs 7), upload. Missing `YT_CLIENT_ID`,
@@ -121,8 +143,11 @@ All five follow one pattern:
   that was never uploaded.
 - Save state: bump the pointer only for a run started without a number that really uploaded;
   `git add state/`, commit, then up to 3 tries of `pull --rebase` and push, 15 s apart.
-- Issues: a failure opens or comments on `Scheduled run failed: <kind> N`; a later success
-  for that item closes it.
+- Issues: a failure opens or comments on `Scheduled run failed: <kind> N` (`episode`, `name`,
+  `dua`, `juz amma`; surahs uses one issue per item, `surahs <item>`, taken from the inputs so a
+  failed pick still names it); a later success for that item closes it.
+- `UPLOAD_TO_YOUTUBE: "false"` is a render-only switch for a manual run; see section 3 for why
+  it is not a way to pause the schedule.
 
 ## 7. `scripts/upload_youtube.py`
 
@@ -131,14 +156,22 @@ Usage `upload_youtube.py VIDEO META N`. Env: the three secrets, `YOUTUBE_PRIVACY
 `YOUTUBE_TAGS` (default `Quran,Tafsir`), `YOUTUBE_CHANNEL_URL`, `DRY_RUN=1` (prints the
 request body and exits 0 before any token use; no workflow sets it).
 
-Order: skip if `N` is in the uploaded list; read metadata (line 1 title, rest description);
+Order: an invalid `YOUTUBE_PRIVACY` or a missing video fails first; skip if `N` is in the
+uploaded list; read metadata (line 1 title, rest description);
 title over 100 chars becomes 97 plus "...", `<` and `>` stripped; description cut to 4900
 bytes; footer added (channel link, playlist link, "Previous episode" link from the uploaded
 list); tags = `YOUTUBE_TAGS` plus `<stem>_tags.txt`, deduplicated, about 480 chars; category
 27 (Education), `selfDeclaredMadeForKids: false`; refresh token; **duplicate-title check**
-against the channel's newest 100 uploads (a match is recorded instead of uploaded);
-resumable upload, 3 attempts, retried on 308, 408, 429, 5xx and network errors, checking
-the session between tries so nothing uploads twice; `record()`; then thumbnail
+against the channel's newest 100 uploads (a match is recorded instead of uploaded, and gets
+no thumbnail, captions or playlist insert: add those by hand; an API error in the check only
+warns and the upload goes ahead); resumable upload, 3 attempts 30 s then 60 s apart, retried
+on 308, 408, 429, 500, 502, 503, 504 and network errors (`NETWORK_ERRORS`: `URLError`,
+`OSError`, `http.client.HTTPException`). Between tries the session is asked what it holds:
+done (return the video), partial (resume from the reported byte), gone (404 or 410: new
+session) or unknown (the query failed: keep the session and ask again before sending
+anything, so a video that may have arrived is never sent twice; still unknown after the last
+try fails the run, and the next run's title check finds the video if it did arrive);
+`record()`; then thumbnail
 (`<stem>_thumb.jpg`, needs the phone-verified channel), captions (`<stem>.ar.srt`,
 `.en.srt`, needs `youtube.force-ssl`) and playlist insert, each only a warning on an API or
 network error: once `record()` has run, failing the run would leave the uploaded list
@@ -162,22 +195,24 @@ every source keeps a verbatim `excerpt`; cross-language lines are the channel's 
 **Adding episodes: only through the `episode-batch` skill** (thirty ayat per batch, Docker
 measurement before commit, the user pushes). The tools:
 
-- `scripts/batch_tools.py next` prints the next range and the exact commands, and lists
-  lines files written but not built.
+- `scripts/batch_tools.py next` (needs the API) prints the next range and the exact commands,
+  and lists lines files written but not built; after 114:6 it says the series is complete.
 - `scripts/make_episodes.py fetch S A B` writes `drafts/S_A.json` per ayah (Uthmani text,
   Saheeh International id 20, two tafsirs). A source under `MIN_SOURCE_CHARS = 90` is swapped
   for al-Muyassar; a 404 counts as empty; fewer than 2 usable sources exits. Re-running
   fetch **overwrites a draft**, including a hand-made al-Muyassar replacement.
 - Hand-written `drafts/S_A.lines.json`: two hooks, 3 to 5 lines, each with `source_ids` and
   `quotes` (exact passages).
-- `scripts/batch_tools.py dump / check / span` read sources and lint lines (hook 60 chars or
-  fewer, no em dash, no trailing period, row estimate at 67 Arabic chars per row).
+- `scripts/batch_tools.py dump / check / span` read sources and lint lines: `check` wants 3 to
+  5 lines, hooks of 60 chars or fewer with no em dash and no trailing period, no em dash in
+  lines, every quote verbatim, every source used, and the row estimate at 67 Arabic chars per row.
 - `make_episodes.py build S A B` checks every quote verbatim (diacritics and whitespace
   ignored), writes `episodes/NNN.json` with id = highest id plus 1, runs
   `check_sources.py`, deletes the file on failure. Ayat that already have an episode are
   skipped, so editing a lines file never changes a built episode: patch both.
-- `batch_tools.py review` (ids contiguous, verse order, titles) and `measure` (real fonts,
-  must run in Docker `python:3.12-bookworm` with libraqm0 and Noto fonts).
+- `batch_tools.py review` (ids contiguous, verse order, titles) and `measure` (draws every
+  line slide with the real fonts and fails any whose text ends below 880 px; must run in
+  Docker `python:3.12-bookworm` with libraqm0 and Noto fonts). Neither checks thumbnails.
 
 **Gate:** `scripts/check_sources.py FILE...` requires `id, ayahs, ayah_text_ar, title_ar,
 title_en, sources, summary`; `ayahs` like `2:255` or `2:255-257`; every source with
@@ -190,13 +225,16 @@ that it is verbatim (that happens only in `build`). `tests/fails_one_source.json
 Slides: title 3 s (silent); ayah slide (Arabic auto-sized 96 down to 40 px; if verse and
 translation do not fit, two slides, verse then translation; a verse too long even at 40 px
 overflows silently); one slide per summary line, `clamp(chars/14, 4, 14)` s, **no
-auto-fit**: `170 + ar_rows*96 + 80 + en_rows*58` must stay under 880 px (the credit line
-sits at 890), the same formula lives in `batch_tools.may_overlap` and `measure`; sources
+auto-fit**: text must end above 880 px (the credit line sits at 890); `batch_tools.may_overlap`
+estimates it as `170 + ar_rows*96 + 80 + en_rows*58` and `measure` checks it with real text; sources
 slide 7 s. Recitation is EveryAyah `Alafasy_128kbps`, from the ayah slide looping to the
 end with a 1.5 s fade; EveryAyah down means the render fails. ﷺ in a translation is drawn
 as "peace be upon him" (the English font has no glyph); never put ﷺ in an `en` string.
 Outputs: `episode_NNN.mp4`, `_metadata.txt`, `_thumb.jpg` (1280x720), `_tags.txt`,
-`.ar.srt`, `.en.srt`. Title: first of five forms that fits 100 chars. Description over
+`.ar.srt`, `.en.srt`, and a `frames_NNN/` work folder. Thumbnail: the Arabic hook at 100 px
+down to 56 px, at most 3 rows (balanced like the line slides), and small enough that its last
+row ends 16 px above the gold surah label. Needs ffmpeg and ffprobe; each EveryAyah file gets
+3 tries with a 60 s timeout. Title: first of five forms that fits 100 chars. Description over
 `MAX_DESCRIPTION_BYTES = 4600` drops the ayah text, then fails; 4600 leaves room for the
 uploader's footer under its 4900 cut. Fonts are resolved at import, so `import render`
 fails on a machine without Noto fonts.
@@ -212,42 +250,60 @@ occurs in an ayah), 22 `verb`, 5 `hadith` (not in the Quran). Plan and reviewer 
   `check_names.py`, deletes on failure. `fetch-audio` (manual) pulls Wikimedia Commons
   clips (CC BY-SA 4.0, 2 s between requests, our n maps to Commons n-1 up to 67, n from 68);
   name 1 uses a qurancdn word clip.
-- `scripts/check_names.py files... [--verify-text]`: id matches filename, kind rules,
-  hadith grading, word and character caps on the explanation, clip exists and is 0 to 8 s,
+- `scripts/check_names.py files... [--verify-text]` (needs ffprobe): id matches filename,
+  kind rules, hadith grading (`GRADE_RE`: Sahih, Hasan or Da'if, optionally a grader in
+  brackets made of capitalised names such as "al-Albani"; a lowercase note like "to confirm"
+  fails), word and character caps on the explanation, clip exists and is 0 to 8 s,
   title 100 chars, no trailing period, no em dash. `tests/fails_names.json` must fail.
 - `scripts/names_audio.py`: word position counts real words only (the API's own
-  position counts pause marks, 24 of 71 were 404).
+  position counts pause marks; per the 2026-12-09 change-log entry 24 of 71 clips were 404).
+  `download` gives each word clip and name 1's clip 3 tries.
 - `scripts/names_tools.py measure|review` (measure in Docker).
 - `scripts/render_names.py`: title (name clip, pause, slowed repeat), explanation, ayah with
-  word clip then Alafasy looping to the end (or a silent hadith slide), sources. Description
-  states `NAMES_VIDEO_LICENCE` (set to `CC BY-SA 4.0` in `names.yml`), max 4500 bytes.
+  word clip then Alafasy looping to the end (or a silent hadith slide), sources. Each clip is
+  downloaded once and reused for both the slide lengths and the track. Description states
+  `NAMES_VIDEO_LICENCE` (set to `CC BY-SA 4.0` in `names.yml`), max 4500 bytes;
+  `WORD_RECITER` (empty in `names.yml`) names the word-clip reciter in the credit. Outputs
+  `name_NNN.mp4`, `_metadata.txt`, `_thumb.jpg` (no captions, no tags file).
+- `make_names.py build` overwrites `names/NNN.json` (no skip), and every `fetch` (names, surahs,
+  duas, juz amma) overwrites its committed JSON, so hand edits there are lost; the Juz Amma
+  title spellings live in `COMMON_NAME_AR` for that reason.
 
 ## 10. Surahs, Duas, Juz Amma
 
 **Surahs** (manual). `scripts/make_surahs.py fetch|reciters`; `render_surahs.py ITEM ROUND
-OUT`, reciter = `reciters.json[(ROUND-1) % 32]`; titles say when the surah is read (`WHEN`
+OUT`, reciter = `reciters.json[(ROUND-1) % len(reciters)]` (32 today); titles say when the surah is read (`WHEN`
 table with hadith references). One video per surah (decided 2026-12-10): round 1 (Sudais)
 is live for all four. `surahs.yml` requires both `item` and `round`; there is no pointer
-file, so no run can upload a second video unless someone types a new round. Before adding a reciter, compare its
-`001001` file length (some include the Bismillah or isti'adha).
+file, so no run can upload a second video unless someone types a new round. There is no gate:
+before adding a reciter run `make_surahs.py reciters` and compare its `001001`, `018001` and
+`067001` file lengths with the others (some include the Bismillah or isti'adha).
 
 **Duas.** `scripts/make_duas.py fetch|check` (check is the gate: each label's letter
 skeleton must be in its ayah, every MP3 present). `render_duas.py N OUT`: videos 1 to 35 a
-title, the ayah slides recited 3 times, credits; video 36 all 38 ayat once with timestamps.
+title, the dua's ayah slides recited 3 times as a block, credits; video 36 all 38 ayat once,
+one timestamp per dua (35), the first at 0:00 covering the title. Renders stop unless there
+are exactly 35 duas.
 
 **Juz Amma.** Video n = surah 115 - n (An-Nas first, An-Naba
 37th), al-Husary `Husary_Muallim_128kbps` (each file ends with about 3 s for the learner to
 repeat). `make_juz_amma.py fetch|check` (check is the gate). Slides: title, Bismillah, each
-ayah 3 times with "Ayah k of n | Repetition r of 3", a silent "whole surah" slide,
-Bismillah, whole surah once, credits. One chapter per ayah, merged so none is under 10 s. No "for kids"
+ayah 3 times with "Ayah k of n  |  Repetition r of 3" in the corners, a silent "whole surah"
+slide, Bismillah, whole surah once, credits. One chapter per ayah, merged so none is under
+10 s. Renders stop unless there are exactly 37 surahs. No "for kids"
 wording anywhere (uploads are declared not made for kids). Titles use النبأ, الانفطار,
 الانشقاق; the ayah text is untouched. Al-Falaq 5 is read from `juz_amma/audio/113005.flac`
 (`REPAIRED` in `make_juz_amma.py`), not EveryAyah: every public copy of that file has two damaged
 frames, and the repaired copy rebuilds the lost 52 ms so the length matches.
 
-Both use `render_surahs.MAX_DESCRIPTION_BYTES` (4500). Titles stay under 100 characters by
-falling back through three forms (duas videos 1 to 35 and every Juz Amma video; duas video
-36 has one fixed title).
+Both import `render_surahs` (`MAX_DESCRIPTION_BYTES` 4500, `LOUDNORM`, `fetch_ayah_wavs`
+with its `download` retries, `seconds`), so a change there reaches three playlists. Titles stay at most 100 characters
+by falling back through three forms (duas videos 1 to 35 and every Juz Amma video; duas
+video 36 has one fixed title). Outputs `surah_<item>_<RRR>`, `dua_NNN`, `juz_amma_NNN`
+(`.mp4`, `_metadata.txt`, `_tags.txt`, `_thumb.jpg`). The surahs, duas and juz amma
+renderers, and `render_names.py`, take `--frames-only` (PNGs only, no audio, no network).
+The `check` gates count any network error as a missing file (`make_surahs.has_file`), so an
+EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 
 ## 11. Editorial and text rules
 
@@ -258,7 +314,8 @@ falling back through three forms (duas videos 1 to 35 and every Juz Amma video; 
 - Credit "Quran data provided by Quran Foundation." in every description (scripts do it).
 - Fonts: Noto Sans has no Arabic and no ﷺ; Noto Naskh Arabic has no `|`, `(` or `)`, so
   Arabic strings use commas.
-- YouTube drops all chapters of a video if any chapter is under 10 s.
+- YouTube shows chapters only when the first is at 0:00, there are at least 3, and none is
+  under 10 s; otherwise it drops them all.
 
 ## 12. Traps (do not break)
 
@@ -268,7 +325,8 @@ falling back through three forms (duas videos 1 to 35 and every Juz Amma video; 
    middle episode cannot be rebuilt by `build`. `batch_tools` parses ids from filenames,
    `make_episodes` from file contents: keep them equal.
 4. Slide geometry (880 px, 62/42 px fonts, 64 chars per English row) is shared by
-   `render.py`, `batch_tools.may_overlap` and `measure`; change all three or none.
+   `render.py`, the `batch_tools.may_overlap` estimate and the `measure` limit; change all
+   three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.
 6. Daily load is 10 of about 11 to 12 uploads; a new scheduled playlist or manual runs
    exhaust the cap, and refused uploads stall pointers until the window clears.
@@ -293,5 +351,7 @@ This file must describe the code as it is after every change. The rule:
   (a routine episode batch, for example), leave this file alone.
 - Fix a line in section 13 when its gap is closed, and add one when you find a new gap.
 - A Claude Code hook (`.claude/hooks/behavior-doc-reminder.sh`, set in
-  `.claude/settings.json`) reminds the agent of this rule after any edit to
-  `docs/change-log/`, and again at `git commit` when the change log is staged without this file.
+  `.claude/settings.json`, needs `jq`) reminds the agent of this rule after any Write or Edit
+  to `docs/change-log/`, and again at `git commit` when the change log is staged (or about
+  to be, through `git add` or `commit -a`) without this file. Edits made through the shell
+  are only caught at commit.

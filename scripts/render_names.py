@@ -29,8 +29,6 @@ import os
 import re
 import subprocess
 import sys
-import urllib.error
-import urllib.request
 
 from PIL import Image, ImageDraw, features
 
@@ -155,17 +153,6 @@ def probe_seconds(path):
     return float(out.stdout.strip())
 
 
-def download(url, path):
-    req = urllib.request.Request(url, headers={"User-Agent": names_audio.USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
-            f.write(r.read())
-    except (urllib.error.URLError, OSError) as e:
-        raise SystemExit(f"Could not download {url}: {e}")
-    if os.path.getsize(path) == 0:
-        raise SystemExit(f"Downloaded file is empty: {url}")
-
-
 def level(src, dst):
     """One format (44.1 kHz stereo WAV) and one loudness for any input clip.
 
@@ -193,14 +180,15 @@ def name_clip(ep, work):
             raise SystemExit(f"Name clip missing: {na['file']}")
     else:
         src = os.path.join(work, "name_src.mp3")
-        download(na["clip_url"], src)
+        names_audio.download(na["clip_url"], src)
     dst = os.path.join(work, "name.wav")
     return dst, level(src, dst)
 
 
-def build_audio(ep, work, title_sec, expl_sec, total_sec):
-    """Assemble the full track; returns (path, recitation seconds or 0, word seconds or 0)."""
-    name_wav, name_sec = name_clip(ep, work)
+def build_audio(ep, work, title_sec, expl_sec, total_sec, name_wav, rec_raw=None, word_raw=None):
+    """Assemble the full track from the clips main() already fetched (name_clip, the recitation
+    and the word clips; fetching them again would double the downloads and could fail the run
+    on the second try). Returns (path, recitation seconds or 0, word seconds or 0)."""
     inputs, filters, labels = [name_wav], [], []
     # name clip twice: normal, pause, slow
     filters.append(f"[0:a]asplit[n1][n2];[n2]atempo={SLOW_TEMPO}[slow];"
@@ -208,17 +196,15 @@ def build_audio(ep, work, title_sec, expl_sec, total_sec):
     labels.append("[name]")
     ayah_start = title_sec + expl_sec
     word_sec = rec_sec = 0.0
-    if ep.get("word_audio"):
-        raw, _ = names_audio.fetch_word_clips([w["url"] for w in ep["word_audio"]], work)
+    if word_raw:
         word_wav = os.path.join(work, "word.wav")
-        word_sec = level(raw, word_wav)
+        word_sec = level(word_raw, word_wav)
         inputs.append(word_wav)
         filters.append(f"[{len(inputs) - 1}:a]adelay=delays={int(ayah_start * 1000)}:all=1[word]")
         labels.append("[word]")
-    if ep.get("ayahs"):
-        raw, _ = R.fetch_recitation(ep["ayahs"], work)
+    if rec_raw:
         rec_wav = os.path.join(work, "recitation.wav")
-        rec_sec = level(raw, rec_wav)
+        rec_sec = level(rec_raw, rec_wav)
         inputs.append(rec_wav)
         start = ayah_start + (word_sec + PAUSE_SEC if word_sec else 0.0)
         filters.append(f"[{len(inputs) - 1}:a]apad=pad_dur=1,aloop=loop=-1:size=2147483647,"
@@ -233,7 +219,7 @@ def build_audio(ep, work, title_sec, expl_sec, total_sec):
         cmd += ["-i", p]
     cmd += ["-filter_complex", ";".join(filters), "-map", "[a]", out]
     subprocess.run(cmd, check=True)
-    return out, rec_sec, word_sec, name_sec
+    return out, rec_sec, word_sec
 
 
 def title_seconds(name_sec):
@@ -359,6 +345,7 @@ def main():
     name_wav, name_sec = name_clip(ep, work)
     title_sec = title_seconds(name_sec)
     durations = {"title": title_sec, "explanation": expl_sec, "sources": 7.0}
+    rec_raw = word_raw = None
     if ep.get("ayahs"):
         # the recitation length is only known after download; fetch it now for the slide length
         rec_raw, rec_sec = R.fetch_recitation(ep["ayahs"], work)
@@ -382,7 +369,7 @@ def main():
     with open(list_path, "w") as f:
         f.write("\n".join(concat))
 
-    track, _, _, _ = build_audio(ep, work, title_sec, expl_sec, total_sec)
+    track, _, _ = build_audio(ep, work, title_sec, expl_sec, total_sec, name_wav, rec_raw, word_raw)
     mp4 = os.path.join(out_dir, f"name_{name}.mp4")
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", list_path, "-i", track,

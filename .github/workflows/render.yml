@@ -75,6 +75,12 @@ jobs:
           case "$N" in
             ""|*[!0-9]*|0*) echo "Episode number must be a whole number from 1 (no leading zero), got '$N'." >&2; exit 1 ;;
           esac
+          # A run that takes the next item steps past any already uploaded by a hand run: otherwise
+          # the uploader skips it, this run still commits its state, and the scheduler counts that
+          # skip as the slot's upload, so nothing new goes up.
+          if [ -z "$INPUT_EPISODE" ]; then
+            while [ -f "state/uploaded.txt" ] && grep -q "^$N " "state/uploaded.txt"; do N=$((N + 1)); done
+          fi
           F="$(printf 'episodes/%03d.json' "$N")"
           if [ ! -f "$F" ]; then
             echo "No episode file $F. Add more episodes to the repo." >&2

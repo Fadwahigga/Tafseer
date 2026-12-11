@@ -23,7 +23,7 @@ case "$event" in
     staged=$(git -C "${dir:-.}" diff --cached --name-only 2>/dev/null)
     # The hook runs before the command, so files a "git add ... && git commit" or "commit -a"
     # would stage are not staged yet: count every changed file then (a reminder may be spare).
-    if [[ "$cmd" == *"git add"* || "$cmd" =~ commit\ +(-[a-zA-Z]*a|--all) ]]; then
+    if [[ "$cmd" == *"git add"* || "$cmd" =~ commit.*\ (-[a-zA-Z]*a[a-zA-Z]*|--all)(\ |$) ]]; then
       staged+=$'\n'$(git -C "${dir:-.}" status --porcelain 2>/dev/null | cut -c4-)
     fi
     grep -q '^docs/change-log/20' <<<"$staged" && ! grep -qx 'docs/BEHAVIOR.md' <<<"$staged" && remind PreToolUse

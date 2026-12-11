@@ -9,6 +9,7 @@ second pause between repeats, until the video ends; only the title slide is sile
 
 Usage: python scripts/render.py episodes/001.json out/
 """
+import http.client
 import json
 import os
 import subprocess
@@ -260,7 +261,7 @@ def download(url, path):
             if os.path.getsize(path) > 0:
                 return
             err = "empty file"
-        except (urllib.error.URLError, OSError) as e:
+        except (urllib.error.URLError, OSError, http.client.HTTPException) as e:
             err = e
         if attempt < DOWNLOAD_ATTEMPTS:
             time.sleep(5 * attempt)
@@ -315,21 +316,26 @@ def thumbnail(ep):
     right = TH_W - 250
     max_w = right - 90
     hook = ep["title_ar"].split(" | ")[0]  # the Arabic hook without the "| تفسير ... (n)" suffix
+    n = ep["ayahs"].split(":")[-1]
+    label_ar = f"سورة {ep['surah_name_ar']}، الآية {n}"
+    label_top = TH_H - 230 + d.textbbox((0, 0), label_ar, font=font(AR_FONT, 56), direction="rtl", language="ar")[1]
     for size in range(100, 55, -4):
-        lines = wrap_arabic(d, hook, font(AR_FONT, size), max_w)
-        if len(lines) <= 3:
+        fnt = font(AR_FONT, size)
+        lines = balanced(lambda w: wrap_arabic(d, hook, fnt, w), max_w, 20, max_w // 2)
+        # at most 3 rows, and the last row's glyphs clear the gold surah label under them
+        # (3 rows at 100 px reached into the label on 254 episodes)
+        bottom = 96 + (len(lines) - 1) * int(size * 1.5) + d.textbbox(
+            (0, 0), lines[-1], font=fnt, direction="rtl", language="ar")[3]
+        if len(lines) <= 3 and bottom <= label_top - 16:
             break
-    fnt = font(AR_FONT, size)
     y = 96
     for line in lines:
         w = d.textlength(line, font=fnt, direction="rtl", language="ar")
         d.text((right - w, y), line, font=fnt, fill=WHITE, direction="rtl", language="ar")
         y += int(size * 1.5)
-    n = ep["ayahs"].split(":")[-1]
     fnt = font(AR_FONT, 56)
-    label = f"سورة {ep['surah_name_ar']}، الآية {n}"
-    w = d.textlength(label, font=fnt, direction="rtl", language="ar")
-    d.text((right - w, TH_H - 230), label, font=fnt, fill=GOLD, direction="rtl", language="ar")
+    w = d.textlength(label_ar, font=fnt, direction="rtl", language="ar")
+    d.text((right - w, TH_H - 230), label_ar, font=fnt, fill=GOLD, direction="rtl", language="ar")
     fnt = font(EN_FONT, 40)
     label = f"{ep['surah_name_en']} {ep['ayahs']}"
     d.text((right - d.textlength(label, font=fnt), TH_H - 140), label, font=fnt, fill=MUTED)

@@ -51,6 +51,9 @@ def cmd_next():
     s, a = ayah_of(eps[last_id])
     count = M.get(f"/chapters/{s}")["chapter"]["verses_count"]
     print(f"episodes: {len(eps)} (ids 1 to {last_id}), last ayah {s}:{a}, surah {s} has {count} ayat")
+    if a >= count and s == 114:
+        print("the series is complete: the last episode is the last ayah of the Quran")
+        return
     if a >= count:
         s, a, count = s + 1, 0, M.get(f"/chapters/{s + 1}")["chapter"]["verses_count"]
     first, last = a + 1, min(a + BATCH, count)

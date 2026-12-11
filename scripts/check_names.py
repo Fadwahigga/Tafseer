@@ -39,7 +39,10 @@ AYAH_RE = re.compile(r"^\d{1,3}:\d{1,3}$")
 # A grade, optionally with the grader in brackets ("Da'if (al-Albani)"). The bracket may hold
 # names only: a reviewer's note such as "grade to confirm on sunnah.com" must not pass, because
 # the grade is printed on the sources slide.
-GRADE_RE = re.compile(r"^(Sahih|Hasan|Da'if)( \([A-Za-z' .,\-]{1,40}\))?$")
+# Each word a capitalised name, optionally with an article ("al-Albani", "Ibn Hajar", "Shu'ayb
+# al-Arna'ut"), words joined by a space or ", ". Lowercase words ("to confirm") fail.
+_GRADER = r"(?:[a-z]{2,3}-)?[A-Z][A-Za-z']+"
+GRADE_RE = re.compile(rf"^(Sahih|Hasan|Da'if)( \({_GRADER}(?:,? {_GRADER})*\))?$")
 NOTES = ("name", "verb", "hadith")
 HADITH_FIELDS = ("collection", "number", "grade", "text_ar", "text_en", "url")
 AUDIO_FIELDS = ("kind", "author", "licence", "url")

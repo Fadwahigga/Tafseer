@@ -14,6 +14,7 @@ slide timings are exact sample counts and do not drift over the 110 ayat of al-K
 Usage: python scripts/render_surahs.py ITEM ROUND OUT_DIR      (ITEM: kahf, mulk, kursi, baqarah_end)
        python scripts/render_surahs.py ITEM ROUND OUT_DIR --frames-only   (no audio, no network)
 """
+import http.client
 import json
 import os
 import subprocess
@@ -190,7 +191,7 @@ def download(url, path):
             if os.path.getsize(path) > 0:
                 return
             err = "empty file"
-        except (urllib.error.URLError, OSError) as e:
+        except (urllib.error.URLError, OSError, http.client.HTTPException) as e:
             err = e
         if attempt < DOWNLOAD_ATTEMPTS:
             time.sleep(5 * attempt)

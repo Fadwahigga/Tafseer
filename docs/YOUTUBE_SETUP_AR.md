@@ -56,10 +56,10 @@ YOUTUBE_PRIVACY: "public"
 ```
 (نفس الأسرار الثلاثة تخدم كل الـ workflows الخمسة: `render.yml` و`names.yml` و`surahs.yml` و`duas.yml` و`juz_amma.yml`، ولكل واحد منها سطر `YOUTUBE_PRIVACY` و`UPLOAD_TO_YOUTUBE` خاص فيه في أعلاه.)
 القيم الممكنة: `public` (علني)، `unlisted` (غير مدرج)، `private` (خاص). غيّريه من هنا متى تبين.
-وللإيقاف المؤقت للرفع فقط: `UPLOAD_TO_YOUTUBE: "false"` (يبقى الرندر شغال والفيديو يتحمل من Artifacts).
+وللإيقاف المؤقت: من **Actions** اختاري الـ workflow ثم **Disable workflow** (وارجعي فعّليه بعدين). لا تستخدمين `UPLOAD_TO_YOUTUBE: "false"` للإيقاف: التشغيل المجدول وقتها يسوي رندر بدون ما يحفظ الحالة، فالمجدول يعيد تشغيله كل ساعة على نفس الحلقة. هذا الخيار فقط لتشغيل يدوي تبين منه الفيديو في Artifacts بدون رفع.
 
 ## الخطوة 9: تجربة أولى
-1. **Actions** ثم **Render and upload daily episode** ثم **Run workflow**، وفي خانة episode اكتبي 1.
+1. **Actions** ثم **Render and upload daily episode** ثم **Run workflow**، وخلي خانة episode فاضية عشان ياخذ الحلقة التالية من `state/next_episode.txt`. (رقم موجود في `state/uploaded.txt` ما ينرفع مرة ثانية: التشغيل ينجح بدون رفع.)
 2. تأكدي أن كل الخطوات خضراء، وأن الفيديو ظهر في YouTube Studio.
 3. نصيحة: أول تجربة غيّري `YOUTUBE_PRIVACY` إلى `private` أو `unlisted` عشان تتأكدين من شكل الفيديو، ثم رجّعيها `public`.
 
@@ -69,5 +69,5 @@ YOUTUBE_PRIVACY: "public"
 - لو فشلت خطوة الرفع برسالة `invalid_grant`: انتهى الـ token أو انلغى الوصول. كرري الخطوة 6 وحدّثي السر `YT_REFRESH_TOKEN`.
 - لو فشل التشغيل برسالة "a YouTube secret is missing": الأسرار ما انحفظت بالأسماء الصحيحة.
 - الفحص (check_sources) يعمل قبل الرندر والرفع. إذا فشل (أقل من مصدرين مثلاً)، ما ينرفع شي.
-- لو فشل تشغيل مجدول لأي سبب: المؤشر (`state/next_episode.txt` أو `state/names_next.txt`) ما يتحرك، فتشغيل المجدول (`scheduler.yml`، كل ساعة) التالي يعيد نفس الحلقة. المجدول يشغّله كل ساعة (الدقيقة 7) job في cron-job.org اسمه "Tafseer scheduler" بتوكن GitHub من نوع fine-grained (هذا المستودع فقط، صلاحية Actions: Read and write) ينتهي في 2027-12-10؛ قبلها جدّدي التوكن وحطّي الجديد في الـ header `Authorization` في نفس الـ job. مؤقّت GitHub نفسه باقٍ احتياطًا، وما تنفوّت أي حلقة. الرفع نفسه يعاد حتى ثلاث مرات عند أخطاء الشبكة أو أخطاء YouTube المؤقتة. وكل فشل يفتح issue في GitHub بعنوان "Scheduled run failed: episode N" ويقفل نفسه لما تنجح الحلقة.
+- لو فشل تشغيل مجدول لأي سبب: المؤشر (`state/next_episode.txt` أو `names_next.txt` أو `duas_next.txt` أو `juz_amma_next.txt`) ما يتحرك، فتشغيل المجدول (`scheduler.yml`، كل ساعة) التالي يعيد نفس الحلقة. المجدول يشغّله كل ساعة (الدقيقة 7) job في cron-job.org اسمه "Tafseer scheduler" بتوكن GitHub من نوع fine-grained (هذا المستودع فقط، صلاحية Actions: Read and write) ينتهي في 2027-12-10؛ قبلها جدّدي التوكن وحطّي الجديد في الـ header `Authorization` في نفس الـ job. مؤقّت GitHub نفسه باقٍ احتياطًا، وما تنفوّت أي حلقة. الرفع نفسه يعاد حتى ثلاث مرات عند أخطاء الشبكة أو أخطاء YouTube المؤقتة. وكل فشل يفتح issue في GitHub بعنوان "Scheduled run failed: episode N" (أو name N أو dua N أو juz amma N أو surahs <item>) ويقفل نفسه لما تنجح الحلقة.
 - المحتوى ما ينراجع قبل الرفع في الوضع العلني. لو تبين مراجعة قبل النشر، خلي الخصوصية `private` وانشريه يدوياً من YouTube Studio.
