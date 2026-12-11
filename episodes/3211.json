@@ -1,0 +1,67 @@
+{
+  "id": 3211,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:52",
+  "ayah_text_ar": "فَتِلْكَ بُيُوتُهُمْ خَاوِيَةًۢ بِمَا ظَلَمُوٓا۟ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّقَوْمٍ يَعْلَمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:52, retrieved 2026-12-11.",
+  "translation_en": "So those are their houses, desolate because of the wrong they had done. Indeed in that is a sign for people who know.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتلك بيوتهم خاوية | تفسير النمل (52)",
+  "title_en": "Their houses lie desolate | Tafsir of An-Naml (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "قد تهدمت جدرانها على سقوفها وأوحشت من ساكنيها ... أي هذا عاقبة ظلمهم وشركهم بالله وبغيهم في الأرض ... ويعلمون أن عاقبة الظلم الدمار والهلاك وأن عاقبة الإيمان والعدل النجاة والفوز"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:48, 27:49, 27:50, 27:51, 27:52, 27:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "These are their houses in utter ruin,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فتلك بيوتهم خاوية: تهدمت جدرانها على سقوفها، وأوحشت من ساكنيها",
+      "en": "Those are their houses, desolate: walls fallen on their roofs, empty of their dwellers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بما ظلموا: عاقبة ظلمهم وشركهم وبغيهم",
+      "en": "For the wrong they did: the outcome of their injustice, idolatry and transgression",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن في ذلك لآية لقوم يعلمون: أن عاقبة الظلم الدمار، وعاقبة الإيمان والعدل النجاة",
+      "en": "In that is a sign for people who know: the end of injustice is ruin, and of faith and justice, salvation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي خالية",
+      "en": "Ibn Kathir: that is, deserted",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

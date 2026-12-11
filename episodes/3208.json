@@ -1,0 +1,60 @@
+{
+  "id": 3208,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:49",
+  "ayah_text_ar": "قَالُوا۟ تَقَاسَمُوا۟ بِٱللَّهِ لَنُبَيِّتَنَّهُۥ وَأَهْلَهُۥ ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِۦ مَا شَهِدْنَا مَهْلِكَ أَهْلِهِۦ وَإِنَّا لَصَـٰدِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:49, retrieved 2026-12-11.",
+  "translation_en": "They said, \"Take a mutual oath by Allāh that we will kill him by night, he and his family. Then we will say to his executor, 'We did not witness the destruction of his family, and indeed, we are truthful.'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لنبيتنه وأهله | تفسير النمل (49)",
+  "title_en": "We will attack him by night | Tafsir of An-Naml (49)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:49/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:49",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي نأتيه ليلا هو وأهله فلنقتلنهم ... ننكر ذلك وننفيه ونحلف"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:49/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:48, 27:49, 27:50, 27:51, 27:52, 27:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "They took a mutual oath pledging to kill him, but before they could reach him, they and their people were all destroyed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا تقاسموا بالله لنبيتنه وأهله: نأتيه ليلا فنقتله هو وأهله",
+      "en": "They said: swear by Allah we will attack him and his family by night; come at night and kill him and his family",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم لنقولن لوليه ما شهدنا مهلك أهله: ننكر ذلك ونحلف إنا لصادقون",
+      "en": "Then we will tell his heir: we did not witness his family's death; we will deny it and swear we are truthful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: تقاسموا على قتله، فلم يصلوا إليه حتى هلكوا وقومهم أجمعون",
+      "en": "Mujahid said: they swore to kill him, but before they reached him they and their people were all destroyed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

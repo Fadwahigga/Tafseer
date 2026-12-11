@@ -1,0 +1,67 @@
+{
+  "id": 3221,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:62",
+  "ayah_text_ar": "أَمَّن يُجِيبُ ٱلْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ ٱلسُّوٓءَ وَيَجْعَلُكُمْ خُلَفَآءَ ٱلْأَرْضِ ۗ أَءِلَـٰهٌ مَّعَ ٱللَّهِ ۚ قَلِيلًا مَّا تَذَكَّرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:62, retrieved 2026-12-11.",
+  "translation_en": "Is He [not best] who responds to the desperate one when he calls upon Him and removes evil and makes you inheritors of the earth? Is there a deity with Allāh? Little do you remember.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أمن يجيب المضطر إذا دعاه | تفسير النمل (62)",
+  "title_en": "Who answers the desperate | Tafsir of An-Naml (62)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:62/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هل يجيب المضطرب الذي أقلقته الكروب ... إلا الله وحده؟ ... ومن يكشف السوء أي: البلاء والشر والنقمة إلا الله وحده؟ ... ولهذا كانوا إذا مسهم الضر دعوا الله مخلصين له الدين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:62/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:62",
+      "retrieved": "2026-12-11",
+      "excerpt": "Who is the only One to Whom the person in desperate need turns,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمن يجيب المضطر إذا دعاه: الذي أقلقته الكروب واضطر للخلاص، إلا الله وحده",
+      "en": "Who answers the desperate when he calls: the one troubled by distress and in need of rescue, but Allah alone",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويكشف السوء: البلاء والشر والنقمة، ويجعلكم خلفاء الأرض",
+      "en": "And removes the evil: affliction, harm and punishment, and makes you successors on earth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو الذي يلجأ إليه المضطرون، ولا يكشف الضر إلا هو",
+      "en": "Ibn Kathir: He alone is the One the desperate turn to, and none but He relieves harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولهذا كانوا إذا مسهم الضر دعوا الله مخلصين، قليلا ما تذكرون",
+      "en": "That is why, when harm touched them, they called on Allah sincerely; little do you remember",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

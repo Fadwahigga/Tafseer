@@ -1,0 +1,67 @@
+{
+  "id": 3203,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:44",
+  "ayah_text_ar": "قِيلَ لَهَا ٱدْخُلِى ٱلصَّرْحَ ۖ فَلَمَّا رَأَتْهُ حَسِبَتْهُ لُجَّةً وَكَشَفَتْ عَن سَاقَيْهَا ۚ قَالَ إِنَّهُۥ صَرْحٌ مُّمَرَّدٌ مِّن قَوَارِيرَ ۗ قَالَتْ رَبِّ إِنِّى ظَلَمْتُ نَفْسِى وَأَسْلَمْتُ مَعَ سُلَيْمَـٰنَ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:44, retrieved 2026-12-11.",
+  "translation_en": "She was told, \"Enter the palace.\" But when she saw it, she thought it was a body of water and uncovered her shins [to wade through]. He said, \"Indeed, it is a palace [whose floor is] made smooth with glass.\" She said, \"My Lord, indeed I have wronged myself, and I submit with Solomon to Allāh, Lord of the worlds.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأسلمت مع سليمان لله رب العالمين | تفسير النمل (44)",
+  "title_en": "I submit with Sulayman to Allah | Tafsir of An-Naml (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "لأن القوارير شفافة، يرى الماء الذي تحتها ... تابت ورجعت عن كفرها ... فالحزم كل الحزم، الإعراض عنها وعدم إدخالها في التفاسير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:41, 27:42, 27:43, 27:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "in order to show her the greatness of his authority and power."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قيل لها ادخلي الصرح فلما رأته حسبته لجة: لأن القوارير شفافة يرى الماء تحتها",
+      "en": "She was told: enter the palace; seeing it, she thought it deep water, for the glass was clear and water showed beneath",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال إنه صرح ممرد من قوارير: ابن كثير: قصر عظيم من زجاج، ليريها عظمة سلطانه",
+      "en": "He said: it is a palace made smooth with glass; Ibn Kathir said, a great glass palace, to show her the greatness of his rule",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالت رب إني ظلمت نفسي وأسلمت مع سليمان لله رب العالمين: تابت ورجعت عن كفرها",
+      "en": "She said: my Lord, I have wronged myself, and I submit with Sulayman to Allah, Lord of the worlds; she repented and left her disbelief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال السعدي: وما عدا ذلك من القصص الإسرائيلية لا يتعلق بالتفسير، فالحزم الإعراض عنها",
+      "en": "Al Sa'di said: other Israelite stories beyond this have no place in tafsir; prudence is to leave them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

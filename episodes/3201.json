@@ -1,0 +1,60 @@
+{
+  "id": 3201,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:42",
+  "ayah_text_ar": "فَلَمَّا جَآءَتْ قِيلَ أَهَـٰكَذَا عَرْشُكِ ۖ قَالَتْ كَأَنَّهُۥ هُوَ ۚ وَأُوتِينَا ٱلْعِلْمَ مِن قَبْلِهَا وَكُنَّا مُسْلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:42, retrieved 2026-12-11.",
+  "translation_en": "So when she arrived, it was said [to her], \"Is your throne like this?\" She said, \"[It is] as though it was it.\" [Solomon said], \"And we were given knowledge before her, and we have been Muslims [in submission to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قالت كأنه هو | تفسير النمل (42)",
+  "title_en": "She said: it is as if it were it | Tafsir of An-Naml (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذا من ذكائها وفطنتها لم تقل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:41, 27:42, 27:43, 27:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the ultimate in intelligence and strong resolve. ... This was spoken by Sulayman."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلما جاءت قيل أهكذا عرشك قالت كأنه هو: من ذكائها، لم تقل هو لتغييره، ولم تنف لأنها عرفته",
+      "en": "When she came, she was asked: is your throne like this? She said: it is as if it were it; clever, not saying it is, as it was changed, nor denying it, as she knew it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وهذا غاية في الذكاء والحزم",
+      "en": "Ibn Kathir: this is the height of intelligence and firm resolve",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأوتينا العلم من قبلها وكنا مسلمين: قال مجاهد: هذا من قول سليمان",
+      "en": "We were given knowledge before her and had submitted: Mujahid said, these are Sulayman's words",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

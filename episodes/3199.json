@@ -1,0 +1,68 @@
+{
+  "id": 3199,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:40",
+  "ayah_text_ar": "قَالَ ٱلَّذِى عِندَهُۥ عِلْمٌ مِّنَ ٱلْكِتَـٰبِ أَنَا۠ ءَاتِيكَ بِهِۦ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ۚ فَلَمَّا رَءَاهُ مُسْتَقِرًّا عِندَهُۥ قَالَ هَـٰذَا مِن فَضْلِ رَبِّى لِيَبْلُوَنِىٓ ءَأَشْكُرُ أَمْ أَكْفُرُ ۖ وَمَن شَكَرَ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ رَبِّى غَنِىٌّ كَرِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:40, retrieved 2026-12-11.",
+  "translation_en": "Said one who had knowledge from the Scripture, \"I will bring it to you before your glance returns to you.\" And when [Solomon] saw it placed before him, he said, \"This is from the favor of my Lord to test me whether I will be grateful or ungrateful. And whoever is grateful - his gratitude is only for [the benefit of] himself. And whoever is ungrateful - then indeed, my Lord is Free of need and Generous.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قبل أن يرتد إليك طرفك | تفسير النمل (40)",
+  "title_en": "Before your glance returns | Tafsir of An-Naml (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "فالله أعلم هل هذا المراد ... حمد الله تعالى على إقداره وملكه وتيسير الأمور له ... فلم يغتر عليه السلام بملكه وسلطانه وقدرته كما هو دأب الملوك الجاهلين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:38, 27:39, 27:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "This was Asif, the scribe of Sulayman. ... He has no need of His servants or their worship."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال الذي عنده علم من الكتاب: قال ابن عباس: هو آصف كاتب سليمان، وقال السعدي: والله أعلم",
+      "en": "One who had knowledge of the Book said: Ibn Abbas said, Asif, Sulayman's scribe; al Sa'di adds, and Allah knows best",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أنا آتيك به قبل أن يرتد إليك طرفك، فلما رآه مستقرا عنده حمد الله",
+      "en": "I will bring it before your glance returns; when he saw it settled before him, he praised Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال هذا من فضل ربي ليبلوني أأشكر أم أكفر: فلم يغتر بملكه كدأب الملوك الجاهلين",
+      "en": "He said: this is from my Lord's favour, to test whether I am grateful or not; he was not deluded by his power as ignorant kings are",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن كفر فإن ربي غني كريم: غني عن عباده وعبادتهم",
+      "en": "And whoever is ungrateful, my Lord is Free of need and Generous: needing neither His servants nor their worship",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

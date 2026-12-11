@@ -1,0 +1,67 @@
+{
+  "id": 3222,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:63",
+  "ayah_text_ar": "أَمَّن يَهْدِيكُمْ فِى ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ وَمَن يُرْسِلُ ٱلرِّيَـٰحَ بُشْرًۢا بَيْنَ يَدَىْ رَحْمَتِهِۦٓ ۗ أَءِلَـٰهٌ مَّعَ ٱللَّهِ ۚ تَعَـٰلَى ٱللَّهُ عَمَّا يُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:63, retrieved 2026-12-11.",
+  "translation_en": "Is He [not best] who guides you through the darknesses of the land and sea and who sends the winds as good tidings before His mercy? Is there a deity with Allāh? High is Allāh above whatever they associate with Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أمن يهديكم في ظلمات البر والبحر | تفسير النمل (63)",
+  "title_en": "Who guides you in the darkness | Tafsir of An-Naml (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "حيث لا دليل ولا معلم يرى ... فيرسلها فتثير السحاب ثم تؤلفه ثم تجمعه ثم تلقحه ثم تدره ... تعاظم وتنزه وتقدس عن شركهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "by means of what He has created of heavenly and earthly signposts."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمن يهديكم في ظلمات البر والبحر: حيث لا دليل ولا معلم يرى",
+      "en": "Who guides you through the darkness of land and sea: where there is no guide or landmark to see",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بما خلق من الدلائل السماوية والأرضية، وبالنجم هم يهتدون",
+      "en": "Ibn Kathir: by the signposts He created in sky and earth; and by the stars they find their way",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن يرسل الرياح بشرا بين يدي رحمته: فتثير السحاب ثم تجمعه ثم تدره",
+      "en": "Who sends the winds as good news before His mercy: stirring the clouds, gathering them, then bringing rain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أإله مع الله تعالى الله عما يشركون: تنزه عن شركهم وتسويتهم به غيره",
+      "en": "Is there a god with Allah? Exalted is Allah above what they associate: far above their idolatry",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

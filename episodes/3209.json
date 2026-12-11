@@ -1,0 +1,60 @@
+{
+  "id": 3209,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:50",
+  "ayah_text_ar": "وَمَكَرُوا۟ مَكْرًا وَمَكَرْنَا مَكْرًا وَهُمْ لَا يَشْعُرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:50, retrieved 2026-12-11.",
+  "translation_en": "And they planned a plan, and We planned a plan, while they perceived not.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومكروا مكرا ومكرنا مكرا | تفسير النمل (50)",
+  "title_en": "They plotted, and We planned | Tafsir of An-Naml (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "دبروا أمرهم على قتل صالح وأهله على وجه الخفية حتى من قومهم ... بنصر نبينا صالح عليه السلام وتيسير أمره وإهلاك قومه المكذبين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:48, 27:49, 27:50, 27:51, 27:52, 27:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "But Allah planned against them and caused their plot to backfire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومكروا مكرا: دبروا قتل صالح وأهله خفية حتى من قومهم",
+      "en": "They plotted a plot: planning to kill Salih and his family in secret, even from their own people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومكرنا مكرا: بنصر صالح وإهلاك قومه المكذبين، وهم لا يشعرون",
+      "en": "And We planned a plan: to help Salih and destroy his denying people, while they did not perceive",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فمكر الله بهم وجعل كيدهم في نحورهم",
+      "en": "Ibn Kathir: Allah planned against them and turned their plot back on them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

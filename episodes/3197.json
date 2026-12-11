@@ -1,0 +1,60 @@
+{
+  "id": 3197,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:38",
+  "ayah_text_ar": "قَالَ يَـٰٓأَيُّهَا ٱلْمَلَؤُا۟ أَيُّكُمْ يَأْتِينِى بِعَرْشِهَا قَبْلَ أَن يَأْتُونِى مُسْلِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:38, retrieved 2026-12-11.",
+  "translation_en": "[Solomon] said, \"O assembly [of jinn], which of you will bring me her throne before they come to me in submission?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيكم يأتيني بعرشها | تفسير النمل (38)",
+  "title_en": "Who will bring me her throne | Tafsir of An-Naml (38)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:38/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:38",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقال لمن حضره من الجن والإنس ... أي: لأجل أن نتصرف فيه قبل أن يسلموا فتكون أموالهم محترمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:38, 27:39, 27:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "so that this would furnish proof of his prophethood before Bilqis and her people,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال يا أيها الملأ أيكم يأتيني بعرشها قبل أن يأتوني مسلمين",
+      "en": "He said: O assembly, which of you will bring me her throne before they come to me in submission",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال السعدي: لأجل أن يتصرف فيه قبل أن يسلموا، فتكون أموالهم محترمة",
+      "en": "Al Sa'di said: so as to deal with it before they submit, after which their property would be protected",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقال ابن كثير: أراد أن يظهر عظمة ما آتاه الله، حجة على نبوته عندها وعند قومها",
+      "en": "Ibn Kathir said: he wanted to show the greatness of what Allah gave him, as proof of his prophethood to her and her people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

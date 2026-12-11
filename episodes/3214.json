@@ -1,0 +1,60 @@
+{
+  "id": 3214,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:55",
+  "ayah_text_ar": "أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ تَجْهَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:55, retrieved 2026-12-11.",
+  "translation_en": "Do you indeed approach men with desire instead of women? Rather, you are a people behaving ignorantly.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل أنتم قوم تجهلون | تفسير النمل (55)",
+  "title_en": "You are an ignorant people | Tafsir of An-Naml (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتركتم ما خلق الله لكم من النساء ... فاستحسنتم القبيح واستقبحتم الحسن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:54, 27:55, 27:56, 27:57, 27:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "you do not know anything of what is natural or what is prescribed by Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أئنكم لتأتون الرجال شهوة من دون النساء: وتركتم ما خلق الله لكم",
+      "en": "Do you approach men with desire instead of women, leaving what Allah created for you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فانقلب عليكم الأمر، فاستحسنتم القبيح واستقبحتم الحسن",
+      "en": "Things were turned upside down for you: you found the foul good and the good foul",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل أنتم قوم تجهلون: ابن كثير: لا تعرفون شيئا من الفطرة ولا من الشرع",
+      "en": "Rather you are an ignorant people: Ibn Kathir said, knowing nothing of natural disposition or Allah's law",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

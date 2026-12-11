@@ -1,0 +1,60 @@
+{
+  "id": 3196,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:37",
+  "ayah_text_ar": "ٱرْجِعْ إِلَيْهِمْ فَلَنَأْتِيَنَّهُم بِجُنُودٍ لَّا قِبَلَ لَهُم بِهَا وَلَنُخْرِجَنَّهُم مِّنْهَآ أَذِلَّةً وَهُمْ صَـٰغِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:37, retrieved 2026-12-11.",
+  "translation_en": "Return to them, for we will surely come to them with soldiers that they will be powerless to encounter, and we will surely expel them therefrom in humiliation, and they will be debased.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلنأتينهم بجنود لا قبل لهم بها | تفسير النمل (37)",
+  "title_en": "Armies they cannot face | Tafsir of An-Naml (37)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:37/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا طاقة لهم بِهَا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:36, 27:37",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, humiliated and expelled. ... she and her people paid heed and obeyed him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ارجع إليهم فلنأتينهم بجنود لا قبل لهم بها: لا طاقة لهم بها",
+      "en": "Go back to them; we will come with armies they cannot face: they have no power against them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولنخرجنهم منها أذلة وهم صاغرون: ابن كثير: مهانين مدحورين",
+      "en": "And drive them out from there disgraced and humbled: Ibn Kathir said, humiliated and expelled",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما رجع إليها رسلها سمعت وأطاعت هي وقومها، وأقبلت بجنودها خاضعة",
+      "en": "When her envoys returned, she and her people heeded and obeyed, and she came with her troops in submission",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

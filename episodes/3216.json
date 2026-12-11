@@ -1,0 +1,60 @@
+{
+  "id": 3216,
+  "surah": 27,
+  "surah_name_ar": "النمل",
+  "surah_name_en": "An-Naml",
+  "ayahs": "27:57",
+  "ayah_text_ar": "فَأَنجَيْنَـٰهُ وَأَهْلَهُۥٓ إِلَّا ٱمْرَأَتَهُۥ قَدَّرْنَـٰهَا مِنَ ٱلْغَـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 27:57, retrieved 2026-12-11.",
+  "translation_en": "So We saved him and his family, except for his wife; We destined her to be of those who remained behind.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا امرأته قدرناها من الغابرين | تفسير النمل (57)",
+  "title_en": "Except his wife | Tafsir of An-Naml (57)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/27:57/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 27:57",
+      "retrieved": "2026-12-11",
+      "excerpt": "وأمروه أن يسري بأهله ليلا إلا امرأته فإنه سيصيبها ما أصابهم ... فخرج بأهله ليلا فنجوا وصبحهم العذاب، فقلب الله عليهم ديارهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/27:57/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 27:54, 27:55, 27:56, 27:57, 27:58",
+      "retrieved": "2026-12-11",
+      "excerpt": "because she was a helper to what they did and she approved of their evil deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فأنجيناه وأهله إلا امرأته قدرناها من الغابرين",
+      "en": "So We saved him and his family except his wife; We decreed she would be among those left behind",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هلكت مع قومها لأنها كانت ردءا لهم راضية بفعلهم، ودلتهم على أضياف لوط",
+      "en": "Ibn Kathir: she perished with her people, for she aided them and approved of what they did, and told them of Lut's guests",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فخرج بأهله ليلا فنجوا، وصبحهم العذاب، فقلب الله عليهم ديارهم",
+      "en": "He left with his family by night and they were saved; punishment struck the others at dawn, and Allah overturned their towns",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
