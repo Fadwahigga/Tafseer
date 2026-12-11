@@ -1,0 +1,60 @@
+{
+  "id": 5159,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:9",
+  "ayah_text_ar": "إِنَّمَا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ قَـٰتَلُوكُمْ فِى ٱلدِّينِ وَأَخْرَجُوكُم مِّن دِيَـٰرِكُمْ وَظَـٰهَرُوا۟ عَلَىٰٓ إِخْرَاجِكُمْ أَن تَوَلَّوْهُمْ ۚ وَمَن يَتَوَلَّهُمْ فَأُو۟لَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:9, retrieved 2026-12-11.",
+  "translation_en": "Allāh only forbids you from those who fight you because of religion and expel you from your homes and aid in your expulsion - [forbids] that you make allies of them. And whoever makes allies of them, then it is those who are the wrongdoers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما ينهاكم عن الذين قاتلوكم | تفسير الممتحنة (9)",
+  "title_en": "Only those who fought you | Tafsir of Al-Mumtahanah (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "نْهَاكُمُ اللَّه ... بالمودة والنصرة، بالقول والفعل ... فإن كان توليا تاما، صار ذلك كفرا مخرجا عن دائرة الإسلام"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:9, 60:10, 60:11, 60:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah the Exalted forbids you from being their friends and orders you to be their enemy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نهاكم أن تتولوا من قاتلكم لأجل دينكم وأخرجكم وظاهر على إخراجكم، بالمودة والنصرة",
+      "en": "He forbade allegiance, through love and support, to those who fought you for your faith, expelled you or aided your expulsion",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والظلم بحسب التولي: فالتام كفر مخرج من الإسلام، ودونه مراتب",
+      "en": "The wrong is by degree: full allegiance is disbelief that takes one out of Islam, and below it are lesser grades",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ينهاكم عن موالاة المحاربين المعادين، ويأمركم بمعاداتهم",
+      "en": "Ibn Kathir: He forbids befriending those openly hostile who fought you, and orders you to oppose them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

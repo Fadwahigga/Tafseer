@@ -1,0 +1,67 @@
+{
+  "id": 5151,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:1",
+  "ayah_text_ar": " يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَّخِذُوا۟ عَدُوِّى وَعَدُوَّكُمْ أَوْلِيَآءَ تُلْقُونَ إِلَيْهِم بِٱلْمَوَدَّةِ وَقَدْ كَفَرُوا۟ بِمَا جَآءَكُم مِّنَ ٱلْحَقِّ يُخْرِجُونَ ٱلرَّسُولَ وَإِيَّاكُمْ ۙ أَن تُؤْمِنُوا۟ بِٱللَّهِ رَبِّكُمْ إِن كُنتُمْ خَرَجْتُمْ جِهَـٰدًا فِى سَبِيلِى وَٱبْتِغَآءَ مَرْضَاتِى ۚ تُسِرُّونَ إِلَيْهِم بِٱلْمَوَدَّةِ وَأَنَا۠ أَعْلَمُ بِمَآ أَخْفَيْتُمْ وَمَآ أَعْلَنتُمْ ۚ وَمَن يَفْعَلْهُ مِنكُمْ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:1, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, do not take My enemies and your enemies as allies, extending to them affection while they have disbelieved in what came to you of the truth, having driven out the Prophet and yourselves [only] because you believe in Allāh, your Lord. If you have come out for jihād [i.e., fighting or striving] in My cause and seeking means to My approval, [take them not as friends]. You confide to them affection [i.e., instruction], but I am most knowing of what you have concealed and what you have declared. And whoever does it among you has certainly strayed from the soundness of the way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تتخذوا عدوي وعدوكم أولياء | تفسير الممتحنة (1)",
+  "title_en": "Do not ally with My enemies | Tafsir of Al-Mumtahanah (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:1",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذه الآيات فيها النهي الشديد عن موالاة الكفار من المشركين وغيرهم، وإلقاء المودة إليهم، وأن ذلك مناف للإيمان ... ولا ذنب لكم في ذلك عندهم، إلا أنكم تؤمنون بالله ربكم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:1, 60:2, 60:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "The story of Hatib bin Abi Balta ... This story is collected in the Two Sahihs. ... He attended Badr. What can I tell you, perhaps Allah looked at those who attended Badr"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: نزلت في حاطب بن أبي بلتعة، كتب إلى قريش بمسير النبي ليتخذ عندهم يدا لأهله، والقصة في الصحيحين",
+      "en": "Ibn Kathir: revealed about Hatib ibn Abi Balta'ah, who wrote to Quraysh of the Prophet's march to win favour for his family; the story is in the two Sahihs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال النبي: إنه قد شهد بدرا، وما يدريك لعل الله اطلع على أهل بدر فقال: اعملوا ما شئتم فقد غفرت لكم",
+      "en": "The Prophet said: he was at Badr; perhaps Allah looked upon the people of Badr and said, do as you like, I have forgiven you",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيها النهي الشديد عن موالاة الكفار وإلقاء المودة إليهم، وأن ذلك مناف للإيمان",
+      "en": "It sternly forbids allegiance to the disbelievers and extending affection to them, which runs against faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أخرجوا الرسول والمؤمنين، ولا ذنب لهم إلا أنهم يؤمنون بالله ربهم",
+      "en": "They drove out the Messenger and the believers, whose only fault was believing in Allah their Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

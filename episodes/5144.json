@@ -1,0 +1,60 @@
+{
+  "id": 5144,
+  "surah": 59,
+  "surah_name_ar": "الحشر",
+  "surah_name_en": "Al-Hashr",
+  "ayahs": "59:18",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:18, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, fear Allāh. And let every soul look to what it has put forth for tomorrow - and fear Allāh. Indeed, Allāh is Aware of what you do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولتنظر نفس ما قدمت لغد | تفسير الحشر (18)",
+  "title_en": "What it sent ahead | Tafsir of Al-Hashr (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/59:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 59:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهذه الآية الكريمة أصل في محاسبة العبد نفسه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/59:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 59:18, 59:19, 59:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "hold yourselves accountable before you are recompensed, and contemplate what you have kept for yourselves of good deeds ... He who sets a good example in Islam, there is a reward for him for this ... Muslim recorded this Hadith via the chain of Shu"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه الآية أصل في محاسبة العبد نفسه: إن رأى زللا تداركه بالتوبة، وإن رأى تقصيرا اجتهد",
+      "en": "This ayah is the root of self accounting: seeing a slip, one repents; seeing a shortfall, one strives",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حاسبوا أنفسكم قبل أن تحاسبوا، وانظروا ماذا ادخرتم من الأعمال الصالحة",
+      "en": "Ibn Kathir: hold yourselves to account before you are repaid, and see what good deeds you have stored up",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: تلاها النبي وحث على الصدقة، وقال: من سن في الإسلام سنة حسنة فله أجرها وأجر من عمل بها",
+      "en": "In Muslim: the Prophet recited it urging charity, and said: whoever starts a good practice in Islam has its reward and the reward of all who follow it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

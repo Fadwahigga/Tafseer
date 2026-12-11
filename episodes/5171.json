@@ -1,0 +1,60 @@
+{
+  "id": 5171,
+  "surah": 61,
+  "surah_name_ar": "الصف",
+  "surah_name_en": "As-Saf",
+  "ayahs": "61:8",
+  "ayah_text_ar": "يُرِيدُونَ لِيُطْفِـُٔوا۟ نُورَ ٱللَّهِ بِأَفْوَٰهِهِمْ وَٱللَّهُ مُتِمُّ نُورِهِۦ وَلَوْ كَرِهَ ٱلْكَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 61:8, retrieved 2026-12-11.",
+  "translation_en": "They want to extinguish the light of Allāh with their mouths, but Allāh will perfect His light, although the disbelievers dislike it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يريدون ليطفئوا نور الله | تفسير الصف (8)",
+  "title_en": "Putting out Allah's light | Tafsir of As-Saf (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/61:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 61:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "وصاروا بمنزلة من ينفخ عين الشمس بفيه ليطفئها ... أي: قد تكفل الله بنصر دينه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/61:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 61:7, 61:8, 61:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "Their attempts are similar to one's attempt to extinguish the sun with his mouth, which is impossible."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بمقالاتهم الفاسدة يريدون رد الحق، فهم كمن ينفخ عين الشمس بفيه ليطفئها",
+      "en": "With their corrupt words they seek to repel the truth, like one blowing at the sun to put it out",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: محاولتهم كمحاولة من يطفئ الشمس بفمه، وذلك مستحيل",
+      "en": "Ibn Kathir: their attempt is like trying to blow out the sun with one's mouth, which is impossible",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله متم نوره، قد تكفل بنصر دينه ولو كره الكافرون",
+      "en": "Allah will perfect His light; He has guaranteed His religion's victory, though the disbelievers hate it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

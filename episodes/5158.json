@@ -1,0 +1,60 @@
+{
+  "id": 5158,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:8",
+  "ayah_text_ar": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَـٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَـٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:8, retrieved 2026-12-11.",
+  "translation_en": "Allāh does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allāh loves those who act justly.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن تبروهم وتقسطوا إليهم | تفسير الممتحنة (8)",
+  "title_en": "Kindness and fairness | Tafsir of Al-Mumtahanah (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا ينهاكم الله عن البر والصلة، والمكافأة بالمعروف، والقسط للمشركين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:9, 60:10, 60:11, 60:12",
+      "retrieved": "2026-12-11",
+      "excerpt": "Yes. Keep good relation with your mother. ... The Two Sahihs recorded this Hadith. ... will be on podiums made of light, to the right of the Throne."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا ينهاكم الله عن البر والصلة والقسط لمن لم يقاتلكم في الدين ولم يخرجكم",
+      "en": "Allah does not forbid kindness, ties and fairness toward those who neither fought you for your faith nor drove you out",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: قالت أسماء: قدمت أمي وهي مشركة، فقال النبي: نعم صلي أمك",
+      "en": "Ibn Kathir: in the two Sahihs: Asma said her idolatrous mother visited, and the Prophet said: yes, keep ties with your mother",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إن الله يحب المقسطين، والمقسطون على منابر من نور عن يمين العرش",
+      "en": "Allah loves the just, and the just will be on pulpits of light at the right of the Throne",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

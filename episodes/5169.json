@@ -1,0 +1,67 @@
+{
+  "id": 5169,
+  "surah": 61,
+  "surah_name_ar": "الصف",
+  "surah_name_en": "As-Saf",
+  "ayahs": "61:6",
+  "ayah_text_ar": "وَإِذْ قَالَ عِيسَى ٱبْنُ مَرْيَمَ يَـٰبَنِىٓ إِسْرَٰٓءِيلَ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُم مُّصَدِّقًا لِّمَا بَيْنَ يَدَىَّ مِنَ ٱلتَّوْرَىٰةِ وَمُبَشِّرًۢا بِرَسُولٍ يَأْتِى مِنۢ بَعْدِى ٱسْمُهُۥٓ أَحْمَدُ ۖ فَلَمَّا جَآءَهُم بِٱلْبَيِّنَـٰتِ قَالُوا۟ هَـٰذَا سِحْرٌ مُّبِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 61:6, retrieved 2026-12-11.",
+  "translation_en": "And [mention] when Jesus, the son of Mary, said, \"O Children of Israel, indeed I am the messenger of Allāh to you confirming what came before me of the Torah and bringing good tidings of a messenger to come after me, whose name is Aḥmad.\" But when he came to them with clear evidences, they said, \"This is obvious magic.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومبشرا برسول اسمه أحمد | تفسير الصف (6)",
+  "title_en": "A messenger named Ahmad | Tafsir of As-Saf (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/61:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 61:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو: محمد بن عبد الله بن عبد المطلب النبي الهاشمي. ... فعيسى عليه الصلاة والسلام، كالأنبياء يصدق بالنبي السابق، ويبشر بالنبي اللاحق، بخلاف الكذابين ... وهذا من أعجب العجائب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/61:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 61:5, 61:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "I am Muhammad and Ahmad. I am Al-Mahi ... Also Muslim collected this Hadith"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جاء عيسى مصدقا لما بين يديه من التوراة، ومبشرا برسول يأتي بعده اسمه أحمد",
+      "en": "Isa came confirming the Torah before him, and giving glad tidings of a messenger after him named Ahmad",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالأنبياء يصدق كل منهم السابق ويبشر باللاحق، بخلاف الكذابين",
+      "en": "Every prophet confirms the one before and heralds the one after, unlike the liars",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي الصحيحين: أنا محمد، وأنا أحمد، وأنا الماحي، وأنا الحاشر، وأنا العاقب",
+      "en": "Ibn Kathir: in the two Sahihs: I am Muhammad, I am Ahmad, I am al-Mahi, al-Hashir and al-Aqib",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما جاءهم بالبينات قالوا هذا سحر مبين، وهذا من أعجب العجائب",
+      "en": "Yet when he came with clear proofs, they said: this is plain magic; a wonder of wonders",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

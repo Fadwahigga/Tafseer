@@ -1,0 +1,67 @@
+{
+  "id": 5149,
+  "surah": 59,
+  "surah_name_ar": "الحشر",
+  "surah_name_en": "Al-Hashr",
+  "ayahs": "59:23",
+  "ayah_text_ar": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَـٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ ۚ سُبْحَـٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 59:23, retrieved 2026-12-11.",
+  "translation_en": "He is Allāh, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Grantor of Security, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allāh above whatever they associate with Him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الملك القدوس السلام | تفسير الحشر (23)",
+  "title_en": "The King, the Holy | Tafsir of Al-Hashr (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/59:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 59:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: المقدس السالم من كل عيب وآفة ونقص ... أي: المصدق لرسله وأنبيائه بما جاءوا به ... الذي قهر جميع العباد ... الذي يجبر الكسير، ويغني الفقير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/59:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 59:21, 59:22, 59:23, 59:24",
+      "retrieved": "2026-12-11",
+      "excerpt": "while Mujahid and Qatadah said that Al-Quddus means ... The Witness for His servants actions ... Might is My Izar and pride is My Rida; if anyone disputes any one of them with Me, then I will punish him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "القدوس السلام: المقدس السالم من كل عيب ونقص، والمؤمن: المصدق لرسله بالآيات",
+      "en": "Al-Quddus, as-Salam: holy and free of every flaw; al-Mu'min: who confirms His messengers with signs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "الجبار الذي قهر العباد، ويجبر الكسير، ويغني الفقير",
+      "en": "Al-Jabbar subdues all servants, mends the broken and enriches the poor",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد وقتادة: القدوس المبارك، وعن ابن عباس: المهيمن الشهيد على أعمال عباده",
+      "en": "Ibn Kathir: Mujahid and Qatadah said al-Quddus means the Blessed; from Ibn Abbas, al-Muhaymin is the Witness over His servants' deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيح: العظمة إزاري، والكبرياء ردائي، فمن نازعني واحدا منهما عذبته",
+      "en": "In the Sahih: might is My lower garment and pride My cloak; whoever contends with Me for either, I will punish",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

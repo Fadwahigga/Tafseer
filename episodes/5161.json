@@ -1,0 +1,60 @@
+{
+  "id": 5161,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:11",
+  "ayah_text_ar": "وَإِن فَاتَكُمْ شَىْءٌ مِّنْ أَزْوَٰجِكُمْ إِلَى ٱلْكُفَّارِ فَعَاقَبْتُمْ فَـَٔاتُوا۟ ٱلَّذِينَ ذَهَبَتْ أَزْوَٰجُهُم مِّثْلَ مَآ أَنفَقُوا۟ ۚ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِىٓ أَنتُم بِهِۦ مُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:11, retrieved 2026-12-11.",
+  "translation_en": "And if you have lost any of your wives to the disbelievers and you subsequently obtain [something], then give those whose wives have gone the equivalent of what they had spent. And fear Allāh, in whom you are believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإن فاتكم شيء من أزواجكم | تفسير الممتحنة (11)",
+  "title_en": "If wives are lost | Tafsir of Al-Mumtahanah (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "بأن ذهبن مرتدات ... فعلى المسلمين من الغنيمة بدل ما أنفق ... فإيمانكم بالله، يقتضي منكم أن تكونوا ملازمين للتقوى على الدوام."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "The believers abided by Allah's decree ... However, the idolators refused to accept Allah's judgement for what they owed the Muslims."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من ذهبت زوجته مرتدة إلى الكفار، أعطي من الغنيمة بدل ما أنفق",
+      "en": "A man whose wife went over to the disbelievers is given, from the spoils, the equal of what he spent",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الزهري: أقر المؤمنون بحكم الله، وأبى المشركون أن يقروا",
+      "en": "Ibn Kathir: az-Zuhri said the believers accepted Allah's ruling, and the idolaters refused it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "واتقوا الله الذي أنتم به مؤمنون، فالإيمان يقتضي ملازمة التقوى",
+      "en": "Fear Allah in whom you believe, for faith demands constant piety",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

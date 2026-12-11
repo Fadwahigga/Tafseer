@@ -1,0 +1,60 @@
+{
+  "id": 5163,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:13",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَتَوَلَّوْا۟ قَوْمًا غَضِبَ ٱللَّهُ عَلَيْهِمْ قَدْ يَئِسُوا۟ مِنَ ٱلْـَٔاخِرَةِ كَمَا يَئِسَ ٱلْكُفَّارُ مِنْ أَصْحَـٰبِ ٱلْقُبُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:13, retrieved 2026-12-11.",
+  "translation_en": "O you who have believed, do not make allies of a people with whom Allāh has become angry. They have despaired of [reward in] the Hereafter just as the disbelievers have despaired of [meeting] the companions [i.e., inhabitants] of the graves.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تتولوا قوما غضب الله عليهم | تفسير الممتحنة (13)",
+  "title_en": "Despairing of the Hereafter | Tafsir of Al-Mumtahanah (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: قد حرموا من خير الآخرة، فليس لهم منها نصيب ... فتحرموا خير الآخرة كما حرموا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:13",
+      "retrieved": "2026-12-11",
+      "excerpt": "the disbelievers despair of ever again meeting their relatives buried in graves ... Just as the disbeliever despairs when he dies and realizes and knows his (evil) recompense. ... Ibn Jarir preferred this explanation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تتولوا من غضب الله عليهم لكفرهم، فقد حرموا خير الآخرة، فتحرموا كما حرموا",
+      "en": "Do not befriend those Allah is angry with for their disbelief; they are denied the good of the Hereafter, lest you be denied as they are",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما يئس الكفار من لقاء أقاربهم في القبور لإنكارهم البعث، أو كما يئس الكافر إذا مات ورأى جزاءه",
+      "en": "Ibn Kathir: as disbelievers despair of meeting their buried kin, denying resurrection; or as the disbeliever despairs when he dies and sees his recompense",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والثاني قول ابن مسعود ومجاهد وعكرمة، واختاره ابن جرير",
+      "en": "The second is the view of Ibn Mas'ud, Mujahid and Ikrimah, which Ibn Jarir preferred",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

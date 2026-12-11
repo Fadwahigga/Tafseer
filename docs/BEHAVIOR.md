@@ -231,6 +231,8 @@ measurement before commit, the user pushes). The tools:
 
 - `scripts/batch_tools.py next` (needs the API) prints the next range and the exact commands,
   and lists lines files written but not built; after 114:6 it says the series is complete.
+  When a surah ends inside the batch, the "continues with" hint is not capped at the next
+  surah's length (it printed 60:1 to 60:22; Al-Mumtahanah has 13 ayat): fetch a third surah.
 - `scripts/make_episodes.py fetch S A B` writes `drafts/S_A.json` per ayah (Uthmani text,
   Saheeh International id 20, two tafsirs). A source under `MIN_SOURCE_CHARS = 90` is swapped
   for al-Muyassar; a 404 counts as empty; fewer than 2 usable sources exits. Re-running

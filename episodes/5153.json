@@ -1,0 +1,60 @@
+{
+  "id": 5153,
+  "surah": 60,
+  "surah_name_ar": "الممتحنة",
+  "surah_name_en": "Al-Mumtahanah",
+  "ayahs": "60:3",
+  "ayah_text_ar": "لَن تَنفَعَكُمْ أَرْحَامُكُمْ وَلَآ أَوْلَـٰدُكُمْ ۚ يَوْمَ ٱلْقِيَـٰمَةِ يَفْصِلُ بَيْنَكُمْ ۚ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 60:3, retrieved 2026-12-11.",
+  "translation_en": "Never will your relatives or your children benefit you; the Day of Resurrection He will judge between you. And Allāh, of what you do, is Seeing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لن تنفعكم أرحامكم | تفسير الممتحنة (3)",
+  "title_en": "Kin will not help you | Tafsir of Al-Mumtahanah (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/60:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 60:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإن احتججتم وقلتم: نوالي الكفار لأجل القرابة والأموال ... فلذلك حذركم من موالاة الكافرين الذين تضركم موالاتهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/60:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 60:1, 60:2, 60:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "Your relations will not benefit you if you please them with what angers Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن قلتم نوالي الكفار لأجل القرابة والأموال، فلن تغني عنكم من الله شيئا",
+      "en": "If you say you befriend disbelievers for kinship and wealth, these will avail you nothing against Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تنفعكم قراباتكم عند الله إن أرضيتموهم بما يسخطه",
+      "en": "Ibn Kathir: your kinship will not help you with Allah if you please them with what angers Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يوم القيامة يفصل بينكم، والله بما تعملون بصير",
+      "en": "On the Day of Resurrection He will judge between you; Allah sees what you do",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
