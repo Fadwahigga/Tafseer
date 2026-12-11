@@ -1,0 +1,60 @@
+{
+  "id": 3372,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:32",
+  "ayah_text_ar": "قَالَ إِنَّ فِيهَا لُوطًا ۚ قَالُوا۟ نَحْنُ أَعْلَمُ بِمَن فِيهَا ۖ لَنُنَجِّيَنَّهُۥ وَأَهْلَهُۥٓ إِلَّا ٱمْرَأَتَهُۥ كَانَتْ مِنَ ٱلْغَـٰبِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:32, retrieved 2026-12-11.",
+  "translation_en": "[Abraham] said, \"Indeed, within it is Lot.\" They said, \"We are more knowing of who is within it. We will surely save him and his family, except his wife. She is to be of those who remain behind.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن فيها لوطا | تفسير العنكبوت (32)",
+  "title_en": "Lut is in it | Tafsir of Al-'Ankabut (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "فجعل يراجعهم ويقول"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:31, 29:32, 29:33, 29:34, 29:35",
+      "retrieved": "2026-12-11",
+      "excerpt": "he began to speak up for them, hoping to win more time for them so that they might be guided by Allah. ... because she used to support them in their disbelief and wrongdoing."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال إن فيها لوطا: فجعل يراجعهم",
+      "en": "He said: Lut is in it; and he began to plead with them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جعل يجادل عنهم رجاء أن يمهلوا لعل الله يهديهم",
+      "en": "Ibn Kathir: he argued for them, hoping they would be given time, that Allah might guide them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا نحن أعلم بمن فيها لننجينه وأهله إلا امرأته كانت من الغابرين: لأنها كانت تعينهم على كفرهم",
+      "en": "They said: we know better who is in it; we will save him and his family except his wife, who stays behind; for she supported them in disbelief",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 3369,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:29",
+  "ayah_text_ar": "أَئِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ وَتَقْطَعُونَ ٱلسَّبِيلَ وَتَأْتُونَ فِى نَادِيكُمُ ٱلْمُنكَرَ ۖ فَمَا كَانَ جَوَابَ قَوْمِهِۦٓ إِلَّآ أَن قَالُوا۟ ٱئْتِنَا بِعَذَابِ ٱللَّهِ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:29, retrieved 2026-12-11.",
+  "translation_en": "Indeed, you approach men and obstruct the road and commit in your meetings [every] evil.\" And the answer of his people was not but that they said, \"Bring us the punishment of Allāh, if you should be of the truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وتقطعون السبيل | تفسير العنكبوت (29)",
+  "title_en": "You cut off the road | Tafsir of Al-'Ankabut (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "وتقطيع السبيل، وفشو المنكرات في مجالسهم ... فنصحهم لوط عن هذه الأمور، وبيَّن لهم قبائحها في نفسها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:28, 29:29, 29:30",
+      "retrieved": "2026-12-11",
+      "excerpt": "they would lie in wait on the road, kill people and loot their possessions. ... in your gatherings you do and say things that are not befitting, and you do not denounce one another for doing such things."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أئنكم لتأتون الرجال وتقطعون السبيل وتأتون في ناديكم المنكر",
+      "en": "Do you approach men, cut off the road and commit evil in your gatherings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا يقطعون الطريق، يقتلون ويأخذون الأموال",
+      "en": "Ibn Kathir: they robbed travellers, killing them and taking their wealth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وفي ناديكم المنكر: يفعلون ما لا يليق، ولا ينكر بعضهم على بعض",
+      "en": "Ibn Kathir: evil in your gatherings: doing what is unbecoming, none forbidding another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فنصحهم لوط وبين لهم قبحها، فما كان جوابهم إلا أن قالوا ائتنا بعذاب الله",
+      "en": "Lut advised them and showed them its foulness, but their only answer was: bring us Allah's punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

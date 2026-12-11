@@ -1,0 +1,67 @@
+{
+  "id": 3360,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:20",
+  "ayah_text_ar": "قُلْ سِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ بَدَأَ ٱلْخَلْقَ ۚ ثُمَّ ٱللَّهُ يُنشِئُ ٱلنَّشْأَةَ ٱلْـَٔاخِرَةَ ۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:20, retrieved 2026-12-11.",
+  "translation_en": "Say, [O Muḥammad], \"Travel through the land and observe how He began creation. Then Allāh will produce the final creation [i.e., development]. Indeed Allāh, over all things, is competent.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل سيروا في الأرض | تفسير العنكبوت (20)",
+  "title_en": "Travel through the land | Tafsir of Al-'Ankabut (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:20",
+      "retrieved": "2026-12-11",
+      "excerpt": "فإنكم ستجدون أمما من الآدميين والحيوانات، لا تزال توجد شيئا فشيئا ... فانظر إليهم وقت موتتهم الصغرى -النوم- ... وهي النشأة التي لا تقبل موتا ولا نوما، وإنما هو الخلود والدوام في إحدى الدارين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:19, 29:20, 29:21, 29:22, 29:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, the Day of Resurrection."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل سيروا في الأرض فانظروا كيف بدأ الخلق: أمم من الآدميين والحيوانات توجد شيئا فشيئا",
+      "en": "Say: travel through the land and see how He began creation: peoples and animals coming into being bit by bit",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وانظر إليهم في الموتة الصغرى، النوم، ثم يبعثون حين ينفلق الصباح",
+      "en": "See them in the lesser death, sleep, then raised when morning breaks",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم الله ينشئ النشأة الآخرة: ابن كثير: يوم القيامة",
+      "en": "Then Allah will produce the final creation: Ibn Kathir said, the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي النشأة التي لا تقبل موتا ولا نوما، إنما الخلود في إحدى الدارين",
+      "en": "A creation that admits neither death nor sleep: only eternity in one of the two homes",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

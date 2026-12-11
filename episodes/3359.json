@@ -1,0 +1,60 @@
+{
+  "id": 3359,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:19",
+  "ayah_text_ar": "أَوَلَمْ يَرَوْا۟ كَيْفَ يُبْدِئُ ٱللَّهُ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥٓ ۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:19, retrieved 2026-12-11.",
+  "translation_en": "Have they not considered how Allāh begins creation and then repeats it? Indeed that, for Allāh, is easy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كيف يبدئ الله الخلق ثم يعيده | تفسير العنكبوت (19)",
+  "title_en": "How Allah begins creation and repeats it | Tafsir of Al-'Ankabut (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:19",
+      "retrieved": "2026-12-11",
+      "excerpt": "يوم القيامة ... وَهُوَ الَّذِي يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ وَهُوَ أَهْوَنُ عَلَيْه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:19, 29:20, 29:21, 29:22, 29:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "The One Who originated this is able to repeat it, it is very easy for Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولم يروا كيف يبدئ الله الخلق ثم يعيده: يوم القيامة",
+      "en": "Have they not seen how Allah begins creation, then repeats it: on the Day of Resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن ذلك على الله يسير، كما قال: وهو الذي يبدأ الخلق ثم يعيده وهو أهون عليه",
+      "en": "That is easy for Allah, as He said: it is He who begins creation then repeats it, and that is easier for Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلقهم بعد أن لم يكونوا شيئا، فالذي بدأه قادر على إعادته",
+      "en": "Ibn Kathir: He created them when they were nothing; the One who began it can repeat it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

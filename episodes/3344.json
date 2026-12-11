@@ -1,0 +1,60 @@
+{
+  "id": 3344,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:4",
+  "ayah_text_ar": "أَمْ حَسِبَ ٱلَّذِينَ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ أَن يَسْبِقُونَا ۚ سَآءَ مَا يَحْكُمُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:4, retrieved 2026-12-11.",
+  "translation_en": "Or do those who do evil deeds think they can outrun [i.e., escape] Us? Evil is what they judge.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ساء ما يحكمون | تفسير العنكبوت (4)",
+  "title_en": "Evil is what they judge | Tafsir of Al-'Ankabut (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "أن أعمالهم ستهمل، وأن اللّه سيغفل عنهم، أو يفوتونه ... فإنه حكم جائر، لتضمنه إنكار قدرة اللّه وحكمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:1, 29:2, 29:3, 29:4",
+      "retrieved": "2026-12-11",
+      "excerpt": "for ahead of them lies a greater and more severe punishment."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أم حسب الذين يعملون السيئات أن يسبقونا: أن أعمالهم ستهمل أو يفوتون الله",
+      "en": "Or do those who do evil think they can outrun Us? That their deeds will be ignored, or they will escape Allah",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يظنوا أنهم يفلتون من هذه الفتن، فأمامهم من العقوبة ما هو أغلظ",
+      "en": "Ibn Kathir: let them not think they will escape these trials, for harsher punishment lies ahead of them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ساء ما يحكمون: حكم جائر يتضمن إنكار قدرة الله وحكمته",
+      "en": "Evil is what they judge: an unjust verdict that denies Allah's power and wisdom",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

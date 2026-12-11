@@ -1,0 +1,60 @@
+{
+  "id": 3363,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:23",
+  "ayah_text_ar": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ ٱللَّهِ وَلِقَآئِهِۦٓ أُو۟لَـٰٓئِكَ يَئِسُوا۟ مِن رَّحْمَتِى وَأُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ أَلِيمٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:23, retrieved 2026-12-11.",
+  "translation_en": "And the ones who disbelieve in the signs of Allāh and the meeting with Him - those have despaired of My mercy, and they will have a painful punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أولئك يئسوا من رحمتي | تفسير العنكبوت (23)",
+  "title_en": "They have despaired of My mercy | Tafsir of Al-'Ankabut (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "فليس عندهم إلا الدنيا، فلذلك قدموا على ما أقدموا عليه من الشرك والمعاصي ... والإياس من رحمة اللّه من أعظم المحاذير، وهو نوعان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:19, 29:20, 29:21, 29:22, 29:23",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, extremely painful, in this world and the next."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والذين كفروا بآيات الله ولقائه: ليس عندهم إلا الدنيا، فأقدموا على الشرك والمعاصي",
+      "en": "Those who disbelieve in Allah's signs and meeting Him: they have only this world, so they rush into idolatry and sin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولئك يئسوا من رحمتي: والإياس من رحمة الله من أعظم المحاذير، وهو نوعان: إياس الكفار وإياس العصاة",
+      "en": "They have despaired of My mercy: despair of Allah's mercy is among the gravest dangers, of two kinds, that of disbelievers and that of sinners",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا نصيب لهم فيها، ولهم عذاب أليم موجع في الدنيا والآخرة",
+      "en": "Ibn Kathir: they have no share in it, and theirs is a painful punishment in this world and the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

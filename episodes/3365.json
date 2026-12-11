@@ -1,0 +1,60 @@
+{
+  "id": 3365,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:25",
+  "ayah_text_ar": "وَقَالَ إِنَّمَا ٱتَّخَذْتُم مِّن دُونِ ٱللَّهِ أَوْثَـٰنًا مَّوَدَّةَ بَيْنِكُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ ثُمَّ يَوْمَ ٱلْقِيَـٰمَةِ يَكْفُرُ بَعْضُكُم بِبَعْضٍ وَيَلْعَنُ بَعْضُكُم بَعْضًا وَمَأْوَىٰكُمُ ٱلنَّارُ وَمَا لَكُم مِّن نَّـٰصِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:25, retrieved 2026-12-11.",
+  "translation_en": "And [Abraham] said, \"You have only taken, other than Allāh, idols as [a bond of] affection among you in worldly life. Then on the Day of Resurrection you will deny one another and curse one another, and your refuge will be the Fire, and you will not have any helpers.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "مودة بينكم في الحياة الدنيا | تفسير العنكبوت (25)",
+  "title_en": "Affection among you in this life | Tafsir of Al-'Ankabut (25)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:25/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: غاية ذلك، مودة في الدنيا ستنقطع وتضمحل ... وليس أحد ينصرهم من عذاب اللّه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:24, 29:25",
+      "retrieved": "2026-12-11",
+      "excerpt": "the followers will curse their leaders and the leaders will curse their followers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنما اتخذتم من دون الله أوثانا مودة بينكم في الحياة الدنيا: غايتها مودة ستنقطع",
+      "en": "You have taken idols besides Allah only as a bond among you in this life: a bond that will end",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ثم يوم القيامة يكفر بعضكم ببعض ويلعن بعضكم بعضا: ابن كثير: الأتباع يلعنون المتبوعين والمتبوعون يلعنون الأتباع",
+      "en": "Then on the Day of Resurrection you will deny and curse one another: Ibn Kathir said, followers curse leaders and leaders curse followers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومأواكم النار وما لكم من ناصرين",
+      "en": "Your refuge will be the Fire, and you will have no helpers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

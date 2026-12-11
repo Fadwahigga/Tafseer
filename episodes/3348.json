@@ -1,0 +1,60 @@
+{
+  "id": 3348,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:8",
+  "ayah_text_ar": "وَوَصَّيْنَا ٱلْإِنسَـٰنَ بِوَٰلِدَيْهِ حُسْنًا ۖ وَإِن جَـٰهَدَاكَ لِتُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ فَلَا تُطِعْهُمَآ ۚ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:8, retrieved 2026-12-11.",
+  "translation_en": "And We have enjoined upon man goodness to parents. But if they endeavor to make you associate with Me that of which you have no knowledge, do not obey them. To Me is your return, and I will inform you about what you used to do.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووصينا الإنسان بوالديه حسنا | تفسير العنكبوت (8)",
+  "title_en": "Goodness to parents | Tafsir of Al-'Ankabut (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:8",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ببرهما والإحسان إليهما، بالقول والعمل ... إلا على طاعة اللّه ورسوله، فإنها مقدمة على كل شيء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:8, 29:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "I will not eat or drink anything until I die or you renounce Islam."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووصينا الإنسان بوالديه حسنا: ببرهما والإحسان إليهما بالقول والعمل",
+      "en": "We enjoined on man goodness to his parents: honouring them and doing them good in word and deed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وإن جاهداك لتشرك بي ما ليس لك به علم فلا تطعهما: فطاعة الله مقدمة على كل شيء",
+      "en": "But if they strive to make you associate with Me what you have no knowledge of, do not obey them: obeying Allah comes before all",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي صحيح مسلم: قالت أم سعد: لا آكل ولا أشرب حتى تكفر، فنزلت هذه الآية",
+      "en": "In Sahih Muslim: Sad's mother said she would not eat or drink until he renounced Islam, and this verse came down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

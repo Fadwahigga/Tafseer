@@ -1,0 +1,60 @@
+{
+  "id": 3358,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:18",
+  "ayah_text_ar": "وَإِن تُكَذِّبُوا۟ فَقَدْ كَذَّبَ أُمَمٌ مِّن قَبْلِكُمْ ۖ وَمَا عَلَى ٱلرَّسُولِ إِلَّا ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:18, retrieved 2026-12-11.",
+  "translation_en": "And if you [people] deny [the message] - already nations before you have denied. And there is not upon the Messenger except [the duty of] clear notification.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما على الرسول إلا البلاغ المبين | تفسير العنكبوت (18)",
+  "title_en": "The Messenger only has to convey | Tafsir of Al-'Ankabut (18)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/29:18/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 29:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "فقد كذبت جماعات من قبلكم رسلها فيما دعتهم إليه من الحق، فحل بهم سخط الله ... وما على الرَّسول محمد إلا أن يبلغكم عن الله رسالته البلاغ الواضح، وقد فَعَل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:16, 29:17, 29:18",
+      "retrieved": "2026-12-11",
+      "excerpt": "These are words of consolation to His Prophet, peace be upon him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن تكذبوا فقد كذب أمم من قبلكم: كذبت رسلها فحل بهم سخط الله",
+      "en": "If you deny, nations before you denied: they denied their messengers and Allah's anger fell on them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وما على الرسول إلا البلاغ المبين: البلاغ الواضح، وقد فعل",
+      "en": "The Messenger has only to convey clearly: plain conveyance, and he did",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال قتادة: هذا تسلية للنبي ﷺ",
+      "en": "Qatadah said: these are words of consolation to the Prophet",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

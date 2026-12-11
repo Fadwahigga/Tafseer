@@ -1,0 +1,60 @@
+{
+  "id": 3350,
+  "surah": 29,
+  "surah_name_ar": "العنكبوت",
+  "surah_name_en": "Al-'Ankabut",
+  "ayahs": "29:10",
+  "ayah_text_ar": "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ فَإِذَآ أُوذِىَ فِى ٱللَّهِ جَعَلَ فِتْنَةَ ٱلنَّاسِ كَعَذَابِ ٱللَّهِ وَلَئِن جَآءَ نَصْرٌ مِّن رَّبِّكَ لَيَقُولُنَّ إِنَّا كُنَّا مَعَكُمْ ۚ أَوَلَيْسَ ٱللَّهُ بِأَعْلَمَ بِمَا فِى صُدُورِ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 29:10, retrieved 2026-12-11.",
+  "translation_en": "And of the people are some who say, \"We believe in Allāh,\" but when one [of them] is harmed for [the cause of] Allāh, he considers the trial [i.e., harm] of the people as [if it were] the punishment of Allāh. But if victory comes from your Lord, they say, \"Indeed, We were with you.\" Is not Allāh most knowing of what is within the breasts of the worlds [i.e., all creatures]?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "جعل فتنة الناس كعذاب الله | تفسير العنكبوت (10)",
+  "title_en": "He took people's persecution as Allah's punishment | Tafsir of Al-'Ankabut (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/29:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 29:10",
+      "retrieved": "2026-12-11",
+      "excerpt": "بضرب، أو أخذ مال، أو تعيير، ليرتد عن دينه ... لأنه موافق للهوى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/29:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 29:10, 29:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "Meaning that their trial is leaving Islam if they are made to suffer for Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومن الناس من يقول آمنا بالله فإذا أوذي في الله: بضرب أو أخذ مال أو تعيير ليرتد",
+      "en": "Some people say: we believe in Allah, but when harmed for Allah: by beating, seizing wealth or insult, to make him leave his faith",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "جعل فتنة الناس كعذاب الله: قال ابن عباس: فتنته أن يرتد عن دينه إذا أوذي في الله",
+      "en": "He takes people's persecution like Allah's punishment: Ibn Abbas said, his trial is leaving his religion when harmed for Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولئن جاء نصر من ربك ليقولن إنا كنا معكم: لأنه موافق للهوى",
+      "en": "If victory comes from your Lord they will say: we were with you; for it suits their desires",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
