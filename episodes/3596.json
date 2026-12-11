@@ -1,0 +1,67 @@
+{
+  "id": 3596,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:63",
+  "ayah_text_ar": "يَسْـَٔلُكَ ٱلنَّاسُ عَنِ ٱلسَّاعَةِ ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ ٱللَّهِ ۚ وَمَا يُدْرِيكَ لَعَلَّ ٱلسَّاعَةَ تَكُونُ قَرِيبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:63, retrieved 2026-12-11.",
+  "translation_en": "People ask you concerning the Hour. Say, \"Knowledge of it is only with Allāh. And what may make you perceive? Perhaps the Hour is near.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعل الساعة تكون قريبا | تفسير الأحزاب (63)",
+  "title_en": "The Hour may be near | Tafsir of Al-Ahzab (63)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:63/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:63",
+      "retrieved": "2026-12-11",
+      "excerpt": "استعجالاً لها، وبعضهم، تكذيبًا لوقوعها ... أي: لا يعلمها إلا اللّه، فليس لي، ولا لغيرى بها علم ... هل يستحق العبد العذاب، أو يستحق الثواب؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:63/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:63, 33:64, 33:65, 33:66, 33:67, 33:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "The Hour has drawn near, and the moon has been cleft asunder."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسألك الناس عن الساعة: استعجالا لها، وبعضهم تكذيبا بها",
+      "en": "People ask you about the Hour: some to hurry it, some denying it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل إنما علمها عند الله: لا يعلمها إلا الله، فليس لي ولا لغيري بها علم",
+      "en": "Say: its knowledge is only with Allah: none but Allah knows it; neither I nor anyone else",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما يدريك لعل الساعة تكون قريبا: ابن كثير: كقوله: اقتربت الساعة وانشق القمر",
+      "en": "What will make you know? The Hour may be near: Ibn Kathir said, like: the Hour has drawn near and the moon has split",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنما النتيجة: هل يستحق العبد العذاب أو الثواب",
+      "en": "What truly matters is whether one deserves punishment or reward",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

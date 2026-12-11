@@ -1,0 +1,60 @@
+{
+  "id": 3600,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:67",
+  "ayah_text_ar": "وَقَالُوا۟ رَبَّنَآ إِنَّآ أَطَعْنَا سَادَتَنَا وَكُبَرَآءَنَا فَأَضَلُّونَا ٱلسَّبِيلَا۠",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:67, retrieved 2026-12-11.",
+  "translation_en": "And they will say, \"Our Lord, indeed we obeyed our masters and our dignitaries, and they led us astray from the [right] way.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا أطعنا سادتنا وكبراءنا | تفسير الأحزاب (67)",
+  "title_en": "We obeyed our chiefs | Tafsir of Al-Ahzab (67)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:67/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:67",
+      "retrieved": "2026-12-11",
+      "excerpt": "وقلدناهم على ضلالهم ... لَقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بعد إذ جاءني"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:67/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:63, 33:64, 33:65, 33:66, 33:67, 33:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "means their nobles and ... means their scholars."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وقالوا ربنا إنا أطعنا سادتنا وكبراءنا: وقلدناهم على ضلالهم",
+      "en": "They will say: our Lord, we obeyed our chiefs and great ones: following them blindly in their error",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قال طاوس: سادتنا أشرافهم، وكبراءنا علماؤهم",
+      "en": "Tawus said: our chiefs means their nobles, and our great ones their scholars",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأضلونا السبيلا: كقوله: لقد أضلني عن الذكر بعد إذ جاءني",
+      "en": "And they led us from the way: like: he led me astray from the Reminder after it had come to me",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

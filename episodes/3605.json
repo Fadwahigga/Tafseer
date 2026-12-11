@@ -1,0 +1,67 @@
+{
+  "id": 3605,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:72",
+  "ayah_text_ar": "إِنَّا عَرَضْنَا ٱلْأَمَانَةَ عَلَى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱلْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا ٱلْإِنسَـٰنُ ۖ إِنَّهُۥ كَانَ ظَلُومًا جَهُولًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:72, retrieved 2026-12-11.",
+  "translation_en": "Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man [undertook to] bear it. Indeed, he was unjust and ignorant.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا عرضنا الأمانة | تفسير الأحزاب (72)",
+  "title_en": "We offered the Trust | Tafsir of Al-Ahzab (72)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:72/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:72",
+      "retrieved": "2026-12-11",
+      "excerpt": "التي هي امتثال الأوامر، واجتناب المحارم، في حال السر والخفية، كحال العلانية ... أي: خوفًا أن لا يقمن بما حُمِّلْنَ، لا عصيانًا لربهن ... منافقون، أظهروا أنهم قاموا بها ظاهرًا لا باطنًا، ومشركون، تركوها ظاهرًا وباطنًا، ومؤمنون، قائمون بها ظاهرًا وباطنًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:72/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:72, 33:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, he underestimated the command of Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إنا عرضنا الأمانة على السماوات والأرض والجبال: امتثال الأوامر واجتناب المحارم في السر كالعلانية",
+      "en": "We offered the Trust to the heavens, the earth and the mountains: obeying commands and avoiding prohibitions in secret as in public",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأبين أن يحملنها وأشفقن منها: خوفا ألا يقمن بها، لا عصيانا لربهن",
+      "en": "They refused to bear it and feared it: fearing they would fall short, not disobeying their Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وحملها الإنسان إنه كان ظلوما جهولا: قال ابن عباس: استخف بأمر الله",
+      "en": "But man bore it; he was unjust and ignorant: Ibn Abbas said, he underestimated the command of Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فانقسم الناس ثلاثة أقسام: منافقون قاموا بها ظاهرا لا باطنا، ومشركون تركوها، ومؤمنون قاموا بها ظاهرا وباطنا",
+      "en": "People divided into three: hypocrites who kept it outwardly only, idolaters who abandoned it, and believers who kept it inside and out",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

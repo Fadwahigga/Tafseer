@@ -1,0 +1,67 @@
+{
+  "id": 3612,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:6",
+  "ayah_text_ar": "وَيَرَى ٱلَّذِينَ أُوتُوا۟ ٱلْعِلْمَ ٱلَّذِىٓ أُنزِلَ إِلَيْكَ مِن رَّبِّكَ هُوَ ٱلْحَقَّ وَيَهْدِىٓ إِلَىٰ صِرَٰطِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:6, retrieved 2026-12-11.",
+  "translation_en": "And those who have been given knowledge see that what is revealed to you from your Lord is the truth, and it guides to the path of the Exalted in Might, the Praiseworthy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويرى الذين أوتوا العلم | تفسير سبإ (6)",
+  "title_en": "Those given knowledge see | Tafsir of Saba (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: الحق منحصر فيه, وما خالفه وناقضه, فإنه باطل ... المتضمن للأمر بكل صفة تزكي النفس ... وتنهى عن كل صفة قبيحة ... وهذه منقبة لأهل العلم وفضيلة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:3, 34:4, 34:5, 34:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "is deserving of praise, may He be glorified and exalted."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويرى الذين أوتوا العلم الذي أنزل إليك من ربك هو الحق: فالحق منحصر فيه، وما خالفه باطل",
+      "en": "Those given knowledge see that what was revealed to you is the truth: truth lies in it, and whatever opposes it is false",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويهدي إلى صراط العزيز الحميد: يأمر بكل صفة تزكي النفس، وينهى عن كل صفة قبيحة",
+      "en": "And guides to the path of the Mighty, the Praiseworthy: commanding every trait that purifies the soul, forbidding every ugly one",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العزيز الذي لا يغالب، الحميد في جميع أقواله وأفعاله",
+      "en": "Ibn Kathir: the Mighty whom none can overcome, the Praiseworthy in all His words and deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذه منقبة لأهل العلم، جعلهم الله حجة على المكذبين",
+      "en": "This is an honour for the people of knowledge: Allah made them a proof against the deniers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

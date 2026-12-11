@@ -1,0 +1,60 @@
+{
+  "id": 3599,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:66",
+  "ayah_text_ar": "يَوْمَ تُقَلَّبُ وُجُوهُهُمْ فِى ٱلنَّارِ يَقُولُونَ يَـٰلَيْتَنَآ أَطَعْنَا ٱللَّهَ وَأَطَعْنَا ٱلرَّسُولَا۠",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:66, retrieved 2026-12-11.",
+  "translation_en": "The Day their faces will be turned about in the Fire, they will say, \"How we wish we had obeyed Allāh and obeyed the Messenger.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ليتنا أطعنا الله وأطعنا الرسولا | تفسير الأحزاب (66)",
+  "title_en": "If only we had obeyed | Tafsir of Al-Ahzab (66)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:66/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:66",
+      "retrieved": "2026-12-11",
+      "excerpt": "فيذوقون حرها، ويشتد عليهم أمرها، ويتحسرون على ما أسلفوا ... ولكن أمنية فات وقتها، فلم تفدهم إلا حسرة وندمًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:66/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:63, 33:64, 33:65, 33:66, 33:67, 33:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "Would that I had taken a path with the Messenger."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم تقلب وجوههم في النار: فيذوقون حرها ويتحسرون على ما أسلفوا",
+      "en": "The Day their faces are turned over in the Fire: tasting its heat and regretting what they did",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "يقولون يا ليتنا أطعنا الله وأطعنا الرسولا: ولكن أمنية فات وقتها، فلم تفدهم إلا حسرة",
+      "en": "They will say: if only we had obeyed Allah and obeyed the Messenger; a wish past its time, bringing only regret",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: ويوم يعض الظالم على يديه يقول يا ليتني اتخذت مع الرسول سبيلا",
+      "en": "Ibn Kathir: like His words: the Day the wrongdoer bites his hands, saying: if only I had taken a path with the Messenger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

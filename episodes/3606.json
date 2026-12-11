@@ -1,0 +1,60 @@
+{
+  "id": 3606,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:73",
+  "ayah_text_ar": "لِّيُعَذِّبَ ٱللَّهُ ٱلْمُنَـٰفِقِينَ وَٱلْمُنَـٰفِقَـٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَـٰتِ وَيَتُوبَ ٱللَّهُ عَلَى ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ ۗ وَكَانَ ٱللَّهُ غَفُورًا رَّحِيمًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:73, retrieved 2026-12-11.",
+  "translation_en": "[It was] so that Allāh may punish the hypocrite men and hypocrite women and the men and women who associate others with Him and that Allāh may accept repentance from the believing men and believing women. And ever is Allāh Forgiving and Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويتوب الله على المؤمنين والمؤمنات | تفسير الأحزاب (73)",
+  "title_en": "Allah turns to the believers | Tafsir of Al-Ahzab (73)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:73/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "فذكر اللّه تعالى أعمال هؤلاء الأقسام الثلاثة، وما لهم من الثواب والعقاب ... الدالين على تمام مغفرة اللّه، وسعة رحمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:73/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:72, 33:73",
+      "retrieved": "2026-12-11",
+      "excerpt": "because the sons of Adam have undertaken to fulfill the Amanah,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فذكر الله أعمال هؤلاء الأقسام الثلاثة، وما لهم من الثواب والعقاب",
+      "en": "Allah names the deeds of these three groups and what reward or punishment awaits them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ليعذب الله المنافقين والمنافقات والمشركين والمشركات: ابن كثير: لأن بني آدم التزموا الأمانة",
+      "en": "That Allah may punish the hypocrites and idolaters, men and women: Ibn Kathir said, because the children of Adam took on the Trust",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويتوب الله على المؤمنين والمؤمنات وكان الله غفورا رحيما: ختمها باسمين دالين على تمام مغفرته وسعة رحمته",
+      "en": "And turn to the believing men and women; Allah is Forgiving, Merciful: ending with two names showing His full forgiveness and vast mercy",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

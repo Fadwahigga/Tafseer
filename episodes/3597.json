@@ -1,0 +1,60 @@
+{
+  "id": 3597,
+  "surah": 33,
+  "surah_name_ar": "الأحزاب",
+  "surah_name_en": "Al-Ahzab",
+  "ayahs": "33:64",
+  "ayah_text_ar": "إِنَّ ٱللَّهَ لَعَنَ ٱلْكَـٰفِرِينَ وَأَعَدَّ لَهُمْ سَعِيرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 33:64, retrieved 2026-12-11.",
+  "translation_en": "Indeed, Allāh has cursed the disbelievers and prepared for them a Blaze.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لعن الكافرين وأعد لهم سعيرا | تفسير الأحزاب (64)",
+  "title_en": "Cursed the disbelievers | Tafsir of Al-Ahzab (64)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/33:64/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 33:64",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأبعدهم في الدنيا والآخرة من رحمته، وكفى بذلك عقابًا ... أي: نارًا موقدة، تسعر في أجسامهم، ويبلغ العذاب إلى أفئدتهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/33:64/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 33:63, 33:64, 33:65, 33:66, 33:67, 33:68",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, He has distanced them from His mercy."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن الله لعن الكافرين: أبعدهم في الدنيا والآخرة من رحمته، وكفى بذلك عقابا",
+      "en": "Allah has cursed the disbelievers: removing them from His mercy in this world and the next, punishment enough",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أبعدهم من رحمته",
+      "en": "Ibn Kathir: He has distanced them from His mercy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأعد لهم سعيرا: نارا موقدة يبلغ العذاب منها أفئدتهم",
+      "en": "And prepared for them a Blaze: a lit fire whose torment reaches their hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

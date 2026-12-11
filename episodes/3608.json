@@ -1,0 +1,60 @@
+{
+  "id": 3608,
+  "surah": 34,
+  "surah_name_ar": "سبإ",
+  "surah_name_en": "Saba",
+  "ayahs": "34:2",
+  "ayah_text_ar": "يَعْلَمُ مَا يَلِجُ فِى ٱلْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعْرُجُ فِيهَا ۚ وَهُوَ ٱلرَّحِيمُ ٱلْغَفُورُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 34:2, retrieved 2026-12-11.",
+  "translation_en": "He knows what penetrates into the earth and what emerges from it and what descends from the heaven and what ascends therein. And He is the Merciful, the Forgiving.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يعلم ما يلج في الأرض | تفسير سبإ (2)",
+  "title_en": "He knows what enters the earth | Tafsir of Saba (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/34:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 34:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: من مطر, وبذر, وحيوان ... من أنواع النباتات, وأصناف الحيوانات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/34:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 34:1, 34:2",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, of raindrops and provision, and what ascends into it, i.e., righteous deeds and other things. ... He does not hasten to punish them, and He forgives the sins of those who repent to Him"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يعلم ما يلج في الأرض وما يخرج منها: من مطر وبذر، ومن أنواع النبات والحيوان",
+      "en": "He knows what enters the earth and what comes from it: rain and seed, and every kind of plant and animal",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما ينزل من السماء وما يعرج فيها: ابن كثير: من القطر والرزق، ومن الأعمال الصالحة",
+      "en": "And what descends from the sky and what rises into it: Ibn Kathir said, raindrops and provision, and righteous deeds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو الرحيم الغفور: لا يعاجل عباده بالعقوبة، ويغفر لمن تاب",
+      "en": "He is the Merciful, the Forgiving: not hastening to punish His servants, forgiving those who repent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
