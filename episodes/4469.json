@@ -1,0 +1,60 @@
+{
+  "id": 4469,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:55",
+  "ayah_text_ar": "يَدْعُونَ فِيهَا بِكُلِّ فَـٰكِهَةٍ ءَامِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:55, retrieved 2026-12-11.",
+  "translation_en": "They will call therein for every [kind of] fruit - safe and secure.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يدعون فيها بكل فاكهة آمنين | تفسير الدخان (55)",
+  "title_en": "Every fruit, in safety | Tafsir of Ad-Dukhan (55)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:55/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:55",
+      "retrieved": "2026-12-11",
+      "excerpt": "مما له اسم في الدنيا ومما لا يوجد له اسم ولا نظير في الدنيا ... أحضر لهم في الحال من غير تعب ولا كلفة ... من انقطاع ذلك وآمنين من مضرته وآمنين من كل مكدر، وآمنين من الخروج منها والموت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:55/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:51, 44:52, 44:53, 44:54, 44:55, 44:56, 44:57, 44:58, 44:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "whatever kinds of fruit they ask for will be brought to them, and they will have the security of knowing that this supply will never come to an end or be withheld"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يدعون فيها بكل فاكهة مما له اسم في الدنيا ومما لا نظير له، تحضر في الحال بلا تعب",
+      "en": "They call for every fruit, of names known in this world and without likeness, brought at once without effort",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "آمنين من انقطاعه ومضرته، ومن كل مكدر، ومن الخروج والموت",
+      "en": "Safe from its ending or harm, from all that troubles, and from leaving and death",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ما طلبوا من الفاكهة أحضر لهم، وهم آمنون أنه لا ينقطع ولا يمنع",
+      "en": "Ibn Kathir: whatever fruit they ask for is brought, and they are secure it will never end or be withheld",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

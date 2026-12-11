@@ -1,0 +1,60 @@
+{
+  "id": 4466,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:52",
+  "ayah_text_ar": "فِى جَنَّـٰتٍ وَعُيُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:52, retrieved 2026-12-11.",
+  "translation_en": "Within gardens and springs,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في جنات وعيون | تفسير الدخان (52)",
+  "title_en": "Among gardens and springs | Tafsir of Ad-Dukhan (52)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:52/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "في جنات وعيون جارية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:51, 44:52, 44:53, 44:54, 44:55, 44:56, 44:57, 44:58, 44:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "When Allah describes the state of the doomed, He follows that with a description of the life of the blessed. ... For this reason the Qur ... This is in direct contrast to the state of the doomed, who will have the tree of Zaqqum and boiling water."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في جنات وعيون جارية",
+      "en": "Among gardens and flowing springs",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما وصف حال الأشقياء ثنى بحال السعداء، ولهذا سمي القرآن مثاني",
+      "en": "Ibn Kathir: after describing the doomed He describes the blessed; for this the Quran is called al-Mathani",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا في مقابلة ما للأشقياء من الزقوم والحميم",
+      "en": "This is the opposite of the Zaqqum and scalding water of the doomed",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

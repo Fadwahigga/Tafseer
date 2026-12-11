@@ -1,0 +1,67 @@
+{
+  "id": 4470,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:56",
+  "ayah_text_ar": "لَا يَذُوقُونَ فِيهَا ٱلْمَوْتَ إِلَّا ٱلْمَوْتَةَ ٱلْأُولَىٰ ۖ وَوَقَىٰهُمْ عَذَابَ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:56, retrieved 2026-12-11.",
+  "translation_en": "They will not taste death therein except the first death, and He will have protected them from the punishment of Hellfire",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يذوقون فيها الموت | تفسير الدخان (56)",
+  "title_en": "No death therein | Tafsir of Ad-Dukhan (56)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:56/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:56",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: ليس فيها موت بالكلية، ولو كان فيها موت يستثنى لم يستثن الموتة الأولى ... فتم لهم كل محبوب مطلوب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:56/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:51, 44:52, 44:53, 44:54, 44:55, 44:56, 44:57, 44:58, 44:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is an exception which reinforces the negation. ... O people of Paradise, it is eternal, no more death ... you will live and never die ... you will be youthful and will never grow old."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس فيها موت بالكلية، ولو كان فيها موت يستثنى لم يستثن الموتة الأولى",
+      "en": "There is no death there at all; had any death there been excepted, it would not be the first death",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتم لهم كل محبوب مطلوب، ووقاهم عذاب الجحيم",
+      "en": "So all they love and seek is complete, and He protected them from the punishment of Hell",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: استثناء يؤكد النفي، وفي الصحيحين: يا أهل الجنة خلود فلا موت",
+      "en": "Ibn Kathir: an exception that reinforces the negation; in the two Sahihs: O people of Paradise, eternity and no death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند مسلم: إن لكم أن تحيوا فلا تموتوا أبدا، وأن تشبوا فلا تهرموا أبدا",
+      "en": "In Muslim: you shall live and never die, and be young and never grow old",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

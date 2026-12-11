@@ -1,0 +1,60 @@
+{
+  "id": 4476,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:3",
+  "ayah_text_ar": "إِنَّ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ لَـَٔايَـٰتٍ لِّلْمُؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:3, retrieved 2026-12-11.",
+  "translation_en": "Indeed, within the heavens and earth are signs for the believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن في السماوات والأرض لآيات | تفسير الجاثية (3)",
+  "title_en": "Signs in heavens and earth | Tafsir of Al-Jathiyah (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/45:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 45:3",
+      "retrieved": "2026-12-11",
+      "excerpt": "وما فيهما من المخلوقات المختلفة الأجناس والأنواع ... لأدلة وحججًا للمؤمنين بها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:1, 45:2, 45:3, 45:4, 45:5",
+      "retrieved": "2026-12-11",
+      "excerpt": "Allah directs His servants to contemplate His favors and gifts ... His great power that is demonstrated by His creating the heavens and the earth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن في السماوات السبع والأرض وما فيهما من المخلوقات المختلفة لأدلة",
+      "en": "In the seven heavens and the earth, and the varied creatures in them, are proofs",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وحججا للمؤمنين بها",
+      "en": "And evidence for those who believe in them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرشد عباده إلى التفكر في نعمه وقدرته التي دل عليها خلق السماوات والأرض",
+      "en": "Ibn Kathir: He directs His servants to reflect on His favours and power, shown in creating heavens and earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

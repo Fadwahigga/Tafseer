@@ -1,0 +1,60 @@
+{
+  "id": 4482,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:9",
+  "ayah_text_ar": "وَإِذَا عَلِمَ مِنْ ءَايَـٰتِنَا شَيْـًٔا ٱتَّخَذَهَا هُزُوًا ۚ أُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ مُّهِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:9, retrieved 2026-12-11.",
+  "translation_en": "And when he knows anything of Our verses, he takes them in ridicule. Those will have a humiliating punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "اتخذها هزوا | تفسير الجاثية (9)",
+  "title_en": "He takes them in mockery | Tafsir of Al-Jathiyah (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/45:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 45:9",
+      "retrieved": "2026-12-11",
+      "excerpt": "اتخذها هزوًا وسُخْرية ... أولئك لهم عذاب يهينهم، ويخزيهم يوم القيامة؛ جزاء استهزائهم بالقرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:6, 45:7, 45:8, 45:9, 45:10, 45:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "he disbelieves in it and takes it as the subject of jest and ridicule, ... for fear that the Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا علم هذا الأفاك الأثيم من آياتنا شيئا اتخذها هزوا وسخرية",
+      "en": "When this sinful liar learns anything of Our signs, he takes it in mockery and ridicule",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "أولئك لهم عذاب يهينهم ويخزيهم يوم القيامة، جزاء استهزائهم بالقرآن",
+      "en": "Theirs is a punishment that humiliates and disgraces them on Resurrection Day, for mocking the Quran",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا حفظ شيئا من القرآن كفر به واتخذه سخرية، وفي مسلم النهي عن السفر بالمصحف إلى أرض العدو مخافة أن يناله العدو",
+      "en": "Ibn Kathir: if he learns anything of the Quran he rejects and ridicules it; in Muslim, carrying the Quran into enemy land was forbidden lest the enemy desecrate it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

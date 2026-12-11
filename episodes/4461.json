@@ -1,0 +1,60 @@
+{
+  "id": 4461,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:47",
+  "ayah_text_ar": "خُذُوهُ فَٱعْتِلُوهُ إِلَىٰ سَوَآءِ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:47, retrieved 2026-12-11.",
+  "translation_en": "[It will be commanded], \"Seize him and drag him into the midst of the Hellfire,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خذوه فاعتلوه | تفسير الدخان (47)",
+  "title_en": "Seize him and drag him | Tafsir of Ad-Dukhan (47)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:47/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:47",
+      "retrieved": "2026-12-11",
+      "excerpt": "خذوا هذا الأثيم الفاجر فادفعوه ... وسوقوه بعنف إلى وسط الجحيم يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "drag him by pulling him and pushing him on his back. ... means, take him and push him. ... means, into the middle of it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خذوا هذا الأثيم الفاجر فادفعوه",
+      "en": "Seize this sinful evildoer and push him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وسوقوه بعنف إلى وسط الجحيم يوم القيامة",
+      "en": "And drive him roughly into the midst of Hell on Resurrection Day",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جروه وادفعوه على ظهره، وقال مجاهد: خذوه وادفعوه، إلى وسطها",
+      "en": "Ibn Kathir: drag him, pushing him on his back; Mujahid said: take him and push him, into its middle",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4468,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:54",
+  "ayah_text_ar": "كَذَٰلِكَ وَزَوَّجْنَـٰهُم بِحُورٍ عِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:54, retrieved 2026-12-11.",
+  "translation_en": "Thus. And We will marry them to fair women with large, [beautiful] eyes.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وزوجناهم بحور عين | تفسير الدخان (54)",
+  "title_en": "Wed to fair companions | Tafsir of Ad-Dukhan (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "النعيم التام والسرور الكامل ... يحار الطرف في حسنهن ... أي: ضخام الأعين حسانها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:51, 44:52, 44:53, 44:54, 44:55, 44:56, 44:57, 44:58, 44:59",
+      "retrieved": "2026-12-11",
+      "excerpt": "This will be a gift in addition to the beautiful wives given to them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذلك النعيم التام والسرور الكامل",
+      "en": "Thus the complete bliss and perfect joy",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وزوجناهم بحور: جميلات يحار الطرف في حسنهن، عين: ضخام الأعين حسانها",
+      "en": "We wed them to hur: so beautiful the eye is bewildered, with wide, lovely eyes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا عطاء زائد على الزوجات الحسان",
+      "en": "Ibn Kathir: a gift in addition to the beautiful wives given to them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

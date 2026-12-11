@@ -1,0 +1,60 @@
+{
+  "id": 4458,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:44",
+  "ayah_text_ar": "طَعَامُ ٱلْأَثِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:44, retrieved 2026-12-11.",
+  "translation_en": "Is food for the sinful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "طعام الأثيم | تفسير الدخان (44)",
+  "title_en": "Food of the sinner | Tafsir of Ad-Dukhan (44)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:44/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:43, 44:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "إن شجرة الزقوم التي تخرج في أصل الجحيم، ثمرها طعام صاحب الآثام الكثيرة ... وأكبر الآثام الشرك بالله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "Say, the tree of Zaqqum is the food of the evildoer. ... If a drop of it were to fall on the earth, it would corrupt the living of all the people of earth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن شجرة الزقوم التي تخرج في أصل الجحيم ثمرها طعام صاحب الآثام الكثيرة",
+      "en": "The tree of Zaqqum, growing at the root of Hell, its fruit is the food of one of many sins",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وأكبر الآثام الشرك بالله",
+      "en": "And the greatest sin is associating partners with Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال أبو الدرداء: شجرة الزقوم طعام الفاجر، وقال مجاهد: لو وقعت منها قطرة في الأرض لأفسدت على أهلها معايشهم",
+      "en": "Ibn Kathir: Abu ad-Darda said: the tree of Zaqqum is the food of the evildoer; Mujahid said: a drop of it falling to earth would ruin the living of its people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

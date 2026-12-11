@@ -1,0 +1,60 @@
+{
+  "id": 4479,
+  "surah": 45,
+  "surah_name_ar": "الجاثية",
+  "surah_name_en": "Al-Jathiyah",
+  "ayahs": "45:6",
+  "ayah_text_ar": "تِلْكَ ءَايَـٰتُ ٱللَّهِ نَتْلُوهَا عَلَيْكَ بِٱلْحَقِّ ۖ فَبِأَىِّ حَدِيثٍۭ بَعْدَ ٱللَّهِ وَءَايَـٰتِهِۦ يُؤْمِنُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 45:6, retrieved 2026-12-11.",
+  "translation_en": "These are the verses of Allāh which We recite to you in truth. Then in what statement after Allāh and His verses will they believe?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فبأي حديث بعد الله وآياته يؤمنون | تفسير الجاثية (6)",
+  "title_en": "In what speech will they believe | Tafsir of Al-Jathiyah (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/45:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 45:6",
+      "retrieved": "2026-12-11",
+      "excerpt": "هذه الآيات والحجج نتلوها عليك ... فبأي حديث بعد الله وآياته وأدلته على أنه الإله الحق وحده لا شريك له يؤمنون ويصدقون ويعملون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/45:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:6, 45:7, 45:8, 45:9, 45:10, 45:11",
+      "retrieved": "2026-12-11",
+      "excerpt": "for they contain the truth from the Truth (i.e., Allah). ... what speech after Allah and His Ayat will they then believe in"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذه الآيات والحجج نتلوها عليك بالحق",
+      "en": "These are the signs and proofs We recite to you in truth",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فبأي حديث بعد الله وآياته وأدلته على أنه الإله الحق وحده يؤمنون؟",
+      "en": "In what speech, after Allah and His signs and proofs that He alone is the true God, will they believe?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيها الحق من الحق، فإن لم يؤمنوا بها فبأي كلام بعدها يؤمنون؟",
+      "en": "Ibn Kathir: they hold truth from the Truth; if they do not believe in them, what speech after them will they believe?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

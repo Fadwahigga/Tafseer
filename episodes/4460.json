@@ -1,0 +1,60 @@
+{
+  "id": 4460,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:46",
+  "ayah_text_ar": "كَغَلْىِ ٱلْحَمِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:46, retrieved 2026-12-11.",
+  "translation_en": "Like the boiling of scalding water.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كغلي الحميم | تفسير الدخان (46)",
+  "title_en": "Like boiling water | Tafsir of Ad-Dukhan (46)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:46/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:45, 44:46",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثمر شجرة الزقوم كالمَعْدِن المذاب يغلي في بطون المشركين ... كغلي الماء الذي بلغ الغاية في الحرارة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "because of its heat and rancidity."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثمر شجرة الزقوم كالمعدن المذاب يغلي في بطون المشركين",
+      "en": "The fruit of Zaqqum, like molten metal, boils in the bellies of the idolaters",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "كغلي الماء الذي بلغ الغاية في الحرارة",
+      "en": "Like the boiling of water that has reached the utmost heat",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من حرارته ورداءته",
+      "en": "Ibn Kathir: because of its heat and rancidity",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

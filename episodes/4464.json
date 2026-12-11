@@ -1,0 +1,60 @@
+{
+  "id": 4464,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:50",
+  "ayah_text_ar": "إِنَّ هَـٰذَا مَا كُنتُم بِهِۦ تَمْتَرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:50, retrieved 2026-12-11.",
+  "translation_en": "Indeed, this is what you used to dispute.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هذا ما كنتم به تمترون | تفسير الدخان (50)",
+  "title_en": "What you used to doubt | Tafsir of Ad-Dukhan (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: تشكون ... فالآن صار عندكم حق اليقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the Fire which you used to deny."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن هذا العذاب العظيم ما كنتم به تمترون: تشكون",
+      "en": "This great punishment is what you used to dispute: to doubt",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالآن صار عندكم حق اليقين",
+      "en": "Now it has become certain truth for you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: هذه النار التي كنتم بها تكذبون",
+      "en": "Ibn Kathir: as in: this is the Fire which you used to deny",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

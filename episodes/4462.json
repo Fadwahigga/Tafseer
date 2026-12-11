@@ -1,0 +1,60 @@
+{
+  "id": 4462,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:48",
+  "ayah_text_ar": "ثُمَّ صُبُّوا۟ فَوْقَ رَأْسِهِۦ مِنْ عَذَابِ ٱلْحَمِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:48, retrieved 2026-12-11.",
+  "translation_en": "Then pour over his head from the torment of scalding water.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم صبوا فوق رأسه | تفسير الدخان (48)",
+  "title_en": "Pour over his head | Tafsir of Ad-Dukhan (48)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/44:48/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 44:48",
+      "retrieved": "2026-12-11",
+      "excerpt": "ثم صبُّوا فوق رأس هذا الأثيم الماء الذي تناهت شدة حرارته ... فلا يفارقه العذاب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:48/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "With it will melt what is within their bellies, as well as (their) skins."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم صبوا فوق رأس هذا الأثيم الماء الذي تناهت شدة حرارته",
+      "en": "Then pour over this sinner's head water of the utmost heat",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فلا يفارقه العذاب",
+      "en": "So the punishment never leaves him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: يصب من فوق رءوسهم الحميم، يصهر به ما في بطونهم والجلود",
+      "en": "Ibn Kathir: as in: scalding water poured over their heads, melting what is in their bellies and their skins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

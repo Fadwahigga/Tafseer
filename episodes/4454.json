@@ -1,0 +1,60 @@
+{
+  "id": 4454,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:40",
+  "ayah_text_ar": "إِنَّ يَوْمَ ٱلْفَصْلِ مِيقَـٰتُهُمْ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:40, retrieved 2026-12-11.",
+  "translation_en": "Indeed, the Day of Judgement is the appointed time for them all -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن يوم الفصل ميقاتهم أجمعين | تفسير الدخان (40)",
+  "title_en": "The Day of Sorting | Tafsir of Ad-Dukhan (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:40",
+      "retrieved": "2026-12-11",
+      "excerpt": "وهو يوم القيامة الذي يفصل الله به بين الأولين والآخرين وبين كل مختلفين ... أي: الخلائق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:38, 44:39, 44:40, 44:41, 44:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is the Day of Resurrection, when Allah will judge between all creatures, and He will punish the disbelievers and reward the believers. ... He will gather all of them, the first and the last of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن يوم الفصل: يوم القيامة الذي يفصل الله فيه بين الأولين والآخرين وبين كل مختلفين",
+      "en": "The Day of Sorting: Resurrection Day, when Allah judges between the first and last, and between all who differed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ميقاتهم: ميقات الخلائق أجمعين",
+      "en": "Their appointed time: the appointed time of all creation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يحكم فيه بين الخلائق، فيعذب الكافرين ويثيب المؤمنين، ويجمع الأولين والآخرين",
+      "en": "Ibn Kathir: He judges all creatures then, punishing disbelievers and rewarding believers, gathering the first and the last",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

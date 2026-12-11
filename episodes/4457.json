@@ -1,0 +1,60 @@
+{
+  "id": 4457,
+  "surah": 44,
+  "surah_name_ar": "الدخان",
+  "surah_name_en": "Ad-Dukhan",
+  "ayahs": "44:43",
+  "ayah_text_ar": "إِنَّ شَجَرَتَ ٱلزَّقُّومِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 44:43, retrieved 2026-12-11.",
+  "translation_en": "Indeed, the tree of zaqqūm",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن شجرة الزقوم | تفسير الدخان (43)",
+  "title_en": "The tree of Zaqqum | Tafsir of Ad-Dukhan (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/44:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 44:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "ذكر افتراقهم إلى فريقين: فريق في الجنة، وفريق في السعير ... شر الأشجار وأفظعها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/44:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 44:43, 44:44, 44:45, 44:46, 44:47, 44:48, 44:49, 44:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "Those who sinned by their words and in deeds. These are the disbelievers. ... undoubtedly he is included among those referred to in this Ayah, but it is not specifically about him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما ذكر يوم الفصل ذكر افتراقهم إلى فريقين: فريق في الجنة وفريق في السعير",
+      "en": "Having mentioned the Day of Sorting, He mentions their division: a party in Paradise and a party in the Blaze",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وطعام الآثمين بالكفر والمعاصي شجرة الزقوم، شر الأشجار وأفظعها",
+      "en": "The food of those who sinned by disbelief and sins is the tree of Zaqqum, the worst and most hideous of trees",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأثيم من أثم بقوله وفعله وهم الكفار، وقيل أبو جهل، وهو داخل فيها وليست خاصة به",
+      "en": "Ibn Kathir: the sinner is who sinned in word and deed, the disbelievers; some said Abu Jahl, who is included though it is not about him alone",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
