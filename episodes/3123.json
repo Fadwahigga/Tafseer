@@ -1,0 +1,60 @@
+{
+  "id": 3123,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:191",
+  "ayah_text_ar": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:191, retrieved 2026-12-11.",
+  "translation_en": "And indeed, your Lord - He is the Exalted in Might, the Merciful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "العزيز الرحيم | تفسير الشعراء (191)",
+  "title_en": "The Almighty, the Merciful | Tafsir of Ash-Shu'ara (191)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:191/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:191",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي امتنع بقدرته, عن إدراك أحد, وقهر كل مخلوق ... ومن عزته أن أهلك أعداءه حين كذبوا رسله، ومن رحمته, أن نجى أولياءه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:191/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:185, 26:186, 26:187, 26:188, 26:189, 26:190, 26:191",
+      "retrieved": "2026-12-11",
+      "excerpt": "and Most Merciful towards His believing servants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإن ربك لهو العزيز: الذي امتنع بقدرته عن إدراك أحد، وقهر كل مخلوق",
+      "en": "Your Lord is the Almighty: beyond anyone's reach by His power, subduing every creature",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عزيز في انتقامه من الكافرين، رحيم بعباده المؤمنين",
+      "en": "Ibn Kathir: Almighty in punishing the disbelievers, Merciful to His believing servants",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن عزته أهلك أعداءه، ومن رحمته نجى أولياءه",
+      "en": "Of His might He destroyed His enemies, and of His mercy He saved His allies",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

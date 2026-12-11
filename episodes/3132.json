@@ -1,0 +1,60 @@
+{
+  "id": 3132,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:200",
+  "ayah_text_ar": "كَذَٰلِكَ سَلَكْنَـٰهُ فِى قُلُوبِ ٱلْمُجْرِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:200, retrieved 2026-12-11.",
+  "translation_en": "Thus have We inserted it [i.e., disbelief] into the hearts of the criminals.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذلك سلكناه في قلوب المجرمين | تفسير الشعراء (200)",
+  "title_en": "Thus We inserted it in the hearts of criminals | Tafsir of Ash-Shu'ara (200)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:200/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:200",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أدخلنا التكذيب, وأنظمناه في قلوب أهل الإجرام, كما يدخل السلك في الإبرة ... وذلك بسبب ظلمهم وجرمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:200/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:200, 26:201, 26:202, 26:203, 26:204, 26:205, 26:206, 26:207, 26:208, 26:209",
+      "retrieved": "2026-12-11",
+      "excerpt": "thus We caused denial, disbelief, rejection and stubbornness to enter the hearts of the sinners."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذلك سلكناه في قلوب المجرمين: أدخلنا التكذيب في قلوبهم كما يدخل السلك في الإبرة",
+      "en": "Thus We inserted it into the hearts of the criminals: We put denial in their hearts as thread goes through a needle",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وذلك بسبب ظلمهم وجرمهم",
+      "en": "That was because of their injustice and crimes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أدخلنا التكذيب والكفر والجحود والعناد في قلوب المجرمين",
+      "en": "Ibn Kathir: We caused denial, disbelief, rejection and stubbornness to enter the hearts of the sinners",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

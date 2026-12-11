@@ -1,0 +1,60 @@
+{
+  "id": 3110,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:178",
+  "ayah_text_ar": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:178, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I am to you a trustworthy messenger.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني لكم رسول أمين | تفسير الشعراء (178)",
+  "title_en": "A trustworthy messenger to you | Tafsir of Ash-Shu'ara (178)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:178/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
+      "retrieved": "2026-12-11",
+      "excerpt": "إني مرسَل إليكم مِنَ الله لهدايتكم، حفيظ على ما أوحى الله به إليَّ من الرسالة ... فكانوا بهذا مكذِّبين لجميع الرسالات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:178/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
+      "retrieved": "2026-12-11",
+      "excerpt": "commanded them to be fair in their weights and measures, the same as is mentioned in the story of Madyan,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني لكم رسول أمين: مرسل من الله لهدايتكم، حفيظ على ما أوحى الله إلي",
+      "en": "I am a trustworthy messenger to you: sent by Allah to guide you, guarding what Allah revealed to me",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وأمرهم بالعدل في المكاييل والموازين، كما في قصة مدين",
+      "en": "Ibn Kathir: he commanded them to be fair in measures and weights, as in the story of Madyan",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكانوا بتكذيبه مكذبين لجميع الرسالات",
+      "en": "By denying him they denied every message",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

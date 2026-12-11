@@ -1,0 +1,60 @@
+{
+  "id": 3129,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:197",
+  "ayah_text_ar": "أَوَلَمْ يَكُن لَّهُمْ ءَايَةً أَن يَعْلَمَهُۥ عُلَمَـٰٓؤُا۟ بَنِىٓ إِسْرَٰٓءِيلَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:197, retrieved 2026-12-11.",
+  "translation_en": "And has it not been a sign to them that it is recognized by the scholars of the Children of Israel?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن يعلمه علماء بني إسرائيل | تفسير الشعراء (197)",
+  "title_en": "The scholars of Israel know it | Tafsir of Ash-Shu'ara (197)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:197/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:197",
+      "retrieved": "2026-12-11",
+      "excerpt": "الذي قد انتهى إليهم العلم ... كما عرف السحرة الذين مهروا في علم السحر, صدق معجزة موسى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:197/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:196, 26:197, 26:198, 26:199",
+      "retrieved": "2026-12-11",
+      "excerpt": "his mission and his Ummah were mentioned in their Books, as was stated by those among them who believed,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أولم يكن لهم آية أن يعلمه علماء بني إسرائيل: الذين انتهى إليهم العلم",
+      "en": "Is it not a sign to them that the scholars of the Children of Israel know it: those who held the knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: اعترف المنصفون منهم بصفة محمد ﷺ وأمته في كتبهم، كعبد الله بن سلام وسلمان الفارسي",
+      "en": "Ibn Kathir: the fair minded among them admitted his description and his nation were in their books, like Abdullah bin Salam and Salman al Farisi",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فما وقع فيه اشتباه يرجع فيه إلى أهل الخبرة، كما عرف السحرة صدق معجزة موسى",
+      "en": "Matters of doubt go back to experts, as the magicians recognised Musa's miracle was true",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

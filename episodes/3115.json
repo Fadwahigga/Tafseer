@@ -1,0 +1,60 @@
+{
+  "id": 3115,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:183",
+  "ayah_text_ar": "وَلَا تَبْخَسُوا۟ ٱلنَّاسَ أَشْيَآءَهُمْ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:183, retrieved 2026-12-11.",
+  "translation_en": "And do not deprive people of their due and do not commit abuse on earth, spreading corruption.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تبخسوا الناس أشياءهم | تفسير الشعراء (183)",
+  "title_en": "Do not deprive people of their due | Tafsir of Ash-Shu'ara (183)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:183/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:182, 26:183",
+      "retrieved": "2026-12-11",
+      "excerpt": "بالشرك والقتل والنهب وتخويف الناس وارتكاب المعاصي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:183/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:181, 26:182, 26:183, 26:184",
+      "retrieved": "2026-12-11",
+      "excerpt": "means, do not shortchange them. ... means, by engaging in banditry."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تبخسوا الناس أشياءهم: لا تنقصوهم",
+      "en": "Do not deprive people of their things: do not shortchange them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تعثوا في الأرض مفسدين: بالشرك والقتل والنهب وتخويف الناس وارتكاب المعاصي",
+      "en": "Do not spread corruption on earth: through idolatry, killing, plunder, terrorising people and sin",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بقطع الطريق، كما قال: ولا تقعدوا بكل صراط توعدون",
+      "en": "Ibn Kathir: by banditry, as He said: do not sit on every road, threatening",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

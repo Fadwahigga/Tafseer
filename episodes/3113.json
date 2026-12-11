@@ -1,0 +1,60 @@
+{
+  "id": 3113,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:181",
+  "ayah_text_ar": "۞ أَوْفُوا۟ ٱلْكَيْلَ وَلَا تَكُونُوا۟ مِنَ ٱلْمُخْسِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:181, retrieved 2026-12-11.",
+  "translation_en": "Give full measure and do not be of those who cause loss.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أوفوا الكيل | تفسير الشعراء (181)",
+  "title_en": "Give full measure | Tafsir of Ash-Shu'ara (181)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:181/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:181",
+      "retrieved": "2026-12-11",
+      "excerpt": "وكانوا - مع شركهم - يبخسون المكاييل والموازين ... الذين ينقصون الناس أموالهم ويسلبونها ببخس المكيال والميزان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:181/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:181, 26:182, 26:183, 26:184",
+      "retrieved": "2026-12-11",
+      "excerpt": "Give as you take, and take as you give."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وكانوا مع شركهم يبخسون المكاييل والموازين",
+      "en": "Besides their idolatry, they cheated in measures and weights",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أوفوا الكيل ولا تكونوا من المخسرين: الذين ينقصون الناس أموالهم ببخس المكيال والميزان",
+      "en": "Give full measure and do not cause loss: like those who rob people through short measure and weight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أعطوا كما تأخذون، وخذوا كما تعطون",
+      "en": "Ibn Kathir: give as you take, and take as you give",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

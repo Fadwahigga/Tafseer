@@ -1,0 +1,60 @@
+{
+  "id": 3106,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:174",
+  "ayah_text_ar": "إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:174, retrieved 2026-12-11.",
+  "translation_en": "Indeed in that is a sign, but most of them were not to be believers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن في ذلك لآية | تفسير الشعراء (174)",
+  "title_en": "In that is a sign | Tafsir of Ash-Shu'ara (174)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:174/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:174",
+      "retrieved": "2026-12-11",
+      "excerpt": "إن في ذلك العقاب الذي نزل بقوم لوط لَعبرة وموعظة ... يتعظ بها المكذبون. وما كان أكثرهم مؤمنين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:174/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:165, 26:166, 26:167, 26:168, 26:169, 26:170, 26:171, 26:172, 26:173, 26:174",
+      "retrieved": "2026-12-11",
+      "excerpt": "This is similar to what Allah says about them in Surat Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن في ذلك لآية: إن في العقاب الذي نزل بقوم لوط لعبرة وموعظة",
+      "en": "In that is a sign: the punishment that struck Lut's people is a lesson and a warning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "يتعظ بها المكذبون، وما كان أكثرهم مؤمنين",
+      "en": "For deniers to heed, yet most of them were not believers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما ذكر في الأعراف وهود والحجر",
+      "en": "Ibn Kathir: as also told in al Araf, Hud and al Hijr",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

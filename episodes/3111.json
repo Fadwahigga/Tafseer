@@ -1,0 +1,60 @@
+{
+  "id": 3111,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:179",
+  "ayah_text_ar": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:179, retrieved 2026-12-11.",
+  "translation_en": "So fear Allāh and obey me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاتقوا الله وأطيعون | تفسير الشعراء (179)",
+  "title_en": "So fear Allah and obey me | Tafsir of Ash-Shu'ara (179)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:179/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
+      "retrieved": "2026-12-11",
+      "excerpt": "فخافوا عقاب الله، واتبعوا ما دعوتكم إليه مِن هداية الله؛ لترشدوا ... ألا تخشون عقاب الله على شرككم ومعاصيكم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:179/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
+      "retrieved": "2026-12-11",
+      "excerpt": "which also indicates that they were the same nation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاتقوا الله وأطيعون: خافوا عقاب الله، واتبعوا ما دعوتكم إليه لترشدوا",
+      "en": "So fear Allah and obey me: fear Allah's punishment and follow my call, to be rightly guided",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ألا تخشون عقاب الله على شرككم ومعاصيكم",
+      "en": "Do you not fear Allah's punishment for your idolatry and sins",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الصحيح أنهم أمة واحدة، ودعاهم شعيب بما دعا به أهل مدين",
+      "en": "Ibn Kathir: the correct view is they were one nation, and Shuayb called them as he called Madyan",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

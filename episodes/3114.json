@@ -1,0 +1,60 @@
+{
+  "id": 3114,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:182",
+  "ayah_text_ar": "وَزِنُوا۟ بِٱلْقِسْطَاسِ ٱلْمُسْتَقِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:182, retrieved 2026-12-11.",
+  "translation_en": "And weigh with an even [i.e., honest] balance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وزنوا بالقسطاس المستقيم | تفسير الشعراء (182)",
+  "title_en": "Weigh with an honest balance | Tafsir of Ash-Shu'ara (182)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:182/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:182, 26:183",
+      "retrieved": "2026-12-11",
+      "excerpt": "وَزِنوا بالميزان العدل المستقيم ... ولا تنقصوا الناس شيئًا مِن حقوقهم في كيل أو وزن أو غير ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:182/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:181, 26:182, 26:183, 26:184",
+      "retrieved": "2026-12-11",
+      "excerpt": "The balance is the scales."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وزنوا بالقسطاس المستقيم: بالميزان العدل المستقيم",
+      "en": "Weigh with the straight balance: with a just, true scale",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: القسطاس هو الميزان",
+      "en": "Ibn Kathir: al qistas is the scales",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا تنقصوا الناس شيئا من حقوقهم في كيل أو وزن",
+      "en": "And do not short people any of their due in measure or weight",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
