@@ -92,8 +92,14 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
   `git log --since`, which stops at the first older commit: one commit with a skewed clock on
   top would hide the day's commits and read 0.
 - `busy` = runs of that workflow, among its newest 10, not yet `completed`.
-- Starts the workflow once if `LEFT=yes`, `busy=0` and `done_today < due`. A failed `gh` call
-  warns and skips that playlist for the hour; the others still run.
+- Starts the workflow once if `LEFT=yes`, `busy=0`, `done_today < due` and the rolling count
+  is under the cap. A failed `gh` call warns and skips that playlist for the hour; the others
+  still run.
+- **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs and manual runs
+  included) with a committer time in the last 24 hours, plus each run this scheduler finds
+  running or starts as it goes. At `CAP=11` nothing starts and the run says "Held ... back";
+  a later hour starts it. The normal schedule is 10 a day, so the cap only bites after an
+  outage's catch-up or extra manual runs (the channel refuses past about 11 to 12).
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
@@ -112,9 +118,9 @@ carried past midnight. Consequences:
 - **Renaming a state commit message breaks scheduling**: the count stays at zero, so the
   scheduler starts that workflow every hour all day and runs into the channel cap.
 - A manual run that uploads also commits the prefix, so it uses up one of the day's slots.
-- The cap is per UTC day, not per rolling 24 hours: after an outage the scheduler can catch up
-  late in the day, and the next morning's slots may then pass the channel cap. Refused
-  uploads fail, keep their pointer and retry the next hour; nothing is skipped or doubled.
+- Slots are per UTC day and the cap is per rolling 24 hours: after an outage the scheduler
+  catches up only as far as the cap allows, so some of that day's slots may be lost at
+  midnight rather than refused by YouTube. A manual run counts toward the cap too.
 - The `juz_amma.yml` line must ship together with `juz_amma.yml`, its data, scripts and
   `state/juz_amma_next.txt`; otherwise `gh run list --workflow juz_amma.yml` fails the step
   (it is the last call, so earlier starts are unaffected).
@@ -251,9 +257,9 @@ occurs in an ayah), 22 `verb`, 5 `hadith` (not in the Quran). Plan and reviewer 
   clips (CC BY-SA 4.0, 2 s between requests, our n maps to Commons n-1 up to 67, n from 68);
   name 1 uses a qurancdn word clip.
 - `scripts/check_names.py files... [--verify-text]` (needs ffprobe): id matches filename,
-  kind rules, hadith grading (`GRADE_RE`: Sahih, Hasan or Da'if, optionally a grader in
-  brackets made of capitalised names such as "al-Albani"; a lowercase note like "to confirm"
-  fails), word and character caps on the explanation, clip exists and is 0 to 8 s,
+  kind rules, hadith grading (`GRADE_RE`: Sahih, Hasan or Da'if, optionally graders in brackets,
+  each from the `GRADERS` list such as "al-Albani"; anything else in the brackets, a note like
+  "to confirm" or "TO CONFIRM", fails, and a new grader is added to that list), word and character caps on the explanation, clip exists and is 0 to 8 s,
   title 100 chars, no trailing period, no em dash. `tests/fails_names.json` must fail.
 - `scripts/names_audio.py`: word position counts real words only (the API's own
   position counts pause marks; per the 2026-12-09 change-log entry 24 of 71 clips were 404).
@@ -328,8 +334,9 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
    `render.py`, the `batch_tools.may_overlap` estimate and the `measure` limit; change all
    three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.
-6. Daily load is 10 of about 11 to 12 uploads; a new scheduled playlist or manual runs
-   exhaust the cap, and refused uploads stall pointers until the window clears.
+6. Daily load is 10 of about 11 to 12 uploads, and the scheduler's `CAP=11` leaves room for
+   one manual run a day. A new scheduled playlist needs the slots and `CAP` revisited; an
+   upload YouTube still refuses fails, keeps its pointer and retries the next hour.
 7. Never clear an uploaded list to "retry" an item: it re-uploads and leaves a dead
    playlist row.
 8. The cron-job.org token expires 2027-12-10.

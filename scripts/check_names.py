@@ -36,13 +36,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check_sources import SOURCE_FIELDS  # noqa: E402
 
 AYAH_RE = re.compile(r"^\d{1,3}:\d{1,3}$")
-# A grade, optionally with the grader in brackets ("Da'if (al-Albani)"). The bracket may hold
-# names only: a reviewer's note such as "grade to confirm on sunnah.com" must not pass, because
-# the grade is printed on the sources slide.
-# Each word a capitalised name, optionally with an article ("al-Albani", "Ibn Hajar", "Shu'ayb
-# al-Arna'ut"), words joined by a space or ", ". Lowercase words ("to confirm") fail.
-_GRADER = r"(?:[a-z]{2,3}-)?[A-Z][A-Za-z']+"
-GRADE_RE = re.compile(rf"^(Sahih|Hasan|Da'if)( \({_GRADER}(?:,? {_GRADER})*\))?$")
+# A grade, optionally with the grader in brackets ("Da'if (al-Albani)"), or several graders
+# joined by ", ". The bracket may hold only a grader from GRADERS: the grade is printed on the
+# sources slide, and no pattern tells a name from a note such as "grade to confirm on
+# sunnah.com" or "TO CONFIRM" or "Check". A new grader is added here, spelled as on the slide.
+GRADERS = ("al-Albani", "al-Bukhari", "Muslim", "at-Tirmidhi", "Abu Dawud", "an-Nasa'i",
+           "Ibn Majah", "Ibn Hibban", "al-Hakim", "adh-Dhahabi", "an-Nawawi", "Ibn Hajar",
+           "al-Haythami", "Ahmad Shakir", "Shu'ayb al-Arna'ut", "Darussalam", "Zubair Ali Za'i")
+_GRADER = "|".join(re.escape(g) for g in GRADERS)
+GRADE_RE = re.compile(rf"^(Sahih|Hasan|Da'if)( \((?:{_GRADER})(?:, (?:{_GRADER}))*\))?$")
 NOTES = ("name", "verb", "hadith")
 HADITH_FIELDS = ("collection", "number", "grade", "text_ar", "text_en", "url")
 AUDIO_FIELDS = ("kind", "author", "licence", "url")

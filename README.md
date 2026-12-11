@@ -25,6 +25,8 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
   most fires on 2026-12-10, so this runs every hour and starts render, names, duas or juz_amma when one has
   fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
   slots are made up later the same day, never carried over, so the daily counts (5, 3, 1, 1) hold.
+  It starts nothing while the last 24 hours already hold 11 uploads (`CAP`, every playlist and
+  manual runs counted), because the channel refuses past about 11 to 12 in any rolling 24 hours.
   A cron-job.org job starts it every hour at :07 with a fine-grained token that expires
   2027-12-10 (renew it then); GitHub's own timer stays as a backup. Inside, it uses the
   built-in `GITHUB_TOKEN` to start the other workflows

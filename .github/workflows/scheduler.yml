@@ -7,7 +7,10 @@ name: Scheduler (starts the upload workflows)
 # since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
 # the next item and moves its pointer. A missed hour is made up the next time this fires; an
 # upload still missing at midnight UTC is not carried into the next day, so the daily count
-# never goes over 5 tafseer + 3 names + 1 dua + 1 Juz Amma (the channel can upload about 11 in 24 hours).
+# never goes over 5 tafseer + 3 names + 1 dua + 1 Juz Amma. The channel refuses uploads past about
+# 11 to 12 in any rolling 24 hours, which a per-day count does not bound (an outage's catch-up late
+# in the day plus the next morning's slots can pass it), so nothing starts while the last 24 hours
+# already hold CAP uploads; the normal 10 a day never reaches it.
 # It uses the built-in GITHUB_TOKEN, which GitHub allows to start workflow_dispatch runs.
 # What starts THIS workflow: since 2026-12-11 a cron-job.org job ("Tafseer scheduler", hourly at
 # :07) calls the workflow_dispatch API with a fine-grained token (this repo only, Actions: read
@@ -43,6 +46,15 @@ jobs:
           NOW=$(date -u +%H%M)
           TODAY=$(date -u +%F)
 
+          # Uploads in the last 24 hours, from every playlist's state commit (surahs and manual
+          # runs too, since the channel counts them all). Each run this scheduler starts, or finds
+          # still running, is added as it goes: it will upload within minutes.
+          CAP=11
+          CUTOFF=$(( $(date -u +%s) - 86400 ))
+          LAST24=$(git log origin/main -n 500 --format='%ct %s' | awk -v c="$CUTOFF" '$1 >= c' | cut -d' ' -f2- \
+            | grep -cE '^Update (state after episode|names state after name|duas state after dua|juz amma state after video|surahs state after) ' || true)
+          echo "uploads in the last 24 hours: $LAST24 (cap $CAP)"
+
           # workflow, slot times (UTC HHMM), start of its state commit message, whether items are left
           run_if_behind() {
             wf="$1"; slots="$2"; msg="$3"; left="$4"
@@ -57,8 +69,12 @@ jobs:
             busy=$(gh run list --workflow "$wf" --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length') \
               || { echo "::warning::could not list runs of $wf; skipped this hour"; return 0; }
             echo "$wf: due $due, done today $done_today, running or queued $busy, items left $left"
+            LAST24=$((LAST24 + busy))
             if [ "$left" = "yes" ] && [ "$busy" = "0" ] && [ "$done_today" -lt "$due" ]; then
-              if gh workflow run "$wf" --ref main; then
+              if [ "$LAST24" -ge "$CAP" ]; then
+                echo "::notice::Held $wf back: $LAST24 uploads in the last 24 hours (cap $CAP); a later hour starts it"
+              elif gh workflow run "$wf" --ref main; then
+                LAST24=$((LAST24 + 1))
                 echo "::notice::Started $wf ($done_today of $due done today)"
               else
                 echo "::warning::could not start $wf; the next hour tries again"
