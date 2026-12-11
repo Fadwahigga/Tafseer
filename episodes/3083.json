@@ -1,0 +1,60 @@
+{
+  "id": 3083,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:151",
+  "ayah_text_ar": "وَلَا تُطِيعُوٓا۟ أَمْرَ ٱلْمُسْرِفِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:151, retrieved 2026-12-11.",
+  "translation_en": "And do not obey the order of the transgressors,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا تطيعوا أمر المسرفين | تفسير الشعراء (151)",
+  "title_en": "Do not obey the transgressors | Tafsir of Ash-Shu'ara (151)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:151/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:150, 26:151, 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولا تنقادوا لأمر المسرفين على أنفسهم المتمادين في معصية الله ... الذين دأبوا على الإفساد في الأرض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:151/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:146, 26:147, 26:148, 26:149, 26:150, 26:151, 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, their chiefs and leaders, who called them to Shirk, disbelief and opposition to the truth."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا تطيعوا أمر المسرفين: المسرفين على أنفسهم المتمادين في معصية الله",
+      "en": "Do not obey the command of the transgressors: those who wrong themselves and persist in disobeying Allah",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هم رؤساؤهم وكبراؤهم الدعاة إلى الشرك والكفر ومخالفة الحق",
+      "en": "Ibn Kathir: their chiefs and leaders, who called them to idolatry, disbelief and opposing the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الذين دأبوا على الإفساد في الأرض",
+      "en": "Who made corruption on earth their habit",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

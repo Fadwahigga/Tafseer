@@ -1,0 +1,67 @@
+{
+  "id": 3084,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:152",
+  "ayah_text_ar": "ٱلَّذِينَ يُفْسِدُونَ فِى ٱلْأَرْضِ وَلَا يُصْلِحُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:152, retrieved 2026-12-11.",
+  "translation_en": "Who cause corruption in the land and do not amend.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين يفسدون في الأرض ولا يصلحون | تفسير الشعراء (152)",
+  "title_en": "They spread corruption and do not reform | Tafsir of Ash-Shu'ara (152)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:152/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "بعمل المعاصي والدعوة إليها ... وهذا أضر ما يكون لأنه شر محض ... ولعلهم الذين قال الله فيهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:152/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:146, 26:147, 26:148, 26:149, 26:150, 26:151, 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "And follow not the command of the extravagant, who make mischief in the land, and reform not."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين يفسدون في الأرض ولا يصلحون: بعمل المعاصي والدعوة إليها",
+      "en": "Who spread corruption on earth and do not reform: by committing sins and calling to them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا أضر ما يكون، لأنه شر محض",
+      "en": "This is the most harmful thing, for it is pure evil",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولعلهم التسعة رهط الذين يفسدون في الأرض ولا يصلحون",
+      "en": "Perhaps they were the nine men who spread corruption and did not reform",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فلا تتبعوا أمر هؤلاء الرؤساء",
+      "en": "Ibn Kathir: so do not follow the command of these chiefs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

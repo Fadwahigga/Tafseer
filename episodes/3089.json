@@ -1,0 +1,60 @@
+{
+  "id": 3089,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:157",
+  "ayah_text_ar": "فَعَقَرُوهَا فَأَصْبَحُوا۟ نَـٰدِمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:157, retrieved 2026-12-11.",
+  "translation_en": "But they hamstrung her and so became regretful.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فعقروها فأصبحوا نادمين | تفسير الشعراء (157)",
+  "title_en": "They hamstrung her and regretted it | Tafsir of Ash-Shu'ara (157)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:157/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:157",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأصبحوا متحسرين على ما فعلوا لَمَّا أيقنوا بالعذاب ... فلم ينفعهم ندمهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:157/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:153, 26:154, 26:155, 26:156, 26:157, 26:158, 26:159",
+      "retrieved": "2026-12-11",
+      "excerpt": "and the time for their destruction drew near, they conspired to kill her:"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فعقروها فأصبحوا نادمين: متحسرين لما أيقنوا بالعذاب",
+      "en": "They hamstrung her and became regretful: grieving when they were certain of the punishment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "فلم ينفعهم ندمهم",
+      "en": "But their regret did not help them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لما طال ذلك وحان هلاكهم، تمالؤوا على قتلها",
+      "en": "Ibn Kathir: after a long time, as their ruin drew near, they conspired to kill her",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

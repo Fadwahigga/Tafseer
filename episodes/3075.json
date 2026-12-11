@@ -1,0 +1,67 @@
+{
+  "id": 3075,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:143",
+  "ayah_text_ar": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:143, retrieved 2026-12-11.",
+  "translation_en": "Indeed, I am to you a trustworthy messenger.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إني لكم رسول أمين | تفسير الشعراء (143)",
+  "title_en": "A trustworthy messenger to you | Tafsir of Ash-Shu'ara (143)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:143/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:143",
+      "retrieved": "2026-12-11",
+      "excerpt": "أرسلني إليكم, لطفا بكم ورحمة ... فتلقوا رحمته بالقبول, وقابلوها بالإذعان ... تعرفون ذلك مني, وذلك يوجب عليكم أن تؤمنوا بي"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:143/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:141, 26:142, 26:143, 26:144, 26:145",
+      "retrieved": "2026-12-11",
+      "excerpt": "but they refused, rejecting him and opposing him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إني لكم رسول: من الله ربكم، أرسلني لطفا بكم ورحمة",
+      "en": "I am a messenger to you: from Allah your Lord, sent out of kindness and mercy to you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فتلقوا رحمته بالقبول، وقابلوها بالإذعان",
+      "en": "So receive His mercy with acceptance and meet it with submission",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أمين: تعرفون ذلك مني، فيجب عليكم أن تؤمنوا بي",
+      "en": "Trustworthy: you know that of me, so you must believe in me",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فأبوا وكذبوه وخالفوه",
+      "en": "Ibn Kathir: but they refused, rejecting and opposing him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 3085,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:153",
+  "ayah_text_ar": "قَالُوٓا۟ إِنَّمَآ أَنتَ مِنَ ٱلْمُسَحَّرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:153, retrieved 2026-12-11.",
+  "translation_en": "They said, \"You are only of those affected by magic.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنما أنت من المسحرين | تفسير الشعراء (153)",
+  "title_en": "You are only one bewitched | Tafsir of Ash-Shu'ara (153)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:153/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:153, 26:154",
+      "retrieved": "2026-12-11",
+      "excerpt": "ما أنت إلا من الذين سُحروا سِحْرًا كثيرًا، حتى غلب السحر على عقلك ... فكيف تتميز علينا بالرسالة؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:153/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:153, 26:154, 26:155, 26:156, 26:157, 26:158, 26:159",
+      "retrieved": "2026-12-11",
+      "excerpt": "They meant he was one affected by witchcraft."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قالوا إنما أنت من المسحرين: سحرت سحرا كثيرا حتى غلب على عقلك",
+      "en": "They said: you are only one bewitched; magicked so much it overcame your mind",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "قال مجاهد: من المسحورين",
+      "en": "Mujahid said: one affected by witchcraft",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكيف تتميز علينا بالرسالة",
+      "en": "So how could you be singled out above us with a message",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

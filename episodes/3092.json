@@ -1,0 +1,60 @@
+{
+  "id": 3092,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:160",
+  "ayah_text_ar": "كَذَّبَتْ قَوْمُ لُوطٍ ٱلْمُرْسَلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:160, retrieved 2026-12-11.",
+  "translation_en": "The people of Lot denied the messengers",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذبت قوم لوط المرسلين | تفسير الشعراء (160)",
+  "title_en": "The people of Lut denied the messengers | Tafsir of Ash-Shu'ara (160)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:160/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:160",
+      "retrieved": "2026-12-11",
+      "excerpt": "تشابهت قلوبهم في الكفر, فتشابهت أقوالهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:160/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:160, 26:161, 26:162, 26:163, 26:164",
+      "retrieved": "2026-12-11",
+      "excerpt": "He was Lut bin Haran bin Azar, ... They lived in Sadum (Sodom) and its environs,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذبت قوم لوط المرسلين: قال لهم وقالوا كما قال من قبلهم، تشابهت قلوبهم فتشابهت أقوالهم",
+      "en": "The people of Lut denied the messengers: they spoke like those before them; their hearts were alike, so their words were alike",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لوط بن هاران بن آزر، ابن أخي إبراهيم، أرسل في حياة إبراهيم",
+      "en": "Ibn Kathir: Lut was the son of Haran son of Azar, Ibrahim's nephew, sent in Ibrahim's lifetime",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكانوا في سدوم وما حولها، فجعلها الله بحيرة منتنة في غور الأردن",
+      "en": "They lived in Sodom and around it, which Allah turned into a foul lake in the Jordan valley",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

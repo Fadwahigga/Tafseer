@@ -1,0 +1,67 @@
+{
+  "id": 3086,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:154",
+  "ayah_text_ar": "مَآ أَنتَ إِلَّا بَشَرٌ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:154, retrieved 2026-12-11.",
+  "translation_en": "You are but a man like ourselves, so bring a sign, if you should be of the truthful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أنت إلا بشر مثلنا | تفسير الشعراء (154)",
+  "title_en": "You are only a man like us | Tafsir of Ash-Shu'ara (154)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:154/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:154",
+      "retrieved": "2026-12-11",
+      "excerpt": "فأي فضيلة فقتنا بها حتى تدعونا إلى اتباعك؟ ... هذا مع أن مجرد اعتبار حالته وحالة ما دعا إليه من أكبر الآيات البينات على صحة ما جاء به وصدقه ... ولكنهم من قسوتهم سألوا آيات الاقتراح التي في الغالب لا يفلح من طلبها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:154/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:153, 26:154, 26:155, 26:156, 26:157, 26:158, 26:159",
+      "retrieved": "2026-12-11",
+      "excerpt": "how can you receive Revelation when we do not"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما أنت إلا بشر مثلنا: فأي فضيلة فقتنا بها حتى تدعونا إلى اتباعك",
+      "en": "You are only a man like us: what merit raised you above us that you call us to follow you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كيف يوحى إليك دوننا",
+      "en": "Ibn Kathir: how can revelation come to you and not to us",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأت بآية إن كنت من الصادقين، مع أن حاله ودعوته من أكبر الآيات على صدقه",
+      "en": "Bring a sign if you are truthful, though his life and his call were among the greatest signs of his truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولكنهم سألوا آيات الاقتراح، وطالبها في الغالب لا يفلح لأنه متعنت",
+      "en": "But they demanded signs of their choosing, and such demanders rarely succeed, being obstinate",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

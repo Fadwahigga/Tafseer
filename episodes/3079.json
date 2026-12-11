@@ -1,0 +1,60 @@
+{
+  "id": 3079,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:147",
+  "ayah_text_ar": "فِى جَنَّـٰتٍ وَعُيُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:147, retrieved 2026-12-11.",
+  "translation_en": "Within gardens and springs",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في جنات وعيون | تفسير الشعراء (147)",
+  "title_en": "In gardens and springs | Tafsir of Ash-Shu'ara (147)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:147/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:146, 26:147, 26:148, 26:149",
+      "retrieved": "2026-12-11",
+      "excerpt": "في حدائق مثمرة وعيون جارية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:147/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:146, 26:147, 26:148, 26:149, 26:150, 26:151, 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "giving them gardens and flowing springs, and bringing forth for them crops and fruits. ... reminding them of the blessings that Allah had bestowed upon them,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في جنات وعيون: حدائق مثمرة وعيون جارية",
+      "en": "In gardens and springs: fruitful orchards and flowing springs",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وأعطاهم الجنات والعيون والزروع والثمار",
+      "en": "Ibn Kathir: He gave them gardens, flowing springs, crops and fruits",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فذكرهم بها ليشكروا المنعم",
+      "en": "He reminded them of these so they would thank the Giver",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

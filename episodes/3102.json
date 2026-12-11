@@ -1,0 +1,60 @@
+{
+  "id": 3102,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:170",
+  "ayah_text_ar": "فَنَجَّيْنَـٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:170, retrieved 2026-12-11.",
+  "translation_en": "So We saved him and his family, all,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فنجيناه وأهله أجمعين | تفسير الشعراء (170)",
+  "title_en": "We saved him and his family | Tafsir of Ash-Shu'ara (170)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:170/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:170, 26:171",
+      "retrieved": "2026-12-11",
+      "excerpt": "فنجيناه وأهل بيته والمستجيبين لدعوته أجمعين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:170/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:165, 26:166, 26:167, 26:168, 26:169, 26:170, 26:171, 26:172, 26:173, 26:174",
+      "retrieved": "2026-12-11",
+      "excerpt": "where Allah commanded him to take his family at night, ... So they patiently obeyed the command of Allah and persevered,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فنجيناه وأهله أجمعين: وأهل بيته والمستجيبين لدعوته",
+      "en": "So We saved him and his family, all: his household and those who answered his call",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمره أن يسري بأهله ليلا، ولا يلتفتوا إذا سمعوا الصيحة",
+      "en": "Ibn Kathir: He commanded him to leave with his family by night and not turn around on hearing the blast",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فصبروا لأمر الله، فأنجاهم",
+      "en": "They held to Allah's command patiently, and He saved them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

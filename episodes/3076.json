@@ -1,0 +1,60 @@
+{
+  "id": 3076,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:144",
+  "ayah_text_ar": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:144, retrieved 2026-12-11.",
+  "translation_en": "So fear Allāh and obey me.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فاتقوا الله وأطيعون | تفسير الشعراء (144)",
+  "title_en": "So fear Allah and obey me | Tafsir of Ash-Shu'ara (144)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:144/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:142, 26:143, 26:144, 26:145",
+      "retrieved": "2026-12-11",
+      "excerpt": "فاحذروا عقابه تعالى، وامتثلوا ما دعوتكم إليه ... حفيظ على هذه الرسالة كما تلقيتها عن الله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:144/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:141, 26:142, 26:143, 26:144, 26:145",
+      "retrieved": "2026-12-11",
+      "excerpt": "Then he reminded them of the blessings of Allah."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاتقوا الله وأطيعون: فاحذروا عقابه، وامتثلوا ما دعوتكم إليه",
+      "en": "So fear Allah and obey me: beware His punishment and follow what I call you to",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "إني مرسل من الله إليكم، حفيظ على الرسالة كما تلقيتها",
+      "en": "I am sent to you by Allah, guarding the message exactly as I received it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ثم ذكرهم نعم الله عليهم",
+      "en": "Ibn Kathir: then he reminded them of Allah's blessings",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

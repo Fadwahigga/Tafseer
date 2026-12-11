@@ -1,0 +1,60 @@
+{
+  "id": 3078,
+  "surah": 26,
+  "surah_name_ar": "الشعراء",
+  "surah_name_en": "Ash-Shu'ara",
+  "ayahs": "26:146",
+  "ayah_text_ar": "أَتُتْرَكُونَ فِى مَا هَـٰهُنَآ ءَامِنِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 26:146, retrieved 2026-12-11.",
+  "translation_en": "Will you be left in what is here, secure [from death],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أتتركون فيما هاهنا آمنين | تفسير الشعراء (146)",
+  "title_en": "Will you be left here secure | Tafsir of Ash-Shu'ara (146)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/26:146/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:146, 26:147, 26:148, 26:149",
+      "retrieved": "2026-12-11",
+      "excerpt": "أيترككم ربكم فيما أنتم فيه من النعيم مستقرين في هذه الدنيا آمنين من العذاب والزوال والموت؟ ... آمنين من العذاب والزوال والموت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/26:146/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:146, 26:147, 26:148, 26:149, 26:150, 26:151, 26:152",
+      "retrieved": "2026-12-11",
+      "excerpt": "by giving them ample provision and making them safe from all kinds of dangers,"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أتتركون فيما هاهنا آمنين: مستقرين في النعيم، آمنين من العذاب والزوال والموت",
+      "en": "Will you be left secure in what you have here: settled in comfort, safe from punishment, decline and death",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وعظهم وحذرهم نقمة الله، وذكرهم نعمه عليهم بالرزق والأمن",
+      "en": "Ibn Kathir: he warned them of Allah's punishment and reminded them of His blessings of provision and safety",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي لا تتركون كذلك، فإن الزوال آت",
+      "en": "That is: you will not be left like this, for an end is coming",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
