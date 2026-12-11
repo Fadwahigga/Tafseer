@@ -1,0 +1,67 @@
+{
+  "id": 4271,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:53",
+  "ayah_text_ar": "سَنُرِيهِمْ ءَايَـٰتِنَا فِى ٱلْـَٔافَاقِ وَفِىٓ أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ ٱلْحَقُّ ۗ أَوَلَمْ يَكْفِ بِرَبِّكَ أَنَّهُۥ عَلَىٰ كُلِّ شَىْءٍ شَهِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:53, retrieved 2026-12-11.",
+  "translation_en": "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth. But is it not sufficient concerning your Lord that He is, over all things, a Witness?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سنريهم آياتنا في الآفاق وفي أنفسهم | تفسير فصلت (53)",
+  "title_en": "Our signs in the horizons | Tafsir of Fussilat (53)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:53/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:53",
+      "retrieved": "2026-12-11",
+      "excerpt": "كالآيات التي في السماء وفي الأرض ... مما اشتملت عليه أبدانهم، من بديع آيات اللّه ... وفي حلول العقوبات والمثلات في المكذبين ... فإنه قد شهد له بالتصديق، وهو أصدق الشاهدين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:53/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:52, 41:53, 41:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "such as conquests and the advent of Islam over various regions and over all other religions. ... the battle of Badr, the conquest of Makkah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سنريهم آياتنا في الآفاق: في السماء والأرض والحوادث العظيمة الدالة على الحق",
+      "en": "We will show them Our signs in the horizons: in heaven, earth and great events pointing to the truth",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وفي أنفسهم: مما اشتملت عليه أبدانهم من بديع آيات الله، وفي العقوبات بالمكذبين",
+      "en": "And in themselves: the wonders of Allah's signs in their bodies, and the punishments on deniers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "أولم يكف بربك أنه على كل شيء شهيد: شهد له بالتصديق، وهو أصدق الشاهدين",
+      "en": "Is it not enough that your Lord is Witness over all things: He testified to its truth, the most truthful of witnesses",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كالفتوح وظهور الإسلام، وقال مجاهد والحسن والسدي: في أنفسهم: بدر وفتح مكة",
+      "en": "Ibn Kathir: such as conquests and the spread of Islam; Mujahid, al-Hasan and As-Suddi said: in themselves: Badr and the conquest of Makkah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

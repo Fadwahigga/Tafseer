@@ -1,0 +1,67 @@
+{
+  "id": 4268,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:50",
+  "ayah_text_ar": "وَلَئِنْ أَذَقْنَـٰهُ رَحْمَةً مِّنَّا مِنۢ بَعْدِ ضَرَّآءَ مَسَّتْهُ لَيَقُولَنَّ هَـٰذَا لِى وَمَآ أَظُنُّ ٱلسَّاعَةَ قَآئِمَةً وَلَئِن رُّجِعْتُ إِلَىٰ رَبِّىٓ إِنَّ لِى عِندَهُۥ لَلْحُسْنَىٰ ۚ فَلَنُنَبِّئَنَّ ٱلَّذِينَ كَفَرُوا۟ بِمَا عَمِلُوا۟ وَلَنُذِيقَنَّهُم مِّنْ عَذَابٍ غَلِيظٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:50, retrieved 2026-12-11.",
+  "translation_en": "And if We let him taste mercy from Us after an adversity which has touched him, he will surely say, \"This is [due] to me, and I do not think the Hour will occur; and [even] if I should be returned to my Lord, indeed, for me there will be with Him the best.\" But We will surely inform those who disbelieved about what they did, and We will surely make them taste a massive punishment.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا لي | تفسير فصلت (50)",
+  "title_en": "This is mine | Tafsir of Fussilat (50)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:50/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:50",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: أتاني لأني له أهل، وأنا مستحق له ... وهذا إنكار منه للبعث، وكفر للنعمة ... وهذا من أعظم الجراءة والقول على الله بلا علم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:50/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:49, 41:50, 41:51",
+      "retrieved": "2026-12-11",
+      "excerpt": "So he expects Allah to do him favors in spite of his bad deeds and lack of certain faith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولئن أذقناه رحمة بعد الشر، فعافاه أو أغناه، لا يشكر بل يقول هذا لي: أنا أهل له",
+      "en": "If We give him a taste of mercy after hardship, healing or enriching him, he does not give thanks but says: this is mine, I deserve it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وما أظن الساعة قائمة: إنكار للبعث، وكفر للنعمة",
+      "en": "I do not think the Hour will come: denying the resurrection and the blessing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن لي عنده للحسنى: وهذا من أعظم الجراءة والقول على الله بلا علم",
+      "en": "I will have the best with Him: among the greatest audacity and speaking about Allah without knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرجو فضل الله مع سوء عمله وعدم يقينه",
+      "en": "Ibn Kathir: he expects Allah's favours despite his bad deeds and lack of certain faith",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 4261,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:43",
+  "ayah_text_ar": "مَّا يُقَالُ لَكَ إِلَّا مَا قَدْ قِيلَ لِلرُّسُلِ مِن قَبْلِكَ ۚ إِنَّ رَبَّكَ لَذُو مَغْفِرَةٍ وَذُو عِقَابٍ أَلِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:43, retrieved 2026-12-11.",
+  "translation_en": "Nothing is said to you, [O Muḥammad], except what was already said to the messengers before you. Indeed, your Lord is a possessor of forgiveness and a possessor of painful penalty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما يقال لك إلا ما قد قيل للرسل | تفسير فصلت (43)",
+  "title_en": "Nothing said to you but was said before | Tafsir of Fussilat (43)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:43/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "لما تشابهت قلوبهم في الكفر، تشابهت أقوالهم ... فاصبر كما صبر من قبلك ... يمحو بها كل ذنب لمن أقلع وتاب ... لمن: أصر واستكبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:43/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:40, 41:41, 41:42, 41:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "Just as you have been rejected, they were also rejected."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ما يقال لك من المكذبين إلا من جنس ما قيل للرسل قبلك، لما تشابهت قلوبهم تشابهت أقوالهم",
+      "en": "What deniers say to you is of the kind said to earlier messengers; as their hearts resembled each other, so did their words",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وصبر الرسل على أذاهم وتكذيبهم، فاصبر كما صبر من قبلك",
+      "en": "The messengers bore their harm and denial patiently, so be patient as those before you were",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "إن ربك لذو مغفرة لمن أقلع وتاب، وذو عقاب أليم لمن أصر واستكبر",
+      "en": "Your Lord has forgiveness for whoever stops and repents, and painful punishment for whoever persists and is proud",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة والسدي: كما كذبت كذبوا، وكما صبروا فاصبر",
+      "en": "Ibn Kathir: Qatadah and As-Suddi said: as you were rejected, they were rejected; as they were patient, be patient",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

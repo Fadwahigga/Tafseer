@@ -1,0 +1,67 @@
+{
+  "id": 4250,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:32",
+  "ayah_text_ar": "نُزُلًا مِّنْ غَفُورٍ رَّحِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:32, retrieved 2026-12-11.",
+  "translation_en": "As accommodation from a [Lord who is] Forgiving and Merciful.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "نزلا من غفور رحيم | تفسير فصلت (32)",
+  "title_en": "A welcome from the Forgiving | Tafsir of Fussilat (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هذا الثواب الجزيل، والنعيم المقيم، نُزُلٌ وضيافة ... حيث وفقكم لفعل الحسنات، ثم قبلها منكم ... فبمغفرته أزال عنكم المحذور، وبرحمته، أنالكم المطلوب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:30, 41:31, 41:32",
+      "retrieved": "2026-12-11",
+      "excerpt": "a welcoming gift and a blessing from the One Who has forgiven your sins"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "نزلا: هذا الثواب الجزيل والنعيم المقيم ضيافة من غفور رحيم",
+      "en": "A welcome: this abundant reward and lasting bliss is hospitality from One Forgiving and Merciful",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "غفور غفر لكم السيئات، رحيم إذ وفقكم للحسنات ثم قبلها منكم",
+      "en": "Forgiving, He forgave your misdeeds; Merciful, He enabled you to do good deeds and then accepted them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فبمغفرته أزال عنكم المحذور، وبرحمته أنالكم المطلوب",
+      "en": "By His forgiveness He removed what you feared, and by His mercy He granted what you sought",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هدية ترحيب ونعمة من الذي غفر ذنوبكم",
+      "en": "Ibn Kathir: a welcoming gift and a blessing from the One who forgave your sins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

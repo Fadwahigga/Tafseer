@@ -1,0 +1,67 @@
+{
+  "id": 4262,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:44",
+  "ayah_text_ar": "وَلَوْ جَعَلْنَـٰهُ قُرْءَانًا أَعْجَمِيًّا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَـٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًى وَشِفَآءٌ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَقْرٌ وَهُوَ عَلَيْهِمْ عَمًى ۚ أُو۟لَـٰٓئِكَ يُنَادَوْنَ مِن مَّكَانٍۭ بَعِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:44, retrieved 2026-12-11.",
+  "translation_en": "And if We had made it a foreign [i.e., non-Arabic] Qur’ān, they would have said, \"Why are its verses not explained in detail [in our language]? Is it a foreign [recitation] and an Arab [messenger]?\" Say, \"It is, for those who believe, a guidance and cure.\" And those who do not believe - in their ears is deafness, and it is upon them blindness. Those are being called from a distant place.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هو للذين آمنوا هدى وشفاء | تفسير فصلت (44)",
+  "title_en": "Guidance and healing | Tafsir of Fussilat (44)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:44/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:44",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: هلا بينت آياته، ووضحت وفسرت ... وشفاء لهم من الأسقام البدنية، والأسقام القلبية ... فإنهم إذا ردوا الحق، ازدادوا عمى إلى عماهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:44/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:44, 41:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "Far away from their hearts. ... is guidance for his heart and a cure for the doubts and confusion"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لو جعله أعجميا لقالوا: هلا بينت آياته، كيف يكون الرسول عربيا والكتاب أعجميا؟",
+      "en": "Had He made it foreign, they would say: why are its verses not explained, how is the messenger Arab and the Book foreign?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "قل هو للذين آمنوا هدى وشفاء: من الأسقام البدنية والقلبية",
+      "en": "Say: for the believers it is guidance and healing: from illnesses of body and heart",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والذين لا يؤمنون في آذانهم وقر، وإذا ردوا الحق ازدادوا عمى إلى عماهم",
+      "en": "Those who do not believe have deafness in their ears; when they reject the truth, their blindness grows",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ينادون من مكان بعيد: قال مجاهد: بعيد من قلوبهم",
+      "en": "Ibn Kathir: they are called from a far place: Mujahid said: far from their hearts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

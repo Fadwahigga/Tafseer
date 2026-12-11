@@ -1,0 +1,60 @@
+{
+  "id": 4260,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:42",
+  "ayah_text_ar": "لَّا يَأْتِيهِ ٱلْبَـٰطِلُ مِنۢ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِۦ ۖ تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:42, retrieved 2026-12-11.",
+  "translation_en": "Falsehood cannot approach it from before it or from behind it; [it is] a revelation from a [Lord who is] Wise and Praiseworthy.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يأتيه الباطل | تفسير فصلت (42)",
+  "title_en": "Falsehood cannot reach it | Tafsir of Fussilat (42)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:42/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:42",
+      "retrieved": "2026-12-11",
+      "excerpt": "أي: لا يقربه شيطان من شياطين الإنس والجن، لا بسرقة ... ولا بزيادة ولا نقص ... فهو محفوظ في تنزيله، محفوظة ألفاظه ومعانيه، قد تكفل من أنزله بحفظه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:40, 41:41, 41:42, 41:43",
+      "retrieved": "2026-12-11",
+      "excerpt": "there is no way to corrupt it, because it has been sent down by the Lord of the worlds. ... He is Wise in all that He says and does, Praiseworthy in all that He commands and forbids"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يقربه شيطان من الإنس والجن، لا بسرقة ولا بزيادة ولا نقص",
+      "en": "No devil of men or jinn comes near it, neither by stealing nor by adding or removing",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فهو محفوظ في تنزيله، محفوظة ألفاظه ومعانيه، قد تكفل من أنزله بحفظه",
+      "en": "It is preserved in its revelation, words and meanings; the One who sent it down guaranteed to preserve it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا سبيل إلى تحريفه لأنه منزل من رب العالمين، الحكيم في أقواله وأفعاله، الحميد في أمره ونهيه",
+      "en": "Ibn Kathir: there is no way to corrupt it, sent by the Lord of the worlds, Wise in word and deed, Praiseworthy in command and prohibition",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

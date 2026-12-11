@@ -1,0 +1,60 @@
+{
+  "id": 4245,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:27",
+  "ayah_text_ar": "فَلَنُذِيقَنَّ ٱلَّذِينَ كَفَرُوا۟ عَذَابًا شَدِيدًا وَلَنَجْزِيَنَّهُمْ أَسْوَأَ ٱلَّذِى كَانُوا۟ يَعْمَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:27, retrieved 2026-12-11.",
+  "translation_en": "But We will surely cause those who disbelieve to taste a severe punishment, and We will surely recompense them for the worst of what they had been doing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلنذيقن الذين كفروا عذابا شديدا | تفسير فصلت (27)",
+  "title_en": "A severe punishment | Tafsir of Fussilat (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:27",
+      "retrieved": "2026-12-11",
+      "excerpt": "ولما كان هذا ظلمًا منهم وعنادًا، لم يبق فيهم مطمع للهداية ... وهو الكفر والمعاصي، فإنها أسوأ ما كانوا يعملون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:25, 41:26, 41:27, 41:28, 41:29",
+      "retrieved": "2026-12-11",
+      "excerpt": "meaning, in return for what they do when they hear the Qur ... means, for their evil deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لما كان هذا ظلما وعنادا لم يبق فيهم مطمع للهداية، فلم يبق إلا عذابهم",
+      "en": "As this was wrongdoing and stubbornness, no hope of guidance remained in them; only their punishment remained",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولنجزينهم أسوأ الذي كانوا يعملون: وهو الكفر والمعاصي",
+      "en": "We will repay them for the worst of what they did: disbelief and sins",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جزاء على ما يفعلونه حين يسمعون القرآن",
+      "en": "Ibn Kathir: in return for what they do when they hear the Quran",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 4263,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:45",
+  "ayah_text_ar": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ فَٱخْتُلِفَ فِيهِ ۗ وَلَوْلَا كَلِمَةٌ سَبَقَتْ مِن رَّبِّكَ لَقُضِىَ بَيْنَهُمْ ۚ وَإِنَّهُمْ لَفِى شَكٍّ مِّنْهُ مُرِيبٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:45, retrieved 2026-12-11.",
+  "translation_en": "And We had already given Moses the Scripture, but it came under disagreement. And if not for a word [i.e., decree] that preceded from your Lord, it would have been concluded between them. And indeed they are, concerning it [i.e., the Qur’ān], in disquieting doubt.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولقد آتينا موسى الكتاب فاختلف فيه | تفسير فصلت (45)",
+  "title_en": "Moses' Book was disputed | Tafsir of Fussilat (45)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:45/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "فمنهم من آمن به واهتدى وانتفع، ومنهم من كذبه ولم ينتفع به ... بتأخير العذاب إلى أجل مسمى ... بإهلاك الكافرين في الحال"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:44, 41:45",
+      "retrieved": "2026-12-11",
+      "excerpt": "the punishment would have been hastened for them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "آتينا موسى الكتاب كما آتيناك، فاختلفوا فيه: منهم من آمن به ومنهم من كذبه",
+      "en": "We gave Moses the Book as We gave you, and they differed over it: some believed, some denied",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولولا كلمة سبقت بتأخير العذاب إلى أجل مسمى لقضي بينهم بإهلاك الكافرين في الحال",
+      "en": "Had a word not preceded, delaying punishment to a set term, it would have been judged between them by destroying the disbelievers at once",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لعجل لهم العذاب، ولكن لهم أجل لا محيد عنه",
+      "en": "Ibn Kathir: the punishment would have been hastened for them, but they have an appointed time they cannot escape",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

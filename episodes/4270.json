@@ -1,0 +1,60 @@
+{
+  "id": 4270,
+  "surah": 41,
+  "surah_name_ar": "فصلت",
+  "surah_name_en": "Fussilat",
+  "ayahs": "41:52",
+  "ayah_text_ar": "قُلْ أَرَءَيْتُمْ إِن كَانَ مِنْ عِندِ ٱللَّهِ ثُمَّ كَفَرْتُم بِهِۦ مَنْ أَضَلُّ مِمَّنْ هُوَ فِى شِقَاقٍۭ بَعِيدٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 41:52, retrieved 2026-12-11.",
+  "translation_en": "Say, \"Have you considered: if it [i.e., the Qur’ān] is from Allāh and you disbelieved in it, who would be more astray than one who is in extreme dissension?\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من أضل ممن هو في شقاق بعيد | تفسير فصلت (52)",
+  "title_en": "Who is more astray | Tafsir of Fussilat (52)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/41:52/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 41:52",
+      "retrieved": "2026-12-11",
+      "excerpt": "من غير شك ولا ارتياب ... أي: معاندة للّه ولرسوله ... ثم عدلتم عنه، لا إلى حق، بل إلى باطل وجهل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/41:52/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 41:52, 41:53, 41:54",
+      "retrieved": "2026-12-11",
+      "excerpt": "he is in a state of disbelief, stubbornness and opposition to the truth, and is following a path that leads far away from guidance."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل أرأيتم إن كان هذا القرآن من عند الله من غير شك ثم كفرتم به",
+      "en": "Say: have you considered, if this Quran is from Allah beyond doubt, and you disbelieve in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "من أضل ممن هو في شقاق بعيد: معاندة لله ورسوله، إذ عدلتم عن الحق إلى باطل وجهل",
+      "en": "Who is more astray than one in deep opposition: defying Allah and His Messenger, turning from truth to falsehood and ignorance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو في كفر وعناد ومشاقة للحق، سالك طريقا بعيدا عن الهدى",
+      "en": "Ibn Kathir: he is in disbelief, stubbornness and opposition to the truth, on a path far from guidance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
