@@ -1,0 +1,60 @@
+{
+  "id": 5911,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:2",
+  "ayah_text_ar": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:2, retrieved 2026-12-12.",
+  "translation_en": "And [by] the promised Day",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "واليوم الموعود | تفسير البروج (2)",
+  "title_en": "The promised Day | Tafsir of Al-Buruj (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهو يوم القيامة، الذي وعد الله الخلق أن يجمعهم فيه، ويضم فيه أولهم وآخرهم ... ولا يخلف الله الميعاد."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:1, 85:2, 85:3, 85:4, 85:5, 85:6, 85:7, 85:8, 85:9, 85:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This refers to the Day of Judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم القيامة الذي وعد الله الخلق أن يجمعهم فيه أولهم وآخرهم",
+      "en": "The Day of Resurrection, when Allah promised to gather creation, first and last",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن أبي هريرة مرفوعا: اليوم الموعود يوم القيامة",
+      "en": "Ibn Kathir: from Abu Hurayrah, from the Prophet: the promised Day is the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا يخلف الله الميعاد",
+      "en": "And Allah does not break His promise",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

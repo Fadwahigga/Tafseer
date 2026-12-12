@@ -1,0 +1,60 @@
+{
+  "id": 5912,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:3",
+  "ayah_text_ar": "وَشَاهِدٍ وَمَشْهُودٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] the witness and what is witnessed,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وشاهد ومشهود | تفسير البروج (3)",
+  "title_en": "The witness and the witnessed | Tafsir of Al-Buruj (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "وشمل هذا كل من اتصف بهذا الوصف أي: مبصر ومبصر، وحاضر ومحضور"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:1, 85:2, 85:3, 85:4, 85:5, 85:6, 85:7, 85:8, 85:9, 85:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This refers to Friday ... This refers to the day of ... During it there is an hour that no Muslim servant catches while asking Allah from some good except that Allah will give it to him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وشمل هذا كل من اتصف بهذا الوصف: مبصر ومبصر، وحاضر ومحضور",
+      "en": "It covers all so described: the seer and the seen, the present and what is attended",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في حديث أبي هريرة: الشاهد يوم الجمعة، والمشهود يوم عرفة",
+      "en": "Ibn Kathir: in the hadith of Abu Hurayrah: the witness is Friday and the witnessed is the day of Arafah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الجمعة ساعة لا يوافقها عبد مسلم يسأل الله خيرا إلا أعطاه",
+      "en": "On Friday there is an hour in which no Muslim asks Allah for good but He gives it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5901,
+  "surah": 84,
+  "surah_name_ar": "الإنشقاق",
+  "surah_name_en": "Al-Inshiqaq",
+  "ayahs": "84:17",
+  "ayah_text_ar": "وَٱلَّيْلِ وَمَا وَسَقَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 84:17, retrieved 2026-12-12.",
+  "translation_en": "And [by] the night and what it envelops",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والليل وما وسق | تفسير الإنشقاق (17)",
+  "title_en": "The night and what it gathers | Tafsir of Al-Inshiqaq (17)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/84:17/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 84:17, 84:18, 84:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبالليل وما جمع من الدواب والحشرات والهوام وغير ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/84:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 84:16, 84:17, 84:18, 84:19, 84:20, 84:21, 84:22, 84:23, 84:24, 84:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "What it gathers. ... The stars and animals it gathers. ... What it drives into due to its darkness, because when it is nighttime everything goes to its home."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأقسم بالليل وما جمع من الدواب والحشرات والهوام وغير ذلك",
+      "en": "He swore by the night and what it gathers of creatures, insects, crawling things and the like",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد والحسن وقتادة: ما جمع، وقال قتادة: النجوم والدواب",
+      "en": "Ibn Kathir: Ibn Abbas, Mujahid, al-Hasan and Qatadah said: what it gathers; Qatadah: stars and animals",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال عكرمة: ما ساق إليه ظلامه، فإذا جاء الليل آوى كل شيء إلى مأواه",
+      "en": "Ikrimah said: what its darkness drives in; when night comes everything goes home",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

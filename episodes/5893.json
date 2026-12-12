@@ -1,0 +1,60 @@
+{
+  "id": 5893,
+  "surah": 84,
+  "surah_name_ar": "الإنشقاق",
+  "surah_name_en": "Al-Inshiqaq",
+  "ayahs": "84:9",
+  "ayah_text_ar": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُورًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 84:9, retrieved 2026-12-12.",
+  "translation_en": "And return to his people in happiness.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وينقلب إلى أهله مسرورا | تفسير الإنشقاق (9)",
+  "title_en": "Returning joyful | Tafsir of Al-Inshiqaq (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/84:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 84:7, 84:8, 84:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "فسوف يحاسب حسابًا سهلا ويرجع إلى أهله في الجنة مسرورًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/84:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 84:1, 84:2, 84:3, 84:4, 84:5, 84:6, 84:7, 84:8, 84:9, 84:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means that he will return to his family in Paradise. This was said by Qatadah and Ad ... Masrur means happy and delighted by what Allah has given him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من أعطي صحيفته بيمينه وهو مؤمن، يحاسب حسابا سهلا ويرجع إلى أهله في الجنة مسرورا",
+      "en": "Whoever is given his record in his right hand as a believer is reckoned easily and returns joyful to his family in Paradise",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يرجع إلى أهله في الجنة، قاله قتادة والضحاك",
+      "en": "Ibn Kathir: he returns to his family in Paradise, as Qatadah and ad-Dahhak said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مسرورا أي فرحا مغتبطا بما أعطاه الله",
+      "en": "Joyful, that is, happy and delighted with what Allah gave him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5916,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:7",
+  "ayah_text_ar": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:7, retrieved 2026-12-12.",
+  "translation_en": "And they, to what they were doing against the believers, were witnesses.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "على ما يفعلون بالمؤمنين شهود | تفسير البروج (7)",
+  "title_en": "Witnessing what they did | Tafsir of Al-Buruj (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "ومحاربة أهلها وتعذيبهم بهذا العذاب، الذي تنفطر منه القلوب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:1, 85:2, 85:3, 85:4, 85:5, 85:6, 85:7, 85:8, 85:9, 85:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "they were witnesses to what was done to these believers. ... Be patient mother! For verily, you are following the truth!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هم شهود على ما يفعلون بالمؤمنين، يعذبونهم عذابا تنفطر منه القلوب",
+      "en": "They witnessed what they did to the believers, a torture that breaks hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا شهودا على ما يفعل بهؤلاء المؤمنين",
+      "en": "Ibn Kathir: they were witnesses to what was done to these believers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: قال الصبي لأمه: اصبري يا أماه فإنك على الحق",
+      "en": "In the hadith the baby said to his mother: be patient, mother, for you are on the truth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

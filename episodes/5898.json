@@ -1,0 +1,60 @@
+{
+  "id": 5898,
+  "surah": 84,
+  "surah_name_ar": "الإنشقاق",
+  "surah_name_en": "Al-Inshiqaq",
+  "ayahs": "84:14",
+  "ayah_text_ar": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 84:14, retrieved 2026-12-12.",
+  "translation_en": "Indeed, he had thought he would never return [to Allāh].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ظن أن لن يحور | تفسير الإنشقاق (14)",
+  "title_en": "Thinking he would never return | Tafsir of Al-Inshiqaq (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/84:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 84:10, 84:11, 84:12, 84:13, 84:14, 84:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "إنه ظنَّ أن لن يرجع إلى خالقه حيا للحساب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/84:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 84:1, 84:2, 84:3, 84:4, 84:5, 84:6, 84:7, 84:8, 84:9, 84:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "he used to believe that he would not return to Allah, nor would Allah bring him back (to life) after his death. ... Qatadah and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ظن أن لن يرجع إلى خالقه حيا للحساب",
+      "en": "He thought he would never return alive to his Creator for the reckoning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان يعتقد أنه لا يرجع إلى الله ولا يعيده بعد موته",
+      "en": "Ibn Kathir: he believed he would not return to Allah nor be brought back after death",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قاله ابن عباس وقتادة وغيرهما",
+      "en": "As Ibn Abbas, Qatadah and others said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

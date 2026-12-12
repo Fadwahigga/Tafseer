@@ -1,0 +1,60 @@
+{
+  "id": 5900,
+  "surah": 84,
+  "surah_name_ar": "الإنشقاق",
+  "surah_name_en": "Al-Inshiqaq",
+  "ayahs": "84:16",
+  "ayah_text_ar": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 84:16, retrieved 2026-12-12.",
+  "translation_en": "So I swear by the twilight glow",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلا أقسم بالشفق | تفسير الإنشقاق (16)",
+  "title_en": "By the twilight | Tafsir of Al-Inshiqaq (16)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/84:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 84:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم الله تعالى باحمرار الأفق عند الغروب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/84:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 84:16, 84:17, 84:18, 84:19, 84:20, 84:21, 84:22, 84:23, 84:24, 84:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "Shafaq is the redness (in the sky). ... The time of Al ... is as long as Ash"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله باحمرار الأفق عند الغروب",
+      "en": "Allah swore by the redness of the horizon at sunset",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: روي عن علي وابن عباس وعبادة وأبي هريرة وغيرهم: الشفق الحمرة",
+      "en": "Ibn Kathir: it is reported from Ali, Ibn Abbas, Ubadah, Abu Hurayrah and others: ash-shafaq is the redness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: وقت المغرب ما لم يغب الشفق",
+      "en": "In Muslim: the time of Maghrib lasts as long as the twilight has not gone",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

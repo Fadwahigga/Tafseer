@@ -1,0 +1,60 @@
+{
+  "id": 5915,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:6",
+  "ayah_text_ar": "إِذْ هُمْ عَلَيْهَا قُعُودٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:6, retrieved 2026-12-12.",
+  "translation_en": "When they were sitting near it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذ هم عليها قعود | تفسير البروج (6)",
+  "title_en": "Sitting by it | Tafsir of Al-Buruj (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "وحضورهم إياهم عند إلقائهم فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:1, 85:2, 85:3, 85:4, 85:5, 85:6, 85:7, 85:8, 85:9, 85:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "So he ordered that ditches be dug at the entrances to the roads and it was done, and fires were kindled in them. ... Whoever abandons his religion, let him go, and whoever does not, throw him into the fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قعدوا حولها، وحضروهم عند إلقائهم فيها",
+      "en": "They sat around it and were present as the believers were thrown in",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في حديث صهيب: أمر بالأخاديد عند أفواه السكك وأضرمت فيها النيران",
+      "en": "Ibn Kathir: in the hadith of Suhayb: he ordered ditches dug at the mouths of the roads and fires kindled in them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال: من رجع عن دينه فدعوه، وإلا فأقحموه فيها",
+      "en": "He said: whoever abandons his religion, let him go; otherwise throw him in",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
