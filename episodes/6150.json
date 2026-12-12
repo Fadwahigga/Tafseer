@@ -1,0 +1,60 @@
+{
+  "id": 6150,
+  "surah": 100,
+  "surah_name_ar": "العاديات",
+  "surah_name_en": "Al-'Adiyat",
+  "ayahs": "100:4",
+  "ayah_text_ar": "فَأَثَرْنَ بِهِۦ نَقْعًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 100:4, retrieved 2026-12-12.",
+  "translation_en": "Stirring up thereby [clouds of] dust,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأثرن به نقعا | تفسير العاديات (4)",
+  "title_en": "Raising dust | Tafsir of Al-'Adiyat (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/100:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 100:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بعدوهن وغارتهن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/100:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 100:1, 100:2, 100:3, 100:4, 100:5, 100:6, 100:7, 100:8, 100:9, 100:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "dust at the place of the battle with the horses. ... This is the place in which the attack takes place. The dust is stirred up by it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أثرن بعدوهن وغارتهن غبارا",
+      "en": "They stir up dust by their running and raid",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: غبارا في مكان المعترك من الخيول",
+      "en": "Ibn Kathir: dust at the battlefield from the horses",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو المكان الذي حلت فيه الغارة، يثار به الغبار",
+      "en": "It is the place of the attack, where dust is stirred up",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

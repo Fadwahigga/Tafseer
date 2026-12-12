@@ -1,0 +1,67 @@
+{
+  "id": 6135,
+  "surah": 98,
+  "surah_name_ar": "البينة",
+  "surah_name_en": "Al-Bayyinah",
+  "ayahs": "98:5",
+  "ayah_text_ar": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 98:5, retrieved 2026-12-12.",
+  "translation_en": "And they were not commanded except to worship Allāh, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakāh. And that is the correct religion.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "مخلصين له الدين حنفاء | تفسير البينة (5)",
+  "title_en": "Sincere and upright | Tafsir of Al-Bayyinah (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/98:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 98:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: قاصدين بجميع عباداتهم الظاهرة والباطنة وجه الله ... لفضلهما وشرفهما، وكونهما العبادتين اللتين من قام بهما قام بجميع شرائع الدين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/98:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 98:1, 98:2, 98:3, 98:4, 98:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "avoiding Shirk and being truly devout to Tawhid. ... the upright and just religion, or the nation that is straight and balanced."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مخلصين: قاصدين بجميع عباداتهم الظاهرة والباطنة وجه الله",
+      "en": "Sincere: seeking Allah's Face in all their worship, outward and inward",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: حنفاء: مجانبين للشرك متحققين بالتوحيد",
+      "en": "Ibn Kathir: upright: shunning shirk and truly devoted to tawhid",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وخص الصلاة والزكاة لفضلهما، فمن قام بهما قام بجميع شرائع الدين",
+      "en": "Prayer and zakah are named for their merit; whoever keeps them keeps all the religion's laws",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ودين القيمة: الدين القائم العادل، أو الأمة المستقيمة المعتدلة",
+      "en": "The upright religion: the straight, just faith, or the balanced, upright nation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

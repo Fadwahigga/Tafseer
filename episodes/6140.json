@@ -1,0 +1,60 @@
+{
+  "id": 6140,
+  "surah": 99,
+  "surah_name_ar": "الزلزلة",
+  "surah_name_en": "Az-Zalzalah",
+  "ayahs": "99:2",
+  "ayah_text_ar": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 99:2, retrieved 2026-12-12.",
+  "translation_en": "And the earth discharges its burdens",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأخرجت الأرض أثقالها | تفسير الزلزلة (2)",
+  "title_en": "The earth casts out its burdens | Tafsir of Az-Zalzalah (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/99:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 99:1, 99:2, 99:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأخرجت ما في بطنها من موتى وكنوز"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/99:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 99:1, 99:2, 99:3, 99:4, 99:5, 99:6, 99:7, 99:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "it will throw forth that which is in it of the dead. More than one of the Salaf have said this ... Gold and silver will come out like columns. ... Then they will leave it there and no one will take anything from it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأخرجت ما في بطنها من موتى وكنوز",
+      "en": "It brings out the dead and treasures in its belly",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ألقت ما فيها من الموتى، قاله غير واحد من السلف",
+      "en": "Ibn Kathir: it throws out the dead within it, as more than one of the Salaf said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: تلقي الأرض أفلاذ كبدها كالأسطوان من الذهب والفضة، ثم يدعونه فلا يأخذون منه شيئا",
+      "en": "In Muslim: the earth throws out pillars of gold and silver; then people leave it and take nothing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

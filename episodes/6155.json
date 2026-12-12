@@ -1,0 +1,60 @@
+{
+  "id": 6155,
+  "surah": 100,
+  "surah_name_ar": "العاديات",
+  "surah_name_en": "Al-'Adiyat",
+  "ayahs": "100:9",
+  "ayah_text_ar": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 100:9, retrieved 2026-12-12.",
+  "translation_en": "But does he not know that when the contents of the graves are scattered",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا بعثر ما في القبور | تفسير العاديات (9)",
+  "title_en": "When graves are emptied | Tafsir of Al-'Adiyat (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/100:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 100:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: هلا يعلم هذا المغتر ... أي: أخرج الله الأموات من قبورهم، لحشرهم ونشورهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/100:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 100:1, 100:2, 100:3, 100:4, 100:5, 100:6, 100:7, 100:8, 100:9, 100:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "the dead that are in it will be brought out. ... Then Allah encourages abstinence from worldly things and striving for the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أفلا يعلم هذا المغتر إذا أخرج الله الأموات من قبورهم لحشرهم ونشورهم",
+      "en": "Does this deluded one not know, when Allah brings the dead from their graves to gather and raise them?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أخرج ما فيها من الأموات",
+      "en": "Ibn Kathir: the dead in them are brought out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو حث على الزهد في الدنيا والإقبال على الآخرة",
+      "en": "It urges detachment from this world and striving for the next",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

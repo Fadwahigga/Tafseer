@@ -1,0 +1,60 @@
+{
+  "id": 6142,
+  "surah": 99,
+  "surah_name_ar": "الزلزلة",
+  "surah_name_en": "Az-Zalzalah",
+  "ayahs": "99:4",
+  "ayah_text_ar": "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 99:4, retrieved 2026-12-12.",
+  "translation_en": "That Day, it will report its news",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يومئذ تحدث أخبارها | تفسير الزلزلة (4)",
+  "title_en": "It will tell its news | Tafsir of Az-Zalzalah (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/99:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 99:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: تشهد على العاملين بما عملوا على ظهرها من خير وشر ... فإن الأرض من جملة الشهود الذين يشهدون على العباد بأعمالهم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/99:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 99:1, 99:2, 99:3, 99:4, 99:5, 99:6, 99:7, 99:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "its information is that it will testify against every male and female servant, about what they did upon its surface."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تشهد على العاملين بما عملوا على ظهرها من خير وشر",
+      "en": "It testifies against people about the good and evil they did upon it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فالأرض من جملة الشهود الذين يشهدون على العباد",
+      "en": "The earth is among the witnesses who testify about servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عند الترمذي: أخبارها أن تشهد على كل عبد وأمة بما عمل على ظهرها",
+      "en": "Ibn Kathir: in at-Tirmidhi: its news is that it testifies against every servant, man or woman, about what they did on it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

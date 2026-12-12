@@ -1,0 +1,60 @@
+{
+  "id": 6143,
+  "surah": 99,
+  "surah_name_ar": "الزلزلة",
+  "surah_name_en": "Az-Zalzalah",
+  "ayahs": "99:5",
+  "ayah_text_ar": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 99:5, retrieved 2026-12-12.",
+  "translation_en": "Because your Lord has inspired [i.e., commanded] it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بأن ربك أوحى لها | تفسير الزلزلة (5)",
+  "title_en": "Your Lord inspired it | Tafsir of Az-Zalzalah (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/99:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 99:4, 99:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبأن الله سبحانه وتعالى أمرها بأن تخبر بما عُمل عليها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/99:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 99:1, 99:2, 99:3, 99:4, 99:5, 99:6, 99:7, 99:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "the implied meaning here is that He will permit it ... Its Lord will say to it ... He commands it (i.e., to speak)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بأن الله أمرها أن تخبر بما عمل عليها",
+      "en": "Because Allah commanded it to tell what was done on it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الظاهر أن المعنى: أذن لها",
+      "en": "Ibn Kathir: the apparent meaning is that He permits it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قال ابن عباس: قال لها ربها: قولي، فقالت، وقال مجاهد: أمرها",
+      "en": "Ibn Abbas said: her Lord told her to speak, so she spoke; Mujahid said: He commands it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
