@@ -1,0 +1,60 @@
+{
+  "id": 5722,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:10",
+  "ayah_text_ar": "يَقُولُونَ أَءِنَّا لَمَرْدُودُونَ فِى ٱلْحَافِرَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:10, retrieved 2026-12-12.",
+  "translation_en": "They are [presently] saying, \"Will we indeed be returned to [our] former state [of life]?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أإنا لمردودون في الحافرة | تفسير النازعات (10)",
+  "title_en": "Returned to life? | Tafsir of An-Nazi'at (10)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:10/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:10, 79:11, 79:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "يقول هؤلاء المكذبون بالبعث: أنُرَدُّ بعد موتنا إلى ما كنا عليه أحياء في الأرض؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7, 79:8, 79:9, 79:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "They consider the occurrence of the resurrection after being placed in Al ... This has been said by Mujahid. ... the idolators of the Quraysh and whoever rejects the Hereafter as they did."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول المكذبون بالبعث: أنرد بعد موتنا إلى ما كنا عليه أحياء في الأرض؟",
+      "en": "The deniers of resurrection say: will we be returned after death to how we were, alive on earth?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الحافرة القبور، قاله مجاهد، يستبعدون البعث بعد الوضع فيها",
+      "en": "Ibn Kathir: al-hafirah is the graves, as Mujahid said; they deem resurrection unlikely after being placed in them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهم مشركو قريش ومن قال بقولهم في إنكار المعاد",
+      "en": "They are the idolaters of Quraysh and all who share their denial of the return",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

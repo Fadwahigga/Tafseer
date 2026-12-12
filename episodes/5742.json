@@ -1,0 +1,60 @@
+{
+  "id": 5742,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:30",
+  "ayah_text_ar": "وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:30, retrieved 2026-12-12.",
+  "translation_en": "And after that He spread the earth.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والأرض بعد ذلك دحاها | تفسير النازعات (30)",
+  "title_en": "Then He spread the earth | Tafsir of An-Nazi'at (30)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:30/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "والأرض بعد خلق السماء بسطها، وأودع فيها منافعها ... وفجَّر فيها عيون الماء، وأنبت فيها ما يُرعى من النباتات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "the earth was created before the heaven was created, but it was only spread out after the creation of the heaven. ... and it was the explanation preferred by Ibn Jarir."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والأرض بعد خلق السماء بسطها، وأودع فيها منافعها",
+      "en": "And the earth, after creating the sky, He spread out and placed its benefits in it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الأرض خلقت قبل السماء، وإنما دحيت بعد خلقها، أي أخرج ما فيها، قاله ابن عباس واختاره ابن جرير",
+      "en": "Ibn Kathir: the earth was created before the sky but spread out after it, bringing out what was in it; said by Ibn Abbas, preferred by Ibn Jarir",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفجر فيها عيون الماء وأنبت فيها المرعى",
+      "en": "He made springs gush forth in it and grew its pasture",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

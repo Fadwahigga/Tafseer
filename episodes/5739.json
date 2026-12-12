@@ -1,0 +1,60 @@
+{
+  "id": 5739,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:27",
+  "ayah_text_ar": "ءَأَنتُمْ أَشَدُّ خَلْقًا أَمِ ٱلسَّمَآءُ ۚ بَنَىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:27, retrieved 2026-12-12.",
+  "translation_en": "Are you a more difficult creation or is the heaven? He [i.e., Allāh] constructed it.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أأنتم أشد خلقا أم السماء | تفسير النازعات (27)",
+  "title_en": "You, or the sky? | Tafsir of An-Nazi'at (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "يقول تعالى مبينا دليلا واضحا لمنكري البعث ... ذات الجرم العظيم، والخلق القوي، والارتفاع الباهر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "rather the heaven is more difficult to create than you. ... in refutation of the claim rejecting resurrection"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "دليل واضح لمنكري البعث: أأنتم أشد خلقا أم السماء ذات الجرم العظيم والارتفاع الباهر؟",
+      "en": "A clear proof for deniers of resurrection: are you harder to create, or the sky with its vast mass and dazzling height?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بل السماء أشد خلقا منكم، كقوله: لخلق السماوات والأرض أكبر من خلق الناس",
+      "en": "Ibn Kathir: rather the sky is harder to create than you, as He said: the creation of the heavens and earth is greater than mankind's",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ردا على من أنكر البعث لإعادة الخلق بعد بدئه",
+      "en": "A refutation of those denying resurrection, the repeating of creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

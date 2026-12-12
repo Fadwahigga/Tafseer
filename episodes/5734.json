@@ -1,0 +1,60 @@
+{
+  "id": 5734,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:22",
+  "ayah_text_ar": "ثُمَّ أَدْبَرَ يَسْعَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:22, retrieved 2026-12-12.",
+  "translation_en": "Then he turned his back, striving [i.e., plotting].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم أدبر يسعى | تفسير النازعات (22)",
+  "title_en": "He turned away, scheming | Tafsir of An-Nazi'at (22)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:20, 79:21, 79:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم ولَّى معرضًا عن الإيمان مجتهدًا في معارضة موسى. ... فأرى موسى فرعونَ العلامة العظمى: العصا واليد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, in responding to the truth with falsehood. This was by his gathering the group of magicians"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم ولى معرضا عن الإيمان مجتهدا في معارضة موسى",
+      "en": "Then he turned away from faith, striving to oppose Musa",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في مقابلة الحق بالباطل، بجمعه السحرة ليقابلوا ما جاء به موسى",
+      "en": "Ibn Kathir: meeting truth with falsehood, gathering the magicians to confront what Musa brought",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأرى موسى فرعون العلامة العظمى: العصا واليد",
+      "en": "Musa showed Pharaoh the greatest sign: the staff and the hand",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

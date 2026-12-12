@@ -1,0 +1,60 @@
+{
+  "id": 5730,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:18",
+  "ayah_text_ar": "فَقُلْ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:18, retrieved 2026-12-12.",
+  "translation_en": "And say to him, 'Would you [be willing to] purify yourself",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل لك إلى أن تزكى | تفسير النازعات (18)",
+  "title_en": "Will you purify yourself? | Tafsir of An-Nazi'at (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: هل لك في خصلة حميدة، ومحمدة جميلة، يتنافس فيها أولو الألباب ... وتطهرها من دنس الكفر والطغيان، إلى الإيمان والعمل الصالح؟ ... وهي أن تزكي نفسك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "Will you respond to the path and way that will purify you ... will you submit (accept Islam) and be obedient"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هل لك في خصلة حميدة يتنافس فيها أولو الألباب: أن تطهر نفسك من دنس الكفر إلى الإيمان؟",
+      "en": "Would you have a praiseworthy trait the wise compete for: purifying yourself from the filth of disbelief to faith?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هل لك أن تجيب إلى طريق تزكو به، أي تسلم وتطيع؟",
+      "en": "Ibn Kathir: will you answer the way that purifies you, that is, submit and obey?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي أن تزكي نفسك",
+      "en": "That you purify your soul",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5731,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:19",
+  "ayah_text_ar": "وَأَهْدِيَكَ إِلَىٰ رَبِّكَ فَتَخْشَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:19, retrieved 2026-12-12.",
+  "translation_en": "And let me guide you to your Lord so you would fear [Him]?'\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأهديك إلى ربك فتخشى | تفسير النازعات (19)",
+  "title_en": "Guided to your Lord | Tafsir of An-Nazi'at (19)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:19/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أدلك عليه، وأبين لك مواقع رضاه، من مواقع سخطه. ... فامتنع فرعون مما دعاه إليه موسى."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "so that your heart will become humble, obedient, and submissive to Him after it was hard, evil, and far away from goodness."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أدلك عليه وأبين لك مواقع رضاه من مواقع سخطه، فتخشاه إذا علمت الصراط المستقيم",
+      "en": "I will lead you to Him and show you what pleases Him from what angers Him, so you fear Him once you know the straight path",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فيصير قلبك خاضعا مطيعا بعد ما كان قاسيا بعيدا من الخير",
+      "en": "Ibn Kathir: so your heart becomes humble and obedient after being hard and far from good",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فامتنع فرعون مما دعاه إليه موسى",
+      "en": "But Pharaoh refused what Musa called him to",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

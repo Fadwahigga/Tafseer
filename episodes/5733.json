@@ -1,0 +1,60 @@
+{
+  "id": 5733,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:21",
+  "ayah_text_ar": "فَكَذَّبَ وَعَصَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:21, retrieved 2026-12-12.",
+  "translation_en": "But he [i.e., Pharaoh] denied and disobeyed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكذب وعصى | تفسير النازعات (21)",
+  "title_en": "He denied and disobeyed | Tafsir of An-Nazi'at (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:20, 79:21, 79:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "فكذب فرعون نبيَّ الله موسى عليه السلام، وعصى ربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "his knowledge that what Musa had come to him with was the truth, did not necessitate his being a believer in it. This is because recognition is the knowledge of the heart, and faith is its action. ... And it (faith) is to comply with the truth and submit to it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فكذب فرعون نبي الله موسى، وعصى ربه",
+      "en": "Pharaoh denied Allah's prophet Musa and disobeyed his Lord",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كفر قلبه ولم يؤمن مع علمه أنه حق، فالمعرفة علم القلب والإيمان عمله",
+      "en": "Ibn Kathir: his heart disbelieved though he knew it was true; recognition is the heart's knowledge, faith is its action",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو الانقياد للحق والخضوع له",
+      "en": "Which is submitting to the truth and yielding to it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

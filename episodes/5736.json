@@ -1,0 +1,60 @@
+{
+  "id": 5736,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:24",
+  "ayah_text_ar": "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:24, retrieved 2026-12-12.",
+  "translation_en": "And said, \"I am your most exalted lord.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أنا ربكم الأعلى | تفسير النازعات (24)",
+  "title_en": "I am your lord most high | Tafsir of An-Nazi'at (24)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:24/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:23, 79:24, 79:25, 79:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "فقال: أنا ربكم الذي لا ربَّ فوقه ... فانتقم الله منه بالعذاب في الدنيا والآخرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is the word which Fir ... for the past forty years."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قال: أنا ربكم الذي لا رب فوقه",
+      "en": "He said: I am your lord, with no lord above me",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد: قالها بعد قوله: ما علمت لكم من إله غيري، بأربعين سنة",
+      "en": "Ibn Kathir: Ibn Abbas and Mujahid said he said this forty years after saying: I know of no god for you but me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فانتقم الله منه بالعذاب في الدنيا والآخرة",
+      "en": "So Allah took retribution on him with punishment in this world and the next",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

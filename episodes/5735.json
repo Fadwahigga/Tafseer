@@ -1,0 +1,60 @@
+{
+  "id": 5735,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:23",
+  "ayah_text_ar": "فَحَشَرَ فَنَادَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:23, retrieved 2026-12-12.",
+  "translation_en": "And he gathered [his people] and called out.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فحشر فنادى | تفسير النازعات (23)",
+  "title_en": "He gathered and proclaimed | Tafsir of An-Nazi'at (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:23, 79:24, 79:25, 79:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "فجمع أهل مملكته وناداهم ... فقال: أنا ربكم الذي لا ربَّ فوقه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:15, 79:16, 79:17, 79:18, 79:19, 79:20, 79:21, 79:22, 79:23, 79:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, among his people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجمع أهل مملكته وناداهم",
+      "en": "He gathered the people of his kingdom and called out to them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نادى في قومه",
+      "en": "Ibn Kathir: he called out among his people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال: أنا ربكم الذي لا رب فوقه",
+      "en": "And said: I am your lord, with no lord above me",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

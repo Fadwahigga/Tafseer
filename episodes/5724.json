@@ -1,0 +1,60 @@
+{
+  "id": 5724,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:12",
+  "ayah_text_ar": "قَالُوا۟ تِلْكَ إِذًا كَرَّةٌ خَاسِرَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:12, retrieved 2026-12-12.",
+  "translation_en": "They say, \"That, then, would be a losing return.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كرة خاسرة | تفسير النازعات (12)",
+  "title_en": "A losing return | Tafsir of An-Nazi'at (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: استبعدوا أن يبعثهم الله ويعيدهم بعدما كانوا عظاما نخرة ... بقدرة الله، وتجرؤا عليه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7, 79:8, 79:9, 79:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "If Allah brings us back to life after we die, then surely we will be losers. ... It would in that case be a return with loss."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "استبعدوا أن يعيدهم الله بعدما كانوا عظاما نخرة، جهلا بقدرته وتجرؤا عليه",
+      "en": "They thought it unlikely Allah would restore them after becoming decayed bones, in ignorance of His power and boldness against Him",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال محمد بن كعب: قالت قريش: لئن أحيانا الله بعد أن نموت لنخسرن",
+      "en": "Ibn Kathir: Muhammad ibn Ka'b said Quraysh said: if Allah revives us after death, we will surely be losers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "قالوا: رجعتنا تلك ستكون إذا خائبة كاذبة",
+      "en": "They said: that return of ours would then be a failure and a lie",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5719,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:7",
+  "ayah_text_ar": "تَتْبَعُهَا ٱلرَّادِفَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:7, retrieved 2026-12-12.",
+  "translation_en": "There will follow it the subsequent [one].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تتبعها الرادفة | تفسير النازعات (7)",
+  "title_en": "Followed by the second | Tafsir of An-Nazi'at (7)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:7/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "تتبعها نفخة أخرى للإحياء."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7, 79:8, 79:9, 79:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "And the earth and mountains shall be removed from their places, and crushed with a single crushing. ... the first and the second."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تتبعها نفخة أخرى للإحياء",
+      "en": "Followed by another blast, for bringing back to life",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الرادفة كقوله: وحملت الأرض والجبال فدكتا دكة واحدة",
+      "en": "Ibn Kathir: the second is as in: the earth and mountains lifted and crushed in a single crush",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهما النفخة الأولى والثانية",
+      "en": "They are the first and second blasts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

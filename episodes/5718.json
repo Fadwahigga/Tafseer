@@ -1,0 +1,60 @@
+{
+  "id": 5718,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:6",
+  "ayah_text_ar": "يَوْمَ تَرْجُفُ ٱلرَّاجِفَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:6, retrieved 2026-12-12.",
+  "translation_en": "On the Day the blast [of the Horn] will convulse [creation],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوم ترجف الراجفة | تفسير النازعات (6)",
+  "title_en": "The quaking blast | Tafsir of An-Nazi'at (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "يوم تضطرب الأرض بالنفخة الأولى نفخة الإماتة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7, 79:8, 79:9, 79:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "These are the two blasts (of the Trumpet) ... On the Day the earth and the mountains shake."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لتبعثن الخلائق، يوم تضطرب الأرض بالنفخة الأولى نفخة الإماتة",
+      "en": "Creation will surely be raised, on the Day the earth quakes at the first blast, the blast of death",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: هما النفختان الأولى والثانية",
+      "en": "Ibn Kathir: Ibn Abbas said these are the two blasts, the first and second",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: الأولى كقوله: يوم ترجف الأرض والجبال",
+      "en": "Mujahid said the first is as in: the Day the earth and mountains quake",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
