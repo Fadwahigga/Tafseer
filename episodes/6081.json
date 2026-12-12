@@ -1,0 +1,60 @@
+{
+  "id": 6081,
+  "surah": 93,
+  "surah_name_ar": "الضحى",
+  "surah_name_en": "Ad-Duhaa",
+  "ayahs": "93:2",
+  "ayah_text_ar": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 93:2, retrieved 2026-12-12.",
+  "translation_en": "And [by] the night when it covers with darkness,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والليل إذا سجى | تفسير الضحى (2)",
+  "title_en": "The night when it settles | Tafsir of Ad-Duhaa (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/93:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 93:1, 93:2, 93:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبالليل إذا سكن بالخلق واشتد ظلامه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/93:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 93:1, 93:2, 93:3, 93:4, 93:5, 93:6, 93:7, 93:8, 93:9, 93:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "it settles, darkens and overcomes them. This was said by Mujahid, Qatadah, Ad-Dahhak, Ibn Zayd and others. ... This is a clear proof of the power of the Creator of this (light) and that (darkness)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبالليل إذا سكن بالخلق واشتد ظلامه",
+      "en": "And by the night when it stills creation and its darkness deepens",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سكن فأظلم وغطى، قاله مجاهد وقتادة والضحاك وابن زيد",
+      "en": "Ibn Kathir: it settles, darkens and covers, as Mujahid, Qatadah, ad-Dahhak and Ibn Zayd said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذلك دليل ظاهر على قدرة خالق هذا وهذا",
+      "en": "This is a clear proof of the power of the Creator of the one and the other",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

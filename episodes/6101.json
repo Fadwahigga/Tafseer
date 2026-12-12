@@ -1,0 +1,60 @@
+{
+  "id": 6101,
+  "surah": 95,
+  "surah_name_ar": "التين",
+  "surah_name_en": "At-Tin",
+  "ayahs": "95:3",
+  "ayah_text_ar": "وَهَـٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 95:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] this secure city [i.e., Makkah],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهذا البلد الأمين | تفسير التين (3)",
+  "title_en": "By this secure city | Tafsir of At-Tin (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/95:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 95:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهي: مكة المكرمة، محل نبوة محمد صلى الله عليه وسلم. ... فأقسم تعالى بهذه المواضع المقدسة، التي اختارها وابتعث منها أفضل النبوات وأشرفها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/95:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 95:1, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "There is no difference of opinion about this. ... This is why He swore by a noble place, then by a nobler place, and then by a place that is the nobler than both of them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هي مكة المكرمة، محل نبوة محمد",
+      "en": "It is honoured Makkah, the place of Muhammad's prophethood",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "فأقسم بهذه المواضع المقدسة التي ابتعث منها أفضل النبوات وأشرفها",
+      "en": "He swore by these holy places from which He sent the best and noblest prophethoods",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي مكة بلا خلاف، فأقسم بشريف ثم بأشرف ثم بالأشرف منهما",
+      "en": "Ibn Kathir: it is Makkah without dispute; He swore by a noble place, a nobler one, then the noblest",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

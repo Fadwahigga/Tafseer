@@ -1,0 +1,67 @@
+{
+  "id": 6098,
+  "surah": 94,
+  "surah_name_ar": "الشرح",
+  "surah_name_en": "Ash-Sharh",
+  "ayahs": "94:8",
+  "ayah_text_ar": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 94:8, retrieved 2026-12-12.",
+  "translation_en": "And to your Lord direct [your] longing.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإلى ربك فارغب | تفسير الشرح (8)",
+  "title_en": "Turn your longing to your Lord | Tafsir of Ash-Sharh (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/94:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 94:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أعظم الرغبة في إجابة دعائك وقبول عباداتك ... ولا تكن ممن إذا فرغوا وتفرغوا لعبوا وأعرضوا عن ربهم وعن ذكره ... فإذا فرغت من الصلاة وأكملتها، فانصب في الدعاء ... على مشروعية الدعاء والذكر عقب الصلوات المكتوبات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/94:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 94:1, 94:2, 94:3, 94:4, 94:5, 94:6, 94:7, 94:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "When you are free from the worldly affairs, and you have stood to pray, then stand up for your Lord."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أعظم الرغبة إلى ربك وحده في إجابة دعائك وقبول عباداتك",
+      "en": "Turn your greatest longing to your Lord alone, for your prayers to be answered and worship accepted",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولا تكن ممن إذا فرغوا لعبوا وأعرضوا عن ذكر ربهم",
+      "en": "Do not be among those who, when free, play and turn from their Lord's remembrance",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: إذا فرغت من أمر الدنيا وقمت إلى الصلاة فانصب لربك",
+      "en": "Ibn Kathir: Mujahid said: when free of worldly affairs and standing to pray, stand up for your Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: إذا فرغت من الصلاة فانصب في الدعاء، واستدل به على الذكر بعد المكتوبة",
+      "en": "It is also said: when done with prayer, strive in supplication; some took from it remembrance after obligatory prayers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6088,
+  "surah": 93,
+  "surah_name_ar": "الضحى",
+  "surah_name_en": "Ad-Duhaa",
+  "ayahs": "93:9",
+  "ayah_text_ar": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 93:9, retrieved 2026-12-12.",
+  "translation_en": "So as for the orphan, do not oppress [him].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأما اليتيم فلا تقهر | تفسير الضحى (9)",
+  "title_en": "Do not oppress the orphan | Tafsir of Ad-Duhaa (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/93:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 93:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لا تسيء معاملة اليتيم، ولا يضق صدرك عليه، ولا تنهره، بل أكرمه ... واصنع به كما تحب أن يصنع بولدك من بعدك."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/93:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 93:1, 93:2, 93:3, 93:4, 93:5, 93:6, 93:7, 93:8, 93:9, 93:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "just as you were an orphan and Allah sheltered you, then do not oppress the orphan. ... Be like a merciful father to the orphan."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تسئ معاملة اليتيم ولا تنهره، بل أكرمه وأعطه ما تيسر",
+      "en": "Do not mistreat or rebuke the orphan; honour him and give him what you can",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "واصنع به كما تحب أن يصنع بولدك من بعدك",
+      "en": "Treat him as you would want your own child treated after you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كما كنت يتيما فآواك الله فلا تقهر اليتيم، وقال قتادة: كن لليتيم كالأب الرحيم",
+      "en": "Ibn Kathir: as you were an orphan and Allah sheltered you, do not oppress the orphan; Qatadah said: be a merciful father to him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6092,
+  "surah": 94,
+  "surah_name_ar": "الشرح",
+  "surah_name_en": "Ash-Sharh",
+  "ayahs": "94:2",
+  "ayah_text_ar": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 94:2, retrieved 2026-12-12.",
+  "translation_en": "And We removed from you your burden",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووضعنا عنك وزرك | تفسير الشرح (2)",
+  "title_en": "Your burden removed | Tafsir of Ash-Sharh (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/94:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 94:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وحططنا عنك بذلك حِمْلك الذي أثقل ظهرك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/94:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 94:1, 94:2, 94:3, 94:4, 94:5, 94:6, 94:7, 94:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "That Allah may forgive you your sins of the past and the future. ... A Discussion of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحططنا عنك حملك الذي أثقل ظهرك",
+      "en": "We lifted from you the load that weighed on your back",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو كقوله: ليغفر لك الله ما تقدم من ذنبك وما تأخر",
+      "en": "Ibn Kathir: it is like His saying: that Allah may forgive your past and later sins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من فضل الله على رسوله",
+      "en": "This is among Allah's favours on His Messenger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

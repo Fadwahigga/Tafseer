@@ -1,0 +1,60 @@
+{
+  "id": 6080,
+  "surah": 93,
+  "surah_name_ar": "الضحى",
+  "surah_name_en": "Ad-Duhaa",
+  "ayahs": "93:1",
+  "ayah_text_ar": " وَٱلضُّحَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 93:1, retrieved 2026-12-12.",
+  "translation_en": "By the morning brightness",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والضحى | تفسير الضحى (1)",
+  "title_en": "By the morning light | Tafsir of Ad-Duhaa (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/93:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 93:1, 93:2, 93:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم الله بوقت الضحى، والمراد به النهار كله"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/93:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 93:1, 93:2, 93:3, 93:4, 93:5, 93:6, 93:7, 93:8, 93:9, 93:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The Prophet became ill, so he did not stand for prayer for a night or two. ... Then a woman came and said ... Al-Bukhari, Muslim, At-Tirmidhi, An-Nasa ... Allah is swearing by the forenoon and the light that He has placed in it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بوقت الضحى، والمراد به النهار كله",
+      "en": "Allah swore by the forenoon, meaning the whole day",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن جندب: اشتكى النبي فلم يقم ليلة أو ليلتين، فقالت امرأة ما قالت، فنزلت السورة",
+      "en": "Ibn Kathir: from Jundub: the Prophet fell ill and did not stand at night for a night or two; a woman taunted him, and the surah came down",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يقسم بالضحى وما جعل فيه من الضياء",
+      "en": "He swears by the forenoon and the light He placed in it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

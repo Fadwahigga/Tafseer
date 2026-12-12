@@ -1,0 +1,60 @@
+{
+  "id": 6074,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:16",
+  "ayah_text_ar": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:16, retrieved 2026-12-12.",
+  "translation_en": "Who had denied and turned away.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذي كذب وتولى | تفسير الليل (16)",
+  "title_en": "Who denied and turned away | Tafsir of Al-Layl (16)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/92:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 92:15, 92:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي كذَّب نبي الله محمدًا صلى الله عليه وسلم، وأعرض عن الإيمان بالله ورسوله، وطاعتهما."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:12, 92:13, 92:14, 92:15, 92:16, 92:17, 92:18, 92:19, 92:20, 92:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, in his heart. ... from acting with his limbs and performing deeds according to their pillars. ... All of my followers will enter Paradise on the Day of Judgement except for whoever refuses. ... Whoever obeys me, he will enter Paradise, and whoever disobeys me, then he has refused."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي كذب نبي الله محمدا، وأعرض عن الإيمان بالله ورسوله وطاعتهما",
+      "en": "Who denied Allah's Prophet Muhammad and turned from faith in Allah and His Messenger and their obedience",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذب بقلبه، وتولى عن العمل بجوارحه",
+      "en": "Ibn Kathir: he denied in his heart and turned from acting with his limbs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: كل أمتي يدخلون الجنة إلا من أبى، من أطاعني دخل الجنة ومن عصاني فقد أبى",
+      "en": "In al-Bukhari: all my nation enter Paradise except who refuses; whoever obeys me enters it, whoever disobeys me has refused",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

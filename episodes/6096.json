@@ -1,0 +1,60 @@
+{
+  "id": 6096,
+  "surah": 94,
+  "surah_name_ar": "الشرح",
+  "surah_name_en": "Ash-Sharh",
+  "ayahs": "94:6",
+  "ayah_text_ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 94:6, retrieved 2026-12-12.",
+  "translation_en": "Indeed, with hardship [will be] ease.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن مع العسر يسرا | تفسير الشرح (6)",
+  "title_en": "Again, with hardship ease | Tafsir of Ash-Sharh (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/94:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 94:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "في الآيتين، يدل على أنه واحد ... يدل على تكراره، فلن يغلب عسر يسرين. ... فإنه في آخره التيسير ملازم له"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/94:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 94:1, 94:2, 94:3, 94:4, 94:5, 94:6, 94:7, 94:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "and then He reaffirms this information (by repeating it)"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تعريف العسر في الآيتين يدل على أنه واحد، وتنكير اليسر يدل على تكراره، فلن يغلب عسر يسرين",
+      "en": "Hardship is definite in both ayat, so it is one; ease is indefinite, so it is two: one hardship will not overcome two eases",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ثم أكد هذا الخبر بتكراره",
+      "en": "Ibn Kathir: then He confirmed this news by repeating it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكل عسر وإن بلغ ما بلغ ففي آخره التيسير ملازم له",
+      "en": "Every hardship, however great, ends with ease bound to it",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

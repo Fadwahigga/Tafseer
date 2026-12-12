@@ -1,0 +1,60 @@
+{
+  "id": 6100,
+  "surah": 95,
+  "surah_name_ar": "التين",
+  "surah_name_en": "At-Tin",
+  "ayahs": "95:2",
+  "ayah_text_ar": "وَطُورِ سِينِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 95:2, retrieved 2026-12-12.",
+  "translation_en": "And [by] Mount Sinai",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وطور سينين | تفسير التين (2)",
+  "title_en": "By Mount Sinai | Tafsir of At-Tin (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/95:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 95:2, 95:3, 95:4, 95:5, 95:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي كلَّم الله عليه موسى تكليمًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/95:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 95:1, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "Some of the Imams have said that these are three different places, and that Allah sent a Messenger to each of them from the Leading Messengers ... The second place is Mount Sinin, which is Mount Sinai where Allah spoke to Musa"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم بالجبل الذي كلم الله عليه موسى تكليما",
+      "en": "He swore by the mountain on which Allah spoke to Musa",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال بعض الأئمة: هي ثلاثة مواضع بعث الله في كل منها رسولا من أولي العزم",
+      "en": "Ibn Kathir: some imams said these are three places, to each of which Allah sent one of the greatest messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والثاني طور سيناء حيث كلم الله موسى",
+      "en": "The second is Mount Sinai, where Allah spoke to Musa",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

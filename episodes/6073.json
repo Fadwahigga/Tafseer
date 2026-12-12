@@ -1,0 +1,60 @@
+{
+  "id": 6073,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:15",
+  "ayah_text_ar": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:15, retrieved 2026-12-12.",
+  "translation_en": "None will [enter to] burn therein except the most wretched one",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يصلاها إلا الأشقى | تفسير الليل (15)",
+  "title_en": "Only the most wretched | Tafsir of Al-Layl (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/92:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 92:15, 92:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "لا يدخلها إلا مَن كان شديد الشقاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:12, 92:13, 92:14, 92:15, 92:16, 92:17, 92:18, 92:19, 92:20, 92:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "none will enter surrounded by it on all sides except the most wretched. ... Then Allah explains who this (the most wretched) is by His saying"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يدخلها إلا من كان شديد الشقاء",
+      "en": "None enters it but one of great wretchedness",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يدخلها دخولا يحيط به من جميع جوانبه إلا الأشقى",
+      "en": "Ibn Kathir: none enters it, surrounded on every side, but the most wretched",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم فسر الأشقى بما بعده",
+      "en": "Then He explained who the most wretched is",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6083,
+  "surah": 93,
+  "surah_name_ar": "الضحى",
+  "surah_name_en": "Ad-Duhaa",
+  "ayahs": "93:4",
+  "ayah_text_ar": "وَلَلْـَٔاخِرَةُ خَيْرٌ لَّكَ مِنَ ٱلْأُولَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 93:4, retrieved 2026-12-12.",
+  "translation_en": "And the Hereafter is better for you than the first [life].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وللآخرة خير لك من الأولى | تفسير الضحى (4)",
+  "title_en": "The Hereafter is better for you | Tafsir of Ad-Duhaa (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/93:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 93:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كل حالة متأخرة من أحوالك، فإن لها الفضل على الحالة السابقة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/93:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 93:1, 93:2, 93:3, 93:4, 93:5, 93:6, 93:7, 93:8, 93:9, 93:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "the abode of the Hereafter is better for you than this current abode. ... the Messenger of Allah used to be the most abstinent of the people concerning the worldly things ... The parable of me and this world is like a rider who rests in the shade of a tree, then he passes on and leaves it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل حالة متأخرة من أحوالك لها الفضل على السابقة",
+      "en": "Each later state of yours surpasses the one before it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الدار الآخرة خير لك من هذه الدار، ولذا كان أزهد الناس في الدنيا",
+      "en": "Ibn Kathir: the next abode is better for you than this one; so he was the most abstinent of people in worldly things",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال: ما لي وللدنيا، إنما مثلي ومثل الدنيا كراكب ظل تحت شجرة ثم راح وتركها",
+      "en": "He said: what have I to do with this world? I am like a rider who rests in a tree's shade, then moves on and leaves it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
