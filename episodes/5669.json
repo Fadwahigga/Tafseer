@@ -1,0 +1,60 @@
+{
+  "id": 5669,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:47",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:47, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المرسلات (47)",
+  "title_en": "Woe to deniers of the Reckoning | Tafsir of Al-Mursalat (47)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:47/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:47",
+      "retrieved": "2026-12-12",
+      "excerpt": "هلاك وعذاب شديد يوم القيامة للمكذبين بيوم الحساب والجزاء."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:47/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is an address to the deniers of the Day of Judgement. ... And then unto Us will be their return"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هلاك وعذاب شديد يوم القيامة للمكذبين بيوم الحساب والجزاء",
+      "en": "Ruin and severe punishment on the Day of Resurrection for those who deny the Day of Reckoning and recompense",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا خطاب للمكذبين بيوم الدين",
+      "en": "Ibn Kathir: this is addressed to the deniers of the Day of Judgement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "متاع قليل ثم إلى الله مرجعهم",
+      "en": "A little enjoyment, then to Allah is their return",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

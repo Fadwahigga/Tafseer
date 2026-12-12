@@ -1,0 +1,60 @@
+{
+  "id": 5674,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:2",
+  "ayah_text_ar": "عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:2, retrieved 2026-12-12.",
+  "translation_en": "About the great news -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عن النبإ العظيم | تفسير النبإ (2)",
+  "title_en": "The great news | Tafsir of An-Naba (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:2, 78:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "يتساءلون عن الخبر العظيم الشأن ... الذي ينبئ عن البعث الذي شك فيه كفار قريش وكذَّبوا به. ... وهو القرآن العظيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "They are asking about the matter of the Day of Judgement, and it is the great news."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يتساءلون عن الخبر العظيم الشأن، الذي ينبئ عن البعث الذي شكوا فيه وكذبوا به",
+      "en": "They ask about the news of great import, which tells of the resurrection they doubted and denied",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: النبأ العظيم أمر القيامة",
+      "en": "Ibn Kathir: the great news is the matter of the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو القرآن العظيم",
+      "en": "It is the great Quran",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

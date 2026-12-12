@@ -1,0 +1,60 @@
+{
+  "id": 5678,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:6",
+  "ayah_text_ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَـٰدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:6, retrieved 2026-12-12.",
+  "translation_en": "Have We not made the earth a resting place?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألم نجعل الأرض مهادا | تفسير النبإ (6)",
+  "title_en": "The earth a resting place | Tafsir of An-Naba (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: ممهدة مهيأة لكم ولمصالحكم، من الحروث والمساكن والسبل."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, an established, firm and peaceful resting place that is subservient to them. ... He brings this as a proof of His ability to do whatever He wishes concerning the matter of the Hereafter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أما أنعمنا عليكم فجعلنا الأرض ممهدة لكم ولمصالحكم من الحروث والمساكن والسبل؟",
+      "en": "Did We not favour you by making the earth smooth for you and your needs, its fields, homes and roads?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قرارا ثابتا ساكنا مذللا لهم",
+      "en": "Ibn Kathir: a firm, settled, peaceful resting place made subservient to them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ذكر قدرته على خلق الأشياء العجيبة دليلا على قدرته على البعث",
+      "en": "He mentioned His power over wondrous creation as proof of His power to resurrect",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

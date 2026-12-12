@@ -1,0 +1,60 @@
+{
+  "id": 5673,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:1",
+  "ayah_text_ar": " عَمَّ يَتَسَآءَلُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:1, retrieved 2026-12-12.",
+  "translation_en": "About what are they asking one another?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عم يتساءلون | تفسير النبإ (1)",
+  "title_en": "What are they asking about? | Tafsir of An-Naba (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "عن أيِّ شيء يسأل بعض كفار قريش بعضاً؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "They are asking about the matter of the Day of Judgement, and it is the great news. Meaning the dreadful, horrifying, overwhelming information. ... In rejection of the idolators ... questioning about the Day of Judgement, due to their denial of its occurrence"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عن أي شيء يسأل بعض كفار قريش بعضا؟",
+      "en": "About what do some of the disbelievers of Quraysh ask one another?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يسألون عن أمر القيامة، وهو النبأ العظيم، الهائل المفظع",
+      "en": "Ibn Kathir: they ask about the Day of Resurrection, the great news, dreadful and overwhelming",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنكارا لسؤالهم عن يوم القيامة وتكذيبهم بوقوعه",
+      "en": "A rebuke of their asking about the Day while denying it will come",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

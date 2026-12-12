@@ -1,0 +1,60 @@
+{
+  "id": 5667,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:45",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:45, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المرسلات (45)",
+  "title_en": "Woe to deniers of the reckoning | Tafsir of Al-Mursalat (45)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:45/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:41, 77:42, 77:43, 77:44, 77:45",
+      "retrieved": "2026-12-12",
+      "excerpt": "هلاك وعذاب شديد يوم القيامة للمكذبين بيوم الجزاء والحساب وما فيه من النعيم والعذاب. ... إنا بمثل ذلك الجزاء العظيم نجزي أهل الإحسان في أعمالهم وطاعتهم لنا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:45/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50",
+      "retrieved": "2026-12-12",
+      "excerpt": "Reestablishing what He has previously mentioned"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هلاك وعذاب شديد يوم القيامة للمكذبين بيوم الجزاء والحساب وما فيه من النعيم والعذاب",
+      "en": "Ruin and severe punishment on the Day of Resurrection for those who deny the Day of Reckoning and its bliss and torment",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بعد ذكر نعيم المتقين: ويل يومئذ للمكذبين",
+      "en": "Ibn Kathir: after the bliss of the God fearing: woe that Day to the deniers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنا بمثل ذلك الجزاء العظيم نجزي أهل الإحسان",
+      "en": "With such great reward We repay the people of excellence",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

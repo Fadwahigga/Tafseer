@@ -1,0 +1,60 @@
+{
+  "id": 5675,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:3",
+  "ayah_text_ar": "ٱلَّذِى هُمْ فِيهِ مُخْتَلِفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:3, retrieved 2026-12-12.",
+  "translation_en": "That over which they are in disagreement.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذي هم فيه مختلفون | تفسير النبإ (3)",
+  "title_en": "In which they differ | Tafsir of An-Naba (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: عن الخبر العظيم الذي طال فيه نزاعهم، وانتشر فيه خلافهم على وجه التكذيب والاستبعاد ... وهو النبأ الذي لا يقبل الشك ولا يدخله الريب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "There are those who believe in it and those who disbelieve in it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الخبر العظيم الذي طال فيه نزاعهم وانتشر خلافهم على وجه التكذيب والاستبعاد",
+      "en": "The great news over which their dispute dragged on and their disagreement spread, in denial and disbelief",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الناس فيه على قولين: مؤمن به وكافر",
+      "en": "Ibn Kathir: people hold two positions on it: believer and disbeliever",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو النبأ الذي لا يقبل الشك ولا يدخله الريب",
+      "en": "It is news that admits no doubt",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

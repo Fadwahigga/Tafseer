@@ -1,0 +1,60 @@
+{
+  "id": 5660,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:38",
+  "ayah_text_ar": "هَـٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَـٰكُمْ وَٱلْأَوَّلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:38, retrieved 2026-12-12.",
+  "translation_en": "This is the Day of Judgement; We will have assembled you and the former peoples.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا يوم الفصل | تفسير المرسلات (38)",
+  "title_en": "The Day of Sorting | Tafsir of Al-Mursalat (38)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:38/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:38, 77:39",
+      "retrieved": "2026-12-12",
+      "excerpt": "هذا يوم يفصل الله فيه بين الخلائق، ويتميز فيه الحق من الباطل ... مع الكفار الأولين من الأمم الماضية"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:38/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:35, 77:36, 77:37, 77:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "He will gather all of them by His power on one common plane, He will make them hear the caller and He will cause them to see."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوم يفصل الله فيه بين الخلائق ويتميز الحق من الباطل",
+      "en": "A Day when Allah judges between creatures and truth is set apart from falsehood",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يجمعهم بقدرته في صعيد واحد، يسمعهم الداعي وينفذهم البصر",
+      "en": "Ibn Kathir: He gathers them by His power on one plain, making them hear the caller and see",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "جمعناكم مع الكفار الأولين من الأمم الماضية",
+      "en": "We gathered you with the disbelievers of former nations",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

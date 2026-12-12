@@ -1,0 +1,60 @@
+{
+  "id": 5664,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:42",
+  "ayah_text_ar": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:42, retrieved 2026-12-12.",
+  "translation_en": "And fruits from whatever they desire,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وفواكه مما يشتهون | تفسير المرسلات (42)",
+  "title_en": "Fruits as they desire | Tafsir of Al-Mursalat (42)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:42/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:41, 77:42, 77:43, 77:44, 77:45",
+      "retrieved": "2026-12-12",
+      "excerpt": "وفواكه كثيرة مما تشتهيه أنفسهم يتنعمون. ... إن الذين خافوا ربهم في الدنيا، واتقوا عذابه بامتثال أوامره واجتناب نواهيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:42/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, and from other types of fruits, they will have whatever they request."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وفواكه كثيرة مما تشتهيه أنفسهم يتنعمون",
+      "en": "And many fruits that their souls desire, in which they delight",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من سائر أنواع الثمار، مهما طلبوا وجدوا",
+      "en": "Ibn Kathir: of every kind of fruit; whatever they ask for, they will have",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الذين خافوا ربهم في الدنيا واتقوا عذابه بامتثال أوامره",
+      "en": "Those who feared their Lord in this world and guarded against His punishment by obeying His commands",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

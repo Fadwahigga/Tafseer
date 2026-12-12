@@ -1,0 +1,60 @@
+{
+  "id": 5657,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:35",
+  "ayah_text_ar": "هَـٰذَا يَوْمُ لَا يَنطِقُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:35, retrieved 2026-12-12.",
+  "translation_en": "This is a Day they will not speak,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هذا يوم لا ينطقون | تفسير المرسلات (35)",
+  "title_en": "A Day they will not speak | Tafsir of Al-Mursalat (35)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:35/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:35, 77:36",
+      "retrieved": "2026-12-12",
+      "excerpt": "هذا يوم القيامة الذي لا ينطق فيه المكذبون بكلام ينفعهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:35, 77:36, 77:37, 77:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "they will not be able to speak, nor will they be granted permission to speak so that they can make excuses. Rather, the proof will be established against them ... The courts of the Day of Judgement will occur in stages."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا يوم القيامة الذي لا ينطق فيه المكذبون بكلام ينفعهم",
+      "en": "This is the Day of Resurrection when the deniers speak no word that helps them",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يقدرون على الكلام، ولا يؤذن لهم فيه، بل قد قامت عليهم الحجة",
+      "en": "Ibn Kathir: they cannot speak and are not permitted to; the proof is established against them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعرصات القيامة حالات، يخبر عن هذه الحالة تارة وعن تلك أخرى",
+      "en": "The stages of Resurrection vary; sometimes one state is described, sometimes another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

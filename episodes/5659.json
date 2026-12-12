@@ -1,0 +1,60 @@
+{
+  "id": 5659,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:37",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:37, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المرسلات (37)",
+  "title_en": "Woe to those who deny that Day | Tafsir of Al-Mursalat (37)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:37/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:37",
+      "retrieved": "2026-12-12",
+      "excerpt": "هلاك وعذاب شديد يومئذ للمكذبين بهذا اليوم وما فيه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:37/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:35, 77:36, 77:37, 77:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is to show the terrors and calamities of that Day. ... Thus, after all the details of this discussion, He says"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هلاك وعذاب شديد يومئذ للمكذبين بهذا اليوم وما فيه",
+      "en": "Ruin and severe punishment that Day for those who deny this Day and what it holds",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يذكر ذلك لبيان أهوال ذلك اليوم وزلازله",
+      "en": "Ibn Kathir: this is told to show the terrors and calamities of that Day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم قال بعد هذا التفصيل: ويل يومئذ للمكذبين",
+      "en": "Then after all this detail He said: woe that Day to the deniers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

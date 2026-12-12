@@ -1,0 +1,60 @@
+{
+  "id": 5663,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:41",
+  "ayah_text_ar": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَـٰلٍ وَعُيُونٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:41, retrieved 2026-12-12.",
+  "translation_en": "Indeed, the righteous will be among shades and springs",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن المتقين في ظلال وعيون | تفسير المرسلات (41)",
+  "title_en": "Shades and springs | Tafsir of Al-Mursalat (41)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:41/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:41",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولا يكونون كذلك إلا بأدائهم الواجبات، وتركهم المحرمات. ... من كثرة الأشجار المتنوعة ... جارية من السلسبيل، والرحيق وغيرهما"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:41/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:41, 77:42, 77:43, 77:44, 77:45, 77:46, 77:47, 77:48, 77:49, 77:50",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means they will be in the opposite condition of the wretched people, who will be in shades of Al"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المتقون للتكذيب، المتصفون بالتصديق، بأداء الواجبات وترك المحرمات، في ظلال الأشجار وعيون جارية",
+      "en": "Those who guard against denial, true in word and deed by doing duties and leaving the forbidden, are in shade of trees and flowing springs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هم في جنات وعيون، بخلاف الأشقياء في ظل من يحموم، وهو الدخان الأسود",
+      "en": "Ibn Kathir: they are in gardens and springs, unlike the wretched in the shade of yahmum, black smoke",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعيون جارية من السلسبيل والرحيق",
+      "en": "Springs flowing with Salsabil and pure nectar",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

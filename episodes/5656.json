@@ -1,0 +1,60 @@
+{
+  "id": 5656,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:34",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:34, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المرسلات (34)",
+  "title_en": "Woe to the deniers | Tafsir of Al-Mursalat (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "هلاك وعذاب شديد يوم القيامة للمكذبين بوعيد الله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:35, 77:36, 77:37, 77:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "its sparks will shoot out from its flame like huge castles. ... meaning, a flame of fire when it rises and ascends with smoke."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هلاك وعذاب شديد يوم القيامة للمكذبين بوعيد الله",
+      "en": "Ruin and severe punishment on the Day of Resurrection for those who deny Allah's warning",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نار شررها كالقصور، فويل لمن كذب بها",
+      "en": "Ibn Kathir: a Fire whose sparks are like castles; woe to whoever denies it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لهب يصعد معه دخان",
+      "en": "Ibn Kathir: a flame rising up with smoke",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
