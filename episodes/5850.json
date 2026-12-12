@@ -1,0 +1,60 @@
+{
+  "id": 5850,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:2",
+  "ayah_text_ar": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:2, retrieved 2026-12-12.",
+  "translation_en": "Who, when they take a measure from people, take in full.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا اكتالوا يستوفون | تفسير المطففين (2)",
+  "title_en": "Taking full measure | Tafsir of Al-Mutaffifin (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أخذوا منهم وفاء عما ثبت لهم قبلهم ... يستوفونه كاملا من غير نقص."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:1, 83:2, 83:3, 83:4, 83:5, 83:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "they take their right by demanding full measure and extra as well. ... The meaning of the word Tatfif here is to be stingy with measurement and weight"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا أخذوا من الناس وفاء ما ثبت لهم استوفوه كاملا من غير نقص",
+      "en": "When they take what is due to them from people, they take it in full without shortfall",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يأخذون حقهم بالوافي والزائد",
+      "en": "Ibn Kathir: they take their right in full and more",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والتطفيف البخس في المكيال والميزان بالزيادة أو النقص",
+      "en": "Tatfif is cheating in measure and weight, by adding or taking away",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5859,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:11",
+  "ayah_text_ar": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:11, retrieved 2026-12-12.",
+  "translation_en": "Who deny the Day of Recompense.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يكذبون بيوم الدين | تفسير المطففين (11)",
+  "title_en": "Denying the Day | Tafsir of Al-Mutaffifin (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: يوم الجزاء، يوم يدين الله فيه الناس بأعمالهم. ... ثم بين المكذبين بأنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "they do not believe it will happen, and they do not believe in its existence. Thus, they consider it a matter that is farfetched."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذين يكذبون بيوم الجزاء، يوم يدين الله فيه الناس بأعمالهم",
+      "en": "Those who deny the Day of Recompense, when Allah repays people for their deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يصدقون بوقوعه ولا يعتقدون كونه، ويستبعدون أمره",
+      "en": "Ibn Kathir: they do not believe it will happen or exist, and deem it far fetched",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم بين المكذبين",
+      "en": "Then He described the deniers",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

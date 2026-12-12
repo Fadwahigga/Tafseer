@@ -1,0 +1,60 @@
+{
+  "id": 5844,
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayahs": "82:15",
+  "ayah_text_ar": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:15, retrieved 2026-12-12.",
+  "translation_en": "They will [enter to] burn therein on the Day of Recompense,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يصلونها يوم الدين | تفسير الإنفطار (15)",
+  "title_en": "Burning on the Day of Recompense | Tafsir of Al-Infitar (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/82:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 82:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: يوم الجزاء على الأعمال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/82:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 82:13, 82:14, 82:15, 82:16, 82:17, 82:18, 82:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, the Day of Reckoning, Recompense, and Judgement. ... Therein they will enter, and taste its burning flame on the Day of Recompense"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يصلونها ويعذبون أشد العذاب يوم الجزاء على الأعمال",
+      "en": "They burn in it and suffer the worst punishment on the Day deeds are repaid",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يوم الحساب والجزاء والقيامة",
+      "en": "Ibn Kathir: the Day of Reckoning, Recompense and Judgement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يصلونها يوم الدين",
+      "en": "They enter it on the Day of Recompense",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

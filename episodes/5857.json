@@ -1,0 +1,60 @@
+{
+  "id": 5857,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:9",
+  "ayah_text_ar": "كِتَـٰبٌ مَّرْقُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:9, retrieved 2026-12-12.",
+  "translation_en": "It is [their destination recorded in] a register inscribed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كتاب مرقوم | تفسير المطففين (9)",
+  "title_en": "A register inscribed | Tafsir of Al-Mutaffifin (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كتاب مذكور فيه أعمالهم الخبيثة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "Meaning, it is inscribed, written, and completed. No one can add to it and no one can remove anything from it. ... It is only an explanation of the destination that will be recorded for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كتاب مذكور فيه أعمالهم الخبيثة",
+      "en": "A register in which their foul deeds are recorded",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مكتوب مفروغ منه، لا يزاد فيه ولا ينقص، قاله محمد بن كعب",
+      "en": "Ibn Kathir: written and finished, nothing added or removed, as Muhammad ibn Ka'b said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وليس تفسيرا لسجين، بل لما كتب لهم من المصير",
+      "en": "It does not define Sijjin, but the destiny written for them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

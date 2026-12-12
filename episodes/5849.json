@@ -1,0 +1,60 @@
+{
+  "id": 5849,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:1",
+  "ayah_text_ar": " وَيْلٌ لِّلْمُطَفِّفِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:1, retrieved 2026-12-12.",
+  "translation_en": "Woe to those who give less [than due],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل للمطففين | تفسير المطففين (1)",
+  "title_en": "Woe to the cheaters | Tafsir of Al-Mutaffifin (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "عذابٌ شديد للذين يبخسون المكيال والميزان ... فكيف بحال من يسرقهما ويختلسهما، ويبخس الناس أشياءهم؟ إنه أولى بالوعيد من مطففي المكيال والميزان."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:1, 83:2, 83:3, 83:4, 83:5, 83:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "the people of Al ... After this, they began to give good measure."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عذاب شديد للذين يبخسون المكيال والميزان",
+      "en": "Severe punishment for those who skimp on measure and weight",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: لما قدم النبي المدينة كانوا من أخبث الناس كيلا فنزلت، فأحسنوا الكيل بعد ذلك",
+      "en": "Ibn Kathir: from Ibn Abbas: when the Prophet came to Madinah they cheated badly in measure; this came down and afterwards they gave good measure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فكيف بمن يسرقهما ويبخس الناس أشياءهم؟ إنه أولى بالوعيد",
+      "en": "What then of one who steals and cheats people of their things? He is more deserving of the threat",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

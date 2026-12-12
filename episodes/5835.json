@@ -1,0 +1,60 @@
+{
+  "id": 5835,
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayahs": "82:6",
+  "ayah_text_ar": "يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:6, retrieved 2026-12-12.",
+  "translation_en": "O mankind, what has deceived you concerning your Lord, the Generous,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما غرك بربك الكريم | تفسير الإنفطار (6)",
+  "title_en": "What deceived you about your Lord? | Tafsir of Al-Infitar (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/82:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 82:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "أتهاونا منك في حقوقه؟ أم احتقارا منك لعذابه؟ أم عدم إيمان منك بجزائه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/82:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 82:1, 82:2, 82:3, 82:4, 82:5, 82:6, 82:7, 82:8, 82:9, 82:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is a threat. It is not an attempt to get a reply as some people mistakenly think. ... What has deceived you concerning Me O Son of Adam What was your response to the Messengers"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "معاتبا للإنسان المقصر: أتهاونا بحقوقه؟ أم احتقارا لعذابه؟ أم عدم إيمان بجزائه؟",
+      "en": "Reproaching neglectful man: is it disregard of His rights, contempt for His punishment, or disbelief in His recompense?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هذا تهديد لا إرشاد إلى الجواب، أي ما غرك بربك العظيم حتى عصيته؟",
+      "en": "Ibn Kathir: this is a threat, not a prompt for an answer: what deceived you about your great Lord so you disobeyed Him?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث: يقول الله: يا ابن آدم، ما غرك بي؟ ماذا أجبت المرسلين؟",
+      "en": "In the hadith: Allah will say: son of Adam, what deceived you about Me? How did you answer the messengers?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

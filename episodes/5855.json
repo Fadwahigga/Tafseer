@@ -1,0 +1,60 @@
+{
+  "id": 5855,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:7",
+  "ayah_text_ar": "كَلَّآ إِنَّ كِتَـٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:7, retrieved 2026-12-12.",
+  "translation_en": "No! Indeed, the record of the wicked is in sijjeen.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كتاب الفجار لفي سجين | تفسير المطففين (7)",
+  "title_en": "The record of the wicked | Tafsir of Al-Mutaffifin (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "من أنواع الكفرة والمنافقين، والفاسقين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "that their final destination and their abode will be in Sijjin, which is derived from the word prison (Sijn), and here it means straitened circumstances. ... it is known that the destination of the wicked people will be Hell, and it is the lowest of the low."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كتاب الفجار من أنواع الكفرة والمنافقين والفاسقين لفي سجين",
+      "en": "The record of the wicked, of every kind of disbeliever, hypocrite and sinner, is in Sijjin",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مصيرهم ومأواهم إلى سجين، من السجن، وهو الضيق",
+      "en": "Ibn Kathir: their end and abode is Sijjin, from sijn, prison, meaning confinement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومصير الفجار إلى جهنم، وهي أسفل السافلين",
+      "en": "The end of the wicked is Hell, the lowest of the low",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5858,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:10",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:10, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المطففين (10)",
+  "title_en": "Woe to the deniers | Tafsir of Al-Mutaffifin (10)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:10/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "عذاب شديد يومئذ للمكذبين، الذين يكذبون بوقوع يوم الجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "Basically, it means destruction and devastation. ... Woe unto whoever speaks, and lies in order to make the people laugh. ... meaning, when they come to the imprisonment"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عذاب شديد يومئذ للمكذبين الذين يكذبون بوقوع يوم الجزاء",
+      "en": "Severe punishment that Day for the deniers who deny the Day of Recompense will come",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الويل الهلاك والدمار، وفي الحديث: ويل للذي يحدث فيكذب ليضحك القوم",
+      "en": "Ibn Kathir: woe is ruin and destruction; in the hadith: woe to whoever speaks and lies to make people laugh",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إذا صاروا إلى السجن والعذاب المهين",
+      "en": "When they come to the prison and the humiliating torment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

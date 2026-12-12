@@ -1,0 +1,60 @@
+{
+  "id": 5845,
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayahs": "82:16",
+  "ayah_text_ar": "وَمَا هُمْ عَنْهَا بِغَآئِبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:16, retrieved 2026-12-12.",
+  "translation_en": "And never therefrom will they be absent.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما هم عنها بغائبين | تفسير الإنفطار (16)",
+  "title_en": "Never absent from it | Tafsir of Al-Infitar (16)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/82:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 82:14, 82:15, 82:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "وما هم عن عذاب جهنم بغائبين لا بخروج ولا بموت. ... وإن الفُجَّار الذين قَصَّروا في حقوق الله وحقوق عباده لفي جحيم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/82:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 82:13, 82:14, 82:15, 82:16, 82:17, 82:18, 82:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "they will not be absent for even one hour from the torment. The torment will not be lightened from them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما هم عن عذاب جهنم بغائبين، لا بخروج ولا بموت",
+      "en": "They are never absent from Hell's punishment, neither by leaving nor by dying",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا يغيبون عن العذاب ساعة واحدة، ولا يخفف عنهم",
+      "en": "Ibn Kathir: they are not absent from the punishment for a single hour, nor is it lightened",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإن الفجار الذين قصروا في حقوق الله وحقوق عباده لفي جحيم",
+      "en": "The wicked who neglected the rights of Allah and His servants are in Hellfire",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

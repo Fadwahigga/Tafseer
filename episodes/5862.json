@@ -1,0 +1,60 @@
+{
+  "id": 5862,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:14",
+  "ayah_text_ar": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:14, retrieved 2026-12-12.",
+  "translation_en": "No! Rather, the stain has covered their hearts of that which they were earning.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل ران على قلوبهم | تفسير المطففين (14)",
+  "title_en": "A stain on their hearts | Tafsir of Al-Mutaffifin (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأما من أنصف، وكان مقصوده الحق المبين، فإنه لا يكذب بيوم الدين ... بخلاف من ران على قلبه كسبه، وغطته معاصيه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "Verily, when the servant commits a sin, a black spot appears in his heart. If he repents from it, his heart is polished clean. ... Hasan Sahih. ... The only thing that blocked their hearts from believing in it is the dark covering cast over it from the many sins"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من أنصف وقصد الحق لا يكذب بيوم الدين، بخلاف من ران على قلبه كسبه وغطته معاصيه",
+      "en": "Whoever is fair and seeks the truth does not deny the Day, unlike one whose earnings stained his heart and sins covered it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الترمذي: إذا أذنب العبد كانت نكتة سوداء في قلبه، فإن تاب صقل قلبه، وإن زاد زادت، حسن صحيح",
+      "en": "Ibn Kathir: in at-Tirmidhi: when a servant sins, a black spot forms on his heart; if he repents it is polished, if he adds, it grows; hasan sahih",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ما حجب قلوبهم عن الإيمان إلا ما عليها من الرين من كثرة الذنوب",
+      "en": "What kept their hearts from faith was only the covering from their many sins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
