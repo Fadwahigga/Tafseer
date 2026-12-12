@@ -1,0 +1,60 @@
+{
+  "id": 6192,
+  "surah": 105,
+  "surah_name_ar": "الفيل",
+  "surah_name_en": "Al-Fil",
+  "ayahs": "105:4",
+  "ayah_text_ar": "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 105:4, retrieved 2026-12-12.",
+  "translation_en": "Striking them with stones of hard clay,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بحجارة من سجيل | تفسير الفيل (4)",
+  "title_en": "Stones of baked clay | Tafsir of Al-Fil (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/105:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 105:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "تحمل حجارة محماة من سجيل، فرمتهم بها ... وتتبعت قاصيهم ودانيهم، فخمدوا وهمدوا."
+    },
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/105:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 105:3, 105:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "تقذفهم بحجارة من طين متحجِّر."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تحمل حجارة محماة من سجيل فرمتهم بها",
+      "en": "Carrying heated stones of baked clay, they pelted them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "تقذفهم بحجارة من طين متحجر",
+      "en": "Hurling at them stones of hardened clay",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "وتتبعت قاصيهم ودانيهم فخمدوا وهمدوا",
+      "en": "They pursued the far and the near of them until they lay still",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6187,
+  "surah": 104,
+  "surah_name_ar": "الهمزة",
+  "surah_name_en": "Al-Humazah",
+  "ayahs": "104:8",
+  "ayah_text_ar": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 104:8, retrieved 2026-12-12.",
+  "translation_en": "Indeed, it [i.e., Hellfire] will be closed down upon them",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنها عليهم مؤصدة | تفسير الهمزة (8)",
+  "title_en": "Sealed over them | Tafsir of Al-Humazah (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/104:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 104:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "ومع هذه الحرارة البليغة هم محبوسون فيها، قد أيسوا من الخروج منها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/104:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 104:1, 104:2, 104:3, 104:4, 104:5, 104:6, 104:7, 104:8, 104:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "covering, just as was mentioned in the Tafsir of Surat Al ... Verily, it shall Mu'sadah upon them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مع هذه الحرارة هم محبوسون فيها، قد أيسوا من الخروج",
+      "en": "Despite this heat they are confined in it, despairing of ever leaving",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مطبقة عليهم، كما تقدم في سورة البلد",
+      "en": "Ibn Kathir: closed over them, as explained in Surah al-Balad",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "إنها عليهم مؤصدة",
+      "en": "It will be sealed over them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

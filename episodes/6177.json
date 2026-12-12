@@ -1,0 +1,67 @@
+{
+  "id": 6177,
+  "surah": 103,
+  "surah_name_ar": "العصر",
+  "surah_name_en": "Al-'Asr",
+  "ayahs": "103:1",
+  "ayah_text_ar": " وَٱلْعَصْرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 103:1, retrieved 2026-12-12.",
+  "translation_en": "By time,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والعصر | تفسير العصر (1)",
+  "title_en": "By time | Tafsir of Al-'Asr (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/103:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 103:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم الله بالدهر؛ لما فيه من عجائب قدرة الله الدالة على عظمته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/103:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 103:1, 103:2, 103:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "is the time in which the movements of the Children of Adam occur, whether good or evil. ... It is the evening. ... However, the first view is the popular opinion. ... If the people were to ponder on this Surah, it would be sufficient for them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالدهر لما فيه من عجائب قدرته الدالة على عظمته",
+      "en": "Allah swore by time for the wonders of His power in it that show His greatness",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العصر الزمان الذي تقع فيه حركات بني آدم من خير وشر",
+      "en": "Ibn Kathir: al-Asr is the time in which the deeds of the children of Adam, good or evil, take place",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال زيد بن أسلم: هو العشي، والأول هو المشهور",
+      "en": "Zayd ibn Aslam said: it is the late afternoon; the first view is the well known one",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الشافعي: لو تدبر الناس هذه السورة لكفتهم",
+      "en": "Ash-Shafi'i said: had people pondered this surah, it would have sufficed them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

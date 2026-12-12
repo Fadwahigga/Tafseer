@@ -1,0 +1,60 @@
+{
+  "id": 6186,
+  "surah": 104,
+  "surah_name_ar": "الهمزة",
+  "surah_name_en": "Al-Humazah",
+  "ayahs": "104:7",
+  "ayah_text_ar": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 104:7, retrieved 2026-12-12.",
+  "translation_en": "Which mounts directed at the hearts.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تطلع على الأفئدة | تفسير الهمزة (7)",
+  "title_en": "Rising over the hearts | Tafsir of Al-Humazah (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/104:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 104:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: تنفذ من الأجسام إلى القلوب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/104:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 104:1, 104:2, 104:3, 104:4, 104:5, 104:6, 104:7, 104:8, 104:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "It will burn them all the way to their hearts while they are still alive. ... Then he cried. ... will devour every part of his body until it reaches his heart ... then it will return to his body."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من شدتها تنفذ من الأجسام إلى القلوب",
+      "en": "From its intensity it passes through bodies to the hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ثابت البناني: تحرقهم إلى الأفئدة وهم أحياء، ثم بكى",
+      "en": "Ibn Kathir: Thabit al-Bunani said: it burns them to their hearts while they live, then he wept",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال محمد بن كعب: تأكل كل شيء من جسده حتى تبلغ فؤاده ثم يعود جسده",
+      "en": "Muhammad ibn Ka'b said: it devours all his body until it reaches his heart, then his body returns",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

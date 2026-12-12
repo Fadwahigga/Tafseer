@@ -1,0 +1,60 @@
+{
+  "id": 6178,
+  "surah": 103,
+  "surah_name_ar": "العصر",
+  "surah_name_en": "Al-'Asr",
+  "ayahs": "103:2",
+  "ayah_text_ar": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 103:2, retrieved 2026-12-12.",
+  "translation_en": "Indeed, mankind is in loss,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الإنسان لفي خسر | تفسير العصر (2)",
+  "title_en": "Man is in loss | Tafsir of Al-'Asr (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/103:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 103:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "أن كل إنسان خاسر، والخاسر ضد الرابح. ... قد يكون خسارًا مطلقًا، كحال من خسر الدنيا والآخرة، وفاته النعيم، واستحق الجحيم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/103:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 103:1, 103:2, 103:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "man is in Khusr, which means in loss and destruction."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كل إنسان خاسر، والخاسر ضد الرابح",
+      "en": "Every person is losing, and loss is the opposite of gain",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقد يكون خسارا مطلقا، كمن خسر الدنيا والآخرة واستحق الجحيم",
+      "en": "It may be total loss, like one who lost this world and the next and earned Hellfire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أقسم أن الإنسان في خسر، أي في خسارة وهلاك",
+      "en": "Ibn Kathir: He swore that man is in khusr, meaning loss and ruin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
