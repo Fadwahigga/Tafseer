@@ -1,0 +1,60 @@
+{
+  "id": 5875,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:27",
+  "ayah_text_ar": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:27, retrieved 2026-12-12.",
+  "translation_en": "And its mixture is of Tasneem,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومزاجه من تسنيم | تفسير المطففين (27)",
+  "title_en": "Mixed from Tasnim | Tafsir of Al-Mutaffifin (27)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:27/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:23, 83:24, 83:25, 83:26, 83:27, 83:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهذا الشراب مزاجه وخلطه من عين في الجنة تُعْرَف لعلوها ... وفي ذلك النعيم المقيم فليتسابق المتسابقون."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:18, 83:19, 83:20, 83:21, 83:22, 83:23, 83:24, 83:25, 83:26, 83:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "it is the most excellent and exalted drink of the people of Paradise. This was said by Abu Salih and Ad"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مزاج هذا الشراب من عين في الجنة تعرف لعلوها بتسنيم",
+      "en": "This drink is mixed from a spring in Paradise known for its height as Tasnim",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تسنيم أشرف شراب أهل الجنة وأعلاه، قاله أبو صالح والضحاك",
+      "en": "Ibn Kathir: Tasnim is the noblest, highest drink of Paradise, as Abu Salih and ad-Dahhak said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي ذلك النعيم المقيم فليتسابق المتسابقون",
+      "en": "For this lasting bliss let the competitors race",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

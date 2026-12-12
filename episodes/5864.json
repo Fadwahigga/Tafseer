@@ -1,0 +1,60 @@
+{
+  "id": 5864,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:16",
+  "ayah_text_ar": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:16, retrieved 2026-12-12.",
+  "translation_en": "Then indeed, they will [enter and] burn in Hellfire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم إنهم لصالو الجحيم | تفسير المطففين (16)",
+  "title_en": "Then into Hellfire | Tafsir of Al-Mutaffifin (16)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:11, 83:12, 83:13, 83:14, 83:15, 83:16, 83:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم إنهم لداخلو النار يقاسون حرها ... وفي هذه الآية دلالة على رؤية المؤمنين ربَّهم في الجنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:7, 83:8, 83:9, 83:10, 83:11, 83:12, 83:13, 83:14, 83:15, 83:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "along with this being prevented from seeing the Most Gracious, they will also be among the people of the Fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم إنهم لداخلو النار يقاسون حرها",
+      "en": "Then they will enter the Fire and suffer its heat",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: مع حرمانهم من رؤية الرحمن هم من أهل النيران",
+      "en": "Ibn Kathir: besides being denied the sight of the Most Merciful, they are among the people of the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الآية دلالة على رؤية المؤمنين ربهم في الجنة",
+      "en": "The ayah points to the believers seeing their Lord in Paradise",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

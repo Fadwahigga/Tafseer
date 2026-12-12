@@ -1,0 +1,60 @@
+{
+  "id": 5867,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:19",
+  "ayah_text_ar": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:19, retrieved 2026-12-12.",
+  "translation_en": "And what can make you know what is ʿilliyyūn?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أدراك ما عليون | تفسير المطففين (19)",
+  "title_en": "What is Illiyyin? | Tafsir of Al-Mutaffifin (19)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:18, 83:19, 83:20, 83:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "لفي المراتب العالية في الجنة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:18, 83:19, 83:20, 83:21, 83:22, 83:23, 83:24, 83:25, 83:26, 83:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "Thus, Allah magnifies its affair and extols its matter by saying ... Then He says by way of affirming what will be written for them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كتاب الأبرار لفي المراتب العالية في الجنة، وما أدراك ما هذه المراتب؟",
+      "en": "The record of the righteous is in the high ranks of Paradise; what will make you know these ranks?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عظم أمره وفخم شأنه",
+      "en": "Ibn Kathir: He magnified its affair and extolled its matter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم أكد ما كتب لهم بقوله: كتاب مرقوم يشهده المقربون",
+      "en": "Then He affirmed what was written for them: a register inscribed, witnessed by those brought near",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

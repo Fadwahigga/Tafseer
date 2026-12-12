@@ -1,0 +1,60 @@
+{
+  "id": 5880,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:32",
+  "ayah_text_ar": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَـٰٓؤُلَآءِ لَضَآلُّونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:32, retrieved 2026-12-12.",
+  "translation_en": "And when they saw them, they would say, \"Indeed, those are truly lost.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن هؤلاء لضالون | تفسير المطففين (32)",
+  "title_en": "These are astray | Tafsir of Al-Mutaffifin (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/83:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 83:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهذا من أعظم ما يكون من الاغترار، أنهم جمعوا بين غاية الإساءة والأمن في الدنيا ... وقد حكموا لأنفسهم أنهم أهل الهدى، وأن المؤمنين ضالون ... افتراء على الله، وتجرأوا على القول عليه بلا علم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:29, 83:30, 83:31, 83:32, 83:33, 83:34, 83:35, 83:36",
+      "retrieved": "2026-12-12",
+      "excerpt": "because they are upon a religion other than their own religion."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "من أعظم الاغترار أنهم جمعوا بين غاية الإساءة والأمن، وحكموا لأنفسهم بالهدى وللمؤمنين بالضلال",
+      "en": "Among the greatest delusions: they combined utmost wrong with feeling safe, judging themselves guided and the believers astray",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لكونهم على غير دينهم",
+      "en": "Ibn Kathir: because they follow a religion other than theirs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "افتراء على الله وقولا عليه بلا علم",
+      "en": "A lie against Allah, speaking about Him without knowledge",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

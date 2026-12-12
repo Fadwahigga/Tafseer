@@ -1,0 +1,60 @@
+{
+  "id": 5889,
+  "surah": 84,
+  "surah_name_ar": "الإنشقاق",
+  "surah_name_en": "Al-Inshiqaq",
+  "ayahs": "84:5",
+  "ayah_text_ar": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 84:5, retrieved 2026-12-12.",
+  "translation_en": "And has listened [i.e., responded] to its Lord and was obligated [to do so] -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأذنت لربها وحقت | تفسير الإنشقاق (5)",
+  "title_en": "The earth obeys | Tafsir of Al-Inshiqaq (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/84:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 84:1, 84:2, 84:3, 84:4, 84:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "وانقادت لربها فيما أمرها به، وحُقَّ لها أن تنقاد لأمره. ... وقذفت ما في بطنها من الأموات، وتخلَّتْ عنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/84:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 84:1, 84:2, 84:3, 84:4, 84:5, 84:6, 84:7, 84:8, 84:9, 84:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The explanation of this is the same as what has preceded."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وانقادت الأرض لربها فيما أمرها به، وحق لها أن تنقاد",
+      "en": "The earth yields to its Lord in what He commands, and rightly so",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تفسيره كما تقدم",
+      "en": "Ibn Kathir: its explanation is as before",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقذفت ما في بطنها من الأموات وتخلت عنهم",
+      "en": "It hurled out the dead in its belly and let them go",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

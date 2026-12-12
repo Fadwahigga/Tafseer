@@ -1,0 +1,60 @@
+{
+  "id": 5868,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:20",
+  "ayah_text_ar": "كِتَـٰبٌ مَّرْقُومٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:20, retrieved 2026-12-12.",
+  "translation_en": "It is [their destination recorded in] a register inscribed",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كتاب مرقوم | تفسير المطففين (20)",
+  "title_en": "A register inscribed | Tafsir of Al-Mutaffifin (20)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:20/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:18, 83:19, 83:20, 83:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "كتاب الأبرار مكتوب مفروغ منه، لا يزاد فيه ولا يُنقص ... يَطَّلِع عليه المقربون من ملائكة كل سماء."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:18, 83:19, 83:20, 83:21, 83:22, 83:23, 83:24, 83:25, 83:26, 83:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "A Register inscribed. To which bear witness those nearest."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كتاب الأبرار مكتوب مفروغ منه، لا يزاد فيه ولا ينقص",
+      "en": "The record of the righteous is written and finished; nothing added or taken away",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كتاب مرقوم يشهده المقربون",
+      "en": "Ibn Kathir: a register inscribed, witnessed by those brought near",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يطلع عليه المقربون من ملائكة كل سماء",
+      "en": "The angels brought near in every heaven look upon it",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

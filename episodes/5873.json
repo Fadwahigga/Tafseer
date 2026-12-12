@@ -1,0 +1,60 @@
+{
+  "id": 5873,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:25",
+  "ayah_text_ar": "يُسْقَوْنَ مِن رَّحِيقٍ مَّخْتُومٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:25, retrieved 2026-12-12.",
+  "translation_en": "They will be given to drink [pure] wine [which was] sealed.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من رحيق مختوم | تفسير المطففين (25)",
+  "title_en": "Sealed pure wine | Tafsir of Al-Mutaffifin (25)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:25/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:23, 83:24, 83:25, 83:26, 83:27, 83:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "يُسْقَون من خمر صافية محكم إناؤها ... آخره رائحة مسك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:18, 83:19, 83:20, 83:21, 83:22, 83:23, 83:24, 83:25, 83:26, 83:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "is one of the names of the wine (in Paradise)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يسقون من خمر صافية محكم إناؤها",
+      "en": "They are given pure wine from a sealed vessel",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الرحيق من أسماء الخمر، قاله ابن مسعود وابن عباس ومجاهد والحسن وقتادة",
+      "en": "Ibn Kathir: rahiq is a name of wine, as Ibn Mas'ud, Ibn Abbas, Mujahid, al-Hasan and Qatadah said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "آخره رائحة مسك",
+      "en": "Its end is the scent of musk",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5870,
+  "surah": 83,
+  "surah_name_ar": "المطففين",
+  "surah_name_en": "Al-Mutaffifin",
+  "ayahs": "83:22",
+  "ayah_text_ar": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 83:22, retrieved 2026-12-12.",
+  "translation_en": "Indeed, the righteous will be in pleasure",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن الأبرار لفي نعيم | تفسير المطففين (22)",
+  "title_en": "The righteous in bliss | Tafsir of Al-Mutaffifin (22)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/83:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 83:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "إن أهل الصدق والطاعة لفي الجنة يتنعمون ... على الأسرَّة ينظرون إلى ربهم، وإلى ما أعدَّ لهم من خيرات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/83:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 83:18, 83:19, 83:20, 83:21, 83:22, 83:23, 83:24, 83:25, 83:26, 83:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "on the Day of Judgement they will be in eternal pleasure and gardens that contain comprehensive bounties."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن أهل الصدق والطاعة لفي الجنة يتنعمون",
+      "en": "The people of truthfulness and obedience will enjoy bliss in Paradise",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يوم القيامة في نعيم مقيم وجنات فيها فضل عميم",
+      "en": "Ibn Kathir: on the Day of Resurrection they are in lasting bliss and gardens of abundant favour",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "على الأسرة ينظرون إلى ربهم وإلى ما أعد لهم",
+      "en": "On couches, looking at their Lord and at what He prepared for them",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
