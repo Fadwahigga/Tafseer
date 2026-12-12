@@ -1,0 +1,60 @@
+{
+  "id": 6129,
+  "surah": 97,
+  "surah_name_ar": "القدر",
+  "surah_name_en": "Al-Qadr",
+  "ayahs": "97:4",
+  "ayah_text_ar": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 97:4, retrieved 2026-12-12.",
+  "translation_en": "The angels and the Spirit [i.e., Gabriel] descend therein by permission of their Lord for every matter.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تنزل الملائكة والروح | تفسير القدر (4)",
+  "title_en": "Angels and the Spirit descend | Tafsir of Al-Qadr (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/97:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 97:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: يكثر نزولهم فيها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/97:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 97:1, 97:2, 97:3, 97:4, 97:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "the angels descend in abundance during the Night of Al ... just as they descend when the Qur ... it is said that here it means the angel Jibril. ... The matters are determined during it, and the times of death and provisions are measured out"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يكثر نزول الملائكة فيها",
+      "en": "The angels descend in great numbers in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تتنزل لكثرة بركتها، كما تتنزل عند تلاوة القرآن وتحف حلق الذكر",
+      "en": "Ibn Kathir: they descend for its many blessings, as they descend at Quran recitation and surround circles of remembrance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والروح هنا قيل: جبريل، وقال قتادة: تقضى فيها الأمور وتقدر الآجال والأرزاق",
+      "en": "The Spirit here is said to be Jibril; Qatadah said: matters are decided in it and lifespans and provisions measured",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

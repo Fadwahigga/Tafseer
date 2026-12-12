@@ -1,0 +1,60 @@
+{
+  "id": 6119,
+  "surah": 96,
+  "surah_name_ar": "العلق",
+  "surah_name_en": "Al-'Alaq",
+  "ayahs": "96:13",
+  "ayah_text_ar": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 96:13, retrieved 2026-12-12.",
+  "translation_en": "Have you seen if he denies and turns away -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كذب وتولى | تفسير العلق (13)",
+  "title_en": "If he denies and turns away | Tafsir of Al-'Alaq (13)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/96:13/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 96:13",
+      "retrieved": "2026-12-12",
+      "excerpt": "عن الأمر، أما يخاف الله ويخشى عقابه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/96:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 96:6, 96:7, 96:8, 96:9, 96:10, 96:11, 96:12, 96:13, 96:14, 96:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "when Abu Jahl bin Hisham passed by him and said ... Haven't I prevented you from this ... became angry with him and reprimanded him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن كذب الناهي بالحق وتولى عن الأمر، أما يخاف الله ويخشى عقابه؟",
+      "en": "If the forbidder denies the truth and turns away, does he not fear Allah and His punishment?",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عند الترمذي: مر أبو جهل بالنبي وهو يصلي عند المقام فقال: ألم أنهك عن هذا؟",
+      "en": "Ibn Kathir: in at-Tirmidhi: Abu Jahl passed the Prophet praying at the Maqam and said: did I not forbid you this?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأغلظ له النبي وانتهره",
+      "en": "The Prophet spoke harshly to him and rebuked him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

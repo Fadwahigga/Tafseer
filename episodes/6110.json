@@ -1,0 +1,60 @@
+{
+  "id": 6110,
+  "surah": 96,
+  "surah_name_ar": "العلق",
+  "surah_name_en": "Al-'Alaq",
+  "ayahs": "96:4",
+  "ayah_text_ar": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 96:4, retrieved 2026-12-12.",
+  "translation_en": "Who taught by the pen",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذي علم بالقلم | تفسير العلق (4)",
+  "title_en": "Who taught by the pen | Tafsir of Al-'Alaq (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/96:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 96:1, 96:2, 96:3, 96:4, 96:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي علَّم خلقه الكتابة بالقلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/96:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 96:1, 96:2, 96:3, 96:4, 96:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Knowledge sometimes is in the mind, sometimes on the tongue, and sometimes in writing with the fingers. ... And while the last (written) necessitates the first two (intellectual and spoken), the reverse is not true."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي علم خلقه الكتابة بالقلم",
+      "en": "Who taught His creation writing with the pen",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العلم تارة في الأذهان، وتارة في اللسان، وتارة في الكتابة بالبنان",
+      "en": "Ibn Kathir: knowledge is sometimes in the mind, sometimes on the tongue, sometimes written by the fingers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والكتابي يستلزم الذهني واللفظي من غير عكس",
+      "en": "The written requires the mental and the spoken, not the reverse",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

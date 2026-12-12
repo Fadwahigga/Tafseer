@@ -1,0 +1,60 @@
+{
+  "id": 6103,
+  "surah": 95,
+  "surah_name_ar": "التين",
+  "surah_name_en": "At-Tin",
+  "ayahs": "95:5",
+  "ayah_text_ar": "ثُمَّ رَدَدْنَـٰهُ أَسْفَلَ سَـٰفِلِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 95:5, retrieved 2026-12-12.",
+  "translation_en": "Then We return him to the lowest of the low,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم رددناه أسفل سافلين | تفسير التين (5)",
+  "title_en": "The lowest of the low | Tafsir of At-Tin (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/95:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 95:2, 95:3, 95:4, 95:5, 95:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "لقد خلقنا الإنسان في أحسن صورة، ثم رددناه إلى النار إن لم يطع الله، ويتبع الرسل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/95:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 95:1, 95:2, 95:3, 95:4, 95:5, 95:6, 95:7, 95:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "to the Hellfire. This was said by Mujahid, Abu Al ... This means decrepit old age. ... it would not be correct to exclude the believers from this, because some of them are also overcome by the senility of old age."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلقناه في أحسن صورة، ثم رددناه إلى النار إن لم يطع الله ويتبع الرسل",
+      "en": "We made him in the finest form, then return him to the Fire if he does not obey Allah and follow the messengers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إلى النار، قاله مجاهد وأبو العالية والحسن وابن زيد",
+      "en": "Ibn Kathir: to the Fire, as Mujahid, Abu al-Aliyah, al-Hasan and Ibn Zayd said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وروي عن ابن عباس وعكرمة: أرذل العمر، ورده ابن كثير لأن من المؤمنين من يهرم أيضا",
+      "en": "From Ibn Abbas and Ikrimah: decrepit old age; Ibn Kathir rejects it, since some believers also grow senile",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

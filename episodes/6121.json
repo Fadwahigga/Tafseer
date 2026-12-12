@@ -1,0 +1,60 @@
+{
+  "id": 6121,
+  "surah": 96,
+  "surah_name_ar": "العلق",
+  "surah_name_en": "Al-'Alaq",
+  "ayahs": "96:15",
+  "ayah_text_ar": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 96:15, retrieved 2026-12-12.",
+  "translation_en": "No! If he does not desist, We will surely drag him by the forelock",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لنسفعا بالناصية | تفسير العلق (15)",
+  "title_en": "Seized by the forelock | Tafsir of Al-'Alaq (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/96:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 96:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لنأخذن بناصيته، أخذًا عنيفًا، وهي حقيقة بذلك."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/96:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 96:6, 96:7, 96:8, 96:9, 96:10, 96:11, 96:12, 96:13, 96:14, 96:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "if he does not recant from his discord and obstinacy ... indeed We will make it extremely black on the Day of Judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن لم ينته لنأخذن بناصيته أخذا عنيفا، وهي حقيقة بذلك",
+      "en": "If he does not stop, We will seize his forelock violently, as it deserves",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إن لم يرجع عن شقاقه وعناده",
+      "en": "Ibn Kathir: if he does not turn back from his discord and obstinacy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "لنسمنها سوادا يوم القيامة",
+      "en": "We will brand it black on the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

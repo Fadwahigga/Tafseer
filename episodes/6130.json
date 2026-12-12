@@ -1,0 +1,68 @@
+{
+  "id": 6130,
+  "surah": 97,
+  "surah_name_ar": "القدر",
+  "surah_name_en": "Al-Qadr",
+  "ayahs": "97:5",
+  "ayah_text_ar": "سَلَـٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 97:5, retrieved 2026-12-12.",
+  "translation_en": "Peace it is until the emergence of dawn.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سلام هي حتى مطلع الفجر | تفسير القدر (5)",
+  "title_en": "Peace until dawn | Tafsir of Al-Qadr (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/97:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 97:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: سالمة من كل آفة وشر، وذلك لكثرة خيرها ... أي: مبتداها من غروب الشمس ومنتهاها طلوع الفجر ... وأنها في رمضان، وفي العشر الأواخر منه، خصوصًا في أوتاره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/97:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 97:1, 97:2, 97:3, 97:4, 97:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "It is security in which Shaytan cannot do any evil or any harm. ... and indeed it is during the last ten (nights). It is during an odd night ... If I find the Night of Al ... You love to pardon, so pardon me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سالمة من كل آفة وشر لكثرة خيرها، من غروب الشمس إلى طلوع الفجر",
+      "en": "Safe from every harm and evil for its abundant good, from sunset to the break of dawn",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: هي سالمة لا يستطيع الشيطان أن يعمل فيها سوءا",
+      "en": "Ibn Kathir: Mujahid said: it is security in which Satan can do no evil or harm",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهي في رمضان في العشر الأواخر خصوصا في أوتاره، كما في حديث أبي سعيد في الصحيحين",
+      "en": "It is in Ramadan, in the last ten nights, especially the odd ones, as in Abu Sa'id's hadith in the two Sahihs",
+      "source_ids": [
+        "saadi",
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقالت عائشة: ما أقول فيها؟ قال: قولي: اللهم إنك عفو تحب العفو فاعف عني",
+      "en": "Aishah asked what to say on it; he said: say, O Allah, You are Pardoning, You love to pardon, so pardon me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

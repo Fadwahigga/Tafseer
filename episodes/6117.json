@@ -1,0 +1,60 @@
+{
+  "id": 6117,
+  "surah": 96,
+  "surah_name_ar": "العلق",
+  "surah_name_en": "Al-'Alaq",
+  "ayahs": "96:11",
+  "ayah_text_ar": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 96:11, retrieved 2026-12-12.",
+  "translation_en": "Have you seen if he is upon guidance",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن كان على الهدى | تفسير العلق (11)",
+  "title_en": "If he is on guidance | Tafsir of Al-'Alaq (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/96:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 96:10, 96:11, 96:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "أرأيت إن كان المنهي عن الصلاة على الهدى فكيف ينهاه؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/96:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 96:6, 96:7, 96:8, 96:9, 96:10, 96:11, 96:12, 96:13, 96:14, 96:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah firstly admonished him with that which was better ... do you think this man whom you are preventing is upon the straight path in his action"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أرأيت إن كان المنهي عن الصلاة على الهدى فكيف ينهاه؟",
+      "en": "If the one forbidden to pray is on guidance, how can he forbid him?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نهاه أولا بالتي هي أحسن",
+      "en": "Ibn Kathir: first He admonished him in the better way",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أتظن هذا الذي تنهاه على الطريق المستقيم في فعله؟",
+      "en": "Do you think the one you forbid is on the straight path in his deed?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

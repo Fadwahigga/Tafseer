@@ -1,0 +1,67 @@
+{
+  "id": 6128,
+  "surah": 97,
+  "surah_name_ar": "القدر",
+  "surah_name_en": "Al-Qadr",
+  "ayahs": "97:3",
+  "ayah_text_ar": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 97:3, retrieved 2026-12-12.",
+  "translation_en": "The Night of Decree is better than a thousand months.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "خير من ألف شهر | تفسير القدر (3)",
+  "title_en": "Better than a thousand months | Tafsir of Al-Qadr (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/97:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 97:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: تعادل من فضلها ألف شهر، فالعمل الذي يقع فيها، خير من العمل في ألف شهر ... عمر رجل معمر عمرًا طويلًا، نيفًا وثمانين سنة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/97:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 97:1, 97:2, 97:3, 97:4, 97:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "with faith and expecting reward ... he will be forgiven for his previous sins. ... Whoever is deprived of its good, then he has truly been deprived."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تعادل في فضلها ألف شهر، فالعمل فيها خير من العمل في ألف شهر",
+      "en": "Its worth equals a thousand months; deeds in it are better than deeds in a thousand months",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وهذا عمر رجل معمر طويلا، نيف وثمانون سنة",
+      "en": "That is the lifetime of a long-lived man, over eighty years",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين: من قام ليلة القدر إيمانا واحتسابا غفر له ما تقدم من ذنبه",
+      "en": "Ibn Kathir: in the two Sahihs: whoever stands on the Night of Decree in faith and hope of reward is forgiven his past sins",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند أحمد والنسائي: من حرم خيرها فقد حرم",
+      "en": "In Ahmad and an-Nasa'i: whoever is denied its good is truly deprived",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

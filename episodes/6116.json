@@ -1,0 +1,60 @@
+{
+  "id": 6116,
+  "surah": 96,
+  "surah_name_ar": "العلق",
+  "surah_name_en": "Al-'Alaq",
+  "ayahs": "96:10",
+  "ayah_text_ar": "عَبْدًا إِذَا صَلَّىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 96:10, retrieved 2026-12-12.",
+  "translation_en": "A servant when he prays?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عبدا إذا صلى | تفسير العلق (10)",
+  "title_en": "A servant when he prays | Tafsir of Al-'Alaq (10)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/96:10/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 96:10, 96:11, 96:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي ينهى عبدًا لنا إذا صلَّى لربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/96:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 96:6, 96:7, 96:8, 96:9, 96:10, 96:11, 96:12, 96:13, 96:14, 96:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "between me and him is a ditch of fire, monsters and wings. ... I will stomp on his neck, and I will certainly put his face in the dust ... Imam Ahmad bin Hanbal, Muslim, An ... If he had come near me, the angels would have snatched him limb by limb."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينهى عبدا لنا إذا صلى لربه، وهو محمد",
+      "en": "He forbids a servant of Ours when he prays to his Lord, that is Muhammad",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في مسلم: أراد أبو جهل أن يطأ عنقه، فنكص وقال: بيني وبينه خندق من نار وهولا وأجنحة",
+      "en": "Ibn Kathir: in Muslim: Abu Jahl meant to tread on his neck, then drew back saying: between us is a ditch of fire, terrors and wings",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقال النبي: لو دنا مني لاختطفته الملائكة عضوا عضوا",
+      "en": "The Prophet said: had he come near me, the angels would have snatched him limb by limb",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

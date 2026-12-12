@@ -1,0 +1,60 @@
+{
+  "id": 6126,
+  "surah": 97,
+  "surah_name_ar": "القدر",
+  "surah_name_en": "Al-Qadr",
+  "ayahs": "97:1",
+  "ayah_text_ar": "إِنَّآ أَنزَلْنَـٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 97:1, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We sent it [i.e., the Qur’ān] down during the Night of Decree.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا أنزلناه في ليلة القدر | تفسير القدر (1)",
+  "title_en": "Sent down on the Night of Decree | Tafsir of Al-Qadr (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/97:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 97:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "ابتدأ بإنزاله في رمضان ... وسميت ليلة القدر، لعظم قدرها وفضلها عند الله، ولأنه يقدر فيها ما يكون في العام من الأجل والأرزاق"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/97:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 97:1, 97:2, 97:3, 97:4, 97:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah sent the Qur'an down all at one time from the Preserved Tablet ... to the House of Might ... Then it came down in parts to the Messenger of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابتدأ إنزال القرآن في رمضان في ليلة القدر، رحمة عامة للعباد",
+      "en": "He began sending down the Quran in Ramadan on the Night of Decree, a mercy for all servants",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسميت ليلة القدر لعظم قدرها، ولأنه يقدر فيها ما يكون في العام من الآجال والأرزاق",
+      "en": "It is called the Night of Decree for its great worth, and because the year's lifespans and provisions are decreed in it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: أنزل جملة من اللوح المحفوظ إلى بيت العزة في السماء الدنيا، ثم نزل مفرقا",
+      "en": "Ibn Kathir: Ibn Abbas said: it came down at once from the Preserved Tablet to the House of Might in the lowest heaven, then in parts",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
