@@ -1,0 +1,60 @@
+{
+  "id": 5953,
+  "surah": 87,
+  "surah_name_ar": "الأعلى",
+  "surah_name_en": "Al-A'la",
+  "ayahs": "87:5",
+  "ayah_text_ar": "فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 87:5, retrieved 2026-12-12.",
+  "translation_en": "And [then] makes it black stubble.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فجعله غثاء أحوى | تفسير الأعلى (5)",
+  "title_en": "Then dark stubble | Tafsir of Al-A'la (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/87:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 87:2, 87:3, 87:4, 87:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "والذي أنبت الكلأ الأخضر، فجعله بعد ذلك هشيمًا جافًا متغيرًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/87:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 87:1, 87:2, 87:3, 87:4, 87:5, 87:6, 87:7, 87:8, 87:9, 87:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Dried up and altered. ... It has been narrated that Mujahid, Qatadah and Ibn Zayd, all made similar statements. ... The Creation, the Decree, and the bringing forth of Vegetation"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنبت الكلأ الأخضر، ثم جعله بعد ذلك هشيما جافا متغيرا",
+      "en": "He grew the green pasture, then made it dry, altered stubble",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: يابسا متغيرا، وروي نحوه عن مجاهد وقتادة وابن زيد",
+      "en": "Ibn Kathir: Ibn Abbas said: dried up and altered; similar is narrated from Mujahid, Qatadah and Ibn Zayd",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا من آيات الخلق والتقدير وإخراج النبات",
+      "en": "This belongs to the signs of creation, decree and bringing forth vegetation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

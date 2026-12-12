@@ -1,0 +1,67 @@
+{
+  "id": 5973,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:6",
+  "ayah_text_ar": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:6, retrieved 2026-12-12.",
+  "translation_en": "For them there will be no food except from a poisonous, thorny plant",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ليس لهم طعام إلا من ضريع | تفسير الغاشية (6)",
+  "title_en": "No food but dari | Tafsir of Al-Ghashiyah (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "بل هو طعام في غاية المرارة والنتن والخسة نسأل الله العافية."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:1, 88:2, 88:3, 88:4, 88:5, 88:6, 88:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "A tree from the Hellfire. ... It is Ash-Shibriq ... when it dries, and it is poisonous. ... This is of the worst, most disgusting and loathsome of foods."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: قال ابن عباس: شجر من النار، وقال هو ومجاهد وقتادة وغيرهم: الشبرق",
+      "en": "Ibn Kathir: Ibn Abbas said: a tree of the Fire; he, Mujahid, Qatadah and others said: the shibriq plant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: يسميه أهل الحجاز الضريع إذا يبس، وهو سم",
+      "en": "Mujahid said: the people of the Hijaz call it dari when it dries, and it is poisonous",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: من شر الطعام وأبشعه وأخبثه",
+      "en": "Qatadah said: of the worst, most disgusting and loathsome of foods",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فهو طعام في غاية المرارة والنتن والخسة، نسأل الله العافية",
+      "en": "It is food of utmost bitterness, stench and vileness; we ask Allah for safety",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5978,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:11",
+  "ayah_text_ar": "لَّا تَسْمَعُ فِيهَا لَـٰغِيَةً",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:11, retrieved 2026-12-12.",
+  "translation_en": "Wherein they will hear no unsuitable speech.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا تسمع فيها لاغية | تفسير الغاشية (11)",
+  "title_en": "No idle talk | Tafsir of Al-Ghashiyah (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كلمة لغو وباطل، فضلًا عن الكلام المحرم ... مشتمل على ذكر الله تعالى، وذكر نعمه المتواترة عليهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:8, 88:9, 88:10, 88:11, 88:12, 88:13, 88:14, 88:15, 88:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "They shall not hear therein any Laghw, but only Salam."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا تسمع فيها كلمة لغو وباطل، فضلا عن الكلام المحرم",
+      "en": "No word of idle talk or falsehood is heard there, let alone forbidden speech",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "بل كلامهم مشتمل على ذكر الله وذكر نعمه المتواترة عليهم",
+      "en": "Their speech holds remembrance of Allah and His blessings upon them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: لا يسمعون فيها لغوا إلا سلاما",
+      "en": "Ibn Kathir: as He said: they will hear no idle talk there, only peace",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

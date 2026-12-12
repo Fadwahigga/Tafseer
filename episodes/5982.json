@@ -1,0 +1,60 @@
+{
+  "id": 5982,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:15",
+  "ayah_text_ar": "وَنَمَارِقُ مَصْفُوفَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:15, retrieved 2026-12-12.",
+  "translation_en": "And cushions lined up",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ونمارق مصفوفة | تفسير الغاشية (15)",
+  "title_en": "Cushions in rows | Tafsir of Al-Ghashiyah (15)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:15/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: وسائد من الحرير والاستبرق وغيرهما مما لا يعلمه إلا الله، قد صفت للجلوس والاتكاء عليها ... وقد أريحوا عن أن يضعوها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:8, 88:9, 88:10, 88:11, 88:12, 88:13, 88:14, 88:15, 88:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "An-Namariq are pillows. ... Qatadah, Ad-Dahhak, As-Suddi, Ath-Thawri and others."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وسائد من الحرير والإستبرق وغيرهما مما لا يعلمه إلا الله، صفت للجلوس والاتكاء",
+      "en": "Cushions of silk, brocade and more that only Allah knows, lined up for sitting and reclining",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: النمارق الوسائد، وقاله عكرمة وقتادة والضحاك والسدي والثوري",
+      "en": "Ibn Kathir: Ibn Abbas said: namariq are pillows; so said Ikrimah, Qatadah, ad-Dahhak, as-Suddi and ath-Thawri",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقد أريحوا من وضعها وصفها بأنفسهم",
+      "en": "They are spared placing and arranging them themselves",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

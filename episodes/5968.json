@@ -1,0 +1,60 @@
+{
+  "id": 5968,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:1",
+  "ayah_text_ar": " هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَـٰشِيَةِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:1, retrieved 2026-12-12.",
+  "translation_en": "Has there reached you the report of the Overwhelming [event]?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "هل أتاك حديث الغاشية | تفسير الغاشية (1)",
+  "title_en": "The Overwhelming | Tafsir of Al-Ghashiyah (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "يذكر تعالى أحوال يوم القيامة وما فيها من الأهوال الطامة، وأنها تغشى الخلائق بشدائدها ... فيجازون بأعمالهم، ويتميزون إلى فريقين: فريقًا في الجنة، وفريقًا في السعير."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:1, 88:2, 88:3, 88:4, 88:5, 88:6, 88:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "It has been called this because it will overwhelm the people and overcome them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يذكر أحوال يوم القيامة وأهوالها، وأنها تغشى الخلائق بشدائدها",
+      "en": "He describes the Day of Resurrection and its terrors, overwhelming all creation with its hardships",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سميت الغاشية لأنها تغشى الناس وتعمهم",
+      "en": "Ibn Kathir: it is called al-Ghashiyah because it overwhelms people and covers them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيجازون بأعمالهم ويتميزون فريقين: فريقا في الجنة وفريقا في السعير",
+      "en": "They are repaid for their deeds and split in two: a party in Paradise, a party in the Blaze",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5979,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:12",
+  "ayah_text_ar": "فِيهَا عَيْنٌ جَارِيَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:12, retrieved 2026-12-12.",
+  "translation_en": "Within it is a flowing spring.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فيها عين جارية | تفسير الغاشية (12)",
+  "title_en": "A flowing spring | Tafsir of Al-Ghashiyah (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهذا اسم جنس أي: فيها العيون الجارية التي يفجرونها ويصرفونها كيف شاءوا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:8, 88:9, 88:10, 88:11, 88:12, 88:13, 88:14, 88:15, 88:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "It is not intended to mean that there is only one spring. So here it refers to springs collectively. ... أَنْهَارُ الْجَنَّةِ تَفَجَّرُ مِنْ تَحْتِ تِلَالِ أَوْ مِنْ تَحْتِ جِبَالِ الْمِسْك"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "اسم جنس: فيها العيون الجارية يفجرونها ويصرفونها كيف شاؤوا",
+      "en": "A general noun: springs that flow, which they make gush and direct as they wish",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليس المراد عينا واحدة، بل جنس العيون",
+      "en": "Ibn Kathir: it does not mean a single spring but springs collectively",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند ابن أبي حاتم: أنهار الجنة تفجر من تحت تلال أو من تحت جبال المسك",
+      "en": "In Ibn Abi Hatim: the rivers of Paradise gush from beneath hills, or mountains, of musk",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

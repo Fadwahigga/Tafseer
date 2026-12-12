@@ -1,0 +1,61 @@
+{
+  "id": 5955,
+  "surah": 87,
+  "surah_name_ar": "الأعلى",
+  "surah_name_en": "Al-A'la",
+  "ayahs": "87:7",
+  "ayah_text_ar": "إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 87:7, retrieved 2026-12-12.",
+  "translation_en": "Except what Allāh should will. Indeed, He knows what is declared and what is hidden.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إلا ما شاء الله | تفسير الأعلى (7)",
+  "title_en": "Except what Allah wills | Tafsir of Al-A'la (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/87:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 87:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "مما اقتضت حكمته أن ينسيكه لمصلحة بالغة ... فلذلك يشرع ما أراد، ويحكم بما يريد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/87:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 87:1, 87:2, 87:3, 87:4, 87:5, 87:6, 87:7, 87:8, 87:9, 87:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The Prophet did not forget anything except what Allah willed. ... which He removes and there is no sin on your leaving it off ... He knows what the creatures do openly and what they hide, whether it be statements or deeds."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إلا ما اقتضت حكمته أن ينسيكه لمصلحة بالغة",
+      "en": "Except what His wisdom requires He make you forget, for a great benefit",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: لم ينس النبي شيئا إلا ما شاء الله، وقيل: ما ينسخه فلا إثم في تركه",
+      "en": "Ibn Kathir: Qatadah said the Prophet forgot nothing except what Allah willed; it is said: what He abrogates, with no sin in leaving it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يعلم ما يجهر به العباد وما يخفونه من قول أو فعل، فيشرع ما أراد",
+      "en": "He knows what servants do openly and hide, in word or deed, so He legislates what He wills",
+      "source_ids": [
+        "ibn_kathir",
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

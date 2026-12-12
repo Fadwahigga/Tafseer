@@ -1,0 +1,60 @@
+{
+  "id": 5971,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:4",
+  "ayah_text_ar": "تَصْلَىٰ نَارًا حَامِيَةً",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:4, retrieved 2026-12-12.",
+  "translation_en": "They will [enter to] burn in an intensely hot Fire.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "تصلى نارا حامية | تفسير الغاشية (4)",
+  "title_en": "A scorching Fire | Tafsir of Al-Ghashiyah (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/88:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 88:3, 88:4, 88:5, 88:6, 88:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "وجوه الكفار يومئذ ذليلة بالعذاب ... تصيبها نار شديدة التوهج ... مجهدة بالعمل متعبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:1, 88:2, 88:3, 88:4, 88:5, 88:6, 88:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "Al-Hasan, and Qatadah all said ... meaning, hot with intense heat."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وجوه الكفار ذليلة بالعذاب، تصيبها نار شديدة التوهج",
+      "en": "The disbelievers' faces, abased by punishment, are struck by a fiercely blazing Fire",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس والحسن وقتادة: حارة شديدة الحر",
+      "en": "Ibn Kathir: Ibn Abbas, al-Hasan and Qatadah said: hot with intense heat",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مجهدة بالعمل متعبة",
+      "en": "Strained by labour and exhausted",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

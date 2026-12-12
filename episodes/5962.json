@@ -1,0 +1,60 @@
+{
+  "id": 5962,
+  "surah": 87,
+  "surah_name_ar": "الأعلى",
+  "surah_name_en": "Al-A'la",
+  "ayahs": "87:14",
+  "ayah_text_ar": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 87:14, retrieved 2026-12-12.",
+  "translation_en": "He has certainly succeeded who purifies himself",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد أفلح من تزكى | تفسير الأعلى (14)",
+  "title_en": "Success for the purified | Tafsir of Al-A'la (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/87:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 87:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: قد فاز وربح من طهر نفسه ونقاها من الشرك والظلم ومساوئ الأخلاق."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/87:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 87:14, 87:15, 87:16, 87:17, 87:18, 87:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "he purifies himself from despised characteristics and he follows what Allah has revealed to the Messenger ... He purifies his wealth and pleases his Creator."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فاز وربح من طهر نفسه ونقاها من الشرك والظلم ومساوئ الأخلاق",
+      "en": "Whoever cleanses himself of shirk, wrongdoing and bad character has won and gained",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: طهر نفسه من الأخلاق الرذيلة واتبع ما أنزل على الرسول",
+      "en": "Ibn Kathir: he purifies himself of despised traits and follows what was revealed to the Messenger",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: زكى ماله وأرضى خالقه",
+      "en": "Qatadah said: he purifies his wealth and pleases his Creator",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

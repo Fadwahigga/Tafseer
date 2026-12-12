@@ -1,0 +1,60 @@
+{
+  "id": 5965,
+  "surah": 87,
+  "surah_name_ar": "الأعلى",
+  "surah_name_en": "Al-A'la",
+  "ayahs": "87:17",
+  "ayah_text_ar": "وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 87:17, retrieved 2026-12-12.",
+  "translation_en": "While the Hereafter is better and more enduring.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والآخرة خير وأبقى | تفسير الأعلى (17)",
+  "title_en": "The Hereafter is better | Tafsir of Al-A'la (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/87:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 87:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "وللآخرة خير من الدنيا في كل وصف مطلوب، وأبقى لكونها دار خلد وبقاء وصفاء، والدنيا دار فناء ... ولا يبيع لذة ساعة، بترحة الأبد، فحب الدنيا وإيثارها على الآخرة رأس كل خطيئة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/87:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 87:14, 87:15, 87:16, 87:17, 87:18, 87:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "For indeed, this worldly life is lowly and temporal, whereas the Hereafter is noble and eternal."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الآخرة خير في كل وصف مطلوب، وأبقى لأنها دار خلد، والدنيا دار فناء",
+      "en": "The Hereafter is better in every desired quality and more lasting as the abode of eternity; this world passes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الدنيا دنيئة فانية، والآخرة شريفة باقية",
+      "en": "Ibn Kathir: this world is lowly and temporary, the Hereafter noble and eternal",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالعاقل لا يبيع لذة ساعة بترحة الأبد، وحب الدنيا وإيثارها رأس كل خطيئة",
+      "en": "The wise do not sell an hour's pleasure for endless sorrow; loving and preferring this world heads every sin",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

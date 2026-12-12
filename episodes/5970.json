@@ -1,0 +1,67 @@
+{
+  "id": 5970,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:3",
+  "ayah_text_ar": "عَامِلَةٌ نَّاصِبَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:3, retrieved 2026-12-12.",
+  "translation_en": "Working [hard] and exhausted.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عاملة ناصبة | تفسير الغاشية (3)",
+  "title_en": "Toiling and weary | Tafsir of Al-Ghashiyah (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: تاعبة في العذاب، تجر على وجوهها، وتغشى وجوههم النار. ... بل الصواب المقطوع به هو الاحتمال الأول، لأنه قيده بالظرف، وهو يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:1, 88:2, 88:3, 88:4, 88:5, 88:6, 88:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "they did many deeds and became weary in their performance, yet they will be cast into a blazing Fire on the Day of Judgement. ... Laboring in the worldly life with disobedience, and weariness in the Fire from torment and perdition."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تاعبة في العذاب، تجر على وجوهها وتغشاها النار",
+      "en": "Exhausted in punishment, dragged on their faces and covered by fire",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عملوا أعمالا كثيرة ونصبوا فيها، ثم يصلون نارا حامية",
+      "en": "Ibn Kathir: they did many deeds and wearied in them, yet they will enter a blazing Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال عكرمة والسدي: عاملة في الدنيا بالمعاصي، ناصبة في النار بالعذاب",
+      "en": "Ikrimah and as-Suddi said: toiling in this world in sin, weary in the Fire with torment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "السعدي: الصواب أنه في الآخرة، لأنه قيده بيوم القيامة",
+      "en": "Al-Sa'di: correctly it is in the Hereafter, since He tied it to the Day of Resurrection",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
