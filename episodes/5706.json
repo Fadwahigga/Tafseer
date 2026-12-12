@@ -1,0 +1,60 @@
+{
+  "id": 5706,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:34",
+  "ayah_text_ar": "وَكَأْسًا دِهَاقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:34, retrieved 2026-12-12.",
+  "translation_en": "And a full cup.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكأسا دهاقا | تفسير النبإ (34)",
+  "title_en": "A brimming cup | Tafsir of An-Naba (34)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:34/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:31, 78:32, 78:33, 78:34, 78:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولهم كأس مملوءة خمرًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:31, 78:32, 78:33, 78:34, 78:35, 78:36",
+      "retrieved": "2026-12-12",
+      "excerpt": "Continuously filled. ... This means completely filled."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولهم كأس مملوءة خمرا",
+      "en": "They have a cup filled with wine",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: مملوءة متتابعة، وقال عكرمة: صافية",
+      "en": "Ibn Kathir: Ibn Abbas said filled and continuous; Ikrimah said pure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد والحسن وقتادة وابن زيد: الملأى",
+      "en": "Mujahid, al-Hasan, Qatadah and Ibn Zayd said: completely full",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

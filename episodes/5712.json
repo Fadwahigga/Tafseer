@@ -1,0 +1,60 @@
+{
+  "id": 5712,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:40",
+  "ayah_text_ar": "إِنَّآ أَنذَرْنَـٰكُمْ عَذَابًا قَرِيبًا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَـٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:40, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We have warned you of an impending punishment on the Day when a man will observe what his hands have put forth and the disbeliever will say, \"Oh, I wish that I were dust!\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يا ليتني كنت ترابا | تفسير النبإ (40)",
+  "title_en": "Would I were dust | Tafsir of An-Naba (40)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:40/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "لأنه قد أزف مقبلا، وكل ما هو آت فهو قريب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:37, 78:38, 78:39, 78:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "all of his deeds will be presented to him ... the disbeliever on that Day will wish that he had only been dust in the worldly life. ... He will wish that he had not been created"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أنذرناكم عذابا قريبا لأنه قد أزف مقبلا، وكل ما هو آت فهو قريب",
+      "en": "We warned you of a near punishment, for it is approaching; all that is coming is near",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تعرض عليه جميع أعماله، خيرها وشرها، قديمها وحديثها",
+      "en": "Ibn Kathir: all his deeds are shown to him, good and bad, old and new",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويود الكافر لو كان ترابا في الدنيا، ولم يكن خلق، حين يرى عذاب الله",
+      "en": "The disbeliever wishes he had been dust and never created, when he sees Allah's punishment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

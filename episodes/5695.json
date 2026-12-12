@@ -1,0 +1,60 @@
+{
+  "id": 5695,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:23",
+  "ayah_text_ar": "لَّـٰبِثِينَ فِيهَآ أَحْقَابًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:23, retrieved 2026-12-12.",
+  "translation_en": "In which they will remain for ages [unending].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لابثين فيها أحقابا | تفسير النبإ (23)",
+  "title_en": "Ages upon ages | Tafsir of An-Naba (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "ماكثين فيها دهورًا متعاقبة لا تنقطع"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:17, 78:18, 78:19, 78:20, 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "And it is that which has no end to it. Whenever one era comes to an end, a new era follows it. ... No one knows how much time this Ahqab is, except for Allah, the Mighty and Sublime."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ماكثين فيها دهورا متعاقبة لا تنقطع",
+      "en": "Remaining in it for successive ages without end",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: هي التي لا انقطاع لها، كلما مضى حقب جاء حقب بعده",
+      "en": "Ibn Kathir: Qatadah said it is what has no end; whenever one age ends another follows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الربيع بن أنس: لا يعلم عدة هذه الأحقاب إلا الله",
+      "en": "Ar-Rabi ibn Anas said: none knows the length of these ages but Allah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5688,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:16",
+  "ayah_text_ar": "وَجَنَّـٰتٍ أَلْفَافًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:16, retrieved 2026-12-12.",
+  "translation_en": "And gardens of entwined growth.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجنات ألفافا | تفسير النبإ (16)",
+  "title_en": "Dense gardens | Tafsir of An-Naba (16)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:16/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بساتين ملتفة، فيها من جميع أصناف الفواكه اللذيذة. ... فالذي أنعم عليكم بهذه النعم العظيمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Alfaf means gathered."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بساتين ملتفة فيها جميع أصناف الفواكه اللذيذة",
+      "en": "Dense gardens with every kind of delicious fruit",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وغيره: ألفافا مجتمعة",
+      "en": "Ibn Kathir: Ibn Abbas and others said: alfaf means gathered together",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فالذي أنعم عليكم بهذه النعم كيف تكذبون ما أخبركم به من البعث؟",
+      "en": "How can you deny the resurrection He told you of, when He gave you these blessings?",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

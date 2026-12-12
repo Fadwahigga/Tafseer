@@ -1,0 +1,60 @@
+{
+  "id": 5691,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:19",
+  "ayah_text_ar": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتْ أَبْوَٰبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:19, retrieved 2026-12-12.",
+  "translation_en": "And the heaven is opened and will become gateways.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فكانت أبوابا | تفسير النبإ (19)",
+  "title_en": "The sky as gates | Tafsir of An-Naba (19)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:19",
+      "retrieved": "2026-12-12",
+      "excerpt": "وفُتحت السماء، فكانت ذات أبواب كثيرة لنزول الملائكة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:17, 78:18, 78:19, 78:20, 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, paths, and routes for the descending of the angels. ... From it the creation will be assembled on the Day of Judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وفتحت السماء فكانت ذات أبواب كثيرة لنزول الملائكة",
+      "en": "The sky is opened and has many gates for the angels to descend",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: طرقا ومسالك لنزول الملائكة",
+      "en": "Ibn Kathir: paths and routes for the descent of the angels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: كل الإنسان يبلى إلا عجب الذنب، ومنه يركب الخلق يوم القيامة",
+      "en": "In al-Bukhari: all of man decays except the tailbone, from which creation is assembled on the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

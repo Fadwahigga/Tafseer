@@ -1,0 +1,60 @@
+{
+  "id": 5683,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:11",
+  "ayah_text_ar": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:11, retrieved 2026-12-12.",
+  "translation_en": "And made the day for livelihood.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وجعلنا النهار معاشا | تفسير النبإ (11)",
+  "title_en": "The day for livelihood | Tafsir of An-Naba (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "وجعلنا النهار معاشا تنتشرون فيه لمعاشكم، وتسعَون فيه لمصالحكم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "We made it radiant, luminous, and shining so that the people would be able to move about in it. ... By it they are able to come and go for their livelihood, earning, business dealings and other than that as well."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلنا النهار معاشا تنتشرون فيه لمعاشكم وتسعون لمصالحكم",
+      "en": "We made the day for livelihood, in which you spread out for your living and strive for your needs",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جعلناه مشرقا نيرا مضيئا ليتمكن الناس من التصرف فيه",
+      "en": "Ibn Kathir: We made it radiant, luminous and shining so people can move about in it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "للذهاب والمجيء للمعاش والتكسب والتجارات",
+      "en": "To come and go for livelihood, earning and trade",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

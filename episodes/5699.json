@@ -1,0 +1,60 @@
+{
+  "id": 5699,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:27",
+  "ayah_text_ar": "إِنَّهُمْ كَانُوا۟ لَا يَرْجُونَ حِسَابًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:27, retrieved 2026-12-12.",
+  "translation_en": "Indeed, they were not expecting an account",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يرجون حسابا | تفسير النبإ (27)",
+  "title_en": "Expecting no reckoning | Tafsir of An-Naba (27)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:27/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: لا يؤمنون بالبعث، ولا أن الله يجازي الخلق بالخير والشر، فلذلك أهملوا العمل للآخرة. ... وذكر أعمالهم، التي استحقوا بها هذا الجزاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:27/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:17, 78:18, 78:19, 78:20, 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "they did not believe that there would be an abode in which they would be taken to account."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لا يؤمنون بالبعث ولا أن الله يجازي الخلق، فلذلك أهملوا العمل للآخرة",
+      "en": "They did not believe in resurrection or that Allah repays creation, so they neglected work for the Hereafter",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لم يعتقدوا أن ثم دارا يحاسبون فيها",
+      "en": "Ibn Kathir: they did not believe there is an abode where they will be held to account",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر أعمالهم التي استحقوا بها هذا الجزاء",
+      "en": "He mentioned the deeds for which they earned this recompense",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5686,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:14",
+  "ayah_text_ar": "وَأَنزَلْنَا مِنَ ٱلْمُعْصِرَٰتِ مَآءً ثَجَّاجًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:14, retrieved 2026-12-12.",
+  "translation_en": "And sent down, from the rain clouds, pouring water.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ماء ثجاجا | تفسير النبإ (14)",
+  "title_en": "Pouring rain | Tafsir of An-Naba (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأنزلنا من السحب الممطرة ماء منصَبّا بكثرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:1, 78:2, 78:3, 78:4, 78:5, 78:6, 78:7, 78:8, 78:9, 78:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "sirat means from the clouds. ... and it is preferred by Ibn Jarir. ... Thajjaj means poured out."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأنزلنا من السحب الممطرة ماء منصبا بكثرة",
+      "en": "We sent down from rain clouds water pouring abundantly",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: المعصرات السحاب، واختاره ابن جرير",
+      "en": "Ibn Kathir: from Ibn Abbas: al-mu'sirat are the clouds; Ibn Jarir preferred this",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد وقتادة والربيع: ثجاجا أي منصبا",
+      "en": "Mujahid, Qatadah and ar-Rabi said: thajjaj means poured out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

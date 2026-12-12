@@ -1,0 +1,60 @@
+{
+  "id": 5704,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:32",
+  "ayah_text_ar": "حَدَآئِقَ وَأَعْنَـٰبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:32, retrieved 2026-12-12.",
+  "translation_en": "Gardens and grapevines.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "حدائق وأعنابا | تفسير النبإ (32)",
+  "title_en": "Gardens and vineyards | Tafsir of An-Naba (32)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/78:32/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 78:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وهي البساتين الجامعة لأصناف الأشجار الزاهية ... وخص الأعناب لشرفها وكثرتها في تلك الحدائق. ... في الثمار التي تتفجر بين خلالها الأنهار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:32/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:31, 78:32, 78:33, 78:34, 78:35, 78:36",
+      "retrieved": "2026-12-12",
+      "excerpt": "are gardens of palm trees and other things."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "البساتين الجامعة لأصناف الأشجار، تتفجر بين خلالها الأنهار، وخص الأعناب لشرفها",
+      "en": "Gardens gathering all kinds of trees, rivers bursting through them, with grapes named for their nobility",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الحدائق البساتين من النخيل وغيره",
+      "en": "Ibn Kathir: gardens of palm trees and other trees",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيها الثمار تتفجر بين خلالها الأنهار",
+      "en": "With fruits, and rivers bursting forth among them",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5693,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:21",
+  "ayah_text_ar": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:21, retrieved 2026-12-12.",
+  "translation_en": "Indeed, Hell has been lying in wait",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن جهنم كانت مرصادا | تفسير النبإ (21)",
+  "title_en": "Hell lying in wait | Tafsir of An-Naba (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "إن جهنم كانت يومئذ ترصد أهل الكفر الذين أُعِدَّت لهم ... للكافرين مرجعًا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:17, 78:18, 78:19, 78:20, 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, it is waiting in preparation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن جهنم كانت يومئذ ترصد أهل الكفر الذين أعدت لهم",
+      "en": "Hell will that Day lie in wait for the disbelievers it was prepared for",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي معدة مرصدة",
+      "en": "Ibn Kathir: that is, waiting in preparation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "للكافرين مرجعا",
+      "en": "A place of return for the disbelievers",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

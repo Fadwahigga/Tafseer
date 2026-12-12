@@ -1,0 +1,60 @@
+{
+  "id": 5694,
+  "surah": 78,
+  "surah_name_ar": "النبإ",
+  "surah_name_en": "An-Naba",
+  "ayahs": "78:22",
+  "ayah_text_ar": "لِّلطَّـٰغِينَ مَـَٔابًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 78:22, retrieved 2026-12-12.",
+  "translation_en": "For the transgressors, a place of return,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "للطاغين مآبا | تفسير النبإ (22)",
+  "title_en": "A return for transgressors | Tafsir of An-Naba (22)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/78:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "للكافرين مرجعًا، ماكثين فيها دهورًا متعاقبة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/78:22/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 78:17, 78:18, 78:19, 78:20, 78:21, 78:22, 78:23, 78:24, 78:25, 78:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "These are the disobedient rejectors who oppose the Messengers. ... meaning, a place of return, final destination, final outcome, and residence."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جعلها الله للكافرين مرجعا",
+      "en": "Allah made it a place of return for the disbelievers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الطاغون هم المردة العصاة المخالفون للرسل",
+      "en": "Ibn Kathir: the transgressors are the rebellious rejecters who oppose the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مآبا: مرجعا ومنقلبا ومصيرا ونزلا",
+      "en": "A return: a place of return, outcome, destination and residence",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
