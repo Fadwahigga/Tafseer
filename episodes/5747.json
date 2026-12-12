@@ -1,0 +1,60 @@
+{
+  "id": 5747,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:35",
+  "ayah_text_ar": "يَوْمَ يَتَذَكَّرُ ٱلْإِنسَـٰنُ مَا سَعَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:35, retrieved 2026-12-12.",
+  "translation_en": "The Day when man will remember that for which he strove,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يتذكر الإنسان ما سعى | تفسير النازعات (35)",
+  "title_en": "Man remembers his striving | Tafsir of An-Nazi'at (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "في الدنيا، من خير وشر، فيتمنى زيادة مثقال ذرة في حسناته ... وينقطع كل سبب ووصلة كانت في الدنيا سوى الأعمال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:34, 79:35, 79:36, 79:37, 79:38, 79:39, 79:40, 79:41, 79:42, 79:43",
+      "retrieved": "2026-12-12",
+      "excerpt": "the Son of Adam will reflect upon all of his deeds, both the good and the evil."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يتذكر ما سعى في الدنيا من خير وشر، فيتمنى زيادة مثقال ذرة في حسناته",
+      "en": "He remembers his good and evil in this world, wishing for even an atom more of good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتذكر ابن آدم جميع عمله خيره وشره، كقوله: يومئذ يتذكر الإنسان وأنى له الذكرى",
+      "en": "Ibn Kathir: the son of Adam recalls all his deeds, good and evil, as He said: that Day man will remember, but what use then is remembering?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وينقطع كل سبب ووصلة كانت في الدنيا سوى الأعمال",
+      "en": "Every tie and link of this world is cut, except deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

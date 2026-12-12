@@ -1,0 +1,60 @@
+{
+  "id": 5758,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:46",
+  "ayah_text_ar": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوٓا۟ إِلَّا عَشِيَّةً أَوْ ضُحَىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:46, retrieved 2026-12-12.",
+  "translation_en": "It will be, on the Day they see it, as though they had not remained [in the world] except for an afternoon or a morning thereof.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عشية أو ضحاها | تفسير النازعات (46)",
+  "title_en": "An evening or a morning | Tafsir of An-Nazi'at (46)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:46/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:43, 79:44, 79:45, 79:46",
+      "retrieved": "2026-12-12",
+      "excerpt": "كأنهم يوم يرون قيام الساعة لم يلبثوا في الحياة الدنيا؛ لهول الساعة إلا ما بين الظهر إلى غروب الشمس"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:46/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:34, 79:35, 79:36, 79:37, 79:38, 79:39, 79:40, 79:41, 79:42, 79:43",
+      "retrieved": "2026-12-12",
+      "excerpt": "when they stand up from their graves to go to the place of Gathering, they will feel that the period of the worldy life was short ... This refers to the time period of the worldly life in the eyes of the people when they see the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كأنهم يوم يرون الساعة لم يلبثوا في الدنيا لهولها إلا ما بين الظهر إلى المغرب أو من الشروق إلى نصف النهار",
+      "en": "On the Day they see the Hour, from its terror it will be as if they stayed in this world only from noon to sunset, or sunrise to midday",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا قاموا من قبورهم استقصروا مدة الحياة الدنيا كأنها عشية يوم",
+      "en": "Ibn Kathir: rising from their graves, they will think worldly life short, as if one afternoon",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: وقت الدنيا في أعين القوم حين عاينوا الآخرة",
+      "en": "Qatadah said: the span of this world in people's eyes when they see the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

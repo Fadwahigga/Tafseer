@@ -1,0 +1,60 @@
+{
+  "id": 5745,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:33",
+  "ayah_text_ar": "مَتَـٰعًا لَّكُمْ وَلِأَنْعَـٰمِكُمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:33, retrieved 2026-12-12.",
+  "translation_en": "As enjoyment [i.e., provision] for you and your grazing livestock.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "متاعا لكم ولأنعامكم | تفسير النازعات (33)",
+  "title_en": "Provision for you and your cattle | Tafsir of An-Nazi'at (33)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:33/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "خلق سبحانه كل هذه النعم منفعة لكم ولأنعامكم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "providing them of what cattle they need, which they eat and ride upon. ... for the period that they need them, in this worldly abode, until the end of time and the expiration of this life."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلق كل هذه النعم منفعة لكم ولأنعامكم",
+      "en": "He created all these blessings as benefit for you and your livestock",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: متاعا لخلقه بما يحتاجون إليه من الأنعام التي يأكلون ويركبون",
+      "en": "Ibn Kathir: enjoyment for His creatures, providing the cattle they need to eat and ride",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مدة احتياجهم إليها في هذه الدار إلى انقضاء الأجل",
+      "en": "For as long as they need them in this world, until the term ends",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

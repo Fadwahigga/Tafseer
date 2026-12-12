@@ -1,0 +1,60 @@
+{
+  "id": 5762,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:4",
+  "ayah_text_ar": "أَوْ يَذَّكَّرُ فَتَنفَعَهُ ٱلذِّكْرَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:4, retrieved 2026-12-12.",
+  "translation_en": "Or be reminded and the remembrance would benefit him?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فتنفعه الذكرى | تفسير عبس (4)",
+  "title_en": "The reminder would benefit him | Tafsir of 'Abasa (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:3, 80:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "لعله بسؤاله تزكو نفسه وتطهر، أو يحصل له المزيد من الاعتبار والازدجار. ... وأيُّ شيء يجعلك عالمًا بحقيقة أمره؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, he may receive admonition and abstain from the forbidden."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما يدريك؟ لعله بسؤاله تزكو نفسه، أو يحصل له المزيد من الاعتبار",
+      "en": "How would you know? Perhaps by his question his soul would be purified, or he would gain more admonition",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يتعظ ويزدجر عن المحارم",
+      "en": "Ibn Kathir: he would take heed and refrain from the forbidden",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وأي شيء يجعلك عالما بحقيقة أمره؟",
+      "en": "What would make you know his true state?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

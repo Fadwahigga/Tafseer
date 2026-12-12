@@ -1,0 +1,60 @@
+{
+  "id": 5767,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:9",
+  "ayah_text_ar": "وَهُوَ يَخْشَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:9, retrieved 2026-12-12.",
+  "translation_en": "While he fears [Allāh],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهو يخشى | تفسير عبس (9)",
+  "title_en": "And he fears | Tafsir of 'Abasa (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/80:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 80:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "فإقبالك على من جاء بنفسه مفتقرا لذلك منك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Here Allah commands His Messenger to not single anyone out with the warning. Rather, he should equal warn the noble and the weak, the poor and the rich ... Then Allah will guide whomever He chooses to a path that is straight."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "جاءك بنفسه مفتقرا، وهو يخشى",
+      "en": "He came to you himself in need, and he fears",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أمر الله رسوله ألا يخص بالإنذار أحدا، بل يساوي بين الشريف والضعيف والغني والفقير",
+      "en": "Ibn Kathir: Allah commanded His Messenger to single no one out with the warning, but treat noble and weak, rich and poor alike",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم الله يهدي من يشاء إلى صراط مستقيم",
+      "en": "Then Allah guides whom He wills to a straight path",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

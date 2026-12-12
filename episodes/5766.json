@@ -1,0 +1,60 @@
+{
+  "id": 5766,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:8",
+  "ayah_text_ar": "وَأَمَّا مَن جَآءَكَ يَسْعَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:8, retrieved 2026-12-12.",
+  "translation_en": "But as for he who came to you striving [for knowledge]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من جاءك يسعى | تفسير عبس (8)",
+  "title_en": "The one who came striving | Tafsir of 'Abasa (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/80:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 80:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأنه ينبغي الإقبال على طالب العلم، المفتقر إليه، الحريص عليه أزيد من غيره. ... ولا مصلحة متحققة لمصلحة متوهمة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "he is seeking you and he comes to you so that he may be guided by what you say to him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ينبغي الإقبال على طالب العلم المفتقر إليه الحريص عليه أزيد من غيره",
+      "en": "One should turn more to the seeker of knowledge who needs it and is eager for it than to others",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقصدك ويؤمك ليهتدي بما تقول له",
+      "en": "Ibn Kathir: he seeks you and comes to you to be guided by what you say",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ولا مصلحة متحققة لمصلحة متوهمة",
+      "en": "Nor a sure benefit for an imagined one",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

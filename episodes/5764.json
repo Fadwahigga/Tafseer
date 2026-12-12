@@ -1,0 +1,60 @@
+{
+  "id": 5764,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:6",
+  "ayah_text_ar": "فَأَنتَ لَهُۥ تَصَدَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:6, retrieved 2026-12-12.",
+  "translation_en": "To him you give attention.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فأنت له تصدى | تفسير عبس (6)",
+  "title_en": "You attend to him | Tafsir of 'Abasa (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/80:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 80:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "مع تركك من هو أهم منه، فإنه لا ينبغي لك ... فإقبالك على من جاء بنفسه مفتقرا لذلك منك ، هو الأليق الواجب"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "you face the rich person so that perhaps he may be guided."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تصديك للغني مع تركك من هو أهم منه لا ينبغي لك",
+      "en": "Attending to the rich man while leaving one more important is not fitting for you",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تقبل على الغني لعله يهتدي",
+      "en": "Ibn Kathir: you face the rich man hoping he will be guided",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإقبالك على من جاء مفتقرا إليك هو الأليق الواجب",
+      "en": "Turning to whoever came in need of you is the fitting duty",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

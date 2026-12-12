@@ -1,0 +1,60 @@
+{
+  "id": 5743,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:31",
+  "ayah_text_ar": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:31, retrieved 2026-12-12.",
+  "translation_en": "He extracted from it its water and its pasture,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أخرج منها ماءها ومرعاها | تفسير النازعات (31)",
+  "title_en": "Its water and pasture | Tafsir of An-Nazi'at (31)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:31/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "وفجَّر فيها عيون الماء، وأنبت فيها ما يُرعى من النباتات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:27, 79:28, 79:29, 79:30, 79:31, 79:32, 79:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "He explains this statement by the statement that follows it ... caused its springs to gush forth, brought forth its hidden benefits, caused its rivers to flow, and caused its vegetation, trees, and fruits to grow."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجر فيها عيون الماء وأنبت فيها ما يرعى من النباتات",
+      "en": "He made springs of water gush in it and grew plants for grazing",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فسر الدحو بما بعده: أخرج منها ماءها ومرعاها",
+      "en": "Ibn Kathir: the spreading is explained by what follows: He brought forth its water and pasture",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجر عيونها وأظهر مكامنها وأجرى أنهارها وأنبت زروعها وأشجارها",
+      "en": "He made its springs gush, brought out its hidden treasures, ran its rivers and grew its crops and trees",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

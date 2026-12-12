@@ -1,0 +1,60 @@
+{
+  "id": 5746,
+  "surah": 79,
+  "surah_name_ar": "النازعات",
+  "surah_name_en": "An-Nazi'at",
+  "ayahs": "79:34",
+  "ayah_text_ar": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 79:34, retrieved 2026-12-12.",
+  "translation_en": "But when there comes the greatest Overwhelming Calamity -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا جاءت الطامة الكبرى | تفسير النازعات (34)",
+  "title_en": "The great overwhelming | Tafsir of An-Nazi'at (34)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/79:34/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 79:34",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: إذا جاءت القيامة الكبرى، والشدة العظمى، التي يهون عندها كل شدة ... فحينئذ يذهل الوالد عن ولده، والصاحب عن صاحبه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/79:34/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:34, 79:35, 79:36, 79:37, 79:38, 79:39, 79:40, 79:41, 79:42, 79:43",
+      "retrieved": "2026-12-12",
+      "excerpt": "This refers to the Day of Judgement. This has been said by Ibn ... It has been called this because it will overcome every matter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "القيامة الكبرى والشدة العظمى التي يهون عندها كل شدة",
+      "en": "The great Resurrection, the supreme hardship beside which every hardship is light",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي يوم القيامة، قاله ابن عباس، سميت بذلك لأنها تطم على كل أمر هائل",
+      "en": "Ibn Kathir: it is the Day of Resurrection, as Ibn Abbas said, so called because it overwhelms every matter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فحينئذ يذهل الوالد عن ولده والصاحب عن صاحبه",
+      "en": "Then the father forgets his child and the friend his friend",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

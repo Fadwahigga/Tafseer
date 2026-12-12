@@ -1,0 +1,60 @@
+{
+  "id": 5760,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:2",
+  "ayah_text_ar": "أَن جَآءَهُ ٱلْأَعْمَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:2, retrieved 2026-12-12.",
+  "translation_en": "Because there came to him the blind man, [interrupting].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أن جاءه الأعمى | تفسير عبس (2)",
+  "title_en": "When the blind man came | Tafsir of 'Abasa (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:1, 80:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأعرض لأجل أن الأعمى عبد الله بن أم مكتوم جاءه مسترشدا ... منشغلا بدعوة كبار قريش إلى الإسلام."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "he was of those who had accepted Islam in its earliest days. ... so he asked Ibn Umm Maktum to wait for a moment so he could complete his conversation."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أعرض لأن الأعمى عبد الله بن أم مكتوم جاءه مسترشدا، وهو منشغل بدعوة كبار قريش",
+      "en": "He turned away because the blind Abdullah ibn Umm Maktum came seeking guidance while he was busy calling the leaders of Quraysh",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وكان ابن أم مكتوم ممن أسلم قديما",
+      "en": "Ibn Kathir: Ibn Umm Maktum was among the earliest to accept Islam",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فاستأنى به النبي ساعة ليتم حديثه مع الرجل",
+      "en": "The Prophet asked him to wait a moment to finish his conversation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
