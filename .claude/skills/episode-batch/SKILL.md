@@ -8,7 +8,7 @@ description: Write, build, review and commit the next batch of thirty tafsir epi
 One batch is thirty ayat, in order, continuing from the last episode file. The
 state lives in `episodes/` (committed) and `drafts/` (ignored by git), so any
 session can pick up where the last one stopped. Do the steps in order and do
-not skip the review: the videos publish to YouTube automatically, six a day,
+not skip the review: the videos publish to YouTube automatically, five a day,
 with nobody watching.
 
 Rules that hold throughout: everything is free (Quran Foundation API, no keys);
@@ -147,8 +147,8 @@ docker run --rm -v "$PWD":/w:ro -v "$S":/s python:3.12-bookworm bash -c \
    range, checks run, what was fixed, any trap.
 5. Commit: `Episodes N to M (<Surah> A to B), reviewed` (the surah or surahs the batch covers), ending with the
    attribution line the session asks for. Then tell the user to run
-   `! git push origin main` and report: coverage date at six a day
-   (episodes remaining / 6 from today), what was fixed, the next range.
+   `! git push origin main` and report: coverage date at five a day
+   (episodes remaining / 5 from today), what was fixed, the next range.
 
 Ask before starting the next batch unless the user has already said to keep
 going.

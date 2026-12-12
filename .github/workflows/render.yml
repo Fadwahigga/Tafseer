@@ -1,6 +1,6 @@
 name: Render and upload daily episode
 
-# Six episodes a day, started by scheduler.yml (slots 6 AM, 9 AM, 12 PM, 3 PM, 6 PM and 9 PM
+# Five episodes a day, started by scheduler.yml (slots 6 AM, 9 AM, 12 PM, 3 PM and 6 PM
 # Riyadh time, UTC+3; it makes up missed slots later the same day), one episode per run, and can be
 # started by hand. No timer of its own since 2026-12-10: GitHub dropped most of its fires.
 # Order: pick episode -> source check (gate) -> render -> save artifact -> upload to YouTube.
@@ -135,8 +135,17 @@ jobs:
         # (UPLOAD_TO_YOUTUBE "false") and not a dry run (DRY_RUN=1 exits 0 without uploading).
         if: success() && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
-          if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
-            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
+          # YouTube refused for the channel's upload limit (upload_youtube.py exits 0 with refused=true):
+          # nothing was uploaded, so the pointer stays. Record a 3-hour pause that scheduler.yml honours
+          # (its own file, so two refused runs never conflict) under a message it does not count.
+          if [ "${{ steps.upload.outputs.refused }}" = "true" ]; then
+            date -u -d "+3 hours" +%s > state/upload_pause_render.txt
+            MSG="Pause uploads 3 hours, YouTube upload limit (episode ${{ steps.pick.outputs.n }} not uploaded)"
+          else
+            if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
+              echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/next_episode.txt
+            fi
+            MSG="Update state after episode ${{ steps.pick.outputs.n }}"
           fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -144,7 +153,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No state changes."
           else
-            git commit -m "Update state after episode ${{ steps.pick.outputs.n }}"
+            git commit -m "$MSG"
             # main may have moved during the run (a new batch of episodes); rebase and push, three tries
             for attempt in 1 2 3; do
               if git pull --rebase origin main && git push; then break; fi
@@ -155,7 +164,7 @@ jobs:
           fi
 
       - name: Close the failure issue for this episode, if one is open
-        if: success()
+        if: success() && steps.upload.outputs.refused != 'true'   # a refused run uploaded nothing
         env:
           GH_TOKEN: ${{ github.token }}
           N: ${{ steps.pick.outputs.n }}

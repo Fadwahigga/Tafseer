@@ -1,7 +1,7 @@
 name: Render and upload 99 Names episode
 
-# The 99 Names of Allah playlist: three a day, started by scheduler.yml (slots 10:30 AM, 1:30 PM
-# and 4:30 PM Riyadh time, UTC+3, 90 minutes from the tafseer slots), one name per run, and a
+# The 99 Names of Allah playlist: two a day, started by scheduler.yml (slots 10:30 AM and 4:30 PM
+# Riyadh time, UTC+3, 90 minutes from the tafseer slots), one name per run, and a
 # manual run button. Each workflow has its own concurrency group (a shared one
 # dropped queued runs); the save step rebases before pushing, and the state files do not overlap.
 # Order: pick name -> names check (gate) -> render -> save artifact -> upload to YouTube.
@@ -148,11 +148,20 @@ jobs:
       - name: Save state (uploaded list, and next name on runs without a number that upload)
         if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
-          # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
-          # "false" the scheduler would otherwise consume three names a day and the early names would
-          # never be uploaded once the flag is flipped.
-          if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
-            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
+          # YouTube refused for the channel's upload limit (upload_youtube.py exits 0 with refused=true):
+          # nothing was uploaded, so the pointer stays. Record a 3-hour pause that scheduler.yml honours
+          # (its own file, so two refused runs never conflict) under a message it does not count.
+          if [ "${{ steps.upload.outputs.refused }}" = "true" ]; then
+            date -u -d "+3 hours" +%s > state/upload_pause_names.txt
+            MSG="Pause uploads 3 hours, YouTube upload limit (name ${{ steps.pick.outputs.n }} not uploaded)"
+          else
+            # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
+            # "false" the scheduler would otherwise consume the day's names and the early names would
+            # never be uploaded once the flag is flipped.
+            if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
+              echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/names_next.txt
+            fi
+            MSG="Update names state after name ${{ steps.pick.outputs.n }}"
           fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -160,7 +169,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No state changes."
           else
-            git commit -m "Update names state after name ${{ steps.pick.outputs.n }}"
+            git commit -m "$MSG"
             # main may have moved during the run; rebase and push, three tries
             for attempt in 1 2 3; do
               if git pull --rebase origin main && git push; then break; fi
@@ -171,7 +180,7 @@ jobs:
           fi
 
       - name: Close the failure issue for this name, if one is open
-        if: success() && steps.pick.outputs.done != 'true'
+        if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.refused != 'true'   # a refused run uploaded nothing
         env:
           GH_TOKEN: ${{ github.token }}
           N: ${{ steps.pick.outputs.n }}

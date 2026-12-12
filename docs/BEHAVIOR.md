@@ -5,7 +5,7 @@ piece runs, the contracts between pieces, and the traps. It describes the code a
 `README.md` is the human introduction; `docs/change-log/` is the history and the reasons.
 When the two disagree with the code, the code wins and this file gets fixed.
 
-Last reviewed against the code: 2026-12-11.
+Last reviewed against the code: 2026-12-12.
 
 ## 1. What the project is
 
@@ -15,20 +15,21 @@ Five playlists, each with its own data, renderer and workflow:
 
 | Playlist | Data | Renderer | Workflow | Playlist id | Uploads |
 |---|---|---|---|---|---|
-| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 6 a day |
-| 99 Names of Allah | `names/NNN.json` | `scripts/render_names.py` | `names.yml` | `PLXsWnv9xvb4s` | 3 a day, ends after 99 |
+| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 5 a day |
+| 99 Names of Allah | `names/NNN.json` | `scripts/render_names.py` | `names.yml` | `PLXsWnv9xvb4s` | 2 a day, ends after 99 |
 | Daily & Weekly Surahs | `surahs/<item>.json` | `scripts/render_surahs.py` | `surahs.yml` | `PLWs68PqCcLwE` | manual only |
 | Duas of the Prophets | `duas/duas.json` | `scripts/render_duas.py` | `duas.yml` | `PLbUMFvADpaFg` | 1 a day, ends after 36 |
 | Juz Amma Memorization | `juz_amma/juz_amma.json` | `scripts/render_juz_amma.py` | `juz_amma.yml` | `PLEl6U5x6L_8Y` | 1 a day, ends after 37 |
 
 Everything is free: the Quran Foundation v4 API (`https://api.quran.com/api/v4`, no key),
-EveryAyah.com recitations, GitHub Actions. The channel accepts 12 uploads per rolling 24
-hours and refuses the 13th ("exceeded the number of videos", measured 2026-12-11); the
-schedule uses 11, leaving one for a manual run. The YouTube API quota is the second limit:
-uploads have their own bucket (100 a day), but each tafseer upload spends about 900 of the
-10,000 daily units (two caption tracks at 400, thumbnail 50, playlist 50) and every other
-upload about 100, so the schedule uses about 5,900. About four more tafseer uploads a day
-would exhaust it.
+EveryAyah.com recitations, GitHub Actions. The channel's upload limit is not fixed: from
+2026-12-09 to 12, YouTube refused uploads ("exceeded the number of videos",
+`uploadLimitExceeded`) with 10, 11 or 12 uploads in the 24 hours before, and accepted every
+upload with 9 or fewer before it. So the schedule is 9 a day and the scheduler starts a run
+only with 9 or fewer in the last 24 hours (`CAP=10`, section 5). The YouTube API quota is the
+second limit: uploads have their own bucket (100 a day), but each tafseer upload spends about
+900 of the 10,000 daily units (two caption tracks at 400, thumbnail 50, playlist 50) and every
+other upload about 100, so the schedule uses about 4,900.
 
 Where each series stands is never written here (it changes hourly). Read it from the
 state files in section 4 and from `ls episodes | sort -n | tail -1`.
@@ -81,6 +82,7 @@ rendering the same item each time.
 | `state/duas_next.txt`, `state/duas_uploaded.txt` | same for Duas | `duas.yml` |
 | `state/juz_amma_next.txt`, `state/juz_amma_uploaded.txt` | same for Juz Amma (uploaded list is created on first upload) | `juz_amma.yml` |
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
+| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless) | the five upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
 (exit 0, run green), and a run with no number steps past listed items before rendering
@@ -97,19 +99,23 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
   `git log --since`, which stops at the first older commit: one commit with a skewed clock on
   top would hide the day's commits and read 0.
 - `busy` = runs of that workflow, among its newest 10, not yet `completed`.
-- Starts the workflow once if `LEFT=yes`, `busy=0`, `done_today < due` and the rolling count
-  is under the cap. A failed `gh` call warns and skips that playlist for the hour; the others
+- Starts the workflow once if `LEFT=yes`, `busy=0`, `done_today < due`, no pause is running
+  and the rolling count is under the cap. A failed `gh` call warns and skips that playlist for the hour; the others
   still run.
 - **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs and manual runs
   included) with a committer time in the last 24 hours, plus each run this scheduler finds
-  running or starts as it goes. At `CAP=12` nothing starts and the run says "Held ... back";
-  a later hour starts it. The normal schedule is 11 a day, so the cap only bites after an
-  outage's catch-up or more than one manual upload a day (the channel refuses the 13th).
+  running or starts as it goes. At `CAP=10` nothing starts and the run says "Held ... back";
+  a later hour starts it. So a run starts only with 9 or fewer uploads before it, the most
+  YouTube has always accepted. The normal schedule is 9 a day; a same slot that ran late
+  yesterday can hold today's by an hour.
+- **Pause after a refusal:** the newest `state/upload_pause_*.txt` value in the future means
+  "Uploads paused until HH:MM UTC" and every playlist is held. A refused run writes now plus
+  3 hours, so the first scheduler run after that starts again.
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
-| `render.yml` | 0300 0600 0900 1200 1500 1800 | 6, 9, 12, 15, 18, 21 | `Update state after episode ` | some episode from the pointer to the highest file is not in `state/uploaded.txt` |
-| `names.yml` | 0730 1030 1330 | 10:30, 13:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
+| `render.yml` | 0300 0600 0900 1200 1500 | 6, 9, 12, 15, 18 | `Update state after episode ` | some episode from the pointer to the highest file is not in `state/uploaded.txt` |
+| `names.yml` | 0730 1330 | 10:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
 | `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
 | `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
 
@@ -159,7 +165,12 @@ All five follow one pattern:
   `YT_CLIENT_SECRET` or `YT_REFRESH_TOKEN` fails the run, so the pointer cannot pass an item
   that was never uploaded.
 - Save state: bump the pointer only for a run started without a number that really uploaded;
-  `git add state/`, commit, then up to 3 tries of `pull --rebase` and push, 15 s apart.
+  `git add state/`, commit, then up to 3 tries of `pull --rebase` and push, 15 s apart. When
+  the uploader reports `refused=true` (YouTube's upload limit), the pointer stays, the step
+  writes `state/upload_pause_<workflow>.txt` (now plus 3 hours) and commits it as
+  `Pause uploads 3 hours, YouTube upload limit (... not uploaded)`, a message the scheduler
+  neither counts as an upload nor as a done slot. The run is green and opens no issue; the
+  close-issue step skips it too.
 - Issues: a failure opens or comments on `Scheduled run failed: <kind> N` (`episode`, `name`,
   `dua`, `juz amma`; surahs uses one issue per item, `surahs <item>`, taken from the inputs so a
   failed pick still names it); a later success for that item closes it. A new issue ends with
@@ -211,7 +222,11 @@ try fails the run, and the next run's title check finds the video if it did arri
 network error: once `record()` has run, failing the run would leave the uploaded list
 uncommitted and invite a second upload.
 
-Exit codes: 0 success, skip, dry run or found on channel; 1 failure; 2 bad usage.
+A non-transient error whose body holds `uploadLimitExceeded` is not a failure: the uploader
+warns, appends `refused=true` to `$GITHUB_OUTPUT` and exits 0 with nothing recorded (section 6
+for what the workflow does with it).
+
+Exit codes: 0 success, skip, dry run, found on channel or refused for the upload limit; 1 failure; 2 bad usage.
 
 Trap: anything that can fail after `record()` must be caught the same way. The
 duplicate-title check is the only other guard, and renaming an uploaded video defeats it.
@@ -364,10 +379,12 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
    `render.py`, the `batch_tools.may_overlap` estimate and the `measure` limit; change all
    three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.
-6. Daily load is 11 of the channel's 12 uploads per rolling 24 hours, and the scheduler's
-   `CAP=12` leaves room for one manual upload a day. A new scheduled playlist needs the slots, `CAP`
-   and the API quota (section 1) revisited; an
-   upload YouTube still refuses fails, keeps its pointer and retries the next hour.
+6. Daily load is 9, and the scheduler starts a run only with 9 or fewer uploads in the last
+   24 hours (`CAP=10`); YouTube's limit moves and has refused at 10. A new scheduled playlist
+   needs the slots, `CAP` and the API quota (section 1) revisited. An upload YouTube still
+   refuses for the limit is not a failure: it keeps its pointer and pauses every playlist for
+   3 hours. Never rename `uploadLimitExceeded` handling or the pause file names without the
+   scheduler's `state/upload_pause_*.txt` read.
 7. Never clear an uploaded list to "retry" an item: it re-uploads and leaves a dead
    playlist row.
 8. The cron-job.org token expires 2027-12-10.

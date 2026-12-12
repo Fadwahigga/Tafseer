@@ -15,7 +15,7 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `scripts/check_sources.py`: the sourcing check
 - `scripts/make_episodes.py`: builds new episode files from the Quran Foundation API plus hand-written summary lines (see Adding episodes)
 - `scripts/render.py`: builds the 1920x1080 MP4 and the title/description text
-- `.github/workflows/render.yml`: six runs a day (6 AM, 9 AM, 12 PM, 3 PM, 6 PM, 9 PM Riyadh time, started by `scheduler.yml`), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
+- `.github/workflows/render.yml`: five runs a day (6 AM, 9 AM, 12 PM, 3 PM, 6 PM Riyadh time, started by `scheduler.yml`), each one a source check, render and YouTube upload of the next episode, plus a manual run button. Settings at the top: `YOUTUBE_PRIVACY` (public/unlisted/private) and `UPLOAD_TO_YOUTUBE`
 - `scripts/upload_youtube.py`: uploads with the YouTube Data API using GitHub secrets
 - `scripts/get_refresh_token.py`: run once on your computer to get the refresh token
 - `docs/YOUTUBE_SETUP_AR.md`: Arabic setup guide for Google Cloud and the GitHub secrets
@@ -24,10 +24,12 @@ A daily landscape video (1920x1080, a regular video, not a Short): the ayah text
 - `.github/workflows/scheduler.yml`: the only scheduled workflow. GitHub's own timer is best effort and dropped
   most fires on 2026-12-10, so this runs every hour and starts render, names, duas or juz_amma when one has
   fewer uploads today (UTC day, counted from the bot's state commits) than slots passed. Missed
-  slots are made up later the same day, never carried over, so the daily counts (6, 3, 1, 1) hold.
-  It starts nothing while the last 24 hours already hold 12 uploads (`CAP`, every playlist and
-  manual runs counted), because the channel refuses the 13th upload in any rolling 24 hours.
-  The schedule is 11 a day, so one manual upload a day fits.
+  slots are made up later the same day, never carried over, so the daily counts (5, 2, 1, 1) hold.
+  It starts a run only while the last 24 hours hold 9 uploads or fewer (`CAP=10`, every playlist
+  and manual runs counted): YouTube's upload limit moves, and it refused uploads with 10, 11 or 12
+  before them but never with 9 or fewer. The schedule is 9 a day. When YouTube refuses one anyway
+  ("uploadLimitExceeded"), the run ends green without moving its pointer or opening an issue, and
+  writes `state/upload_pause_<workflow>.txt`: the scheduler starts nothing for the next 3 hours.
   A cron-job.org job starts it every hour at :07 with a fine-grained token that expires
   2027-12-10 (renew it then); GitHub's own timer stays as a backup. Inside, it uses the
   built-in `GITHUB_TOKEN` to start the other workflows
@@ -111,7 +113,7 @@ is the channel's translation and is labelled so.
 - `scripts/check_names.py`: the gate; `tests/fails_names.json` must fail it
 - `scripts/render_names.py`: the MP4, metadata and thumbnail (`out/name_NNN.mp4`, `out/name_NNN_thumb.jpg`: the vocalised name, transliteration and rendering, the lamp mark; `upload_youtube.py` applies it like the episode thumbnail)
 - `scripts/names_tools.py`: `measure` (slide fit with real fonts, in Docker) and `review`
-- `.github/workflows/names.yml`: three runs a day at 10:30 AM, 1:30 PM and 4:30 PM Riyadh (started by `scheduler.yml`),
+- `.github/workflows/names.yml`: two runs a day at 10:30 AM and 4:30 PM Riyadh (started by `scheduler.yml`),
   in its own concurrency group; state in `state/names_next.txt` and
   `state/names_uploaded.txt`
 
@@ -178,8 +180,7 @@ Quran, recited by Mishary Rashid Alafasy, one video a day at 7:30 PM Riyadh time
   Titles drop the reciter, then the surah name, when they would pass 100 characters.
 - `.github/workflows/duas.yml`: one run a day (started by `scheduler.yml`) and a manual button; next video in
   `state/duas_next.txt`, uploaded list in `state/duas_uploaded.txt`. One a day because the
-  channel can upload about 11 videos in 24 hours and the tafseer and names workflows already use
-  8. After video 36 the scheduler stops starting it.
+  schedule is 9 uploads a day in all (section on the scheduler above). After video 36 the scheduler stops starting it.
 
 ## The Juz Amma Memorization playlist
 
@@ -203,7 +204,7 @@ seconds for the learner to repeat.
 - `.github/workflows/juz_amma.yml`: one run a day at 8:00 PM Riyadh time (17:00 UTC, started by
   `scheduler.yml`) and a manual button; playlist `PLEl6U5x6L_8Y`, sorted oldest first. Next video in
   `state/juz_amma_next.txt`, uploaded list in `state/juz_amma_uploaded.txt`. One a day because the
-  channel can upload about 11 videos in 24 hours and the other workflows use 9. After video 37 the
+  schedule is 9 uploads a day in all (section on the scheduler above). After video 37 the
   scheduler stops starting it.
 - Uploaded as not made for kids (the uploader's setting for every playlist), so the titles, tags and
   series name do not say the videos are for children.

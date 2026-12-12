@@ -95,6 +95,7 @@ jobs:
           retention-days: 7   # al-Kahf is a long video; the upload is the copy that matters
 
       - name: Upload to YouTube
+        id: upload   # read by Save state: refused=true when YouTube's upload limit refused it
         if: env.UPLOAD_TO_YOUTUBE == 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -115,13 +116,22 @@ jobs:
       - name: Save state (uploaded list)
         if: success()
         run: |
+          # YouTube refused for the channel's upload limit (upload_youtube.py exits 0 with refused=true):
+          # nothing was uploaded, so the pointer stays. Record a 3-hour pause that scheduler.yml honours
+          # (its own file, so two refused runs never conflict) under a message it does not count.
+          if [ "${{ steps.upload.outputs.refused }}" = "true" ]; then
+            date -u -d "+3 hours" +%s > state/upload_pause_surahs.txt
+            MSG="Pause uploads 3 hours, YouTube upload limit (${{ steps.pick.outputs.item }} round ${{ steps.pick.outputs.round }} not uploaded)"
+          else
+            MSG="Update surahs state after ${{ steps.pick.outputs.item }} round ${{ steps.pick.outputs.round }}"
+          fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add state/
           if git diff --cached --quiet; then
             echo "No state changes."
           else
-            git commit -m "Update surahs state after ${{ steps.pick.outputs.item }} round ${{ steps.pick.outputs.round }}"
+            git commit -m "$MSG"
             # main may have moved during the run; rebase and push, three tries (as in names.yml)
             for attempt in 1 2 3; do
               if git pull --rebase origin main && git push; then break; fi
@@ -132,7 +142,7 @@ jobs:
           fi
 
       - name: Close the failure issue for this item, if one is open
-        if: success()
+        if: success() && steps.upload.outputs.refused != 'true'   # a refused run uploaded nothing
         env:
           GH_TOKEN: ${{ github.token }}
           ITEM: ${{ steps.pick.outputs.item }}

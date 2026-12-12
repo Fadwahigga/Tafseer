@@ -4,8 +4,7 @@ name: Render and upload Juz Amma Memorization
 # video per surah of Juz Amma, An-Nas (video 1) to An-Naba (video 37), recited by al-Husary in his
 # teaching recitation with every ayah three times, then the whole surah. One video a day, started
 # by scheduler.yml (slot 8:00 PM Riyadh time, 17:00 UTC), and a manual run button. One a day: the
-# channel can upload about 11 videos in 24 hours, and tafseer (5), names (3) and duas (1) use 9
-# (decided 2026-12-11). Uploaded as not made for kids, so titles do not say "for kids".
+# schedule is 9 uploads a day in all, tafseer 5, names 2, duas 1 and Juz Amma 1 (see scheduler.yml). Uploaded as not made for kids, so titles do not say "for kids".
 # Order: pick video -> data check (gate) -> render -> save artifact -> upload to YouTube -> save state.
 # After video 37 the scheduler stops starting it (state/juz_amma_next.txt past 37).
 on:
@@ -130,11 +129,20 @@ jobs:
       - name: Save state (uploaded list, and next video on runs without a number that upload)
         if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
-          # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
-          # "false" the scheduler would otherwise consume a video a day and the early ones would never be
-          # uploaded once the flag is flipped.
-          if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
-            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/juz_amma_next.txt
+          # YouTube refused for the channel's upload limit (upload_youtube.py exits 0 with refused=true):
+          # nothing was uploaded, so the pointer stays. Record a 3-hour pause that scheduler.yml honours
+          # (its own file, so two refused runs never conflict) under a message it does not count.
+          if [ "${{ steps.upload.outputs.refused }}" = "true" ]; then
+            date -u -d "+3 hours" +%s > state/upload_pause_juz_amma.txt
+            MSG="Pause uploads 3 hours, YouTube upload limit (juz amma video ${{ steps.pick.outputs.n }} not uploaded)"
+          else
+            # The pointer moves only when a run without a number actually uploads. With UPLOAD_TO_YOUTUBE
+            # "false" the scheduler would otherwise consume a video a day and the early ones would never be
+            # uploaded once the flag is flipped.
+            if [ "${{ steps.pick.outputs.auto }}" = "true" ] && [ "$UPLOAD_TO_YOUTUBE" = "true" ]; then
+              echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/juz_amma_next.txt
+            fi
+            MSG="Update juz amma state after video ${{ steps.pick.outputs.n }}"
           fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
@@ -142,7 +150,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No state changes."
           else
-            git commit -m "Update juz amma state after video ${{ steps.pick.outputs.n }}"
+            git commit -m "$MSG"
             # main may have moved during the run; rebase and push, three tries
             for attempt in 1 2 3; do
               if git pull --rebase origin main && git push; then break; fi
@@ -153,7 +161,7 @@ jobs:
           fi
 
       - name: Close the failure issue for this video, if one is open
-        if: success() && steps.pick.outputs.done != 'true'
+        if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.refused != 'true'   # a refused run uploaded nothing
         env:
           GH_TOKEN: ${{ github.token }}
           N: ${{ steps.pick.outputs.n }}

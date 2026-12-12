@@ -7,11 +7,13 @@ name: Scheduler (starts the upload workflows)
 # since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
 # the next item and moves its pointer. A missed hour is made up the next time this fires; an
 # upload still missing at midnight UTC is not carried into the next day, so the daily count
-# never goes over 6 tafseer + 3 names + 1 dua + 1 Juz Amma = 11. The channel refuses the 13th upload
-# in any rolling 24 hours (measured 2026-12-11: every upload with 11 or fewer before it went
-# through, both refusals had 12), which a per-day count does not bound (an outage's catch-up late
-# in the day plus the next morning's slots can pass it), so nothing starts while the last 24 hours
-# already hold CAP = 12 uploads; the normal 11 a day leaves room for one manual upload.
+# never goes over 5 tafseer + 2 names + 1 dua + 1 Juz Amma = 9. The channel's upload limit moves
+# (measured 2026-12-09 to 12: refusals came with 10, 11 or 12 uploads in the 24 hours before; every
+# upload with 9 or fewer before it went through), and a per-day count does not bound a rolling
+# window (an outage's catch-up late in the day plus the next morning's slots can pass it), so
+# nothing starts while the last 24 hours already hold CAP = 10 uploads: a run starts only with 9 or
+# fewer before it. When YouTube refuses anyway (uploadLimitExceeded), the refused run records
+# state/upload_pause_<workflow>.txt (a UTC epoch three hours ahead) and nothing starts until then.
 # It uses the built-in GITHUB_TOKEN, which GitHub allows to start workflow_dispatch runs.
 # What starts THIS workflow: since 2026-12-11 a cron-job.org job ("Tafseer scheduler", hourly at
 # :07) calls the workflow_dispatch API with a fine-grained token (this repo only, Actions: read
@@ -50,11 +52,19 @@ jobs:
           # Uploads in the last 24 hours, from every playlist's state commit (surahs and manual
           # runs too, since the channel counts them all). Each run this scheduler starts, or finds
           # still running, is added as it goes: it will upload within minutes.
-          CAP=12
+          CAP=10   # hold at 10: every upload with 9 or fewer before it went through (2026-12-12)
           CUTOFF=$(( $(date -u +%s) - 86400 ))
           LAST24=$(git log origin/main -n 500 --format='%ct %s' | awk -v c="$CUTOFF" '$1 >= c' | cut -d' ' -f2- \
             | grep -cE '^Update (state after episode|names state after name|duas state after dua|juz amma state after video|surahs state after) ' || true)
           echo "uploads in the last 24 hours: $LAST24 (cap $CAP)"
+
+          # A run YouTube refused for the upload limit wrote the time its pause ends; the latest wins.
+          PAUSE_END=$(cat state/upload_pause_*.txt 2>/dev/null | grep -E '^[0-9]+$' | sort -n | tail -1)
+          PAUSED=""
+          if [ -n "$PAUSE_END" ] && [ "$PAUSE_END" -gt "$(date -u +%s)" ]; then
+            PAUSED=$(date -u -d "@$PAUSE_END" +%H:%M)
+            echo "::notice::Uploads paused until $PAUSED UTC: YouTube refused one for the channel's upload limit"
+          fi
 
           # workflow, slot times (UTC HHMM), start of its state commit message, whether items are left
           run_if_behind() {
@@ -72,7 +82,9 @@ jobs:
             echo "$wf: due $due, done today $done_today, running or queued $busy, items left $left"
             LAST24=$((LAST24 + busy))
             if [ "$left" = "yes" ] && [ "$busy" = "0" ] && [ "$done_today" -lt "$due" ]; then
-              if [ "$LAST24" -ge "$CAP" ]; then
+              if [ -n "$PAUSED" ]; then
+                echo "::notice::Held $wf back: paused until $PAUSED UTC (upload limit)"
+              elif [ "$LAST24" -ge "$CAP" ]; then
                 echo "::notice::Held $wf back: $LAST24 uploads in the last 24 hours (cap $CAP); a later hour starts it"
               elif gh workflow run "$wf" --ref main; then
                 LAST24=$((LAST24 + 1))
@@ -95,10 +107,10 @@ jobs:
 
           LAST_EP=$(ls episodes | sed 's/\.json$//' | sort -n | tail -1)
           LEFT=$(items_left state/next_episode.txt "$((10#$LAST_EP))" state/uploaded.txt)
-          run_if_behind render.yml "0300 0600 0900 1200 1500 1800" "Update state after episode " "$LEFT"
+          run_if_behind render.yml "0300 0600 0900 1200 1500" "Update state after episode " "$LEFT"
 
           LEFT=$(items_left state/names_next.txt 99 state/names_uploaded.txt)
-          run_if_behind names.yml "0730 1030 1330" "Update names state after name " "$LEFT"
+          run_if_behind names.yml "0730 1330" "Update names state after name " "$LEFT"
 
           LEFT=$(items_left state/duas_next.txt 36 state/duas_uploaded.txt)
           run_if_behind duas.yml "1630" "Update duas state after dua " "$LEFT"

@@ -32,6 +32,11 @@ answers, using the resumable protocol's status query between attempts so a video
 arrive is never sent twice. Auth, quota and bad-request errors fail at once. If all attempts
 fail, nothing is written to the dedupe list and the next scheduled run retries the episode.
 
+One refusal is not a failure: "uploadLimitExceeded" (the channel's own upload limit, which moves
+from day to day) prints a warning, writes refused=true to $GITHUB_OUTPUT and exits 0. Nothing was
+uploaded or recorded; the workflow then keeps its pointer, opens no issue and records a pause
+that scheduler.yml honours.
+
 Before uploading, the channel's 100 newest uploads are checked for a video with the same
 title. That covers the case where an earlier run uploaded the video but died before the dedupe
 list was committed: the video is recorded and not uploaded again. To re-upload an episode on
@@ -69,6 +74,18 @@ TRANSIENT_CODES = (308, 408, 429, 500, 502, 503, 504)  # 308 = Resume Incomplete
 def fail(msg):
     print(f"ERROR: {msg}", file=sys.stderr)
     sys.exit(1)
+
+
+def limit_reached():
+    """YouTube refused the upload for the channel's upload limit: nothing arrived, nothing is
+    recorded. Exit 0 with refused=true so the workflow pauses the schedule instead of failing."""
+    print("::warning::YouTube refused the upload: the channel's upload limit is reached "
+          "(uploadLimitExceeded). Nothing was uploaded; the item is retried after the pause.")
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write("refused=true\n")
+    sys.exit(0)
 
 
 def already_uploaded(n):
@@ -229,6 +246,8 @@ def upload_video(token, body, video, size):
         except NETWORK_ERRORS as e:  # HTTPError is a URLError
             if not transient(e):
                 detail = e.read().decode("utf-8", "replace")[:500] if isinstance(e, urllib.error.HTTPError) else str(e)
+                if "uploadLimitExceeded" in detail:
+                    limit_reached()
                 fail(f"upload failed ({getattr(e, 'code', type(e).__name__)}): {detail}")
             print(f"::warning::upload attempt {attempt} of {UPLOAD_ATTEMPTS} failed: {e}")
             if session is not None:

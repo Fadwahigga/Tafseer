@@ -33,17 +33,16 @@ the official quota page on 2026-12-11.
 
 | Per day | videos.insert calls (of 100) | units (of 10,000) |
 |---|---|---|
-| Tafseer, 6 uploads (with captions) | 6 | 6 x 903 = 5,418 |
-| Names, 3 uploads | 3 | 3 x 103 = 309 |
+| Tafseer, 5 uploads (with captions) | 5 | 5 x 903 = 4,515 |
+| Names, 2 uploads | 2 | 2 x 103 = 206 |
 | Duas, 1 upload | 1 | 103 |
 | Juz Amma, 1 upload | 1 | 103 |
-| Total | 11 | about 5,930 |
+| Total | 9 | about 4,930 |
 
-(Tafseer went from 5 to 6 a day, and the duas and Juz Amma playlists were added
-on 2026-12-10 and 2026-12-11; the table counts today's schedule. Captions
-dominate: each extra tafseer upload costs about 900 units, so about four more a
-day would reach the 10,000 limit, before the channel's own cap of 12 is even the
-question.)
+(The plan started at 3 names a day; on 2026-12-12 the schedule became 9 a day,
+tafseer 5 and names 2, after the channel refused uploads at 10 in 24 hours, see
+below. The table counts today's schedule. Captions dominate: each extra tafseer
+upload costs about 900 units.)
 
 So 3 names a day fit from day one with no quota request, and a manual re-run
 costs 1 call and about 100 units (900 for a tafseer episode). (An earlier draft
@@ -57,9 +56,10 @@ extension would have been needed through the YouTube API Services form.
 
 Separate from the API: YouTube caps uploads per channel per day (the API
 error is `uploadLimitExceeded`). The channel must be phone-verified. Measured
-on 2026-12-11: the channel takes 12 uploads in any rolling 24 hours and refuses
-the 13th, so `scheduler.yml` schedules 11 a day and holds runs back while the
-last 24 hours already hold 12. Using a second Google Cloud project to get more quota is
+from 2026-12-09 to 12: the limit moves. YouTube refused uploads with 10, 11 or
+12 in the 24 hours before and accepted every one with 9 or fewer, so
+`scheduler.yml` schedules 9 a day, starts a run only with 9 or fewer in the last
+24 hours, and pauses every playlist for 3 hours after a refusal. Using a second Google Cloud project to get more quota is
 forbidden by the YouTube API Services Developer Policies, so it is not a
 fallback.
 
@@ -663,9 +663,9 @@ read the Arabic. No music anywhere, consistent with the channel.
 A copy of `render.yml` with these differences:
 
 - `name: Render and upload 99 Names episode`.
-- No `schedule:` block. `scheduler.yml` starts it at 07:30, 10:30 and 13:30
-  UTC (10:30 AM, 1:30 PM and 4:30 PM Riyadh), 90 minutes from the tafseer slots
-  (03, 06, 09, 12, 15, 18 UTC), and stops starting it once no name up to 99 is
+- No `schedule:` block. `scheduler.yml` starts it at 07:30 and 13:30 UTC
+  (10:30 AM and 4:30 PM Riyadh; three a day until 2026-12-12), 90 minutes from
+  the tafseer slots (03, 06, 09, 12, 15 UTC), and stops starting it once no name up to 99 is
   left. Trigger: `workflow_dispatch` with an optional `name_number` input.
 - `env`: `YOUTUBE_PRIVACY: "public"`, `UPLOAD_TO_YOUTUBE: "true"`,
   `YOUTUBE_PLAYLIST_ID: "PLXsWnv9xvb4s"`, `UPLOADED_FILE: state/names_uploaded.txt`,
