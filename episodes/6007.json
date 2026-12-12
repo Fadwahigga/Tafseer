@@ -1,0 +1,60 @@
+{
+  "id": 6007,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:14",
+  "ayah_text_ar": "إِنَّ رَبَّكَ لَبِٱلْمِرْصَادِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:14, retrieved 2026-12-12.",
+  "translation_en": "Indeed, your Lord is in observation.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إن ربك لبالمرصاد | تفسير الفجر (14)",
+  "title_en": "Your Lord is watching | Tafsir of Al-Fajr (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/89:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 89:11, 89:12, 89:13, 89:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "لبالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخْذَ عزيز مقتدر."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:1, 89:2, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:9, 89:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "He hears and He sees. ... This means that He watches over His creation in that which they do ... He will bring all of the creation before Him and He will judge them with justice. ... for He is far removed from injustice and tyranny."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بالمرصاد لمن يعصيه، يمهله قليلا ثم يأخذه أخذ عزيز مقتدر",
+      "en": "Watching whoever disobeys Him; He gives him a little time, then seizes him as the Mighty, the Able",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: يسمع ويرى، فيرصد خلقه فيما يعملون ويجازيهم",
+      "en": "Ibn Kathir: Ibn Abbas said: He hears and sees; He watches His creation in their deeds and repays them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويعرض الخلائق عليه فيحكم فيهم بعدله، وهو المنزه عن الظلم",
+      "en": "He will bring all creation before Him and judge with justice, far above injustice",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

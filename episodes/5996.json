@@ -1,0 +1,60 @@
+{
+  "id": 5996,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:3",
+  "ayah_text_ar": "وَٱلشَّفْعِ وَٱلْوَتْرِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] the even [number] and the odd",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والشفع والوتر | تفسير الفجر (3)",
+  "title_en": "By the even and the odd | Tafsir of Al-Fajr (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/89:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 89:1, 89:2, 89:3, 89:4, 89:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "والليالي العشر الأوَل من ذي الحجة وما شرفت به، وبكل شفع وفرد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:1, 89:2, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:9, 89:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The oath that is referred to here is about the times of worship and the acts of worship themselves, such as Hajj, Salah ... seeking His Noble Face, perform in order to draw nearer to Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالليالي العشر من ذي الحجة وبكل شفع وفرد",
+      "en": "Allah swore by the ten nights of Dhul-Hijjah and by every even and odd",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: القسم هنا بأوقات العبادة وبالعبادات نفسها، كالحج والصلاة",
+      "en": "Ibn Kathir: the oath here is by the times of worship and the acts of worship, such as Hajj and prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يتقرب بها عباده المتقون ابتغاء وجهه",
+      "en": "By which His devout servants seek nearness to Him, seeking His Face",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

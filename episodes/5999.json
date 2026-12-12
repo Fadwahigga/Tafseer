@@ -1,0 +1,60 @@
+{
+  "id": 5999,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:6",
+  "ayah_text_ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:6, retrieved 2026-12-12.",
+  "translation_en": "Have you not considered how your Lord dealt with ʿAad -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألم تر كيف فعل ربك بعاد | تفسير الفجر (6)",
+  "title_en": "What your Lord did to Ad | Tafsir of Al-Fajr (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/89:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 89:6, 89:7, 89:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "كيف فعل ربُّك بقوم عاد، قبيلة إرم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:1, 89:2, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:9, 89:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "These were people who were rebellious, disobedient, arrogant, outside of His obedience, deniers of His Messengers and rejectors of His Scriptures. ... so that the believers may learn a lesson from their demise."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ألم تر كيف فعل ربك بقوم عاد، قبيلة إرم؟",
+      "en": "Have you not seen how your Lord dealt with the people of Ad, the tribe of Iram?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كانوا عتاة متمردين، مكذبين لرسله جاحدين لكتبه",
+      "en": "Ibn Kathir: they were rebellious and arrogant, denying His messengers and rejecting His scriptures",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وذكر قصتهم في غير موضع ليعتبر المؤمنون بمصرعهم",
+      "en": "He told their story in more than one place so believers take a lesson from their end",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

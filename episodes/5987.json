@@ -1,0 +1,60 @@
+{
+  "id": 5987,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:20",
+  "ayah_text_ar": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:20, retrieved 2026-12-12.",
+  "translation_en": "And at the earth - how it is spread out?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإلى الأرض كيف سطحت | تفسير الغاشية (20)",
+  "title_en": "How the earth was spread | Tafsir of Al-Ghashiyah (20)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:20/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: مدت مدًا واسعًا، وسهلت غاية التسهيل، ليستقر الخلائق على ظهرها ... واعلم أن تسطيحها لا ينافي أنها كرة مستديرة ... فيكون كرويًا مسطحًا، ولا يتنافى الأمران"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:20/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:17, 88:18, 88:19, 88:20, 88:21, 88:22, 88:23, 88:24, 88:25, 88:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "Thus, He directs the bedouin to consider what he himself witnesses. ... Therefore, He is the God other than Whom none deserves to be worshipped."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مدت مدا واسعا وسهلت، ليستقر الخلق عليها ويحرثوا ويبنوا ويسلكوا طرقها",
+      "en": "Spread wide and made easy, so creatures settle on it, farm, build and travel its roads",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتسطيحها لا ينافي أنها كرة، فجسمها لعظمه كروي مسطح، ولا يتنافى الأمران",
+      "en": "Being spread does not deny that it is a sphere; so vast a body is round yet flat to the eye, with no contradiction",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: نبه البدوي على ما يشاهده: بعيره وسماءه وجبله وأرضه، فهو الإله الذي لا يعبد سواه",
+      "en": "Ibn Kathir: He points the bedouin to what he sees: camel, sky, mountain, earth; so He is the God none but whom is worshipped",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

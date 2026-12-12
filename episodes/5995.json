@@ -1,0 +1,60 @@
+{
+  "id": 5995,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:2",
+  "ayah_text_ar": "وَلَيَالٍ عَشْرٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:2, retrieved 2026-12-12.",
+  "translation_en": "And [by] ten nights",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وليال عشر | تفسير الفجر (2)",
+  "title_en": "By ten nights | Tafsir of Al-Fajr (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/89:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 89:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وفي ليالي عشر رمضان ليلة القدر ... وفي أيام عشر ذي الحجة، الوقوف بعرفة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:1, 89:2, 89:3, 89:4, 89:5, 89:6, 89:7, 89:8, 89:9, 89:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "refers to the (first) ten days of Dhul ... Ibn Zubayr, Mujahid and others among the Salaf ... There are no days in which righteous deeds are more beloved to Allah than these days."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "السعدي: هي على الصحيح ليالي عشر رمضان أو عشر ذي الحجة، ففي الأولى ليلة القدر، وفي الثانية الوقوف بعرفة",
+      "en": "Al-Sa'di: correctly, the last ten nights of Ramadan or the ten of Dhul-Hijjah, with Laylat al-Qadr in the first and Arafah in the second",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي العشر الأول من ذي الحجة، قاله ابن عباس وابن الزبير ومجاهد وغيرهم",
+      "en": "Ibn Kathir: they are the first ten days of Dhul-Hijjah, as Ibn Abbas, Ibn az-Zubayr, Mujahid and others said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: ما من أيام العمل الصالح فيهن أحب إلى الله من هذه الأيام",
+      "en": "In al-Bukhari: there are no days in which good deeds are more beloved to Allah than these days",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

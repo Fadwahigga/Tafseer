@@ -1,0 +1,67 @@
+{
+  "id": 5984,
+  "surah": 88,
+  "surah_name_ar": "الغاشية",
+  "surah_name_en": "Al-Ghashiyah",
+  "ayahs": "88:17",
+  "ayah_text_ar": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 88:17, retrieved 2026-12-12.",
+  "translation_en": "Then do they not look at the camels - how they are created?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أفلا ينظرون إلى الإبل | تفسير الغاشية (17)",
+  "title_en": "Look at the camels | Tafsir of Al-Ghashiyah (17)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/88:17/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 88:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "يقول تعالى حثًا للذين لا يصدقون الرسول صلى الله عليه وسلم، ولغيرهم من الناس، أن يتفكروا في مخلوقات الله الدالة على توحيده ... وكيف سخرها الله للعباد، وذللها لمنافعهم الكثيرة التي يضطرون إليها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/88:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 88:17, 88:18, 88:19, 88:20, 88:21, 88:22, 88:23, 88:24, 88:25, 88:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "For it is extremely powerful and strong, yet gentle, carrying heavy loads. It allows itself to be guided by a weak rider. ... the most common domestic animal of the Arabs was the camel."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "حث للمكذبين وغيرهم أن يتفكروا في مخلوقات الله الدالة على توحيده",
+      "en": "An urging to the deniers and others to reflect on Allah's creatures that point to His oneness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ينظرون إلى خلقها البديع، وكيف سخرها الله وذللها لمنافعهم",
+      "en": "Let them see her wondrous make, and how Allah subjected and tamed her for their many needs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق عجيب، شديدة قوية، ومع ذلك تحمل الأثقال وينقاد للقائد الضعيف",
+      "en": "Ibn Kathir: an amazing creation, very powerful, yet gentle with heavy loads and led by a weak rider",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ونبهوا بها لأن غالب دواب العرب كانت الإبل",
+      "en": "They were pointed to her because the camel was the Arabs' most common animal",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
