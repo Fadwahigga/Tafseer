@@ -1,0 +1,60 @@
+{
+  "id": 6228,
+  "surah": 113,
+  "surah_name_ar": "الفلق",
+  "surah_name_en": "Al-Falaq",
+  "ayahs": "113:3",
+  "ayah_text_ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 113:3, retrieved 2026-12-12.",
+  "translation_en": "And from the evil of darkness when it settles",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "غاسق إذا وقب | تفسير الفلق (3)",
+  "title_en": "Darkness when it settles | Tafsir of Al-Falaq (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/113:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 113:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم خص بعد ما عم ... أي: من شر ما يكون في الليل، حين يغشى الناس، وتنتشر فيه كثير من الأرواح الشريرة، والحيوانات المؤذية."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/113:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 113:1, 113:2, 113:3, 113:4, 113:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Ghasiq is the night, and ... Verily, it is the night when it advances with its darkness. ... Others have said that it is the moon. ... Seek refuge with Allah from the evil of this Ghasiq when it becomes dark."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خص بعد ما عم: من شر ما يكون في الليل حين يغشى الناس، وتنتشر فيه الأرواح الشريرة والحيوانات المؤذية",
+      "en": "After the general, the specific: the evil of night when it covers people and evil spirits and harmful creatures spread",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: الغاسق الليل، وقال ابن عباس وغيره: الليل إذا أقبل بظلامه",
+      "en": "Ibn Kathir: Mujahid said: the ghasiq is the night; Ibn Abbas and others said: the night as it advances with its darkness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن جرير عن غيرهم: هو القمر، لحديث عائشة: تعوذي بالله من شر هذا الغاسق",
+      "en": "Ibn Jarir cited others: it is the moon, from Aishah's hadith: seek refuge with Allah from the evil of this ghasiq",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

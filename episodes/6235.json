@@ -1,0 +1,60 @@
+{
+  "id": 6235,
+  "surah": 114,
+  "surah_name_ar": "الناس",
+  "surah_name_en": "An-Nas",
+  "ayahs": "114:5",
+  "ayah_text_ar": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 114:5, retrieved 2026-12-12.",
+  "translation_en": "Who whispers [evil] into the breasts of mankind -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يوسوس في صدور الناس | تفسير الناس (5)",
+  "title_en": "Whispering in breasts | Tafsir of An-Nas (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/114:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 114:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "أنه يوسوس في صدور الناس، فيحسن لهم الشر، ويريهم إياه في صورة حسنة ... ويقبح لهم الخير ويثبطهم عنه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/114:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 114:1, 114:2, 114:3, 114:4, 114:5, 114:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "Verily, Shaytan runs in the Son of Adam like the running of the blood."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يوسوس في الصدور فيحسن لهم الشر ويريهم إياه في صورة حسنة",
+      "en": "He whispers in breasts, making evil look fair and showing it in a fine form",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويقبح لهم الخير ويثبطهم عنه",
+      "en": "And makes good look ugly and holds them back from it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الصحيحين: إن الشيطان يجري من ابن آدم مجرى الدم",
+      "en": "Ibn Kathir: in the two Sahihs: Satan flows through the son of Adam as blood flows",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

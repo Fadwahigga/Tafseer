@@ -1,0 +1,60 @@
+{
+  "id": 6232,
+  "surah": 114,
+  "surah_name_ar": "الناس",
+  "surah_name_en": "An-Nas",
+  "ayahs": "114:2",
+  "ayah_text_ar": "مَلِكِ ٱلنَّاسِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 114:2, retrieved 2026-12-12.",
+  "translation_en": "The Sovereign of mankind,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ملك الناس | تفسير الناس (2)",
+  "title_en": "The King of mankind | Tafsir of An-Nas (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/114:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 114:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأن الخلق كلهم، داخلون تحت الربوبية والملك، فكل دابة هو آخذ بناصيتها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/114:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 114:1, 114:2, 114:3, 114:4, 114:5, 114:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "the King of everything ... All things are created by Him, owned by Him, and subservient to Him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "والخلق كلهم داخلون تحت ربوبيته وملكه، فكل دابة هو آخذ بناصيتها",
+      "en": "All creation is under His lordship and kingship; He holds every creature by its forelock",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هو ملك كل شيء",
+      "en": "Ibn Kathir: He is the King of everything",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فجميع الأشياء مخلوقة له مملوكة عبيد له",
+      "en": "All things are created by Him, owned by Him and subject to Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

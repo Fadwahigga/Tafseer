@@ -1,0 +1,67 @@
+{
+  "id": 6230,
+  "surah": 113,
+  "surah_name_ar": "الفلق",
+  "surah_name_en": "Al-Falaq",
+  "ayahs": "113:5",
+  "ayah_text_ar": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 113:5, retrieved 2026-12-12.",
+  "translation_en": "And from the evil of an envier when he envies.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومن شر حاسد إذا حسد | تفسير الفلق (5)",
+  "title_en": "From the envier | Tafsir of Al-Falaq (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/113:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 113:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "والحاسد، هو الذي يحب زوال النعمة عن المحسود فيسعى في زوالها بما يقدر عليه من الأسباب ... ويدخل في الحاسد العاين، لأنه لا تصدر العين إلا من حاسد شرير الطبع ... فهذه السورة، تضمنت الاستعاذة من جميع أنواع الشرور ... ودلت على أن السحر له حقيقة يخشى من ضرره"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/113:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 113:1, 113:2, 113:3, 113:4, 113:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "used to seek protection against the evil eyes of the Jinns and mankind. ... he used them (for protection) and aban"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الحاسد يحب زوال النعمة عن المحسود ويسعى في زوالها بما يقدر عليه",
+      "en": "The envier wants the blessing gone from the envied and strives to remove it however he can",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ويدخل فيه العائن، فلا تصدر العين إلا من حاسد شرير الطبع",
+      "en": "It includes the one who strikes with the eye, which only comes from an envier of evil nature",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وتضمنت السورة الاستعاذة من الشرور كلها، ودلت على أن السحر له حقيقة",
+      "en": "The surah seeks refuge from every evil, and shows that sorcery is real",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان النبي يتعوذ من أعين الجان والإنس، فلما نزلت المعوذتان أخذ بهما وترك ما سواهما",
+      "en": "Ibn Kathir: the Prophet sought refuge from the eyes of jinn and men; when the two refuges came down he took them and left all else",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
