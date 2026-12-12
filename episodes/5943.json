@@ -1,0 +1,60 @@
+{
+  "id": 5943,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:12",
+  "ayah_text_ar": "وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:12, retrieved 2026-12-12.",
+  "translation_en": "And [by] the earth which splits,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والأرض ذات الصدع | تفسير الطارق (12)",
+  "title_en": "The earth that splits | Tafsir of At-Tariq (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/86:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 86:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "وتنصدع الأرض للنبات ... وتنصدع الأرض عن الأموات ... وترجع السماء أيضًا بالأقدار والشئون الإلهية كل وقت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "Splitting to bring forth plant growths."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تنصدع الأرض للنبات، وتنصدع أيضا عن الأموات",
+      "en": "The earth splits for plants, and also splits open for the dead",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: تنصدع عن النبات، وقاله سعيد بن جبير وعكرمة والحسن وقتادة",
+      "en": "Ibn Kathir: Ibn Abbas said it splits to bring forth plants; so said Sa'id ibn Jubayr, Ikrimah, al-Hasan and Qatadah",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وترجع السماء بالأقدار والشؤون الإلهية كل وقت",
+      "en": "The sky returns with decrees and divine affairs at all times",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

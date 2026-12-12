@@ -1,0 +1,60 @@
+{
+  "id": 5942,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:11",
+  "ayah_text_ar": "وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:11, retrieved 2026-12-12.",
+  "translation_en": "By the sky which sends back",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والسماء ذات الرجع | تفسير الطارق (11)",
+  "title_en": "The sky that returns rain | Tafsir of At-Tariq (11)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/86:11/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 86:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: ترجع السماء بالمطر كل عام ... فيعيش بذلك الآدميون والبهائم ... ثم أقسم قسمًا ثانيًا على صحة القرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "It means the clouds that contain rain. ... It returns the sustenance of the servants (creatures) every year."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ترجع السماء بالمطر كل عام، فيعيش بذلك الآدميون والبهائم",
+      "en": "The sky returns with rain every year, by which people and animals live",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: السحاب فيه المطر، وقال قتادة: ترجع رزق العباد كل عام",
+      "en": "Ibn Kathir: from Ibn Abbas: the clouds that hold rain; Qatadah said it returns the servants' provision every year",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أقسم قسما ثانيا على صحة القرآن",
+      "en": "He swore a second oath to the truth of the Quran",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

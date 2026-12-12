@@ -1,0 +1,60 @@
+{
+  "id": 5932,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:1",
+  "ayah_text_ar": " وَٱلسَّمَآءِ وَٱلطَّارِقِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:1, retrieved 2026-12-12.",
+  "translation_en": "By the sky and the night comer",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والسماء والطارق | تفسير الطارق (1)",
+  "title_en": "By the sky and the night comer | Tafsir of At-Tariq (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/86:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 86:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم الله سبحانه بالسماء والنجم الذي يطرق ليلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:1, 86:2, 86:3, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The star has been named Tariq because it is only seen at night and it is hidden during the day. ... Was it not sufficient for you to recite As"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم الله بالسماء والنجم الذي يطرق ليلا",
+      "en": "Allah swore by the sky and the star that comes by night",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: سمي طارقا لأنه يرى بالليل ويختفي بالنهار",
+      "en": "Ibn Kathir: Qatadah said it is called tariq because it is seen at night and hidden by day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي النسائي: أفتان أنت يا معاذ؟ أما كان يكفيك أن تقرأ بالسماء والطارق والشمس وضحاها",
+      "en": "In an-Nasa'i: are you putting people to trial, Mu'adh? Would it not suffice to recite at-Tariq and ash-Shams?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

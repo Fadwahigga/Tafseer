@@ -1,0 +1,60 @@
+{
+  "id": 5930,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:21",
+  "ayah_text_ar": "بَلْ هُوَ قُرْءَانٌ مَّجِيدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:21, retrieved 2026-12-12.",
+  "translation_en": "But this is an honored Qur’ān",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بل هو قرآن مجيد | تفسير البروج (21)",
+  "title_en": "A glorious Quran | Tafsir of Al-Buruj (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/85:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 85:17, 85:18, 85:19, 85:20, 85:21, 85:22",
+      "retrieved": "2026-12-12",
+      "excerpt": "وليس القرآن كما زعم المكذبون المشركون بأنه شعر وسحر ... بل هو قرآن عظيم كريم ... والله قد أحاط بهم علما وقدرة، لا يخفى عليه منهم ومن أعمالهم شيء."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:11, 85:12, 85:13, 85:14, 85:15, 85:16, 85:17, 85:18, 85:19, 85:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, magnificent and noble."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس القرآن كما زعم المكذبون أنه شعر وسحر، بل هو قرآن عظيم كريم",
+      "en": "The Quran is not, as the deniers claim, poetry and magic; it is a great and noble Quran",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عظيم كريم",
+      "en": "Ibn Kathir: magnificent and noble",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والله قد أحاط بهم علما وقدرة لا يخفى عليه منهم شيء",
+      "en": "Allah encompasses them in knowledge and power; nothing of them is hidden from Him",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5946,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:15",
+  "ayah_text_ar": "إِنَّهُمْ يَكِيدُونَ كَيْدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:15, retrieved 2026-12-12.",
+  "translation_en": "Indeed, they are planning a plan,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنهم يكيدون كيدا | تفسير الطارق (15)",
+  "title_en": "They plot a plot | Tafsir of At-Tariq (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/86:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 86:15, 86:16, 86:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "يكيدون ويدبرون؛ ليدفعوا بكيدهم الحق ويؤيدوا الباطل ... إن المكذبين للرسول صلى الله عليه وسلم، وللقرآن"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "they plot against the people in their calling them to oppose the Qur"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المكذبون للرسول وللقرآن يكيدون ليدفعوا بكيدهم الحق ويؤيدوا الباطل",
+      "en": "Those who deny the Messenger and the Quran plot to push back the truth and support falsehood",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يمكرون بالناس في دعوتهم إلى خلاف القرآن",
+      "en": "Ibn Kathir: they plot against people by calling them to oppose the Quran",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أي المكذبين للرسول وللقرآن",
+      "en": "That is, those who deny the Messenger and the Quran",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

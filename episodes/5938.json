@@ -1,0 +1,60 @@
+{
+  "id": 5938,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:7",
+  "ayah_text_ar": "يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:7, retrieved 2026-12-12.",
+  "translation_en": "Emerging from between the backbone and the ribs.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بين الصلب والترائب | تفسير الطارق (7)",
+  "title_en": "Between backbone and ribs | Tafsir of At-Tariq (7)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/86:7/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 86:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "يحتمل أنه من بين صلب الرجل وترائب المرأة ... وأن محله الذي يخرج منه ما بين صلبه وترائبه، ولعل هذا أولى ... فإن الترائب للرجل، بمنزلة الثديين للأنثى"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:7/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:1, 86:2, 86:3, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The backbone of the man and the ribs of the woman. ... The child will not be born except from both of them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحتمل من صلب الرجل وترائب المرأة، ويحتمل أنه مني الرجل يخرج من بين صلبه وترائبه، ولعله أولى",
+      "en": "It may be the man's backbone and the woman's chest, or the man's fluid from between his backbone and ribs, which may be likelier",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: صلب الرجل وترائب المرأة، ولا يكون الولد إلا منهما",
+      "en": "Ibn Kathir: from Ibn Abbas: the man's backbone and the woman's chest; the child comes only from both",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإن الترائب للرجل بمنزلة الثديين للأنثى",
+      "en": "For the tara'ib of a man are like a woman's breasts",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

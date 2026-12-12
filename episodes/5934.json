@@ -1,0 +1,60 @@
+{
+  "id": 5934,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:3",
+  "ayah_text_ar": "ٱلنَّجْمُ ٱلثَّاقِبُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:3, retrieved 2026-12-12.",
+  "translation_en": "It is the piercing star",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "النجم الثاقب | تفسير الطارق (3)",
+  "title_en": "The piercing star | Tafsir of At-Tariq (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/86:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 86:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: المضيء، الذي يثقب نوره ... والصحيح أنه اسم جنس يشمل سائر النجوم الثواقب ... وسمي طارقًا، لأنه يطرق ليلًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:1, 86:2, 86:3, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "The illuminating. ... It is illuminating and it burns the Shaytan"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "المضيء الذي يثقب نوره، والصحيح أنه اسم جنس يشمل سائر النجوم الثواقب",
+      "en": "The shining one whose light pierces; correctly, it is a general name for all piercing stars",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: المضيء، وقال عكرمة: مضيء ومحرق للشيطان",
+      "en": "Ibn Kathir: Ibn Abbas said: the shining; Ikrimah said: shining and burning the devil",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وسمي طارقا لأنه يطرق ليلا",
+      "en": "Called tariq because it comes by night",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

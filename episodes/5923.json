@@ -1,0 +1,60 @@
+{
+  "id": 5923,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:14",
+  "ayah_text_ar": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:14, retrieved 2026-12-12.",
+  "translation_en": "And He is the Forgiving, the Affectionate,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وهو الغفور الودود | تفسير البروج (14)",
+  "title_en": "The Forgiving, the Loving | Tafsir of Al-Buruj (14)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:14/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي يغفر الذنوب جميعها لمن تاب ... الذي يحبه أحبابه محبة لا يشبهها شيء ... ليدل ذلك على أن أهل الذنوب إذا تابوا إلى الله وأنابوا، غفر لهم ذنوبهم وأحبهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:11, 85:12, 85:13, 85:14, 85:15, 85:16, 85:17, 85:18, 85:19, 85:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "He forgives the sin of whoever repents to Him and humbles himself before Him, no matter what the sin may be."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الغفور يغفر الذنوب لمن تاب، والودود يحبه أحبابه محبة لا يشبهها شيء",
+      "en": "The Forgiving pardons sins for whoever repents; the Loving is loved by His beloved with a love like no other",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وقرن الودود بالغفور ليدل على أن أهل الذنوب إذا تابوا غفر لهم وأحبهم",
+      "en": "He paired the Loving with the Forgiving to show that when sinners repent He forgives and loves them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يغفر ذنب من تاب إليه وخضع لديه ولو كان من أي شيء كان",
+      "en": "Ibn Kathir: He forgives the sin of whoever repents and humbles himself before Him, whatever the sin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

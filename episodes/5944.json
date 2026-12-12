@@ -1,0 +1,60 @@
+{
+  "id": 5944,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:13",
+  "ayah_text_ar": "إِنَّهُۥ لَقَوْلٌ فَصْلٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:13, retrieved 2026-12-12.",
+  "translation_en": "Indeed, it [i.e., the Qur’ān] is a decisive statement,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنه لقول فصل | تفسير الطارق (13)",
+  "title_en": "A decisive word | Tafsir of At-Tariq (13)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/86:13/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 86:11, 86:12, 86:13, 86:14",
+      "retrieved": "2026-12-12",
+      "excerpt": "إن القرآن لقول فصل بَيْنَ الحق والباطل ... والسماء ذات المطر المتكرر، والأرض ذات التشقق بما يتخللها من نبات"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:11, 86:12, 86:13, 86:14, 86:15, 86:16, 86:17",
+      "retrieved": "2026-12-12",
+      "excerpt": "Qatadah also said the same. ... A just ruling."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إن القرآن لقول فصل بين الحق والباطل",
+      "en": "The Quran is a word that separates truth from falsehood",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وقتادة: حق، وقال غيره: حكم عدل",
+      "en": "Ibn Kathir: Ibn Abbas and Qatadah said: true; someone else said: a just ruling",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والسماء ذات المطر المتكرر والأرض ذات التشقق بالنبات",
+      "en": "The sky of recurring rain and the earth that splits with plants",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

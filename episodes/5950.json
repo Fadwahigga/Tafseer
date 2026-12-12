@@ -1,0 +1,60 @@
+{
+  "id": 5950,
+  "surah": 87,
+  "surah_name_ar": "الأعلى",
+  "surah_name_en": "Al-A'la",
+  "ayahs": "87:2",
+  "ayah_text_ar": "ٱلَّذِى خَلَقَ فَسَوَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 87:2, retrieved 2026-12-12.",
+  "translation_en": "Who created and proportioned",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذي خلق فسوى | تفسير الأعلى (2)",
+  "title_en": "Who created and proportioned | Tafsir of Al-A'la (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/87:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 87:2, 87:3, 87:4, 87:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي خلق المخلوقات، فأتقن خلقها، وأحسنه ... نَزِّه اسم ربك الأعلى عن الشريك والنقائص"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/87:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 87:1, 87:2, 87:3, 87:4, 87:5, 87:6, 87:7, 87:8, 87:9, 87:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "He created that which has been created, and He fashioned every creation in the best of forms."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الذي خلق المخلوقات فأتقن خلقها وأحسنه",
+      "en": "Who created all things and perfected and beautified their creation",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: خلق الخليقة وسوى كل مخلوق في أحسن الهيئات",
+      "en": "Ibn Kathir: He created creation and fashioned each creature in the best form",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "نزه اسم ربك الأعلى عن الشريك والنقائص",
+      "en": "Declare the name of your Most High Lord above partners and flaws",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

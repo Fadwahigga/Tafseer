@@ -1,0 +1,60 @@
+{
+  "id": 5927,
+  "surah": 85,
+  "surah_name_ar": "البروج",
+  "surah_name_en": "Al-Buruj",
+  "ayahs": "85:18",
+  "ayah_text_ar": "فِرْعَوْنَ وَثَمُودَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 85:18, retrieved 2026-12-12.",
+  "translation_en": "[Those of] Pharaoh and Thamūd?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فرعون وثمود | تفسير البروج (18)",
+  "title_en": "Pharaoh and Thamud | Tafsir of Al-Buruj (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/85:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 85:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "وكيف كذبوا المرسلين، فجعلهم الله من المهلكين."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/85:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 85:11, 85:12, 85:13, 85:14, 85:15, 85:16, 85:17, 85:18, 85:19, 85:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "when He seizes the wrongdoer, He seizes him with a severe and painful punishment. It is the seizing punishment of One Most Mighty, and Most Powerful. ... the punishment that no one was able to ward off from them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فرعون وثمود كذبوا المرسلين فأهلكهم الله",
+      "en": "Pharaoh and Thamud denied the messengers and Allah destroyed them",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إذا أخذ الظالم أخذه أخذا أليما شديدا، أخذ عزيز مقتدر",
+      "en": "Ibn Kathir: when He seizes the wrongdoer He seizes him painfully and severely, the seizing of the Mighty, the Powerful",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلم يقدر أحد أن يرد عنهم العذاب",
+      "en": "No one could hold back the punishment from them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

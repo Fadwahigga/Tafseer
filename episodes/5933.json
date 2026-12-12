@@ -1,0 +1,60 @@
+{
+  "id": 5933,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:2",
+  "ayah_text_ar": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:2, retrieved 2026-12-12.",
+  "translation_en": "And what can make you know what is the night comer?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أدراك ما الطارق | تفسير الطارق (2)",
+  "title_en": "What is the night comer? | Tafsir of At-Tariq (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/86:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 86:2, 86:3, 86:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "وما أدراك ما عِظَمُ هذا النجم؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:1, 86:2, 86:3, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Then He explains it by His saying ... This means that he comes to them unexpectedly at nighttime."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أدراك ما عظم هذا النجم؟",
+      "en": "What will make you know how great this star is?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ثم فسره بقوله: النجم الثاقب",
+      "en": "Ibn Kathir: then He explained it: the piercing star",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث نهي الرجل أن يطرق أهله، أي يأتيهم ليلا بغتة",
+      "en": "The hadith forbids a man to come to his family taruq, suddenly at night",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

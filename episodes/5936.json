@@ -1,0 +1,60 @@
+{
+  "id": 5936,
+  "surah": 86,
+  "surah_name_ar": "الطارق",
+  "surah_name_en": "At-Tariq",
+  "ayahs": "86:5",
+  "ayah_text_ar": "فَلْيَنظُرِ ٱلْإِنسَـٰنُ مِمَّ خُلِقَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 86:5, retrieved 2026-12-12.",
+  "translation_en": "So let man observe from what he was created.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فلينظر الإنسان مم خلق | تفسير الطارق (5)",
+  "title_en": "Let man look at his origin | Tafsir of At-Tariq (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/86:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 86:5, 86:6, 86:7, 86:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "فلينظر الإنسان المنكر للبعث مِمَّ خُلِقَ؟ ليعلم أن إعادة خلق الإنسان ليست أصعب من خلقه أوّلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/86:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 86:1, 86:2, 86:3, 86:4, 86:5, 86:6, 86:7, 86:8, 86:9, 86:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This is alerting man to the weakness of his origin from which he was created. The intent of it is to guide man to accept ... because whoever is able to begin the creation then he is also able to repeat it in the same way."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فلينظر المنكر للبعث مم خلق، ليعلم أن إعادته ليست أصعب من خلقه أولا",
+      "en": "Let the denier of resurrection see what he is made from, to know his return is no harder than his first making",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تنبيه على ضعف أصله، إرشادا إلى الاعتراف بالمعاد",
+      "en": "Ibn Kathir: a reminder of man's weak origin, guiding him to accept the return",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن قدر على البدء فهو قادر على الإعادة",
+      "en": "Whoever can begin creation can repeat it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
