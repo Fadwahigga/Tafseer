@@ -1,0 +1,60 @@
+{
+  "id": 5828,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:28",
+  "ayah_text_ar": "لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:28, retrieved 2026-12-12.",
+  "translation_en": "For whoever wills among you to take a right course.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لمن شاء منكم أن يستقيم | تفسير التكوير (28)",
+  "title_en": "For whoever would go straight | Tafsir of At-Takwir (28)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/81:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 81:26, 81:27, 81:28, 81:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "ما هو إلا موعظة من الله لجميع الناس، لمن شاء منكم أن يستقيم على الحق والإيمان ... فأين تذهب بكم عقولكم في التكذيب بالقرآن بعد هذه الحجج القاطعة؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:15, 81:16, 81:17, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "whoever seeks guidance, then he must adhere to this Qur'an, for verily it is his salvation and guidance. There is no guidance in other than it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "موعظة لجميع الناس، لمن شاء منكم أن يستقيم على الحق والإيمان",
+      "en": "An admonition for all people, for whoever of you wills to go straight on truth and faith",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: من أراد الهداية فعليه بهذا القرآن، فإنه منجاة له وهداية، ولا هداية فيما سواه",
+      "en": "Ibn Kathir: whoever seeks guidance must hold to this Quran, for it is his rescue and guidance; there is no guidance elsewhere",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأين تذهب بكم عقولكم بعد هذه الحجج القاطعة؟",
+      "en": "Where do your minds take you after these decisive proofs?",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

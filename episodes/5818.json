@@ -1,0 +1,60 @@
+{
+  "id": 5818,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:18",
+  "ayah_text_ar": "وَٱلصُّبْحِ إِذَا تَنَفَّسَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:18, retrieved 2026-12-12.",
+  "translation_en": "And by the dawn when it breathes [i.e., stirs]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والصبح إذا تنفس | تفسير التكوير (18)",
+  "title_en": "The dawn as it breathes | Tafsir of At-Takwir (18)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:18/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:18",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: بانت علائم الصبح، وانشق النور شيئا فشيئا حتى يستكمل وتطلع الشمس ... وهذه آيات عظام، أقسم الله بها على علو سند القرآن وجلالته"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:15, 81:16, 81:17, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "When it rises. ... When it brightens and advances."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بانت علائم الصبح، وانشق النور شيئا فشيئا حتى تطلع الشمس",
+      "en": "The signs of dawn appear and light breaks bit by bit until the sun rises",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الضحاك: إذا طلع، وقال قتادة: إذا أضاء وأقبل",
+      "en": "Ibn Kathir: ad-Dahhak said when it rises; Qatadah said when it brightens and advances",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أقسم بهذه الآيات العظام على علو سند القرآن وجلالته",
+      "en": "He swore by these great signs to the high origin and majesty of the Quran",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

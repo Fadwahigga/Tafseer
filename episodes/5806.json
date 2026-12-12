@@ -1,0 +1,60 @@
+{
+  "id": 5806,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:6",
+  "ayah_text_ar": "وَإِذَا ٱلْبِحَارُ سُجِّرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:6, retrieved 2026-12-12.",
+  "translation_en": "And when the seas are filled with flame",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا البحار سجرت | تفسير التكوير (6)",
+  "title_en": "The seas set ablaze | Tafsir of At-Takwir (6)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/81:6/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا البحار أوقدت، فصارت على عِظَمها نارًا تتوقد ... وإذا الحيوانات الوحشية جُمعت واختلطت؛ ليقتصَّ الله من بعضها لبعض"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "And by the seas kindled (Masjur)."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا البحار أوقدت فصارت على عظمها نارا تتوقد",
+      "en": "When the seas are kindled and, vast as they are, become a blazing fire",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: والبحر المسجور",
+      "en": "Ibn Kathir: as in: by the sea kindled",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا الحيوانات الوحشية جمعت واختلطت ليقتص الله من بعضها لبعض",
+      "en": "And the wild animals gathered and mixed, so Allah settles scores between them",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

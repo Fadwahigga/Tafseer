@@ -1,0 +1,60 @@
+{
+  "id": 5812,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:12",
+  "ayah_text_ar": "وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:12, retrieved 2026-12-12.",
+  "translation_en": "And when Hellfire is set ablaze",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا الجحيم سعرت | تفسير التكوير (12)",
+  "title_en": "Hell set ablaze | Tafsir of At-Takwir (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أوقد عليها فاستعرت ... والتهبت التهابا لم يكن لها قبل ذلك"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "It is heated."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أوقد عليها فاستعرت",
+      "en": "It is kindled and blazes",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال السدي: أحميت",
+      "en": "Ibn Kathir: as-Suddi said: it is heated",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والتهبت التهابا لم يكن لها قبل ذلك",
+      "en": "And flares as it never did before",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5804,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:4",
+  "ayah_text_ar": "وَإِذَا ٱلْعِشَارُ عُطِّلَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:4, retrieved 2026-12-12.",
+  "translation_en": "And when full-term she-camels are neglected",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا العشار عطلت | تفسير التكوير (4)",
+  "title_en": "Prized camels abandoned | Tafsir of At-Takwir (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: عطل الناس حينئذ نفائس أموالهم التي كانوا يهتمون لها ويراعونها في جميع الأوقات، فجاءهم ما يذهلهم عنها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "It is actually the best type of camel, and particularly the pregnant females of them ... Uttilat means abandoned and left. ... They will not be milked or tied up. Their masters will leave them abandoned."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "عطل الناس نفائس أموالهم التي كانوا يهتمون لها، فجاءهم ما يذهلهم عنها",
+      "en": "People abandon their most prized wealth they always cared for, as something comes that makes them forget it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: العشار خيار الإبل الحوامل، قال مجاهد: عطلت أي تركت وسيبت",
+      "en": "Ibn Kathir: al-ishar are the best pregnant camels; Mujahid said abandoned and left",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال الربيع بن خثيم: لم تحلب ولم تصر، خلاها أهلها",
+      "en": "Ar-Rabi ibn Khuthaym said: not milked, not tied; their owners left them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

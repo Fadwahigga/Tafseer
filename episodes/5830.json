@@ -1,0 +1,60 @@
+{
+  "id": 5830,
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayahs": "82:1",
+  "ayah_text_ar": " إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:1, retrieved 2026-12-12.",
+  "translation_en": "When the sky breaks apart",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا السماء انفطرت | تفسير الإنفطار (1)",
+  "title_en": "When the sky splits | Tafsir of Al-Infitar (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/82:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 82:1, 82:2, 82:3, 82:4, 82:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "إذا السماء انشقت، واختلَّ نظامها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/82:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 82:1, 82:2, 82:3, 82:4, 82:5, 82:6, 82:7, 82:8, 82:9, 82:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, it splits. ... Are you putting the people to trial O Mu ... has only been mentioned by An"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا السماء انشقت واختل نظامها",
+      "en": "When the sky splits and its order breaks down",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انفطرت أي انشقت، كقوله: السماء منفطر به",
+      "en": "Ibn Kathir: split apart, as He said: the sky will break apart from it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي النسائي: أفتان أنت يا معاذ؟ أين كنت عن سبح اسم ربك الأعلى والضحى وإذا السماء انفطرت؟",
+      "en": "In an-Nasa'i: are you putting people to trial, Mu'adh? Why not recite al-A'la, ad-Duha and al-Infitar?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

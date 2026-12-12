@@ -1,0 +1,60 @@
+{
+  "id": 5813,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:13",
+  "ayah_text_ar": "وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:13, retrieved 2026-12-12.",
+  "translation_en": "And when Paradise is brought near,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا الجنة أزلفت | تفسير التكوير (13)",
+  "title_en": "Paradise brought near | Tafsir of At-Takwir (13)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/81:13/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا الجنة دار النعيم قُرِّبت من أهلها المتقين ... وإذا النار أوقدت فأضرِمت"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:13/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means it will be brought near to its inhabitants."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا الجنة دار النعيم قربت من أهلها المتقين",
+      "en": "When Paradise, the home of bliss, is brought near to its God fearing people",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الضحاك وأبو مالك وقتادة والربيع بن خثيم: قربت إلى أهلها",
+      "en": "Ibn Kathir: ad-Dahhak, Abu Malik, Qatadah and ar-Rabi ibn Khuthaym said: brought near to its people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا النار أوقدت فأضرمت",
+      "en": "And when the Fire is kindled and blazing",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

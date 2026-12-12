@@ -1,0 +1,60 @@
+{
+  "id": 5803,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:3",
+  "ayah_text_ar": "وَإِذَا ٱلْجِبَالُ سُيِّرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:3, retrieved 2026-12-12.",
+  "translation_en": "And when the mountains are removed",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا الجبال سيرت | تفسير التكوير (3)",
+  "title_en": "Mountains moved away | Tafsir of At-Takwir (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "صارت كثيبا مهيلا، ثم صارت كالعهن المنفوش، ثم تغيرت وصارت هباء منبثا، وسيرت عن أماكنها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "they will not remain in their places and they will be destroyed. Then the earth will be left as a flat, level plain. ... And when the mountains are made to pass away"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "صارت كثيبا مهيلا، ثم كالعهن المنفوش، ثم هباء منبثا، وسيرت عن أماكنها",
+      "en": "They become heaps of sand, then like carded wool, then scattered dust, and are moved from their places",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: زالت عن أماكنها ونسفت، فبقيت الأرض قاعا صفصفا",
+      "en": "Ibn Kathir: they leave their places and are destroyed, and the earth is left a level plain",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإذا الجبال سيرت عن وجه الأرض فصارت هباء منبثا",
+      "en": "When the mountains are moved from the face of the earth and become scattered dust",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

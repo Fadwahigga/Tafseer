@@ -1,0 +1,60 @@
+{
+  "id": 5831,
+  "surah": 82,
+  "surah_name_ar": "الإنفطار",
+  "surah_name_en": "Al-Infitar",
+  "ayahs": "82:2",
+  "ayah_text_ar": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 82:2, retrieved 2026-12-12.",
+  "translation_en": "And when the stars fall, scattering,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا الكواكب انتثرت | تفسير الإنفطار (2)",
+  "title_en": "When the stars scatter | Tafsir of Al-Infitar (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/82:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 82:1, 82:2, 82:3, 82:4, 82:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا الكواكب تساقطت ... حينئذ تعلم كلُّ نفس جميع أعمالها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/82:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 82:1, 82:2, 82:3, 82:4, 82:5, 82:6, 82:7, 82:8, 82:9, 82:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "And when the stars Intatharat.) meaning, fallen."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا الكواكب تساقطت",
+      "en": "And when the stars fall down",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انتثرت أي تساقطت",
+      "en": "Ibn Kathir: scattered, that is, fallen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حينئذ تعلم كل نفس جميع أعمالها",
+      "en": "Then every soul will know all its deeds",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

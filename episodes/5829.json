@@ -1,0 +1,60 @@
+{
+  "id": 5829,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:29",
+  "ayah_text_ar": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:29, retrieved 2026-12-12.",
+  "translation_en": "And you do not will except that Allāh wills - Lord of the worlds.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما تشاؤون إلا أن يشاء الله | تفسير التكوير (29)",
+  "title_en": "Only if Allah wills | Tafsir of At-Takwir (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: فمشيئته نافذة، لا يمكن أن تعارض أو تمانع. ... رد على فرقتي القدرية النفاة، والقدرية المجبرة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:15, 81:16, 81:17, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means that the will is not left to you all ... rather, all of this is according to the will of Allah the Exalted ... And you cannot will unless (it be) that Allah wills"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "مشيئته نافذة لا تعارض ولا تمانع، وفي الآية رد على نفاة القدر والمجبرة",
+      "en": "His will prevails and cannot be opposed; the ayah refutes both those who deny decree and the fatalists",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليست المشيئة موكولة إليكم، بل ذلك كله تابع لمشيئة الله رب العالمين",
+      "en": "Ibn Kathir: the will is not left to you; all of it follows the will of Allah, Lord of the worlds",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وما تشاؤون الاستقامة ولا تقدرون عليها إلا بمشيئة الله",
+      "en": "You do not will to go straight, nor can you, except by Allah's will",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

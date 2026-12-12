@@ -1,0 +1,60 @@
+{
+  "id": 5817,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:17",
+  "ayah_text_ar": "وَٱلَّيْلِ إِذَا عَسْعَسَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:17, retrieved 2026-12-12.",
+  "translation_en": "And by the night as it closes in",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والليل إذا عسعس | تفسير التكوير (17)",
+  "title_en": "The night as it comes | Tafsir of At-Takwir (17)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/81:17/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 81:16, 81:17, 81:18, 81:19, 81:20, 81:21",
+      "retrieved": "2026-12-12",
+      "excerpt": "والليل إذا أقبل بظلامه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:17/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:15, 81:16, 81:17, 81:18, 81:19, 81:20, 81:21, 81:22, 81:23, 81:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "It means its darkening. ... This means when it goes away. ... is when it approaches ... Therefore, it is correct that the intent could be both of them"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأقسم بالليل إذا أقبل بظلامه",
+      "en": "He swore by the night as it advances with its darkness",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: أظلم، وعن ابن عباس: أدبر، والأظهر عند ابن كثير: إذا أقبل",
+      "en": "Ibn Kathir: Mujahid said: grows dark; from Ibn Abbas: departs; Ibn Kathir held approaching more apparent",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقيل: يطلق على الإقبال والإدبار، فيصح إرادتهما",
+      "en": "It is said the word covers both coming and going, so both may be meant",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
