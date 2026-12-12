@@ -1,0 +1,60 @@
+{
+  "id": 6068,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:10",
+  "ayah_text_ar": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:10, retrieved 2026-12-12.",
+  "translation_en": "We will ease him toward difficulty.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسنيسره للعسرى | تفسير الليل (10)",
+  "title_en": "Eased toward hardship | Tafsir of Al-Layl (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/92:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 92:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: للحالة العسرة، والخصال الذميمة، بأن يكون ميسرًا للشر أينما كان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:1, 92:2, 92:3, 92:4, 92:5, 92:6, 92:7, 92:8, 92:9, 92:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "proving that Allah rewards those who intend good with success, while whoever intends evil is abandoned, and all of this is in accordance with a preordained decree. ... So whoever is from the people of happiness, then he will work deeds for happiness, and whoever is from the people of misery, then he will work deeds for misery."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "للحالة العسرة والخصال الذميمة، ميسرا للشر أينما كان",
+      "en": "To the hard state and blameworthy traits, eased to evil wherever he is",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الله يجازي من قصد الخير بالتوفيق، ومن قصد الشر بالخذلان، وكل ذلك بقدر",
+      "en": "Ibn Kathir: Allah rewards whoever intends good with success and abandons whoever intends evil, all by decree",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال لعمر: من كان من أهل السعادة عمل للسعادة، ومن كان من أهل الشقاء عمل للشقاء",
+      "en": "He told Umar: whoever is of the people of happiness works for it, and whoever is of misery works for misery",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

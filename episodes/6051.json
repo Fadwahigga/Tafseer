@@ -1,0 +1,60 @@
+{
+  "id": 6051,
+  "surah": 91,
+  "surah_name_ar": "الشمس",
+  "surah_name_en": "Ash-Shams",
+  "ayahs": "91:8",
+  "ayah_text_ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 91:8, retrieved 2026-12-12.",
+  "translation_en": "And inspired it [with discernment of] its wickedness and its righteousness,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فألهمها فجورها وتقواها | تفسير الشمس (8)",
+  "title_en": "Shown its wickedness and piety | Tafsir of Ash-Shams (8)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/91:8/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "فبيَّن لها طريق الشر وطريق الخير"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/91:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "He explained the good and the evil to it (the soul). ... He made its Fujur and its Taqwa inside of it. ... Whoever Allah created for one of the two positions ... Ahmad and Muslim both recorded this Hadith."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فبين لها طريق الشر وطريق الخير",
+      "en": "He showed it the path of evil and the path of good",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: بين لها الخير والشر، وقال ابن زيد: جعل فيها فجورها وتقواها",
+      "en": "Ibn Kathir: Ibn Abbas said: He made clear to it good and evil; Ibn Zayd said: He placed its wickedness and piety within it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: من خلقه الله لإحدى المنزلتين يهيئه لها، وتصديقه هذه الآية",
+      "en": "In Muslim: whoever Allah created for one of the two abodes, He prepares him for it, and this ayah confirms it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6054,
+  "surah": 91,
+  "surah_name_ar": "الشمس",
+  "surah_name_en": "Ash-Shams",
+  "ayahs": "91:11",
+  "ayah_text_ar": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 91:11, retrieved 2026-12-12.",
+  "translation_en": "Thamūd denied [their prophet] by reason of their transgression,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كذبت ثمود بطغواها | تفسير الشمس (11)",
+  "title_en": "Thamud denied in their tyranny | Tafsir of Ash-Shams (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/91:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 91:11",
+      "retrieved": "2026-12-12",
+      "excerpt": "كذَّبت ثمود نبيها ببلوغها الغاية في العصيان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/91:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 91:11, 91:12, 91:13, 91:14, 91:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "Thamud rejected their Messenger because of the injustice and transgression they practiced. This was said by Mujahid, Qatadah and others. ... this resulted in a rejection in their hearts for the guidance and conviction their Messenger came to them with."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كذبت ثمود نبيها ببلوغها الغاية في العصيان",
+      "en": "Thamud denied their prophet, having reached the limit of disobedience",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذبوا رسولهم بسبب ما كانوا عليه من الطغيان والبغي، قاله مجاهد وقتادة",
+      "en": "Ibn Kathir: they denied their messenger because of their injustice and transgression, as Mujahid and Qatadah said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فأعقبهم ذلك تكذيبا في قلوبهم بما جاءهم به رسولهم",
+      "en": "This brought rejection in their hearts of what their messenger brought",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

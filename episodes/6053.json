@@ -1,0 +1,60 @@
+{
+  "id": 6053,
+  "surah": 91,
+  "surah_name_ar": "الشمس",
+  "surah_name_en": "Ash-Shams",
+  "ayahs": "91:10",
+  "ayah_text_ar": "وَقَدْ خَابَ مَن دَسَّىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 91:10, retrieved 2026-12-12.",
+  "translation_en": "And he has failed who instills it [with corruption].",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وقد خاب من دساها | تفسير الشمس (10)",
+  "title_en": "Failure for who buries it | Tafsir of Ash-Shams (10)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/91:10/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: أخفى نفسه الكريمة، التي ليست حقيقة بقمعها وإخفائها، بالتدنس بالرذائل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/91:10/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means that he makes it dull, and he disregards it by neglecting to allow it to receive guidance. ... It also could mean that he is indeed successful whose soul Allah purifies, and he has failed whose soul Allah corrupts."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أخفى نفسه الكريمة بالتدنس بالرذائل، والدنو من العيوب، واقتراف الذنوب",
+      "en": "He buried his noble soul by staining it with vices, nearing faults and committing sins",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أخملها ووضع منها بخذلانه إياها عن الهدى",
+      "en": "Ibn Kathir: he makes it dull and disregards it, keeping it from guidance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ويحتمل: أفلح من زكى الله نفسه، وخاب من دسى الله نفسه، كما روي عن ابن عباس",
+      "en": "It may also mean: succeeded he whose soul Allah purifies, failed he whose soul Allah corrupts, as reported from Ibn Abbas",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6067,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:9",
+  "ayah_text_ar": "وَكَذَّبَ بِٱلْحُسْنَىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:9, retrieved 2026-12-12.",
+  "translation_en": "And denies the best [reward],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وكذب بالحسنى | تفسير الليل (9)",
+  "title_en": "Denies the best | Tafsir of Al-Layl (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/92:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 92:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأما مَن بخل بماله واستغنى عن جزاء ربه ... فسنُيَسِّر له أسباب الشقاء"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:1, 92:2, 92:3, 92:4, 92:5, 92:6, 92:7, 92:8, 92:9, 92:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "the recompense in the abode of the Hereafter."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بخل بماله، واستغنى عن جزاء ربه، وكذب بالحسنى",
+      "en": "He was stingy with his wealth, felt no need of his Lord's reward, and denied the best",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كذب بالجزاء في الدار الآخرة",
+      "en": "Ibn Kathir: he denies the recompense in the abode of the Hereafter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فسييسر له أسباب الشقاء",
+      "en": "So the means of misery will be made easy for him",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

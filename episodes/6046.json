@@ -1,0 +1,60 @@
+{
+  "id": 6046,
+  "surah": 91,
+  "surah_name_ar": "الشمس",
+  "surah_name_en": "Ash-Shams",
+  "ayahs": "91:3",
+  "ayah_text_ar": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 91:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] the day when it displays it",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والنهار إذا جلاها | تفسير الشمس (3)",
+  "title_en": "The day as it reveals | Tafsir of Ash-Shams (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/91:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبالنهار إذا جلَّى الظلمة وكشفها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/91:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "When it illuminates. ... This is similar to Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبالنهار إذا جلى الظلمة وكشفها",
+      "en": "And by the day when it clears away the darkness",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد: إذا أضاء",
+      "en": "Ibn Kathir: Mujahid said: when it shines",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهو كقوله: والنهار إذا تجلى",
+      "en": "It is like His saying: by the day when it appears",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

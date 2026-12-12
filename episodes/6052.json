@@ -1,0 +1,60 @@
+{
+  "id": 6052,
+  "surah": 91,
+  "surah_name_ar": "الشمس",
+  "surah_name_en": "Ash-Shams",
+  "ayahs": "91:9",
+  "ayah_text_ar": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 91:9, retrieved 2026-12-12.",
+  "translation_en": "He has succeeded who purifies it,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قد أفلح من زكاها | تفسير الشمس (9)",
+  "title_en": "Success for who purifies it | Tafsir of Ash-Shams (9)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/91:9/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 91:9",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: طهر نفسه من الذنوب، ونقاها من العيوب، ورقاها بطاعة الله، وعلاها بالعلم النافع والعمل الصالح."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/91:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 91:1, 91:2, 91:3, 91:4, 91:5, 91:6, 91:7, 91:8, 91:9, 91:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "He cleanses it from the lowly and despicable characteristics. ... O Allah! Give my soul its good and purify it, for You are the best to purify it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "طهر نفسه من الذنوب، ونقاها من العيوب، ورقاها بطاعة الله والعلم النافع والعمل الصالح",
+      "en": "He cleansed himself of sins, cleared it of faults, and raised it by obedience, useful knowledge and good deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: طهرها من الأخلاق الدنيئة الرذيلة",
+      "en": "Ibn Kathir: Qatadah said: he cleanses it from lowly, despicable traits",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم من دعائه: اللهم آت نفسي تقواها، وزكها أنت خير من زكاها",
+      "en": "In Muslim, from his supplication: O Allah, give my soul its piety and purify it, You are the best to purify it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

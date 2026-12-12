@@ -1,0 +1,60 @@
+{
+  "id": 6061,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:3",
+  "ayah_text_ar": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] He who created the male and female,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما خلق الذكر والأنثى | تفسير الليل (3)",
+  "title_en": "Who created male and female | Tafsir of Al-Layl (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/92:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 92:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "كان إقسامًا بنفسه الكريمة الموصوفة، بأنه خالق الذكور والإناث ... كان قسمًا بخلقه للذكر والأنثى ... أن خلق من كل صنف من الحيوانات التي يريد بقاءها ذكرًا وأنثى، ليبقى النوع ولا يضمحل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:1, 92:2, 92:3, 92:4, 92:5, 92:6, 92:7, 92:8, 92:9, 92:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "And We have created you in pairs."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إما قسم بنفسه خالق الذكور والإناث، وإما بخلقه للذكر والأنثى",
+      "en": "Either an oath by Himself, Creator of males and females, or by His creating of male and female",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومن حكمته أن خلق من كل صنف ذكرا وأنثى ليبقى النوع ولا يضمحل",
+      "en": "In His wisdom He made every kind male and female so the species lasts and does not fade",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كقوله: وخلقناكم أزواجا",
+      "en": "Ibn Kathir: as He said: We created you in pairs",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

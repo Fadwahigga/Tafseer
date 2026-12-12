@@ -1,0 +1,60 @@
+{
+  "id": 6060,
+  "surah": 92,
+  "surah_name_ar": "الليل",
+  "surah_name_en": "Al-Layl",
+  "ayahs": "92:2",
+  "ayah_text_ar": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 92:2, retrieved 2026-12-12.",
+  "translation_en": "And [by] the day when it appears",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والنهار إذا تجلى | تفسير الليل (2)",
+  "title_en": "The day as it shines | Tafsir of Al-Layl (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/92:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 92:1, 92:2, 92:3, 92:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبالنهار إذا انكشف عن ظلام الليل بضيائه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/92:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 92:1, 92:2, 92:3, 92:4, 92:5, 92:6, 92:7, 92:8, 92:9, 92:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "with its light and its radiance. ... And just as these things that are being sworn by are opposites, likewise that which this swearing is about are opposing things."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وبالنهار إذا انكشف عن ظلام الليل بضيائه",
+      "en": "And by the day when it breaks through the night's darkness with its light",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بضيائه وإشراقه",
+      "en": "Ibn Kathir: with its light and radiance",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وكما أن المقسم به متضاد، فالمقسم عليه متضاد أيضا",
+      "en": "Just as the things sworn by are opposites, so is what the oath is about",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
