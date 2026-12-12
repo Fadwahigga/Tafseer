@@ -1,0 +1,60 @@
+{
+  "id": 6218,
+  "surah": 111,
+  "surah_name_ar": "المسد",
+  "surah_name_en": "Al-Masad",
+  "ayahs": "111:2",
+  "ayah_text_ar": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 111:2, retrieved 2026-12-12.",
+  "translation_en": "His wealth will not avail him or that which he gained.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ما أغنى عنه ماله وما كسب | تفسير المسد (2)",
+  "title_en": "His wealth did not avail | Tafsir of Al-Masad (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/111:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 111:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي كان عنده وأطغاه، ولا ما كسبه فلم يرد عنه شيئًا من عذاب الله إذ نزل به"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/111:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 111:1, 111:2, 111:3, 111:4, 111:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "Kasab means his children. ... Al-Hasan and Ibn Sirin."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ماله الذي أطغاه وما كسبه لم يرد عنه شيئا من عذاب الله",
+      "en": "The wealth that made him insolent and what he earned did not ward off any of Allah's punishment",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس وغيره: ما كسب ولده",
+      "en": "Ibn Kathir: Ibn Abbas and others said: what he earned means his children",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وروي نحوه عن عائشة ومجاهد وعطاء والحسن وابن سيرين",
+      "en": "Similar is reported from Aishah, Mujahid, Ata, al-Hasan and Ibn Sirin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

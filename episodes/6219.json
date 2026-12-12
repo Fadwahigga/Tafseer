@@ -1,0 +1,60 @@
+{
+  "id": 6219,
+  "surah": 111,
+  "surah_name_ar": "المسد",
+  "surah_name_en": "Al-Masad",
+  "ayahs": "111:3",
+  "ayah_text_ar": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 111:3, retrieved 2026-12-12.",
+  "translation_en": "He will [enter to] burn in a Fire of [blazing] flame",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "سيصلى نارا ذات لهب | تفسير المسد (3)",
+  "title_en": "A Fire of flames | Tafsir of Al-Masad (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/111:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 111:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "سيدخل نارًا جهنم ذات اللَّهب المشتعل ... هو وامرأته التي كانت تحمل الشوك، فتطرحه في طريق النبي صلى الله عليه وسلم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/111:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 111:1, 111:2, 111:3, 111:4, 111:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "it has flames, evil and severe burning."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "سيدخل نار جهنم ذات اللهب المشتعل",
+      "en": "He will enter the Fire of Hell with its blazing flame",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ذات شرر ولهيب وإحراق شديد",
+      "en": "Ibn Kathir: with flames, sparks and severe burning",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "هو وامرأته التي كانت تحمل الشوك فتطرحه في طريق النبي لأذيته",
+      "en": "He and his wife, who carried thorns and threw them in the Prophet's path to harm him",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

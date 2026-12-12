@@ -1,0 +1,60 @@
+{
+  "id": 6203,
+  "surah": 107,
+  "surah_name_ar": "الماعون",
+  "surah_name_en": "Al-Ma'un",
+  "ayahs": "107:6",
+  "ayah_text_ar": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 107:6, retrieved 2026-12-12.",
+  "translation_en": "Those who make show [of their deeds]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الذين هم يراءون | تفسير الماعون (6)",
+  "title_en": "Those who show off | Tafsir of Al-Ma'un (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/107:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 107:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي يعملون الأعمال لأجل رئاء الناس."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/107:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 107:1, 107:2, 107:3, 107:4, 107:5, 107:6, 107:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "Whoever tries to make the people hear of his deed, Allah, the One Who hears His creation, will hear it and make him despised and degraded. ... whoever does a deed solely for Allah, but the people come to know about it, and he is pleased with that, then this is not considered showing off."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يعملون الأعمال لأجل رئاء الناس",
+      "en": "They do deeds to be seen by people",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في الحديث: من سمع الناس بعمله سمع الله به سامع خلقه وحقره وصغره",
+      "en": "Ibn Kathir: in the hadith: whoever parades his deeds to people, Allah makes it heard by His creation and humbles him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ومن عمل لله خالصا فعلم الناس به فسره ذلك فليس برياء",
+      "en": "Whoever acts purely for Allah and people come to know and he is glad, that is not showing off",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

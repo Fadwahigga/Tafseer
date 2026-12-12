@@ -1,0 +1,60 @@
+{
+  "id": 6201,
+  "surah": 107,
+  "surah_name_ar": "الماعون",
+  "surah_name_en": "Al-Ma'un",
+  "ayahs": "107:4",
+  "ayah_text_ar": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 107:4, retrieved 2026-12-12.",
+  "translation_en": "So woe to those who pray",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فويل للمصلين | تفسير الماعون (4)",
+  "title_en": "Woe to those who pray | Tafsir of Al-Ma'un (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/107:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 107:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: الملتزمون لإقامة الصلاة، ولكنهم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/107:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 107:1, 107:2, 107:3, 107:4, 107:5, 107:6, 107:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means the hypocrites who pray in public but do not pray in private. ... They are those people who pray and adhere to the prayer, yet they are mindless of it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الملتزمون لإقامة الصلاة، ولكنهم عنها ساهون",
+      "en": "Those who keep to prayer, yet are heedless of it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: هم المنافقون يصلون في العلانية ولا يصلون في السر",
+      "en": "Ibn Kathir: Ibn Abbas said: the hypocrites, who pray in public but not in private",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "يصلون ويلتزمون الصلاة، ثم هم عنها لاهون",
+      "en": "They pray and keep to it, yet are mindless of it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,67 @@
+{
+  "id": 6205,
+  "surah": 108,
+  "surah_name_ar": "الكوثر",
+  "surah_name_en": "Al-Kawthar",
+  "ayahs": "108:1",
+  "ayah_text_ar": " إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 108:1, retrieved 2026-12-12.",
+  "translation_en": "Indeed, We have granted you, [O Muḥammad], al-Kawthar.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إنا أعطيناك الكوثر | تفسير الكوثر (1)",
+  "title_en": "We gave you al-Kawthar | Tafsir of Al-Kawthar (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/108:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 108:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: الخير الكثير، والفضل الغزير ... ومن الحوض طوله شهر، وعرضه شهر، ماؤه أشد بياضًا من اللبن، وأحلى من العسل"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/108:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 108:1, 108:2, 108:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "Verily, it is a river that my Lord, the Mighty and Majestic, has promised me and it has abundant goodness. It is a pond where my Ummah will be brought to on the Day of Judgement. ... Al-Kawthar is the abundant goodness. ... The river which is in Paradise is part of the goodness which Allah gave him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الكوثر: الخير الكثير والفضل الغزير",
+      "en": "Al-Kawthar: abundant good and plentiful favour",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ومنه الحوض: طوله شهر وعرضه شهر، ماؤه أشد بياضا من اللبن وأحلى من العسل",
+      "en": "Including the Pool, a month long and a month wide, its water whiter than milk and sweeter than honey",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: في مسلم: نهر وعدنيه ربي، عليه خير كثير، هو حوض ترد عليه أمتي",
+      "en": "Ibn Kathir: in Muslim: a river my Lord promised me, with abundant good, a pool my nation will come to",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: الكوثر الخير الكثير، وقال سعيد بن جبير: النهر من الخير الذي أعطاه",
+      "en": "Ibn Abbas said: al-Kawthar is abundant good; Sa'id ibn Jubayr said: the river is part of that good",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

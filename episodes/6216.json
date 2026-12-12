@@ -1,0 +1,67 @@
+{
+  "id": 6216,
+  "surah": 110,
+  "surah_name_ar": "النصر",
+  "surah_name_en": "An-Nasr",
+  "ayahs": "110:3",
+  "ayah_text_ar": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 110:3, retrieved 2026-12-12.",
+  "translation_en": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فسبح بحمد ربك واستغفره | تفسير النصر (3)",
+  "title_en": "Glorify and seek forgiveness | Tafsir of An-Nasr (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/110:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 110:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "فأمر رسوله أن يشكر ربه على ذلك، ويسبح بحمده ويستغفره ... وقد عهد أن الأمور الفاضلة تختم بالاستغفار، كالصلاة والحج ... إشارة إلى أن أجله قد انتهى، فليستعد ويتهيأ للقاء ربه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/110:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 110:1, 110:2, 110:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "Glory to You, O Allah, our Lord, and praise be to You. O Allah, forgive me. ... He did this as his interpretation of the Qur ... My death has been announced to me. ... And indeed he died during that year."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أمره أن يشكر ربه على النصر والفتح، ويسبح بحمده ويستغفره",
+      "en": "He commanded him to thank his Lord for the help and conquest, glorify Him with praise and seek forgiveness",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "والأعمال الفاضلة تختم بالاستغفار، ففيه إشارة إلى قرب أجله ليستعد للقاء ربه",
+      "en": "Noble deeds end with seeking forgiveness, so it signals his end drawing near, to prepare to meet his Lord",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: كان يكثر في ركوعه وسجوده: سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي، يتأول القرآن",
+      "en": "Ibn Kathir: he often said in bowing and prostration: glory to You, O Allah our Lord, with Your praise; O Allah forgive me, acting on the Quran",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وعند أحمد: لما نزلت قال: نعيت إلي نفسي، فمات في تلك السنة",
+      "en": "In Ahmad: when it came down he said: my death has been announced to me; he died that year",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

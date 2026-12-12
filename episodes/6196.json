@@ -1,0 +1,60 @@
+{
+  "id": 6196,
+  "surah": 106,
+  "surah_name_ar": "قريش",
+  "surah_name_en": "Quraysh",
+  "ayahs": "106:3",
+  "ayah_text_ar": "فَلْيَعْبُدُوا۟ رَبَّ هَـٰذَا ٱلْبَيْتِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 106:3, retrieved 2026-12-12.",
+  "translation_en": "Let them worship the Lord of this House,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فليعبدوا رب هذا البيت | تفسير قريش (3)",
+  "title_en": "Worship the Lord of this House | Tafsir of Quraysh (3)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/106:3/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 106:3",
+      "retrieved": "2026-12-12",
+      "excerpt": "فأهلك الله من أرادهم بسوء، وعظم أمر الحرم وأهله في قلوب العرب ... ولهذا أمرهم الله بالشكر ... أي: ليوحدوه ويخلصوا له العبادة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/106:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 106:1, 106:2, 106:3, 106:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "then let them single Him out for worship, just as He has given them a safe sanctuary and a Sacred House."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أهلك الله من أرادهم بسوء، وعظم أمر الحرم وأهله في قلوب العرب",
+      "en": "Allah destroyed whoever meant them harm and made the sanctuary and its people great in Arab hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ولهذا أمرهم بالشكر: ليوحدوه ويخلصوا له العبادة",
+      "en": "So He commanded them to give thanks: to single Him out and worship Him sincerely",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فليفردوه بالعبادة كما جعل لهم حرما آمنا وبيتا محرما",
+      "en": "Ibn Kathir: let them worship Him alone, as He gave them a safe sanctuary and a Sacred House",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

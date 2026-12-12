@@ -1,0 +1,60 @@
+{
+  "id": 6211,
+  "surah": 109,
+  "surah_name_ar": "الكافرون",
+  "surah_name_en": "Al-Kafirun",
+  "ayahs": "109:4",
+  "ayah_text_ar": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 109:4, retrieved 2026-12-12.",
+  "translation_en": "Nor will I be a worshipper of what you worship.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا أنا عابد ما عبدتم | تفسير الكافرون (4)",
+  "title_en": "Nor will I worship what you worship | Tafsir of Al-Kafirun (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/109:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 109:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولا أنا عابد ما عبدتم من الأصنام والآلهة الباطلة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/109:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 109:1, 109:2, 109:3, 109:4, 109:5, 109:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "I do not worship according to your worship, which means that I do not go along with it or follow it. ... I only worship Allah in the manner in which He loves and is pleased with."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا أنا عابد ما عبدتم من الأصنام والآلهة الباطلة",
+      "en": "Nor will I worship the idols and false gods you worship",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا أعبد عبادتكم، أي لا أسلكها ولا أقتدي بها",
+      "en": "Ibn Kathir: I do not worship in your way; I neither follow it nor copy it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وإنما أعبد الله على الوجه الذي يحبه ويرضاه",
+      "en": "I worship Allah only in the way He loves and is pleased with",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

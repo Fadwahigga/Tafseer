@@ -1,0 +1,60 @@
+{
+  "id": 6220,
+  "surah": 111,
+  "surah_name_ar": "المسد",
+  "surah_name_en": "Al-Masad",
+  "ayahs": "111:4",
+  "ayah_text_ar": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 111:4, retrieved 2026-12-12.",
+  "translation_en": "And his wife [as well] - the carrier of firewood.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وامرأته حمالة الحطب | تفسير المسد (4)",
+  "title_en": "His wife, the wood carrier | Tafsir of Al-Masad (4)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/111:4/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 111:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "وكانت أيضًا شديدة الأذية لرسول الله صلى الله عليه وسلم، تتعاون هي وزوجها على الإثم والعدوان"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/111:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 111:1, 111:2, 111:3, 111:4, 111:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "she was the sister of Abu Sufyan. ... She was supportive of her husband in his disbelief, rejection and obstinacy. ... she will carry the firewood and throw it upon her husband to increase that which he is in"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "كانت شديدة الأذية لرسول الله، تتعاون هي وزوجها على الإثم والعدوان",
+      "en": "She was harsh in harming the Messenger, joining her husband in sin and aggression",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي أم جميل أخت أبي سفيان، كانت عونا لزوجها على كفره وعناده",
+      "en": "Ibn Kathir: she was Umm Jamil, sister of Abu Sufyan, who backed her husband in his disbelief and stubbornness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فتحمل الحطب يوم القيامة فتلقيه على زوجها ليزداد عذابه",
+      "en": "She will carry firewood and throw it on her husband to add to his torment",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

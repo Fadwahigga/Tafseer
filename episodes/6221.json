@@ -1,0 +1,60 @@
+{
+  "id": 6221,
+  "surah": 111,
+  "surah_name_ar": "المسد",
+  "surah_name_en": "Al-Masad",
+  "ayahs": "111:5",
+  "ayah_text_ar": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 111:5, retrieved 2026-12-12.",
+  "translation_en": "Around her neck is a rope of [twisted] fiber.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في جيدها حبل من مسد | تفسير المسد (5)",
+  "title_en": "A rope of palm fibre | Tafsir of Al-Masad (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/111:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 111:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "وتجمع على ظهرها من الأوزار بمنزلة من يجمع حطبًا ... حبلًا { مِنْ مَسَدٍ } أي: من ليف ... فإن الله أنزل هذه السورة، وأبو لهب وامرأته لم يهلكا ... ومن لازم ذلك أنهما لا يسلمان، فوقع كما أخبر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/111:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 111:1, 111:2, 111:3, 111:4, 111:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "From the palm fiber of the Fire."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "تجمع على ظهرها الأوزار كمن يجمع حطبا، في عنقها حبل من ليف",
+      "en": "She gathers sins on her back like one gathering firewood, with a rope of fibre on her neck",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد وعروة: من مسد النار",
+      "en": "Ibn Kathir: Mujahid and Urwah said: of the palm fibre of the Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفيها آية باهرة: نزلت وهما حيان، وأخبرت أنهما يعذبان ولا يسلمان، فوقع كما أخبر",
+      "en": "A dazzling sign: it came down while both lived, saying they would be punished and not accept Islam, and so it happened",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 6212,
+  "surah": 109,
+  "surah_name_ar": "الكافرون",
+  "surah_name_en": "Al-Kafirun",
+  "ayahs": "109:5",
+  "ayah_text_ar": "وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 109:5, retrieved 2026-12-12.",
+  "translation_en": "Nor will you be worshippers of what I worship.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ولا أنتم عابدون ما أعبد | تفسير الكافرون (5)",
+  "title_en": "Nor will you worship what I worship | Tafsir of Al-Kafirun (5)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/109:5/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 109:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "ولا أنتم عابدون مستقبلا ما أعبد. ... وهذه الآية نزلت في أشخاص بأعيانهم من المشركين، قد علم الله أنهم لا يؤمنون أبدًا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/109:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 109:1, 109:2, 109:3, 109:4, 109:5, 109:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "you do not follow the commands of Allah and His Legislation in His worship. Rather, you have invented something out of the promptings of your own souls."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ولا أنتم عابدون في المستقبل ما أعبد",
+      "en": "Nor will you in future worship what I worship",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "نزلت في أشخاص بأعيانهم من المشركين علم الله أنهم لا يؤمنون أبدا",
+      "en": "It came down about particular idolaters Allah knew would never believe",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لا تقتدون بأوامر الله وشرعه، بل اخترعتم شيئا من تلقاء أنفسكم",
+      "en": "Ibn Kathir: you do not follow Allah's commands and law in worship, but invented something from your own whims",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

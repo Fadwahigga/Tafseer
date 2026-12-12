@@ -1,0 +1,60 @@
+{
+  "id": 6195,
+  "surah": 106,
+  "surah_name_ar": "قريش",
+  "surah_name_en": "Quraysh",
+  "ayahs": "106:2",
+  "ayah_text_ar": "إِۦلَـٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 106:2, retrieved 2026-12-12.",
+  "translation_en": "Their accustomed security [in] the caravan of winter and summer -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "رحلة الشتاء والصيف | تفسير قريش (2)",
+  "title_en": "Winter and summer journeys | Tafsir of Quraysh (2)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/106:2/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 106:2",
+      "retrieved": "2026-12-12",
+      "excerpt": "وانتظام رحلتهم في الشتاء لليمن، والصيف للشام، لأجل التجارة والمكاسب."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/106:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 106:1, 106:2, 106:3, 106:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "what they would gather during their journey in the winter to Yemen and in the summer to Ash ... Then they would return to their city in safety during their journeys due to the respect that the people had for them because they were the residents of Allah"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وانتظام رحلتهم في الشتاء لليمن والصيف للشام للتجارة والمكاسب",
+      "en": "And their regular journeys, to Yemen in winter and Sham in summer, for trade and earnings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ما كانوا يألفونه من الرحلة شتاء إلى اليمن وصيفا إلى الشام",
+      "en": "Ibn Kathir: what they were used to of travelling in winter to Yemen and summer to Sham",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "ثم يرجعون إلى بلدهم آمنين، لاحترام الناس لهم لأنهم سكان حرم الله",
+      "en": "Then they returned home safely, respected by people as dwellers of Allah's sanctuary",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

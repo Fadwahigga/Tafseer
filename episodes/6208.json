@@ -1,0 +1,60 @@
+{
+  "id": 6208,
+  "surah": 109,
+  "surah_name_ar": "الكافرون",
+  "surah_name_en": "Al-Kafirun",
+  "ayahs": "109:1",
+  "ayah_text_ar": " قُلْ يَـٰٓأَيُّهَا ٱلْكَـٰفِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 109:1, retrieved 2026-12-12.",
+  "translation_en": "Say, \"O disbelievers,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "قل يا أيها الكافرون | تفسير الكافرون (1)",
+  "title_en": "Say: O disbelievers | Tafsir of Al-Kafirun (1)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/109:1/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 109:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "للذين كفروا بالله ورسوله: يا أيها الكافرون بالله."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/109:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 109:1, 109:2, 109:3, 109:4, 109:5, 109:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "This Surah is the Surah of disavowal from the deeds of the idolators. ... however, this statement is particularly directed towards the disbelievers of the Quraysh. ... in the two Rak ... recited these two Surahs in the two Rak"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قل للذين كفروا بالله ورسوله: يا أيها الكافرون",
+      "en": "Say to those who disbelieve in Allah and His Messenger: O disbelievers",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: سورة البراءة من عمل المشركين، تعم كل كافر وتخص كفار قريش",
+      "en": "Ibn Kathir: the surah of disavowal from the idolaters' deeds, covering every disbeliever and aimed at Quraysh",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي مسلم: قرأ بها وبالإخلاص في ركعتي الطواف وركعتي الفجر",
+      "en": "In Muslim: he recited it with al-Ikhlas in the two rakahs of tawaf and the two before Fajr",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
