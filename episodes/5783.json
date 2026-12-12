@@ -1,0 +1,60 @@
+{
+  "id": 5783,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:25",
+  "ayah_text_ar": "أَنَّا صَبَبْنَا ٱلْمَآءَ صَبًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:25, retrieved 2026-12-12.",
+  "translation_en": "How We poured down water in torrents,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "صببنا الماء صبا | تفسير عبس (25)",
+  "title_en": "Water poured down | Tafsir of 'Abasa (25)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:25/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "فليتدبر الإنسان: كيف خلق الله طعامه الذي هو قوام حياته؟ أنَّا صببنا الماء على الأرض صَبًّا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "We sent it down from the sky to the earth. ... that the bodies can be brought to life after being decayed bones and scattered dust."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فليتدبر الإنسان كيف خلق الله طعامه الذي هو قوام حياته: صببنا الماء على الأرض صبا",
+      "en": "Let man reflect how Allah made his food, the mainstay of his life: We poured water on the earth",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أنزلناه من السماء إلى الأرض",
+      "en": "Ibn Kathir: We sent it down from the sky to the earth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فيه دليل بإحياء النبات على إحياء الأجساد",
+      "en": "In plants coming to life is proof that bodies will come to life",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

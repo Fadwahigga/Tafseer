@@ -1,0 +1,60 @@
+{
+  "id": 5781,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:23",
+  "ayah_text_ar": "كَلَّا لَمَّا يَقْضِ مَآ أَمَرَهُۥ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:23, retrieved 2026-12-12.",
+  "translation_en": "No! He [i.e., man] has not yet accomplished what He commanded him.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "كلا لما يقض ما أمره | تفسير عبس (23)",
+  "title_en": "He has not done what was commanded | Tafsir of 'Abasa (23)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:23/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:18, 80:19, 80:20, 80:21, 80:22, 80:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "ليس الأمر كما يقول الكافر ويفعل، فلم يُؤَدِّ ما أمره الله به من الإيمان والعمل بطاعته."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah is saying that man has not fulfilled for his Lord the obligations that were imposed upon him. ... He has not done it (resurrected them) as of yet, until the time period has expired"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ليس الأمر كما يقول الكافر ويفعل، فلم يؤد ما أمره الله به من الإيمان والعمل",
+      "en": "It is not as the disbeliever says and does; he has not done what Allah commanded of faith and deeds",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن جرير: لم يؤد لربه الفرائض التي عليه",
+      "en": "Ibn Kathir: Ibn Jarir said: he has not fulfilled the obligations upon him to his Lord",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والذي يظهر لابن كثير: لم يبعثه بعد حتى تنقضي المدة",
+      "en": "What seemed apparent to Ibn Kathir: He has not yet raised him, until the term ends",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

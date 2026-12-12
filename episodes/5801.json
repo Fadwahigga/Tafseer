@@ -1,0 +1,60 @@
+{
+  "id": 5801,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:1",
+  "ayah_text_ar": " إِذَا ٱلشَّمْسُ كُوِّرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:1, retrieved 2026-12-12.",
+  "translation_en": "When the sun is wrapped up [in darkness]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "إذا الشمس كورت | تفسير التكوير (1)",
+  "title_en": "When the sun is wound up | Tafsir of At-Takwir (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/81:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 81:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "تكور الشمس أي: تجمع وتلف، ويخسف القمر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means it will be darkened. ... Its light will go away. ... means to gather one part of something with another part of it ... The sun and the moon will be rolled up on the Day of Judgement."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "إذا كان يوم القيامة تكور الشمس، أي تجمع وتلف، ويخسف القمر",
+      "en": "On the Day of Resurrection the sun is wound up, gathered and folded, and the moon is eclipsed",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: أظلمت، وقال قتادة: ذهب ضوؤها، والتكوير جمع بعض الشيء إلى بعض",
+      "en": "Ibn Kathir: from Ibn Abbas: darkened; Qatadah: its light gone; takwir is folding one part onto another",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي البخاري: الشمس والقمر يكوران يوم القيامة",
+      "en": "In al-Bukhari: the sun and moon will be wound up on the Day of Resurrection",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

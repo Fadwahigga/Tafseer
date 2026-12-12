@@ -1,0 +1,60 @@
+{
+  "id": 5798,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:40",
+  "ayah_text_ar": "وَوُجُوهٌ يَوْمَئِذٍ عَلَيْهَا غَبَرَةٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:40, retrieved 2026-12-12.",
+  "translation_en": "And [other] faces, that Day, will have upon them dust.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "عليها غبرة | تفسير عبس (40)",
+  "title_en": "Dust on faces | Tafsir of 'Abasa (40)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:40/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:39, 80:40",
+      "retrieved": "2026-12-12",
+      "excerpt": "ووجوه أهل الجحيم مظلمة مسودَّة، تغشاها ذلَّة."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:40/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:42",
+      "retrieved": "2026-12-12",
+      "excerpt": "they will be overcome and covered with Qatarah, which is darkness. ... And other faces that Day will be dust"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ووجوه أهل الجحيم مظلمة مسودة تغشاها ذلة",
+      "en": "The faces of the people of Hell are dark and blackened, covered by humiliation",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يعلوها ويغشاها قترة، أي سواد",
+      "en": "Ibn Kathir: overcome and covered by qatarah, that is, darkness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وجوه عليها غبرة",
+      "en": "Faces covered with dust",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5802,
+  "surah": 81,
+  "surah_name_ar": "التكوير",
+  "surah_name_en": "At-Takwir",
+  "ayahs": "81:2",
+  "ayah_text_ar": "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 81:2, retrieved 2026-12-12.",
+  "translation_en": "And when the stars fall, dispersing,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا النجوم انكدرت | تفسير التكوير (2)",
+  "title_en": "When the stars fall | Tafsir of At-Takwir (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/81:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا النجوم تناثرت، فذهب نورها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/81:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 81:1, 81:2, 81:3, 81:4, 81:5, 81:6, 81:7, 81:8, 81:9, 81:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, when they are scattered. ... which means to be poured out. ... Whoever wishes to look at the Day of Judgement as if he is seeing it with his own eyes, then let him read"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا النجوم تناثرت فذهب نورها",
+      "en": "And when the stars scatter and their light is gone",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انتثرت، كقوله: وإذا الكواكب انتثرت، وأصل الانكدار الانصباب",
+      "en": "Ibn Kathir: scattered, as in: and when the stars are scattered; the root of inkidar is pouring out",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي حديث أحمد والترمذي: من سره أن ينظر إلى يوم القيامة فليقرأ: إذا الشمس كورت",
+      "en": "In Ahmad and at-Tirmidhi: whoever would like to see the Day of Resurrection, let him read: when the sun is wound up",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

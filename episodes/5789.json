@@ -1,0 +1,60 @@
+{
+  "id": 5789,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:31",
+  "ayah_text_ar": "وَفَـٰكِهَةً وَأَبًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:31, retrieved 2026-12-12.",
+  "translation_en": "And fruit and grass -",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وفاكهة وأبا | تفسير عبس (31)",
+  "title_en": "Fruit and grass | Tafsir of 'Abasa (31)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:31/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وثمارًا وكلأ تَنْعَمون بها أنتم وأنعامكم."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:31/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "is everything that is eaten ripe, and Al ... is what the earth grows that is eaten by grazing animals and not people. ... We already know what Al ... this is something over burdensome ... This report has an authentic chain of narration."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وثمارا وكلأ تنعمون بها أنتم وأنعامكم",
+      "en": "And fruits and pasture that you and your livestock enjoy",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: الفاكهة ما أكل رطبا، والأب ما أنبتت الأرض مما تأكله الدواب لا الناس",
+      "en": "Ibn Kathir: from Ibn Abbas: fruit is what is eaten fresh; abb is what the earth grows for grazing animals, not people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقرأ عمر عبس فقال: عرفنا الفاكهة فما الأب؟ ثم قال: هذا التكلف، بإسناد صحيح",
+      "en": "Umar recited Abasa and said: we know fruit, but what is abb? Then he said: this is over burdensome; with an authentic chain",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

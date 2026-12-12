@@ -1,0 +1,60 @@
+{
+  "id": 5784,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:26",
+  "ayah_text_ar": "ثُمَّ شَقَقْنَا ٱلْأَرْضَ شَقًّا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:26, retrieved 2026-12-12.",
+  "translation_en": "Then We broke open the earth, splitting [it with sprouts],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ثم شققنا الأرض شقا | تفسير عبس (26)",
+  "title_en": "The earth split open | Tafsir of 'Abasa (26)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:26/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم شققناها بما أخرجنا منها من نبات شتى ... أنَّا صببنا الماء على الأرض صَبًّا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:26/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "We cause it (the water) to settle in it (the earth), and it enters into its boundaries, and mingles with the parts of the seeds ... From this the seeds grow, rise up and appear on the surface of the earth"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم شققناها بما أخرجنا منها من نبات شتى",
+      "en": "Then We split it with the varied plants We brought out of it",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أسكناه فيها فيدخل في تخومها ويتخلل أجزاء الحب فينبت ويرتفع ويظهر",
+      "en": "Ibn Kathir: We settle it in the earth; it enters its depths and mingles with the seeds, which sprout, rise and appear",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أنا صببنا الماء على الأرض صبا",
+      "en": "We poured water upon the earth",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

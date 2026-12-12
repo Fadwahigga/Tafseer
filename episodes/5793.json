@@ -1,0 +1,60 @@
+{
+  "id": 5793,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:35",
+  "ayah_text_ar": "وَأُمِّهِۦ وَأَبِيهِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:35, retrieved 2026-12-12.",
+  "translation_en": "And his mother and his father",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأمه وأبيه | تفسير عبس (35)",
+  "title_en": "His mother and father | Tafsir of 'Abasa (35)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/80:35/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 80:35",
+      "retrieved": "2026-12-12",
+      "excerpt": "من أعز الناس إليه، وأشفقهم لديه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:35/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:42",
+      "retrieved": "2026-12-12",
+      "excerpt": "The most beloved and then the next most beloved, and the closest of kin and then the next closest of kin ... I will not ask Him (Allah) concerning anyone but myself today. I will not even ask Maryam, the woman who gave birth to me."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يفر من أخيه وأمه وأبيه",
+      "en": "He flees from his brother, his mother and his father",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال قتادة: الأحب فالأحب، والأقرب فالأقرب، من هول ذلك اليوم",
+      "en": "Ibn Kathir: Qatadah said: the most beloved, then the next, the closest of kin, then the next, from that Day's terror",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "حتى عيسى يقول: لا أسأله اليوم إلا نفسي، لا أسأله مريم التي ولدتني",
+      "en": "Even Isa will say: today I ask Him only for myself, not even for Maryam who bore me",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

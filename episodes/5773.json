@@ -1,0 +1,60 @@
+{
+  "id": 5773,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:15",
+  "ayah_text_ar": "بِأَيْدِى سَفَرَةٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:15, retrieved 2026-12-12.",
+  "translation_en": "[Carried] by the hands of messenger-angels,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "بأيدي سفرة | تفسير عبس (15)",
+  "title_en": "In the hands of envoys | Tafsir of 'Abasa (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:9, 80:10, 80:11, 80:12, 80:13, 80:14, 80:15, 80:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "بأيدي ملائكة كتبة، سفراء بين الله وخلقه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:1, 80:2, 80:3, 80:4, 80:5, 80:6, 80:7, 80:8, 80:9, 80:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "These are the angels. ... Safarah (ambassadors) refers to the angels. ... bringing it like the ambassador who rectifies matters between people."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "بأيدي ملائكة كتبة، سفراء بين الله وخلقه",
+      "en": "In the hands of angel scribes, envoys between Allah and His creation",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس ومجاهد والضحاك وابن زيد: هم الملائكة",
+      "en": "Ibn Kathir: Ibn Abbas, Mujahid, ad-Dahhak and Ibn Zayd said: they are the angels",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال البخاري: السفرة الملائكة، ينزلون بوحي الله كالسفير الذي يصلح بين القوم",
+      "en": "Al-Bukhari said: the envoys are the angels, bringing Allah's revelation like an envoy who makes peace between people",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

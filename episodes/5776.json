@@ -1,0 +1,60 @@
+{
+  "id": 5776,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:18",
+  "ayah_text_ar": "مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:18, retrieved 2026-12-12.",
+  "translation_en": "From what thing [i.e., substance] did He create him?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من أي شيء خلقه | تفسير عبس (18)",
+  "title_en": "From what did He create him? | Tafsir of 'Abasa (18)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:18/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:18, 80:19, 80:20, 80:21, 80:22, 80:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "لُعِنَ الإنسان الكافر وعُذِّب، ما أشدَّ كفره بربه!! ... ألم ير مِن أيِّ شيء خلقه الله أول مرة؟ ... فقدَّره أطوارا، ثم بين له طريق الخير والشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:18/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "Then Allah explains how He created him from something despised and that He is able to bring him back to life just as He created him initially."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "لعن الإنسان الكافر، ما أشد كفره بربه! ألم ير من أي شيء خلقه الله أول مرة؟",
+      "en": "Cursed is the disbelieving man; how great his disbelief in his Lord! Does he not see from what Allah first created him?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: بين أنه خلقه من شيء مهين، وأنه قادر على إعادته كما بدأه",
+      "en": "Ibn Kathir: He shows He created him from something lowly and is able to bring him back as He began him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فقدره أطوارا، ثم بين له طريق الخير والشر",
+      "en": "He shaped him in stages, then showed him the path of good and evil",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

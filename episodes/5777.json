@@ -1,0 +1,60 @@
+{
+  "id": 5777,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:19",
+  "ayah_text_ar": "مِن نُّطْفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:19, retrieved 2026-12-12.",
+  "translation_en": "From a sperm-drop He created him and destined for him;",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "من نطفة خلقه فقدره | تفسير عبس (19)",
+  "title_en": "From a drop, then proportioned | Tafsir of 'Abasa (19)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:18, 80:19, 80:20, 80:21, 80:22, 80:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "فقدَّره أطوارا، ثم بين له طريق الخير والشر"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:19/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "He decreed his life span, his sustenance, his deeds, and whether he would be miserable or happy. ... All of the Sons of Adam (men) will decay except for the bone of coccyx (tailbone). From it he (man) was created and by it he will be reconstructed."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "خلقه الله من المني فقدره أطوارا",
+      "en": "Allah created him from a drop of fluid and shaped him through stages",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قدر أجله ورزقه وعمله وشقي أو سعيد",
+      "en": "Ibn Kathir: He decreed his lifespan, provision, deeds, and whether he is wretched or happy",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: كل ابن آدم يبلى إلا عجب الذنب، منه خلق وفيه يركب",
+      "en": "In the two Sahihs: all of the son of Adam decays except the tailbone; from it he was made and on it he is rebuilt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

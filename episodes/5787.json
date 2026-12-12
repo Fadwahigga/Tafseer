@@ -1,0 +1,60 @@
+{
+  "id": 5787,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:29",
+  "ayah_text_ar": "وَزَيْتُونًا وَنَخْلًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:29, retrieved 2026-12-12.",
+  "translation_en": "And olive and palm trees",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وزيتونا ونخلا | تفسير عبس (29)",
+  "title_en": "Olives and palms | Tafsir of 'Abasa (29)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:29/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وزيتونًا ونخلا"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "it is a food just as its juice is a food. It is eaten for breakfast and used as an oil. ... all of which are varieties of dates that range from unripe, ripe and dried in their textures."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وزيتونا ونخلا",
+      "en": "And olives and date palms",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: الزيتون معروف، وهو أدم وعصيره أدم، يستصبح به ويدهن",
+      "en": "Ibn Kathir: olives are well known; a food whose oil is also food, used for light and anointing",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "والنخل يؤكل ثمره بلحا وبسرا ورطبا وتمرا",
+      "en": "Its date fruit is eaten unripe, ripening, fresh and dried",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

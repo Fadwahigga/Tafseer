@@ -1,0 +1,60 @@
+{
+  "id": 5791,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:33",
+  "ayah_text_ar": "فَإِذَا جَآءَتِ ٱلصَّآخَّةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:33, retrieved 2026-12-12.",
+  "translation_en": "But when there comes the Deafening Blast",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فإذا جاءت الصاخة | تفسير عبس (33)",
+  "title_en": "The deafening blast | Tafsir of 'Abasa (33)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/80:33/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 80:33",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: إذا جاءت صيحة القيامة، التي تصخ لهولها الأسماع، وتنزعج لها الأفئدة ... مما يرى الناس من الأهوال وشدة الحاجة لسالف الأعمال."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:33/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:33, 80:34, 80:35, 80:36, 80:37, 80:38, 80:39, 80:40, 80:41, 80:42",
+      "retrieved": "2026-12-12",
+      "excerpt": "is one of the names of the Day of Judgement that Allah has magnified and warned His servants of. ... It has been called this because it will deafen the ears."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "صيحة القيامة التي تصخ لهولها الأسماع، وتنزعج لها الأفئدة",
+      "en": "The cry of the Resurrection, whose terror deafens ears and shakes hearts",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: الصاخة من أسماء يوم القيامة، وقال البغوي: الصيحة التي تصخ الأسماع",
+      "en": "Ibn Kathir: from Ibn Abbas: as-sakhkhah is a name of the Day of Resurrection; al-Baghawi said: the shout that deafens ears",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "مما يرى الناس من الأهوال وشدة الحاجة لسالف الأعمال",
+      "en": "From the terrors people see and their great need for past deeds",
+      "source_ids": [
+        "saadi"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

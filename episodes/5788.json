@@ -1,0 +1,60 @@
+{
+  "id": 5788,
+  "surah": 80,
+  "surah_name_ar": "عبس",
+  "surah_name_en": "'Abasa",
+  "ayahs": "80:30",
+  "ayah_text_ar": "وَحَدَآئِقَ غُلْبًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 80:30, retrieved 2026-12-12.",
+  "translation_en": "And gardens of dense shrubbery",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وحدائق غلبا | تفسير عبس (30)",
+  "title_en": "Dense gardens | Tafsir of 'Abasa (30)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/80:30/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 80:25, 80:26, 80:27, 80:28, 80:29, 80:30, 80:31, 80:32",
+      "retrieved": "2026-12-12",
+      "excerpt": "وحدائق عظيمة الأشجار"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/80:30/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 80:17, 80:18, 80:19, 80:20, 80:21, 80:22, 80:23, 80:24, 80:25, 80:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "Ghulb are gardens of date palms that are thick and handsome. ... It means everything that is gathered and collected."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وحدائق عظيمة الأشجار",
+      "en": "And gardens of great trees",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن وقتادة: الغلب نخل غلاظ كرام",
+      "en": "Ibn Kathir: al-Hasan and Qatadah said: ghulb are thick, handsome palm gardens",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس ومجاهد: كل ما التف واجتمع",
+      "en": "Ibn Abbas and Mujahid said: everything gathered and dense",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
