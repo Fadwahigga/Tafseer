@@ -1,0 +1,60 @@
+{
+  "id": 6026,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:3",
+  "ayah_text_ar": "وَوَالِدٍ وَمَا وَلَدَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:3, retrieved 2026-12-12.",
+  "translation_en": "And [by] the father and that which was born [of him],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ووالد وما ولد | تفسير البلد (3)",
+  "title_en": "By the father and his offspring | Tafsir of Al-Balad (3)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/90:3/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 90:2, 90:3, 90:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأقسم بوالد البشرية ... وما تناسل منه من ولد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:3/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:1, 90:2, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Meaning, by the begetter, Adam, and that which he begot is his children. ... This view that Mujahid and his companions have chosen is good and strong. ... It refers to Ibrahim and his progeny. ... Ibn Jarir preferred the view that it is general and it refers to every father and his children."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم بوالد البشرية آدم وما تناسل منه من ولد",
+      "en": "He swore by the father of mankind, Adam, and the offspring descended from him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال مجاهد وقتادة والحسن وغيرهم: الوالد آدم وما ولد ذريته، وهو قول حسن قوي",
+      "en": "Ibn Kathir: Mujahid, Qatadah, al-Hasan and others said: the father is Adam and the offspring his children; a good, strong view",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال أبو عمران الجوني: إبراهيم وذريته، واختار ابن جرير العموم في كل والد وولده",
+      "en": "Abu Imran al-Jawni said: Ibrahim and his progeny; Ibn Jarir held it is general, every father and child",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

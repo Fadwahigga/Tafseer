@@ -1,0 +1,67 @@
+{
+  "id": 6029,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:6",
+  "ayah_text_ar": "يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:6, retrieved 2026-12-12.",
+  "translation_en": "He says, \"I have spent wealth in abundance.\"",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أهلكت مالا لبدا | تفسير البلد (6)",
+  "title_en": "I spent wealth in heaps | Tafsir of Al-Balad (6)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/90:6/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 90:6",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: كثيًرا، بعضه فوق بعض. ... وسمى الله تعالى الإنفاق في الشهوات والمعاصي إهلاكًا، لأنه لا ينتفع المنفق بما أنفق ... لا كمن أنفق في مرضاة الله في سبيل الخير، فإن هذا قد تاجر مع الله، وربح أضعاف أضعاف ما أنفق."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:6/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:1, 90:2, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "I spent an abundance of wealth. ... Mujahid, Al-Hasan, Qatadah, As-Suddi and others have said this."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يقول: أنفقت مالا كثيرا بعضه فوق بعض",
+      "en": "He says: I spent wealth in plenty, heaped one upon another",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وسمى الإنفاق في الشهوات والمعاصي إهلاكا، لأن المنفق لا ينتفع بما أنفق",
+      "en": "Spending on desires and sins is called destroying, for the spender gains nothing from it",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "لا كمن أنفق في مرضاة الله، فقد تاجر مع الله وربح أضعافا",
+      "en": "Unlike one who spends to please Allah: he traded with Allah and gained many times over",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقول: أنفقت مالا كثيرا، قاله مجاهد والحسن وقتادة والسدي وغيرهم",
+      "en": "Ibn Kathir: he says: I spent an abundance of wealth; so said Mujahid, al-Hasan, Qatadah, as-Suddi and others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

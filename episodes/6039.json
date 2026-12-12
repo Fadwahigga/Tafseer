@@ -1,0 +1,60 @@
+{
+  "id": 6039,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:16",
+  "ayah_text_ar": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:16, retrieved 2026-12-12.",
+  "translation_en": "Or a needy person in misery",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أو مسكينا ذا متربة | تفسير البلد (16)",
+  "title_en": "A poor one in the dust | Tafsir of Al-Balad (16)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/90:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 90:15, 90:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "أو فقيرًا معدمًا لا شيء عنده."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:16/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:11, 90:12, 90:13, 90:14, 90:15, 90:16, 90:17, 90:18, 90:19, 90:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "poor, miserable, and clinging to the dirt. ... is that who is dejected in the street and who has no house or anything else to protect him against the dirt."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أو فقيرا معدما لا شيء عنده",
+      "en": "Or a destitute poor person who has nothing",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فقيرا مدقعا لاصقا بالتراب",
+      "en": "Ibn Kathir: poor, miserable and clinging to the dirt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال ابن عباس: المطروح في الطريق الذي لا بيت له يقيه التراب",
+      "en": "Ibn Abbas said: one cast in the street with no house to shield him from the dirt",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

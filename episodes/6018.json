@@ -1,0 +1,60 @@
+{
+  "id": 6018,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:25",
+  "ayah_text_ar": "فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:25, retrieved 2026-12-12.",
+  "translation_en": "So on that Day, none will punish [as severely] as His punishment,",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لا يعذب عذابه أحد | تفسير الفجر (25)",
+  "title_en": "None punishes as He does | Tafsir of Al-Fajr (25)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/89:25/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 89:25, 89:26",
+      "retrieved": "2026-12-12",
+      "excerpt": "ففي ذلك اليوم العصيب ... لا يستطيع أحدٌ ولا يقدر أن يُعذِّبَ مثل تعذيب الله من عصاه"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:21, 89:22, 89:23, 89:24, 89:25, 89:26, 89:27, 89:28, 89:29, 89:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "there is no one more severely punished than those whom Allah punishes for disobeying Him. ... This is for the criminals and the wrongdoers among the creatures."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "في ذلك اليوم العصيب لا يقدر أحد أن يعذب مثل تعذيب الله من عصاه",
+      "en": "On that hard Day none can punish like Allah's punishment of whoever disobeyed Him",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليس أحد أشد عذابا من تعذيب الله لمن عصاه",
+      "en": "Ibn Kathir: none is more severely punished than those Allah punishes for disobeying Him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا للمجرمين والظالمين من الخلق",
+      "en": "This is for the criminals and wrongdoers among creation",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

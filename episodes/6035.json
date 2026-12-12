@@ -1,0 +1,60 @@
+{
+  "id": 6035,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:12",
+  "ayah_text_ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:12, retrieved 2026-12-12.",
+  "translation_en": "And what can make you know what is [breaking through] the difficult pass?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أدراك ما العقبة | تفسير البلد (12)",
+  "title_en": "What is the steep path? | Tafsir of Al-Balad (12)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/90:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 90:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأيُّ شيء أعلمك: ما مشقة الآخرة، وما يعين على تجاوزها؟"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:11, 90:12, 90:13, 90:14, 90:15, 90:16, 90:17, 90:18, 90:19, 90:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "And what will make you know the path that is steep Freeing a neck, or giving food. ... The Encouragement to traverse upon the Path of Goodness"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وأي شيء أعلمك ما مشقة الآخرة وما يعين على تجاوزها؟",
+      "en": "What will tell you of the hardship of the Hereafter and what helps cross it?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: وما أدراك ما العقبة؟ فك رقبة أو إطعام",
+      "en": "Ibn Kathir: what will make you know the steep path? Freeing a neck, or giving food",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وهذا حث على سلوك طريق الخير",
+      "en": "This urges travelling the path of goodness",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

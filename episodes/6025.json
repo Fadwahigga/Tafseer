@@ -1,0 +1,60 @@
+{
+  "id": 6025,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:2",
+  "ayah_text_ar": "وَأَنتَ حِلٌّۢ بِهَـٰذَا ٱلْبَلَدِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:2, retrieved 2026-12-12.",
+  "translation_en": "And you, [O Muḥammad], are free of restriction in this city",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وأنت حل بهذا البلد | تفسير البلد (2)",
+  "title_en": "Made lawful for you | Tafsir of Al-Balad (2)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/90:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 90:2, 90:3, 90:4",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم الله بهذا البلد الحرام، وهو"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:2/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:1, 90:2, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "O Muhammad! It is permissable for you to fight in it. ... Verily, Allah made this city sacred on the Day that He created the heavens and the earth. ... for one hour of a day."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ابن كثير: قال ابن عباس: يا محمد، يحل لك أن تقاتل فيه، ونحوه عن سعيد بن جبير وقتادة وغيرهما",
+      "en": "Ibn Kathir: Ibn Abbas said: O Muhammad, you may fight in it; similar from Sa'id ibn Jubayr, Qatadah and others",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: إن هذا البلد حرمه الله يوم خلق السماوات والأرض، وإنما أحلت لي ساعة من نهار",
+      "en": "In the two Sahihs: Allah made this city sacred the day He created the heavens and earth; it was made lawful for me for an hour of a day",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "الميسر: أقسم الله بهذا البلد الحرام وهو مكة",
+      "en": "Al-Muyassar: Allah swore by this sacred city, Makkah",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

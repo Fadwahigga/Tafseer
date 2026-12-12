@@ -1,0 +1,60 @@
+{
+  "id": 6028,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:5",
+  "ayah_text_ar": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:5, retrieved 2026-12-12.",
+  "translation_en": "Does he think that never will anyone overcome him?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "أيحسب أن لن يقدر عليه أحد | تفسير البلد (5)",
+  "title_en": "Thinks none has power over him | Tafsir of Al-Balad (5)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/90:5/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 90:5",
+      "retrieved": "2026-12-12",
+      "excerpt": "ويطغى ويفتخر بما أنفق من الأموال على شهوات نفسه."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:5/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:1, 90:2, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Meaning no one is able to take his wealth. ... The Son of Adam thinks that he will not be asked about this wealth of his ... how he earned and how he spent it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يحسب ذلك فيطغى ويفتخر بما أنفق من الأموال على شهوات نفسه",
+      "en": "He thinks so, then oversteps and boasts of the wealth he spent on his desires",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال الحسن: لا يقدر أحد أن يأخذ ماله",
+      "en": "Ibn Kathir: al-Hasan said: no one is able to take his wealth",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال قتادة: يظن ابن آدم أنه لن يسأل عن هذا المال من أين اكتسبه وأين أنفقه",
+      "en": "Qatadah said: the son of Adam thinks he will not be asked about this wealth, how he earned it and how he spent it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

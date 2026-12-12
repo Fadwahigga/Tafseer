@@ -1,0 +1,60 @@
+{
+  "id": 6038,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:15",
+  "ayah_text_ar": "يَتِيمًا ذَا مَقْرَبَةٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:15, retrieved 2026-12-12.",
+  "translation_en": "An orphan of near relationship",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "يتيما ذا مقربة | تفسير البلد (15)",
+  "title_en": "An orphan of kin | Tafsir of Al-Balad (15)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/90:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 90:15, 90:16",
+      "retrieved": "2026-12-12",
+      "excerpt": "يتيمًا من ذوي القرابة يجتمع فيه فضل الصدقة وصلة الرحم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:15/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:11, 90:12, 90:13, 90:14, 90:15, 90:16, 90:17, 90:18, 90:19, 90:20",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, who is related to him. ... Charity given to the poor person is counted as one charity, while if it is given to a relative it is counted as two ... its chain of narration is authentic."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "يتيما من ذوي القرابة، يجتمع فيه فضل الصدقة وصلة الرحم",
+      "en": "An orphan among relatives, combining the merit of charity and keeping ties of kin",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: أي قريبا له، قاله ابن عباس وعكرمة والحسن",
+      "en": "Ibn Kathir: one related to him, as Ibn Abbas, Ikrimah and al-Hasan said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الحديث الصحيح: الصدقة على المسكين صدقة، وعلى ذي الرحم اثنتان: صدقة وصلة",
+      "en": "In an authentic hadith: charity to the poor is one charity, and to a relative two: charity and ties of kin",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

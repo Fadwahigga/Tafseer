@@ -1,0 +1,60 @@
+{
+  "id": 6031,
+  "surah": 90,
+  "surah_name_ar": "البلد",
+  "surah_name_en": "Al-Balad",
+  "ayahs": "90:8",
+  "ayah_text_ar": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 90:8, retrieved 2026-12-12.",
+  "translation_en": "Have We not made for him two eyes?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ألم نجعل له عينين | تفسير البلد (8)",
+  "title_en": "Two eyes | Tafsir of Al-Balad (8)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/90:8/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 90:8",
+      "retrieved": "2026-12-12",
+      "excerpt": "ثم قرره بنعمه، فقال ... وغير ذلك من المنافع الضرورية فيها، فهذه نعم الدنيا."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/90:8/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 90:1, 90:2, 90:3, 90:4, 90:5, 90:6, 90:7, 90:8, 90:9, 90:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, for him to see with them."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ثم قرره بنعمه: عينان للجمال والبصر",
+      "en": "Then He reminded him of His blessings: two eyes for beauty and sight",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "وغير ذلك من المنافع الضرورية فيها، فهذه نعم الدنيا",
+      "en": "And other vital benefits in them; these are worldly blessings",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ليبصر بهما",
+      "en": "Ibn Kathir: so that he may see with them",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

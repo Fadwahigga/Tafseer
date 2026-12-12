@@ -1,0 +1,60 @@
+{
+  "id": 6021,
+  "surah": 89,
+  "surah_name_ar": "الفجر",
+  "surah_name_en": "Al-Fajr",
+  "ayahs": "89:28",
+  "ayah_text_ar": "ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 89:28, retrieved 2026-12-12.",
+  "translation_en": "Return to your Lord, well-pleased and pleasing [to Him],",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ارجعي إلى ربك راضية مرضية | تفسير الفجر (28)",
+  "title_en": "Return well pleased | Tafsir of Al-Fajr (28)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/89:28/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 89:28",
+      "retrieved": "2026-12-12",
+      "excerpt": "الذي رباك بنعمته، وأسدى عليك من إحسانه ما صرت به من أوليائه وأحبابه ... أي: راضية عن الله، وعن ما أكرمها به من الثواب، والله قد رضي عنها."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/89:28/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 89:21, 89:22, 89:23, 89:24, 89:25, 89:26, 89:27, 89:28, 89:29, 89:30",
+      "retrieved": "2026-12-12",
+      "excerpt": "to His company, His reward ... pleased with Allah, and He will be pleased with it and gratify it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ارجعي إلى ربك الذي رباك بنعمته وأحسن إليك حتى صرت من أوليائه",
+      "en": "Return to your Lord who raised you with His blessing and was so good to you that you became His friend",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "راضية عن الله وعما أكرمها به من الثواب، والله قد رضي عنها",
+      "en": "Pleased with Allah and the reward He honoured her with, and Allah pleased with her",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: إلى جواره وثوابه، ترضى عن الله ويرضى عنها ويرضيها",
+      "en": "Ibn Kathir: to His company and reward, pleased with Allah, and He pleased with it and gratifying it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
