@@ -281,6 +281,9 @@ estimates it as `170 + ar_rows*96 + 80 + en_rows*58` and `measure` checks it wit
 slide 7 s. Recitation is EveryAyah `Alafasy_128kbps`, from the ayah slide looping to the
 end with a 1.5 s fade; EveryAyah down means the render fails. ﷺ in a translation is drawn
 as "peace be upon him" (the English font has no glyph); never put ﷺ in an `en` string.
+English text wraps with `render.wrap_en` (`textwrap`, `break_on_hyphens=False`), so a hyphenated
+word such as "al-Hasan" never splits across rows; it is shared by every renderer that imports
+`render`, and `may_overlap` counts rows the same way.
 Outputs: `episode_NNN.mp4`, `_metadata.txt`, `_thumb.jpg` (1280x720), `_tags.txt`,
 `.ar.srt`, `.en.srt`, and a `frames_NNN/` work folder. Thumbnail: the Arabic hook at 100 px
 down to 56 px, at most 3 rows (balanced like the line slides), and small enough that its last
@@ -375,7 +378,7 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 3. Tafseer ids are contiguous and in verse order; build appends after the highest id, so a
    middle episode cannot be rebuilt by `build`. `batch_tools` parses ids from filenames,
    `make_episodes` from file contents: keep them equal.
-4. Slide geometry (880 px, 62/42 px fonts, 64 chars per English row) is shared by
+4. Slide geometry (880 px, 62/42 px fonts, 64 chars per English row, no break at hyphens) is shared by
    `render.py`, the `batch_tools.may_overlap` estimate and the `measure` limit; change all
    three or none.
 5. `MAX_DESCRIPTION_BYTES` values are coupled to the uploader's footer and 4900 cut.

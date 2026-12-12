@@ -27,7 +27,7 @@ AR_CHARS_PER_ROW = 67  # measured: 199 Arabic characters still fit three rows at
 def may_overlap(ar, en):
     """Row arithmetic of slide_line in render.py; the Docker measure is the proof, this is the estimate."""
     ar_rows = math.ceil(len(ar) / AR_CHARS_PER_ROW)
-    en_rows = len(textwrap.wrap(en, 64))
+    en_rows = len(textwrap.wrap(en, 64, break_on_hyphens=False))  # as render.wrap_en
     return (170 + ar_rows * 96 + 80 + en_rows * 58 > 880), ar_rows, en_rows
 
 

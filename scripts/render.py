@@ -117,10 +117,15 @@ def draw_ar(draw, text, y, size, fill, max_w=W - 320, line_gap=1.55, balance=Fal
     return y
 
 
+def wrap_en(text, width):
+    """English rows; never break inside a hyphenated word ("al-" then "Hasan" on the next row)."""
+    return textwrap.wrap(text, width=width, break_on_hyphens=False)
+
+
 def draw_en(draw, text, y, size, fill, chars=64, line_gap=1.4, balance=False):
     fnt = font(EN_FONT, size)
-    rows = (balanced(lambda c: textwrap.wrap(text, width=c), chars, 1, chars // 2) if balance
-            else textwrap.wrap(text, width=chars))
+    rows = (balanced(lambda c: wrap_en(text, c), chars, 1, chars // 2) if balance
+            else wrap_en(text, chars))
     for line in rows:
         w = draw.textlength(line, font=fnt)
         draw.text(((W - w) / 2, y), line, font=fnt, fill=fill)
@@ -166,7 +171,7 @@ def ayah_layout(d, ep):
         tr_chars = int(1560 / (tr_size * 0.5))  # characters per line at this size, about 64 at 44 px
         h = len(wrap_arabic(d, ep["ayah_text_ar"], font(AR_FONT, size), W - 320)) * int(size * 1.6)
         if tr:
-            h += 40 + len(textwrap.wrap(tr, width=tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
+            h += 40 + len(wrap_en(tr, tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
         if h <= AYAH_BOTTOM - AYAH_TOP:
             return size, tr_size, tr_chars, h, True
     return size, tr_size, tr_chars, h, False
@@ -202,7 +207,7 @@ def slide_ayah(ep):
     img2, d2 = new_frame()
     for tr_size in range(44, 27, -2):
         tr_chars = int(1560 / (tr_size * 0.5))
-        h = len(textwrap.wrap(tr, width=tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
+        h = len(wrap_en(tr, tr_chars)) * int(tr_size * 1.4) + 16 + int(30 * 1.4)
         if h <= AYAH_BOTTOM - AYAH_TOP:
             break
     y = AYAH_TOP + max(0, (AYAH_BOTTOM - AYAH_TOP - h) // 2)

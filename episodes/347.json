@@ -1,60 +1,60 @@
 {
- "id": 347,
- "surah": 3,
- "surah_name_ar": "آل عمران",
- "surah_name_en": "Ali 'Imran",
- "ayahs": "3:54",
- "ayah_text_ar": "وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ",
- "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:54, retrieved 2026-12-09.",
- "translation_en": "And they [i.e., the disbelievers] planned, but Allāh planned. And Allāh is the best of planners.",
- "translation_edition": "Saheeh International",
- "translation_translator": "Saheeh International",
- "title_ar": "ومكروا ومكر الله والله خير الماكرين | تفسير آل عمران (54)",
- "title_en": "They plotted, and Allah planned | Tafsir of Ali 'Imran (54)",
- "sources": [
-  {
-   "id": "saadi",
-   "name_ar": "تفسير السعدي",
-   "name_en": "Tafsir al-Sa'di (Arabic)",
-   "author": "Abd al-Rahman al-Sa'di",
-   "url": "https://quran.com/3:54/tafsirs/ar-tafseer-al-saddi",
-   "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:54",
-   "retrieved": "2026-12-09",
-   "excerpt": "{ ومكروا } أي: الكفار بإرادة قتل نبي الله وإطفاء نوره { ومكر الله } بهم جزاء لهم على مكرهم { والله خير الماكرين } رد الله كيدهم في نحورهم، فانقلبوا خاسرين"
-  },
-  {
-   "id": "ibn_kathir",
-   "name_ar": "تفسير ابن كثير، مختصر",
-   "name_en": "Tafsir Ibn Kathir (abridged, English)",
-   "author": "Hafiz Ibn Kathir",
-   "url": "https://quran.com/3:54/tafsirs/en-tafisr-ibn-kathir",
-   "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:52, 3:53, 3:54",
-   "retrieved": "2026-12-09",
-   "excerpt": "Allah states that the Children of Israel tried to kill `Isa by conspiring to defame him and crucify him. They complained about him to the king who was a disbeliever. ... The king became furious and sent his men to capture `Isa to torture and crucify him. ... When they surrounded `Isa's home and he thought that they would surely capture him, Allah saved him from them, raising him up from the house to heaven. Allah put the image of `Isa on a man who was in the house; when the unjust people went in the house while it was still dark, they thought that he was `Isa. They captured that man, humiliated and crucified him."
-  }
- ],
- "summary": [
-  {
-   "ar": "ومكروا: أي الكفار بإرادة قتل نبي الله وإطفاء نوره؛ ومكر الله بهم جزاء لهم على مكرهم، والله خير الماكرين: رد كيدهم في نحورهم فانقلبوا خاسرين.",
-   "en": "They plotted, the disbelievers, to kill Allah's prophet and put out his light. Allah planned against them in return, and Allah is the best of planners: He turned their scheme back on themselves and they ended as losers.",
-   "source_ids": [
-    "saadi"
-   ]
-  },
-  {
-   "ar": "سعى بنو إسرائيل في قتل عيسى، فوشوا به إلى الملك الكافر أنه يضل الناس ويصدهم عن طاعة الملك ويفرق بينهم، فغضب وأرسل من يأخذه ليصلبه.",
-   "en": "The Israelites sought Isa's death, slandering him to the disbelieving king as one who misled people, turned them from obeying the king and caused division, so the furious king sent men to seize and crucify him.",
-   "source_ids": [
-    "ibn_kathir"
-   ]
-  },
-  {
-   "ar": "فلما أحاطوا بداره رفعه الله إليه، وألقى شبهه على رجل كان في البيت، فأخذوه وهم يظنونه عيسى فأهانوه وصلبوه؛ ونجى الله نبيه وتركهم في ظلمات طغيانهم.",
-   "en": "When they surrounded his house, Allah raised him to Himself and cast his likeness on a man in the house; they took that man, thinking him Isa, humiliated and crucified him. Allah saved His prophet and left them in the darkness of their transgression.",
-   "source_ids": [
-    "ibn_kathir"
-   ]
-  }
- ],
- "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+  "id": 347,
+  "surah": 3,
+  "surah_name_ar": "آل عمران",
+  "surah_name_en": "Ali 'Imran",
+  "ayahs": "3:54",
+  "ayah_text_ar": "وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 3:54, retrieved 2026-12-09.",
+  "translation_en": "And they [i.e., the disbelievers] planned, but Allāh planned. And Allāh is the best of planners.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ومكروا ومكر الله والله خير الماكرين | تفسير آل عمران (54)",
+  "title_en": "They plotted, and Allah planned | Tafsir of Ali 'Imran (54)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/3:54/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 3:54",
+      "retrieved": "2026-12-09",
+      "excerpt": "{ ومكروا } أي: الكفار بإرادة قتل نبي الله وإطفاء نوره { ومكر الله } بهم جزاء لهم على مكرهم { والله خير الماكرين } رد الله كيدهم في نحورهم، فانقلبوا خاسرين"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/3:54/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 3:52, 3:53, 3:54",
+      "retrieved": "2026-12-09",
+      "excerpt": "Allah states that the Children of Israel tried to kill `Isa by conspiring to defame him and crucify him. They complained about him to the king who was a disbeliever. ... The king became furious and sent his men to capture `Isa to torture and crucify him. ... When they surrounded `Isa's home and he thought that they would surely capture him, Allah saved him from them, raising him up from the house to heaven. Allah put the image of `Isa on a man who was in the house; when the unjust people went in the house while it was still dark, they thought that he was `Isa. They captured that man, humiliated and crucified him."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ومكروا: أي الكفار بإرادة قتل نبي الله وإطفاء نوره؛ ومكر الله بهم جزاء لهم على مكرهم، والله خير الماكرين: رد كيدهم في نحورهم فانقلبوا خاسرين",
+      "en": "They plotted, the disbelievers, to kill Allah's prophet and put out his light. Allah planned against them in return, and Allah is the best of planners: He turned their scheme back on themselves and they ended as losers",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "سعى بنو إسرائيل في قتل عيسى، فوشوا به إلى الملك الكافر أنه يضل الناس ويصدهم عن طاعة الملك ويفرق بينهم، فغضب وأرسل من يأخذه ليصلبه",
+      "en": "The Israelites sought Isa's death, slandering him to the disbelieving king as one who misled people, turned them from obeying the king and caused division, so the furious king sent men to seize and crucify him",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فلما أحاطوا بداره رفعه الله إليه، وألقى شبهه على رجل كان في البيت، فأخذوه وهم يظنونه عيسى فأهانوه وصلبوه؛ ونجى الله نبيه وتركهم في ظلمات طغيانهم",
+      "en": "When they surrounded his house, Allah raised him to Himself and cast his likeness on a man in the house; they took that man, thinking him Isa, humiliated and crucified him. Allah saved His prophet and left them in the darkness of their transgression",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
 }
