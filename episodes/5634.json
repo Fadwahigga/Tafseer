@@ -1,0 +1,60 @@
+{
+  "id": 5634,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:12",
+  "ayah_text_ar": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:12, retrieved 2026-12-12.",
+  "translation_en": "For what Day was it postponed?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "لأي يوم أجلت | تفسير المرسلات (12)",
+  "title_en": "For what Day postponed? | Tafsir of Al-Mursalat (12)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:12/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:12",
+      "retrieved": "2026-12-12",
+      "excerpt": "وأجلت للحكم بينها وبين أممها ... استفهام للتعظيم والتفخيم والتهويل."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:12/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "for which day are the Messengers postponed and their matter expected, so that the Hour will be established ... So think not that Allah will fail to keep His promise to His Messengers."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أجلت للحكم بينها وبين أممها، واستفهامه للتعظيم والتهويل",
+      "en": "Postponed for judgement between them and their nations; the question is to magnify and frighten",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: لأي يوم أخرت الرسل وأرجئ أمرها حتى تقوم الساعة؟",
+      "en": "Ibn Kathir: for which day were the messengers deferred and their matter awaited until the Hour?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: فلا تحسبن الله مخلف وعده رسله",
+      "en": "As He said: do not think Allah will fail His promise to His messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

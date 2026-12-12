@@ -1,0 +1,60 @@
+{
+  "id": 5626,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:4",
+  "ayah_text_ar": "فَٱلْفَـٰرِقَـٰتِ فَرْقًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:4, retrieved 2026-12-12.",
+  "translation_en": "And those [angels] who bring criterion",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فالفارقات فرقا | تفسير المرسلات (4)",
+  "title_en": "Those that separate | Tafsir of Al-Mursalat (4)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:4/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:2, 77:3, 77:4, 77:5, 77:6, 77:7",
+      "retrieved": "2026-12-12",
+      "excerpt": "وبالملائكة التي تنزل من عند الله بما يفرق بين الحق والباطل والحلال والحرام ... أقسم الله تعالى بالرياح حين تهب متتابعة يقفو بعضها بعضًا، وبالرياح الشديدة الهبوب المهلكة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:4/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "There is no difference of opinion here"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الملائكة تنزل من عند الله بما يفرق بين الحق والباطل والحلال والحرام",
+      "en": "The angels who descend from Allah with what separates truth from falsehood and lawful from forbidden",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: هي الملائكة، ولا خلاف في ذلك",
+      "en": "Ibn Kathir: these are the angels, with no disagreement",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أقسم الله بالرياح المتتابعة وبالرياح الشديدة المهلكة",
+      "en": "Allah swore by the successive winds and the violent destructive winds",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

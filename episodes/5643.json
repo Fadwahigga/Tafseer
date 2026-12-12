@@ -1,0 +1,60 @@
+{
+  "id": 5643,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:21",
+  "ayah_text_ar": "فَجَعَلْنَـٰهُ فِى قَرَارٍ مَّكِينٍ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:21, retrieved 2026-12-12.",
+  "translation_en": "And We placed it in a firm lodging [i.e., the womb]",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "في قرار مكين | تفسير المرسلات (21)",
+  "title_en": "In a secure place | Tafsir of Al-Mursalat (21)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:21/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:21, 77:22, 77:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "فجعلنا هذا الماء في مكان حصين، وهو رحم المرأة ... من ماء ضعيف حقير وهو النطفة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:21/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:23, 77:24, 77:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "The womb has been prepared for this, as a protector of the fluid deposited in it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "فجعلنا هذا الماء في مكان حصين وهو رحم المرأة",
+      "en": "We placed this fluid in a protected place, the woman's womb",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: جمعناه في الرحم، وهو مستقر الماءين، معد لحفظ ما أودع فيه",
+      "en": "Ibn Kathir: We gathered it in the womb, where both fluids settle, prepared to protect what is placed in it",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "من ماء ضعيف حقير وهو النطفة",
+      "en": "From a weak, lowly fluid: the drop",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5633,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:11",
+  "ayah_text_ar": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:11, retrieved 2026-12-12.",
+  "translation_en": "And when the messengers' time has come...",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا الرسل أقتت | تفسير المرسلات (11)",
+  "title_en": "When the messengers' time is set | Tafsir of Al-Mursalat (11)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:11/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:8, 77:9, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا الرسل عُيِّن لهم وقت وأجل للفصل بينهم وبين الأمم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:11/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "This means postponed. ... This means promised. ... On the Day when Allah will gather the Messengers together."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا الرسل عين لهم وقت وأجل للفصل بينهم وبين الأمم",
+      "en": "When a time is set for the messengers, for judgement between them and their nations",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: عن ابن عباس: جمعت، وقال مجاهد: أجلت، وقال إبراهيم: أوعدت",
+      "en": "Ibn Kathir: from Ibn Abbas: gathered; Mujahid: postponed; Ibrahim: promised",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "كقوله: يوم يجمع الله الرسل",
+      "en": "As He said: the Day Allah gathers the messengers",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

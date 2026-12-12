@@ -1,0 +1,60 @@
+{
+  "id": 5646,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:24",
+  "ayah_text_ar": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:24, retrieved 2026-12-12.",
+  "translation_en": "Woe, that Day, to the deniers.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "ويل يومئذ للمكذبين | تفسير المرسلات (24)",
+  "title_en": "Woe after the proofs | Tafsir of Al-Mursalat (24)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:24/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:24",
+      "retrieved": "2026-12-12",
+      "excerpt": "بعدما بين الله لهم الآيات، وأراهم العبر والبينات."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:24/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:23, 77:24, 77:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "Son of Adam ! How can you think that I am unable ... using the beginning of creation to support the idea of repeating it"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "ويل لهم بعدما بين الله لهم الآيات وأراهم العبر والبينات",
+      "en": "Woe to them after Allah explained the signs and showed them lessons and proofs",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: ابن آدم، أنى تعجزني وقد خلقتك من مثل هذه؟",
+      "en": "Ibn Kathir: son of Adam, how can you think Me unable when I created you from the like of this?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فمن خلق من ماء مهين كيف يكذب بالبعث؟",
+      "en": "How can one made from a lowly fluid deny the resurrection?",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

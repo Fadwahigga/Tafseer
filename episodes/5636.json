@@ -1,0 +1,60 @@
+{
+  "id": 5636,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:14",
+  "ayah_text_ar": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:14, retrieved 2026-12-12.",
+  "translation_en": "And what can make you know what is the Day of Judgement?",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وما أدراك ما يوم الفصل | تفسير المرسلات (14)",
+  "title_en": "What is the Day of Sorting? | Tafsir of Al-Mursalat (14)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:14/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:8, 77:9, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "أيُّ شيء هو يوم الفصل وشدته وهوله؟ ... أخِّرت ليوم القضاء والفصل بين الخلائق."
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:14/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "Then Allah says, in magnifying its matter"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وما أعلمك أي شيء هو يوم الفصل وشدته وهوله؟",
+      "en": "What will make you know what the Day of Sorting is, its severity and terror?",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: تعظيما لشأنه",
+      "en": "Ibn Kathir: to magnify its matter",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "أخرت الرسل ليوم القضاء والفصل بين الخلائق",
+      "en": "The messengers were deferred to the Day of judgement between creatures",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

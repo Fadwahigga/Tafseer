@@ -1,0 +1,60 @@
+{
+  "id": 5651,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:29",
+  "ayah_text_ar": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:29, retrieved 2026-12-12.",
+  "translation_en": "[They will be told], \"Proceed to that which you used to deny.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "انطلقوا إلى ما كنتم به تكذبون | تفسير المرسلات (29)",
+  "title_en": "Go to what you denied | Tafsir of Al-Mursalat (29)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:29/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:29",
+      "retrieved": "2026-12-12",
+      "excerpt": "هذا من الويل الذي أعد للمجرمين للمكذبين، أن يقال لهم يوم القيامة"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:29/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:29, 77:30, 77:31, 77:32, 77:33, 77:34, 77:35, 77:36, 77:37, 77:38",
+      "retrieved": "2026-12-12",
+      "excerpt": "Allah informs about the disbelievers who deny the final abode, the recompense, Paradise, and the Hellfire. ... Depart you to that which you used to deny!"
+    }
+  ],
+  "summary": [
+    {
+      "ar": "هذا من الويل الذي أعد للمكذبين، أن يقال لهم يوم القيامة: انطلقوا",
+      "en": "This is part of the woe prepared for deniers: on the Day of Resurrection they are told, go",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: يقال للكفار المكذبين بالمعاد والجزاء والجنة والنار",
+      "en": "Ibn Kathir: said to the disbelievers who deny the return, recompense, Paradise and Fire",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "انطلقوا إلى ما كنتم به تكذبون",
+      "en": "Go to what you used to deny",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

@@ -1,0 +1,60 @@
+{
+  "id": 5623,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:1",
+  "ayah_text_ar": " وَٱلْمُرْسَلَـٰتِ عُرْفًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:1, retrieved 2026-12-12.",
+  "translation_en": "By those [winds] sent forth in gusts",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "والمرسلات عرفا | تفسير المرسلات (1)",
+  "title_en": "By those sent forth | Tafsir of Al-Mursalat (1)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:1/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:1",
+      "retrieved": "2026-12-12",
+      "excerpt": "أقسم تعالى على البعث والجزاء بالأعمال ... وهي الملائكة التي يرسلها الله تعالى بشئونه القدرية وتدبير العالم"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:1/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "statements similar to this have been reported. ... Mujahid and Qatadah all said the same. ... He recited it in the Maghrib prayer ... recorded this report in the Two Sahihs by way of Malik."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "أقسم على البعث والجزاء بالمرسلات، وهي الملائكة يرسلها الله بشؤونه القدرية والشرعية",
+      "en": "He swore to the resurrection and recompense by those sent forth: the angels Allah sends with His decrees and His revelation",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قيل هي الملائكة، وقيل الريح، وقاله مجاهد وقتادة",
+      "en": "Ibn Kathir: some said the angels, others the wind, as Mujahid and Qatadah said",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وفي الصحيحين: آخر ما سمعته أم الفضل من النبي قرأ بها في المغرب",
+      "en": "In the two Sahihs: it was the last Umm al-Fadl heard from the Prophet, reciting it in the Maghrib prayer",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

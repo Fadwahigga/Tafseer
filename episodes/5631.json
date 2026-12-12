@@ -1,0 +1,60 @@
+{
+  "id": 5631,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:9",
+  "ayah_text_ar": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:9, retrieved 2026-12-12.",
+  "translation_en": "And when the heaven is opened",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "وإذا السماء فرجت | تفسير المرسلات (9)",
+  "title_en": "When the sky is split | Tafsir of Al-Mursalat (9)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:9/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:8, 77:9, 77:10, 77:11, 77:12, 77:13, 77:14, 77:15",
+      "retrieved": "2026-12-12",
+      "excerpt": "وإذا السماء تصدَّعت ... فإذا النجوم طُمست وذهب ضياؤها"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:9/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:1, 77:2, 77:3, 77:4, 77:5, 77:6, 77:7, 77:8, 77:9, 77:10",
+      "retrieved": "2026-12-12",
+      "excerpt": "meaning, it is cleft asunder, becomes split, its sides fall and its edges become weak."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "وإذا السماء تصدعت",
+      "en": "And when the sky cracks apart",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: انفطرت وانشقت وتدلت أرجاؤها ووهت أطرافها",
+      "en": "Ibn Kathir: it is cleft, split, its sides fall and its edges weaken",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "فإذا النجوم طمست وذهب ضياؤها",
+      "en": "When the stars are blotted out and their light gone",
+      "source_ids": [
+        "muyassar"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

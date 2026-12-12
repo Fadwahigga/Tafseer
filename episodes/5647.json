@@ -1,0 +1,60 @@
+{
+  "id": 5647,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:25",
+  "ayah_text_ar": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:25, retrieved 2026-12-12.",
+  "translation_en": "Have We not made the earth a container",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "الأرض كفاتا | تفسير المرسلات (25)",
+  "title_en": "The earth a container | Tafsir of Al-Mursalat (25)",
+  "sources": [
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/77:25/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 77:25, 77:26, 77:27",
+      "retrieved": "2026-12-12",
+      "excerpt": "تضم على ظهرها أحياء لا يحصون، وفي بطنها أمواتًا لا يحصرون"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:25/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:23, 77:24, 77:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "Kifat means a place of shelter. ... Its interior is for your dead and its surface is for your living. ... It holds the dead so that nothing is seen of it."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "الأرض تضم على ظهرها أحياء لا يحصون، وفي بطنها أمواتا لا يحصرون",
+      "en": "The earth holds on its back countless living and in its belly countless dead",
+      "source_ids": [
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ابن كثير: قال ابن عباس: كفاتا أي كنا، وقال الشعبي: بطنها لأمواتكم وظهرها لأحيائكم",
+      "en": "Ibn Kathir: Ibn Abbas said: a shelter; ash-Sha'bi said: its inside for your dead, its surface for your living",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    },
+    {
+      "ar": "وقال مجاهد: تكفت الميت فلا يرى منه شيء",
+      "en": "Mujahid said: it holds the dead so nothing of them is seen",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}

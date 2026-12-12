@@ -1,0 +1,60 @@
+{
+  "id": 5645,
+  "surah": 77,
+  "surah_name_ar": "المرسلات",
+  "surah_name_en": "Al-Mursalat",
+  "ayahs": "77:23",
+  "ayah_text_ar": "فَقَدَرْنَا فَنِعْمَ ٱلْقَـٰدِرُونَ",
+  "ayah_text_source": "Quran Foundation API v4, quran/verses/uthmani, verse_key 77:23, retrieved 2026-12-12.",
+  "translation_en": "And We determined [it], and excellent [are We] to determine.",
+  "translation_edition": "Saheeh International",
+  "translation_translator": "Saheeh International",
+  "title_ar": "فقدرنا فنعم القادرون | تفسير المرسلات (23)",
+  "title_en": "We determined it | Tafsir of Al-Mursalat (23)",
+  "sources": [
+    {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/77:23/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 77:23",
+      "retrieved": "2026-12-12",
+      "excerpt": "أي: قدرنا ودبرنا ذلك الجنين، في تلك الظلمات، ونقلناه من النطفة إلى العلقة، إلى المضغة ... حيث كان قدرا تابعا للحكمة، موافق للحمد"
+    },
+    {
+      "id": "ibn_kathir",
+      "name_ar": "تفسير ابن كثير، مختصر",
+      "name_en": "Tafsir Ibn Kathir (abridged, English)",
+      "author": "Hafiz Ibn Kathir",
+      "url": "https://quran.com/77:23/tafsirs/en-tafisr-ibn-kathir",
+      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 77:16, 77:17, 77:18, 77:19, 77:20, 77:21, 77:22, 77:23, 77:24, 77:25",
+      "retrieved": "2026-12-12",
+      "excerpt": "So We did measure; and We are the best to measure."
+    }
+  ],
+  "summary": [
+    {
+      "ar": "قدرنا الجنين في الظلمات، ونقلناه من النطفة إلى العلقة إلى المضغة، ثم نفخ فيه الروح",
+      "en": "We shaped the fetus in the darknesses, moving it from drop to clot to lump, then the soul was breathed in",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "حيث كان قدرا تابعا للحكمة موافقا للحمد",
+      "en": "A measuring that follows wisdom and deserves praise",
+      "source_ids": [
+        "saadi"
+      ]
+    },
+    {
+      "ar": "ابن كثير: فقدرنا فنعم القادرون",
+      "en": "Ibn Kathir: so We measured, and We are the best to measure",
+      "source_ids": [
+        "ibn_kathir"
+      ]
+    }
+  ],
+  "translation_note": "The summary lines are condensed paraphrases by the channel, written from the quoted source passages and checked against them. Arabic lines drawn from an English source and English lines drawn from an Arabic source are the channel's translations, not the sources' own wording."
+}
