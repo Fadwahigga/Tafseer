@@ -23,14 +23,14 @@
       "excerpt": "وهو يشمل صلاح القلب، بمعرفة الله ومحبته ... وصلاح اللسان، بأن يكون رطبا من ذكر الله ... وصلاح الجوارح، باشتغالها بطاعة الله وكفها عن المعاصي ... فبصبرهم وصلاحهم، أدخلهم الله برحمته، وجعلهم مع إخوانهم من المرسلين"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/21:86/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:83, 21:84, 21:85, 21:86",
-      "retrieved": "2026-12-11",
-      "excerpt": "The Prophet of Allah, Ayyub, upon him be peace, had the utmost patience, and he is the best example of that."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/21:86/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 21:86",
+      "retrieved": "2026-12-13",
+      "excerpt": "إنهم ممن صلح باطنه وظاهره، فأطاع الله وعمل بما أمره به"
     }
   ],
   "summary": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: وقد ابتلى الله أيوب فكان في الصبر مثلا يحتذى",
-      "en": "Ibn Kathir: Allah tested Ayyub, and he became the model of patience to follow",
+      "ar": "إنهم ممن صلح باطنه وظاهره، فأطاع الله وعمل بما أمره به",
+      "en": "They are among those sound inwardly and outwardly, who obeyed Allah and did what He commanded",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

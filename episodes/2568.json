@@ -23,14 +23,14 @@
       "excerpt": "إسماعيل بن إبراهيم، وإدريس، وذا الكفل ... والصبر: هو حبس النفس ومنعها، مما تميل بطبعها إليه ... الصبر على طاعة الله والصبر عن معصية الله، والصبر على أقدار الله المؤلمة ... فلا يستحق العبد اسم الصبر التام، حتى يوفي هذه الثلاثة حقها"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/21:85/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 21:83, 21:84, 21:85, 21:86",
-      "retrieved": "2026-12-11",
-      "excerpt": "patience in accepting the decrees of Allah and bearing the trials with which He tests His servants as He wills."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/21:85/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 21:85",
+      "retrieved": "2026-12-13",
+      "excerpt": "فاستحقوا الذكر بالثناء الجميل"
     }
   ],
   "summary": [
@@ -63,10 +63,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: والصبر قبول أقدار الله، وتحمل ما يبتلي به عباده كما يشاء",
-      "en": "Ibn Kathir: patience means accepting Allah's decrees and bearing the trials He sends His servants as He wills",
+      "ar": "كل هؤلاء صبروا على طاعة الله، وعن معاصيه، وعلى أقداره، فاستحقوا الذكر بالثناء الجميل",
+      "en": "All of them were patient in obeying Allah, in avoiding His disobedience and with His decrees, so they earned a mention of fine praise",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
