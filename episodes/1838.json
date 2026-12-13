@@ -23,14 +23,14 @@
       "excerpt": "أي: أمهلني ... وليس إجابة الله لدعائه كرامة في حقه ... وإنما ذلك امتحان وابتلاء من الله له وللعباد"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/15:36/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 15:34, 15:35, 15:36, 15:37, 15:38",
-      "retrieved": "2026-12-10",
-      "excerpt": "He told him that he was an outcast, i.e., cursed, and that he would be followed by a curse that would hound him until the Day of Resurrection."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/15:36/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 15:36",
+      "retrieved": "2026-12-13",
+      "excerpt": "رب أخِّرني في الدنيا إلى اليوم الذي تَبْعَث فيه عبادك"
     }
   ],
   "summary": [
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "ar": "سأل الإمهال بعد أن طرد ولعن إلى يوم القيامة",
-      "en": "He asked for respite after he had been expelled and cursed until the Day of Resurrection",
+      "ar": "قال إبليس: رب أخرني في الدنيا إلى اليوم الذي تبعث فيه عبادك، وهو يوم القيامة",
+      "en": "Iblis said: my Lord, delay me in this world until the Day You resurrect Your servants, the Day of Resurrection",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     },
     {
