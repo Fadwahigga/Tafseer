@@ -23,14 +23,14 @@
       "excerpt": "أي: يقضوا نسكهم، ويزيلوا الوسخ والأذى، الذي لحقهم في حال الإحرام ... التي أوجبوها على أنفسهم، من الحج، والعمرة والهدايا ... أي: القديم، أفضل المساجد على الإطلاق، المعتق: من تسلط الجبابرة عليه ... لفضله، وشرفه، ولكونه المقصود، وما قبله وسائل إليه"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/22:29/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:28, 22:29, 22:30, 22:31",
-      "retrieved": "2026-12-11",
-      "excerpt": "This is what We have commanded you to do in the rituals (of Hajj),"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:29/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:29",
+      "retrieved": "2026-12-13",
+      "excerpt": "بإحلالهم وخروجهم من إحرامهم ... وقص أظفارهم، وحلق شعرهم"
     }
   ],
   "summary": [
@@ -63,10 +63,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: هذا ما أمر الله به في المناسك، ولفاعله الثواب العظيم",
-      "en": "Ibn Kathir: this is what Allah commanded in the rites, and whoever does it earns a great reward",
+      "ar": "ثم ليكمل الحجاج ما بقي من النسك بإحلالهم وخروجهم من إحرامهم، بقص أظفارهم وحلق شعرهم",
+      "en": "Then the pilgrims complete their remaining rites by leaving ihram: trimming their nails and shaving their hair",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

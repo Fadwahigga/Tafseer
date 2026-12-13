@@ -23,14 +23,14 @@
       "excerpt": "أي: لينالوا ببيت الله منافع دينية، من العبادات الفاضلة ... ومنافع دنيوية، من التكسب، وحصول الأرباح الدنيوية ... أي: ليذكروا اسم الله عند ذبح الهدايا، شكرا لله على ما رزقهم منها ... أي: شديد الفقر"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/22:28/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 22:28, 22:29, 22:30, 22:31",
-      "retrieved": "2026-12-11",
-      "excerpt": "This is what We have commanded you to do in the rituals (of Hajj), and this is the great reward that the person who does that will gain."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/22:28/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 22:28",
+      "retrieved": "2026-12-13",
+      "excerpt": "عاشر ذي الحجة وثلاثة أيام بعده ... وهم مأمورون أن يأكلوا مِن هذه الذبائح استحبابًا"
     }
   ],
   "summary": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: هذا ما أمرناكم به من المناسك، وهذا ثواب من فعله",
-      "en": "Ibn Kathir: this is what We commanded in the rites, and this the great reward of whoever does it",
+      "ar": "والأيام المعلومات: عاشر ذي الحجة وثلاثة أيام بعده، وهم مأمورون أن يأكلوا من الذبائح استحبابا ويطعموا الفقير",
+      "en": "The known days are the tenth of Dhul-Hijjah and the three after it; they are told to eat of the sacrifices as a recommendation and to feed the poor",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
