@@ -247,15 +247,21 @@ TikTok account is looked up, and none or several fails the run).
 
 Usage `upload_tiktok.py VIDEO META N`, `DRY_RUN=1` prints the caption and exits 0. Order: skip
 if `N` is in `state/tiktok_uploaded.txt`; caption = metadata title, blank line, description,
-cut to 2,200 characters; creator info must allow `PUBLIC_TO_EVERYONE` and `canPostMore`;
+cut to 2,200 characters. Every post carries `externalId` and `Idempotency-Key`
+`tafseer-tiktok-episode-N`. Before uploading anything, Zernio is asked for that externalId on
+the account (`GET /posts?externalId=`, kept for good, unlike the 24-hour key): a published post
+is recorded and nothing is posted; one in progress is waited for; a failed one is re-published
+with `POST /posts/{id}/retry`; one removed from TikTok (`cancelled`) fails the run for a person
+to decide. Only with none: creator info must allow `PUBLIC_TO_EVERYONE` and `canPostMore`,
 `POST /media/presign`, `PUT` of the MP4, `POST /posts` with `publishNow`, comments on, duets
-and stitches off (or off when the creator disabled them), and the `Idempotency-Key`
-`tafseer-tiktok-episode-N`. A `200` replay of a post TikTok had refused is re-published with
-`POST /posts/{id}/retry`. Statuses `published`, `uploading`, `processing` and `pending` are
-recorded (`N zernioPostId`); a `207`, a failed post or anything else fails the run with nothing
-recorded. Network errors and 408/429/5xx get three tries. Zernio keeps keys and refuses
-identical content for 24 hours, so a run that posted but died before its commit is not posted
-twice within that time.
+and stitches off (or off when the creator disabled them). A `409` still-processing is waited
+for, a `409` duplicate content adopts `existingPostId`. The episode is recorded (`N zernioPostId`)
+only when TikTok reports `published`: the run waits up to 10 minutes, then a post still
+`pending`/`processing`/`uploading` is **held** (nothing recorded, `held=true`, exit 0, so
+`tiktok.yml` keeps the pointer, saves nothing and opens no issue) and the next run finds it by
+its externalId. Over 48 hours in progress, a refused post (`207` or `failed`) or any other
+error fails the run with nothing recorded. Network errors and 408/429/5xx get three tries.
+Episode 1 was posted before externalId was added: only its line in the list guards it.
 
 ## 8. Tafseer episodes
 

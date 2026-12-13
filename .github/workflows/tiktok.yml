@@ -108,7 +108,9 @@ jobs:
             "${{ steps.pick.outputs.n }}"
 
       - name: Save state (posted list, and next episode on runs without a number)
-        if: success() && steps.upload.outputs.dry_run != '1' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
+        # held: TikTok is still processing the post, so nothing was recorded and the pointer stays;
+        # the next run finds the post by its externalId and records it once published.
+        if: success() && steps.upload.outputs.dry_run != '1' && steps.upload.outputs.held != 'true' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
         run: |
           if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
             echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/tiktok_next.txt
@@ -129,7 +131,7 @@ jobs:
           fi
 
       - name: Close the failure issue for this episode, if one is open
-        if: success()
+        if: success() && steps.upload.outputs.held != 'true'   # a held post is not published yet
         env:
           GH_TOKEN: ${{ github.token }}
           N: ${{ steps.pick.outputs.n }}

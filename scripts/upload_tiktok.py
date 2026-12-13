@@ -23,14 +23,23 @@ description. The caption is the two joined, cut to TikTok's 2,200 characters. Co
 on, duets and stitches off; a toggle the creator turned off in the TikTok app is sent off.
 Accounts Zernio connects through TikTok's Business app publish videos as public only.
 
-Duplicates: the episode is skipped if it is already in the dedupe list, and the post is
-created with the Idempotency-Key "tafseer-tiktok-episode-N", so a retry, or a run that posted
-but died before the list was committed, gets the original post back instead of a second one
-(Zernio keeps keys for 24 hours; it also refuses the same content posted twice within 24 hours).
-A replayed post that TikTok had refused is published again with POST /v1/posts/{id}/retry.
-Network errors and 5xx/429/408 answers are tried up to three times; anything else fails at
-once and nothing is recorded, so the next run retries the episode.
+Never twice, never skipped. Every post carries the externalId "tafseer-tiktok-episode-N"
+(kept by Zernio for good) and the same Idempotency-Key. Before anything is uploaded, Zernio is
+asked for this episode's posts on this account:
+  - one TikTok published: it is recorded, nothing is posted again (a run that posted but died
+    before its state was committed);
+  - one still in progress (pending, processing, uploading): it is waited for, not posted again;
+  - one failed: it is published again with POST /v1/posts/{id}/retry, not created again;
+  - one removed from TikTok (cancelled): the run fails, a person decides;
+  - none: a new post is created. A 409 "still processing" is waited for and a 409 duplicate
+    content adopts the existing post.
+The episode is recorded only once TikTok reports it published. A post still in progress
+after WAIT_SEC is held: nothing is recorded, "held=true" goes to $GITHUB_OUTPUT, exit 0, and
+the next run finds it by its externalId and waits again. One in progress for more than
+STUCK_HOURS fails the run. Network errors and 5xx/429/408 answers are tried up to three
+times; any other error fails the run with nothing recorded, so the next run retries.
 """
+import datetime
 import http.client
 import json
 import os
@@ -47,13 +56,22 @@ ATTEMPTS = 3
 RETRY_WAIT_SEC = 30  # times the attempt number
 TRANSIENT_CODES = (408, 429, 500, 502, 503, 504)
 NETWORK_ERRORS = (urllib.error.URLError, OSError, http.client.HTTPException)
-# Platform statuses that mean TikTok has the post; "uploading" can last hours and settles on its own
-ACCEPTED = ("published", "uploading", "processing", "pending")
+IN_PROGRESS = ("pending", "processing", "uploading")  # TikTok's "uploading" can last up to 48 hours
+WAIT_SEC = 600      # how long one run waits for TikTok to finish
+POLL_SEC = 30
+STUCK_HOURS = 48    # in progress longer than this is reported, not waited for
 
 
 def fail(msg):
     print(f"ERROR: {msg}", file=sys.stderr)
     sys.exit(1)
+
+
+def output(line):
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(line + "\n")
 
 
 def already_uploaded(n):
@@ -81,11 +99,9 @@ def caption(path):
     return text
 
 
-def error_body(e):
-    try:
-        return e.read().decode("utf-8", "replace")[:500]
-    except (OSError, http.client.HTTPException):
-        return ""
+def read_json(raw):
+    # strict=False: Zernio returns captions with raw newlines inside strings
+    return json.loads(raw, strict=False) if raw else None
 
 
 def transient(e):
@@ -94,16 +110,25 @@ def transient(e):
     return isinstance(e, NETWORK_ERRORS)
 
 
-def call(what, make_request, timeout=120):
-    """Send a request up to ATTEMPTS times; return (status, parsed JSON body or None)."""
+def call(what, make_request, timeout=120, accept=()):
+    """Send a request up to ATTEMPTS times; return (status, parsed body). An HTTP error whose code
+    is in accept is returned like a success instead of failing the run."""
     for attempt in range(1, ATTEMPTS + 1):
         try:
             with urllib.request.urlopen(make_request(), timeout=timeout) as r:
-                raw = r.read()
-                return r.status, (json.loads(raw) if raw else None)
+                return r.status, read_json(r.read())
         except urllib.error.HTTPError as e:
+            try:
+                raw = e.read()
+            except (OSError, http.client.HTTPException):
+                raw = b""
+            if e.code in accept:
+                try:
+                    return e.code, read_json(raw)
+                except ValueError:
+                    return e.code, None
             if not transient(e) or attempt == ATTEMPTS:
-                fail(f"{what} failed ({e.code}): {error_body(e)}")
+                fail(f"{what} failed ({e.code}): {raw.decode('utf-8', 'replace')[:500]}")
             print(f"::warning::{what}: {e.code}, trying again ({attempt}/{ATTEMPTS})")
         except NETWORK_ERRORS as e:
             if attempt == ATTEMPTS:
@@ -112,7 +137,7 @@ def call(what, make_request, timeout=120):
         time.sleep(RETRY_WAIT_SEC * attempt)
 
 
-def api(key, method, path, body=None, headers=None):
+def api(key, method, path, body=None, headers=None, accept=()):
     def make():
         h = {"Authorization": f"Bearer {key}", **(headers or {})}
         data = None
@@ -120,7 +145,7 @@ def api(key, method, path, body=None, headers=None):
             h["Content-Type"] = "application/json"
             data = json.dumps(body, ensure_ascii=False).encode("utf-8")
         return urllib.request.Request(API + path, data=data, headers=h, method=method)
-    return call(f"{method} {path.split('?')[0]}", make)
+    return call(f"{method} {path.split('?')[0]}", make, accept=accept)
 
 
 def tiktok_account(key):
@@ -173,6 +198,67 @@ def upload(key, video):
     return presigned["publicUrl"]
 
 
+def leg(post, account):
+    """This account's TikTok entry of a post ({} if it has none)."""
+    for p in (post or {}).get("platforms", []):
+        acc = p.get("accountId")
+        acc = acc.get("_id") if isinstance(acc, dict) else acc
+        if p.get("platform") == "tiktok" and acc in (None, account):
+            return p
+    return {}
+
+
+def get_post(key, post_id):
+    _, body = api(key, "GET", f"/posts/{post_id}")
+    return (body or {}).get("post") or {}
+
+
+def existing(key, account, ext):
+    """The post Zernio already holds for this episode on this account, or None. With several
+    (there should never be), a published one wins, then one in progress, then a failed one."""
+    q = urllib.parse.urlencode({"externalId": ext, "platform": "tiktok", "accountId": account, "limit": 50})
+    _, body = api(key, "GET", f"/posts?{q}")
+    posts = [p for p in (body or {}).get("posts", []) if p.get("externalId") == ext and leg(p, account)]
+    rank = {"published": 0, "pending": 1, "processing": 1, "uploading": 1, "failed": 2, "cancelled": 3}
+    posts.sort(key=lambda p: rank.get(leg(p, account).get("status"), 4))
+    if len(posts) > 1:
+        print(f"::warning::Zernio holds {len(posts)} posts for {ext}: "
+              + ", ".join(f"{p['_id']} {leg(p, account).get('status')}" for p in posts))
+    return posts[0] if posts else None
+
+
+def create(key, account, ext, text, url, tiktok):
+    body = {
+        "content": text,
+        "mediaItems": [{"type": "video", "url": url}],
+        "platforms": [{"platform": "tiktok", "accountId": account}],
+        "tiktokSettings": tiktok,
+        "publishNow": True,
+        "externalId": ext,
+    }
+    for _ in range(ATTEMPTS):
+        status, res = api(key, "POST", "/posts", body, headers={"Idempotency-Key": ext}, accept=(409,))
+        res = res or {}
+        if status != 409:
+            return res.get("post") or {}  # 201 new, 200 a replay of this key, 207 TikTok refused
+        dup = res.get("existingPostId") or (res.get("details") or {}).get("existingPostId")
+        if dup:
+            print(f"Zernio already has this content as post {dup}; using it")
+            return get_post(key, dup)
+        # idempotency_conflict: the first request with this key is still being processed
+        print(f"Zernio is still processing an earlier request for {ext}; waiting")
+        time.sleep(POLL_SEC)
+    fail(f"Zernio kept answering 409 for {ext}: {res}")
+
+
+def age_hours(post):
+    try:
+        created = datetime.datetime.fromisoformat(post["createdAt"].replace("Z", "+00:00"))
+    except (KeyError, ValueError, AttributeError):
+        return 0
+    return (datetime.datetime.now(datetime.timezone.utc) - created).total_seconds() / 3600
+
+
 def main():
     if len(sys.argv) != 4:
         print(__doc__)
@@ -185,6 +271,7 @@ def main():
         return 0
 
     text = caption(meta)
+    ext = f"tafseer-tiktok-episode-{episode}"
     print(f"Episode {episode}: {text.splitlines()[0]}")
     print(f"File: {video} ({os.path.getsize(video)} bytes). Caption: {len(text)} characters")
     if os.environ.get("DRY_RUN") == "1":
@@ -196,37 +283,49 @@ def main():
     if not key:
         fail("ZERNIO_API_KEY is not set")
     account = tiktok_account(key)
-    tiktok = settings(key, account)
-    url = upload(key, video)
-    status, body = api(key, "POST", "/posts", {
-        "content": text,
-        "mediaItems": [{"type": "video", "url": url}],
-        "platforms": [{"platform": "tiktok", "accountId": account}],
-        "tiktokSettings": tiktok,
-        "publishNow": True,
-    }, headers={"Idempotency-Key": f"tafseer-tiktok-episode-{episode}"})
 
-    # 207 is a 2xx: Zernio created the post but TikTok refused it, so branch on the statuses
-    post = (body or {}).get("post") or {}
-    leg = next((p for p in post.get("platforms", []) if p.get("platform") == "tiktok"), {})
-    if status == 200 and leg.get("status") == "failed" and post.get("_id"):
-        # 200 is a replay of this episode's key: an earlier run's post that TikTok refused.
-        # Creating it again would only replay it, so publish that post again instead.
-        print(f"An earlier run's post {post['_id']} failed ({leg.get('errorMessage')}); retrying it")
-        status, body = api(key, "POST", f"/posts/{post['_id']}/retry",
-                           {"platforms": [{"platform": "tiktok", "accountId": account}]})
-        post = (body or {}).get("post") or {}
-        leg = next((p for p in post.get("platforms", []) if p.get("platform") == "tiktok"), {})
-    if status == 207 or post.get("status") == "failed" or leg.get("status") not in ACCEPTED:
-        fail(f"TikTok did not take the post ({status}, post {post.get('status')}, "
-             f"tiktok {leg.get('status')}): {leg.get('errorMessage') or body}")
+    post = existing(key, account, ext)
+    if post:
+        state = leg(post, account).get("status")
+        print(f"Zernio already has post {post['_id']} for this episode (TikTok {state}); not posting again")
+        if state == "cancelled":
+            fail(f"post {post['_id']} for episode {episode} was removed from TikTok. Post it again by "
+                 f"hand, or delete that post in Zernio so the next run posts it, or add "
+                 f"'{episode} {post['_id']}' to {UPLOADED_FILE} to skip it")
+        if state == "failed":
+            print(f"It failed ({leg(post, account).get('errorMessage')}); publishing it again")
+            _, res = api(key, "POST", f"/posts/{post['_id']}/retry",
+                         {"platforms": [{"platform": "tiktok", "accountId": account}]})
+            post = (res or {}).get("post") or get_post(key, post["_id"])
+    else:
+        tiktok = settings(key, account)
+        post = create(key, account, ext, text, upload(key, video), tiktok)
     post_id = post.get("_id")
     if not post_id:
-        fail(f"post response had no id: {body}")
-    record(episode, post_id)
-    print(f"Posted to TikTok: Zernio post {post_id}, TikTok status {leg.get('status')}"
-          + (f", {leg['platformPostUrl']}" if leg.get("platformPostUrl") else ""))
-    return 0
+        fail(f"Zernio returned no post id: {post}")
+
+    # Record only what TikTok reports published; wait a while for one still in progress
+    deadline = time.time() + WAIT_SEC
+    while True:
+        tl = leg(post, account)
+        state = tl.get("status")
+        if state == "published":
+            record(episode, post_id)
+            print(f"Posted to TikTok: Zernio post {post_id}"
+                  + (f", {tl['platformPostUrl']}" if tl.get("platformPostUrl") else ""))
+            return 0
+        if state not in IN_PROGRESS:
+            fail(f"TikTok did not take post {post_id} (TikTok {state}): {tl.get('errorMessage') or post}. "
+                 "The next run publishes the same post again")
+        if age_hours(post) > STUCK_HOURS:
+            fail(f"post {post_id} has been '{state}' on TikTok for over {STUCK_HOURS} hours; check it in Zernio")
+        if time.time() >= deadline:
+            print(f"::warning::TikTok is still processing post {post_id} ({state}); not recorded yet. "
+                  "The next run finds it and records it once published.")
+            output("held=true")
+            return 0
+        time.sleep(POLL_SEC)
+        post = get_post(key, post_id)
 
 
 if __name__ == "__main__":
