@@ -262,7 +262,9 @@ is recorded and nothing is posted; one in progress is waited for; a failed one i
 with `POST /posts/{id}/retry`; one removed from TikTok (`cancelled`) fails the run for a person
 to decide. Only with none: creator info must allow `PUBLIC_TO_EVERYONE` and `canPostMore`,
 `POST /media/presign`, `PUT` of the MP4, `POST /posts` with `publishNow`, comments on, duets
-and stitches off (or off when the creator disabled them). A `409` still-processing is waited
+and stitches off (or off when the creator disabled them), and the cover: `<video stem>_thumb.jpg`
+uploaded the same way and sent as `video_cover_image_url` (best-effort: missing or failed, it
+warns and TikTok picks a frame). A `409` still-processing is waited
 for, a `409` duplicate content adopts `existingPostId`. The episode is recorded (`N zernioPostId`)
 only when TikTok reports `published`: the run waits up to 10 minutes, then a post still
 `pending`/`processing`/`uploading` is **held** (nothing recorded, `held=true`, exit 0, so

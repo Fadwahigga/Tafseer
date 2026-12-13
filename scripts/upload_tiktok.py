@@ -21,6 +21,8 @@ Usage:
 The metadata file is the one render.py writes: the first line is the title, the rest the
 description. The caption is the two joined, cut to TikTok's 2,200 characters. Comments are
 on, duets and stitches off; a toggle the creator turned off in the TikTok app is sent off.
+The thumbnail render.py writes beside the video (<video stem>_thumb.jpg) becomes the cover
+(video_cover_image_url), best-effort: without it TikTok picks a frame.
 Accounts Zernio connects through TikTok's Business app publish videos as public only.
 
 Never twice, never skipped. Every post carries the externalId "tafseer-tiktok-episode-N"
@@ -185,17 +187,31 @@ def settings(key, account):
     }
 
 
-def upload(key, video):
-    """Put the MP4 on Zernio's storage and return its public URL."""
-    size = os.path.getsize(video)
+def upload(key, path, content_type="video/mp4"):
+    """Put a file on Zernio's storage and return its public URL."""
+    size = os.path.getsize(path)
     _, presigned = api(key, "POST", "/media/presign",
-                       {"filename": os.path.basename(video), "contentType": "video/mp4", "size": size})
-    with open(video, "rb") as f:
+                       {"filename": os.path.basename(path), "contentType": content_type, "size": size})
+    with open(path, "rb") as f:
         data = f.read()
-    call("upload of the video", lambda: urllib.request.Request(
-        presigned["uploadUrl"], data=data, method="PUT", headers={"Content-Type": "video/mp4"}),
+    call(f"upload of {os.path.basename(path)}", lambda: urllib.request.Request(
+        presigned["uploadUrl"], data=data, method="PUT", headers={"Content-Type": content_type}),
         timeout=600)
     return presigned["publicUrl"]
+
+
+def cover(key, video):
+    """URL of the episode thumbnail render.py wrote beside the video, for the TikTok cover, or None.
+    Best-effort like the YouTube thumbnail: a missing or failed cover never stops the post."""
+    thumb = (video[:-4] if video.lower().endswith(".mp4") else video) + "_thumb.jpg"
+    if not os.path.exists(thumb):
+        print(f"::warning::no thumbnail at {thumb}; TikTok picks the cover frame")
+        return None
+    try:
+        return upload(key, thumb, "image/jpeg")
+    except SystemExit:  # fail() after the retries: post without the cover instead
+        print("::warning::could not upload the thumbnail; TikTok picks the cover frame")
+        return None
 
 
 def leg(post, account):
@@ -299,6 +315,9 @@ def main():
             post = (res or {}).get("post") or get_post(key, post["_id"])
     else:
         tiktok = settings(key, account)
+        image = cover(key, video)
+        if image:
+            tiktok["video_cover_image_url"] = image
         post = create(key, account, ext, text, upload(key, video), tiktok)
     post_id = post.get("_id")
     if not post_id:
