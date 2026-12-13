@@ -35,10 +35,11 @@
   ],
   "summary": [
     {
-      "ar": "ثم وصاهم بما يقولون لأبيهم: ارجعوا إلى أبيكم فقولوا يا أبانا إن ابنك سرق، وأخذ بسرقته ولم نستطع أن نأتيك به",
-      "en": "Then he told them what to say to their father: go back and say, father, your son stole, he was taken for it, and we could not bring him back to you",
+      "ar": "ثم وصاهم كبيرهم الذي أقام بمصر: ارجعوا إلى أبيكم فقولوا يا أبانا إن ابنك سرق، ولم نستطع أن نأتيك به",
+      "en": "Then the eldest, who stayed in Egypt, told them: go back and say, father, your son stole, and we could not bring him back to you",
       "source_ids": [
-        "saadi"
+        "saadi",
+        "ibn_kathir"
       ]
     },
     {
@@ -52,8 +53,7 @@
       "ar": "وما كنا للغيب حافظين، فلو علمنا الغيب ما حرصنا على ذهابه معنا ولا أعطيناك مواثيقنا",
       "en": "And we could not guard against the unseen; had we known the unseen, we would not have pressed to take him or given you our pledges",
       "source_ids": [
-        "saadi",
-        "ibn_kathir"
+        "saadi"
       ]
     }
   ],
