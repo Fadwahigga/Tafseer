@@ -5,7 +5,7 @@ piece runs, the contracts between pieces, and the traps. It describes the code a
 `README.md` is the human introduction; `docs/change-log/` is the history and the reasons.
 When the two disagree with the code, the code wins and this file gets fixed.
 
-Last reviewed against the code: 2026-12-12.
+Last reviewed against the code: 2026-12-13.
 
 ## 1. What the project is
 
@@ -42,7 +42,7 @@ state files in section 4 and from `ls episodes | sort -n | tail -1`.
 - `duas/duas.json` 35 duas over 38 ayat; `juz_amma/juz_amma.json` 37 surahs, 564 ayat
 - `scripts/` all code (section 6 to 10); `tests/` two files that must FAIL their checks
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
-- `.github/workflows/` one workflow per playlist plus `scheduler.yml` and `youtube_check.yml`
+- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml` and `tiktok.yml`
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
 - `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
   (the log convention)
@@ -82,6 +82,7 @@ rendering the same item each time.
 | `state/duas_next.txt`, `state/duas_uploaded.txt` | same for Duas | `duas.yml` |
 | `state/juz_amma_next.txt`, `state/juz_amma_uploaded.txt` | same for Juz Amma (uploaded list is created on first upload) | `juz_amma.yml` |
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
+| `state/tiktok_next.txt`, `state/tiktok_uploaded.txt` | next tafseer episode for TikTok, and `N zernioPostId` per posted episode (created on first post) | `tiktok.yml` |
 | `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless) | the five upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
@@ -233,6 +234,28 @@ duplicate-title check is the only other guard, and renaming an uploaded video de
 
 `scripts/get_refresh_token.py` (run locally once) prints the refresh token; it must request
 both `youtube.upload` and `youtube.force-ssl`.
+
+### TikTok: `scripts/upload_tiktok.py` and `tiktok.yml`
+
+Tafseer episodes also go to the channel's TikTok account, from episode 1 in order, through
+Zernio's API (`https://zernio.com/api/v1`, free for up to 2 accounts). TikTok's own Content
+Posting API needs a person to confirm every post, so the repo has no TikTok app of its own.
+`tiktok.yml` is started by hand only (`scheduler.yml` does not start it yet); it renders the
+episode again with `render.py` (same 1920x1080 video, the YouTube artifacts expire) and posts
+it. Secret `ZERNIO_API_KEY`; optional repo variable `ZERNIO_ACCOUNT_ID` (else the one connected
+TikTok account is looked up, and none or several fails the run).
+
+Usage `upload_tiktok.py VIDEO META N`, `DRY_RUN=1` prints the caption and exits 0. Order: skip
+if `N` is in `state/tiktok_uploaded.txt`; caption = metadata title, blank line, description,
+cut to 2,200 characters; creator info must allow `PUBLIC_TO_EVERYONE` and `canPostMore`;
+`POST /media/presign`, `PUT` of the MP4, `POST /posts` with `publishNow`, comments on, duets
+and stitches off (or off when the creator disabled them), and the `Idempotency-Key`
+`tafseer-tiktok-episode-N`. A `200` replay of a post TikTok had refused is re-published with
+`POST /posts/{id}/retry`. Statuses `published`, `uploading`, `processing` and `pending` are
+recorded (`N zernioPostId`); a `207`, a failed post or anything else fails the run with nothing
+recorded. Network errors and 408/429/5xx get three tries. Zernio keeps keys and refuses
+identical content for 24 hours, so a run that posted but died before its commit is not posted
+twice within that time.
 
 ## 8. Tafseer episodes
 
@@ -393,6 +416,9 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 8. The cron-job.org token expires 2027-12-10.
 9. `check_youtube.py` reads `YOUTUBE_PLAYLIST_ID` and `UPLOADED_FILE` from the workflows as
    `KEY: "value"` lines; written another way, that playlist drops out of the weekly check.
+10. `tiktok.yml` must never get a `YOUTUBE_PLAYLIST_ID` line (the weekly check would read its
+    TikTok list as a YouTube one), and its commit message "Update tiktok state after episode N"
+    must not match the scheduler's YouTube counter patterns.
 
 ## 13. Known gaps between docs and code (as of last review)
 
