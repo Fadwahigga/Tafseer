@@ -23,14 +23,14 @@
       "excerpt": "وجحدوا نعمه وقابلوها بالكفر ... قد أحاطت بهم جهنم من جميع جهاتهم ... فأين الفرق بين الفريقين"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/30:16/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 30:11, 30:12, 30:13, 30:14, 30:15, 30:16",
-      "retrieved": "2026-12-11",
-      "excerpt": "when each will be requited according to his deeds."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/30:16/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 30:16",
+      "retrieved": "2026-12-13",
+      "excerpt": "فأولئك في العذاب مقيمون"
     }
   ],
   "summary": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: الله يبدأ الخلق ثم يعيده، ثم يجزي كلا بعمله",
-      "en": "Ibn Kathir: Allah begins creation and repeats it, then repays each for his deeds",
+      "ar": "فأولئك في العذاب مقيمون، جزاء ما كذبوا به في الدنيا",
+      "en": "They will remain in the punishment, a recompense for what they denied in this world",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
