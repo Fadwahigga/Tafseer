@@ -23,36 +23,37 @@
       "excerpt": "بل لا بد من وقوعه"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/11:65/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 11:62, 11:63, 11:64, 11:65, 11:66, 11:67, 11:68",
-      "retrieved": "2026-12-10",
-      "excerpt": "Allah informs of their ignorance and obstinacy ... This means loss and ruin."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/11:65/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 11:65",
+      "retrieved": "2026-12-13",
+      "excerpt": "فكذَّبوه ونحروا الناقة ... فإن العذاب نازل بكم بعدها ... وذلك وَعْدٌ من الله غير مكذوب"
     }
   ],
   "summary": [
     {
-      "ar": "فعقروها، فكان ذلك غاية جهلهم وعنادهم بعد أن جاءتهم الآية المبصرة",
-      "en": "But they hamstrung her, the height of their ignorance and obstinacy after the clear sign had come to them",
-      "source_ids": [
-        "ibn_kathir"
-      ]
-    },
-    {
-      "ar": "فقال لهم صالح: تمتعوا في داركم ثلاثة أيام ذلك وعد غير مكذوب، بل لا بد من وقوعه",
-      "en": "Salih said to them: enjoy yourselves in your homes for three days; that is a promise not to be belied; it must surely happen",
+      "ar": "فعقروها، فقال لهم صالح: تمتعوا في داركم ثلاثة أيام",
+      "en": "They hamstrung her, and Salih said to them: enjoy yourselves in your homes for three days",
       "source_ids": [
         "saadi"
       ]
     },
     {
-      "ar": "فلم يبق لهم بعد العقر إلا ثلاثة أيام من المتاع ثم الخسار والهلاك؛ فمن تجرأ على آيات الله بعد وضوحها عجلت له العقوبة",
-      "en": "After the hamstringing only three days of enjoyment were left to them, then loss and ruin; whoever dares against Allah's signs after they are made plain has his punishment hastened",
+      "ar": "فكذبوه ونحروا الناقة، والمعنى: استمتعوا بحياتكم في بلدكم ثلاثة أيام، فإن العذاب نازل بكم بعدها",
+      "en": "They denied him and slaughtered the she-camel; the meaning is: enjoy your lives in your land for three days, for the punishment will descend on you after them",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
+      ]
+    },
+    {
+      "ar": "ذلك وعد غير مكذوب، وعد من الله لا بد من وقوعه",
+      "en": "That is a promise not to be belied, a promise from Allah that must surely come to pass",
+      "source_ids": [
+        "saadi",
+        "muyassar"
       ]
     }
   ],
