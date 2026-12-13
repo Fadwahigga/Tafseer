@@ -23,14 +23,14 @@
       "excerpt": "أي: معجزين قدرة اللّه عليكم، بل أنتم عاجزون في الأرض ... ليس عندكم امتناع عما ينفذه اللّه فيكم ... يتولاكم، فيحصل لكم المنافع ... يدفع عنكم المضار"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/42:31/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 42:29, 42:30, 42:31",
-      "retrieved": "2026-12-11",
-      "excerpt": "He would not leave a moving creature on the surface of the earth"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/42:31/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 42:31",
+      "retrieved": "2026-12-13",
+      "excerpt": "مِن وليٍّ يتولى أموركم، فيوصل لكم المنافع"
     }
   ],
   "summary": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: لو يؤاخذ الله الناس بما كسبوا ما ترك على ظهرها من دابة",
-      "en": "Ibn Kathir: were Allah to punish people for what they earned, He would not leave a creature on the earth",
+      "ar": "الميسر: وما لكم من دون الله من ولي يتولى أموركم فيوصل لكم المنافع",
+      "en": "Al-Muyassar: besides Allah you have no guardian to manage your affairs and bring you benefit",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

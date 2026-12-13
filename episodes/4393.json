@@ -23,14 +23,14 @@
       "excerpt": "وأن الله تعالى يناديهم يوم القيامة بما يسر قلوبهم ... لا خوف يلحقكم فيما تستقبلونه من الأمور، ولا حزن يصيبكم فيما مضى منها ... وإذا انتفى المكروه من كل وجه، ثبت المحبوب المطلوب"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/43:68/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 43:66, 43:67, 43:68, 43:69, 43:70, 43:71, 43:72, 43:73",
-      "retrieved": "2026-12-11",
-      "excerpt": "Then He will give them the glad tidings:"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/43:68/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 43:68",
+      "retrieved": "2026-12-13",
+      "excerpt": "ولا أنتم تحزنون على ما فاتكم مِن حظوظ الدنيا"
     }
   ],
   "summary": [
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: ثم يبشرهم بعد نفي الخوف والحزن",
-      "en": "Ibn Kathir: then He gives them the glad tidings after removing fear and grief",
+      "ar": "يقال لهؤلاء المتقين: لا تحزنون على ما فاتكم من حظوظ الدنيا",
+      "en": "It is said to the God-fearing: you will not grieve over the worldly shares you missed",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
