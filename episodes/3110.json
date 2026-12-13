@@ -13,6 +13,16 @@
   "title_en": "A trustworthy messenger to you | Tafsir of Ash-Shu'ara (178)",
   "sources": [
     {
+      "id": "saadi",
+      "name_ar": "تفسير السعدي",
+      "name_en": "Tafsir al-Sa'di (Arabic)",
+      "author": "Abd al-Rahman al-Sa'di",
+      "url": "https://quran.com/26:178/tafsirs/ar-tafseer-al-saddi",
+      "passage_ref": "Quran.com tafsir resource ar-tafseer-al-saddi, ayah 26:178",
+      "retrieved": "2026-12-13",
+      "excerpt": "يترتب على ذلك"
+    },
+    {
       "id": "muyassar",
       "name_ar": "التفسير الميسر",
       "name_en": "Al-Tafsir al-Muyassar",
@@ -21,16 +31,6 @@
       "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
       "retrieved": "2026-12-11",
       "excerpt": "إني مرسَل إليكم مِنَ الله لهدايتكم، حفيظ على ما أوحى الله به إليَّ من الرسالة ... فكانوا بهذا مكذِّبين لجميع الرسالات"
-    },
-    {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/26:178/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 26:176, 26:177, 26:178, 26:179, 26:180",
-      "retrieved": "2026-12-11",
-      "excerpt": "commanded them to be fair in their weights and measures, the same as is mentioned in the story of Madyan,"
     }
   ],
   "summary": [
@@ -42,10 +42,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: وأمرهم بالعدل في المكاييل والموازين، كما في قصة مدين",
-      "en": "Ibn Kathir: he commanded them to be fair in measures and weights, as in the story of Madyan",
+      "ar": "ويترتب على كونه رسولا أمينا أن تتقوا الله وتطيعوه",
+      "en": "From his being a trustworthy messenger it follows that you fear Allah and obey him",
       "source_ids": [
-        "ibn_kathir"
+        "saadi"
       ]
     },
     {
