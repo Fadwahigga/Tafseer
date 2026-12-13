@@ -4,8 +4,9 @@ name: Render and post episode to TikTok
 # in order from episode 1, with its own pointer and list (state/tiktok_next.txt,
 # state/tiktok_uploaded.txt), so it never touches the YouTube workflows or their state. It renders
 # the episode again (the YouTube artifacts expire after 30 days) as the same 1920x1080 video.
-# Started by hand for now; scheduler.yml does not start it yet. Its state commit message
-# ("Update tiktok state after episode N") is not one the scheduler counts toward YouTube's cap.
+# scheduler.yml starts it 12 times a day (every two hours) with no number; it can also be started
+# by hand. Its state commit message ("Update tiktok state after episode N") is the scheduler's
+# TikTok counter and is not one it counts toward YouTube's cap.
 on:
   workflow_dispatch:
     inputs:

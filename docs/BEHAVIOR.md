@@ -119,6 +119,14 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 | `names.yml` | 0730 1330 | 10:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
 | `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
 | `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
+| `tiktok.yml` | 0100 0300 0500 0700 0900 1100 1300 1500 1700 1900 2100 2300 | every odd hour from 4 | `Update tiktok state after episode ` | some episode from `state/tiktok_next.txt` to the highest file is not in `state/tiktok_uploaded.txt` |
+
+`tiktok.yml` has its own block, not `run_if_behind`: it posts to TikTok, so it is left out of
+`LAST24`, `CAP` and the YouTube pause (TikTok's own cap is 15 videos in 24 hours, so 12 a day
+leaves room for a catch-up). 12, not 15, keeps the private repo under GitHub Free's 2,000
+Actions minutes a month (scheduler about 720, YouTube about 540, TikTok about 720); when they
+run out every workflow stops, YouTube included. A held TikTok run commits nothing, so the next
+hour starts the same episode again.
 
 `LEFT` skips uploaded items (`items_left`) because the workflow does: if the only items left
 were uploaded ahead by hand, the run would end "done" without moving the pointer and the
@@ -240,7 +248,7 @@ both `youtube.upload` and `youtube.force-ssl`.
 Tafseer episodes also go to the channel's TikTok account, from episode 1 in order, through
 Zernio's API (`https://zernio.com/api/v1`, free for up to 2 accounts). TikTok's own Content
 Posting API needs a person to confirm every post, so the repo has no TikTok app of its own.
-`tiktok.yml` is started by hand only (`scheduler.yml` does not start it yet); it renders the
+`scheduler.yml` starts `tiktok.yml` 12 times a day (section 5), and it can be started by hand; it renders the
 episode again with `render.py` (same 1920x1080 video, the YouTube artifacts expire) and posts
 it. Secret `ZERNIO_API_KEY`; optional repo variable `ZERNIO_ACCOUNT_ID` (else the one connected
 TikTok account is looked up, and none or several fails the run).

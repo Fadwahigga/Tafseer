@@ -118,6 +118,28 @@ jobs:
           LEFT=$(items_left state/juz_amma_next.txt 37 state/juz_amma_uploaded.txt)
           run_if_behind juz_amma.yml "1700" "Update juz amma state after video " "$LEFT"
 
+          # TikTok (tiktok.yml): 12 tafseer episodes a day, every two hours. It posts to TikTok, not
+          # YouTube, so it is left out of LAST24, CAP and the YouTube pause; TikTok's own cap is 15
+          # videos in 24 hours. Same due / done today / busy test as run_if_behind. A run that ends
+          # "held" (TikTok still processing) commits nothing, so the next hour starts the same
+          # episode again and records it once TikTok has published it.
+          LEFT=$(items_left state/tiktok_next.txt "$((10#$LAST_EP))" state/tiktok_uploaded.txt)
+          due=0
+          for s in 0100 0300 0500 0700 0900 1100 1300 1500 1700 1900 2100 2300; do
+            [ "$((10#$s))" -le "$((10#$NOW))" ] && due=$((due + 1))
+          done
+          done_today=$(TZ=UTC git log origin/main -n 500 --date=format-local:%F --format='%cd %s' \
+            | grep -c "^$TODAY Update tiktok state after episode " || true)
+          if ! busy=$(gh run list --workflow tiktok.yml --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length'); then
+            echo "::warning::could not list runs of tiktok.yml; skipped this hour"
+          else
+            echo "tiktok.yml: due $due, done today $done_today, running or queued $busy, items left $LEFT"
+            if [ "$LEFT" = "yes" ] && [ "$busy" = "0" ] && [ "$done_today" -lt "$due" ]; then
+              gh workflow run tiktok.yml --ref main && echo "::notice::Started tiktok.yml ($done_today of $due done today)" \
+                || echo "::warning::could not start tiktok.yml; the next hour tries again"
+            fi
+          fi
+
           # The weekly YouTube check: once a Friday, in the hours before the first upload slot (03:00),
           # so no upload is half-recorded while it reads. It uploads nothing, so the cap does not apply.
           # A run still going (a catch-up started before midnight) has put its video in the playlist
