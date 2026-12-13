@@ -23,14 +23,14 @@
       "excerpt": "وتميزون هذا القول الباطل الجائر ... فإنكم لو تذكرتم لم تقولوا هذا القول"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:155/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:149, 37:150, 37:151, 37:152, 37:153, 37:154, 37:155, 37:156, 37:157, 37:158",
-      "retrieved": "2026-12-11",
-      "excerpt": "What you say is totally irrational."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:155/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:155",
+      "retrieved": "2026-12-13",
+      "excerpt": "تعالى الله عن ذلك علوًّا كبيرًا"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: ما تقولونه لا يقبله عقل",
-      "en": "Ibn Kathir: what you say is totally irrational",
+      "ar": "أفلا تذكرون أنه لا يجوز ولا ينبغي أن يكون له ولد؟ تعالى الله عن ذلك علوا كبيرا",
+      "en": "Will you not remember that it is neither possible nor fitting for Him to have a child? Exalted is Allah far above that",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
