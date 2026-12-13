@@ -9,8 +9,8 @@
   "translation_en": "They say, \"That, then, would be a losing return.\"",
   "translation_edition": "Saheeh International",
   "translation_translator": "Saheeh International",
-  "title_ar": "كرة خاسرة | تفسير النازعات (12)",
-  "title_en": "A losing return | Tafsir of An-Nazi'at (12)",
+  "title_ar": "قالوا: تلك إذا كرة خاسرة | تفسير النازعات (12)",
+  "title_en": "They said: a losing return | Tafsir of An-Nazi'at (12)",
   "sources": [
     {
       "id": "saadi",
@@ -31,6 +31,16 @@
       "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 79:1, 79:2, 79:3, 79:4, 79:5, 79:6, 79:7, 79:8, 79:9, 79:10",
       "retrieved": "2026-12-12",
       "excerpt": "If Allah brings us back to life after we die, then surely we will be losers. ... It would in that case be a return with loss."
+    },
+    {
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/79:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 79:12",
+      "retrieved": "2026-12-13",
+      "excerpt": "رجعتنا تلك ستكون إذًا خائبة كاذبة"
     }
   ],
   "summary": [
@@ -49,10 +59,10 @@
       ]
     },
     {
-      "ar": "قالوا: رجعتنا تلك ستكون إذا خائبة كاذبة",
-      "en": "They said: that return of ours would then be a failure and a lie",
+      "ar": "الميسر: قالوا رجعتنا تلك ستكون إذا خائبة كاذبة",
+      "en": "Al-Muyassar: they said that return of ours would then be a failure and a lie",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
