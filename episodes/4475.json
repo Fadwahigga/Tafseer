@@ -23,14 +23,14 @@
       "excerpt": "يخبر تعالى خبرا يتضمن الأمر بتعظيم القرآن والاعتناء به ... الذي له العزة الكاملة والحكمة التامة"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/45:2/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 45:1, 45:2, 45:3, 45:4, 45:5",
-      "retrieved": "2026-12-11",
-      "excerpt": "A Directive to contemplate over Allah"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/45:2/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 45:2",
+      "retrieved": "2026-12-13",
+      "excerpt": "العزيز في انتقامه من أعدائه، الحكيم في تدبير أمور خلقه"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: يرشد عباده إلى التفكر في آياته",
-      "en": "Ibn Kathir: He directs His servants to contemplate His signs",
+      "ar": "الميسر: العزيز في انتقامه من أعدائه، الحكيم في تدبير أمور خلقه",
+      "en": "Al-Muyassar: the Mighty in His retribution on His enemies, the Wise in managing His creation",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
