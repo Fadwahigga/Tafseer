@@ -23,14 +23,14 @@
       "excerpt": "كانت عاقبتهم الهلاك، والخزي، والفضيحة ... فليحذر هؤلاء أن يستمروا على ضلالهم، فيصيبهم مثل ما أصابهم"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:73/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:71, 37:72, 37:73, 37:74",
-      "retrieved": "2026-12-11",
-      "excerpt": "Then see what was the end of those who were warned."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:73/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:73",
+      "retrieved": "2026-12-13",
+      "excerpt": "وصارت للناس عبرة"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: فانظر كيف كان عاقبة المنذرين",
-      "en": "Ibn Kathir: then see what was the end of those who were warned",
+      "ar": "فقد عذبت تلك الأمم، وصارت للناس عبرة",
+      "en": "Those nations were punished and became a lesson for people",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

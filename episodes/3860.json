@@ -23,14 +23,14 @@
       "excerpt": "ينذرونهم عن غيهم وضلالهم"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:72/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:71, 37:72, 37:73, 37:74",
-      "retrieved": "2026-12-11",
-      "excerpt": "Then see what was the end of those who were warned. ... Except the chosen servants of Allah"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:72/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:72",
+      "retrieved": "2026-12-13",
+      "excerpt": "ولقد أرسلنا في تلك الأمم مرسلين ... أنذروهم بالعذاب فكفروا"
     }
   ],
   "summary": [
@@ -42,17 +42,17 @@
       ]
     },
     {
-      "ar": "ابن كثير يقرنها بقوله: فانظر كيف كان عاقبة المنذرين",
-      "en": "Ibn Kathir joins it with: then see what was the end of those who were warned",
+      "ar": "ولقد أرسلنا في تلك الأمم مرسلين",
+      "en": "We had sent messengers among those nations",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     },
     {
-      "ar": "إلا عباد الله المخلصين",
-      "en": "Except the chosen servants of Allah",
+      "ar": "أنذروهم بالعذاب فكفروا",
+      "en": "They warned them of punishment, but they disbelieved",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

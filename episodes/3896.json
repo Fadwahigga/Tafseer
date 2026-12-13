@@ -23,14 +23,14 @@
       "excerpt": "أي: وأبقينا عليه ثناء صادقا في الآخرين، كما كان في الأولين ... محبوب معظم مثني عليه"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:108/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
-      "retrieved": "2026-12-11",
-      "excerpt": "And of Ibrahim who fulfilled all that."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:108/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:108",
+      "retrieved": "2026-12-13",
+      "excerpt": "وأبقينا لإبراهيم ثناءً حسنًا في الأمم بعده"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: وهو الذي قال الله فيه: وإبراهيم الذي وفى",
-      "en": "Ibn Kathir: he is the one of whom Allah said: and Abraham, who fulfilled",
+      "ar": "وأبقينا لإبراهيم ثناء حسنا في الأمم بعده",
+      "en": "We left for Ibrahim a fine praise among the nations after him",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

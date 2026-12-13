@@ -23,14 +23,14 @@
       "excerpt": "بما أمر اللّه بالإيمان به ... الذين بلغ بهم الإيمان إلى درجة اليقين"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:111/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
-      "retrieved": "2026-12-11",
-      "excerpt": "so, he hastened to do it, in submission to the command of Allah and in obedience to Him."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:111/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:111",
+      "retrieved": "2026-12-13",
+      "excerpt": "الذين أعطَوا العبودية حقها"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: بادر إلى الذبح انقيادا لأمر الله وطاعة له",
-      "en": "Ibn Kathir: he hastened to do it, in submission to Allah's command and in obedience to Him",
+      "ar": "الذين أعطوا العبودية حقها",
+      "en": "Those who gave servanthood its due",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

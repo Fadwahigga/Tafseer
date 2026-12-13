@@ -23,14 +23,14 @@
       "excerpt": "أي: تحيته عليه ... أي: تحيته عليه كقوله"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:109/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:99, 37:100, 37:101, 37:102, 37:103, 37:104, 37:105, 37:106, 37:107, 37:108",
-      "retrieved": "2026-12-11",
-      "excerpt": "The purpose of His command had been primarily to reward His close Friend for his patience and resolve in sacrificing his son."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:109/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:109",
+      "retrieved": "2026-12-13",
+      "excerpt": "ودعاءٌ له بالسلامة من كل آفة"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: كان المقصود من الأمر إثابة خليله على صبره وعزمه على ذبح ابنه",
-      "en": "Ibn Kathir: the purpose of the command was to reward His close friend for his patience and resolve in sacrificing his son",
+      "ar": "تحية لإبراهيم من عند الله، ودعاء له بالسلامة من كل آفة",
+      "en": "A greeting to Ibrahim from Allah, and a prayer for his safety from every harm",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

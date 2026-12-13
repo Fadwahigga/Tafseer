@@ -23,14 +23,14 @@
       "excerpt": "يمدح تعالى عبده ورسوله، إلياس عليه الصلاة والسلام، بالنبوة والرسالة ... والدعوة إلى اللّه"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:123/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:123, 37:124, 37:125, 37:126, 37:127, 37:128, 37:129, 37:130, 37:131, 37:132",
-      "retrieved": "2026-12-11",
-      "excerpt": "When he said to his people:"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:123/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:123",
+      "retrieved": "2026-12-13",
+      "excerpt": "ولا تشركوا معه غيره"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: ثم يذكر دعوته: إذ قال لقومه",
-      "en": "Ibn Kathir: then his call is told: when he said to his people",
+      "ar": "إذ قال لقومه من بني إسرائيل: اتقوا الله وحده وخافوه، ولا تشركوا معه غيره",
+      "en": "When he said to his people of the Children of Israel: fear Allah alone and associate none with Him",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

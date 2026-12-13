@@ -23,14 +23,14 @@
       "excerpt": "أي: قبل هؤلاء المخاطبين ... وقليل منهم آمن واهتدى"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/37:71/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 37:71, 37:72, 37:73, 37:74",
-      "retrieved": "2026-12-11",
-      "excerpt": "Then see what was the end of those who were warned."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/37:71/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 37:71",
+      "retrieved": "2026-12-13",
+      "excerpt": "أكثر الأمم السابقة"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير يجمع هذه الآيات مع قوله: فانظر كيف كان عاقبة المنذرين",
-      "en": "Ibn Kathir takes these ayat together with: then see what was the end of those who were warned",
+      "ar": "ضل عن الحق قبل قومك أيها الرسول أكثر الأمم السابقة",
+      "en": "Before your people, O Messenger, most of the earlier nations strayed from the truth",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
