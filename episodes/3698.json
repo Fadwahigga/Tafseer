@@ -23,14 +23,14 @@
       "excerpt": "التي غابت عن أبصار الخلق وعن علمهم ... فيعطي كلا ما يستحقه، وينزل كل أحد منزلته"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/35:38/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 35:38, 35:39",
-      "retrieved": "2026-12-11",
-      "excerpt": "he and no one else will have to bear the consequences of that."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/35:38/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 35:38",
+      "retrieved": "2026-12-13",
+      "excerpt": "فاتقوه أن يطَّلع عليكم"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: ولهذا يجزي كل نفس بعملها",
-      "en": "Ibn Kathir: so each one bears the consequence of his own deeds",
+      "ar": "فاتقوه أن يطلع عليكم وأنتم تضمرون الشك أو الشرك، أو تعصونه بما دون ذلك",
+      "en": "So fear Him seeing you while you hide doubt or shirk, or disobey Him in lesser ways",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
