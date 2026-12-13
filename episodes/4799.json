@@ -23,14 +23,14 @@
       "excerpt": "أي: الجنة الجامعة لكل نعيم، بحيث كانت محلا تنتهي إليه الأماني ... وهذا دليل على أن الجنة في أعلى الأماكن، وفوق السماء السابعة."
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/53:15/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 53:5, 53:6, 53:7, 53:8, 53:9, 53:10, 53:11, 53:12, 53:13, 53:14",
-      "retrieved": "2026-12-11",
-      "excerpt": "There everything terminates that ascends from the earth and is held there"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/53:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 53:15",
+      "retrieved": "2026-12-13",
+      "excerpt": "عندها جنة المأوى التي وُعِد بها المتقون"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: عند السدرة ينتهي ما يصعد من الأرض فيقبض منها",
-      "en": "Ibn Kathir: at the Lote Tree ends all that ascends from the earth, and it is taken there",
+      "ar": "الميسر: عندها جنة المأوى التي وعد بها المتقون",
+      "en": "Al-Muyassar: near it is the Garden of Refuge promised to the God-fearing",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

@@ -23,14 +23,14 @@
       "excerpt": "كرر تعالى ذلك رحمة بعباده وعناية بهم ... حيث دعاهم إلى ما يصلح دنياهم وأخراهم."
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/54:22/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 54:18, 54:19, 54:20, 54:21, 54:22",
-      "retrieved": "2026-12-11",
-      "excerpt": "easy to understand and remember; then is there any that will remember"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/54:22/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 54:22",
+      "retrieved": "2026-12-13",
+      "excerpt": "ولقد سَهَّلنا لفظ القرآن للتلاوة والحفظ، ومعانيه للفهم وللتدبر"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: يسرناه للفهم والحفظ، فهل من متذكر؟",
-      "en": "Ibn Kathir: We made it easy to understand and remember; is there anyone who will remember?",
+      "ar": "الميسر: سهلنا لفظ القرآن للتلاوة والحفظ، ومعانيه للفهم والتدبر",
+      "en": "Al-Muyassar: We made its words easy to recite and memorise, and its meanings to understand and ponder",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
