@@ -23,14 +23,14 @@
       "excerpt": "أي: إماما جامعا لخصال الخير هاديا مهتديا ... أي: مديما لطاعة ربه مخلصا له الدين ... مقبلا على الله بالمحبة، والإنابة والعبودية معرضا عمن سواه ... لأنه إمام الموحدين الحنفاء"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/16:120/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 16:120, 16:121, 16:122, 16:123",
-      "retrieved": "2026-12-10",
-      "excerpt": "because of his perfection, greatness, and the soundness of his Tawhid and his way"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/16:120/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 16:120",
+      "retrieved": "2026-12-13",
+      "excerpt": "موحِّدًا لله غير مشرك به"
     }
   ],
   "summary": [
@@ -56,11 +56,11 @@
       ]
     },
     {
-      "ar": "ولم يك من المشركين: فهو إمام الموحدين، الكامل في توحيده ومنهجه",
-      "en": "He was not of the idolaters: he is the leader of the monotheists, perfect in his Tawhid and his way",
+      "ar": "ولم يك من المشركين: في قوله وعمله وجميع أحواله، لأنه إمام الموحدين الحنفاء، موحدا لله غير مشرك به",
+      "en": "He was not of the idolaters: in word, deed and every state, for he is the leader of the upright monotheists, affirming Allah's oneness with no partner",
       "source_ids": [
         "saadi",
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
