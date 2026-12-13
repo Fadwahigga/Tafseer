@@ -23,14 +23,14 @@
       "excerpt": "أي: أفمن وجبت عليه كلمة العذاب باستمراره على غيه وعناده وكفره ... فإنه لا حيلة لك في هدايته، ولا تقدر تنقذ من في النار لا محالة"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/39:19/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:19, 39:20",
-      "retrieved": "2026-12-11",
-      "excerpt": "are built lofty rooms, one above another"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/39:19/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 39:19",
+      "retrieved": "2026-12-13",
+      "excerpt": "لست بقادر على ذلك"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: ويقابله بعده: لكن الذين اتقوا ربهم لهم غرف من فوقها غرف",
-      "en": "Ibn Kathir: set against it right after: but those who fear their Lord have lofty rooms built one above another",
+      "ar": "أفتقدر أن تنقذ من في النار؟ لست بقادر على ذلك",
+      "en": "Can you save one who is in the Fire? You are not able to",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

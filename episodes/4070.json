@@ -23,14 +23,14 @@
       "excerpt": "لأني الداعي الهادي للخلق إلى ربهم، فيقتضي أني أول من ائتمر بما آمر به ... فلا بد من الإسلام في الأعمال الظاهرة، والإخلاص للّه في الأعمال الظاهرة والباطنة"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/39:12/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 39:10, 39:11, 39:12",
-      "retrieved": "2026-12-11",
-      "excerpt": "Allah commands His believing servants to remain steadfast in their obedience and have Taqwa of Him."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/39:12/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 39:12",
+      "retrieved": "2026-12-13",
+      "excerpt": "وأمرني بأن أكون أول من أسلم من أمتي"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: يأمر عباده المؤمنين بالثبات على طاعته وتقواه",
-      "en": "Ibn Kathir: He commands His believing servants to stay firm in obeying and fearing Him",
+      "ar": "وأمرني بأن أكون أول من أسلم من أمتي، فخضع له بالتوحيد وأخلص له العبادة",
+      "en": "And commanded me to be the first of my nation to submit, yielding to Him in tawhid and devoting worship to Him",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],

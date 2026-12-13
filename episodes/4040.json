@@ -23,14 +23,14 @@
       "excerpt": "أي: ظاهر النذارة، جليها ... فلا نذير أبلغ من نذارته"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/38:70/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 38:65, 38:66, 38:67, 38:68, 38:69, 38:70",
-      "retrieved": "2026-12-11",
-      "excerpt": "I am a warner, I am not as you claim."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/38:70/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 38:70",
+      "retrieved": "2026-12-13",
+      "excerpt": "لأني نذير لكم من عذابه، مبيِّن لكم شرعه"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: أنا منذر، لست كما تزعمون",
-      "en": "Ibn Kathir: I am a warner, not as you claim",
+      "ar": "لأني نذير لكم من عذابه، مبين لكم شرعه",
+      "en": "For I am a warner to you of His punishment, making His law clear to you",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
