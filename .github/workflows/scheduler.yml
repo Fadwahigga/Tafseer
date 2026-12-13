@@ -118,14 +118,16 @@ jobs:
           LEFT=$(items_left state/juz_amma_next.txt 37 state/juz_amma_uploaded.txt)
           run_if_behind juz_amma.yml "1700" "Update juz amma state after video " "$LEFT"
 
-          # TikTok (tiktok.yml): 12 tafseer episodes a day, every two hours. It posts to TikTok, not
+          # TikTok (tiktok.yml): 4 tafseer episodes a day (9:00, 15:00, 19:00, 22:00 Riyadh, when
+          # Arabic-speaking viewers are on; fewer, better-placed posts reach more people on a new
+          # account than 12 near-identical ones). It posts to TikTok, not
           # YouTube, so it is left out of LAST24, CAP and the YouTube pause; TikTok's own cap is 15
           # videos in 24 hours. Same due / done today / busy test as run_if_behind. A run that ends
           # "held" (TikTok still processing) commits nothing, so the next hour starts the same
           # episode again and records it once TikTok has published it.
           LEFT=$(items_left state/tiktok_next.txt "$((10#$LAST_EP))" state/tiktok_uploaded.txt)
           due=0
-          for s in 0100 0300 0500 0700 0900 1100 1300 1500 1700 1900 2100 2300; do
+          for s in 0600 1200 1600 1900; do
             [ "$((10#$s))" -le "$((10#$NOW))" ] && due=$((due + 1))
           done
           done_today=$(TZ=UTC git log origin/main -n 500 --date=format-local:%F --format='%cd %s' \

@@ -3,8 +3,9 @@ name: Render and post episode to TikTok
 # Posts tafseer episodes to the channel's TikTok account through Zernio (scripts/upload_tiktok.py),
 # in order from episode 1, with its own pointer and list (state/tiktok_next.txt,
 # state/tiktok_uploaded.txt), so it never touches the YouTube workflows or their state. It renders
-# the episode again (the YouTube artifacts expire after 30 days) as the same 1920x1080 video.
-# scheduler.yml starts it 12 times a day (every two hours) with no number; it can also be started
+# the episode with scripts/render_tiktok.py: vertical 1080x1920, opening on the ayah, with its own
+# cover and caption (render.py and the YouTube video are untouched).
+# scheduler.yml starts it 4 times a day with no number; it can also be started
 # by hand. Its state commit message ("Update tiktok state after episode N") is the scheduler's
 # TikTok counter and is not one it counts toward YouTube's cap.
 on:
@@ -88,7 +89,7 @@ jobs:
         run: python scripts/check_sources.py "${{ steps.pick.outputs.file }}"
 
       - name: Render
-        run: python scripts/render.py "${{ steps.pick.outputs.file }}" out
+        run: python scripts/render_tiktok.py "${{ steps.pick.outputs.file }}" out
 
       - name: Post to TikTok
         id: upload
@@ -104,8 +105,8 @@ jobs:
             exit 1
           fi
           python scripts/upload_tiktok.py \
-            "out/episode_${{ steps.pick.outputs.num }}.mp4" \
-            "out/episode_${{ steps.pick.outputs.num }}_metadata.txt" \
+            "out/episode_${{ steps.pick.outputs.num }}_tiktok.mp4" \
+            "out/episode_${{ steps.pick.outputs.num }}_tiktok.txt" \
             "${{ steps.pick.outputs.n }}"
 
       - name: Save state (posted list, and next episode on runs without a number)
