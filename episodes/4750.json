@@ -9,8 +9,8 @@
   "translation_en": "Then is this magic, or do you not see?",
   "translation_edition": "Saheeh International",
   "translation_translator": "Saheeh International",
-  "title_ar": "أفسحر هذا | تفسير الطور (15)",
-  "title_en": "Is this magic? | Tafsir of At-Tur (15)",
+  "title_ar": "أفسحر هذا؟ يقال للمكذبين عند النار | تفسير الطور (15)",
+  "title_en": "Is this magic? the deniers are asked at the Fire | Tafsir of At-Tur (15)",
   "sources": [
     {
       "id": "saadi",
@@ -23,20 +23,20 @@
       "excerpt": "لما رأوا النار والعذاب قيل لهم من باب التقريع ... والجواب انتفاء الأمرين ... بل حجة الله قد قامت عليهم ... إلى ما جاء به الرسول صلى الله عليه وسلم من الحق المبين"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/52:15/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 52:1, 52:2, 52:3, 52:4, 52:5, 52:6, 52:7, 52:8, 52:9, 52:10",
-      "retrieved": "2026-12-11",
-      "excerpt": "while admonishing and chastising them"
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/52:15/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 52:15",
+      "retrieved": "2026-12-13",
+      "excerpt": "أفسحر ما تشاهدونه من العذاب أم أنتم لا تنظرون؟"
     }
   ],
   "summary": [
     {
-      "ar": "لما رأوا النار قيل لهم تقريعا: أهذا سحر لا حقيقة له، أم كنتم لا تبصرون؟",
-      "en": "When they see the Fire they are asked in reproach: is this magic with no reality, or were you blind?",
+      "ar": "يحتمل أن المعنى: لما رأوا النار قيل لهم تقريعا: أهذا سحر أم كنتم لا تبصرون؟",
+      "en": "Possibly: on seeing the Fire they are asked in reproach: is this magic, or were you blind?",
       "source_ids": [
         "saadi"
       ]
@@ -56,10 +56,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: تقوله الملائكة لهم تقريعا وتوبيخا",
-      "en": "Ibn Kathir: the angels say it to them in rebuke and reproach",
+      "ar": "الميسر: أفسحر ما تشاهدونه من العذاب أم أنتم لا تنظرون؟",
+      "en": "Al-Muyassar: is the punishment you are seeing magic, or do you not see?",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
