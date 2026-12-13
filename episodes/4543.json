@@ -23,14 +23,14 @@
       "excerpt": "هذا استدلال منه تعالى على الإعادة بعد الموت بما هو أبلغ منها ... ولم يعي بخلقهن فكيف تعجزه إعادتكم بعد موتكم"
     },
     {
-      "id": "ibn_kathir",
-      "name_ar": "تفسير ابن كثير، مختصر",
-      "name_en": "Tafsir Ibn Kathir (abridged, English)",
-      "author": "Hafiz Ibn Kathir",
-      "url": "https://quran.com/46:33/tafsirs/en-tafisr-ibn-kathir",
-      "passage_ref": "Quran.com tafsir resource en-tafisr-ibn-kathir, ayah 46:33, 46:34, 46:35",
-      "retrieved": "2026-12-11",
-      "excerpt": "Allah then commands His Messenger to observe patience with those who rejected him among his people."
+      "id": "muyassar",
+      "name_ar": "التفسير الميسر",
+      "name_en": "Al-Tafsir al-Muyassar",
+      "author": "King Fahd Complex",
+      "url": "https://quran.com/46:33/tafsirs/ar-tafsir-muyassar",
+      "passage_ref": "Quran.com tafsir resource ar-tafsir-muyassar, ayah 46:33",
+      "retrieved": "2026-12-13",
+      "excerpt": "بلى، ذلك أمر يسير على الله تعالى الذي لا يعجزه شيء، إنه على كل شيء قدير"
     }
   ],
   "summary": [
@@ -49,10 +49,10 @@
       ]
     },
     {
-      "ar": "ابن كثير: أمر رسوله بالصبر على تكذيب قومه",
-      "en": "Ibn Kathir: He commands His Messenger to be patient with his people's denial",
+      "ar": "الميسر: بلى، ذلك أمر يسير على الله الذي لا يعجزه شيء، إنه على كل شيء قدير",
+      "en": "Al-Muyassar: yes, that is easy for Allah, whom nothing can frustrate; He has power over all things",
       "source_ids": [
-        "ibn_kathir"
+        "muyassar"
       ]
     }
   ],
