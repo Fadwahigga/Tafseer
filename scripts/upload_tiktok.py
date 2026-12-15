@@ -13,6 +13,8 @@ Other environment variables:
   ZERNIO_ACCOUNT_ID  the Zernio id of the TikTok account; if unset, the one connected TikTok
                      account is looked up (and the run fails if there are none or several).
   UPLOADED_FILE      the dedupe list, default state/tiktok_uploaded.txt.
+  EXTERNAL_ID_PREFIX the start of each post's externalId, default "tafseer-tiktok-episode-"
+                     (tiktok_duas.yml sets "tafseer-tiktok-dua-", so dua N never matches episode N).
   DRY_RUN            "1" to check everything and print the request without posting.
 
 Usage:
@@ -25,8 +27,8 @@ The thumbnail render.py writes beside the video (<video stem>_thumb.jpg) becomes
 (video_cover_image_url), best-effort: without it TikTok picks a frame.
 Accounts Zernio connects through TikTok's Business app publish videos as public only.
 
-Never twice, never skipped. Every post carries the externalId "tafseer-tiktok-episode-N"
-(kept by Zernio for good) and the same Idempotency-Key. Before anything is uploaded, Zernio is
+Never twice, never skipped. Every post carries the externalId EXTERNAL_ID_PREFIX + N
+("tafseer-tiktok-episode-N", kept by Zernio for good) and the same Idempotency-Key. Before anything is uploaded, Zernio is
 asked for this episode's posts on this account:
   - one TikTok published: it is recorded, nothing is posted again (a run that posted but died
     before its state was committed);
@@ -53,6 +55,7 @@ import urllib.request
 
 API = "https://zernio.com/api/v1"
 UPLOADED_FILE = os.environ.get("UPLOADED_FILE", "state/tiktok_uploaded.txt")
+EXTERNAL_ID_PREFIX = os.environ.get("EXTERNAL_ID_PREFIX", "tafseer-tiktok-episode-")
 CAPTION_MAX = 2200  # TikTok's caption limit
 ATTEMPTS = 3
 RETRY_WAIT_SEC = 30  # times the attempt number
@@ -287,7 +290,7 @@ def main():
         return 0
 
     text = caption(meta)
-    ext = f"tafseer-tiktok-episode-{episode}"
+    ext = f"{EXTERNAL_ID_PREFIX}{episode}"
     print(f"Episode {episode}: {text.splitlines()[0]}")
     print(f"File: {video} ({os.path.getsize(video)} bytes). Caption: {len(text)} characters")
     if os.environ.get("DRY_RUN") == "1":

@@ -5,7 +5,7 @@ piece runs, the contracts between pieces, and the traps. It describes the code a
 `README.md` is the human introduction; `docs/change-log/` is the history and the reasons.
 When the two disagree with the code, the code wins and this file gets fixed.
 
-Last reviewed against the code: 2026-12-13.
+Last reviewed against the code: 2026-12-16.
 
 ## 1. What the project is
 
@@ -42,7 +42,7 @@ state files in section 4 and from `ls episodes | sort -n | tail -1`.
 - `duas/duas.json` 35 duas over 38 ayat; `juz_amma/juz_amma.json` 37 surahs, 564 ayat
 - `scripts/` all code (section 6 to 10); `tests/` two files that must FAIL their checks
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
-- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml` and `tiktok.yml`
+- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml`, `tiktok.yml` and `tiktok_duas.yml`
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
 - `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
   (the log convention)
@@ -83,6 +83,7 @@ rendering the same item each time.
 | `state/juz_amma_next.txt`, `state/juz_amma_uploaded.txt` | same for Juz Amma (uploaded list is created on first upload) | `juz_amma.yml` |
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
 | `state/tiktok_next.txt`, `state/tiktok_uploaded.txt` | next tafseer episode for TikTok, and `N zernioPostId` per posted episode (created on first post) | `tiktok.yml` |
+| `state/tiktok_duas_next.txt`, `state/tiktok_duas_uploaded.txt` | same for duas 1 to 35 on TikTok | `tiktok_duas.yml` |
 | `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless) | the five upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
@@ -120,14 +121,17 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 | `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
 | `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
 | `tiktok.yml` | 0600 1200 1600 1900 | 9, 15, 19, 22 | `Update tiktok state after episode ` | some episode from `state/tiktok_next.txt` to the highest file is not in `state/tiktok_uploaded.txt` |
+| `tiktok_duas.yml` | 0900 1730 | 12, 20:30 | `Update tiktok duas state after dua ` | same, from `state/tiktok_duas_next.txt` to 35 |
 
-`tiktok.yml` has its own block, not `run_if_behind`: it posts to TikTok, so it is left out of
-`LAST24`, `CAP` and the YouTube pause (TikTok's own cap is 15 videos in 24 hours). 4 a day,
+The two TikTok workflows go through `run_tiktok`, not `run_if_behind`: they post to TikTok, so
+they are left out of `LAST24`, `CAP` and the YouTube pause (TikTok's own cap is 15 videos in 24
+hours; 6 a day while the duas run). Tafseer 4 a day,
 at hours Arabic-speaking viewers are on: a new account posting many near-identical videos
 reaches fewer people, and it keeps the private repo well under GitHub Free's 2,000 Actions
-minutes a month (scheduler about 720, YouTube about 540, TikTok about 240); when they run out
+minutes a month (scheduler about 720, YouTube about 540, TikTok about 240, plus roughly 100 for
+the 35 duas, once); when they run out
 every workflow stops, YouTube included. A held TikTok run commits nothing, so the next hour
-starts the same episode again.
+starts the same item again.
 
 `LEFT` skips uploaded items (`items_left`) because the workflow does: if the only items left
 were uploaded ahead by hand, the run would end "done" without moving the pointer and the
@@ -263,10 +267,23 @@ ayah slides split in two). It imports `render`, so a change to `render`'s fonts,
 colours reaches it. Secret `ZERNIO_API_KEY`; optional repo variable `ZERNIO_ACCOUNT_ID` (else the one connected
 TikTok account is looked up, and none or several fails the run).
 
+**Duas on TikTok:** `tiktok_duas.yml` posts duas 1 to 35 the same way, 2 a day from dua 1
+(video 36, all the duas together, is not posted: too long for TikTok), with its own pointer
+and list and `EXTERNAL_ID_PREFIX` `tafseer-tiktok-dua-`. It renders with
+`scripts/render_tiktok_duas.py N OUT`, which imports `render_tiktok` (frame, header, safe zone,
+fitting), `render_duas` (data, `REPEAT`) and `render_surahs` (per-ayah WAVs): no title slide,
+the dua's ayah slides recited 3 times from the first second, each lasting its recitation, with
+the transliteration and `1 / 3` under the text, then a 4 s silent credits slide. It writes
+`dua_NNN_tiktok.mp4`, `_tiktok_thumb.jpg` (cover) and `_tiktok.txt` (caption: dua and
+transliteration, who made it, the ayah and translation, hashtags, YouTube link).
+`render_tiktok_duas.py --check` lays out all 35 (all fit on 2026-12-16, none split). TikTok
+playlists cannot be set through Zernio or TikTok's posting API (Zernio has playlists for
+YouTube only); a playlist is made by hand in the TikTok app.
+
 Usage `upload_tiktok.py VIDEO META N`, `DRY_RUN=1` prints the caption and exits 0. Order: skip
 if `N` is in `state/tiktok_uploaded.txt`; caption = metadata title, blank line, description,
 cut to 2,200 characters. Every post carries `externalId` and `Idempotency-Key`
-`tafseer-tiktok-episode-N`. Before uploading anything, Zernio is asked for that externalId on
+`EXTERNAL_ID_PREFIX` + N (default `tafseer-tiktok-episode-N`). Before uploading anything, Zernio is asked for that externalId on
 the account (`GET /posts?externalId=`, kept for good, unlike the 24-hour key): a published post
 is recorded and nothing is posted; one in progress is waited for; a failed one is re-published
 with `POST /posts/{id}/retry`; one removed from TikTok (`cancelled`) fails the run for a person
@@ -442,9 +459,12 @@ EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 8. The cron-job.org token expires 2027-12-10.
 9. `check_youtube.py` reads `YOUTUBE_PLAYLIST_ID` and `UPLOADED_FILE` from the workflows as
    `KEY: "value"` lines; written another way, that playlist drops out of the weekly check.
-10. `tiktok.yml` must never get a `YOUTUBE_PLAYLIST_ID` line (the weekly check would read its
-    TikTok list as a YouTube one), and its commit message "Update tiktok state after episode N"
-    must not match the scheduler's YouTube counter patterns.
+10. `tiktok.yml` and `tiktok_duas.yml` must never get a `YOUTUBE_PLAYLIST_ID` line (the weekly
+    check would read their TikTok list as a YouTube one), and their commit messages ("Update
+    tiktok state after episode N", "Update tiktok duas state after dua N") must not match the
+    scheduler's YouTube counter patterns. `tiktok_duas.yml` must keep its own
+    `EXTERNAL_ID_PREFIX`: with the default, dua N would find tafseer episode N's post and record
+    it instead of posting.
 
 ## 13. Known gaps between docs and code (as of last review)
 

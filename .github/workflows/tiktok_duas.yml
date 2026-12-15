@@ -1,0 +1,168 @@
+name: Render and post dua to TikTok
+
+# Posts duas 1 to 35 of the Duas playlist to the channel's TikTok account through Zernio
+# (scripts/upload_tiktok.py), in order from dua 1, with its own pointer and list
+# (state/tiktok_duas_next.txt, state/tiktok_duas_uploaded.txt) and its own externalId prefix, so it
+# never touches tiktok.yml, duas.yml or their state. Video 36 (all the duas together) is not posted:
+# it is too long for TikTok. It renders with scripts/render_tiktok_duas.py: vertical 1080x1920,
+# opening on the ayah, recited three times, with its own cover and caption.
+# scheduler.yml starts it 2 times a day with no number; it can also be started by hand. Its state
+# commit message ("Update tiktok duas state after dua N") is the scheduler's counter for it and
+# matches neither the YouTube cap's patterns nor tiktok.yml's.
+on:
+  workflow_dispatch:
+    inputs:
+      dua_number:
+        description: "Dua number 1 to 35 to post (leave empty to use the next one in state/tiktok_duas_next.txt)"
+        required: false
+        default: ""
+
+# ---- Settings you can change ------------------------------------------------
+env:
+  POST_TO_TIKTOK: "true"         # "false" = render only, never post
+  UPLOADED_FILE: "state/tiktok_duas_uploaded.txt"
+  EXTERNAL_ID_PREFIX: "tafseer-tiktok-dua-"
+# -----------------------------------------------------------------------------
+
+permissions:
+  contents: write   # to save state/tiktok_duas_next.txt and state/tiktok_duas_uploaded.txt after a run
+  issues: write     # to open "Scheduled run failed" issues and close them on recovery
+
+concurrency:
+  group: tafseer-tiktok-duas
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    steps:
+      # The branch tip, not the event SHA: a run that waited in the queue must read the state
+      # its predecessor pushed, or it picks the same item again.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0   # the save step rebases before pushing
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system packages (cached)
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        with:
+          packages: ffmpeg libraqm0 fonts-noto-core fonts-noto-ui-core
+          version: 1.0
+
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick dua
+        id: pick
+        env:
+          INPUT_NUMBER: ${{ github.event.inputs.dua_number }}
+        run: |
+          if [ -n "$INPUT_NUMBER" ]; then N="$INPUT_NUMBER"; else N="$(cat state/tiktok_duas_next.txt)"; fi
+          # Digits only, no leading zero: printf reads 010 as octal (008) and 'x as a character code,
+          # and the number is pasted into later steps
+          case "$N" in
+            ""|*[!0-9]*|0*) echo "Dua number must be a whole number from 1 (no leading zero), got '$N'." >&2; exit 1 ;;
+          esac
+          # A run that takes the next item steps past any already posted by a hand run
+          if [ -z "$INPUT_NUMBER" ]; then
+            while [ -f "$UPLOADED_FILE" ] && grep -q "^$N " "$UPLOADED_FILE"; do N=$((N + 1)); done
+          fi
+          if [ "$N" -gt 35 ]; then
+            if [ -n "$INPUT_NUMBER" ]; then echo "Dua number must be 1 to 35, got $N." >&2; exit 1; fi
+            echo "::notice::All 35 duas are posted to TikTok; nothing to do."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "done=false" >> "$GITHUB_OUTPUT"
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "num=$(printf '%03d' "$N")" >> "$GITHUB_OUTPUT"
+          echo "auto=$([ -z "$INPUT_NUMBER" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Check duas data (gate)
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/make_duas.py check   # every label in its ayah, every recitation file on EveryAyah
+
+      - name: Render
+        if: steps.pick.outputs.done != 'true'
+        run: python scripts/render_tiktok_duas.py "${{ steps.pick.outputs.n }}" out
+
+      - name: Post to TikTok
+        id: upload
+        if: env.POST_TO_TIKTOK == 'true' && steps.pick.outputs.done != 'true'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_ACCOUNT_ID: ${{ vars.ZERNIO_ACCOUNT_ID }}
+        run: |
+          echo "dry_run=${DRY_RUN:-}" >> "$GITHUB_OUTPUT"   # read by Save state: a dry run posts nothing
+          if [ -z "$ZERNIO_API_KEY" ]; then
+            # Fail, not skip: a skipped post would still advance state/tiktok_duas_next.txt and lose the dua
+            echo "::error::POST_TO_TIKTOK is true but the ZERNIO_API_KEY secret is missing"
+            exit 1
+          fi
+          python scripts/upload_tiktok.py \
+            "out/dua_${{ steps.pick.outputs.num }}_tiktok.mp4" \
+            "out/dua_${{ steps.pick.outputs.num }}_tiktok.txt" \
+            "${{ steps.pick.outputs.n }}"
+
+      - name: Save state (posted list, and next dua on runs without a number)
+        # held: TikTok is still processing the post, so nothing was recorded and the pointer stays;
+        # the next run finds the post by its externalId and records it once published.
+        if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.dry_run != '1' && steps.upload.outputs.held != 'true' && (steps.pick.outputs.auto != 'true' || steps.upload.outcome == 'success')
+        run: |
+          if [ "${{ steps.pick.outputs.auto }}" = "true" ]; then
+            echo $(( ${{ steps.pick.outputs.n }} + 1 )) > state/tiktok_duas_next.txt
+          fi
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+          else
+            git commit -m "Update tiktok duas state after dua ${{ steps.pick.outputs.n }}"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ "$attempt" = 3 ]; then echo "could not push the state files after 3 attempts" >&2; exit 1; fi
+              sleep 15
+            done
+          fi
+
+      - name: Close the failure issue for this dua, if one is open
+        if: success() && steps.pick.outputs.done != 'true' && steps.upload.outputs.held != 'true'   # a held post is not published yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Scheduled run failed: tiktok dua $N"
+          for NUM in $(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number"); do
+            gh issue close "$NUM" --comment "A run for TikTok dua $N succeeded: $RUN"
+          done
+
+      - name: Open or update the failure issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          N: ${{ steps.pick.outputs.n }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          N="${N:-$(cat state/tiktok_duas_next.txt 2>/dev/null || echo unknown)}"
+          TITLE="Scheduled run failed: tiktok dua $N"
+          NUM="$(gh issue list --state open --search "\"$TITLE\" in:title" --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "Failed again: $RUN"
+          else
+            gh issue create --title "$TITLE" --body "$(printf '%s\n\n%s\n\n%s\n\n%s' \
+              "The TikTok dua run failed before its state was saved, so the next run retries dua $N. Nothing is skipped." \
+              "Run: $RUN" \
+              "This issue closes itself when a run for TikTok dua $N succeeds." \
+              "@$OWNER")"
+          fi
