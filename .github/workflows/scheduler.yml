@@ -49,13 +49,13 @@ jobs:
           NOW=$(date -u +%H%M)
           TODAY=$(date -u +%F)
 
-          # Uploads in the last 24 hours, from every playlist's state commit (surahs and manual
-          # runs too, since the channel counts them all). Each run this scheduler starts, or finds
+          # Uploads in the last 24 hours, from every playlist's state commit (surahs, manual runs
+          # and the one-time Shorts too, since the channel counts them all). Each run this scheduler starts, or finds
           # still running, is added as it goes: it will upload within minutes.
           CAP=10   # hold at 10: every upload with 9 or fewer before it went through (2026-12-12)
           CUTOFF=$(( $(date -u +%s) - 86400 ))
           LAST24=$(git log origin/main -n 500 --format='%ct %s' | awk -v c="$CUTOFF" '$1 >= c' | cut -d' ' -f2- \
-            | grep -cE '^Update (state after episode|names state after name|duas state after dua|juz amma state after video|surahs state after) ' || true)
+            | grep -cE '^Update (state after episode|names state after name|duas state after dua|juz amma state after video|surahs state after|shorts state after dua) ' || true)
           echo "uploads in the last 24 hours: $LAST24 (cap $CAP)"
 
           # A run YouTube refused for the upload limit wrote the time its pause ends; the latest wins.

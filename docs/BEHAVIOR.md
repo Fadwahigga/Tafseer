@@ -42,7 +42,7 @@ state files in section 4 and from `ls episodes | sort -n | tail -1`.
 - `duas/duas.json` 35 duas over 38 ayat; `juz_amma/juz_amma.json` 37 surahs, 564 ayat
 - `scripts/` all code (section 6 to 10); `tests/` two files that must FAIL their checks
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
-- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml`, `tiktok.yml` and `tiktok_duas.yml`
+- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml`, `tiktok.yml`, `tiktok_duas.yml` and the one-time `shorts_duas.yml` (section 10)
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
 - `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
   (the log convention)
@@ -84,7 +84,8 @@ rendering the same item each time.
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
 | `state/tiktok_next.txt`, `state/tiktok_uploaded.txt` | next tafseer episode for TikTok, and `N zernioPostId` per posted episode (created on first post) | `tiktok.yml` |
 | `state/tiktok_duas_next.txt`, `state/tiktok_duas_uploaded.txt` | same for duas 1 to 35 on TikTok | `tiktok_duas.yml` |
-| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless) | the five upload workflows |
+| `state/shorts_uploaded.txt` | `N videoId privacy` per YouTube Short of duas 1 to 3 (one-time) | `shorts_duas.yml` |
+| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless); `upload_pause_shorts.txt` was written by hand to hold uploads until 10:30 UTC on 2026-12-18 for the Shorts | the five upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
 (exit 0, run green), and a run with no number steps past listed items before rendering
@@ -104,8 +105,8 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 - Starts the workflow once if `LEFT=yes`, `busy=0`, `done_today < due`, no pause is running
   and the rolling count is under the cap. A failed `gh` call warns and skips that playlist for the hour; the others
   still run.
-- **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs and manual runs
-  included) with a committer time in the last 24 hours, plus each run this scheduler finds
+- **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs, manual runs and
+  the one-time Shorts' `Update shorts state after dua ` included) with a committer time in the last 24 hours, plus each run this scheduler finds
   running or starts as it goes. At `CAP=10` nothing starts and the run says "Held ... back";
   a later hour starts it. So a run starts only with 9 or fewer uploads before it, the most
   YouTube has always accepted. The normal schedule is 9 a day; a same slot that ran late
@@ -424,6 +425,13 @@ video 36 has one fixed title). Outputs `surah_<item>_<RRR>`, `dua_NNN`, `juz_amm
 renderers, and `render_names.py`, take `--frames-only` (PNGs only, no audio, no network).
 The `check` gates count any network error as a missing file (`make_surahs.has_file`), so an
 EveryAyah outage fails the duas and juz amma gates; the next hour retries.
+
+**YouTube Shorts, one time.** `shorts_duas.yml` (manual only, never started by the scheduler)
+renders duas 1 to 3 with `render_tiktok_duas.py` (vertical, 52 to 84 s, so YouTube makes them
+Shorts) and uploads them public, in no playlist, titled with the caption's hook plus `#Shorts`,
+listed in `state/shorts_uploaded.txt`. It starts only when `LAST24` plus the Shorts left is 9 or
+less, and commits after each upload so the scheduler counts it. Delete the workflow once all 3
+are listed; the `shorts state after dua` pattern in the scheduler can go 24 hours after that.
 
 ## 11. Editorial and text rules
 
