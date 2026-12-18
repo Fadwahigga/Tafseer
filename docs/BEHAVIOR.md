@@ -426,7 +426,8 @@ renderers, and `render_names.py`, take `--frames-only` (PNGs only, no audio, no 
 The `check` gates count any network error as a missing file (`make_surahs.has_file`), so an
 EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 
-**YouTube Shorts, one time.** `shorts_duas.yml` (manual only, never started by the scheduler)
+**YouTube Shorts, one time.** `shorts_duas.yml` (manual only, never started by the scheduler;
+disabled in GitHub since 2026-12-18, paused with none uploaded)
 renders duas 1 to 3 with `render_tiktok_duas.py` (vertical, 52 to 84 s, so YouTube makes them
 Shorts) and uploads them public, in no playlist, titled with the caption's hook plus `#Shorts`,
 listed in `state/shorts_uploaded.txt`. It starts only when `LAST24` plus the Shorts left is 9 or
