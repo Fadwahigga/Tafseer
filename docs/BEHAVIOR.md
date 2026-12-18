@@ -85,7 +85,7 @@ rendering the same item each time.
 | `state/tiktok_next.txt`, `state/tiktok_uploaded.txt` | next tafseer episode for TikTok, and `N zernioPostId` per posted episode (created on first post) | `tiktok.yml` |
 | `state/tiktok_duas_next.txt`, `state/tiktok_duas_uploaded.txt` | same for duas 1 to 35 on TikTok | `tiktok_duas.yml` |
 | `state/shorts_uploaded.txt` | `N videoId privacy` per YouTube Short of duas 1 to 3 (one-time) | `shorts_duas.yml` |
-| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless); `upload_pause_shorts.txt` was written by hand to hold uploads until 10:30 UTC on 2026-12-18 for the Shorts | the five upload workflows |
+| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless); `upload_pause_shorts.txt` was written by hand to hold uploads for the Shorts (until 10:30 UTC on 2026-12-18, missed; again until 13:30 UTC on 2026-12-19) | the five upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
 (exit 0, run green), and a run with no number steps past listed items before rendering

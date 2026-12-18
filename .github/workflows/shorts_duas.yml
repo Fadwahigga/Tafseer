@@ -7,7 +7,7 @@ name: One-time YouTube Shorts, duas 1 to 3
 # Each upload commits "Update shorts state after dua N", which scheduler.yml counts in LAST24 so
 # the regular uploads make room. It starts only when the last 24 hours plus the Shorts left come to 9 or
 # fewer, so the Shorts never take the channel past 9 (state/upload_pause_shorts.txt held the regular
-# uploads back on the morning of 2026-12-18 to make that room).
+# uploads back on the mornings of 2026-12-18 and 19 to make that room).
 on:
   workflow_dispatch:
 
