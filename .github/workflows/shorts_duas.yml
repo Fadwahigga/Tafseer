@@ -1,6 +1,7 @@
 name: One-time YouTube Shorts, duas 1 to 3
 
-# One-time, started by hand only (no schedule, the scheduler never starts it); delete this file
+# One-time, no timer of its own: scheduler.yml starts it (or a person, by hand); delete this file
+# and the Shorts block in scheduler.yml
 # once duas 1 to 3 are in state/shorts_uploaded.txt. Renders duas 1, 2 and 3 vertically with
 # scripts/render_tiktok_duas.py (1080x1920, under 3 minutes, so YouTube makes them Shorts) and
 # uploads them with scripts/upload_youtube.py, public, in no playlist, with their own list.

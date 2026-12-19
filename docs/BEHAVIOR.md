@@ -114,6 +114,10 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 - **Pause after a refusal:** the newest `state/upload_pause_*.txt` value in the future means
   "Uploads paused until HH:MM UTC" and every playlist is held. A refused run writes now plus
   3 hours, so the first scheduler run after that starts again.
+- **The one-time Shorts first:** while `shorts_duas.yml` exists and some of duas 1 to 3 are not
+  in `state/shorts_uploaded.txt`, the scheduler starts it before the playlists, in the first
+  hour with no pause and `LAST24` plus the Shorts left at 9 or fewer, and adds the Shorts left
+  to `LAST24`. A failed run is started again the next hour with room.
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
@@ -426,8 +430,8 @@ renderers, and `render_names.py`, take `--frames-only` (PNGs only, no audio, no 
 The `check` gates count any network error as a missing file (`make_surahs.has_file`), so an
 EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 
-**YouTube Shorts, one time.** `shorts_duas.yml` (manual only, never started by the scheduler;
-enabled again on 2026-12-20, to be started at 12:10 UTC that day, when the last 24 hours hold 6)
+**YouTube Shorts, one time.** `shorts_duas.yml` (no timer of its own; started by the
+scheduler, section 5, or by hand; due to start at 13:07 UTC on 2026-12-20)
 renders duas 1 to 3 with `render_tiktok_duas.py` (vertical, 52 to 84 s, so YouTube makes them
 Shorts) and uploads them public, in no playlist, titled with the caption's hook plus `#Shorts`,
 listed in `state/shorts_uploaded.txt`. It starts only when `LAST24` plus the Shorts left is 9 or
