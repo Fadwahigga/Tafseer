@@ -431,12 +431,15 @@ The `check` gates count any network error as a missing file (`make_surahs.has_fi
 EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 
 **YouTube Shorts, one time.** `shorts_duas.yml` (no timer of its own; started by the
-scheduler, section 5, or by hand; due to start at 13:07 UTC on 2026-12-20)
+scheduler, section 5, or by hand; ran at 13:07 UTC on 2026-12-20, all 3 up)
 renders duas 1 to 3 with `render_tiktok_duas.py` (vertical, 52 to 84 s, so YouTube makes them
 Shorts) and uploads them public, in no playlist, titled with the caption's hook plus `#Shorts`,
 listed in `state/shorts_uploaded.txt`. It starts only when `LAST24` plus the Shorts left is 9 or
 less, and commits after each upload so the scheduler counts it. Delete the workflow once all 3
 are listed; the `shorts state after dua` pattern in the scheduler can go 24 hours after that.
+YouTube blocks worldwide any Short over 1 minute with a Content ID claim, and Alafasy's
+recitation is claimed ("El Sheikh Mashary Rashed El Afasi"), so a Short must stay under 60 s:
+dua 2 at 84 s was blocked and was replaced by hand (Studio) with a 57 s render recited twice.
 
 ## 11. Editorial and text rules
 
