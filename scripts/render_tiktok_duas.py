@@ -7,7 +7,8 @@ fitting, render_duas.py's data, and render_surahs.py's per-ayah recitation, and 
 needs:
   - no silent title slide: the video opens on the dua's ayah with the recitation from the first second;
   - the ayah slides recited REPEAT times, each lasting exactly its recitation (a split verse shares
-    it), with the transliteration and the repeat counter under the text;
+    it), with the transliteration and the repeat counter under the text (fewer times when MAX_SECONDS
+    is given, see below);
   - a short silent credits slide at the end.
 
 Writes, in OUT_DIR: dua_NNN_tiktok.mp4, dua_NNN_tiktok_thumb.jpg (the cover, picked up by
@@ -16,6 +17,10 @@ description, the format upload_tiktok.py reads).
 
 Usage:
   python scripts/render_tiktok_duas.py N OUT_DIR   (N: 1 to 35)
+  python scripts/render_tiktok_duas.py N OUT_DIR MAX_SECONDS
+      # the YouTube Shorts (shorts_duas.yml): recited 3, 2 or 1 times, the most that keeps the
+      # video at MAX_SECONDS or less (YouTube blocks a Short over 1 minute with a Content ID claim,
+      # and Alafasy's recitation is claimed); exits 3 and writes nothing if once is already longer
   python scripts/render_tiktok_duas.py --check     # lay out every slide and cover of all 35,
                                                    # render nothing; exits 1 if any text does not fit
 """
@@ -33,6 +38,8 @@ from render import CREDIT_AR, CREDIT_EN, GOLD, MUTED, WHITE, BG, draw_lamp  # no
 
 LAST = D.ALL_N - 1  # 35; video 36 is not posted
 CREDITS_SEC = 4.0
+REPEAT_WORDS = {D.REPEAT: (D.REPEAT_AR, D.REPEAT_EN), 2: ("مرتين", "twice")}  # 1: no repeat wording
+TOO_LONG = 3  # exit code: over MAX_SECONDS even recited once
 
 
 def ayah_ep(data, d, a):
@@ -126,11 +133,16 @@ def cover(d):
     return img
 
 
-def caption(data, d, rec):
+def caption(data, d, rec, repeat=D.REPEAT):
     """First line the hook (the dua and its transliteration), then who made it, the ayah and its
     translation, the hashtags and credits; cut to TikTok's 2,200 characters."""
     who_en = d["who_en"][0].upper() + d["who_en"][1:]
     reciter_tag = "".join(c for c in rec["name_en"] if c.isalnum())
+    if repeat == 1:
+        recited = f"بصوت القارئ {rec['name_ar']} | Recited by {rec['name_en']}"
+    else:
+        ar, en = REPEAT_WORDS[repeat]
+        recited = f"بصوت القارئ {rec['name_ar']}، مكررا {ar} | Recited {en} by {rec['name_en']}"
     lines = [
         f"{d['label_ar']} | {d['translit']}",
         "",
@@ -140,7 +152,7 @@ def caption(data, d, rec):
         "",
         *[f"{a['translation_en']} ({a['key']})" for a in d["ayahs"]],
         "",
-        f"بصوت القارئ {rec['name_ar']}، مكررا {D.REPEAT_AR} | Recited {D.REPEAT_EN} by {rec['name_en']}",
+        recited,
         "",
         f"#Dua #Rabbana #دعاء #ربنا #Quran #القرآن #Islam #{reciter_tag}",
         "",
@@ -172,10 +184,11 @@ def check():
 def main():
     if sys.argv[1:] == ["--check"]:
         return check()
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         print(__doc__)
         return 2
     n, out_dir = int(sys.argv[1]), sys.argv[2]
+    max_sec = float(sys.argv[3]) if len(sys.argv) == 4 else None
     if not 1 <= n <= LAST:
         raise SystemExit(f"N must be 1 to {LAST}, got {n}")
     if not features.check("raqm"):
@@ -189,12 +202,20 @@ def main():
 
     # Each distinct ayah is downloaded once; the repeats reuse its WAV.
     wav_of = dict(zip([a["key"] for a in d["ayahs"]], S.fetch_ayah_wavs(d, rec, work)))
-    played = [a for _ in range(D.REPEAT) for a in d["ayahs"]]
+    repeat = D.REPEAT
+    if max_sec is not None:
+        recitation = sum(wav_of[a["key"]][1] for a in d["ayahs"])
+        repeat = next((r for r in range(D.REPEAT, 0, -1) if r * recitation + CREDITS_SEC <= max_sec), 0)
+        if not repeat:
+            print(f"Dua {n} runs {recitation + CREDITS_SEC:.0f}s recited once, over {max_sec:g}s; nothing rendered")
+            return TOO_LONG
+    played = [a for _ in range(repeat) for a in d["ayahs"]]
     slides = []
-    for r in range(D.REPEAT):
+    for r in range(repeat):
         for a in d["ayahs"]:
             for img, dr, share in ayah_slides(data, d, a):
-                T.draw_rows(dr, [f"{r + 1} / {D.REPEAT}"], T.COUNTER_Y + 20, 28, MUTED, False, 1.3)
+                if repeat > 1:  # "1 / 1" says nothing
+                    T.draw_rows(dr, [f"{r + 1} / {repeat}"], T.COUNTER_Y + 20, 28, MUTED, False, 1.3)
                 slides.append((img, wav_of[a["key"]][1] * share))
     slides.append((slide_credits(data, d, rec), CREDITS_SEC))
 
@@ -226,8 +247,8 @@ def main():
     ], check=True)
     cover(d).save(os.path.join(out_dir, f"{stem}_tiktok_thumb.jpg"), "JPEG", quality=90)
     with open(os.path.join(out_dir, f"{stem}_tiktok.txt"), "w", encoding="utf-8") as f:
-        f.write(caption(data, d, rec))
-    print(f"Wrote {mp4} ({total:.0f}s, {len(slides)} slides), cover and caption")
+        f.write(caption(data, d, rec, repeat))
+    print(f"Wrote {mp4} ({total:.0f}s, {len(slides)} slides, recited {repeat} times), cover and caption")
     return 0
 
 

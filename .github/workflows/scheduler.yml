@@ -7,7 +7,8 @@ name: Scheduler (starts the upload workflows)
 # since 00:00 UTC). A playlist that is behind gets one run, started with no number so it takes
 # the next item and moves its pointer. A missed hour is made up the next time this fires; an
 # upload still missing at midnight UTC is not carried into the next day, so the daily count
-# never goes over 5 tafseer + 2 names + 1 dua + 1 Juz Amma = 9. The channel's upload limit moves
+# never goes over 5 tafseer + 2 names + 1 dua + 1 Juz Amma = 9 (while dua Shorts are left: 3
+# tafseer + 1 name + 1 dua + 1 Juz Amma + 3 Shorts = 9). The channel's upload limit moves
 # (measured 2026-12-09 to 12: refusals came with 10, 11 or 12 uploads in the 24 hours before; every
 # upload with 9 or fewer before it went through), and a per-day count does not bound a rolling
 # window (an outage's catch-up late in the day plus the next morning's slots can pass it), so
@@ -50,8 +51,7 @@ jobs:
           TODAY=$(date -u +%F)
 
           # Uploads in the last 24 hours, from every playlist's state commit (surahs, manual runs
-          # and the one-time Shorts too, since the channel counts them all; the Shorts pattern can go after
-          # 15:10 UTC on 2026-12-21, 24 hours after the last one). Each run this scheduler starts, or finds
+          # and the Shorts too, since the channel counts them all). Each run this scheduler starts, or finds
           # still running, is added as it goes: it will upload within minutes.
           CAP=10   # hold at 10: every upload with 9 or fewer before it went through (2026-12-12)
           CUTOFF=$(( $(date -u +%s) - 86400 ))
@@ -106,18 +106,29 @@ jobs:
             echo no
           }
 
+          # While dua Shorts are left (shorts_duas.yml, 3 a day), tafseer and names give up the slots
+          # they take, so the day stays at 9 uploads; when the Shorts are done, the slots come back.
+          SHORTS_LEFT=$(items_left state/shorts_next.txt 35 state/shorts_uploaded.txt)
+          if [ "$SHORTS_LEFT" = "yes" ]; then
+            TAFSEER_SLOTS="0300 0900 1500"; NAMES_SLOTS="0730"
+          else
+            TAFSEER_SLOTS="0300 0600 0900 1200 1500"; NAMES_SLOTS="0730 1330"
+          fi
+
           LAST_EP=$(ls episodes | sed 's/\.json$//' | sort -n | tail -1)
           LEFT=$(items_left state/next_episode.txt "$((10#$LAST_EP))" state/uploaded.txt)
-          run_if_behind render.yml "0300 0600 0900 1200 1500" "Update state after episode " "$LEFT"
+          run_if_behind render.yml "$TAFSEER_SLOTS" "Update state after episode " "$LEFT"
 
           LEFT=$(items_left state/names_next.txt 99 state/names_uploaded.txt)
-          run_if_behind names.yml "0730 1330" "Update names state after name " "$LEFT"
+          run_if_behind names.yml "$NAMES_SLOTS" "Update names state after name " "$LEFT"
 
           LEFT=$(items_left state/duas_next.txt 36 state/duas_uploaded.txt)
           run_if_behind duas.yml "1630" "Update duas state after dua " "$LEFT"
 
           LEFT=$(items_left state/juz_amma_next.txt 37 state/juz_amma_uploaded.txt)
           run_if_behind juz_amma.yml "1700" "Update juz amma state after video " "$LEFT"
+
+          run_if_behind shorts_duas.yml "0600 1200 1900" "Update shorts state after dua " "$SHORTS_LEFT"
 
           # TikTok: 4 tafseer episodes a day (tiktok.yml: 9:00, 15:00, 19:00, 22:00 Riyadh, when
           # Arabic-speaking viewers are on; fewer, better-placed posts reach more people on a new
@@ -154,7 +165,7 @@ jobs:
           # but not committed it yet, so the check waits for an hour with none running.
           if [ "$(date -u +%u)" = 5 ] && [ "$NOW" -lt 0300 ]; then
             UPLOADING=0
-            for wf in render.yml names.yml duas.yml juz_amma.yml surahs.yml; do
+            for wf in render.yml names.yml duas.yml juz_amma.yml surahs.yml shorts_duas.yml; do
               n=$(gh run list --workflow "$wf" --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length') || n=1
               UPLOADING=$((UPLOADING + n))
             done

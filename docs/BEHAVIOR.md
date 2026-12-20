@@ -15,17 +15,19 @@ Five playlists, each with its own data, renderer and workflow:
 
 | Playlist | Data | Renderer | Workflow | Playlist id | Uploads |
 |---|---|---|---|---|---|
-| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 5 a day |
-| 99 Names of Allah | `names/NNN.json` | `scripts/render_names.py` | `names.yml` | `PLXsWnv9xvb4s` | 2 a day, ends after 99 |
+| Tafseer (one ayah per video) | `episodes/NNN.json` | `scripts/render.py` | `render.yml` | `PLJamlZtnhzsY` | 5 a day (3 while dua Shorts are left) |
+| 99 Names of Allah | `names/NNN.json` | `scripts/render_names.py` | `names.yml` | `PLXsWnv9xvb4s` | 2 a day (1 while dua Shorts are left), ends after 99 |
 | Daily & Weekly Surahs | `surahs/<item>.json` | `scripts/render_surahs.py` | `surahs.yml` | `PLWs68PqCcLwE` | manual only |
 | Duas of the Prophets | `duas/duas.json` | `scripts/render_duas.py` | `duas.yml` | `PLbUMFvADpaFg` | 1 a day, ends after 36 |
+| Dua Shorts (no playlist) | `duas/duas.json` | `scripts/render_tiktok_duas.py` | `shorts_duas.yml` | none | 3 a day, duas 4 to 35 (33 and 35 skipped) |
 | Juz Amma Memorization | `juz_amma/juz_amma.json` | `scripts/render_juz_amma.py` | `juz_amma.yml` | `PLEl6U5x6L_8Y` | 1 a day, ends after 37 |
 
 Everything is free: the Quran Foundation v4 API (`https://api.quran.com/api/v4`, no key),
 EveryAyah.com recitations, GitHub Actions. The channel's upload limit is not fixed: from
 2026-12-09 to 12, YouTube refused uploads ("exceeded the number of videos",
 `uploadLimitExceeded`) with 10, 11 or 12 uploads in the 24 hours before, and accepted every
-upload with 9 or fewer before it. So the schedule is 9 a day and the scheduler starts a run
+upload with 9 or fewer before it. So the schedule is 9 a day (while dua Shorts are left: tafseer 3,
+names 1, duas 1, juz amma 1 and 3 Shorts) and the scheduler starts a run
 only with 9 or fewer in the last 24 hours (`CAP=10`, section 5). The YouTube API quota is the
 second limit: uploads have their own bucket (100 a day), but each tafseer upload spends about
 900 of the 10,000 daily units (two caption tracks at 400, thumbnail 50, playlist 50) and every
@@ -42,7 +44,7 @@ state files in section 4 and from `ls episodes | sort -n | tail -1`.
 - `duas/duas.json` 35 duas over 38 ayat; `juz_amma/juz_amma.json` 37 surahs, 564 ayat
 - `scripts/` all code (section 6 to 10); `tests/` two files that must FAIL their checks
 - `state/` pointers and uploaded lists, committed by the workflows (section 4)
-- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml`, `tiktok.yml` and `tiktok_duas.yml` (section 10)
+- `.github/workflows/` one workflow per playlist plus `scheduler.yml`, `youtube_check.yml`, `tiktok.yml`, `tiktok_duas.yml` and `shorts_duas.yml` (section 10)
 - `.claude/skills/episode-batch/` the only way to add tafseer episodes
 - `CLAUDE.md` (project rules, loaded every session; points here) and `docs/change-log/README.md`
   (the log convention)
@@ -84,8 +86,8 @@ rendering the same item each time.
 | `state/surahs_uploaded.txt` | keys `<item>-<round>` | `surahs.yml` |
 | `state/tiktok_next.txt`, `state/tiktok_uploaded.txt` | next tafseer episode for TikTok, and `N zernioPostId` per posted episode (created on first post) | `tiktok.yml` |
 | `state/tiktok_duas_next.txt`, `state/tiktok_duas_uploaded.txt` | same for duas 1 to 35 on TikTok | `tiktok_duas.yml` |
-| `state/shorts_uploaded.txt` | `N videoId privacy` per YouTube Short of duas 1 to 3 (one-time, finished; a record only) | `shorts_duas.yml` (deleted 2026-12-20) and by hand |
-| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless); `upload_pause_shorts.txt` is written by hand to hold uploads for the Shorts (until 12:30 UTC on 2026-12-20) | the five upload workflows |
+| `state/shorts_next.txt`, `state/shorts_uploaded.txt` | next dua for a YouTube Short (4 on 2026-12-20; moves past a skipped dua too), and `N videoId privacy` per Short (1 to 3 by the first, one-time runs) | `shorts_duas.yml` |
+| `state/upload_pause_<workflow>.txt` | UTC epoch until which the scheduler starts nothing, written when YouTube refused that workflow's upload for the channel limit (one file per workflow, so two refusals never conflict; an old value is harmless); `upload_pause_shorts.txt` was first written by hand to hold uploads for the first Shorts (until 12:30 UTC on 2026-12-20) | the six upload workflows |
 
 The uploaded lists are the dedupe record: a key already listed is skipped by the uploader
 (exit 0, run green), and a run with no number steps past listed items before rendering
@@ -106,7 +108,7 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
   and the rolling count is under the cap. A failed `gh` call warns and skips that playlist for the hour; the others
   still run.
 - **Rolling 24-hour cap:** `LAST24` = state commits of every playlist (surahs, manual runs and
-  the one-time Shorts' `Update shorts state after dua ` included, a pattern that can go after 15:10 UTC on 2026-12-21) with a committer time in the last 24 hours, plus each run this scheduler finds
+  the Shorts' `Update shorts state after dua ` included) with a committer time in the last 24 hours, plus each run this scheduler finds
   running or starts as it goes. At `CAP=10` nothing starts and the run says "Held ... back";
   a later hour starts it. So a run starts only with 9 or fewer uploads before it, the most
   YouTube has always accepted. The normal schedule is 9 a day; a same slot that ran late
@@ -114,6 +116,10 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 - **Pause after a refusal:** the newest `state/upload_pause_*.txt` value in the future means
   "Uploads paused until HH:MM UTC" and every playlist is held. A refused run writes now plus
   3 hours, so the first scheduler run after that starts again.
+- **Shorts take 3 slots while left:** while some dua from `state/shorts_next.txt` to 35 is not
+  in `state/shorts_uploaded.txt`, `render.yml` runs on 0300 0900 1500 and `names.yml` on 0730
+  only; after that they go back to the slots below. The day the Shorts finish, tafseer and
+  names catch up their two slots within `CAP`.
 
 | Workflow | UTC slots | Riyadh | Commit prefix (contract) | LEFT when |
 |---|---|---|---|---|
@@ -121,6 +127,7 @@ The uploaded lists are the dedupe record: a key already listed is skipped by the
 | `names.yml` | 0730 1330 | 10:30, 16:30 | `Update names state after name ` | some item from the pointer to 99 is not in the uploaded list |
 | `duas.yml` | 1630 | 19:30 | `Update duas state after dua ` | same, to 36 |
 | `juz_amma.yml` | 1700 | 20:00 | `Update juz amma state after video ` | same, to 37 |
+| `shorts_duas.yml` | 0600 1200 1900 | 9, 15, 22 | `Update shorts state after dua ` | same, from `state/shorts_next.txt` to 35 |
 | `tiktok.yml` | 0600 1200 1600 1900 | 9, 15, 19, 22 | `Update tiktok state after episode ` | some episode from `state/tiktok_next.txt` to the highest file is not in `state/tiktok_uploaded.txt` |
 | `tiktok_duas.yml` | 0900 1730 | 12, 20:30 | `Update tiktok duas state after dua ` | same, from `state/tiktok_duas_next.txt` to 35 |
 
@@ -426,12 +433,18 @@ renderers, and `render_names.py`, take `--frames-only` (PNGs only, no audio, no 
 The `check` gates count any network error as a missing file (`make_surahs.has_file`), so an
 EveryAyah outage fails the duas and juz amma gates; the next hour retries.
 
-**YouTube Shorts, one time (finished 2026-12-20).** Duas 1 to 3 went up as public Shorts, in no
-playlist, through `shorts_duas.yml` (deleted, with its block in `scheduler.yml`, once all 3 were
-listed in `state/shorts_uploaded.txt`). YouTube blocks worldwide any Short over 1 minute with a
-Content ID claim, and Alafasy's recitation is claimed ("El Sheikh Mashary Rashed El Afasi"), so a
-Short must stay under 60 s: dua 2 at 84 s was blocked and was replaced by hand (Studio) with a
-57 s render recited twice.
+**YouTube Shorts of the duas.** `shorts_duas.yml` (no timer of its own; started by the
+scheduler, section 5, 3 a day, or by hand with a number) renders one dua with
+`render_tiktok_duas.py N OUT MAX_SECONDS` and uploads it public, in no playlist, titled with the
+caption's hook plus `#Shorts`, listed in `state/shorts_uploaded.txt`. YouTube blocks worldwide
+any Short over 1 minute with a Content ID claim, and Alafasy's recitation is claimed ("El Sheikh
+Mashary Rashed El Afasi"): dua 2 at 84 s was blocked on 2026-12-20 and replaced by hand
+(Studio) with a 57 s render recited twice. So with `MAX_SECONDS` (58 in the workflow) the
+renderer recites 3, 2 or 1 times, the most that fits (no `1 / 1` counter, and the caption says
+how many), and exits 3 with nothing written when once is already longer: duas 33 (65 s) and 35
+(78 s). The workflow then moves the pointer under `Skip shorts dua N: ...`, which the scheduler
+does not count. Without `MAX_SECONDS` (TikTok) nothing changes. Duas 1 to 3 went up on
+2026-12-20 through an earlier one-time version of the workflow.
 
 ## 11. Editorial and text rules
 
