@@ -50,7 +50,8 @@ jobs:
           TODAY=$(date -u +%F)
 
           # Uploads in the last 24 hours, from every playlist's state commit (surahs, manual runs
-          # and the one-time Shorts too, since the channel counts them all). Each run this scheduler starts, or finds
+          # and the one-time Shorts too, since the channel counts them all; the Shorts pattern can go after
+          # 15:10 UTC on 2026-12-21, 24 hours after the last one). Each run this scheduler starts, or finds
           # still running, is added as it goes: it will upload within minutes.
           CAP=10   # hold at 10: every upload with 9 or fewer before it went through (2026-12-12)
           CUTOFF=$(( $(date -u +%s) - 86400 ))
@@ -104,34 +105,6 @@ jobs:
             done
             echo no
           }
-
-          # The one-time Shorts (duas 1 to 3, shorts_duas.yml) start before the playlists, the first
-          # hour nothing is paused and the last 24 hours plus the Shorts left come to 9 or fewer (the
-          # workflow's own room check). A failed run is started again the next hour with room; the
-          # uploader skips a Short already listed. This block goes when that workflow is deleted.
-          if [ -f .github/workflows/shorts_duas.yml ]; then
-            S_LEFT=0
-            for N in 1 2 3; do grep -q "^$N " state/shorts_uploaded.txt 2>/dev/null || S_LEFT=$((S_LEFT + 1)); done
-            if [ "$S_LEFT" -gt 0 ]; then
-              if ! busy=$(gh run list --workflow shorts_duas.yml --limit 10 --json status --jq '[.[] | select(.status != "completed")] | length'); then
-                echo "::warning::could not list runs of shorts_duas.yml; skipped this hour"
-              else
-                echo "shorts_duas.yml: Shorts left $S_LEFT, running or queued $busy"
-                if [ "$busy" != 0 ]; then
-                  LAST24=$((LAST24 + S_LEFT))
-                elif [ -n "$PAUSED" ]; then
-                  echo "::notice::Held shorts_duas.yml back: paused until $PAUSED UTC"
-                elif [ $((LAST24 + S_LEFT)) -gt 9 ]; then
-                  echo "::notice::Held shorts_duas.yml back: $LAST24 uploads in the last 24 hours, $S_LEFT Shorts left"
-                elif gh workflow run shorts_duas.yml --ref main; then
-                  LAST24=$((LAST24 + S_LEFT))
-                  echo "::notice::Started shorts_duas.yml ($S_LEFT Shorts)"
-                else
-                  echo "::warning::could not start shorts_duas.yml; the next hour tries again"
-                fi
-              fi
-            fi
-          fi
 
           LAST_EP=$(ls episodes | sed 's/\.json$//' | sort -n | tail -1)
           LEFT=$(items_left state/next_episode.txt "$((10#$LAST_EP))" state/uploaded.txt)
