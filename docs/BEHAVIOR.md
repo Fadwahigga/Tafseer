@@ -135,10 +135,9 @@ The two TikTok workflows go through `run_tiktok`, not `run_if_behind`: they post
 they are left out of `LAST24`, `CAP` and the YouTube pause (TikTok's own cap is 15 videos in 24
 hours; 6 a day while the duas run). Tafseer 4 a day,
 at hours Arabic-speaking viewers are on: a new account posting many near-identical videos
-reaches fewer people, and it keeps the private repo well under GitHub Free's 2,000 Actions
-minutes a month (scheduler about 720, YouTube about 540, TikTok about 240, plus roughly 100 for
-the 35 duas, once); when they run out
-every workflow stops, YouTube included. A held TikTok run commits nothing, so the next hour
+reaches fewer people. The repo is public since 2026-12-28, so Actions minutes are free; while it
+was private the minutes ran out on 2026-12-27 and every workflow stopped, YouTube included
+(GitHub refused each job before it started). Keep it public. A held TikTok run commits nothing, so the next hour
 starts the same item again.
 
 `LEFT` skips uploaded items (`items_left`) because the workflow does: if the only items left
